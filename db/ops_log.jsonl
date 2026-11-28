@@ -228,3 +228,5 @@
 {"at": "2026-11-28T13:20:02+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
 {"at": "2026-11-28T13:20:08+00:00", "job": "reviews", "result": "ok", "detail": "12 verdicts recorded, 0 refused"}
 {"at": "2026-11-28T14:20:23+00:00", "job": "post_buffer", "result": "ok", "detail": "key works, channels connected: tiktok, youtube; set \"poster\": \"buffer\" in config/publishing.json to start"}
+{"at": "2026-11-28T15:03:11+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-11-28T15:03:14+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
