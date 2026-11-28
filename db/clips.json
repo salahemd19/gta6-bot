@@ -56561,7 +56561,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-26T22:33:56+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -56603,8 +56603,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-27T17:56:17+00:00",
+  "state": "rejected",
+  "updated_at": "2026-11-28T19:14:06+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 17.6,
@@ -56760,7 +56760,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-11-27T17:45:44+00:00",
-  "viral_potential": 7.54
+  "viral_potential": 7.54,
+  "manual_state": true
  },
  "clip_01M8CZNPGSRFYSDXJJBXYVSS1A": {
   "id": "clip_01M8CZNPGSRFYSDXJJBXYVSS1A",
@@ -60606,7 +60607,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-26T23:33:21+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -60648,8 +60649,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-27T15:53:39+00:00",
+  "state": "rejected",
+  "updated_at": "2026-11-28T19:14:06+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 13.4,
@@ -60840,7 +60841,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-11-27T15:47:36+00:00",
-  "viral_potential": 7.53
+  "viral_potential": 7.53,
+  "manual_state": true
  },
  "clip_01M8D34K5VQH7W8JG32PYXXYXP": {
   "id": "clip_01M8D34K5VQH7W8JG32PYXXYXP",
@@ -87274,7 +87276,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-27T01:59:32+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -87316,8 +87318,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-27T12:03:32+00:00",
+  "state": "rejected",
+  "updated_at": "2026-11-28T19:14:06+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 21.2,
@@ -87526,7 +87528,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-11-27T11:48:34+00:00",
-  "viral_potential": 7.54
+  "viral_potential": 7.54,
+  "manual_state": true
  },
  "clip_01M8DBKZ6Y55PXC47P2CM0A0E5": {
   "id": "clip_01M8DBKZ6Y55PXC47P2CM0A0E5",
@@ -193725,10 +193728,12 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-27T21:35:29+00:00",
-  "status": "analysed",
+  "status": "produced",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
-  "used_in": [],
+  "used_in": [
+   "vci-20261128-191407"
+  ],
   "duplicate_of": null,
   "seen_at": "2026-11-28T19:33:42+00:00",
   "radar": {
@@ -193759,7 +193764,7 @@
   "attribution": "@zaptomark (Kick)",
   "suggested_hook": "ILS ONT FAIT ÇA SUR GTA 6",
   "suggested_title": "Ils ont fait ça sur gta 6 😱 (@zaptomark)",
-  "production_status": "none",
+  "production_status": "produced",
   "approval": {
    "editorial": null,
    "production": null,
@@ -193767,9 +193772,9 @@
   },
   "publications": [],
   "analytics": {},
-  "stage": "RIGHTS_RECORDED",
+  "stage": "PRODUCED",
   "state": "active",
-  "updated_at": "2026-11-28T10:08:16+00:00",
+  "updated_at": "2026-11-28T19:15:45+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 22.1,
@@ -200490,7 +200495,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-27T22:35:37+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -200532,8 +200537,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-27T23:21:07+00:00",
+  "state": "rejected",
+  "updated_at": "2026-11-28T19:14:06+00:00",
   "metrics": {
    "motion": 19.2,
    "still": 0.0,
@@ -200717,7 +200722,8 @@
   },
   "analysed_at": "2026-11-27T23:11:14+00:00",
   "viral_potential": 7.54,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8FJ2WYPK6700K79QXX9K2VY": {
   "id": "clip_01M8FJ2WYPK6700K79QXX9K2VY",
@@ -205017,7 +205023,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-27T23:30:49+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -205059,8 +205065,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-28T01:57:17+00:00",
+  "state": "rejected",
+  "updated_at": "2026-11-28T19:14:06+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 26.4,
@@ -205209,7 +205215,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-11-28T01:52:32+00:00",
-  "viral_potential": 7.54
+  "viral_potential": 7.54,
+  "manual_state": true
  },
  "clip_01M8FNBE35ANMJ47QPWEAYM64D": {
   "id": "clip_01M8FNBE35ANMJ47QPWEAYM64D",
@@ -229349,10 +229356,12 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-28T01:56:58+00:00",
-  "status": "analysed",
+  "status": "produced",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
-  "used_in": [],
+  "used_in": [
+   "vci-20261128-191407"
+  ],
   "duplicate_of": null,
   "seen_at": "2026-11-28T19:33:42+00:00",
   "radar": {
@@ -229383,7 +229392,7 @@
   "attribution": "@bruninhogamer1 (Kick)",
   "suggested_hook": "ILS ONT FAIT ÇA SUR GTA 6",
   "suggested_title": "Ils ont fait ça sur gta 6 😱 (@bruninhogamer1)",
-  "production_status": "none",
+  "production_status": "produced",
   "approval": {
    "editorial": null,
    "production": null,
@@ -229391,9 +229400,9 @@
   },
   "publications": [],
   "analytics": {},
-  "stage": "RIGHTS_RECORDED",
+  "stage": "PRODUCED",
   "state": "active",
-  "updated_at": "2026-11-28T10:08:01+00:00",
+  "updated_at": "2026-11-28T19:15:45+00:00",
   "metrics": {
    "motion": 20.1,
    "still": 0.0,
@@ -241468,7 +241477,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-28T03:33:25+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -241510,8 +241519,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-28T05:31:40+00:00",
+  "state": "rejected",
+  "updated_at": "2026-11-28T19:14:06+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 19.6,
@@ -241719,7 +241728,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-11-28T05:15:38+00:00",
-  "viral_potential": 7.54
+  "viral_potential": 7.54,
+  "manual_state": true
  },
  "clip_01M8G356WPCSP695SY1J8MVFZ3": {
   "id": "clip_01M8G356WPCSP695SY1J8MVFZ3",
@@ -305778,10 +305788,12 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-28T15:26:44+00:00",
-  "status": "analysed",
-  "authenticity": "category_only",
+  "status": "produced",
+  "authenticity": "verified_by_review",
   "rights": "credited_third_party",
-  "used_in": [],
+  "used_in": [
+   "vci-20261128-191407"
+  ],
   "duplicate_of": null,
   "seen_at": "2026-11-28T19:33:42+00:00",
   "radar": {
@@ -305800,7 +305812,8 @@
   "account_url": "https://kick.com/6ubble",
   "clip_url": "https://clips.kick.com/clips/76/clip_01M8HC7QYZQGY0YV9BBGS32X7K/playlist.m3u8",
   "authenticity_evidence": [
-   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)"
+   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)",
+   "Frame sheet reviewed 2026-11-28"
   ],
   "category": "VIRAL MOMENTS & CHAOS",
   "subcategory": "",
@@ -305811,7 +305824,7 @@
   "attribution": "@6ubble (Kick)",
   "suggested_hook": "ILS ONT FAIT ÇA SUR GTA 6",
   "suggested_title": "Ils ont fait ça sur gta 6 😱 (@6ubble)",
-  "production_status": "none",
+  "production_status": "produced",
   "approval": {
    "editorial": null,
    "production": null,
@@ -305819,9 +305832,9 @@
   },
   "publications": [],
   "analytics": {},
-  "stage": "RIGHTS_RECORDED",
+  "stage": "PRODUCED",
   "state": "active",
-  "updated_at": "2026-11-28T17:15:07+00:00",
+  "updated_at": "2026-11-28T19:15:45+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 31.4,
@@ -305859,12 +305872,12 @@
     "french_relevance": "heuristic",
     "category": "heuristic",
     "source_quality": "measured",
-    "originality": "not_assessed",
-    "storytelling": "not_assessed"
+    "originality": "review",
+    "storytelling": "review"
    },
    "coverage": 0.86,
    "model": "v2.0",
-   "reviewed": false
+   "reviewed": true
   },
   "analysis": {
    "start": 18.0,
@@ -305972,14 +305985,14 @@
    "series": "ALERTE LEONIDA",
    "category": "VIRAL MOMENTS & CHAOS",
    "hooks": [
-    "REGARDE JUSQU'À LA FIN",
-    "LE CHAOS TOTAL À LEONIDA",
-    "IL N'AURAIT PAS DÛ FAIRE ÇA"
+    "ELLE COURT, LA VOITURE NE S'ARRÊTE PAS",
+    "UN JOGGING QUI TOURNE MAL EN PLEINE RUE",
+    "PERCUTÉE EN PLEINE COURSE"
    ],
-   "best_hook": "REGARDE JUSQU'À LA FIN",
-   "title": "REGARDE JUSQU'À LA FIN 😱 GTA 6",
-   "description": "Un moment repéré en live sur GTA 6. Créateur : @6ubble (Kick).",
-   "caption": "REGARDE JUSQU'À LA FIN 😱 Note ce moment sur 10 👇 🎥 @6ubble #GTA6 #GTA6FR #GTAVI #pourtoi",
+   "best_hook": "ELLE COURT, LA VOITURE NE S'ARRÊTE PAS",
+   "title": "ELLE COURT, LA VOITURE NE S'ARRÊTE PAS 😱 GTA 6",
+   "description": "Une joggeuse court sur une avenue et une voiture blanche la percute et l'envoie au sol. Créateur : @6ubble (Kick).",
+   "caption": "ELLE COURT, LA VOITURE NE S'ARRÊTE PAS 😱 Note ce moment sur 10 👇 🎥 @6ubble #GTA6 #GTA6FR #GTAVI #pourtoi",
    "narration": null,
    "cta": "Note ce moment sur 10",
    "editing": [
@@ -305994,14 +306007,15 @@
     "youtube": [
      "Vibe Check - Blue Deer Studio",
      "Travelling Light - Blue Deer Studio",
-     "Comin Wit It - Anno Domini Beats"
+     "Monster Freak Party - Bare Bones Mtl"
     ],
     "tiktok": []
    },
-   "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
+   "needs_review": null
   },
   "analysed_at": "2026-11-28T17:08:50+00:00",
-  "viral_potential": 7.61
+  "viral_potential": 7.61,
+  "category_reviewed": true
  },
  "clip_01M8HC7ETFX79R7V450X98H63Y": {
   "id": "clip_01M8HC7ETFX79R7V450X98H63Y",
@@ -306305,7 +306319,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-28T15:26:44+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -306347,8 +306361,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-28T17:15:07+00:00",
+  "state": "rejected",
+  "updated_at": "2026-11-28T19:14:04+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 26.3,
@@ -306499,7 +306513,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-11-28T17:09:44+00:00",
-  "viral_potential": 7.66
+  "viral_potential": 7.66,
+  "manual_state": true
  },
  "clip_01M8HC5GPWRW9GVXV6K1FRWK8T": {
   "id": "clip_01M8HC5GPWRW9GVXV6K1FRWK8T",
@@ -308911,7 +308926,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-28T15:26:44+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -308953,8 +308968,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-28T17:15:07+00:00",
+  "state": "rejected",
+  "updated_at": "2026-11-28T19:14:04+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 16.5,
@@ -309133,7 +309148,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-11-28T17:00:17+00:00",
-  "viral_potential": 7.7
+  "viral_potential": 7.7,
+  "manual_state": true
  },
  "clip_01M8HBYMTPDVYMNZC2V2PNW139": {
   "id": "clip_01M8HBYMTPDVYMNZC2V2PNW139",
@@ -310125,7 +310141,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-28T15:26:44+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -310167,8 +310183,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-28T17:15:07+00:00",
+  "state": "rejected",
+  "updated_at": "2026-11-28T19:14:04+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 26.7,
@@ -310314,7 +310330,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-11-28T17:00:42+00:00",
-  "viral_potential": 7.74
+  "viral_potential": 7.74,
+  "manual_state": true
  },
  "clip_01M8HBVJKFD9ZAAHWT1F0XN0RF": {
   "id": "clip_01M8HBVJKFD9ZAAHWT1F0XN0RF",
@@ -310871,8 +310888,8 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-28T15:26:44+00:00",
-  "status": "analysed",
-  "authenticity": "category_only",
+  "status": "rejected_review",
+  "authenticity": "not_gta6",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -310913,8 +310930,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-28T17:15:07+00:00",
+  "state": "rejected",
+  "updated_at": "2026-11-28T19:14:04+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 36.2,
@@ -311121,7 +311138,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-11-28T17:02:04+00:00",
-  "viral_potential": 7.78
+  "viral_potential": 7.78,
+  "manual_state": true
  },
  "clip_01M8HBQ32Z4HPAXC65H32BVZHZ": {
   "id": "clip_01M8HBQ32Z4HPAXC65H32BVZHZ",
@@ -315245,7 +315263,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-28T16:27:42+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -315287,8 +315305,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-28T17:15:07+00:00",
+  "state": "rejected",
+  "updated_at": "2026-11-28T19:14:04+00:00",
   "metrics": {
    "motion": 30.1,
    "still": 0.0,
@@ -315425,7 +315443,8 @@
   },
   "analysed_at": "2026-11-28T16:57:00+00:00",
   "viral_potential": 7.68,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8HFFKZ9Z2WZ6F5WRQ2SKWP8": {
   "id": "clip_01M8HFFKZ9Z2WZ6F5WRQ2SKWP8",

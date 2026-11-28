@@ -982,5 +982,111 @@
     ]
    }
   }
+ },
+ {
+  "id": "vci-20261128-191407",
+  "created": "2026-11-28T19:14:43+00:00",
+  "template": "chaos",
+  "format": "top3",
+  "category": "VIRAL MOMENTS & CHAOS",
+  "duration_s": 19.5,
+  "hook": "LA MOTO SLALOME ENTRE LES VOITURES",
+  "sources": [
+   {
+    "content_id": "VCI-b444df7945",
+    "creator": "bruninhogamer1",
+    "platform": "kick",
+    "url": "https://kick.com/bruninhogamer1/clips/clip_01M8FXK7A5PXBTZCFJWGW9CQSD",
+    "rights": "credited_third_party",
+    "start": 4.0,
+    "end": 10.5,
+    "at": 0.0,
+    "len": 6.5,
+    "height": 1080,
+    "dhash": "98b8b0f4c8e84899",
+    "rank": 3
+   },
+   {
+    "content_id": "VCI-4eac7b5c93",
+    "creator": "zaptomark",
+    "platform": "kick",
+    "url": "https://kick.com/zaptomark/clips/clip_01M8FEM5AV5D29S4GR6YXFRJQG",
+    "rights": "credited_third_party",
+    "start": 9.0,
+    "end": 15.5,
+    "at": 6.5,
+    "len": 6.5,
+    "height": 1080,
+    "dhash": "f1e6b6f8ecee6662",
+    "rank": 2
+   },
+   {
+    "content_id": "VCI-b2f3dee46b",
+    "creator": "6ubble",
+    "platform": "kick",
+    "url": "https://kick.com/6ubble/clips/clip_01M8HC7QYZQGY0YV9BBGS32X7K",
+    "rights": "credited_third_party",
+    "start": 18.0,
+    "end": 24.5,
+    "at": 13.0,
+    "len": 6.5,
+    "height": 1080,
+    "dhash": "686c79f8c6390b62",
+    "rank": 1
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 92,
+  "qc": {
+   "youtube": "pass",
+   "tiktok": "pass"
+  },
+  "copy": {
+   "youtube": {
+    "title": "LA MOTO SLALOME ENTRE LES VOITURES 😱 GTA 6 #Shorts",
+    "description": "Une joggeuse court sur une avenue et une voiture blanche la percute et l'envoie au sol.\nTon préféré ? Dis-le en commentaire 👇\n🎥 Créateurs (Kick) : bruninhogamer1, zaptomark, 6ubble\nVoix : Piper, voix fr_FR-siwis (corpus SIWIS, CC BY 4.0)\n#GTA6 #GTAVI #GTA6FR #Shorts"
+   },
+   "tiktok": {
+    "caption": "LA MOTO SLALOME ENTRE LES VOITURES 😱 GTA 6 Ton préféré ? Dis-le en commentaire 👇 🎥 bruninhogamer1, zaptomark, 6ubble (Kick) #GTA6 #GTA6FR #GTAVI #pourtoi"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   }
+  }
  }
 ]
