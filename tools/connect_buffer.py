@@ -8,6 +8,7 @@ The key is read from the clipboard, checked with Buffer, stored as a GitHub secr
 It is never printed. Posting does not start yet: that needs "poster": "buffer" in config/publishing.json.
 """
 import os
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -21,7 +22,7 @@ from renew_youtube_secrets import REPO, github_signed_in  # noqa: E402
 
 def main():
     key = clipboard().strip()
-    if len(key) < 20 or any(c.isspace() for c in key):
+    if not re.fullmatch(r"[A-Za-z0-9_\-.~+/=]{20,200}", key) or "//" in key:  # not a link, command or masked text
         sys.exit("No API key on the clipboard. Copy the key in Buffer (not this command), then rerun.")
     os.environ["BUFFER_API_KEY"] = key
     try:
