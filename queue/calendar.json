@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T13:33+00:00",
+ "generated": "2026-11-28T14:02+00:00",
  "level": 0,
  "timezone": "Europe/Paris",
  "platforms": {
@@ -14,16 +14,8 @@
        "utc": "2026-11-28T11:30+00:00",
        "window": "fixed",
        "id": "engine-20261126-2225-2",
-       "status": "scheduled",
+       "status": "posted",
        "title": "TOP 3 MOMENTS LES PLUS FOUS SUR GTA 6 🤯 le numéro 1 est irréel"
-      },
-      {
-       "local": "15:05",
-       "utc": "2026-11-28T14:05+00:00",
-       "window": "afternoon",
-       "id": null,
-       "status": "empty",
-       "title": null
       },
       {
        "local": "18:30",
@@ -171,7 +163,7 @@
    "target": 8,
    "cap": 6,
    "filled_today": 1,
-   "empty_next_days": 17
+   "empty_next_days": 16
   },
   "tiktok": {
    "days": [
@@ -182,34 +174,18 @@
       {
        "local": "15:05",
        "utc": "2026-11-28T14:05+00:00",
+       "window": "fixed",
        "id": "engine-20261126-2224-1",
-       "window": "afternoon",
-       "status": "assigned",
-       "title": "ILS ONT FAIT ÇA SUR GTA 6 (TOP 3) 🤯 le numéro 1 est irréel",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/engine-20261126-2224-1.mp4",
-        "caption": "ILS ONT FAIT ÇA SUR GTA 6 (TOP 3) 🤯 le numéro 1 est irréel 😱 Ton préféré ? Dis-le en commentaire 👇 🎥 kasugard, pluzin, sercanzurna (Kick) #GTA6 #GTA6FR #GTAVI #gta #pourtoi #fyp",
-        "music": [
-         "Tokyo Drift - PHONKAZO",
-         "METAMORPHOSIS - INTERWORLD"
-        ]
-       }
+       "status": "scheduled",
+       "title": "ILS ONT FAIT ÇA SUR GTA 6 (TOP 3) 🤯 le numéro 1 est irréel"
       },
       {
        "local": "16:30",
        "utc": "2026-11-28T15:30+00:00",
+       "window": "fixed",
        "id": "engine-20261126-2225-2",
-       "window": "tiktok_priority",
-       "status": "assigned",
-       "title": "TOP 3 MOMENTS LES PLUS FOUS SUR GTA 6 🤯 le numéro 1 est irréel",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/engine-20261126-2225-2.mp4",
-        "caption": "TOP 3 MOMENTS LES PLUS FOUS SUR GTA 6 🤯 le numéro 1 est irréel 😱 Ton préféré ? Dis-le en commentaire 👇 🎥 pedrofederer, kasugard, sizophren (Kick) #GTA6 #GTA6FR #GTAVI #gta #pourtoi #fyp",
-        "music": [
-         "Tokyo Drift - PHONKAZO",
-         "METAMORPHOSIS - INTERWORLD"
-        ]
-       }
+       "status": "scheduled",
+       "title": "TOP 3 MOMENTS LES PLUS FOUS SUR GTA 6 🤯 le numéro 1 est irréel"
       },
       {
        "local": "17:30",
