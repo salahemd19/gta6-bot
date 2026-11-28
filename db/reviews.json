@@ -1089,5 +1089,76 @@
    20.5
   ],
   "by": "Cloud Claude review 2026-11-28"
+ },
+ "VCI-106eb4c16a": {
+  "verdict": "reject",
+  "reason": "facecam, ramping sur un toit, pas d'action claire",
+  "by": "Cloud Claude review 2026-11-28"
+ },
+ "VCI-3519f7a9e9": {
+  "verdict": "reject",
+  "reason": "bureau sombre, facecam, rien de marquant",
+  "by": "Cloud Claude review 2026-11-28"
+ },
+ "VCI-b2bd5fe278": {
+  "verdict": "reject",
+  "reason": "escalade calme d'un silo, facecam",
+  "by": "Cloud Claude review 2026-11-28"
+ },
+ "VCI-aae41453a9": {
+  "verdict": "reject",
+  "reason": "voiture dans un parking, facecam, pas d'action claire",
+  "by": "Cloud Claude review 2026-11-28"
+ },
+ "VCI-22f022fd36": {
+  "verdict": "reject",
+  "reason": "chien sur jet-ski, facecam et incrustations publicitaires, calme",
+  "by": "Cloud Claude review 2026-11-28"
+ },
+ "VCI-2a1d25bb63": {
+  "verdict": "keep",
+  "action_fr": "Une voiture verte percute violemment un panneau devant l'opéra puis repart abîmée.",
+  "hooks_fr": [
+   "UN CRASH VIOLENT DEVANT L'OPÉRA",
+   "ELLE PERD LE CONTRÔLE ET PERCUTE TOUT",
+   "CE CRASH EST BRUTAL"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 5,
+  "window": [
+   4.5,
+   12.5
+  ],
+  "by": "Cloud Claude review 2026-11-28"
+ },
+ "VCI-f775a70fbe": {
+  "verdict": "reject",
+  "reason": "mission en cours, course à pied calme, pas d'action claire, facecam",
+  "by": "Cloud Claude review 2026-11-28"
+ },
+ "VCI-0f74d6841d": {
+  "verdict": "reject",
+  "reason": "marche calme dans la végétation, rien de clair",
+  "by": "Cloud Claude review 2026-11-28"
+ },
+ "VCI-ab02f91733": {
+  "verdict": "reject",
+  "reason": "cinématique d'histoire, scène sombre, carte, facecam",
+  "by": "Cloud Claude review 2026-11-28"
+ },
+ "VCI-c62b830b7a": {
+  "verdict": "reject",
+  "reason": "cinématique d'histoire, scène sombre, facecam",
+  "by": "Cloud Claude review 2026-11-28"
+ },
+ "VCI-e132c27593": {
+  "verdict": "reject",
+  "reason": "cinématique d'histoire avec dialogues, facecam",
+  "by": "Cloud Claude review 2026-11-28"
+ },
+ "VCI-41210491f1": {
+  "verdict": "reject",
+  "reason": "promenade calme avec un chien, facecam",
+  "by": "Cloud Claude review 2026-11-28"
  }
 }
