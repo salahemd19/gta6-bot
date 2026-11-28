@@ -136345,10 +136345,12 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-27T11:31:45+00:00",
-  "status": "analysed",
-  "authenticity": "category_only",
+  "status": "produced",
+  "authenticity": "verified_by_review",
   "rights": "credited_third_party",
-  "used_in": [],
+  "used_in": [
+   "vci-20261128-160344"
+  ],
   "duplicate_of": null,
   "seen_at": "2026-11-28T16:27:39+00:00",
   "radar": {
@@ -136367,7 +136369,8 @@
   "account_url": "https://kick.com/fitddiva",
   "clip_url": "https://clips.kick.com/clips/f9/clip_01M8EBPBRV2YMD93F6TC6Z3SFM/playlist.m3u8",
   "authenticity_evidence": [
-   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)"
+   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)",
+   "Frame sheet reviewed 2026-11-28"
   ],
   "category": "VIRAL MOMENTS & CHAOS",
   "subcategory": "",
@@ -136378,7 +136381,7 @@
   "attribution": "@fitddiva (Kick)",
   "suggested_hook": "ILS ONT FAIT ÇA SUR GTA 6",
   "suggested_title": "Ils ont fait ça sur gta 6 😱 (@fitddiva)",
-  "production_status": "none",
+  "production_status": "produced",
   "approval": {
    "editorial": null,
    "production": null,
@@ -136386,9 +136389,9 @@
   },
   "publications": [],
   "analytics": {},
-  "stage": "RIGHTS_RECORDED",
+  "stage": "PRODUCED",
   "state": "active",
-  "updated_at": "2026-11-27T13:49:40+00:00",
+  "updated_at": "2026-11-28T16:05:42+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 23.7,
@@ -136426,12 +136429,12 @@
     "french_relevance": "heuristic",
     "category": "heuristic",
     "source_quality": "measured",
-    "originality": "not_assessed",
-    "storytelling": "not_assessed"
+    "originality": "review",
+    "storytelling": "review"
    },
    "coverage": 0.86,
    "model": "v2.0",
-   "reviewed": false
+   "reviewed": true
   },
   "analysis": {
    "start": 30.0,
@@ -136502,14 +136505,14 @@
    "series": "ALERTE LEONIDA",
    "category": "VIRAL MOMENTS & CHAOS",
    "hooks": [
-    "LE CHAOS TOTAL À LEONIDA",
-    "IL N'AURAIT PAS DÛ FAIRE ÇA",
-    "ÇA DÉRAPE EN QUELQUES SECONDES"
+    "SUPERCAR ROUGE CONTRE TOUT LE TRAFIC",
+    "IL ENCHAÎNE LES COLLISIONS À FOND",
+    "LA FUITE DÉRAPE EN CARNAGE"
    ],
-   "best_hook": "LE CHAOS TOTAL À LEONIDA",
-   "title": "LE CHAOS TOTAL À LEONIDA 😱 GTA 6",
-   "description": "Un moment repéré en live sur GTA 6. Créateur : @fitddiva (Kick).",
-   "caption": "LE CHAOS TOTAL À LEONIDA 😱 Note ce moment sur 10 👇 🎥 @fitddiva #GTA6 #GTA6FR #GTAVI #pourtoi",
+   "best_hook": "SUPERCAR ROUGE CONTRE TOUT LE TRAFIC",
+   "title": "SUPERCAR ROUGE CONTRE TOUT LE TRAFIC 😱 GTA 6",
+   "description": "Une supercar rouge fonce dans la ville et percute plusieurs voitures en laissant de la fumée. Créateur : @fitddiva (Kick).",
+   "caption": "SUPERCAR ROUGE CONTRE TOUT LE TRAFIC 😱 Note ce moment sur 10 👇 🎥 @fitddiva #GTA6 #GTA6FR #GTAVI #pourtoi",
    "narration": null,
    "cta": "Note ce moment sur 10",
    "editing": [
@@ -136522,16 +136525,17 @@
    "music_mood": "tension then comic release, music low",
    "music": {
     "youtube": [
+     "Vibe Check - Blue Deer Studio",
      "Travelling Light - Blue Deer Studio",
-     "Comin Wit It - Anno Domini Beats",
-     "Vibe Check - Blue Deer Studio"
+     "Comin Wit It - Anno Domini Beats"
     ],
     "tiktok": []
    },
-   "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
+   "needs_review": null
   },
   "analysed_at": "2026-11-27T13:34:57+00:00",
-  "viral_potential": 7.55
+  "viral_potential": 7.55,
+  "category_reviewed": true
  },
  "clip_01M8EBNQJ9Z0930JGK75PGHT81": {
   "id": "clip_01M8EBNQJ9Z0930JGK75PGHT81",
@@ -210352,7 +210356,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-27T23:30:50+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -210394,8 +210398,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-28T01:57:17+00:00",
+  "state": "rejected",
+  "updated_at": "2026-11-28T16:03:44+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 22.3,
@@ -210582,7 +210586,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-11-28T01:30:28+00:00",
-  "viral_potential": 7.55
+  "viral_potential": 7.55,
+  "manual_state": true
  },
  "clip_01M8FN1K93Y17N4TD9YPFT2JV7": {
   "id": "clip_01M8FN1K93Y17N4TD9YPFT2JV7",
@@ -254149,7 +254154,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-28T05:39:21+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -254191,8 +254196,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-28T07:39:00+00:00",
+  "state": "rejected",
+  "updated_at": "2026-11-28T16:03:44+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 33.3,
@@ -254368,7 +254373,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-11-28T07:36:37+00:00",
-  "viral_potential": 7.55
+  "viral_potential": 7.55,
+  "manual_state": true
  },
  "clip_01M8GAEMY1ESPEY9B59XZHV5S8": {
   "id": "clip_01M8GAEMY1ESPEY9B59XZHV5S8",
@@ -258684,10 +258690,12 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-28T05:39:22+00:00",
-  "status": "analysed",
+  "status": "produced",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
-  "used_in": [],
+  "used_in": [
+   "vci-20261128-160344"
+  ],
   "duplicate_of": null,
   "seen_at": "2026-11-28T16:27:39+00:00",
   "radar": {
@@ -258718,7 +258726,7 @@
   "attribution": "@elexetube (Kick)",
   "suggested_hook": "ILS ONT FAIT ÇA SUR GTA 6",
   "suggested_title": "Ils ont fait ça sur gta 6 😱 (@elexetube)",
-  "production_status": "none",
+  "production_status": "produced",
   "approval": {
    "editorial": null,
    "production": null,
@@ -258726,9 +258734,9 @@
   },
   "publications": [],
   "analytics": {},
-  "stage": "RIGHTS_RECORDED",
+  "stage": "PRODUCED",
   "state": "active",
-  "updated_at": "2026-11-28T10:08:16+00:00",
+  "updated_at": "2026-11-28T16:05:42+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 21.9,
@@ -273158,10 +273166,12 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-28T08:54:55+00:00",
-  "status": "analysed",
+  "status": "produced",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
-  "used_in": [],
+  "used_in": [
+   "vci-20261128-160344"
+  ],
   "duplicate_of": null,
   "content_id": "VCI-59326611c3",
   "platform": "kick",
@@ -273180,7 +273190,7 @@
   "attribution": "@2koldsnipz (Kick)",
   "suggested_hook": "ILS ONT FAIT ÇA SUR GTA 6",
   "suggested_title": "Ils ont fait ça sur gta 6 😱 (@2koldsnipz)",
-  "production_status": "none",
+  "production_status": "produced",
   "approval": {
    "editorial": null,
    "production": null,
@@ -273188,9 +273198,9 @@
   },
   "publications": [],
   "analytics": {},
-  "stage": "RIGHTS_RECORDED",
+  "stage": "PRODUCED",
   "state": "active",
-  "updated_at": "2026-11-28T10:08:16+00:00",
+  "updated_at": "2026-11-28T16:05:42+00:00",
   "metrics": {
    "motion": 22.2,
    "still": 0.0,
@@ -288594,8 +288604,8 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-28T11:28:18+00:00",
-  "status": "analysed",
-  "authenticity": "category_only",
+  "status": "rejected_review",
+  "authenticity": "not_gta6",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -288636,8 +288646,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-28T13:22:04+00:00",
+  "state": "rejected",
+  "updated_at": "2026-11-28T16:03:34+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 32.3,
@@ -288779,7 +288789,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-11-28T13:16:10+00:00",
-  "viral_potential": 7.74
+  "viral_potential": 7.74,
+  "manual_state": true
  },
  "clip_01M8GY0VTW3CTX5GBG32BMJGE9": {
   "id": "clip_01M8GY0VTW3CTX5GBG32BMJGE9",
@@ -294575,7 +294586,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-28T12:31:46+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -294621,8 +294632,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-28T13:22:04+00:00",
+  "state": "rejected",
+  "updated_at": "2026-11-28T16:03:34+00:00",
   "metrics": {
    "motion": 22.0,
    "still": 0.0,
@@ -294859,7 +294870,8 @@
   },
   "analysed_at": "2026-11-28T13:00:18+00:00",
   "viral_potential": 7.66,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8H1WDFHDF432DQPM69QQTFF": {
   "id": "clip_01M8H1WDFHDF432DQPM69QQTFF",
@@ -295982,8 +295994,8 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-28T12:31:46+00:00",
-  "status": "analysed",
-  "authenticity": "category_only",
+  "status": "rejected_review",
+  "authenticity": "not_gta6",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -296028,8 +296040,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-28T13:22:04+00:00",
+  "state": "rejected",
+  "updated_at": "2026-11-28T16:03:34+00:00",
   "metrics": {
    "motion": 23.7,
    "still": 0.0,
@@ -296167,7 +296179,8 @@
   },
   "analysed_at": "2026-11-28T13:01:03+00:00",
   "viral_potential": 7.58,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8H1MPHSAM7CAZ13MYQT1C17": {
   "id": "clip_01M8H1MPHSAM7CAZ13MYQT1C17",
@@ -297499,7 +297512,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-28T12:31:47+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -297541,8 +297554,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-28T13:22:04+00:00",
+  "state": "rejected",
+  "updated_at": "2026-11-28T16:03:34+00:00",
   "metrics": {
    "motion": 20.0,
    "still": 0.02,
@@ -297809,7 +297822,8 @@
   },
   "analysed_at": "2026-11-28T13:13:38+00:00",
   "viral_potential": 7.57,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8H19VM6CTNMCS06N9QA1Z6Y": {
   "id": "clip_01M8H19VM6CTNMCS06N9QA1Z6Y",
@@ -300510,7 +300524,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-28T13:44:55+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -300556,8 +300570,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-28T15:08:05+00:00",
+  "state": "rejected",
+  "updated_at": "2026-11-28T16:03:34+00:00",
   "metrics": {
    "motion": 34.5,
    "still": 0.0,
@@ -300687,7 +300701,8 @@
   },
   "analysed_at": "2026-11-28T14:52:36+00:00",
   "viral_potential": 7.68,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8H67927YR7DD317XWN3846G": {
   "id": "clip_01M8H67927YR7DD317XWN3846G",
@@ -301584,7 +301599,7 @@
   "is_mature": true,
   "discovered_at": "2026-11-28T13:44:55+00:00",
   "status": "analysed",
-  "authenticity": "category_only",
+  "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -301605,7 +301620,8 @@
   "account_url": "https://kick.com/gattouz0",
   "clip_url": "https://clips.kick.com/clips/7a/clip_01M8H6458Q7ADXSJK1QGFM65SS/master.m3u8",
   "authenticity_evidence": [
-   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)"
+   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)",
+   "Frame sheet reviewed 2026-11-28"
   ],
   "category": "VIRAL MOMENTS & CHAOS",
   "subcategory": "",
@@ -301626,7 +301642,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-11-28T15:08:05+00:00",
+  "updated_at": "2026-11-28T16:03:29+00:00",
   "metrics": {
    "motion": 22.5,
    "still": 0.0,
@@ -301663,12 +301679,12 @@
     "french_relevance": "heuristic",
     "category": "heuristic",
     "source_quality": "measured",
-    "originality": "not_assessed",
-    "storytelling": "not_assessed"
+    "originality": "review",
+    "storytelling": "review"
    },
    "coverage": 0.86,
    "model": "v2.0",
-   "reviewed": false
+   "reviewed": true
   },
   "analysis": {
    "start": 21.0,
@@ -301755,14 +301771,14 @@
    "series": "ALERTE LEONIDA",
    "category": "VIRAL MOMENTS & CHAOS",
    "hooks": [
-    "IL N'AURAIT PAS DÛ FAIRE ÇA",
-    "ÇA DÉRAPE EN QUELQUES SECONDES",
-    "REGARDE JUSQU'À LA FIN"
+    "IL TAMPONNE UN PICK-UP EN PLEIN CARREFOUR",
+    "LE CRASH QUE PERSONNE N'A VU VENIR",
+    "UN CARREFOUR, UN CRASH, ZÉRO FREIN"
    ],
-   "best_hook": "IL N'AURAIT PAS DÛ FAIRE ÇA",
-   "title": "IL N'AURAIT PAS DÛ FAIRE ÇA 😱 GTA 6",
-   "description": "Un moment repéré en live sur GTA 6. Créateur : @gattouz0 (Kick).",
-   "caption": "IL N'AURAIT PAS DÛ FAIRE ÇA 😱 Note ce moment sur 10 👇 🎥 @gattouz0 #GTA6 #GTA6FR #GTAVI #pourtoi",
+   "best_hook": "IL TAMPONNE UN PICK-UP EN PLEIN CARREFOUR",
+   "title": "IL TAMPONNE UN PICK-UP EN PLEIN CARREFOUR 😱 GTA 6",
+   "description": "Une berline bleue percute un pick-up à un carrefour et dérape devant un piéton. Créateur : @gattouz0 (Kick).",
+   "caption": "IL TAMPONNE UN PICK-UP EN PLEIN CARREFOUR 😱 Note ce moment sur 10 👇 🎥 @gattouz0 #GTA6 #GTA6FR #GTAVI #pourtoi",
    "narration": null,
    "cta": "Note ce moment sur 10",
    "editing": [
@@ -301781,11 +301797,12 @@
     ],
     "tiktok": []
    },
-   "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
+   "needs_review": null
   },
   "analysed_at": "2026-11-28T15:04:55+00:00",
   "viral_potential": 7.96,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "category_reviewed": true
  },
  "clip_01M8H63ZH9BX10GEE8KYNW61S5": {
   "id": "clip_01M8H63ZH9BX10GEE8KYNW61S5",
@@ -302259,7 +302276,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-28T13:44:55+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -302301,8 +302318,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-28T15:08:05+00:00",
+  "state": "rejected",
+  "updated_at": "2026-11-28T16:03:34+00:00",
   "metrics": {
    "motion": 27.8,
    "still": 0.0,
@@ -302472,7 +302489,8 @@
   },
   "analysed_at": "2026-11-28T14:53:21+00:00",
   "viral_potential": 7.81,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8H61HXAX9S3WQG7YTS48X8H": {
   "id": "clip_01M8H61HXAX9S3WQG7YTS48X8H",
@@ -302552,8 +302570,8 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-28T13:44:55+00:00",
-  "status": "analysed",
-  "authenticity": "category_only",
+  "status": "rejected_review",
+  "authenticity": "not_gta6",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -302594,8 +302612,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-28T15:08:05+00:00",
+  "state": "rejected",
+  "updated_at": "2026-11-28T16:03:44+00:00",
   "metrics": {
    "motion": 21.7,
    "still": 0.0,
@@ -302736,7 +302754,8 @@
   },
   "analysed_at": "2026-11-28T15:06:00+00:00",
   "viral_potential": 7.55,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8H60C4DP8WRJDBRQEPCT5MA": {
   "id": "clip_01M8H60C4DP8WRJDBRQEPCT5MA",
@@ -304937,7 +304956,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-28T13:44:56+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -304979,8 +304998,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-28T15:08:05+00:00",
+  "state": "rejected",
+  "updated_at": "2026-11-28T16:03:34+00:00",
   "metrics": {
    "motion": 19.8,
    "still": 0.12,
@@ -305187,7 +305206,8 @@
   },
   "analysed_at": "2026-11-28T14:58:56+00:00",
   "viral_potential": 7.63,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8H5NC76ACMDHX59E9MXWXKZ": {
   "id": "clip_01M8H5NC76ACMDHX59E9MXWXKZ",

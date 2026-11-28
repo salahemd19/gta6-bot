@@ -1160,5 +1160,91 @@
   "verdict": "reject",
   "reason": "promenade calme avec un chien, facecam",
   "by": "Cloud Claude review 2026-11-28"
+ },
+ "VCI-312f408ea8": {
+  "verdict": "keep",
+  "action_fr": "Une berline bleue percute un pick-up à un carrefour et dérape devant un piéton.",
+  "hooks_fr": [
+   "IL TAMPONNE UN PICK-UP EN PLEIN CARREFOUR",
+   "LE CRASH QUE PERSONNE N'A VU VENIR",
+   "UN CARREFOUR, UN CRASH, ZÉRO FREIN"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 5,
+  "window": [
+   19.5,
+   28.0
+  ],
+  "by": "Cloud Claude review 2026-11-28"
+ },
+ "VCI-62de16a17d": {
+  "verdict": "reject",
+  "reason": "conduite calme, facecam, rien ne se passe",
+  "by": "Cloud Claude review 2026-11-28"
+ },
+ "VCI-303bfb1250": {
+  "verdict": "reject",
+  "reason": "pas GTA 6, vraie salle de trampolines",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-11-28"
+ },
+ "VCI-c313a3b1a0": {
+  "verdict": "reject",
+  "reason": "marche calme devant une maison, facecam",
+  "by": "Cloud Claude review 2026-11-28"
+ },
+ "VCI-beeb6f12e0": {
+  "verdict": "reject",
+  "reason": "voiture accidentée en feu mais personnages immobiles, pas d'action claire, facecam",
+  "by": "Cloud Claude review 2026-11-28"
+ },
+ "VCI-0b165f77c9": {
+  "verdict": "reject",
+  "reason": "scène sombre d'ovni, illisible, facecam",
+  "by": "Cloud Claude review 2026-11-28"
+ },
+ "VCI-c8399baafe": {
+  "verdict": "reject",
+  "reason": "pas GTA 6, autre jeu",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-11-28"
+ },
+ "VCI-9d46ddfcc6": {
+  "verdict": "reject",
+  "reason": "scène calme de couple, contenu suggestif, pas d'action",
+  "not_gta6": false,
+  "by": "Cloud Claude review 2026-11-28"
+ },
+ "VCI-2265296fb9": {
+  "verdict": "keep",
+  "action_fr": "Une supercar rouge fonce dans la ville et percute plusieurs voitures en laissant de la fumée.",
+  "hooks_fr": [
+   "SUPERCAR ROUGE CONTRE TOUT LE TRAFIC",
+   "IL ENCHAÎNE LES COLLISIONS À FOND",
+   "LA FUITE DÉRAPE EN CARNAGE"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 6,
+  "window": [
+   27.0,
+   36.0
+  ],
+  "by": "Cloud Claude review 2026-11-28"
+ },
+ "VCI-cb5f4a6bc9": {
+  "verdict": "reject",
+  "reason": "balade en bateau calme, rien ne se passe",
+  "by": "Cloud Claude review 2026-11-28"
+ },
+ "VCI-7c2904f3f7": {
+  "verdict": "reject",
+  "reason": "descente calme en moto sur une passerelle, pas d'action claire",
+  "by": "Cloud Claude review 2026-11-28"
+ },
+ "VCI-1e1883b5ff": {
+  "verdict": "reject",
+  "reason": "pas GTA 6, parfum filmé en vrai",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-11-28"
  }
 }

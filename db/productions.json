@@ -872,5 +872,115 @@
     "alternatives": []
    }
   }
+ },
+ {
+  "id": "vci-20261128-160344",
+  "created": "2026-11-28T16:04:28+00:00",
+  "template": "chaos",
+  "format": "top3",
+  "category": "VIRAL MOMENTS & CHAOS",
+  "duration_s": 19.5,
+  "hook": "LA VOITURE ROSE PERCUTE UNE AUTRE",
+  "sources": [
+   {
+    "content_id": "VCI-59326611c3",
+    "creator": "2koldsnipz",
+    "platform": "kick",
+    "url": "https://kick.com/2koldsnipz/clips/clip_01M8D4VVE7H9VTKM7F9BZ9FPX3",
+    "rights": "credited_third_party",
+    "start": 18.0,
+    "end": 24.5,
+    "at": 0.0,
+    "len": 6.5,
+    "height": 720,
+    "dhash": "7434bd72c6cef0b2",
+    "rank": 3
+   },
+   {
+    "content_id": "VCI-42789cd57c",
+    "creator": "elexetube",
+    "platform": "kick",
+    "url": "https://kick.com/elexetube/clips/clip_01M8GA2QWBDH0PA4K7DXP6634M",
+    "rights": "credited_third_party",
+    "start": 8.0,
+    "end": 14.5,
+    "at": 6.5,
+    "len": 6.5,
+    "height": 1080,
+    "dhash": "a01c381834340c18",
+    "rank": 2
+   },
+   {
+    "content_id": "VCI-2265296fb9",
+    "creator": "fitddiva",
+    "platform": "kick",
+    "url": "https://kick.com/fitddiva/clips/clip_01M8EBPBRV2YMD93F6TC6Z3SFM",
+    "rights": "credited_third_party",
+    "start": 27.0,
+    "end": 33.5,
+    "at": 13.0,
+    "len": 6.5,
+    "height": 1080,
+    "dhash": "3f4ecee2cecc9e1f",
+    "rank": 1
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 114,
+  "qc": {
+   "youtube": "pass",
+   "tiktok": "pass"
+  },
+  "copy": {
+   "youtube": {
+    "title": "LA VOITURE ROSE PERCUTE UNE AUTRE 😱 GTA 6 #Shorts",
+    "description": "Une supercar rouge fonce dans la ville et percute plusieurs voitures en laissant de la fumée.\nTon préféré ? Dis-le en commentaire 👇\n🎥 Créateurs (Kick) : 2koldsnipz, elexetube, fitddiva\nVoix : Piper, voix fr_FR-siwis (corpus SIWIS, CC BY 4.0)\n#GTA6 #GTAVI #GTA6FR #Shorts"
+   },
+   "tiktok": {
+    "caption": "LA VOITURE ROSE PERCUTE UNE AUTRE 😱 GTA 6 Ton préféré ? Dis-le en commentaire 👇 🎥 2koldsnipz, elexetube, fitddiva (Kick) #GTA6 #GTA6FR #GTAVI #pourtoi"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [
+     "VCI Heist - VICECITY INTEL (original)"
+    ]
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [
+     "VCI Heist - VICECITY INTEL (original)"
+    ]
+   }
+  }
  }
 ]
