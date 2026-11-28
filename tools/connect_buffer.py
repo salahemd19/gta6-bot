@@ -22,8 +22,10 @@ from renew_youtube_secrets import REPO, github_signed_in  # noqa: E402
 
 def main():
     key = clipboard().strip()
-    if not re.fullmatch(r"[A-Za-z0-9_\-.~+/=]{20,200}", key) or "//" in key:  # not a link, command or masked text
-        sys.exit("No API key on the clipboard. Copy the key in Buffer (not this command), then rerun.")
+    if not re.fullmatch(r"[!-~]{20,300}", key) or "://" in key:  # printable, one piece, not a link
+        sys.exit("No API key on the clipboard. Copy the key in Buffer (not this command), then rerun.\n"
+                 f"(The clipboard holds {len(key)} characters" + (", with spaces or line breaks" if any(c.isspace() for c in key) else "")
+                 + (", a web link" if "://" in key else "") + ". Its content is not shown.)")
     os.environ["BUFFER_API_KEY"] = key
     try:
         found = buffer_post.channels()
