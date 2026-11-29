@@ -1634,5 +1634,98 @@
   "verdict": "reject",
   "reason": "nudité dans une scène de chambre",
   "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-cdc139fcce": {
+  "verdict": "reject",
+  "reason": "Facecam en surimpression, moto en ville sans action claire",
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-6909a64afb": {
+  "verdict": "reject",
+  "reason": "Conduite calme puis avion à l'arrêt, facecam",
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-785e4c9b07": {
+  "verdict": "keep",
+  "action_fr": "Un braqueur masqué menace le caissier d'une supérette et récupère l'argent de la caisse.",
+  "hooks_fr": [
+   "BRAQUAGE DE SUPÉRETTE EN PLEIN JOUR",
+   "LE CAISSIER LÈVE LES MAINS",
+   "CASSE EXPRESS DANS UN MAGASIN"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 6,
+  "window": [
+   3.0,
+   10.0
+  ],
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-b516fa8ac7": {
+  "verdict": "reject",
+  "reason": "Marche calme sur un toit, rien ne se passe",
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-6ed50336b3": {
+  "verdict": "reject",
+  "reason": "Marche calme dans la rue, facecam, écran wasted sans action claire",
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-d7b09e3837": {
+  "verdict": "reject",
+  "reason": "Moto sur autoroute, chute peu lisible puis écran wasted, facecam",
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-c7af72093f": {
+  "verdict": "reject",
+  "reason": "Cinématique d'histoire, dialogue",
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-7c7c8ec387": {
+  "verdict": "keep",
+  "action_fr": "Un motard percute de plein fouet un pick-up et est projeté sur la route.",
+  "hooks_fr": [
+   "IL PERCUTE UN PICK-UP À MOTO",
+   "LA CHUTE EST BRUTALE",
+   "CRASH DE MOTO VIOLENT"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 7,
+  "window": [
+   6.0,
+   13.0
+  ],
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-e4b3b078a2": {
+  "verdict": "keep",
+  "action_fr": "Une voiture bleue roulant de nuit sur l'autoroute est percutée par un camion et finit en épave contre la glissière.",
+  "hooks_fr": [
+   "UN CAMION ÉCRASE SA VOITURE",
+   "CRASH SUR L'AUTOROUTE DE NUIT",
+   "LA VOITURE FINIT EN ÉPAVE"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 7,
+  "window": [
+   8.0,
+   15.0
+  ],
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-bbee5ba488": {
+  "verdict": "reject",
+  "reason": "Scène sombre dans une maison, facecam, action illisible",
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-65ee9b4a98": {
+  "verdict": "reject",
+  "reason": "Course à pied, menus, écran wasted, action peu claire",
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-b27c722b1f": {
+  "verdict": "reject",
+  "reason": "Combinaison verte, action confuse et facecam, rien de clair sans le son",
+  "by": "Cloud Claude review 2026-11-29"
  }
 }
