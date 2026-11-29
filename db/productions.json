@@ -1088,5 +1088,111 @@
     "alternatives": []
    }
   }
+ },
+ {
+  "id": "vci-20261129-041721",
+  "created": "2026-11-29T04:17:59+00:00",
+  "template": "chaos",
+  "format": "top3",
+  "category": "VIRAL MOMENTS & CHAOS",
+  "duration_s": 19.5,
+  "hook": "FUSILLADE DE NUIT AVEC LA POLICE",
+  "sources": [
+   {
+    "content_id": "VCI-5e6cbc64d1",
+    "creator": "the-ressay",
+    "platform": "kick",
+    "url": "https://kick.com/the-ressay/clips/clip_01M8J0RXXQZCHKT9984K3BSPC2",
+    "rights": "credited_third_party",
+    "start": 2.0,
+    "end": 8.5,
+    "at": 0.0,
+    "len": 6.5,
+    "height": 720,
+    "dhash": "11014978b2367731",
+    "rank": 3
+   },
+   {
+    "content_id": "VCI-568156619b",
+    "creator": "ifatality",
+    "platform": "kick",
+    "url": "https://kick.com/ifatality/clips/clip_01M8J725KPT7Y4X0ZDKH1MECWJ",
+    "rights": "credited_third_party",
+    "start": 17.0,
+    "end": 23.5,
+    "at": 6.5,
+    "len": 6.5,
+    "height": 1080,
+    "dhash": "30f0f090b2b2e4f4",
+    "rank": 2
+   },
+   {
+    "content_id": "VCI-a956bdc5e3",
+    "creator": "eusouosk",
+    "platform": "kick",
+    "url": "https://kick.com/eusouosk/clips/clip_01M8J74DF583GHF14AX04XJVV7",
+    "rights": "credited_third_party",
+    "start": 3.0,
+    "end": 9.5,
+    "at": 13.0,
+    "len": 6.5,
+    "height": 720,
+    "dhash": "63c6e6e68a8b1233",
+    "rank": 1
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 94,
+  "qc": {
+   "youtube": "pass",
+   "tiktok": "pass"
+  },
+  "copy": {
+   "youtube": {
+    "title": "FUSILLADE DE NUIT AVEC LA POLICE 😱 GTA 6 #Shorts",
+    "description": "Une explosion embrase un balcon de motel et le feu se propage.\nTon préféré ? Dis-le en commentaire 👇\n🎥 Créateurs (Kick) : the-ressay, ifatality, eusouosk\nVoix : Piper, voix fr_FR-siwis (corpus SIWIS, CC BY 4.0)\n#GTA6 #GTAVI #GTA6FR #Shorts"
+   },
+   "tiktok": {
+    "caption": "FUSILLADE DE NUIT AVEC LA POLICE 😱 GTA 6 Ton préféré ? Dis-le en commentaire 👇 🎥 the-ressay, ifatality, eusouosk (Kick) #GTA6 #GTA6FR #GTAVI #pourtoi"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   }
+  }
  }
 ]

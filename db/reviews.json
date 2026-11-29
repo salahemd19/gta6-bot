@@ -1394,5 +1394,99 @@
   "verdict": "reject",
   "reason": "fusillade peu lisible, déplacement dans une villa, action pas claire sans le son",
   "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-9cda212a82": {
+  "verdict": "reject",
+  "reason": "facecam, moto en ville sans action claire",
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-dadf466586": {
+  "verdict": "reject",
+  "reason": "jeu Unity, pas GTA 6",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-24845c9212": {
+  "verdict": "reject",
+  "reason": "facecam, scène confuse, pas d'action claire",
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-3f488ea537": {
+  "verdict": "reject",
+  "reason": "voiture de sport et carte, conduite calme",
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-cc126ad6e3": {
+  "verdict": "reject",
+  "reason": "scène de piscine avec baigneurs peu vêtus, pas d'action claire",
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-b495f34b49": {
+  "verdict": "reject",
+  "reason": "marche et conduite calmes, action trop tardive et floue",
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-a956bdc5e3": {
+  "verdict": "keep",
+  "action_fr": "Une explosion embrase un balcon de motel et le feu se propage.",
+  "hooks_fr": [
+   "TOUT EXPLOSE DANS CE MOTEL",
+   "LE FEU RAVAGE TOUT EN SECONDES",
+   "UNE EXPLOSION DEVASTATRICE"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 7,
+  "window": [
+   3.0,
+   11.0
+  ],
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-5e6cbc64d1": {
+  "verdict": "keep",
+  "action_fr": "De nuit, depuis un véhicule, le joueur tire sur des voitures de police en poursuite.",
+  "hooks_fr": [
+   "FUSILLADE DE NUIT AVEC LA POLICE",
+   "POURSUITE ET TIRS EN PLEINE NUIT",
+   "LA POLICE SUR LES TALONS"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 7,
+  "window": [
+   2.0,
+   10.0
+  ],
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-3e29f8d2ec": {
+  "verdict": "reject",
+  "reason": "facecam, menu carte, conduite calme, petite collision peu lisible",
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-107672e87e": {
+  "verdict": "reject",
+  "reason": "facecam, action peu lisible, enchaînement confus",
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-6c5622aa65": {
+  "verdict": "reject",
+  "reason": "cinématique d'histoire",
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-568156619b": {
+  "verdict": "keep",
+  "action_fr": "Une moto sur l'autoroute percute un SUV et le pilote est projeté.",
+  "hooks_fr": [
+   "LA MOTO PERCUTE UN SUV",
+   "CRASH VIOLENT SUR L'AUTOROUTE",
+   "PILOTE PROJETE APRES LE CHOC"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 6,
+  "window": [
+   17.0,
+   25.0
+  ],
+  "by": "Cloud Claude review 2026-11-29"
  }
 }
