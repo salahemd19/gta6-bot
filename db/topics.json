@@ -2,7 +2,7 @@
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 8,
-  "previous_24h": 15,
+  "previous_24h": 14,
   "news_24h": 30,
   "examples": [
    {
@@ -26,7 +26,7 @@
     "url": "https://kick.com/drepop"
    }
   ],
-  "trend": 0.56
+  "trend": 0.6
  },
  "races": {
   "pillar": "RACING & VEHICLES",
@@ -60,8 +60,8 @@
  "vehicles": {
   "pillar": "RACING & VEHICLES",
   "last_24h": 9,
-  "previous_24h": 14,
-  "news_24h": 7,
+  "previous_24h": 11,
+  "news_24h": 8,
   "examples": [
    {
     "title": "Boat Shootout With The Coast Guard 🔥 GTA 6",
@@ -84,7 +84,7 @@
     "url": "https://kick.com/mrferruzca/clips/clip_01M8K40J9061J1R0S7BE2JXX1Q"
    }
   ],
-  "trend": 0.67
+  "trend": 0.83
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
@@ -105,8 +105,8 @@
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 53,
-  "previous_24h": 87,
+  "last_24h": 51,
+  "previous_24h": 89,
   "news_24h": 0,
   "examples": [
    {
@@ -114,23 +114,23 @@
     "url": "https://kick.com/levelup-ruben/clips/clip_01M8C2Q4CWYQPMQJ4ZW2ZHPP2R"
    },
    {
-    "title": "O quarto que o bistecone encontrou no GTA 6 KKKKK",
-    "url": "https://kick.com/bistecone/clips/clip_01M8HT6Z9843JZQXSVJ58DP81Z"
-   },
-   {
-    "title": "ahahahaha",
-    "url": "https://kick.com/younglightx/clips/clip_01M8HT22RMV5XP8M0CF00GMAPB"
-   },
-   {
-    "title": "ganhou no argumento kkkkkk",
-    "url": "https://kick.com/bistecone/clips/clip_01M8HSVQ45CQJEP0VVGFTBQKJ7"
-   },
-   {
     "title": "No es Raúl Salinas! 😂",
     "url": "https://kick.com/juansguarnizo/clips/clip_01M8HXAQAWFVA9G6MP6712C717"
+   },
+   {
+    "title": "teaching baby yoda what not to do! hahahah",
+    "url": "https://kick.com/shortbus122/clips/clip_01M8HX1YJA8AVE8GGNW28E3S9Z"
+   },
+   {
+    "title": "kkkkk",
+    "url": "https://kick.com/bistecone/clips/clip_01M8J0KW6D5TTZJH3QA05FKAKK"
+   },
+   {
+    "title": "kkkkkkkkkk",
+    "url": "https://kick.com/bistecone/clips/clip_01M8J0KVDBVYNFPYDK59TS758S"
    }
   ],
-  "trend": 0.61
+  "trend": 0.58
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
@@ -163,21 +163,13 @@
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 12,
-  "previous_24h": 5,
+  "last_24h": 10,
+  "previous_24h": 7,
   "news_24h": 0,
   "examples": [
    {
     "title": "los NPC de GTA 6 te tienden trampas. ",
     "url": "https://kick.com/rdjohanx/clips/clip_01M8C2APVZW9E7ABRK4PD819X3"
-   },
-   {
-    "title": "LAUUMIAU SHOWED HER WEIRD TALENT",
-    "url": "https://kick.com/blowketing/clips/clip_01M8HSZ5VSRPMEBC3VF2RTMD0X"
-   },
-   {
-    "title": "catch me if you can with npc",
-    "url": "https://kick.com/itsnitsi/clips/clip_01M8HSV1JQZBKJ396VJCZ0N7Q2"
    },
    {
     "title": "taking pictures of random NPC’s to see their react",
@@ -186,15 +178,23 @@
    {
     "title": "NPC CRAZY LOL ",
     "url": "https://kick.com/trusttheprocess816/clips/clip_01M8JNQD197XT34J50VF9HMRT4"
+   },
+   {
+    "title": "Npc gangster ",
+    "url": "https://kick.com/kaneljoseph/clips/clip_01M8K9PX1F48NRKSA0Y8NXR82C"
+   },
+   {
+    "title": "Eating like an animal in the gym",
+    "url": "https://kick.com/jack/clips/clip_01M8KMHPNHX068JEB2YBGM89ST"
    }
   ],
-  "trend": 2.17
+  "trend": 1.38
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 14,
-  "previous_24h": 11,
-  "news_24h": 9,
+  "last_24h": 15,
+  "previous_24h": 10,
+  "news_24h": 8,
   "examples": [
    {
     "title": "short lived robbery ",
@@ -217,6 +217,6 @@
     "url": "https://kick.com/heisthousemiami/clips/clip_01M8JZH8NW5MD432HRGBD573X4"
    }
   ],
-  "trend": 1.25
+  "trend": 1.45
  }
 }
