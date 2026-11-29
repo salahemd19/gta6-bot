@@ -2009,5 +2009,113 @@
   "tiktok": "awaiting approval",
   "issue": 23,
   "tg": 16
+ },
+ {
+  "id": "vci-20261129-100847",
+  "type": "top3",
+  "created": "2026-11-29T10:09:27+00:00",
+  "title": "CARAMBOLAGE MONSTRE SUR L'AUTOROUTE 😱 GTA 6 #Shorts",
+  "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261129-100847_youtube.mp4",
+  "video_url_tiktok": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261129-100847_tiktok.mp4",
+  "sheet_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261129-100847_youtube_sheet.jpg",
+  "youtube_description": "Une voiture bleue fonce sur l'autoroute, part en crash spectaculaire et se retourne en l'air, puis évite un camion.\nTon préféré ? Dis-le en commentaire 👇\n🎥 Créateurs (Kick) : safiro, bigemluv, luisito-suave\nVoix : Piper, voix fr_FR-siwis (corpus SIWIS, CC BY 4.0)\n#GTA6 #GTAVI #GTA6FR #Shorts",
+  "tiktok_caption": "CARAMBOLAGE MONSTRE SUR L'AUTOROUTE 😱 GTA 6 Ton préféré ? Dis-le en commentaire 👇 🎥 safiro, bigemluv, luisito-suave (Kick) #GTA6 #GTA6FR #GTAVI #pourtoi",
+  "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   }
+  },
+  "sources": [
+   {
+    "content_id": "VCI-8e3b479990",
+    "creator": "safiro",
+    "platform": "kick",
+    "url": "https://kick.com/safiro/clips/clip_01M8JZ9Q33K8EVWX4XNHTNQGZ1",
+    "rights": "credited_third_party",
+    "start": 13.0,
+    "end": 19.5,
+    "at": 0.0,
+    "len": 6.5,
+    "height": 1080,
+    "dhash": "e0e0c090f8e8e8b0",
+    "rank": 3
+   },
+   {
+    "content_id": "VCI-9594adf612",
+    "creator": "bigemluv",
+    "platform": "kick",
+    "url": "https://kick.com/bigemluv/clips/clip_01M8FJABWYDH7BW7K26K0BSX9Q",
+    "rights": "credited_third_party",
+    "start": 11.5,
+    "end": 18.0,
+    "at": 6.5,
+    "len": 6.5,
+    "height": 1080,
+    "dhash": "3030303100060696",
+    "rank": 2
+   },
+   {
+    "content_id": "VCI-c4751fc450",
+    "creator": "luisito-suave",
+    "platform": "kick",
+    "url": "https://kick.com/luisito-suave/clips/clip_01M8CZTQJBNKXJXXR08CFMC1M2",
+    "rights": "credited_third_party",
+    "start": 8.0,
+    "end": 14.5,
+    "at": 13.0,
+    "len": 6.5,
+    "height": 720,
+    "dhash": "e1f0f0a090c0e0e0",
+    "rank": 1
+   }
+  ],
+  "streamer": "safiro,bigemluv,luisito-suave",
+  "rights": "credited_third_party",
+  "authenticity": "verified_by_review",
+  "category": "VIRAL MOMENTS & CHAOS",
+  "series": "ALERTE LEONIDA",
+  "template": "chaos",
+  "hook": "CARAMBOLAGE MONSTRE SUR L'AUTOROUTE",
+  "duration_s": 19.5,
+  "score": 0,
+  "render_seconds": 97,
+  "slot": "2026-11-29T10:09:27+00:00",
+  "youtube": "awaiting approval",
+  "tiktok": "awaiting approval",
+  "issue": 24
  }
 ]
