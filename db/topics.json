@@ -2,7 +2,7 @@
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 14,
-  "previous_24h": 5,
+  "previous_24h": 4,
   "news_24h": 24,
   "examples": [
    {
@@ -26,12 +26,12 @@
     "url": "https://kick.com/pittiwow/clips/clip_01M8GE40H51SV9G274G49G71XA"
    }
   ],
-  "trend": 2.5
+  "trend": 3.0
  },
  "races": {
   "pillar": "RACING & VEHICLES",
   "last_24h": 5,
-  "previous_24h": 4,
+  "previous_24h": 3,
   "news_24h": 1,
   "examples": [
    {
@@ -55,18 +55,14 @@
     "url": "https://kick.com/dlit-entertainment/clips/clip_01M8HJN774XCSWFVE7WDT20XTR"
    }
   ],
-  "trend": 1.2
+  "trend": 1.5
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 10,
-  "previous_24h": 16,
+  "last_24h": 9,
+  "previous_24h": 17,
   "news_24h": 6,
   "examples": [
-   {
-    "title": "Se emociona al encontrar el coche",
-    "url": "https://kick.com/thenino/clips/clip_01M8FNH0JN1V2KSZW1VRJJFM26"
-   },
    {
     "title": "Dog on the Bike and Who's That Voice?",
     "url": "https://kick.com/asmongold/clips/clip_01M8FXH3B0YSWVHVWQ6C16R4C0"
@@ -82,14 +78,18 @@
    {
     "title": "Cute Helicopter Obsession",
     "url": "https://kick.com/tyra/clips/clip_01M8GKV06DCN6BFVEZN9ZYT74B"
+   },
+   {
+    "title": "Bike speed is wild in GTA VI",
+    "url": "https://kick.com/grinch/clips/clip_01M8H1V5DYAY33K5E5DQMVV14E"
    }
   ],
-  "trend": 0.65
+  "trend": 0.56
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
   "last_24h": 7,
-  "previous_24h": 3,
+  "previous_24h": 2,
   "news_24h": 8,
   "examples": [
    {
@@ -113,25 +113,17 @@
     "url": "https://kick.com/pittiwow/clips/clip_01M8GKTYCQ0ZYEEHZTBX7PWQJ6"
    }
   ],
-  "trend": 2.0
+  "trend": 2.67
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 89,
-  "previous_24h": 80,
+  "last_24h": 93,
+  "previous_24h": 75,
   "news_24h": 0,
   "examples": [
    {
     "title": "These crash cams are funny",
     "url": "https://kick.com/levelup-ruben/clips/clip_01M8C2Q4CWYQPMQJ4ZW2ZHPP2R"
-   },
-   {
-    "title": "hahaha",
-    "url": "https://kick.com/mrchoco/clips/clip_01M8FN9JQFH8T3VCBSR23PEDTA"
-   },
-   {
-    "title": "Funny moment",
-    "url": "https://kick.com/raoufbelkacemi/clips/clip_01M8FN7SZ8BCSVFCS3MDKNC5MS"
    },
    {
     "title": "Si crusemos que buena idea jajajaja!",
@@ -140,20 +132,24 @@
    {
     "title": "wtf",
     "url": "https://kick.com/robbypantjoro21/clips/clip_01M8FRNN94YBRNNA1WCW9VF51S"
+   },
+   {
+    "title": "kkkkkkk",
+    "url": "https://kick.com/biatsuuki/clips/clip_01M8FRFV6W8K9XFW86746N6HP6"
+   },
+   {
+    "title": "Funny moment",
+    "url": "https://kick.com/pelicanger/clips/clip_01M8FXT6V0JVW104ZE5MHH375M"
    }
   ],
-  "trend": 1.11
+  "trend": 1.24
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 13,
-  "previous_24h": 14,
+  "last_24h": 12,
+  "previous_24h": 16,
   "news_24h": 2,
   "examples": [
-   {
-    "title": "Rage na ovladač",
-    "url": "https://kick.com/heddi/clips/clip_01M8FNA3F94B955Z70PJSMD9Y1"
-   },
    {
     "title": "omg",
     "url": "https://kick.com/caughtbyzay/clips/clip_01M8FXMV6FM42FWRH288V126RE"
@@ -169,14 +165,18 @@
    {
     "title": "RESSURGÊNCIA CARREGADA HS 🤪🤯😱",
     "url": "https://kick.com/castanogames/clips/clip_01M8GAD7AYG4B6882PYFZ8E29N"
+   },
+   {
+    "title": "Oh my god! Reaction to video clip",
+    "url": "https://kick.com/tyra/clips/clip_01M8GDTPC0BYF6KAW6SFN2PVSX"
    }
   ],
-  "trend": 0.93
+  "trend": 0.76
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
   "last_24h": 7,
-  "previous_24h": 8,
+  "previous_24h": 7,
   "news_24h": 6,
   "examples": [
    {
@@ -200,12 +200,12 @@
     "url": "https://kick.com/bistecone/clips/clip_01M8HP347CSV2QBCC010Q7219M"
    }
   ],
-  "trend": 0.89
+  "trend": 1.0
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 11,
-  "previous_24h": 13,
+  "last_24h": 12,
+  "previous_24h": 12,
   "news_24h": 14,
   "examples": [
    {
@@ -229,6 +229,6 @@
     "url": "https://kick.com/willgm3n/clips/clip_01M8GM3WCSMDA8EH49B8BVKA8X"
    }
   ],
-  "trend": 0.86
+  "trend": 1.0
  }
 }
