@@ -1488,5 +1488,69 @@
    25.0
   ],
   "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-24ccf707b2": {
+  "verdict": "reject",
+  "reason": "moto en ville, petite collision isolée, reste calme, personnage peu vêtu",
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-53c9ccedf8": {
+  "verdict": "reject",
+  "reason": "conduite de moto calme, chute sans enjeu",
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-203c1f8373": {
+  "verdict": "reject",
+  "reason": "scène confuse sur parking, facecam, action peu lisible",
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-bf3e294d77": {
+  "verdict": "reject",
+  "reason": "autre jeu (tir à la première personne), pas GTA 6",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-60d1e20a60": {
+  "verdict": "reject",
+  "reason": "scène de nuit sombre, carte, rien de clair",
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-9bda306ef5": {
+  "verdict": "reject",
+  "reason": "autoroute avec facecam, incertain que ce soit GTA 6, action peu lisible",
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-e4c9bc701e": {
+  "verdict": "reject",
+  "reason": "braquage puis police, mais action peu claire, menu d'armes",
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-e6846d79a0": {
+  "verdict": "reject",
+  "reason": "plage et voiture de police en conduite calme, surcharges publicitaires",
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-ca7fa81426": {
+  "verdict": "reject",
+  "reason": "vidéo réelle, pas GTA 6",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-5208d02bba": {
+  "verdict": "reject",
+  "reason": "scène calme, pas d'action",
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-2af35f7406": {
+  "verdict": "reject",
+  "reason": "streamers en vrai, pas GTA 6",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-effcc5e520": {
+  "verdict": "reject",
+  "reason": "streamers en vrai, pas GTA 6",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-11-29"
  }
 }
