@@ -1,7 +1,7 @@
 {
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 13,
+  "last_24h": 14,
   "previous_24h": 6,
   "news_24h": 25,
   "examples": [
@@ -26,18 +26,14 @@
     "url": "https://kick.com/pittiwow/clips/clip_01M8GQVXGP65ENQ4AQF13WNXZH"
    }
   ],
-  "trend": 2.0
+  "trend": 2.14
  },
  "races": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 5,
+  "last_24h": 4,
   "previous_24h": 3,
   "news_24h": 1,
   "examples": [
-   {
-    "title": "carrera",
-    "url": "https://kick.com/heernialarcon/clips/clip_01M8G317CXHHRGS1VEPS837FKC"
-   },
    {
     "title": "¡Perdí la carrera por milímetros! 😱 GTA 6",
     "url": "https://kick.com/jr-camacho/clips/clip_01M8G75DT7N3AC1J0M6WHZYSJQ"
@@ -55,12 +51,12 @@
     "url": "https://kick.com/dlit-entertainment/clips/clip_01M8HJN774XCSWFVE7WDT20XTR"
    }
   ],
-  "trend": 1.5
+  "trend": 1.25
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
   "last_24h": 9,
-  "previous_24h": 18,
+  "previous_24h": 16,
   "news_24h": 6,
   "examples": [
    {
@@ -84,13 +80,13 @@
     "url": "https://kick.com/crystalst/clips/clip_01M8H1JD8JTCNMZ6TKCZ8QTB29"
    }
   ],
-  "trend": 0.53
+  "trend": 0.59
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
   "last_24h": 7,
   "previous_24h": 2,
-  "news_24h": 8,
+  "news_24h": 11,
   "examples": [
    {
     "title": "Ghost or Tommy cause it definitely Power 🤷🏽‍♂️ ",
@@ -117,8 +113,8 @@
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 85,
-  "previous_24h": 73,
+  "last_24h": 84,
+  "previous_24h": 70,
   "news_24h": 0,
   "examples": [
    {
@@ -126,34 +122,30 @@
     "url": "https://kick.com/levelup-ruben/clips/clip_01M8C2Q4CWYQPMQJ4ZW2ZHPP2R"
    },
    {
-    "title": "jjjahahah",
-    "url": "https://kick.com/robbypantjoro21/clips/clip_01M8G37SGBSBTB4FWZQ2QDEK0H"
+    "title": "humor jaja",
+    "url": "https://kick.com/lesternon/clips/clip_01M8G72NRH5VYRMMT884AYN1JR"
    },
    {
-    "title": "Kkk",
-    "url": "https://kick.com/paulinholokobr/clips/clip_01M8G37G4PKDHAEQAV2A8DMSBJ"
+    "title": "lol",
+    "url": "https://kick.com/meim_05/clips/clip_01M8G6YMRXX0H316AJAW23RWVE"
    },
    {
-    "title": "Lol",
-    "url": "https://kick.com/morecrown/clips/clip_01M8G37BXZX68YT41D4JDD3PG0"
+    "title": "jajajajja",
+    "url": "https://kick.com/bastianjr7/clips/clip_01M8G6S905ZYA6W12R2GK0THKF"
    },
    {
-    "title": "kkkkkkkkkkkkkkkkkk",
-    "url": "https://kick.com/delega/clips/clip_01M8G342MN8TF75XRXXD703HNG"
+    "title": "jajaj supongo",
+    "url": "https://kick.com/lesternon/clips/clip_01M8G6RGAQDEC38S6WBAAYAHZJ"
    }
   ],
-  "trend": 1.16
+  "trend": 1.2
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 13,
+  "last_24h": 14,
   "previous_24h": 16,
   "news_24h": 2,
   "examples": [
-   {
-    "title": "encontramos a pie grande en gta 6😱😱😱",
-    "url": "https://kick.com/zaikoxxx1/clips/clip_01M8G3B4H1A9CWG646KM25V1ED"
-   },
    {
     "title": "¡Perdí la carrera por milímetros! 😱 GTA 6",
     "url": "https://kick.com/jr-camacho/clips/clip_01M8G75DT7N3AC1J0M6WHZYSJQ"
@@ -169,13 +161,17 @@
    {
     "title": "Elorm reacts to Essel Under 23 ",
     "url": "https://kick.com/80s-elormm/clips/clip_01M8GQEPR433RPKW6CQYP0WWT7"
+   },
+   {
+    "title": "Ragebaited by GTA6",
+    "url": "https://kick.com/hollyglow/clips/clip_01M8GY0VTW3CTX5GBG32BMJGE9"
    }
   ],
-  "trend": 0.82
+  "trend": 0.88
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 8,
+  "last_24h": 9,
   "previous_24h": 6,
   "news_24h": 6,
   "examples": [
@@ -200,22 +196,14 @@
     "url": "https://kick.com/bistecone/clips/clip_01M8HP347CSV2QBCC010Q7219M"
    }
   ],
-  "trend": 1.29
+  "trend": 1.43
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 12,
-  "previous_24h": 11,
+  "last_24h": 10,
+  "previous_24h": 13,
   "news_24h": 14,
   "examples": [
-   {
-    "title": "Las mujeres cuando le dan dinero",
-    "url": "https://kick.com/nelmarimvp/clips/clip_01M8G3BYZQ65W2GZAC0QX4E5QS"
-   },
-   {
-    "title": "GLICH DE DINERO GTA6 SOMOS RICOOO",
-    "url": "https://kick.com/nelmarimvp/clips/clip_01M8G35WF9DHXBFVY1TTFY7SBC"
-   },
    {
     "title": "Money Glitch ",
     "url": "https://kick.com/nfgbates/clips/clip_01M8G6MJGYA8PFZEFTSW2GB1V1"
@@ -227,8 +215,16 @@
    {
     "title": "MONEY GLITCH",
     "url": "https://kick.com/willgm3n/clips/clip_01M8GM3WCSMDA8EH49B8BVKA8X"
+   },
+   {
+    "title": "Back up popping with the code",
+    "url": "https://kick.com/yodadalive/clips/clip_01M8GQ93N23ENWVWA2Y04NH992"
+   },
+   {
+    "title": "Don't Shoot, Bro! Heist Mode Activated",
+    "url": "https://kick.com/capp/clips/clip_01M8GQ8CYG34BDWTZATJFVDJ7A"
    }
   ],
-  "trend": 1.08
+  "trend": 0.79
  }
 }
