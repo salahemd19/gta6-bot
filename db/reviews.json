@@ -1820,5 +1820,109 @@
   "verdict": "reject",
   "reason": "Menu de téléphone puis marche calme dans une ruelle",
   "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-6324d0dff6": {
+  "verdict": "reject",
+  "reason": "Cinématique d'histoire avec facecam, pas d'action",
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-dac559e0ac": {
+  "verdict": "keep",
+  "action_fr": "Sous la pluie, une fusillade éclate près d'une voiture blanche puis la police arrive.",
+  "hooks_fr": [
+   "FUSILLADE SOUS LA PLUIE",
+   "LA POLICE ARRIVE EN FORCE",
+   "IL ÉCHAPPE À LA POLICE ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 5,
+  "window": [
+   28.5,
+   37.0
+  ],
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-bef56e4ad3": {
+  "verdict": "reject",
+  "reason": "Scène confuse de bagarre sur un trottoir, facecam, peu lisible",
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-fb29f72beb": {
+  "verdict": "keep",
+  "action_fr": "De nuit, une moto est percutée par une voiture et le pilote est projeté sur la route.",
+  "hooks_fr": [
+   "UN MOTARD PERCUTÉ DE NUIT",
+   "IL EST PROJETÉ SUR LA ROUTE",
+   "CRASH VIOLENT EN PLEINE NUIT"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 4,
+  "window": [
+   2.0,
+   9.0
+  ],
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-8823e3eebe": {
+  "verdict": "reject",
+  "reason": "Balade en bateau calme puis jumelles, rien ne se passe",
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-fab36e5cfe": {
+  "verdict": "reject",
+  "reason": "Marche calme et visite d'un garage, facecam",
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-30d887eacd": {
+  "verdict": "reject",
+  "reason": "Cinématique d'histoire, pas de gameplay",
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-aaab1c08b9": {
+  "verdict": "keep",
+  "action_fr": "Un pick-up traverse un marais puis un alligator s'approche d'un personnage dans l'eau, écran rouge de défaite.",
+  "hooks_fr": [
+   "IL N'A PAS VU L'ALLIGATOR",
+   "UN ALLIGATOR DANS LE MARAIS",
+   "LE MARAIS SE REFERME SUR LUI"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 6,
+  "window": [
+   20.0,
+   27.0
+  ],
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-b1b1428c47": {
+  "verdict": "reject",
+  "reason": "Conduite calme en quad, rien ne se passe",
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-7e8caff583": {
+  "verdict": "reject",
+  "reason": "Trottinette calme en ville, rien ne se passe",
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-9a96f4f757": {
+  "verdict": "keep",
+  "action_fr": "Une voiture bleue de sport fonce dans une rue et percute une camionnette blanche près des palmiers.",
+  "hooks_fr": [
+   "LA BUGATTI PERCUTE UNE CAMIONNETTE",
+   "COLLISION EN PLEINE RUE",
+   "POURSUITE QUI TOURNE MAL"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 5,
+  "window": [
+   16.0,
+   24.0
+  ],
+  "by": "Cloud Claude review 2026-11-29"
+ },
+ "VCI-8f9f0fafc9": {
+  "verdict": "reject",
+  "reason": "Serpent dans un nid, scène calme avec facecam",
+  "by": "Cloud Claude review 2026-11-29"
  }
 }

@@ -134116,7 +134116,7 @@
   "is_mature": true,
   "discovered_at": "2026-11-27T11:31:44+00:00",
   "status": "analysed",
-  "authenticity": "category_only",
+  "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -134137,9 +134137,10 @@
   "account_url": "https://kick.com/cerocinco",
   "clip_url": "https://clips.kick.com/clips/d7/clip_01M8EBXXY04BYDGEG8BT2QBPME/master.m3u8",
   "authenticity_evidence": [
-   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)"
+   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)",
+   "Frame sheet reviewed 2026-11-29"
   ],
-  "category": "VIRAL MOMENTS & CHAOS",
+  "category": "RACING & VEHICLES",
   "subcategory": "",
   "description": "pobre bugatti",
   "editorial_notes": "",
@@ -134158,7 +134159,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-11-27T13:49:40+00:00",
+  "updated_at": "2026-11-29T19:14:37+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 13.3,
@@ -134180,11 +134181,11 @@
    "share_potential": 5.7,
    "clarity": 8.0,
    "french_relevance": 5.0,
-   "category": 8.0,
+   "category": 7.0,
    "source_quality": 9.6,
    "originality": null,
    "storytelling": null,
-   "total": 7.48,
+   "total": 7.44,
    "method": {
     "first_second": "measured",
     "hook_potential": "heuristic",
@@ -134196,12 +134197,12 @@
     "french_relevance": "heuristic",
     "category": "heuristic",
     "source_quality": "measured",
-    "originality": "not_assessed",
-    "storytelling": "not_assessed"
+    "originality": "review",
+    "storytelling": "review"
    },
    "coverage": 0.86,
    "model": "v2.0",
-   "reviewed": false
+   "reviewed": true
   },
   "analysis": {
    "start": 18.0,
@@ -134298,17 +134299,17 @@
   },
   "brief": {
    "treatment": "REACTION",
-   "series": "ALERTE LEONIDA",
-   "category": "VIRAL MOMENTS & CHAOS",
+   "series": "LE BANC D'ESSAI",
+   "category": "RACING & VEHICLES",
    "hooks": [
-    "LE CHAOS TOTAL À LEONIDA",
-    "IL N'AURAIT PAS DÛ FAIRE ÇA",
-    "ÇA DÉRAPE EN QUELQUES SECONDES"
+    "LA BUGATTI PERCUTE UNE CAMIONNETTE",
+    "COLLISION EN PLEINE RUE",
+    "POURSUITE QUI TOURNE MAL"
    ],
-   "best_hook": "LE CHAOS TOTAL À LEONIDA",
-   "title": "LE CHAOS TOTAL À LEONIDA 😱 GTA 6",
-   "description": "Un moment repéré en live sur GTA 6. Créateur : @cerocinco (Kick).",
-   "caption": "LE CHAOS TOTAL À LEONIDA 😱 Abonne-toi pour la suite du dossier 👇 🎥 @cerocinco #GTA6 #GTA6FR #GTAVI #pourtoi",
+   "best_hook": "LA BUGATTI PERCUTE UNE CAMIONNETTE",
+   "title": "LA BUGATTI PERCUTE UNE CAMIONNETTE 😱 GTA 6",
+   "description": "Une voiture bleue de sport fonce dans une rue et percute une camionnette blanche près des palmiers. Créateur : @cerocinco (Kick).",
+   "caption": "LA BUGATTI PERCUTE UNE CAMIONNETTE 😱 Abonne-toi pour la suite du dossier 👇 🎥 @cerocinco #GTA6 #GTA6FR #GTAVI #pourtoi",
    "narration": null,
    "cta": "Abonne-toi pour la suite du dossier",
    "editing": [
@@ -134321,16 +134322,17 @@
    "music_mood": "tension then comic release, music low",
    "music": {
     "youtube": [
+     "Vibe Check - Blue Deer Studio",
      "Travelling Light - Blue Deer Studio",
-     "Comin Wit It - Anno Domini Beats",
-     "Vibe Check - Blue Deer Studio"
+     "Comin Wit It - Anno Domini Beats"
     ],
     "tiktok": []
    },
-   "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
+   "needs_review": null
   },
   "analysed_at": "2026-11-27T13:33:35+00:00",
-  "viral_potential": 7.48
+  "viral_potential": 7.44,
+  "category_reviewed": true
  },
  "clip_01M8EBXEEEQWTSJ806RX9DK21B": {
   "id": "clip_01M8EBXEEEQWTSJ806RX9DK21B",
@@ -237103,7 +237105,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-28T02:55:08+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -237133,8 +237135,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-28T03:22:46+00:00",
+  "state": "rejected",
+  "updated_at": "2026-11-29T19:14:37+00:00",
   "metrics": {
    "motion": 19.3,
    "still": 0.04,
@@ -237311,7 +237313,8 @@
    "topics": []
   },
   "origin": "original",
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8D5MT1ZH185WM6CDFQ92WVR": {
   "id": "clip_01M8D5MT1ZH185WM6CDFQ92WVR",
@@ -315541,7 +315544,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-28T16:27:42+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -315583,8 +315586,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-28T17:15:07+00:00",
+  "state": "rejected",
+  "updated_at": "2026-11-29T19:14:36+00:00",
   "metrics": {
    "motion": 23.6,
    "still": 0.0,
@@ -315743,7 +315746,8 @@
   },
   "analysed_at": "2026-11-28T17:04:27+00:00",
   "viral_potential": 7.49,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8HFE3TVAJZSWZK5YYPG7VC3": {
   "id": "clip_01M8HFE3TVAJZSWZK5YYPG7VC3",
@@ -361157,7 +361161,7 @@
   "is_mature": true,
   "discovered_at": "2026-11-28T23:22:15+00:00",
   "status": "analysed",
-  "authenticity": "category_only",
+  "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -361178,7 +361182,8 @@
   "account_url": "https://kick.com/bistecone",
   "clip_url": "https://clips.kick.com/clips/c9/clip_01M8J7DARFRZ5FXCHDN1CB40N4/master.m3u8",
   "authenticity_evidence": [
-   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)"
+   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)",
+   "Frame sheet reviewed 2026-11-29"
   ],
   "category": "VIRAL MOMENTS & CHAOS",
   "subcategory": "",
@@ -361199,7 +361204,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-11-29T01:40:55+00:00",
+  "updated_at": "2026-11-29T19:14:35+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 19.6,
@@ -361237,12 +361242,12 @@
     "french_relevance": "heuristic",
     "category": "heuristic",
     "source_quality": "measured",
-    "originality": "not_assessed",
-    "storytelling": "not_assessed"
+    "originality": "review",
+    "storytelling": "review"
    },
    "coverage": 0.86,
    "model": "v2.0",
-   "reviewed": false
+   "reviewed": true
   },
   "analysis": {
    "start": 30.5,
@@ -361325,14 +361330,14 @@
    "series": "ALERTE LEONIDA",
    "category": "VIRAL MOMENTS & CHAOS",
    "hooks": [
-    "REGARDE JUSQU'À LA FIN",
-    "LE CHAOS TOTAL À LEONIDA",
-    "IL N'AURAIT PAS DÛ FAIRE ÇA"
+    "FUSILLADE SOUS LA PLUIE",
+    "LA POLICE ARRIVE EN FORCE",
+    "IL ÉCHAPPE À LA POLICE ?"
    ],
-   "best_hook": "REGARDE JUSQU'À LA FIN",
-   "title": "REGARDE JUSQU'À LA FIN 😱 GTA 6",
-   "description": "Un moment repéré en live sur GTA 6. Créateur : @bistecone (Kick).",
-   "caption": "REGARDE JUSQU'À LA FIN 😱 Tu l'avais déjà vu ? Réponds en commentaire 👇 🎥 @bistecone #GTA6 #GTA6FR #GTAVI #pourtoi",
+   "best_hook": "FUSILLADE SOUS LA PLUIE",
+   "title": "FUSILLADE SOUS LA PLUIE 😱 GTA 6",
+   "description": "Sous la pluie, une fusillade éclate près d'une voiture blanche puis la police arrive. Créateur : @bistecone (Kick).",
+   "caption": "FUSILLADE SOUS LA PLUIE 😱 Tu l'avais déjà vu ? Réponds en commentaire 👇 🎥 @bistecone #GTA6 #GTA6FR #GTAVI #pourtoi",
    "narration": null,
    "cta": "Tu l'avais déjà vu ? Réponds en commentaire",
    "editing": [
@@ -361351,10 +361356,11 @@
     ],
     "tiktok": []
    },
-   "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
+   "needs_review": null
   },
   "analysed_at": "2026-11-29T01:22:45+00:00",
-  "viral_potential": 8.11
+  "viral_potential": 8.11,
+  "category_reviewed": true
  },
  "clip_01M8J7CZJG92GV2R3A4X46K0MD": {
   "id": "clip_01M8J7CZJG92GV2R3A4X46K0MD",
@@ -426513,7 +426519,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-29T10:34:24+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -426555,8 +426561,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-29T11:13:20+00:00",
+  "state": "rejected",
+  "updated_at": "2026-11-29T19:14:36+00:00",
   "metrics": {
    "motion": 27.3,
    "still": 0.0,
@@ -426789,7 +426795,8 @@
   },
   "analysed_at": "2026-11-29T11:06:07+00:00",
   "viral_potential": 7.5,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8KDFTVZ57W6FD5SW90ZN0VJ": {
   "id": "clip_01M8KDFTVZ57W6FD5SW90ZN0VJ",
@@ -451658,7 +451665,7 @@
   "is_mature": true,
   "discovered_at": "2026-11-29T15:23:25+00:00",
   "status": "analysed",
-  "authenticity": "category_only",
+  "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -451679,7 +451686,8 @@
   "account_url": "https://kick.com/krovanlive",
   "clip_url": "https://clips.kick.com/clips/8c/clip_01M8KY3JRFZP28HCHZ912Y7R68/playlist.m3u8",
   "authenticity_evidence": [
-   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)"
+   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)",
+   "Frame sheet reviewed 2026-11-29"
   ],
   "category": "VIRAL MOMENTS & CHAOS",
   "subcategory": "",
@@ -451700,7 +451708,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-11-29T17:11:11+00:00",
+  "updated_at": "2026-11-29T19:14:35+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 18.6,
@@ -451738,12 +451746,12 @@
     "french_relevance": "heuristic",
     "category": "heuristic",
     "source_quality": "measured",
-    "originality": "not_assessed",
-    "storytelling": "not_assessed"
+    "originality": "review",
+    "storytelling": "review"
    },
    "coverage": 0.86,
    "model": "v2.0",
-   "reviewed": false
+   "reviewed": true
   },
   "analysis": {
    "start": 19.5,
@@ -451824,14 +451832,14 @@
    "series": "ALERTE LEONIDA",
    "category": "VIRAL MOMENTS & CHAOS",
    "hooks": [
-    "REGARDE JUSQU'À LA FIN",
-    "LE CHAOS TOTAL À LEONIDA",
-    "IL N'AURAIT PAS DÛ FAIRE ÇA"
+    "UN MOTARD PERCUTÉ DE NUIT",
+    "IL EST PROJETÉ SUR LA ROUTE",
+    "CRASH VIOLENT EN PLEINE NUIT"
    ],
-   "best_hook": "REGARDE JUSQU'À LA FIN",
-   "title": "REGARDE JUSQU'À LA FIN 😱 GTA 6",
-   "description": "Un moment repéré en live sur GTA 6. Créateur : @krovanlive (Kick).",
-   "caption": "REGARDE JUSQU'À LA FIN 😱 Note ce moment sur 10 👇 🎥 @krovanlive #GTA6 #GTA6FR #GTAVI #pourtoi",
+   "best_hook": "UN MOTARD PERCUTÉ DE NUIT",
+   "title": "UN MOTARD PERCUTÉ DE NUIT 😱 GTA 6",
+   "description": "De nuit, une moto est percutée par une voiture et le pilote est projeté sur la route. Créateur : @krovanlive (Kick).",
+   "caption": "UN MOTARD PERCUTÉ DE NUIT 😱 Note ce moment sur 10 👇 🎥 @krovanlive #GTA6 #GTA6FR #GTAVI #pourtoi",
    "narration": null,
    "cta": "Note ce moment sur 10",
    "editing": [
@@ -451850,10 +451858,11 @@
     ],
     "tiktok": []
    },
-   "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
+   "needs_review": null
   },
   "analysed_at": "2026-11-29T16:54:38+00:00",
-  "viral_potential": 8.02
+  "viral_potential": 8.02,
+  "category_reviewed": true
  },
  "clip_01M8KY2VVWTB155GXQGPTXC9E6": {
   "id": "clip_01M8KY2VVWTB155GXQGPTXC9E6",
@@ -452320,7 +452329,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-29T15:23:25+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -452362,8 +452371,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-29T17:11:11+00:00",
+  "state": "rejected",
+  "updated_at": "2026-11-29T19:14:35+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 28.7,
@@ -452507,7 +452516,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-11-29T16:50:54+00:00",
-  "viral_potential": 8.07
+  "viral_potential": 8.07,
+  "manual_state": true
  },
  "clip_01M8KY04MF8JBDEVFCEKYVR1NP": {
   "id": "clip_01M8KY04MF8JBDEVFCEKYVR1NP",
@@ -453038,7 +453048,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-29T15:23:25+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -453080,8 +453090,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-29T17:11:11+00:00",
+  "state": "rejected",
+  "updated_at": "2026-11-29T19:14:36+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 13.8,
@@ -453285,7 +453295,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-11-29T17:07:58+00:00",
-  "viral_potential": 7.99
+  "viral_potential": 7.99,
+  "manual_state": true
  },
  "clip_01M8KXVM3NAPWR1NH0QEBY729Y": {
   "id": "clip_01M8KXVM3NAPWR1NH0QEBY729Y",
@@ -453807,7 +453818,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-29T15:23:26+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -453853,8 +453864,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-29T17:11:11+00:00",
+  "state": "rejected",
+  "updated_at": "2026-11-29T19:14:35+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 20.3,
@@ -454136,7 +454147,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-11-29T16:52:00+00:00",
-  "viral_potential": 8.13
+  "viral_potential": 8.13,
+  "manual_state": true
  },
  "clip_01M8KXQZVRP9ERY38PHH91AJ63": {
   "id": "clip_01M8KXQZVRP9ERY38PHH91AJ63",
@@ -455137,7 +455149,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-29T15:23:26+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -455179,8 +455191,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-29T17:11:11+00:00",
+  "state": "rejected",
+  "updated_at": "2026-11-29T19:14:36+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 19.3,
@@ -455334,7 +455346,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-11-29T17:10:17+00:00",
-  "viral_potential": 7.93
+  "viral_potential": 7.93,
+  "manual_state": true
  },
  "clip_01M8KXKZZGD9Y7C645PJE0P8ST": {
   "id": "clip_01M8KXKZZGD9Y7C645PJE0P8ST",
@@ -457018,7 +457031,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-29T16:26:28+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -457060,8 +457073,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-29T17:11:11+00:00",
+  "state": "rejected",
+  "updated_at": "2026-11-29T19:14:36+00:00",
   "metrics": {
    "motion": 20.4,
    "still": 0.0,
@@ -457244,7 +457257,8 @@
   },
   "analysed_at": "2026-11-29T16:55:07+00:00",
   "viral_potential": 7.62,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8M1X43A6ZHWE161W02P8GZT": {
   "id": "clip_01M8M1X43A6ZHWE161W02P8GZT",
@@ -460080,7 +460094,7 @@
   "is_mature": true,
   "discovered_at": "2026-11-29T16:26:30+00:00",
   "status": "analysed",
-  "authenticity": "category_only",
+  "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -460101,9 +460115,10 @@
   "account_url": "https://kick.com/davyjones",
   "clip_url": "https://clips.kick.com/clips/e8/clip_01M8M1EHE2H9TMPKEDKK0QE5H8/master.m3u8",
   "authenticity_evidence": [
-   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)"
+   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)",
+   "Frame sheet reviewed 2026-11-29"
   ],
-  "category": "RACING & VEHICLES",
+  "category": "VIRAL MOMENTS & CHAOS",
   "subcategory": "",
   "description": "NÃO VIU O JACARÉ",
   "editorial_notes": "",
@@ -460122,7 +460137,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-11-29T17:11:11+00:00",
+  "updated_at": "2026-11-29T19:14:36+00:00",
   "metrics": {
    "motion": 20.4,
    "still": 0.13,
@@ -460159,12 +460174,12 @@
     "french_relevance": "heuristic",
     "category": "heuristic",
     "source_quality": "measured",
-    "originality": "not_assessed",
-    "storytelling": "not_assessed"
+    "originality": "review",
+    "storytelling": "review"
    },
    "coverage": 0.86,
    "model": "v2.0",
-   "reviewed": false
+   "reviewed": true
   },
   "analysis": {
    "start": 15.5,
@@ -460243,14 +460258,14 @@
    "series": "ALERTE LEONIDA",
    "category": "VIRAL MOMENTS & CHAOS",
    "hooks": [
-    "LE CHAOS TOTAL À LEONIDA",
-    "IL N'AURAIT PAS DÛ FAIRE ÇA",
-    "ÇA DÉRAPE EN QUELQUES SECONDES"
+    "IL N'A PAS VU L'ALLIGATOR",
+    "UN ALLIGATOR DANS LE MARAIS",
+    "LE MARAIS SE REFERME SUR LUI"
    ],
-   "best_hook": "LE CHAOS TOTAL À LEONIDA",
-   "title": "LE CHAOS TOTAL À LEONIDA 😱 GTA 6",
-   "description": "Un moment repéré en live sur GTA 6. Créateur : @davyjones (Kick).",
-   "caption": "LE CHAOS TOTAL À LEONIDA 😱 Abonne-toi pour la suite du dossier 👇 🎥 @davyjones #GTA6 #GTA6FR #GTAVI #pourtoi",
+   "best_hook": "IL N'A PAS VU L'ALLIGATOR",
+   "title": "IL N'A PAS VU L'ALLIGATOR 😱 GTA 6",
+   "description": "Un pick-up traverse un marais puis un alligator s'approche d'un personnage dans l'eau, écran rouge de défaite. Créateur : @davyjones (Kick).",
+   "caption": "IL N'A PAS VU L'ALLIGATOR 😱 Abonne-toi pour la suite du dossier 👇 🎥 @davyjones #GTA6 #GTA6FR #GTAVI #pourtoi",
    "narration": null,
    "cta": "Abonne-toi pour la suite du dossier",
    "editing": [
@@ -460269,11 +460284,12 @@
     ],
     "tiktok": []
    },
-   "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
+   "needs_review": null
   },
   "analysed_at": "2026-11-29T16:59:41+00:00",
   "viral_potential": 7.58,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "category_reviewed": true
  },
  "clip_01M8M1EBC2G1DAX8VG9KBQHSSS": {
   "id": "clip_01M8M1EBC2G1DAX8VG9KBQHSSS",
