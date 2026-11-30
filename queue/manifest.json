@@ -1110,7 +1110,7 @@
   "created": "2026-11-27T22:13:27+00:00",
   "title": "L'AVION S'ÉCRASE EN PLEIN CHAMP 😱 GTA 6 #Shorts",
   "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261127-221225_youtube.mp4",
-  "video_url_tiktok": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261127-221225_tiktok.mp4",
+  "video_url_tiktok": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261127-221225_tiktok_music.mp4",
   "sheet_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261127-221225_youtube_sheet.jpg",
   "youtube_description": "Cernée par la police près d'un camion, une voiture noire se dégage et s'enfuit sur la route pendant que l'intervention continue.\nTon préféré ? Dis-le en commentaire 👇\n🎥 Créateurs (Kick) : kaneljoseph, fitddiva, yoda\nVoix : Piper, voix fr_FR-siwis (corpus SIWIS, CC BY 4.0)\n#GTA6 #GTAVI #GTA6FR #Shorts",
   "tiktok_caption": "L'AVION S'ÉCRASE EN PLEIN CHAMP 😱 GTA 6 Ton préféré ? Dis-le en commentaire 👇 🎥 kaneljoseph, fitddiva, yoda (Kick) #GTA6 #GTA6FR #GTAVI #pourtoi",
@@ -1138,22 +1138,21 @@
     ]
    },
    "tiktok": {
-    "mode": "add in TikTok's sound picker",
-    "id": "tt-metamorphosis-interworld",
-    "title": "METAMORPHOSIS",
-    "artist": "INTERWORLD",
-    "source": "TikTok in-app sound library (TikTok Studio editor, 26 Nov 2026)",
-    "licence": "Offered in TikTok's sound picker for this account",
-    "permitted": "IN_APP_ONLY",
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
     "platforms": {
-     "youtube": "NOT_APPROVED",
-     "tiktok": "IN_APP_ONLY",
-     "reels": "PENDING"
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
     },
-    "attribution": "Shown automatically by TikTok",
-    "conditions": "Never embed in the uploaded video file",
-    "monetization": "Not cleared outside TikTok",
-    "alternatives": []
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed"
    }
   },
   "sources": [
@@ -1341,7 +1340,7 @@
   "created": "2026-11-28T01:36:04+00:00",
   "title": "LA VOITURE FAIT UN TONNEAU 😱 GTA 6 #Shorts",
   "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261128-013508_youtube.mp4",
-  "video_url_tiktok": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261128-013508_tiktok.mp4",
+  "video_url_tiktok": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261128-013508_tiktok_music.mp4",
   "sheet_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261128-013508_youtube_sheet.jpg",
   "youtube_description": "Une piétonne est percutée par un SUV et projetée en l'air dans un carrefour.\nTon préféré ? Dis-le en commentaire 👇\n🎥 Créateurs (Kick) : rassellsixx97, czechcloud, kathe-exe\nVoix : Piper, voix fr_FR-siwis (corpus SIWIS, CC BY 4.0)\n#GTA6 #GTAVI #GTA6FR #Shorts",
   "tiktok_caption": "LA VOITURE FAIT UN TONNEAU 😱 GTA 6 Ton préféré ? Dis-le en commentaire 👇 🎥 rassellsixx97, czechcloud, kathe-exe (Kick) #GTA6 #GTA6FR #GTAVI #pourtoi",
@@ -1369,22 +1368,21 @@
     ]
    },
    "tiktok": {
-    "mode": "add in TikTok's sound picker",
-    "id": "tt-metamorphosis-interworld",
-    "title": "METAMORPHOSIS",
-    "artist": "INTERWORLD",
-    "source": "TikTok in-app sound library (TikTok Studio editor, 26 Nov 2026)",
-    "licence": "Offered in TikTok's sound picker for this account",
-    "permitted": "IN_APP_ONLY",
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
     "platforms": {
-     "youtube": "NOT_APPROVED",
-     "tiktok": "IN_APP_ONLY",
-     "reels": "PENDING"
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
     },
-    "attribution": "Shown automatically by TikTok",
-    "conditions": "Never embed in the uploaded video file",
-    "monetization": "Not cleared outside TikTok",
-    "alternatives": []
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed"
    }
   },
   "sources": [
@@ -1457,7 +1455,7 @@
   "created": "2026-11-28T01:38:00+00:00",
   "title": "BRAQUAGE : ÇA EXPLOSE ! 😱 GTA 6 #Shorts",
   "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261128-013722_youtube.mp4",
-  "video_url_tiktok": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261128-013722_tiktok.mp4",
+  "video_url_tiktok": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261128-013722_tiktok_music.mp4",
   "sheet_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261128-013722_youtube_sheet.jpg",
   "youtube_description": "Une bagarre à mains nues éclate sur un trottoir, près d'une voiture verte : le personnage se retrouve face à plusieurs hommes.\nTon préféré ? Dis-le en commentaire 👇\n🎥 Créateurs (Kick) : madix01, nickordok, jrocktvv\nVoix : Piper, voix fr_FR-siwis (corpus SIWIS, CC BY 4.0)\n#GTA6 #GTAVI #GTA6FR #Shorts",
   "tiktok_caption": "BRAQUAGE : ÇA EXPLOSE ! 😱 GTA 6 Ton préféré ? Dis-le en commentaire 👇 🎥 madix01, nickordok, jrocktvv (Kick) #GTA6 #GTA6FR #GTAVI #pourtoi",
@@ -1485,22 +1483,21 @@
     ]
    },
    "tiktok": {
-    "mode": "add in TikTok's sound picker",
-    "id": "tt-tokyo-drift-phonkazo",
-    "title": "Tokyo Drift",
-    "artist": "PHONKAZO",
-    "source": "TikTok in-app sound library (seen in TikTok Studio editor, 26 Nov 2026)",
-    "licence": "Offered in TikTok's sound picker for this account",
-    "permitted": "IN_APP_ONLY",
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
     "platforms": {
-     "youtube": "NOT_APPROVED",
-     "tiktok": "IN_APP_ONLY",
-     "reels": "PENDING"
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
     },
-    "attribution": "Shown automatically by TikTok",
-    "conditions": "Never embed in the uploaded video file",
-    "monetization": "Not cleared outside TikTok",
-    "alternatives": []
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed"
    }
   },
   "sources": [
