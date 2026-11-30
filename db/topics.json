@@ -31,7 +31,7 @@
  "races": {
   "pillar": "RACING & VEHICLES",
   "last_24h": 5,
-  "previous_24h": 6,
+  "previous_24h": 5,
   "news_24h": 1,
   "examples": [
    {
@@ -55,13 +55,13 @@
     "url": "https://kick.com/lopera-as/clips/clip_01M8M4ZF6J5ZTV3ZSNANGHWV2P"
    }
   ],
-  "trend": 0.86
+  "trend": 1.0
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
   "last_24h": 9,
   "previous_24h": 9,
-  "news_24h": 11,
+  "news_24h": 12,
   "examples": [
    {
     "title": "Why Steal a Plane? 😂",
@@ -105,7 +105,7 @@
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 53,
+  "last_24h": 52,
   "previous_24h": 86,
   "news_24h": 0,
   "examples": [
@@ -114,34 +114,30 @@
     "url": "https://kick.com/levelup-ruben/clips/clip_01M8C2Q4CWYQPMQJ4ZW2ZHPP2R"
    },
    {
-    "title": "o flagrante da gabi: tropeçar num gordo kkkkk",
-    "url": "https://kick.com/ggabimurphy/clips/clip_01M8JNRDECK1CF814PEYT3CAC3"
-   },
-   {
-    "title": "NPC CRAZY LOL ",
-    "url": "https://kick.com/trusttheprocess816/clips/clip_01M8JNQD197XT34J50VF9HMRT4"
-   },
-   {
-    "title": "jajaj",
-    "url": "https://kick.com/rdjavi/clips/clip_01M8JNHN5K29KAVD297PVS2BF1"
-   },
-   {
     "title": "kkkk",
     "url": "https://kick.com/paulinholokobr/clips/clip_01M8JZXRNPYZYG0Z81TK58P17B"
+   },
+   {
+    "title": "kkk",
+    "url": "https://kick.com/paulinholokobr/clips/clip_01M8JZ9ZTW5V3KEKD8W3YVH4T7"
+   },
+   {
+    "title": "Why Steal a Plane? 😂",
+    "url": "https://kick.com/omareloff/clips/clip_01M8K4GSEAEAN4MXFE85M8QMFS"
+   },
+   {
+    "title": "lol",
+    "url": "https://kick.com/dashertv-93/clips/clip_01M8K43BNWWD0M59AXEJ57309D"
    }
   ],
-  "trend": 0.62
+  "trend": 0.61
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 14,
-  "previous_24h": 15,
-  "news_24h": 4,
+  "last_24h": 13,
+  "previous_24h": 16,
+  "news_24h": 3,
   "examples": [
-   {
-    "title": "NPC CRAZY LOL ",
-    "url": "https://kick.com/trusttheprocess816/clips/clip_01M8JNQD197XT34J50VF9HMRT4"
-   },
    {
     "title": "OMG",
     "url": "https://kick.com/chrisam/clips/clip_01M8K44ZJG4HKFSFENT1XDK8C3"
@@ -157,23 +153,23 @@
    {
     "title": "Blatantly Rage",
     "url": "https://kick.com/grinch/clips/clip_01M8KR8831T42YDJMWDC4RWFGK"
+   },
+   {
+    "title": "Gunfire Chaos – 'Looks Oh' Reaction",
+    "url": "https://kick.com/grinch/clips/clip_01M8KQYWZSHHCRKW8AJ3BHVEKC"
    }
   ],
-  "trend": 0.94
+  "trend": 0.82
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 9,
-  "previous_24h": 7,
+  "last_24h": 8,
+  "previous_24h": 8,
   "news_24h": 1,
   "examples": [
    {
     "title": "los NPC de GTA 6 te tienden trampas. ",
     "url": "https://kick.com/rdjohanx/clips/clip_01M8C2APVZW9E7ABRK4PD819X3"
-   },
-   {
-    "title": "NPC CRAZY LOL ",
-    "url": "https://kick.com/trusttheprocess816/clips/clip_01M8JNQD197XT34J50VF9HMRT4"
    },
    {
     "title": "Npc gangster ",
@@ -186,14 +182,18 @@
    {
     "title": "NPC",
     "url": "https://kick.com/asmongold/clips/clip_01M8KYCEVJ9NKWRJNFC3M4NPS6"
+   },
+   {
+    "title": "Alligators on My Face",
+    "url": "https://kick.com/anthonyz/clips/clip_01M8KY89ME36WMAK72YYDKRJQH"
    }
   ],
-  "trend": 1.25
+  "trend": 1.0
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
   "last_24h": 20,
-  "previous_24h": 12,
+  "previous_24h": 10,
   "news_24h": 11,
   "examples": [
    {
@@ -217,6 +217,6 @@
     "url": "https://kick.com/grinch/clips/clip_01M8KKYPR88QRYE3BY6EBAC9B1"
    }
   ],
-  "trend": 1.62
+  "trend": 1.91
  }
 }
