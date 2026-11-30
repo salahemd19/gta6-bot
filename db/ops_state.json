@@ -49,7 +49,10 @@
    "error": null
   },
   "monitor": {
-   "failures": 0
+   "failures": 0,
+   "last_ok": "2026-11-30T14:10:45+00:00",
+   "result": "116 checks; alerts: none; unexpected state changes: 0",
+   "error": null
   }
  },
  "workflows": {
