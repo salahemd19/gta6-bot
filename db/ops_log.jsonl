@@ -330,3 +330,4 @@
 {"at": "2026-11-30T11:26:42+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled nothing; confirmed nothing"}
 {"at": "2026-11-30T11:26:42+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
 {"at": "2026-11-30T11:26:42+00:00", "job": "analytics_collect", "result": "ok", "detail": "79 YouTube readings (TikTok needs a CSV import)"}
+{"at": "2026-11-30T13:14:48+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled nothing; confirmed nothing; Buffer queue full for ['youtube'], waiting"}
