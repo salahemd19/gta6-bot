@@ -384,3 +384,4 @@
 {"at": "2026-11-30T21:04:36+00:00", "job": "analytics_report", "result": "ok", "detail": "youtube: 134 videos, 11 with 24 h; tiktok: 5 videos, 0 with 24 h"}
 {"at": "2026-11-30T21:04:37+00:00", "job": "monitor", "result": "ok", "detail": "3 checks; alerts: none; unexpected state changes: 0"}
 {"at": "2026-11-30T21:04:37+00:00", "job": "produce", "result": "ok", "detail": "waiting: 0 approved clips ready from 0 creators; 3 clips from different creators needed"}
+{"at": "2026-11-30T21:10:57+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
