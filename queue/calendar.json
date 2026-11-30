@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T08:44+00:00",
+ "generated": "2026-11-30T08:49+00:00",
  "level": 0,
  "timezone": "Europe/Paris",
  "platforms": {
@@ -28,37 +28,10 @@
       {
        "local": "18:30",
        "utc": "2026-11-30T17:30+00:00",
+       "window": "fixed",
        "id": "vci-20261127-221449",
-       "window": "evening",
-       "status": "assigned",
-       "title": "L'HÉLICO FINIT DANS LES ARBRES 😱 GTA 6 #Shorts",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261127-221449_youtube.mp4",
-        "title": "L'HÉLICO FINIT DANS LES ARBRES 😱 GTA 6 #Shorts",
-        "description": "Une voiture de sport percute un fourgon blindé qui se renverse, billets éparpillés sur la route.\nTon préféré ? Dis-le en commentaire 👇\n🎥 Créateurs (Kick) : splitsouldoesthings, soyneiler, gorlaios\nVoix : Piper, voix fr_FR-siwis (corpus SIWIS, CC BY 4.0)\n#GTA6 #GTAVI #GTA6FR #Shorts",
-        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
-        "music": {
-         "mode": "add in the YouTube Studio editor",
-         "id": "ytal-the-one-fight",
-         "title": "The One Fight",
-         "artist": "Bare Bones Mtl",
-         "source": "YouTube Audio Library",
-         "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bibliothèque audio YouTube', seen 2026-11-26",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "PENDING",
-          "reels": "PENDING"
-         },
-         "attribution": "CHECK: open the track's licence icon in Studio; if attribution is required, paste it in the description",
-         "conditions": "Use in videos only; never re-distribute the audio file. Other platforms are not covered until verified.",
-         "monetization": "YouTube: allowed under the YouTube Audio Library terms; elsewhere not verified",
-         "alternatives": [
-          "Survival Mode - Blue Deer Studio",
-          "Ego Chall - Blue Deer Studio"
-         ]
-        }
-       }
+       "status": "scheduled",
+       "title": "L'HÉLICO FINIT DANS LES ARBRES 😱 GTA 6 #Shorts"
       },
       {
        "local": "19:40",
@@ -134,9 +107,33 @@
        "local": "21:55",
        "utc": "2026-11-30T20:55+00:00",
        "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261130-084639",
+       "status": "assigned",
+       "title": "BRAQUAGE DE SUPÉRETTE EN PLEIN JOUR 😱 GTA 6 #Shorts",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261130-084639_youtube.mp4",
+        "title": "BRAQUAGE DE SUPÉRETTE EN PLEIN JOUR 😱 GTA 6 #Shorts",
+        "description": "Sur l'autoroute, une voiture se retourne en plein vol et une autre rouge se fait percuter plus loin.\nTu le conduirais ? 👇\n🎥 Créateurs (Kick) : zcristyan, mj-gamex-live, akroza2k\nVoix : Piper, voix fr_FR-siwis (corpus SIWIS, CC BY 4.0)\n#GTA6 #GTAVI #GTA6FR #Shorts",
+        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-heist",
+         "title": "VCI Heist",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": []
+        }
+       }
       }
      ]
     },
@@ -148,41 +145,163 @@
        "local": "12:30",
        "utc": "2026-12-01T11:30+00:00",
        "window": "lunch",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261130-084500",
+       "status": "assigned",
+       "title": "UN CAMION ÉCRASE SA VOITURE 😱 GTA 6 #Shorts",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261130-084500_youtube.mp4",
+        "title": "UN CAMION ÉCRASE SA VOITURE 😱 GTA 6 #Shorts",
+        "description": "Un motard percute de plein fouet un pick-up et est projeté sur la route.\nTon préféré ? Dis-le en commentaire 👇\n🎥 Créateurs (Kick) : elsaizet, kr1pt0nyt3, mrferruzca\nVoix : Piper, voix fr_FR-siwis (corpus SIWIS, CC BY 4.0)\n#GTA6 #GTAVI #GTA6FR #Shorts",
+        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-drift",
+         "title": "VCI Drift",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": []
+        }
+       }
       },
       {
        "local": "15:05",
        "utc": "2026-12-01T14:05+00:00",
        "window": "afternoon",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261129-100847",
+       "status": "assigned",
+       "title": "CARAMBOLAGE MONSTRE SUR L'AUTOROUTE 😱 GTA 6 #Shorts",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261129-100847_youtube.mp4",
+        "title": "CARAMBOLAGE MONSTRE SUR L'AUTOROUTE 😱 GTA 6 #Shorts",
+        "description": "Une voiture bleue fonce sur l'autoroute, part en crash spectaculaire et se retourne en l'air, puis évite un camion.\nTon préféré ? Dis-le en commentaire 👇\n🎥 Créateurs (Kick) : safiro, bigemluv, luisito-suave\nVoix : Piper, voix fr_FR-siwis (corpus SIWIS, CC BY 4.0)\n#GTA6 #GTAVI #GTA6FR #Shorts",
+        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-heist",
+         "title": "VCI Heist",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": []
+        }
+       }
       },
       {
        "local": "18:30",
        "utc": "2026-12-01T17:30+00:00",
        "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261129-041721",
+       "status": "assigned",
+       "title": "FUSILLADE DE NUIT AVEC LA POLICE 😱 GTA 6 #Shorts",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261129-041721_youtube.mp4",
+        "title": "FUSILLADE DE NUIT AVEC LA POLICE 😱 GTA 6 #Shorts",
+        "description": "Une explosion embrase un balcon de motel et le feu se propage.\nTon préféré ? Dis-le en commentaire 👇\n🎥 Créateurs (Kick) : the-ressay, ifatality, eusouosk\nVoix : Piper, voix fr_FR-siwis (corpus SIWIS, CC BY 4.0)\n#GTA6 #GTAVI #GTA6FR #Shorts",
+        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-drift",
+         "title": "VCI Drift",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": []
+        }
+       }
       },
       {
        "local": "19:40",
        "utc": "2026-12-01T18:40+00:00",
        "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261128-191407",
+       "status": "assigned",
+       "title": "LA MOTO SLALOME ENTRE LES VOITURES 😱 GTA 6 #Shorts",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261128-191407_youtube.mp4",
+        "title": "LA MOTO SLALOME ENTRE LES VOITURES 😱 GTA 6 #Shorts",
+        "description": "Une joggeuse court sur une avenue et une voiture blanche la percute et l'envoie au sol.\nTon préféré ? Dis-le en commentaire 👇\n🎥 Créateurs (Kick) : bruninhogamer1, zaptomark, 6ubble\nVoix : Piper, voix fr_FR-siwis (corpus SIWIS, CC BY 4.0)\n#GTA6 #GTAVI #GTA6FR #Shorts",
+        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-heist",
+         "title": "VCI Heist",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": []
+        }
+       }
       },
       {
        "local": "20:45",
        "utc": "2026-12-01T19:45+00:00",
        "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261128-160344",
+       "status": "assigned",
+       "title": "LA VOITURE ROSE PERCUTE UNE AUTRE 😱 GTA 6 #Shorts",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261128-160344_youtube.mp4",
+        "title": "LA VOITURE ROSE PERCUTE UNE AUTRE 😱 GTA 6 #Shorts",
+        "description": "Une supercar rouge fonce dans la ville et percute plusieurs voitures en laissant de la fumée.\nTon préféré ? Dis-le en commentaire 👇\n🎥 Créateurs (Kick) : 2koldsnipz, elexetube, fitddiva\nVoix : Piper, voix fr_FR-siwis (corpus SIWIS, CC BY 4.0)\n#GTA6 #GTAVI #GTA6FR #Shorts",
+        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-drift",
+         "title": "VCI Drift",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [
+          "VCI Heist - VICECITY INTEL (original)"
+         ]
+        }
+       }
       },
       {
        "local": "21:55",
@@ -251,8 +370,8 @@
    ],
    "target": 8,
    "cap": 6,
-   "filled_today": 5,
-   "empty_next_days": 13
+   "filled_today": 6,
+   "empty_next_days": 7
   },
   "tiktok": {
    "days": [
@@ -420,9 +539,31 @@
        "local": "20:15",
        "utc": "2026-12-01T19:15+00:00",
        "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261130-084639",
+       "status": "assigned",
+       "title": "BRAQUAGE DE SUPÉRETTE EN PLEIN JOUR 😱 GTA 6 #Shorts",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261130-084639_tiktok.mp4",
+        "caption": "BRAQUAGE DE SUPÉRETTE EN PLEIN JOUR 😱 GTA 6 Tu le conduirais ? 👇 🎥 zcristyan, mj-gamex-live, akroza2k (Kick) #GTA6 #GTA6FR #GTAVI #pourtoi",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-heist",
+         "title": "VCI Heist",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": []
+        }
+       }
       }
      ]
     },
@@ -434,25 +575,91 @@
        "local": "12:30",
        "utc": "2026-12-02T11:30+00:00",
        "window": "lunch",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261130-084500",
+       "status": "assigned",
+       "title": "UN CAMION ÉCRASE SA VOITURE 😱 GTA 6 #Shorts",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261130-084500_tiktok.mp4",
+        "caption": "UN CAMION ÉCRASE SA VOITURE 😱 GTA 6 Ton préféré ? Dis-le en commentaire 👇 🎥 elsaizet, kr1pt0nyt3, mrferruzca (Kick) #GTA6 #GTA6FR #GTAVI #pourtoi",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-drift",
+         "title": "VCI Drift",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": []
+        }
+       }
       },
       {
        "local": "17:00",
        "utc": "2026-12-02T16:00+00:00",
        "window": "tiktok_priority",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261129-100847",
+       "status": "assigned",
+       "title": "CARAMBOLAGE MONSTRE SUR L'AUTOROUTE 😱 GTA 6 #Shorts",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261129-100847_tiktok.mp4",
+        "caption": "CARAMBOLAGE MONSTRE SUR L'AUTOROUTE 😱 GTA 6 Ton préféré ? Dis-le en commentaire 👇 🎥 safiro, bigemluv, luisito-suave (Kick) #GTA6 #GTA6FR #GTAVI #pourtoi",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-heist",
+         "title": "VCI Heist",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": []
+        }
+       }
       },
       {
        "local": "20:15",
        "utc": "2026-12-02T19:15+00:00",
        "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261129-041721",
+       "status": "assigned",
+       "title": "FUSILLADE DE NUIT AVEC LA POLICE 😱 GTA 6 #Shorts",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261129-041721_tiktok.mp4",
+        "caption": "FUSILLADE DE NUIT AVEC LA POLICE 😱 GTA 6 Ton préféré ? Dis-le en commentaire 👇 🎥 the-ressay, ifatality, eusouosk (Kick) #GTA6 #GTA6FR #GTAVI #pourtoi",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-drift",
+         "title": "VCI Drift",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": []
+        }
+       }
       }
      ]
     }
@@ -460,59 +667,21 @@
    "target": 12,
    "cap": 3,
    "filled_today": 3,
-   "empty_next_days": 4
+   "empty_next_days": 0
   }
  },
- "blocked": [],
- "waiting_approval": [
-  {
-   "id": "vci-20261128-160344",
-   "platform": "youtube",
-   "issue": 21,
-   "title": "LA VOITURE ROSE PERCUTE UNE AUTRE 😱 GTA 6 #Shorts"
-  },
-  {
-   "id": "vci-20261128-191407",
-   "platform": "youtube",
-   "issue": 22,
-   "title": "LA MOTO SLALOME ENTRE LES VOITURES 😱 GTA 6 #Shorts"
-  },
-  {
-   "id": "vci-20261129-041721",
-   "platform": "youtube",
-   "issue": 23,
-   "title": "FUSILLADE DE NUIT AVEC LA POLICE 😱 GTA 6 #Shorts"
-  },
-  {
-   "id": "vci-20261129-100847",
-   "platform": "youtube",
-   "issue": 24,
-   "title": "CARAMBOLAGE MONSTRE SUR L'AUTOROUTE 😱 GTA 6 #Shorts"
-  },
+ "blocked": [
   {
    "id": "vci-20261128-160344",
    "platform": "tiktok",
-   "issue": 21,
-   "title": "LA VOITURE ROSE PERCUTE UNE AUTRE 😱 GTA 6 #Shorts"
+   "why": "no free slot or same footage already planned"
   },
   {
    "id": "vci-20261128-191407",
    "platform": "tiktok",
-   "issue": 22,
-   "title": "LA MOTO SLALOME ENTRE LES VOITURES 😱 GTA 6 #Shorts"
-  },
-  {
-   "id": "vci-20261129-041721",
-   "platform": "tiktok",
-   "issue": 23,
-   "title": "FUSILLADE DE NUIT AVEC LA POLICE 😱 GTA 6 #Shorts"
-  },
-  {
-   "id": "vci-20261129-100847",
-   "platform": "tiktok",
-   "issue": 24,
-   "title": "CARAMBOLAGE MONSTRE SUR L'AUTOROUTE 😱 GTA 6 #Shorts"
+   "why": "no free slot or same footage already planned"
   }
  ],
+ "waiting_approval": [],
  "missed": []
 }
