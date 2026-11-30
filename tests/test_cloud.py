@@ -83,8 +83,14 @@ class Buffer(Sandbox):
         self.assertTrue(self.get()["tiktok"].startswith("posted"))
         self.assertEqual(self.get()["youtube_url"], "https://x/post")
 
-    def test_refusal_is_recorded_for_retry(self):
+    def test_full_queue_waits_without_using_a_retry(self):
         B.gql = lambda q, v=None: {"createPost": {"__typename": "LimitReachedError", "message": "full"}}
+        P.save(P.MANIFEST, [item(1)])
+        self.assertIn("queue full", B.run(NOW))
+        self.assertEqual((self.get()["youtube"], self.get()["tiktok"]), ("pending", "pending"))
+
+    def test_refusal_is_recorded_for_retry(self):
+        B.gql = lambda q, v=None: {"createPost": {"__typename": "InvalidInputError", "message": "bad"}}
         P.save(P.MANIFEST, [item(1, tiktok="rejected by owner")])
         with self.assertRaises(RuntimeError):
             B.run(NOW)

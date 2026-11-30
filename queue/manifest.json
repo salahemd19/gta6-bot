@@ -1789,12 +1789,11 @@
   "score": 0,
   "render_seconds": 114,
   "slot": "2026-11-28T16:04:28+00:00",
-  "youtube": "failed: LimitReachedError: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider s",
+  "youtube": "pending",
   "tiktok": "pending",
   "issue": 21,
   "tg": 14,
   "slot_youtube": "2026-12-01T19:45+00:00",
-  "youtube_tries": 3,
   "feedback_applied": "approved"
  },
  {
@@ -1901,12 +1900,11 @@
   "score": 0,
   "render_seconds": 92,
   "slot": "2026-11-28T19:14:43+00:00",
-  "youtube": "failed: LimitReachedError: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider s",
+  "youtube": "pending",
   "tiktok": "pending",
   "issue": 22,
   "tg": 15,
   "slot_youtube": "2026-12-01T18:40+00:00",
-  "youtube_tries": 3,
   "feedback_applied": "approved"
  },
  {
@@ -2013,13 +2011,12 @@
   "score": 0,
   "render_seconds": 94,
   "slot": "2026-11-29T04:17:59+00:00",
-  "youtube": "failed: LimitReachedError: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider s",
+  "youtube": "pending",
   "tiktok": "scheduled 2026-12-02T19:15+00:00",
   "issue": 23,
   "tg": 16,
   "slot_youtube": "2026-12-01T17:30+00:00",
   "slot_tiktok": "2026-12-02T19:15+00:00",
-  "youtube_tries": 3,
   "tiktok_buffer_id": "6b0d38b55f81e331a991214d",
   "feedback_applied": "approved"
  },

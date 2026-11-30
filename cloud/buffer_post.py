@@ -97,15 +97,18 @@ def remember(item_id, platform, post_id):
 def schedule(found, now):
     items = P.load(P.MANIFEST, [])
     done = {p: [i for i in items if P.kind(i.get(p)) in P.DONE] for p in P.PLATFORMS}
-    sent, failed = [], []
+    sent, failed, full = [], [], set()
     todo = sorted(((i[f"slot_{p}"], i["id"], p) for i in items for p in found if eligible(i, p, done[p], now)))
     for _, item_id, p in todo[:20]:
         item = next(i for i in P.load(P.MANIFEST, []) if i["id"] == item_id)
-        if P.clashes(item, done[p]):
+        if p in full or P.clashes(item, done[p]):
             continue
         try:
             post_id = create(post_input(item, p, found[p]))
         except (RuntimeError, requests.RequestException) as e:
+            if "LimitReachedError" in str(e):  # queue full: not a failure, the video waits for a free place
+                full.add(p)
+                continue
             P.mark(item_id, p, "failed", error=str(e))
             failed.append(f"{item_id} {p}: {str(e)[:80]}")
             continue
@@ -113,7 +116,7 @@ def schedule(found, now):
         P.mark(item_id, p, "scheduled", at=item[f"slot_{p}"])
         done[p].append(item)
         sent.append(f"{item_id} {p}")
-    return sent, failed
+    return sent, failed, sorted(full)
 
 
 def post_status(post_id):
@@ -156,11 +159,11 @@ def run(now=None):
     checked = verify(now)
     if P.load(P.ROOT / "config" / "overrides.json", {}).get("paused"):
         return f"paused; confirmed: {checked or 'nothing'}"
-    sent, failed = schedule(found, now)
+    sent, failed, full = schedule(found, now)
     if failed:
         raise RuntimeError("; ".join(failed)[:300])
     missing = [p for p in P.PLATFORMS if p not in found]
-    return f"scheduled {sent or 'nothing'}; confirmed {checked or 'nothing'}" + (f"; channel missing: {missing}" if missing else "")
+    return f"scheduled {sent or 'nothing'}; confirmed {checked or 'nothing'}" + (f"; channel missing: {missing}" if missing else "") + (f"; Buffer queue full for {full}, waiting" if full else "")
 
 
 def main():
