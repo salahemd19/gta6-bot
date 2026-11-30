@@ -304,3 +304,9 @@
 {"at": "2026-11-30T08:16:58+00:00", "job": "analytics_collect", "result": "ok", "detail": "79 YouTube readings (TikTok needs a CSV import)"}
 {"at": "2026-11-30T08:16:58+00:00", "job": "analytics_report", "result": "ok", "detail": "youtube: 128 videos, 11 with 24 h; tiktok: 5 videos, 0 with 24 h"}
 {"at": "2026-11-30T08:24:48+00:00", "job": "produce", "result": "error (attempt 1/1)", "detail": "RuntimeError: ffmpeg still running after 420 s ([2:v]scale=110:110[lg];[0:v][lg]overlay=60:40[v1];[v1][1:v]overlay=x='-1080+1080*t/19.50':y=1908:eof_action=pass,subtitles=brand.ass:fontsdir=.[v];[3:a]aresampl)"}
+{"at": "2026-11-30T08:44:54+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-11-30T08:44:59+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
+{"at": "2026-11-30T08:44:59+00:00", "job": "calendar", "result": "ok", "detail": "youtube 5/6 today | tiktok 3/3 today"}
+{"at": "2026-11-30T08:44:59+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled nothing; confirmed nothing"}
+{"at": "2026-11-30T08:44:59+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
+{"at": "2026-11-30T08:48:33+00:00", "job": "produce", "result": "ok", "detail": "produced vci-20261130-084500, vci-20261130-084639"}

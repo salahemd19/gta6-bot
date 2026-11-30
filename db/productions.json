@@ -1300,5 +1300,217 @@
     "alternatives": []
    }
   }
+ },
+ {
+  "id": "vci-20261130-084500",
+  "created": "2026-11-30T08:45:40+00:00",
+  "template": "chaos",
+  "format": "top3",
+  "category": "VIRAL MOMENTS & CHAOS",
+  "duration_s": 19.5,
+  "hook": "UN CAMION ÉCRASE SA VOITURE",
+  "sources": [
+   {
+    "content_id": "VCI-e4b3b078a2",
+    "creator": "elsaizet",
+    "platform": "kick",
+    "url": "https://kick.com/elsaizet/clips/clip_01M8FXMYYMHFGRH6826XQNJ4NR",
+    "rights": "credited_third_party",
+    "start": 8.0,
+    "end": 14.5,
+    "at": 0.0,
+    "len": 6.5,
+    "height": 1080,
+    "dhash": "d1e8b276e8fe1e14",
+    "rank": 3
+   },
+   {
+    "content_id": "VCI-2eb0640156",
+    "creator": "kr1pt0nyt3",
+    "platform": "kick",
+    "url": "https://kick.com/kr1pt0nyt3/clips/clip_01M8MCFR4BZVQS5AYVF18VA2ZH",
+    "rights": "credited_third_party",
+    "start": 52.0,
+    "end": 58.5,
+    "at": 6.5,
+    "len": 6.5,
+    "height": 1080,
+    "dhash": "7cf565e9f86ec6d3",
+    "rank": 2
+   },
+   {
+    "content_id": "VCI-7c7c8ec387",
+    "creator": "mrferruzca",
+    "platform": "kick",
+    "url": "https://kick.com/mrferruzca/clips/clip_01M8K40J9061J1R0S7BE2JXX1Q",
+    "rights": "credited_third_party",
+    "start": 6.0,
+    "end": 12.5,
+    "at": 13.0,
+    "len": 6.5,
+    "height": 1080,
+    "dhash": "247860a490d5c0f8",
+    "rank": 1
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 93,
+  "qc": {
+   "youtube": "warn",
+   "tiktok": "warn"
+  },
+  "copy": {
+   "youtube": {
+    "title": "UN CAMION ÉCRASE SA VOITURE 😱 GTA 6 #Shorts",
+    "description": "Un motard percute de plein fouet un pick-up et est projeté sur la route.\nTon préféré ? Dis-le en commentaire 👇\n🎥 Créateurs (Kick) : elsaizet, kr1pt0nyt3, mrferruzca\nVoix : Piper, voix fr_FR-siwis (corpus SIWIS, CC BY 4.0)\n#GTA6 #GTAVI #GTA6FR #Shorts"
+   },
+   "tiktok": {
+    "caption": "UN CAMION ÉCRASE SA VOITURE 😱 GTA 6 Ton préféré ? Dis-le en commentaire 👇 🎥 elsaizet, kr1pt0nyt3, mrferruzca (Kick) #GTA6 #GTA6FR #GTAVI #pourtoi"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   }
+  }
+ },
+ {
+  "id": "vci-20261130-084639",
+  "created": "2026-11-30T08:47:39+00:00",
+  "template": "racing",
+  "format": "top3",
+  "category": "RACING & VEHICLES",
+  "duration_s": 19.5,
+  "hook": "BRAQUAGE DE SUPÉRETTE EN PLEIN JOUR",
+  "sources": [
+   {
+    "content_id": "VCI-785e4c9b07",
+    "creator": "zcristyan",
+    "platform": "kick",
+    "url": "https://kick.com/zcristyan/clips/clip_01M8K4AHEDYZ08VPQWYP4RYJWW",
+    "rights": "credited_third_party",
+    "start": 3.0,
+    "end": 9.5,
+    "at": 0.0,
+    "len": 6.5,
+    "height": 720,
+    "dhash": "4040c0a4848580c0",
+    "rank": 3
+   },
+   {
+    "content_id": "VCI-9fd3ee602c",
+    "creator": "mj-gamex-live",
+    "platform": "kick",
+    "url": "https://kick.com/mj-gamex-live/clips/clip_01M8GDV4DMA0JTDHBE7796Z15D",
+    "rights": "credited_third_party",
+    "start": 1.0,
+    "end": 7.5,
+    "at": 6.5,
+    "len": 6.5,
+    "height": 1080,
+    "dhash": "893b7b7b6b6b2c2e",
+    "rank": 2
+   },
+   {
+    "content_id": "VCI-62feb6ff78",
+    "creator": "akroza2k",
+    "platform": "kick",
+    "url": "https://kick.com/akroza2k/clips/clip_01M8MPJE3N9P89YECJ653GH0DC",
+    "rights": "credited_third_party",
+    "start": 6.0,
+    "end": 12.5,
+    "at": 13.0,
+    "len": 6.5,
+    "height": 720,
+    "dhash": "71f8e8c8e4aca783",
+    "rank": 1
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 110,
+  "qc": {
+   "youtube": "warn",
+   "tiktok": "warn"
+  },
+  "copy": {
+   "youtube": {
+    "title": "BRAQUAGE DE SUPÉRETTE EN PLEIN JOUR 😱 GTA 6 #Shorts",
+    "description": "Sur l'autoroute, une voiture se retourne en plein vol et une autre rouge se fait percuter plus loin.\nTu le conduirais ? 👇\n🎥 Créateurs (Kick) : zcristyan, mj-gamex-live, akroza2k\nVoix : Piper, voix fr_FR-siwis (corpus SIWIS, CC BY 4.0)\n#GTA6 #GTAVI #GTA6FR #Shorts"
+   },
+   "tiktok": {
+    "caption": "BRAQUAGE DE SUPÉRETTE EN PLEIN JOUR 😱 GTA 6 Tu le conduirais ? 👇 🎥 zcristyan, mj-gamex-live, akroza2k (Kick) #GTA6 #GTA6FR #GTAVI #pourtoi"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   }
+  }
  }
 ]

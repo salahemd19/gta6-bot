@@ -8579,3 +8579,15 @@
 {"at": "2026-11-30T08:19:39+00:00", "id": "VCI-72b080181f", "by": "pipeline", "changes": {"created": [null, "https://kick.com/blackk_angel/clips/clip_01M8NQ6P3RNR0YHT1SE9Z93N00"]}, "note": ""}
 {"at": "2026-11-30T08:19:39+00:00", "id": "VCI-357a83d567", "by": "pipeline", "changes": {"created": [null, "https://kick.com/ma0ri/clips/clip_01M8NQ649WR2TTRNAACNNVZ0E5"]}, "note": ""}
 {"at": "2026-11-30T08:19:39+00:00", "id": "VCI-f4d06881f7", "by": "pipeline", "changes": {"created": [null, "https://kick.com/sherafati/clips/clip_01M8NQ62MK3H3RKM7JZPZR4HGQ"]}, "note": ""}
+{"at": "2026-11-30T08:46:38+00:00", "id": "VCI-e4b3b078a2", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2026-11-30T08:46:38+00:00", "id": "VCI-7c7c8ec387", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2026-11-30T08:46:38+00:00", "id": "VCI-2eb0640156", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2026-11-30T08:46:38+00:00", "id": "VCI-e4b3b078a2", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}
+{"at": "2026-11-30T08:46:38+00:00", "id": "VCI-7c7c8ec387", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}
+{"at": "2026-11-30T08:46:38+00:00", "id": "VCI-2eb0640156", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}
+{"at": "2026-11-30T08:48:32+00:00", "id": "VCI-9fd3ee602c", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2026-11-30T08:48:32+00:00", "id": "VCI-785e4c9b07", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2026-11-30T08:48:32+00:00", "id": "VCI-62feb6ff78", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2026-11-30T08:48:32+00:00", "id": "VCI-9fd3ee602c", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}
+{"at": "2026-11-30T08:48:32+00:00", "id": "VCI-785e4c9b07", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}
+{"at": "2026-11-30T08:48:32+00:00", "id": "VCI-62feb6ff78", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}
