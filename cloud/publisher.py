@@ -252,6 +252,14 @@ def record(items=None, now=None):
     return n
 
 
+def unconfirmed(items=None, now=None, hours=3):
+    """Videos whose time has passed without proof that they are public."""
+    items = items if items is not None else load(MANIFEST, [])
+    now = now or dt.datetime.now(UTC)
+    return [(i["id"], p) for i in items for p in PLATFORMS
+            if kind(i.get(p)) == "scheduled" and (t := when(i.get(p))) and now - t > dt.timedelta(hours=hours)]
+
+
 def mark(item_id, platform, state, url=None, error=None, at=None):
     items = load(MANIFEST, [])
     i = next((x for x in items if x["id"] == item_id), None)
@@ -263,6 +271,8 @@ def mark(item_id, platform, state, url=None, error=None, at=None):
             why.append("not approved yet")
         if why:
             raise SystemExit(f"refused: {'; '.join(why)}")
+        if state == "posted" and not (url or i.get(f"{platform}_url")):
+            raise SystemExit("refused: a video is only 'posted' once its public link is known")
         i[platform] = f"{state} {at or dt.datetime.now(UTC).isoformat(timespec='minutes')}"
         if url:
             i[f"{platform}_url"] = url

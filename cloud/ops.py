@@ -213,6 +213,13 @@ def alerts(state):
     out += [f"Job {n}: {s.get('error')}" for n, s in state["jobs"].items() if s.get("failures", 0) >= CFG["alert_after_failures"]]
     items = P.load(P.MANIFEST, [])
     out += [f"Publishing failed: {i['id']} on {p}" for i in items for p in P.PLATFORMS if str(i.get(p, "")).startswith("failed:")]
+    out += [f"Not confirmed public: {i} on {p}" for i, p in P.unconfirmed(items)]
+    views = {}
+    for r in P.lines(analytics.METRICS):
+        views[(r["platform"], r["key"])] = r
+    out += [f"Public for over 24 h with {r['views']:.0f} view(s): {r['key']} ({p})" for (p, _), r in views.items()
+            if r["views"] <= 1 and r.get("published_at") and r.get("source") == "youtube_api"
+            and 24 <= (now() - analytics.parse(r["published_at"])).total_seconds() / 3600 <= 96]
     return sorted(out)
 
 

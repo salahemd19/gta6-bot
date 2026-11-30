@@ -103,7 +103,12 @@ def verify_youtube(now=None):
     if not due:
         return "nothing to verify"
     data = youtube_get("videos", part="status", id=",".join(list(due)[:50]))
-    public = {v["id"] for v in data["items"] if v["status"]["privacyStatus"] == "public"}
+    public = {v["id"] for v in data["items"] if v["status"]["privacyStatus"] == "public"
+              and v["status"].get("uploadStatus") == "processed"}
+    for v in data["items"]:  # refused by YouTube: say so instead of waiting for ever
+        if v["id"] in due and v["status"].get("uploadStatus") in ("failed", "rejected", "deleted"):
+            reason = v["status"].get("rejectionReason") or v["status"].get("failureReason") or v["status"]["uploadStatus"]
+            P.mark(due[v["id"]][0], "youtube", "failed", error=f"YouTube: {reason}")
     for video in public & set(due):
         item_id, t, url = due[video]
         P.mark(item_id, "youtube", "posted", url=url, at=t.isoformat(timespec="minutes"))

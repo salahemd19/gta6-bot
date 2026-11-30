@@ -52,6 +52,9 @@ class Publishing(Sandbox):
             self.assertTrue(dt.time(11, 30) <= first.time() < dt.time(13, 30))
 
     def test_assigned_slot_stays_until_too_late_to_schedule(self):
+        real = P.cfg()  # independent of the live daily cap
+        self.addCleanup(setattr, P, "cfg", P.cfg)
+        P.cfg = lambda: {**real, "levels": {**real["levels"], "youtube": [6, 7, 8]}}
         P.save(P.MANIFEST, [item(1)])
         first = P.plan(days=1, now=self.now)["platforms"]["youtube"]["days"][0]["slots"]
         slot = next(r["utc"] for r in first if r["id"] == "v1")

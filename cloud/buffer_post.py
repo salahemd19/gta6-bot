@@ -127,6 +127,17 @@ def post_status(post_id):
         return gql(query % (json.dumps(post_id), ""))["post"]
 
 
+def is_public(platform, link):
+    """Asks the platform itself, without signing in, whether the page can be seen."""
+    if not str(link or "").startswith("https://"):
+        return False
+    base = "https://www.youtube.com/oembed" if platform == "youtube" else "https://www.tiktok.com/oembed"
+    try:
+        return requests.get(base, params={"url": link.split("?")[0], "format": "json"}, timeout=30).status_code == 200
+    except requests.RequestException:
+        return False
+
+
 def verify(now):
     done = []
     for item in P.load(P.MANIFEST, []):
@@ -136,7 +147,9 @@ def verify(now):
                 continue
             post = post_status(item[f"{p}_buffer_id"])
             state = str(post.get("status", "")).lower()
-            if state == "sent":
+            if state == "sent" and not is_public(p, post.get("externalLink")):
+                done.append(f"{item['id']} {p} sent by Buffer, public page not confirmed yet")
+            elif state == "sent":
                 P.mark(item["id"], p, "posted", url=post.get("externalLink"), at=t.isoformat(timespec="minutes"))
                 done.append(f"{item['id']} {p} posted")
             elif state == "error":

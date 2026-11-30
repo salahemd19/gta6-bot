@@ -125,11 +125,13 @@ def main():
                 path = fetch(it, tmp, platform)
                 if platform == "youtube":
                     vid = yt.upload(path, it["title"], it["youtube_description"], it.get("youtube_privacy", "public"))
-                    it["youtube"] = f"posted {ts}"
+                    it["youtube"] = f"scheduled {ts}"  # posted only once the YouTube check sees it public
                     it["youtube_url"] = f"https://youtube.com/shorts/{vid}"
                 else:
                     pid, status, new_refresh = tiktok.post(path, it["tiktok_caption"])
-                    it["tiktok"] = f"posted {ts}" if status == "PUBLISH_COMPLETE" else f"posted {ts} (status {status})"
+                    if status == "FAILED":
+                        raise RuntimeError("TikTok reports FAILED")
+                    it["tiktok"] = f"scheduled {ts} (TikTok status {status}, public page not confirmed)"
                     if new_refresh and new_refresh != os.environ.get("TIKTOK_REFRESH_TOKEN"):
                         print("::warning::TikTok rotated the refresh token; update the TIKTOK_REFRESH_TOKEN secret")
                 print("posted", it["id"], "to", platform)

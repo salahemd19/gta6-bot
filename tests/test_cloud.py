@@ -50,7 +50,8 @@ class Sandbox(unittest.TestCase):
 class Buffer(Sandbox):
     def setUp(self):
         super().setUp()
-        self.keep(B, "gql", "channels")
+        self.keep(B, "gql", "channels", "is_public")
+        B.is_public = lambda p, link: True
         self.sent = []
         B.channels = lambda: {"youtube": "Y", "tiktok": "T"}
 
@@ -100,7 +101,7 @@ class Buffer(Sandbox):
 class YouTubeCheck(Sandbox):
     def test_public_video_is_marked_posted(self):
         self.keep(A, "youtube_get")
-        A.youtube_get = lambda path, **kw: {"items": [{"id": "abcdefghijk", "status": {"privacyStatus": "public"}},
+        A.youtube_get = lambda path, **kw: {"items": [{"id": "abcdefghijk", "status": {"privacyStatus": "public", "uploadStatus": "processed"}},
                                                       {"id": "zzzzzzzzzzz", "status": {"privacyStatus": "private"}}]}
         P.save(P.MANIFEST, [item(1, youtube="scheduled 2026-11-28T08:00+00:00", youtube_url="https://youtube.com/shorts/abcdefghijk"),
                             item(2, youtube="scheduled 2026-11-28T06:00+00:00", youtube_url="https://youtu.be/zzzzzzzzzzz")])
