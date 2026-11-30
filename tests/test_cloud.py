@@ -106,6 +106,9 @@ class YouTubeCheck(Sandbox):
 
 class Music(unittest.TestCase):
     def test_originals_only_when_music_is_mixed_in_the_cloud(self):
+        lib = R.load()[0]
+        self.addCleanup(setattr, R, "load", R.load)
+        R.load = lambda: (lib, [])  # independent of what was used recently
         for platform in ("youtube", "tiktok"):
             for cat in ("racing", "chaos", "secrets", "tips", "challenges", "leonida"):
                 baked = [r["id"] for r in R.recommend(cat, platform, 20, baked=True)]
