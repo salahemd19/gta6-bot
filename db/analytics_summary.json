@@ -1,13 +1,13 @@
 {
- "generated": "2026-11-28T00:04+00:00",
+ "generated": "2026-11-30T08:16+00:00",
  "platforms": {
   "youtube": {
-   "videos": 127,
-   "measured_24h": 6,
-   "median_24h": 174.0,
-   "median_latest_views": 387,
+   "videos": 128,
+   "measured_24h": 11,
+   "median_24h": 207,
+   "median_latest_views": 387.5,
    "median_like_rate_pct": 1.79,
-   "views_per_follower_median": 5.8,
+   "views_per_follower_median": 6.9,
    "top_share_of_views": 0.03,
    "not_collected": [
     "shares",
@@ -19,48 +19,108 @@
     "followers_gained"
    ],
    "dimensions": {
-    "category": [],
-    "series": [],
-    "hook": [],
+    "category": [
+     {
+      "group": "VIRAL MOMENTS & CHAOS",
+      "n": 3,
+      "median_24h": 456,
+      "vs_platform": 2.2,
+      "enough": false
+     }
+    ],
+    "series": [
+     {
+      "group": "ALERTE LEONIDA",
+      "n": 3,
+      "median_24h": 456,
+      "vs_platform": 2.2,
+      "enough": false
+     }
+    ],
+    "hook": [
+     {
+      "group": "LE BRAQUAGE DE LA BIJOUTERIE",
+      "n": 1,
+      "median_24h": 890,
+      "vs_platform": 4.3,
+      "enough": false
+     },
+     {
+      "group": "LA SUPERCAR EXPLOSE SON AVANT",
+      "n": 1,
+      "median_24h": 456,
+      "vs_platform": 2.2,
+      "enough": false
+     },
+     {
+      "group": "IL FONCE DROIT SUR LA POLICE",
+      "n": 1,
+      "median_24h": 284,
+      "vs_platform": 1.37,
+      "enough": false
+     }
+    ],
     "format": [
+     {
+      "group": "top3",
+      "n": 3,
+      "median_24h": 456,
+      "vs_platform": 2.2,
+      "enough": false
+     },
      {
       "group": "top",
       "n": 4,
       "median_24h": 407.5,
-      "vs_platform": 2.34,
+      "vs_platform": 1.97,
       "enough": false
      },
      {
       "group": "top5",
       "n": 1,
       "median_24h": 141,
-      "vs_platform": 0.81,
+      "vs_platform": 0.68,
       "enough": false
      }
     ],
-    "length": [],
+    "length": [
+     {
+      "group": "under 20 s",
+      "n": 3,
+      "median_24h": 456,
+      "vs_platform": 2.2,
+      "enough": false
+     }
+    ],
     "source_type": [
      {
-      "group": "single creator",
-      "n": 5,
-      "median_24h": 207,
-      "vs_platform": 1.19,
-      "enough": true
+      "group": "compilation of several creators",
+      "n": 4,
+      "median_24h": 370.0,
+      "vs_platform": 1.79,
+      "enough": false
      },
      {
-      "group": "compilation of several creators",
-      "n": 1,
-      "median_24h": 141,
-      "vs_platform": 0.81,
-      "enough": false
+      "group": "single creator",
+      "n": 7,
+      "median_24h": 56,
+      "vs_platform": 0.27,
+      "enough": true
      }
     ],
     "weekday": [
      {
+      "group": "Friday",
+      "n": 5,
+      "median_24h": 284,
+      "vs_platform": 1.37,
+      "enough": true
+     },
+     {
       "group": "Thursday",
       "n": 6,
       "median_24h": 174.0,
-      "vs_platform": 1.0,
+      "vs_platform": 0.84,
       "enough": true
      }
     ],
@@ -69,21 +129,28 @@
       "group": "outside windows",
       "n": 1,
       "median_24h": 1212,
-      "vs_platform": 6.97,
-      "enough": false
-     },
-     {
-      "group": "afternoon",
-      "n": 1,
-      "median_24h": 141,
-      "vs_platform": 0.81,
+      "vs_platform": 5.86,
       "enough": false
      },
      {
       "group": "evening",
-      "n": 4,
-      "median_24h": 104.5,
-      "vs_platform": 0.6,
+      "n": 7,
+      "median_24h": 284,
+      "vs_platform": 1.37,
+      "enough": true
+     },
+     {
+      "group": "afternoon",
+      "n": 2,
+      "median_24h": 98.5,
+      "vs_platform": 0.48,
+      "enough": false
+     },
+     {
+      "group": "lunch",
+      "n": 1,
+      "median_24h": 37,
+      "vs_platform": 0.18,
       "enough": false
      }
     ]
@@ -123,7 +190,7 @@
   {
    "platform": "youtube",
    "level": "wait",
-   "text": "6 videos have a 24 h reading; 20 are needed before recommending changes."
+   "text": "11 videos have a 24 h reading; 20 are needed before recommending changes."
   },
   {
    "platform": "tiktok",
@@ -154,14 +221,19 @@
      "median_24h": 1212
     },
     {
-     "group": "afternoon",
-     "n": 1,
-     "median_24h": 141
+     "group": "evening",
+     "n": 7,
+     "median_24h": 284
     },
     {
-     "group": "evening",
-     "n": 4,
-     "median_24h": 104.5
+     "group": "afternoon",
+     "n": 2,
+     "median_24h": 98.5
+    },
+    {
+     "group": "lunch",
+     "n": 1,
+     "median_24h": 37
     }
    ],
    "status": "collecting"
@@ -173,6 +245,11 @@
    "question": "Countdown compilation or single moment?",
    "started": "2026-11-27",
    "arms": [
+    {
+     "group": "top3",
+     "n": 3,
+     "median_24h": 456
+    },
     {
      "group": "top",
      "n": 4,
@@ -192,7 +269,13 @@
    "dimension": "length",
    "question": "Which length band performs best?",
    "started": "2026-11-27",
-   "arms": [],
+   "arms": [
+    {
+     "group": "under 20 s",
+     "n": 3,
+     "median_24h": 456
+    }
+   ],
    "status": "collecting"
   }
  ],
@@ -200,9 +283,25 @@
  "recent": [
   {
    "platform": "youtube",
+   "title": "TOP 3 MOMENTS LES PLUS FOUS SUR GTA 6 🤯 le numéro 1 est irréel",
+   "published_at": "2026-11-28T11:30:35Z",
+   "views": 1026,
+   "views_24h": null,
+   "item": "engine-20261126-2225-2"
+  },
+  {
+   "platform": "youtube",
+   "title": "TOP 3 MOMENTS LES PLUS FOUS SUR GTA 6 🤯 le numéro 1 est irréel",
+   "published_at": "2026-11-28T11:30:00+00:00",
+   "views": 1.0,
+   "views_24h": null,
+   "item": "engine-20261126-2225-2"
+  },
+  {
+   "platform": "youtube",
    "title": "ILS ONT FAIT ÇA SUR GTA 6 (TOP 3) 🤯 le numéro 1 est irréel",
    "published_at": "2026-11-27T20:55:24Z",
-   "views": 271,
+   "views": 328,
    "views_24h": null,
    "item": "engine-20261126-2224-1"
   },
@@ -210,47 +309,47 @@
    "platform": "youtube",
    "title": "IL FONCE DROIT SUR LA POLICE 😱 GTA 6 #Shorts",
    "published_at": "2026-11-27T19:45:18Z",
-   "views": 280,
-   "views_24h": null,
+   "views": 282,
+   "views_24h": 284,
    "item": "vci-20261127-130516"
   },
   {
    "platform": "youtube",
    "title": "LE BRAQUAGE DE LA BIJOUTERIE 😱 GTA 6 #Shorts",
    "published_at": "2026-11-27T18:40:01Z",
-   "views": 815,
-   "views_24h": null,
+   "views": 978,
+   "views_24h": 890,
    "item": "vci-20261127-100525"
   },
   {
    "platform": "youtube",
    "title": "LA SUPERCAR EXPLOSE SON AVANT 😱 GTA 6 #Shorts",
    "published_at": "2026-11-27T17:30:21Z",
-   "views": 443,
-   "views_24h": null,
+   "views": 467,
+   "views_24h": 456,
    "item": "vci-20261127-100652"
   },
   {
    "platform": "youtube",
    "title": "CARNAGE CHEZ LE CONCESSIONNAIRE 😱 ac7ionman sur GTA 6",
    "published_at": "2026-11-27T14:05:07Z",
-   "views": 36,
-   "views_24h": null,
+   "views": 83,
+   "views_24h": 56,
    "item": "20261126-1033-ac7ionman-clip01"
   },
   {
    "platform": "youtube",
    "title": "FUSILLADE DE NUIT DANS L'ENTREPÔT 🔫 razzgo sur GTA 6",
    "published_at": "2026-11-27T11:30:38Z",
-   "views": 36,
-   "views_24h": null,
+   "views": 46,
+   "views_24h": 37,
    "item": "20261126-1009-razzgo-clip02"
   },
   {
    "platform": "youtube",
    "title": "TOP 3 PIRES FAILS SUR GTA 6 😂 le numéro 1 est une catastrophe",
    "published_at": "2026-11-26T21:30:30Z",
-   "views": 1296,
+   "views": 1568,
    "views_24h": 1212,
    "item": "20261126-V4"
   },
@@ -258,7 +357,7 @@
    "platform": "youtube",
    "title": "TOP 3 MOMENTS LES PLUS FOUS SUR GTA 6 🤯 le numéro 1 est irréel",
    "published_at": "2026-11-26T21:00:27Z",
-   "views": 3,
+   "views": 4,
    "views_24h": 1,
    "item": "20261126-W2"
   },
@@ -266,7 +365,7 @@
    "platform": "youtube",
    "title": "TOP 3 FUSILLADES DE LA SEMAINE SUR GTA 6 🔫 le numéro 1 c'est la guerre",
    "published_at": "2026-11-26T20:00:17Z",
-   "views": 2,
+   "views": 4,
    "views_24h": 2,
    "item": "20261126-V3"
   },
@@ -274,7 +373,7 @@
    "platform": "youtube",
    "title": "TOP 5 BAGARRES LES PLUS FOLLES DE GTA 6 👊 le numéro 1 a pris cher",
    "published_at": "2026-11-26T18:30:01Z",
-   "views": 613,
+   "views": 627,
    "views_24h": 608,
    "item": "20261126-V2"
   },
@@ -298,7 +397,7 @@
    "platform": "youtube",
    "title": "LE TOP 5 GTA 6 DE LA SEMAINE 🔥 le numéro 1 est complètement fou",
    "published_at": "2026-11-26T13:45:26Z",
-   "views": 142,
+   "views": 148,
    "views_24h": 141,
    "item": "top5-semaine-20261126"
   },
@@ -306,7 +405,7 @@
    "platform": "youtube",
    "title": "LEONIDA 🌅 GTA 6 en 30 secondes sur Save Your Tears",
    "published_at": "2026-11-25T15:08:08Z",
-   "views": 562,
+   "views": 569,
    "views_24h": null,
    "item": null
   },
@@ -330,7 +429,7 @@
    "platform": "youtube",
    "title": "Quand le live GTA 6 devient n'importe quoi 😂",
    "published_at": "2026-11-24T15:30:39Z",
-   "views": 115,
+   "views": 117,
    "views_24h": null,
    "item": null
   },
@@ -346,7 +445,7 @@
    "platform": "youtube",
    "title": "Il fait le tour de la map GTA 6 et ça part en live 😂",
    "published_at": "2026-11-24T15:27:14Z",
-   "views": 126,
+   "views": 127,
    "views_24h": null,
    "item": null
   },
@@ -370,7 +469,7 @@
    "platform": "youtube",
    "title": "GTA 6 Lucia Caminos: her Liberty City roots explained",
    "published_at": "2026-11-21T14:09:16Z",
-   "views": 643,
+   "views": 645,
    "views_24h": null,
    "item": null
   },
@@ -379,22 +478,6 @@
    "title": "GTA 6 Ultimate Edition vehicles quiz: can you name all five?",
    "published_at": "2026-11-21T14:09:06Z",
    "views": 220,
-   "views_24h": null,
-   "item": null
-  },
-  {
-   "platform": "youtube",
-   "title": "GTA 6 Lucia Caminos : ses racines à Liberty City expliquées",
-   "published_at": "2026-11-21T14:09:05Z",
-   "views": 587,
-   "views_24h": null,
-   "item": null
-  },
-  {
-   "platform": "youtube",
-   "title": "Quiz GTA 6 : les cinq véhicules de l'Ultimate Edition",
-   "published_at": "2026-11-21T14:08:51Z",
-   "views": 274,
    "views_24h": null,
    "item": null
   }
