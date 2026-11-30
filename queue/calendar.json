@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T13:12+00:00",
+ "generated": "2026-11-30T13:16+00:00",
  "level": 0,
  "timezone": "Europe/Paris",
  "platforms": {
@@ -14,7 +14,7 @@
        "utc": "2026-11-30T11:30+00:00",
        "window": "fixed",
        "id": "vci-20261128-082345",
-       "status": "scheduled",
+       "status": "posted",
        "title": "UNE VOITURE PREND FEU EN PLEINE RUE 😱 GTA 6 #Shorts"
       },
       {
@@ -136,26 +136,100 @@
       {
        "local": "18:30",
        "utc": "2026-12-01T17:30+00:00",
+       "id": "vci-20261129-041721",
        "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "status": "assigned",
+       "title": "FUSILLADE DE NUIT AVEC LA POLICE 😱 GTA 6 #Shorts",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261129-041721_youtube.mp4",
+        "title": "FUSILLADE DE NUIT AVEC LA POLICE 😱 GTA 6 #Shorts",
+        "description": "Une explosion embrase un balcon de motel et le feu se propage.\nTon préféré ? Dis-le en commentaire 👇\n🎥 Créateurs (Kick) : the-ressay, ifatality, eusouosk\nVoix : Piper, voix fr_FR-siwis (corpus SIWIS, CC BY 4.0)\n#GTA6 #GTAVI #GTA6FR #Shorts",
+        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-drift",
+         "title": "VCI Drift",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": []
+        }
+       }
       },
       {
        "local": "19:40",
        "utc": "2026-12-01T18:40+00:00",
+       "id": "vci-20261128-191407",
        "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "status": "assigned",
+       "title": "LA MOTO SLALOME ENTRE LES VOITURES 😱 GTA 6 #Shorts",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261128-191407_youtube.mp4",
+        "title": "LA MOTO SLALOME ENTRE LES VOITURES 😱 GTA 6 #Shorts",
+        "description": "Une joggeuse court sur une avenue et une voiture blanche la percute et l'envoie au sol.\nTon préféré ? Dis-le en commentaire 👇\n🎥 Créateurs (Kick) : bruninhogamer1, zaptomark, 6ubble\nVoix : Piper, voix fr_FR-siwis (corpus SIWIS, CC BY 4.0)\n#GTA6 #GTAVI #GTA6FR #Shorts",
+        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-heist",
+         "title": "VCI Heist",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": []
+        }
+       }
       },
       {
        "local": "20:45",
        "utc": "2026-12-01T19:45+00:00",
+       "id": "vci-20261128-160344",
        "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "status": "assigned",
+       "title": "LA VOITURE ROSE PERCUTE UNE AUTRE 😱 GTA 6 #Shorts",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261128-160344_youtube.mp4",
+        "title": "LA VOITURE ROSE PERCUTE UNE AUTRE 😱 GTA 6 #Shorts",
+        "description": "Une supercar rouge fonce dans la ville et percute plusieurs voitures en laissant de la fumée.\nTon préféré ? Dis-le en commentaire 👇\n🎥 Créateurs (Kick) : 2koldsnipz, elexetube, fitddiva\nVoix : Piper, voix fr_FR-siwis (corpus SIWIS, CC BY 4.0)\n#GTA6 #GTAVI #GTA6FR #Shorts",
+        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-drift",
+         "title": "VCI Drift",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [
+          "VCI Heist - VICECITY INTEL (original)"
+         ]
+        }
+       }
       },
       {
        "local": "21:55",
@@ -225,7 +299,7 @@
    "target": 8,
    "cap": 6,
    "filled_today": 6,
-   "empty_next_days": 10
+   "empty_next_days": 7
   },
   "tiktok": {
    "days": [
