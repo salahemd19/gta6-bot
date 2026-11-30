@@ -2253,5 +2253,105 @@
   "verdict": "reject",
   "reason": "Facecam, moto calme, scène peu lisible",
   "by": "Cloud Claude review 2026-11-30"
+ },
+ "VCI-19be1d8004": {
+  "verdict": "reject",
+  "reason": "facecam, surtout marche et tirs sans action claire",
+  "by": "Cloud Claude review 2026-11-30"
+ },
+ "VCI-e52834b083": {
+  "verdict": "reject",
+  "reason": "marche calme, rien ne se passe",
+  "by": "Cloud Claude review 2026-11-30"
+ },
+ "VCI-0d3c094fff": {
+  "verdict": "reject",
+  "reason": "cinématique de dialogue",
+  "by": "Cloud Claude review 2026-11-30"
+ },
+ "VCI-784259c306": {
+  "verdict": "reject",
+  "reason": "conduite de moto calme sur la route, facecam",
+  "by": "Cloud Claude review 2026-11-30"
+ },
+ "VCI-74ab121f2b": {
+  "verdict": "reject",
+  "reason": "marche calme avec dialogue, rien ne se passe",
+  "by": "Cloud Claude review 2026-11-30"
+ },
+ "VCI-8de62aef8d": {
+  "verdict": "reject",
+  "reason": "course calme, rien ne se passe",
+  "by": "Cloud Claude review 2026-11-30"
+ },
+ "VCI-8cd521e730": {
+  "verdict": "reject",
+  "reason": "marche en intérieur, menus, pas d'action claire",
+  "by": "Cloud Claude review 2026-11-30"
+ },
+ "VCI-03e6183017": {
+  "verdict": "keep",
+  "action_fr": "Un motard percute l'arrière d'une camionnette et est projeté par-dessus avant de retomber dans les buissons.",
+  "hooks_fr": [
+   "IL PERCUTE LA CAMIONNETTE ET VOLE",
+   "LE VOL PLANÉ LE PLUS BRUTAL DE LEONIDA",
+   "UNE MOTO, UN CAMION, ZÉRO FREIN"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   0.0,
+   8.0
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-11-30"
+ },
+ "VCI-53dc534ad6": {
+  "verdict": "reject",
+  "reason": "conduite calme en cabriolet",
+  "by": "Cloud Claude review 2026-11-30"
+ },
+ "VCI-13c6f6c776": {
+  "verdict": "reject",
+  "reason": "voiture et personnage à l'arrêt, rien ne se passe",
+  "by": "Cloud Claude review 2026-11-30"
+ },
+ "VCI-d8004d82ac": {
+  "verdict": "reject",
+  "reason": "conduite calme en taxi, facecam",
+  "by": "Cloud Claude review 2026-11-30"
+ },
+ "VCI-1fbcd8cc6b": {
+  "verdict": "keep",
+  "action_fr": "Un motard roule dans un parking puis chute violemment de sa moto en glissant au sol.",
+  "hooks_fr": [
+   "LA CHUTE DE MOTO QUI FAIT MAL",
+   "IL PERD LE CONTRÔLE EN PLEIN PARKING",
+   "CETTE CASCADE TOURNE MAL"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 6,
+  "window": [
+   3.0,
+   10.0
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-11-30"
  }
 }

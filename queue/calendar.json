@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T21:04+00:00",
+ "generated": "2026-11-30T22:20+00:00",
  "level": 0,
  "timezone": "Europe/Paris",
  "platforms": {
@@ -46,7 +46,7 @@
        "utc": "2026-11-30T19:45+00:00",
        "window": "fixed",
        "id": "vci-20261128-013722",
-       "status": "scheduled",
+       "status": "posted",
        "title": "BRAQUAGE : ÇA EXPLOSE ! 😱 GTA 6 #Shorts"
       },
       {
@@ -54,7 +54,7 @@
        "utc": "2026-11-30T20:55+00:00",
        "window": "fixed",
        "id": "vci-20261130-084639",
-       "status": "scheduled",
+       "status": "posted",
        "title": "BRAQUAGE DE SUPÉRETTE EN PLEIN JOUR 😱 GTA 6 #Shorts"
       }
      ]
@@ -120,7 +120,7 @@
        "utc": "2026-11-30T16:00+00:00",
        "window": "fixed",
        "id": "vci-20261128-082345",
-       "status": "scheduled",
+       "status": "posted",
        "title": "UNE VOITURE PREND FEU EN PLEINE RUE 😱 GTA 6 #Shorts"
       },
       {
@@ -128,7 +128,7 @@
        "utc": "2026-11-30T19:15+00:00",
        "window": "fixed",
        "id": "vci-20261127-221449",
-       "status": "scheduled",
+       "status": "posted",
        "title": "L'HÉLICO FINIT DANS LES ARBRES 😱 GTA 6 #Shorts"
       }
      ]
@@ -140,26 +140,47 @@
       {
        "local": "12:30",
        "utc": "2026-12-01T11:30+00:00",
-       "window": "fixed",
-       "id": "vci-20261128-013508",
-       "status": "scheduled",
-       "title": "LA VOITURE FAIT UN TONNEAU 😱 GTA 6 #Shorts"
+       "window": "lunch",
+       "id": "vci-20261127-221225",
+       "status": "assigned",
+       "title": "L'AVION S'ÉCRASE EN PLEIN CHAMP 😱 GTA 6 #Shorts",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261127-221225_tiktok_music.mp4",
+        "caption": "L'AVION S'ÉCRASE EN PLEIN CHAMP 😱 GTA 6 Ton préféré ? Dis-le en commentaire 👇 🎥 kaneljoseph, fitddiva, yoda (Kick) #GTA6 #GTA6FR #GTAVI #pourtoi",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-drift",
+         "title": "VCI Drift",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed"
+        }
+       }
       },
       {
        "local": "17:00",
        "utc": "2026-12-01T16:00+00:00",
-       "window": "fixed",
-       "id": "vci-20261128-013722",
-       "status": "scheduled",
-       "title": "BRAQUAGE : ÇA EXPLOSE ! 😱 GTA 6 #Shorts"
+       "window": "tiktok_priority",
+       "id": null,
+       "status": "empty",
+       "title": null
       },
       {
        "local": "20:15",
        "utc": "2026-12-01T19:15+00:00",
-       "window": "fixed",
-       "id": "vci-20261130-084639",
-       "status": "scheduled",
-       "title": "BRAQUAGE DE SUPÉRETTE EN PLEIN JOUR 😱 GTA 6 #Shorts"
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
       }
      ]
     },
@@ -170,10 +191,10 @@
       {
        "local": "12:30",
        "utc": "2026-12-02T11:30+00:00",
-       "window": "fixed",
-       "id": "vci-20261130-084500",
-       "status": "scheduled",
-       "title": "UN CAMION ÉCRASE SA VOITURE 😱 GTA 6 #Shorts"
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
       },
       {
        "local": "17:00",
@@ -186,10 +207,10 @@
       {
        "local": "20:15",
        "utc": "2026-12-02T19:15+00:00",
-       "window": "fixed",
-       "id": "vci-20261129-041721",
-       "status": "scheduled",
-       "title": "FUSILLADE DE NUIT AVEC LA POLICE 😱 GTA 6 #Shorts"
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
       }
      ]
     }
@@ -197,7 +218,7 @@
    "target": 12,
    "cap": 3,
    "filled_today": 2,
-   "empty_next_days": 0
+   "empty_next_days": 4
   }
  },
  "blocked": [
@@ -235,11 +256,6 @@
    "id": "vci-20261130-131850",
    "platform": "tiktok",
    "why": "risque TikTok élevé (gattouz0 : aucune évaluation visuelle des risques; bistecone : violence contre une personne; madpatart : aucune évaluation visuelle des risques)"
-  },
-  {
-   "id": "vci-20261127-221225",
-   "platform": "tiktok",
-   "why": "no free slot or same footage already planned"
   }
  ],
  "waiting_approval": [
