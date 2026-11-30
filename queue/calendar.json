@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T13:35+00:00",
+ "generated": "2026-11-30T13:30+00:00",
  "level": 0,
  "timezone": "Europe/Paris",
  "platforms": {
@@ -420,6 +420,50 @@
        "id": "vci-20261129-041721",
        "status": "scheduled",
        "title": "FUSILLADE DE NUIT AVEC LA POLICE 😱 GTA 6 #Shorts"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "cap": 3,
+     "slots": [
+      {
+       "local": "17:00",
+       "utc": "2026-11-30T16:00+00:00",
+       "window": "fixed",
+       "id": "vci-20261128-082345",
+       "status": "scheduled",
+       "title": "UNE VOITURE PREND FEU EN PLEINE RUE 😱 GTA 6 #Shorts"
+      },
+      {
+       "local": "20:15",
+       "utc": "2026-11-30T19:15+00:00",
+       "id": "vci-20261127-221449",
+       "window": "evening",
+       "status": "assigned",
+       "title": "L'HÉLICO FINIT DANS LES ARBRES 😱 GTA 6 #Shorts",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261127-221449_tiktok.mp4",
+        "caption": "L'HÉLICO FINIT DANS LES ARBRES 😱 GTA 6 Ton préféré ? Dis-le en commentaire 👇 🎥 splitsouldoesthings, soyneiler, gorlaios (Kick) #GTA6 #GTA6FR #GTAVI #pourtoi",
+        "music": {
+         "mode": "add in TikTok's sound picker",
+         "id": "tt-tokyo-drift-phonkazo",
+         "title": "Tokyo Drift",
+         "artist": "PHONKAZO",
+         "source": "TikTok in-app sound library (seen in TikTok Studio editor, 26 Nov 2026)",
+         "licence": "Offered in TikTok's sound picker for this account",
+         "permitted": "IN_APP_ONLY",
+         "platforms": {
+          "youtube": "NOT_APPROVED",
+          "tiktok": "IN_APP_ONLY",
+          "reels": "PENDING"
+         },
+         "attribution": "Shown automatically by TikTok",
+         "conditions": "Never embed in the uploaded video file",
+         "monetization": "Not cleared outside TikTok",
+         "alternatives": []
+        }
+       }
       }
      ]
     }
