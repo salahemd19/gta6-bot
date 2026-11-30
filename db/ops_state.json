@@ -2,7 +2,7 @@
  "jobs": {
   "approvals": {
    "failures": 0,
-   "last_ok": "2026-11-30T09:44:40+00:00",
+   "last_ok": "2026-11-30T11:26:31+00:00",
    "result": "no new decision",
    "error": null
   },
@@ -14,13 +14,13 @@
   },
   "calendar": {
    "failures": 0,
-   "last_ok": "2026-11-30T09:44:44+00:00",
-   "result": "youtube 6/6 today | tiktok 3/3 today",
+   "last_ok": "2026-11-30T11:26:41+00:00",
+   "result": "youtube 6/6 today | tiktok 2/3 today",
    "error": null
   },
   "analytics_collect": {
    "failures": 0,
-   "last_ok": "2026-11-30T09:44:47+00:00",
+   "last_ok": "2026-11-30T11:26:42+00:00",
    "result": "79 YouTube readings (TikTok needs a CSV import)",
    "error": null
   },
@@ -32,19 +32,19 @@
   },
   "reviews": {
    "failures": 0,
-   "last_ok": "2026-11-30T09:44:44+00:00",
-   "result": "no new verdict",
+   "last_ok": "2026-11-30T11:26:41+00:00",
+   "result": "12 verdicts recorded, 0 refused",
    "error": null
   },
   "post_buffer": {
-   "failures": 3,
-   "last_ok": "2026-11-30T08:44:59+00:00",
-   "result": "failed",
-   "error": "vci-20261129-041721 youtube: LimitReachedError: You have already scheduled the maximum number of posts YouTub; vci-20261128-191407 youtube: LimitReachedError: You have already scheduled the maximum number of posts YouTub; vci-20261128-160344 youtube: LimitReachedError: You have already scheduled the"
+   "failures": 0,
+   "last_ok": "2026-11-30T11:26:42+00:00",
+   "result": "scheduled nothing; confirmed nothing",
+   "error": null
   },
   "verify_youtube": {
    "failures": 0,
-   "last_ok": "2026-11-30T09:44:46+00:00",
+   "last_ok": "2026-11-30T11:26:42+00:00",
    "result": "nothing to verify",
    "error": null
   }
@@ -53,36 +53,35 @@
   "radar.yml": {
    "name": "Discovery radar",
    "health": "ok",
-   "age_h": 1.4,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/46380670068"
+   "age_h": 1.5,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/46395305499"
   },
   "engine.yml": {
    "name": "Ingest and analysis",
    "health": "ok",
    "age_h": 0.2,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/46375042266"
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/46391506721"
   },
   "backup.yml": {
    "name": "Database backup",
    "health": "ok",
-   "age_h": 5.4,
+   "age_h": 7.1,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/46352760541"
   },
   "post.yml": {
    "name": "Publisher",
    "health": "ok",
    "age_h": 0.6,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/46387744774"
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/46403590479"
   },
   "telegram.yml": {
    "name": "Telegram approvals",
    "health": "ok",
-   "age_h": 1.4,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/46380862268"
+   "age_h": 0.4,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/46405545867"
   }
  },
  "alerts": [
-  "Job post_buffer: vci-20261129-041721 youtube: LimitReachedError: You have already scheduled the maximum number of posts YouTub; vci-20261128-191407 youtube: LimitReachedError: You have already scheduled the maximum number of posts YouTub; vci-20261128-160344 youtube: LimitReachedError: You have already scheduled the",
   "Publishing failed: vci-20261128-160344 on youtube",
   "Publishing failed: vci-20261128-191407 on youtube",
   "Publishing failed: vci-20261129-041721 on youtube"
