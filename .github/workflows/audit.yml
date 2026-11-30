@@ -1,9 +1,13 @@
 name: publication-audit
-# Read-only check of what Buffer really holds. Publishes nothing.
+# Check of what Buffer really holds. With cancel_tiktok (owner decision only) it cancels waiting posts. Publishes nothing.
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      cancel_tiktok:
+        description: "issue numbers whose waiting TikTok post must be cancelled"
+        default: ""
 permissions:
-  contents: read
+  contents: write
 jobs:
   audit:
     runs-on: ubuntu-latest
@@ -14,6 +18,18 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests tzdata
+      - name: Cancel (owner decision)
+        if: github.event.inputs.cancel_tiktok != ''
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          IDS: ${{ github.event.inputs.cancel_tiktok }}
+        run: python cloud/buffer_cancel.py tiktok $IDS
+      - name: Save the queue
+        if: always() && github.event.inputs.cancel_tiktok != ''
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python cloud/save.py "owner: cancel waiting high-risk TikTok posts" queue db
       - run: python cloud/buffer_audit.py
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
