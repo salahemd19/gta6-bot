@@ -2,8 +2,8 @@
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 6,
-  "previous_24h": 7,
-  "news_24h": 27,
+  "previous_24h": 6,
+  "news_24h": 33,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
@@ -26,7 +26,7 @@
     "url": "https://kick.com/xlie"
    }
   ],
-  "trend": 0.88
+  "trend": 1.0
  },
  "races": {
   "pillar": "RACING & VEHICLES",
@@ -55,9 +55,9 @@
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 13,
+  "last_24h": 14,
   "previous_24h": 10,
-  "news_24h": 20,
+  "news_24h": 18,
   "examples": [
    {
     "title": "Solo remolca cajeros, no coches",
@@ -80,7 +80,7 @@
     "url": "https://kick.com/biscoso/clips/clip_01M8NXFTJ8NTP4HDG8HJH8GVTD"
    }
   ],
-  "trend": 1.27
+  "trend": 1.36
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
@@ -101,7 +101,7 @@
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 48,
+  "last_24h": 50,
   "previous_24h": 56,
   "news_24h": 2,
   "examples": [
@@ -110,29 +110,29 @@
     "url": "https://kick.com/levelup-ruben/clips/clip_01M8C2Q4CWYQPMQJ4ZW2ZHPP2R"
    },
    {
-    "title": "CANT MAKE THIS SHIT UP!! 😂😂",
-    "url": "https://kick.com/dlit-entertainment/clips/clip_01M8MCMAD1JB1J66H8QM59RZ4T"
-   },
-   {
     "title": "hahah",
     "url": "https://kick.com/yanderedev/clips/clip_01M8MFRACG1CBMJDC2NEGE88Z8"
    },
    {
-    "title": "JAJAJJAJAJAJJAJA",
-    "url": "https://kick.com/kei-hernandez/clips/clip_01M8MFJA92C7H2TE1C3X3Z9HYT"
-   },
-   {
     "title": "He was hit on his left shoulder in the crash lol",
     "url": "https://kick.com/snnsei/clips/clip_01M8MFJA4WKZ6D8P8Y3GXF9N6V"
+   },
+   {
+    "title": "hahah",
+    "url": "https://kick.com/gattouz0/clips/clip_01M8MK795XE8J4D4KW3RQQWY44"
+   },
+   {
+    "title": "Funny moment",
+    "url": "https://kick.com/asmongold/clips/clip_01M8MK4MCNW10ZXWRK01VYAP2G"
    }
   ],
-  "trend": 0.86
+  "trend": 0.89
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 16,
-  "previous_24h": 17,
-  "news_24h": 1,
+  "last_24h": 15,
+  "previous_24h": 16,
+  "news_24h": 0,
   "examples": [
    {
     "title": "Sitica 😱",
@@ -159,9 +159,9 @@
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 3,
-  "previous_24h": 11,
-  "news_24h": 2,
+  "last_24h": 4,
+  "previous_24h": 9,
+  "news_24h": 3,
   "examples": [
    {
     "title": "los NPC de GTA 6 te tienden trampas. ",
@@ -174,20 +174,20 @@
    {
     "title": "Pnj ",
     "url": "https://kick.com/sepholey/clips/clip_01M8NXJX4XCVX03ZYFZS7PJGYH"
+   },
+   {
+    "title": "Npc",
+    "url": "https://kick.com/elw3ro/clips/clip_01M8Q1V9R4PGGCHHJS0JJ5SRG5"
    }
   ],
-  "trend": 0.33
+  "trend": 0.5
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 12,
-  "previous_24h": 14,
-  "news_24h": 14,
+  "last_24h": 11,
+  "previous_24h": 15,
+  "news_24h": 15,
   "examples": [
-   {
-    "title": "money drop",
-    "url": "https://kick.com/clefthachefcookedit/clips/clip_01M8MCQE1N3FBAK2YEXN65VXEG"
-   },
    {
     "title": "GTA 6 MONEY GLITCH",
     "url": "https://kick.com/2solid-liltez/clips/clip_01M8MPM4BAQY2MDJXX0T0WQTTE"
@@ -203,8 +203,12 @@
    {
     "title": "Dinheiro roxinho?",
     "url": "https://kick.com/minerva/clips/clip_01M8MP9N0GSFTMP7FVV5HEBSPX"
+   },
+   {
+    "title": "MONEY GLICK",
+    "url": "https://kick.com/thelonewo1fss/clips/clip_01M8MSSKV63AY2SXCD90RCARH0"
    }
   ],
-  "trend": 0.87
+  "trend": 0.75
  }
 }
