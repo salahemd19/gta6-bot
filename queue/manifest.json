@@ -2594,5 +2594,113 @@
   "slot_youtube": "2026-12-02T19:15+00:00",
   "youtube_buffer_id": "6b0d8118ea8d93e800ddb4f7",
   "feedback_applied": "approved"
+ },
+ {
+  "id": "vci-20261130-172219",
+  "type": "top3",
+  "created": "2026-11-30T17:23:02+00:00",
+  "title": "LA VOITURE PREND FEU EN PLEINE COURSE 😱 GTA 6 #Shorts",
+  "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261130-172219_youtube.mp4",
+  "video_url_tiktok": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261130-172219_tiktok.mp4",
+  "sheet_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261130-172219_youtube_sheet.jpg",
+  "youtube_description": "Une voiture beige poursuivie par la police percute violemment un pick-up sur la route.\nTu le conduirais ? 👇\n🎥 Créateurs (Kick) : senhormafioso, cerocinco, plutooo\nVoix : Piper, voix fr_FR-siwis (corpus SIWIS, CC BY 4.0)\n#GTA6 #GTAVI #GTA6FR #Shorts",
+  "tiktok_caption": "LA VOITURE PREND FEU EN PLEINE COURSE 😱 GTA 6 Tu le conduirais ? 👇 🎥 senhormafioso, cerocinco, plutooo (Kick) #GTA6 #GTA6FR #GTAVI #pourtoi",
+  "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   }
+  },
+  "sources": [
+   {
+    "content_id": "VCI-4430d9ac20",
+    "creator": "senhormafioso",
+    "platform": "kick",
+    "url": "https://kick.com/senhormafioso/clips/clip_01M8PBZ8VJTEVC426X1B086FD8",
+    "rights": "credited_third_party",
+    "start": 22.0,
+    "end": 28.5,
+    "at": 0.0,
+    "len": 6.5,
+    "height": 1080,
+    "dhash": "71f1e372e8acb639",
+    "rank": 3
+   },
+   {
+    "content_id": "VCI-9a96f4f757",
+    "creator": "cerocinco",
+    "platform": "kick",
+    "url": "https://kick.com/cerocinco/clips/clip_01M8EBXXY04BYDGEG8BT2QBPME",
+    "rights": "credited_third_party",
+    "start": 16.0,
+    "end": 22.5,
+    "at": 6.5,
+    "len": 6.5,
+    "height": 1080,
+    "dhash": "0584a59166270a07",
+    "rank": 2
+   },
+   {
+    "content_id": "VCI-7183d2417a",
+    "creator": "plutooo",
+    "platform": "kick",
+    "url": "https://kick.com/plutooo/clips/clip_01M8N863MT679S71XS0Y8BZQ00",
+    "rights": "credited_third_party",
+    "start": 25.5,
+    "end": 32.0,
+    "at": 13.0,
+    "len": 6.5,
+    "height": 1080,
+    "dhash": "f3b0b8c8ac4ccc8e",
+    "rank": 1
+   }
+  ],
+  "streamer": "senhormafioso,cerocinco,plutooo",
+  "rights": "credited_third_party",
+  "authenticity": "verified_by_review",
+  "category": "RACING & VEHICLES",
+  "series": "LE BANC D'ESSAI",
+  "template": "racing",
+  "hook": "LA VOITURE PREND FEU EN PLEINE COURSE",
+  "duration_s": 19.5,
+  "score": 0,
+  "render_seconds": 102,
+  "slot": "2026-11-30T17:23:02+00:00",
+  "youtube": "awaiting approval",
+  "tiktok": "awaiting approval",
+  "issue": 30
  }
 ]

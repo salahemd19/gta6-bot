@@ -55,3 +55,4 @@
 {"at": "2026-11-30T14:10:45+00:00", "item": "vci-20261130-131850", "issue": 29, "platform": "tiktok", "state": "APPROVED", "evidence": "owner approved", "from": null}
 {"at": "2026-11-30T15:26:34+00:00", "item": "vci-20261127-221225", "issue": 16, "platform": "youtube", "state": "PUBLICATION_CONFIRMED", "evidence": "public link and statistics: https://youtube.com/shorts/xi-skWQmUA8", "from": "PROCESSING"}
 {"at": "2026-11-30T15:26:34+00:00", "item": "vci-20261128-082345", "issue": 20, "platform": "youtube", "state": "PUBLICATION_CONFIRMED", "evidence": "public link and statistics: https://youtube.com/shorts/hPAC_2sYqIs", "from": "ANALYTICS_PENDING"}
+{"at": "2026-11-30T17:22:19+00:00", "item": "vci-20261128-082345", "issue": 20, "platform": "tiktok", "state": "PROCESSING", "evidence": "time passed, public page not confirmed", "from": "SCHEDULED"}
