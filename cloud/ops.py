@@ -21,6 +21,7 @@ sys.path[:0] = [str(HERE), str(ROOT / "bot"), str(ROOT / "music")]
 import analytics  # noqa: E402
 import contentdb  # noqa: E402
 import publisher as P  # noqa: E402
+import safety  # noqa: E402
 
 CFG = P.load(ROOT / "config" / "ops.json", {})
 OVER = ROOT / "config" / "overrides.json"
@@ -69,6 +70,9 @@ def candidates():
         r = by.get(cid)
         if r and rv.get("verdict") == "keep":
             why = factory.blockers(r, rv, used)
+            level, risks = safety.clip(rv)
+            if level == safety.HIGH:  # new videos are built from lower-risk footage only
+                why = why + [f"risque TikTok élevé: {', '.join(risks)}"]
             if not why and not r.get("media_url") and not (ROOT.parent / "kickclips" / f"{r['id']}.mp4").exists():
                 why = ["source file not retrievable from here"]
             out.append({"id": cid, "creator": r["creator"], "category": r.get("category"), "what": rv.get("action_fr"),
@@ -132,6 +136,14 @@ def job_reviews():
     return review.apply_remote()
 
 
+def job_monitor():
+    import monitor
+    import states
+    result = monitor.run() if os.environ.get("YT_REFRESH_TOKEN") or analytics.laptop_token() else {"checks": 0, "alerts": ["no YouTube access"]}
+    odd = states.record(monitoring=P.lines(monitor.RESULTS))
+    return f"{result['checks']} checks; alerts: {result['alerts'] or 'none'}; unexpected state changes: {len(odd)}"
+
+
 def job_post_buffer():
     import buffer_post
     return buffer_post.run()
@@ -146,7 +158,7 @@ def job_verify_youtube():
 JOBS = {"approvals": job_approvals, "reviews": job_reviews, "calendar": job_calendar,
         "post_buffer": job_post_buffer, "verify_youtube": job_verify_youtube,
         "analytics_collect": job_analytics_collect, "analytics_report": job_analytics_report,
-        "produce": job_produce}  # last: rendering is slow and must never hold back approvals or posting
+        "monitor": job_monitor, "produce": job_produce}  # last: rendering is slow and must never hold back approvals or posting
 
 
 def run_jobs(state, over, only=None):
@@ -220,7 +232,11 @@ def alerts(state):
     out += [f"Public for over 24 h with {r['views']:.0f} view(s): {r['key']} ({p})" for (p, _), r in views.items()
             if r["views"] <= 1 and r.get("published_at") and r.get("source") == "youtube_api"
             and 24 <= (now() - analytics.parse(r["published_at"])).total_seconds() / 3600 <= 96]
-    return sorted(out)
+    import monitor
+    out += monitor.open_alerts()
+    out += [f"Upload without an answer, check before sending again: {i['id']} on {p}" for i in items for p in P.PLATFORMS
+            if i.get(f"{p}_uploading")]
+    return sorted(set(out))
 
 
 def notify(state, current):

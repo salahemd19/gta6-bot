@@ -60,7 +60,7 @@ def baked(item, platform):
 
 def eligible(item, platform, done, now):
     slot = P.when(item.get(f"slot_{platform}"))
-    return bool(P.kind(item.get(platform)) == "ready" and not P.gate(item) and slot and slot > now + dt.timedelta(minutes=3)
+    return bool(P.kind(item.get(platform)) == "ready" and not P.gate(item, platform) and not item.get(f"{platform}_uploading") and slot and slot > now + dt.timedelta(minutes=3)
                 and baked(item, platform) and not item.get(f"{platform}_buffer_id") and not P.clashes(item, done)
                 and P.package(item, platform).get("video_url"))
 
@@ -94,6 +94,27 @@ def remember(item_id, platform, post_id):
     P.save(P.MANIFEST, items)
 
 
+def flag(item_id, platform, value):
+    items = P.load(P.MANIFEST, [])
+    row = next(i for i in items if i["id"] == item_id)
+    if value:
+        row[f"{platform}_uploading"] = value
+    else:
+        row.pop(f"{platform}_uploading", None)
+    P.save(P.MANIFEST, items)
+
+
+def day_full(platform, slot):
+    """The poster's daily limit, counted on the Paris day, whatever the calendar assigned earlier."""
+    limit = P.cfg().get("daily_limit", {}).get(platform)
+    if not limit:
+        return False
+    day = P.when(slot).astimezone(P.tz()).date()
+    taken = sum(1 for i in P.load(P.MANIFEST, []) if P.kind(i.get(platform)) in P.DONE and (t := P.when(i.get(platform)))
+                and t.astimezone(P.tz()).date() == day)
+    return taken >= limit
+
+
 def schedule(found, now):
     items = P.load(P.MANIFEST, [])
     done = {p: [i for i in items if P.kind(i.get(p)) in P.DONE] for p in P.PLATFORMS}
@@ -103,9 +124,15 @@ def schedule(found, now):
         item = next(i for i in P.load(P.MANIFEST, []) if i["id"] == item_id)
         if p in full or P.clashes(item, done[p]):
             continue
+        if day_full(p, item[f"slot_{p}"]):
+            full.add(p)
+            continue
+        flag(item_id, p, now.isoformat(timespec="seconds"))  # UPLOADING: if we die now, it is not sent a second time
         try:
             post_id = create(post_input(item, p, found[p]))
         except (RuntimeError, requests.RequestException) as e:
+            if not isinstance(e, requests.RequestException):
+                flag(item_id, p, None)  # Buffer answered with a refusal, so nothing was created
             if "LimitReachedError" in str(e):  # queue full: not a failure, the video waits for a free place
                 full.add(p)
                 continue
@@ -113,6 +140,7 @@ def schedule(found, now):
             failed.append(f"{item_id} {p}: {str(e)[:80]}")
             continue
         remember(item_id, p, post_id)  # first, so a later error can never cause a second upload
+        flag(item_id, p, None)
         P.mark(item_id, p, "scheduled", at=item[f"slot_{p}"])
         done[p].append(item)
         sent.append(f"{item_id} {p}")

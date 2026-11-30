@@ -63,6 +63,10 @@
   "verify_youtube": {
    "retries": 3,
    "every_h": 0
+  },
+  "monitor": {
+   "retries": 2,
+   "every_h": 0
   }
  },
  "alert_after_failures": 2

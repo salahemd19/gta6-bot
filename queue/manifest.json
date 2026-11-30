@@ -284,7 +284,13 @@
   "youtube_url": "https://youtube.com/shorts/KDS7LLUlRWA",
   "tiktok_tries": 1,
   "feedback_applied": "approved",
-  "tiktok_url": "https://www.tiktok.com/@vicecity_intel1/video/7712806777653333270"
+  "tiktok_url": "https://www.tiktok.com/@vicecity_intel1/video/7712806777653333270",
+  "restricted": {
+   "tiktok": {
+    "evidence": "TikTok Studio, 30/11/2026 : « Cette vidéo n'est pas éligible à la recommandation dans le fil Pour toi »",
+    "at": "2026-11-30T14:08:29+00:00"
+   }
+  }
  },
  {
   "id": "20261126-1033-razzgo-clip01",
@@ -753,7 +759,13 @@
   "slot_tiktok": "2026-11-27T14:05+00:00",
   "youtube_url": "https://youtube.com/shorts/80zl3VaEdys",
   "feedback_applied": "approved",
-  "tiktok_url": "https://www.tiktok.com/@vicecity_intel1/video/7712802082583055638"
+  "tiktok_url": "https://www.tiktok.com/@vicecity_intel1/video/7712802082583055638",
+  "restricted": {
+   "tiktok": {
+    "evidence": "TikTok Studio, 30/11/2026 : « Cette vidéo n'est pas éligible à la recommandation dans le fil Pour toi »",
+    "at": "2026-11-30T14:08:29+00:00"
+   }
+  }
  },
  {
   "id": "vci-20261127-100525",

@@ -179,6 +179,8 @@ def problems(cid, v, rec):
         return None if isinstance(v.get("reason"), str) and 0 < len(v["reason"]) <= 200 else "a rejection needs a short reason"
     if v.get("verdict") != "keep":
         return "verdict must be keep or reject"
+    if "risk" in v and not (isinstance(v["risk"], dict) and all(isinstance(x, bool) for x in v["risk"].values())):
+        return "risk must be an object of true/false values"
     if rec.get("state") != "active" or rec.get("used_in"):
         return "clip is not available (rejected, expired or already used)"
     action = v.get("action_fr")

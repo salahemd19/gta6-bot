@@ -12,12 +12,15 @@ approve, upload, label issues or change any file other than the one verdict file
    inventory screen for most of the moment, car or clothes showcase, facecam or talking, calm walking or driving, nothing
    happens, any nudity or sexual content, extreme gore, too dark or unreadable, or the same scene as another clip.
    Be strict: when unsure, reject.
-   KEEP only clear action a viewer understands without sound (crash, chase, shootout, explosion, stunt, robbery).
+   KEEP only clear action a viewer understands without sound (crash, chase, stunt, explosion).
    Describe in French only what is visible; never invent events, names or outcomes.
 5. Write verdicts/latest.json, a JSON object keyed by clip id:
    reject: {"verdict": "reject", "reason": "..."}
    keep: {"verdict": "keep", "action_fr": "<one sentence>", "hooks_fr": ["<3 hooks in capitals, 48 characters max, true
    to the footage>"], "category": "<one of queue.json categories>", "strength": <1-10>, "window": [<start s>, <end s>]}
+   Every keep must also carry "risk", judged from the frames inside the window, true when visible, true when unsure:
+   {"weapons": b, "gunfire": b, "blood": b, "violence_on_person": b, "sexual": b, "explosion": b, "fight_or_crime": b}.
+   Prefer keeping moments without weapons, blood or people being hit (vehicle stunts and crashes).
    "window" is 6 to 12 seconds, starting 1 to 4 seconds before the key moment (videos show only the first 6.5 seconds of
    it, so the key moment must be inside them), skipping any menu, map or dead time.
 6. Publish only that file on the branch claude/review-verdicts:

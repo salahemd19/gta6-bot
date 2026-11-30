@@ -19,12 +19,13 @@ import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import publisher as P  # noqa: E402
+import safety  # noqa: E402
 
 OVERRIDES = P.ROOT / "config" / "overrides.json"
 REPO = os.environ.get("GITHUB_REPOSITORY", "salahemd19/gta6-bot")
 MAX_UPLOAD = 49 * 1024 * 1024
 HELP = ("Boutons sous chaque vidéo : ✅ Publier ou ❌ Rejeter.\n/statut : programme du jour et vidéos en attente\n"
-        "/pause : arrête toute l'automatisation\n/reprendre : la relance")
+        "forcer N : autorise sur TikTok une vidéo à risque élevé\n/pause : arrête toute l'automatisation\n/reprendre : la relance")
 
 
 def configured():
@@ -66,6 +67,11 @@ def caption(item):
         lines.append(f"Catégorie : {item['category']}")
     if item.get("duration_s"):
         lines.append(f"Durée : {item['duration_s']:.0f} s")
+    level, why = safety.assess(item)
+    mark = {"SAFE": "🟢", "REVIEW_REQUIRED": "🟠", "HIGH_RISK": "🔴", "RESTRICTED": "⛔"}[level]
+    lines.append(f"{mark} Risque TikTok : {level}" + (f"\n{'; '.join(why)[:300]}" if why else ""))
+    if level == safety.HIGH:
+        lines.append(f"Publier = YouTube seulement. Pour TikTok aussi, envoyer : forcer {item['issue']}")
     lines.append(f"https://github.com/{REPO}/issues/{item['issue']}")
     return "\n".join(lines)[:1000]
 
@@ -135,7 +141,9 @@ def decide(issue, approve):
     item = next(i for i in P.load(P.MANIFEST, []) if i.get("issue") == issue)
     slots = [f"{n} : {paris(item[f'slot_{p}'])}" if item.get(f"slot_{p}") else f"{n} : pas encore de créneau"
              for p, n in (("youtube", "YouTube"), ("tiktok", "TikTok"))]
-    return f"✅ Vidéo {issue} approuvée.\n" + "\n".join(slots)
+    stop = safety.blockers(item, "tiktok")
+    warn = f"\n🔴 TikTok bloqué : {stop[0]}\nPour l'autoriser : forcer {issue}" if stop else ""
+    return f"✅ Vidéo {issue} approuvée.\n" + "\n".join(slots) + warn
 
 
 def status():
@@ -187,6 +195,13 @@ def handle(update):
         return None
     if words[0] in ("ok", "non") and len(words) == 2 and words[1].isdigit():
         answer = decide(int(words[1]), words[0] == "ok")
+    elif words[0] == "forcer" and len(words) == 2 and words[1].isdigit():
+        try:
+            safety.override(int(words[1]), "accepté par le propriétaire sur Telegram")
+            P.plan()
+            answer = f"Vidéo {words[1]} : TikTok autorisé par toi malgré le risque. TikTok peut quand même la restreindre."
+        except SystemExit as e:
+            answer = f"Impossible : {e}"
     elif words[0] in ("/statut", "/status"):
         answer = status()
     elif words[0] in ("/pause", "/reprendre"):

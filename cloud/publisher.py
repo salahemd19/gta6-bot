@@ -75,9 +75,13 @@ def when(status):
     return t if t.tzinfo else t.replace(tzinfo=UTC)
 
 
-def gate(item):
-    """Why this item may not be published (empty list = allowed once the owner approved it)."""
+def gate(item, platform=None):
+    """Why this item may not be published (empty list = allowed once the owner approved it). With a platform, the
+    content safety rules for sending it there apply too."""
     why = []
+    if platform:
+        import safety
+        why += safety.blockers(item, platform)
     if item.get("rights", "unverified") not in RIGHTS:
         why.append(f"rights {item.get('rights', 'unverified')}")
     if item.get("authenticity") in ("unresolved", "not_gta6"):
@@ -156,14 +160,14 @@ def plan(days=3, dry=False, now=None):
     cal = {"generated": now.isoformat(timespec="minutes"), "level": conf["level"], "timezone": conf["timezone"],
            "platforms": {}, "blocked": [], "waiting_approval": [], "missed": []}
     for p in PLATFORMS:
-        cap = conf["levels"][p][conf["level"]]
+        cap = min(conf["levels"][p][conf["level"]], conf.get("daily_limit", {}).get(p, 10**6))
         done = [i for i in items if kind(i.get(p)) in DONE]
         ready = []
         for i in items:
             k = kind(i.get(p))
             if k not in ("ready", "review"):
                 continue
-            why = gate(i) or ([c] if (c := clashes(i, done)) else [])
+            why = gate(i, p) or ([c] if (c := clashes(i, done)) else [])
             if why:
                 cal["blocked"].append({"id": i["id"], "platform": p, "why": "; ".join(why)})
             elif k == "review":
@@ -266,7 +270,7 @@ def mark(item_id, platform, state, url=None, error=None, at=None):
     if not i:
         raise SystemExit(f"unknown item {item_id}")
     if state in DONE:
-        why = gate(i)
+        why = gate(i, platform if state == "scheduled" else None)  # a confirmed fact is always recorded
         if kind(i.get(platform)) == "review":
             why.append("not approved yet")
         if why:
