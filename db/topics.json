@@ -2,7 +2,7 @@
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 7,
-  "previous_24h": 12,
+  "previous_24h": 9,
   "news_24h": 27,
   "examples": [
    {
@@ -26,13 +26,13 @@
     "url": "https://kick.com/barto02/clips/clip_01M8N2MKMDQKG8DZJW2VEY02WK"
    }
   ],
-  "trend": 0.62
+  "trend": 0.8
  },
  "races": {
   "pillar": "RACING & VEHICLES",
   "last_24h": 3,
   "previous_24h": 6,
-  "news_24h": 2,
+  "news_24h": 3,
   "examples": [
    {
     "title": "Carrera Parte 2",
@@ -51,9 +51,9 @@
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 8,
-  "previous_24h": 10,
-  "news_24h": 16,
+  "last_24h": 10,
+  "previous_24h": 9,
+  "news_24h": 15,
   "examples": [
    {
     "title": "fire boat ride ",
@@ -76,12 +76,12 @@
     "url": "https://kick.com/kenai/clips/clip_01M8MSR2E0MHW82AV8YX78M6D8"
    }
   ],
-  "trend": 0.82
+  "trend": 1.1
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
   "last_24h": 2,
-  "previous_24h": 4,
+  "previous_24h": 0,
   "news_24h": 5,
   "examples": [
    {
@@ -93,21 +93,17 @@
     "url": "https://kick.com/gabepeixe/clips/clip_01M8M8BM64M7FJG3VSAAK439E0"
    }
   ],
-  "trend": 0.6
+  "trend": 3.0
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 49,
-  "previous_24h": 76,
+  "last_24h": 50,
+  "previous_24h": 65,
   "news_24h": 0,
   "examples": [
    {
     "title": "These crash cams are funny",
     "url": "https://kick.com/levelup-ruben/clips/clip_01M8C2Q4CWYQPMQJ4ZW2ZHPP2R"
-   },
-   {
-    "title": "GTA WTF ",
-    "url": "https://kick.com/sweeneybomb/clips/clip_01M8K9WQ5C93FKDYZFDQX9TJ7A"
    },
    {
     "title": "Funny moment",
@@ -120,15 +116,19 @@
    {
     "title": "Car chase in GTA VI. Failed the first time tho 😅",
     "url": "https://kick.com/playertwoandyou/clips/clip_01M8KCWS8NP8CZG4ZX65CH1P05"
+   },
+   {
+    "title": "I TRIED TO STEAL THIS CAR AND GOT WASTED LOL ",
+    "url": "https://kick.com/ideadbody/clips/clip_01M8KH38KR64Q7RDR713NCHZZ1"
    }
   ],
-  "trend": 0.65
+  "trend": 0.77
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 13,
-  "previous_24h": 15,
-  "news_24h": 2,
+  "last_24h": 15,
+  "previous_24h": 14,
+  "news_24h": 1,
   "examples": [
    {
     "title": "Crazy okay that's",
@@ -151,7 +151,7 @@
     "url": "https://kick.com/hyperfate88/clips/clip_01M8M1ZY2JY62Y3H6NX79XEDZW"
    }
   ],
-  "trend": 0.88
+  "trend": 1.07
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
@@ -164,10 +164,6 @@
     "url": "https://kick.com/rdjohanx/clips/clip_01M8C2APVZW9E7ABRK4PD819X3"
    },
    {
-    "title": "Npc gangster ",
-    "url": "https://kick.com/kaneljoseph/clips/clip_01M8K9PX1F48NRKSA0Y8NXR82C"
-   },
-   {
     "title": "Eating like an animal in the gym",
     "url": "https://kick.com/jack/clips/clip_01M8KMHPNHX068JEB2YBGM89ST"
    },
@@ -178,15 +174,19 @@
    {
     "title": "Alligators on My Face",
     "url": "https://kick.com/anthonyz/clips/clip_01M8KY89ME36WMAK72YYDKRJQH"
+   },
+   {
+    "title": "who taught these npcs to drive 😭",
+    "url": "https://kick.com/bryqnz/clips/clip_01M8KXNC2DR432EM0Q87BEN6RQ"
    }
   ],
   "trend": 1.11
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 16,
-  "previous_24h": 12,
-  "news_24h": 17,
+  "last_24h": 17,
+  "previous_24h": 9,
+  "news_24h": 16,
   "examples": [
    {
     "title": "Money gun? What is that?",
@@ -209,6 +209,6 @@
     "url": "https://kick.com/grinch/clips/clip_01M8KRHCZVT9V77SC37XZ9KNYH"
    }
   ],
-  "trend": 1.31
+  "trend": 1.8
  }
 }
