@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T13:56+00:00",
+ "generated": "2026-11-30T14:09+00:00",
  "level": 0,
  "timezone": "Europe/Paris",
  "platforms": {
@@ -88,66 +88,18 @@
       {
        "local": "12:30",
        "utc": "2026-12-02T11:30+00:00",
+       "window": "fixed",
        "id": "vci-20261130-131632",
-       "window": "lunch",
-       "status": "assigned",
-       "title": "FUSILLADE DANS UNE CASSE AUTO 😱 GTA 6 #Shorts",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261130-131632_youtube.mp4",
-        "title": "FUSILLADE DANS UNE CASSE AUTO 😱 GTA 6 #Shorts",
-        "description": "Un pick-up traverse un marais puis un alligator s'approche d'un personnage dans l'eau, écran rouge de défaite.\nTon préféré ? Dis-le en commentaire 👇\n🎥 Créateurs (Kick) : sinbadx98, v1xenbeast, davyjones\nVoix : Piper, voix fr_FR-siwis (corpus SIWIS, CC BY 4.0)\n#GTA6 #GTAVI #GTA6FR #Shorts",
-        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-drift",
-         "title": "VCI Drift",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": []
-        }
-       }
+       "status": "scheduled",
+       "title": "FUSILLADE DANS UNE CASSE AUTO 😱 GTA 6 #Shorts"
       },
       {
        "local": "20:15",
        "utc": "2026-12-02T19:15+00:00",
-       "window": "evening",
+       "window": "fixed",
        "id": "vci-20261130-131850",
-       "status": "assigned",
-       "title": "IL TAMPONNE UN PICK-UP EN PLEIN CARREFOUR 😱 GTA 6 #Shorts",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261130-131850_youtube.mp4",
-        "title": "IL TAMPONNE UN PICK-UP EN PLEIN CARREFOUR 😱 GTA 6 #Shorts",
-        "description": "Une voiture verte percute violemment un panneau devant l'opéra puis repart abîmée.\nTu le conduirais ? 👇\n🎥 Créateurs (Kick) : gattouz0, bistecone, madpatart\nVoix : Piper, voix fr_FR-siwis (corpus SIWIS, CC BY 4.0)\n#GTA6 #GTAVI #GTA6FR #Shorts",
-        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-heist",
-         "title": "VCI Heist",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": []
-        }
-       }
+       "status": "scheduled",
+       "title": "IL TAMPONNE UN PICK-UP EN PLEIN CARREFOUR 😱 GTA 6 #Shorts"
       }
      ]
     }
@@ -265,27 +217,27 @@
    "why": "no free slot or same footage already planned"
   },
   {
-   "id": "vci-20261127-221225",
-   "platform": "tiktok",
-   "why": "no free slot or same footage already planned"
-  },
-  {
    "id": "vci-20261128-160344",
    "platform": "tiktok",
-   "why": "no free slot or same footage already planned"
+   "why": "risque TikTok élevé (2koldsnipz : aucune évaluation visuelle des risques; elexetube : violence contre une personne; fitddiva : aucune évaluation visuelle des risques)"
   },
   {
    "id": "vci-20261128-191407",
    "platform": "tiktok",
-   "why": "no free slot or same footage already planned"
+   "why": "risque TikTok élevé (bruninhogamer1 : aucune évaluation visuelle des risques; zaptomark : aucune évaluation visuelle des risques; 6ubble : violence contre une personne)"
   },
   {
    "id": "vci-20261130-131632",
    "platform": "tiktok",
-   "why": "no free slot or same footage already planned"
+   "why": "risque TikTok élevé (sinbadx98 : arme visible; sinbadx98 : tirs; sinbadx98 : explosion ou incendie; v1xenbeast : aucune évaluation visuelle des risques; davyjones : sang; titre : ar)"
   },
   {
    "id": "vci-20261130-131850",
+   "platform": "tiktok",
+   "why": "risque TikTok élevé (gattouz0 : aucune évaluation visuelle des risques; bistecone : violence contre une personne; madpatart : aucune évaluation visuelle des risques)"
+  },
+  {
+   "id": "vci-20261127-221225",
    "platform": "tiktok",
    "why": "no free slot or same footage already planned"
   }
