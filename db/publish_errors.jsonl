@@ -1,2 +1,11 @@
 {"at": "2026-11-27T10:54:32+00:00", "type": "publish_failed", "id": "20261126-1033-ac7ionman-clip01", "platform": "tiktok", "error": "failed (retry 1/3): no TikTok chaos track left in library (both used on last 2 videos)"}
 {"at": "2026-11-28T13:33:12+00:00", "type": "missed_slot", "id": "engine-20261126-2225-2", "platform": "tiktok", "slot": "2026-11-28T12:00:00+00:00", "action": "rescheduled"}
+{"at": "2026-11-30T08:13:03+00:00", "type": "missed_slot", "id": "vci-20261127-221225", "platform": "youtube", "slot": "2026-11-29T11:30:00+00:00", "action": "rescheduled"}
+{"at": "2026-11-30T08:13:03+00:00", "type": "missed_slot", "id": "vci-20261127-221449", "platform": "youtube", "slot": "2026-11-28T20:55:00+00:00", "action": "rescheduled"}
+{"at": "2026-11-30T08:13:03+00:00", "type": "missed_slot", "id": "vci-20261128-013508", "platform": "youtube", "slot": "2026-11-28T19:45:00+00:00", "action": "rescheduled"}
+{"at": "2026-11-30T08:13:03+00:00", "type": "missed_slot", "id": "vci-20261128-013722", "platform": "youtube", "slot": "2026-11-28T18:40:00+00:00", "action": "rescheduled"}
+{"at": "2026-11-30T08:13:03+00:00", "type": "missed_slot", "id": "vci-20261128-082345", "platform": "youtube", "slot": "2026-11-28T17:30:00+00:00", "action": "rescheduled"}
+{"at": "2026-11-30T08:13:03+00:00", "type": "missed_slot", "id": "vci-20261127-221449", "platform": "tiktok", "slot": "2026-11-29T19:15:00+00:00", "action": "rescheduled"}
+{"at": "2026-11-30T08:13:03+00:00", "type": "missed_slot", "id": "vci-20261128-013508", "platform": "tiktok", "slot": "2026-11-29T16:00:00+00:00", "action": "rescheduled"}
+{"at": "2026-11-30T08:13:03+00:00", "type": "missed_slot", "id": "vci-20261128-013722", "platform": "tiktok", "slot": "2026-11-29T11:30:00+00:00", "action": "rescheduled"}
+{"at": "2026-11-30T08:13:03+00:00", "type": "missed_slot", "id": "vci-20261128-082345", "platform": "tiktok", "slot": "2026-11-28T19:15:00+00:00", "action": "rescheduled"}
