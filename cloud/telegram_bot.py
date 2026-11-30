@@ -204,6 +204,10 @@ def handle_updates(listen=0):
         wait = max(0, min(50, int(end - time.time())))
         updates = call("getUpdates", http_timeout=wait + 30, timeout=wait,
                        allowed_updates=json.dumps(["message", "callback_query"]))
+        for u in updates:  # shape only, never the content
+            src = (u.get("callback_query") or u.get("message") or {})
+            who = str((src.get("from") or {}).get("id"))
+            print("update", u["update_id"], "button" if "callback_query" in u else "message", "owner" if who == owner() else "someone else")
         next_offset, failed = None, None
         for u in updates:
             try:
@@ -227,6 +231,8 @@ def handle_updates(listen=0):
 def run(listen=0):
     if not configured():
         return "not connected (run tools/connect_telegram.py)"
+    info = call("getWebhookInfo")
+    print("bot", call("getMe").get("username"), "| webhook set:", bool(info.get("url")), "| waiting updates:", info.get("pending_update_count"))
     sent = send_requests()
     answers = handle_updates(listen)
     return f"sent {sent or 'nothing'}; {len(answers)} answers applied"

@@ -3,7 +3,11 @@ name: telegram-approvals
 on:
   schedule:
     - cron: "*/10 * * * *"
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      listen:
+        description: "seconds to wait for answers"
+        default: "60"
 permissions:
   contents: write
   issues: write
@@ -23,10 +27,11 @@ jobs:
       - run: pip install requests tzdata
       - name: Send requests and apply answers
         env:
+          PYTHONUNBUFFERED: "1"
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           GH_TOKEN: ${{ github.token }}
-        run: python cloud/telegram_bot.py run --listen 60
+        run: python cloud/telegram_bot.py run --listen ${{ github.event.inputs.listen || '240' }}
       - name: Save decisions
         if: always()
         run: |

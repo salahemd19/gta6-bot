@@ -31,7 +31,7 @@ class Bot(unittest.TestCase):
             self.calls.append((method, data))
             if method == "getUpdates":
                 return [u for u in self.updates if u["update_id"] >= data.get("offset", 0)]
-            return {"message_id": 5}
+            return {"message_id": 5, "username": "b"}
         T.call = call
         T.label = lambda issue, approve: self.labels.append((issue, approve))
         P.save(P.MANIFEST, [{"id": "v", "issue": 15, "title": "T", "rights": "licensed", "sources": [{"content_id": "c"}],
