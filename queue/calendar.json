@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T17:22+00:00",
+ "generated": "2026-11-30T19:25+00:00",
  "level": 0,
  "timezone": "Europe/Paris",
  "platforms": {
@@ -229,7 +229,7 @@
   {
    "id": "vci-20261130-131632",
    "platform": "tiktok",
-   "why": "risque TikTok élevé (sinbadx98 : arme visible; sinbadx98 : tirs; sinbadx98 : explosion ou incendie; v1xenbeast : aucune évaluation visuelle des risques; davyjones : sang; titre : ar)"
+   "why": "risque TikTok élevé (sinbadx98 : arme visible; sinbadx98 : tirs; sinbadx98 : explosion ou incendie; v1xenbeast : aucune évaluation visuelle des risques; davyjones : sang; titre : ti)"
   },
   {
    "id": "vci-20261130-131850",
@@ -242,6 +242,19 @@
    "why": "no free slot or same footage already planned"
   }
  ],
- "waiting_approval": [],
+ "waiting_approval": [
+  {
+   "id": "vci-20261130-172219",
+   "platform": "youtube",
+   "issue": 30,
+   "title": "LA VOITURE PREND FEU EN PLEINE COURSE 😱 GTA 6 #Shorts"
+  },
+  {
+   "id": "vci-20261130-172219",
+   "platform": "tiktok",
+   "issue": 30,
+   "title": "LA VOITURE PREND FEU EN PLEINE COURSE 😱 GTA 6 #Shorts"
+  }
+ ],
  "missed": []
 }

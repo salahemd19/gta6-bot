@@ -2243,5 +2243,15 @@
    "fight_or_crime": false
   },
   "by": "Cloud Claude review 2026-11-30"
+ },
+ "VCI-148f1714f5": {
+  "verdict": "reject",
+  "reason": "Facecam, marche calme, rien ne se passe",
+  "by": "Cloud Claude review 2026-11-30"
+ },
+ "VCI-e63e6dc2f4": {
+  "verdict": "reject",
+  "reason": "Facecam, moto calme, scène peu lisible",
+  "by": "Cloud Claude review 2026-11-30"
  }
 }
