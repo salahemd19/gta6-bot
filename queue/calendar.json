@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T13:16+00:00",
+ "generated": "2026-11-30T13:30+00:00",
  "level": 0,
  "timezone": "Europe/Paris",
  "platforms": {
@@ -36,72 +36,18 @@
       {
        "local": "19:40",
        "utc": "2026-11-30T18:40+00:00",
+       "window": "fixed",
        "id": "vci-20261128-013508",
-       "window": "evening",
-       "status": "assigned",
-       "title": "LA VOITURE FAIT UN TONNEAU 😱 GTA 6 #Shorts",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261128-013508_youtube.mp4",
-        "title": "LA VOITURE FAIT UN TONNEAU 😱 GTA 6 #Shorts",
-        "description": "Une piétonne est percutée par un SUV et projetée en l'air dans un carrefour.\nTon préféré ? Dis-le en commentaire 👇\n🎥 Créateurs (Kick) : rassellsixx97, czechcloud, kathe-exe\nVoix : Piper, voix fr_FR-siwis (corpus SIWIS, CC BY 4.0)\n#GTA6 #GTAVI #GTA6FR #Shorts",
-        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
-        "music": {
-         "mode": "add in the YouTube Studio editor",
-         "id": "ytal-survival-mode",
-         "title": "Survival Mode",
-         "artist": "Blue Deer Studio",
-         "source": "YouTube Audio Library",
-         "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bibliothèque audio YouTube', seen 2026-11-26",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "PENDING",
-          "reels": "PENDING"
-         },
-         "attribution": "CHECK: open the track's licence icon in Studio; if attribution is required, paste it in the description",
-         "conditions": "Use in videos only; never re-distribute the audio file. Other platforms are not covered until verified.",
-         "monetization": "YouTube: allowed under the YouTube Audio Library terms; elsewhere not verified",
-         "alternatives": [
-          "Ego Chall - Blue Deer Studio",
-          "Mirror Mirror - Anno Domini Beats"
-         ]
-        }
-       }
+       "status": "scheduled",
+       "title": "LA VOITURE FAIT UN TONNEAU 😱 GTA 6 #Shorts"
       },
       {
        "local": "20:45",
        "utc": "2026-11-30T19:45+00:00",
+       "window": "fixed",
        "id": "vci-20261128-013722",
-       "window": "evening",
-       "status": "assigned",
-       "title": "BRAQUAGE : ÇA EXPLOSE ! 😱 GTA 6 #Shorts",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261128-013722_youtube.mp4",
-        "title": "BRAQUAGE : ÇA EXPLOSE ! 😱 GTA 6 #Shorts",
-        "description": "Une bagarre à mains nues éclate sur un trottoir, près d'une voiture verte : le personnage se retrouve face à plusieurs hommes.\nTon préféré ? Dis-le en commentaire 👇\n🎥 Créateurs (Kick) : madix01, nickordok, jrocktvv\nVoix : Piper, voix fr_FR-siwis (corpus SIWIS, CC BY 4.0)\n#GTA6 #GTAVI #GTA6FR #Shorts",
-        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
-        "music": {
-         "mode": "add in the YouTube Studio editor",
-         "id": "ytal-mirror-mirror",
-         "title": "Mirror Mirror",
-         "artist": "Anno Domini Beats",
-         "source": "YouTube Audio Library",
-         "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bibliothèque audio YouTube', seen 2026-11-26",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "PENDING",
-          "reels": "PENDING"
-         },
-         "attribution": "CHECK: open the track's licence icon in Studio; if attribution is required, paste it in the description",
-         "conditions": "Use in videos only; never re-distribute the audio file. Other platforms are not covered until verified.",
-         "monetization": "YouTube: allowed under the YouTube Audio Library terms; elsewhere not verified",
-         "alternatives": [
-          "Ego Chall - Blue Deer Studio",
-          "Comin Wit It - Anno Domini Beats"
-         ]
-        }
-       }
+       "status": "scheduled",
+       "title": "BRAQUAGE : ÇA EXPLOSE ! 😱 GTA 6 #Shorts"
       },
       {
        "local": "21:55",
@@ -310,62 +256,18 @@
       {
        "local": "17:00",
        "utc": "2026-11-30T16:00+00:00",
+       "window": "fixed",
        "id": "vci-20261128-082345",
-       "window": "tiktok_priority",
-       "status": "assigned",
-       "title": "UNE VOITURE PREND FEU EN PLEINE RUE 😱 GTA 6 #Shorts",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261128-082345_tiktok.mp4",
-        "caption": "UNE VOITURE PREND FEU EN PLEINE RUE 😱 GTA 6 Ton préféré ? Dis-le en commentaire 👇 🎥 iamqueenzak, kamikaze_evil, ricodoubler (Kick) #GTA6 #GTA6FR #GTAVI #pourtoi",
-        "music": {
-         "mode": "add in TikTok's sound picker",
-         "id": "tt-metamorphosis-interworld",
-         "title": "METAMORPHOSIS",
-         "artist": "INTERWORLD",
-         "source": "TikTok in-app sound library (TikTok Studio editor, 26 Nov 2026)",
-         "licence": "Offered in TikTok's sound picker for this account",
-         "permitted": "IN_APP_ONLY",
-         "platforms": {
-          "youtube": "NOT_APPROVED",
-          "tiktok": "IN_APP_ONLY",
-          "reels": "PENDING"
-         },
-         "attribution": "Shown automatically by TikTok",
-         "conditions": "Never embed in the uploaded video file",
-         "monetization": "Not cleared outside TikTok",
-         "alternatives": []
-        }
-       }
+       "status": "scheduled",
+       "title": "UNE VOITURE PREND FEU EN PLEINE RUE 😱 GTA 6 #Shorts"
       },
       {
        "local": "20:15",
        "utc": "2026-11-30T19:15+00:00",
+       "window": "fixed",
        "id": "vci-20261127-221449",
-       "window": "evening",
-       "status": "assigned",
-       "title": "L'HÉLICO FINIT DANS LES ARBRES 😱 GTA 6 #Shorts",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261127-221449_tiktok.mp4",
-        "caption": "L'HÉLICO FINIT DANS LES ARBRES 😱 GTA 6 Ton préféré ? Dis-le en commentaire 👇 🎥 splitsouldoesthings, soyneiler, gorlaios (Kick) #GTA6 #GTA6FR #GTAVI #pourtoi",
-        "music": {
-         "mode": "add in TikTok's sound picker",
-         "id": "tt-tokyo-drift-phonkazo",
-         "title": "Tokyo Drift",
-         "artist": "PHONKAZO",
-         "source": "TikTok in-app sound library (seen in TikTok Studio editor, 26 Nov 2026)",
-         "licence": "Offered in TikTok's sound picker for this account",
-         "permitted": "IN_APP_ONLY",
-         "platforms": {
-          "youtube": "NOT_APPROVED",
-          "tiktok": "IN_APP_ONLY",
-          "reels": "PENDING"
-         },
-         "attribution": "Shown automatically by TikTok",
-         "conditions": "Never embed in the uploaded video file",
-         "monetization": "Not cleared outside TikTok",
-         "alternatives": []
-        }
-       }
+       "status": "scheduled",
+       "title": "L'HÉLICO FINIT DANS LES ARBRES 😱 GTA 6 #Shorts"
       }
      ]
     },
@@ -497,6 +399,31 @@
    "why": "no free slot or same footage already planned"
   }
  ],
- "waiting_approval": [],
+ "waiting_approval": [
+  {
+   "id": "vci-20261130-131632",
+   "platform": "youtube",
+   "issue": 28,
+   "title": "FUSILLADE DANS UNE CASSE AUTO 😱 GTA 6 #Shorts"
+  },
+  {
+   "id": "vci-20261130-131850",
+   "platform": "youtube",
+   "issue": 29,
+   "title": "IL TAMPONNE UN PICK-UP EN PLEIN CARREFOUR 😱 GTA 6 #Shorts"
+  },
+  {
+   "id": "vci-20261130-131632",
+   "platform": "tiktok",
+   "issue": 28,
+   "title": "FUSILLADE DANS UNE CASSE AUTO 😱 GTA 6 #Shorts"
+  },
+  {
+   "id": "vci-20261130-131850",
+   "platform": "tiktok",
+   "issue": 29,
+   "title": "IL TAMPONNE UN PICK-UP EN PLEIN CARREFOUR 😱 GTA 6 #Shorts"
+  }
+ ],
  "missed": []
 }
