@@ -2,8 +2,8 @@
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 7,
-  "previous_24h": 9,
-  "news_24h": 27,
+  "previous_24h": 7,
+  "news_24h": 26,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
@@ -26,13 +26,13 @@
     "url": "https://kick.com/barto02/clips/clip_01M8N2MKMDQKG8DZJW2VEY02WK"
    }
   ],
-  "trend": 0.8
+  "trend": 1.0
  },
  "races": {
   "pillar": "RACING & VEHICLES",
   "last_24h": 3,
   "previous_24h": 6,
-  "news_24h": 3,
+  "news_24h": 2,
   "examples": [
    {
     "title": "Carrera Parte 2",
@@ -52,13 +52,9 @@
  "vehicles": {
   "pillar": "RACING & VEHICLES",
   "last_24h": 10,
-  "previous_24h": 9,
+  "previous_24h": 10,
   "news_24h": 15,
   "examples": [
-   {
-    "title": "fire boat ride ",
-    "url": "https://kick.com/deeu2fly/clips/clip_01M8KCSXM7PKT76Q9SH35YTPSE"
-   },
    {
     "title": "I lost my aura after a bike crash",
     "url": "https://kick.com/crystalst/clips/clip_01M8KMHEF25WK77QTBVZ7TET2H"
@@ -74,9 +70,13 @@
    {
     "title": "Solo remolca cajeros, no coches",
     "url": "https://kick.com/kenai/clips/clip_01M8MSR2E0MHW82AV8YX78M6D8"
+   },
+   {
+    "title": "\" omour moto ma nfadlekch- ... \" ",
+    "url": "https://kick.com/staavo/clips/clip_01M8MWWFSYEVRAPPX2P6WBRKGC"
    }
   ],
-  "trend": 1.1
+  "trend": 1.0
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
@@ -97,8 +97,8 @@
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 50,
-  "previous_24h": 65,
+  "last_24h": 47,
+  "previous_24h": 67,
   "news_24h": 0,
   "examples": [
    {
@@ -107,33 +107,29 @@
    },
    {
     "title": "Funny moment",
-    "url": "https://kick.com/crystalst/clips/clip_01M8KDCJQ0AE8ZA7FJYDZB2M7Y"
+    "url": "https://kick.com/grinch/clips/clip_01M8KMH0RNRX0CXRZH5N2Q613Z"
    },
    {
-    "title": "LOL",
-    "url": "https://kick.com/cgeezy/clips/clip_01M8KCXFT6HRT43PFT82QW2RRW"
+    "title": "wait for jumpscare 💀",
+    "url": "https://kick.com/aman-gamingg/clips/clip_01M8KRMXM9DNQ8HE79W9CRQ1ER"
    },
    {
-    "title": "Car chase in GTA VI. Failed the first time tho 😅",
-    "url": "https://kick.com/playertwoandyou/clips/clip_01M8KCWS8NP8CZG4ZX65CH1P05"
+    "title": "Funny moment",
+    "url": "https://kick.com/jack/clips/clip_01M8KQPMFQDXS2ZBDXZHWD83WK"
    },
    {
-    "title": "I TRIED TO STEAL THIS CAR AND GOT WASTED LOL ",
-    "url": "https://kick.com/ideadbody/clips/clip_01M8KH38KR64Q7RDR713NCHZZ1"
+    "title": "jaja",
+    "url": "https://kick.com/lejota8/clips/clip_01M8KY6WSXXNGP6M7XJA3D320W"
    }
   ],
-  "trend": 0.77
+  "trend": 0.71
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 15,
+  "last_24h": 17,
   "previous_24h": 14,
   "news_24h": 1,
   "examples": [
-   {
-    "title": "Crazy okay that's",
-    "url": "https://kick.com/crystalst/clips/clip_01M8KG7XQG8HR5V2SN3TYAV6NX"
-   },
    {
     "title": "Blatantly Rage",
     "url": "https://kick.com/grinch/clips/clip_01M8KR8831T42YDJMWDC4RWFGK"
@@ -149,9 +145,13 @@
    {
     "title": "Streamers rage at game character",
     "url": "https://kick.com/hyperfate88/clips/clip_01M8M1ZY2JY62Y3H6NX79XEDZW"
+   },
+   {
+    "title": "karadeniz rage",
+    "url": "https://kick.com/erlizzy/clips/clip_01M8M4ZPEP5SQYDMN9FZ2P2CWZ"
    }
   ],
-  "trend": 1.07
+  "trend": 1.2
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
@@ -184,8 +184,8 @@
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 17,
-  "previous_24h": 9,
+  "last_24h": 19,
+  "previous_24h": 7,
   "news_24h": 16,
   "examples": [
    {
@@ -209,6 +209,6 @@
     "url": "https://kick.com/grinch/clips/clip_01M8KRHCZVT9V77SC37XZ9KNYH"
    }
   ],
-  "trend": 1.8
+  "trend": 2.5
  }
 }
