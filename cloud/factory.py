@@ -203,7 +203,7 @@ def cut(src, start, length, peak, tpl, flash, out, dark=False):
           f"eq=brightness=-0.22[bg];[b]crop='min(iw,ih*3/4)':ih,scale=1080:1440:flags=lanczos,{lift}{tpl['grade']},unsharp=5:5:0.7,"
           f"scale=w='trunc(540*(1+{z}*between(t,{p:.2f},{p + 0.8:.2f})))*2':h=-2:eval=frame,crop=1080:1440[fg];"
           f"[bg][fg]overlay=0:260{',fade=in:st=0:d=0.15:color=white' if flash else ''},format=yuv420p,setsar=1[v];"
-          f"[0:a]aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-16:TP=-2:LRA=11,aresample=48000,apad,"
+          f"[0:a]aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-16:TP=-2:LRA=11,aresample=48000,apad=whole_dur={length:.3f},"
           f"atrim=0:{length:.3f},afade=in:d=0.05,afade=out:st={length - 0.08:.3f}:d=0.08[a]")
     run(["ffmpeg", "-y", "-ss", f"{start:.3f}", "-t", f"{length:.3f}", "-i", src, "-filter_complex", vf, "-map", "[v]",
          "-map", "[a]", "-t", f"{length:.3f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-c:a", "pcm_s16le", out])
@@ -272,7 +272,7 @@ def export(work, base, total, voices, music, cuts, tpl, out):
     fc.append(f"{''.join(bed)}amix=inputs={len(bed)}:duration=first:normalize=0[bed]")
     base_a = "[bed]"
     if voice:  # speech on top: game and music duck while the narrator talks
-        fc.append(f"{''.join(voice)}amix=inputs={len(voice)}:duration=longest:normalize=0,apad,atrim=0:{total:.2f},asplit[vo][key]")
+        fc.append(f"{''.join(voice)}amix=inputs={len(voice)}:duration=longest:normalize=0,apad=whole_dur={total:.3f},atrim=0:{total:.3f},asplit[vo][key]")
         fc.append("[bed][key]sidechaincompress=threshold=0.02:ratio=8:attack=20:release=300[duck]")
         base_a, layers = "[duck]", layers + ["[vo]"]
     fc.append(f"{base_a}{''.join(layers)}amix=inputs={len(layers) + 1}:duration=first:normalize=0,"
