@@ -2,8 +2,8 @@
  "jobs": {
   "approvals": {
    "failures": 0,
-   "last_ok": "2026-11-30T13:34:40+00:00",
-   "result": "owner decisions applied",
+   "last_ok": "2026-11-30T13:41:49+00:00",
+   "result": "no new decision",
    "error": null
   },
   "produce": {
@@ -14,7 +14,7 @@
   },
   "calendar": {
    "failures": 0,
-   "last_ok": "2026-11-30T13:35:48+00:00",
+   "last_ok": "2026-11-30T13:41:58+00:00",
    "result": "youtube 6/6 today | tiktok 2/3 today",
    "error": null
   },
@@ -32,19 +32,19 @@
   },
   "reviews": {
    "failures": 0,
-   "last_ok": "2026-11-30T13:16:30+00:00",
-   "result": "1 verdicts recorded, 0 refused",
+   "last_ok": "2026-11-30T13:41:58+00:00",
+   "result": "no new verdict",
    "error": null
   },
   "post_buffer": {
    "failures": 0,
-   "last_ok": "2026-11-30T13:41:02+00:00",
-   "result": "scheduled ['vci-20261128-013508 tiktok', 'vci-20261128-013722 tiktok']; confirmed nothing; Buffer queue full for ['youtube'], waiting",
+   "last_ok": "2026-11-30T13:41:59+00:00",
+   "result": "scheduled nothing; confirmed nothing; Buffer queue full for ['youtube'], waiting",
    "error": null
   },
   "verify_youtube": {
    "failures": 0,
-   "last_ok": "2026-11-30T13:16:31+00:00",
+   "last_ok": "2026-11-30T13:41:59+00:00",
    "result": "nothing to verify",
    "error": null
   }
@@ -59,7 +59,7 @@
   "engine.yml": {
    "name": "Ingest and analysis",
    "health": "ok",
-   "age_h": 0.3,
+   "age_h": 0.4,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/46427363054"
   },
   "backup.yml": {
