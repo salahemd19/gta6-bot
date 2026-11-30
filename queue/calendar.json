@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T13:30+00:00",
+ "generated": "2026-11-30T13:35+00:00",
  "level": 0,
  "timezone": "Europe/Paris",
  "platforms": {
@@ -181,9 +181,33 @@
        "local": "21:55",
        "utc": "2026-12-01T20:55+00:00",
        "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261130-131850",
+       "status": "assigned",
+       "title": "IL TAMPONNE UN PICK-UP EN PLEIN CARREFOUR 😱 GTA 6 #Shorts",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261130-131850_youtube.mp4",
+        "title": "IL TAMPONNE UN PICK-UP EN PLEIN CARREFOUR 😱 GTA 6 #Shorts",
+        "description": "Une voiture verte percute violemment un panneau devant l'opéra puis repart abîmée.\nTu le conduirais ? 👇\n🎥 Créateurs (Kick) : gattouz0, bistecone, madpatart\nVoix : Piper, voix fr_FR-siwis (corpus SIWIS, CC BY 4.0)\n#GTA6 #GTAVI #GTA6FR #Shorts",
+        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-heist",
+         "title": "VCI Heist",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": []
+        }
+       }
       }
      ]
     },
@@ -195,9 +219,33 @@
        "local": "12:30",
        "utc": "2026-12-02T11:30+00:00",
        "window": "lunch",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261130-131632",
+       "status": "assigned",
+       "title": "FUSILLADE DANS UNE CASSE AUTO 😱 GTA 6 #Shorts",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261130-131632_youtube.mp4",
+        "title": "FUSILLADE DANS UNE CASSE AUTO 😱 GTA 6 #Shorts",
+        "description": "Un pick-up traverse un marais puis un alligator s'approche d'un personnage dans l'eau, écran rouge de défaite.\nTon préféré ? Dis-le en commentaire 👇\n🎥 Créateurs (Kick) : sinbadx98, v1xenbeast, davyjones\nVoix : Piper, voix fr_FR-siwis (corpus SIWIS, CC BY 4.0)\n#GTA6 #GTAVI #GTA6FR #Shorts",
+        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-drift",
+         "title": "VCI Drift",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": []
+        }
+       }
       },
       {
        "local": "15:05",
@@ -245,7 +293,7 @@
    "target": 8,
    "cap": 6,
    "filled_today": 6,
-   "empty_next_days": 7
+   "empty_next_days": 5
   },
   "tiktok": {
    "days": [
@@ -397,33 +445,18 @@
    "id": "vci-20261128-191407",
    "platform": "tiktok",
    "why": "no free slot or same footage already planned"
-  }
- ],
- "waiting_approval": [
-  {
-   "id": "vci-20261130-131632",
-   "platform": "youtube",
-   "issue": 28,
-   "title": "FUSILLADE DANS UNE CASSE AUTO 😱 GTA 6 #Shorts"
-  },
-  {
-   "id": "vci-20261130-131850",
-   "platform": "youtube",
-   "issue": 29,
-   "title": "IL TAMPONNE UN PICK-UP EN PLEIN CARREFOUR 😱 GTA 6 #Shorts"
   },
   {
    "id": "vci-20261130-131632",
    "platform": "tiktok",
-   "issue": 28,
-   "title": "FUSILLADE DANS UNE CASSE AUTO 😱 GTA 6 #Shorts"
+   "why": "no free slot or same footage already planned"
   },
   {
    "id": "vci-20261130-131850",
    "platform": "tiktok",
-   "issue": 29,
-   "title": "IL TAMPONNE UN PICK-UP EN PLEIN CARREFOUR 😱 GTA 6 #Shorts"
+   "why": "no free slot or same footage already planned"
   }
  ],
+ "waiting_approval": [],
  "missed": []
 }
