@@ -30,8 +30,8 @@
  },
  "races": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 6,
-  "previous_24h": 5,
+  "last_24h": 5,
+  "previous_24h": 6,
   "news_24h": 1,
   "examples": [
    {
@@ -55,13 +55,13 @@
     "url": "https://kick.com/lopera-as/clips/clip_01M8M4ZF6J5ZTV3ZSNANGHWV2P"
    }
   ],
-  "trend": 1.17
+  "trend": 0.86
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 8,
-  "previous_24h": 10,
-  "news_24h": 9,
+  "last_24h": 9,
+  "previous_24h": 9,
+  "news_24h": 10,
   "examples": [
    {
     "title": "trying to get on a plane from the airport",
@@ -84,7 +84,7 @@
     "url": "https://kick.com/crystalst/clips/clip_01M8KMHEF25WK77QTBVZ7TET2H"
    }
   ],
-  "trend": 0.82
+  "trend": 1.0
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
@@ -105,7 +105,7 @@
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 56,
+  "last_24h": 52,
   "previous_24h": 91,
   "news_24h": 0,
   "examples": [
@@ -114,28 +114,28 @@
     "url": "https://kick.com/levelup-ruben/clips/clip_01M8C2Q4CWYQPMQJ4ZW2ZHPP2R"
    },
    {
-    "title": "Funny moment",
-    "url": "https://kick.com/asmongold/clips/clip_01M8JARSE6C943XQS7NK706203"
+    "title": "jajaja",
+    "url": "https://kick.com/soyyorya/clips/clip_01M8JG559C7MZ69CNVCVG0E48A"
    },
    {
-    "title": "kkkkk",
-    "url": "https://kick.com/bistecone/clips/clip_01M8JARDHZPTH59AMAAY8G347Z"
+    "title": "o flagrante da gabi: tropeçar num gordo kkkkk",
+    "url": "https://kick.com/ggabimurphy/clips/clip_01M8JNRDECK1CF814PEYT3CAC3"
    },
    {
-    "title": "hahaha",
-    "url": "https://kick.com/hustletheengineer/clips/clip_01M8JANMT0BCM6VC3BWCY7DDK5"
+    "title": "NPC CRAZY LOL ",
+    "url": "https://kick.com/trusttheprocess816/clips/clip_01M8JNQD197XT34J50VF9HMRT4"
    },
    {
-    "title": "LOL",
-    "url": "https://kick.com/morecrown/clips/clip_01M8JAHW7N8N6DP3NCR58YJZF4"
+    "title": "jajaj",
+    "url": "https://kick.com/rdjavi/clips/clip_01M8JNHN5K29KAVD297PVS2BF1"
    }
   ],
-  "trend": 0.62
+  "trend": 0.58
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 15,
-  "previous_24h": 16,
+  "last_24h": 16,
+  "previous_24h": 14,
   "news_24h": 4,
   "examples": [
    {
@@ -159,7 +159,7 @@
     "url": "https://kick.com/crystalst/clips/clip_01M8KG7XQG8HR5V2SN3TYAV6NX"
    }
   ],
-  "trend": 0.94
+  "trend": 1.13
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
@@ -192,14 +192,10 @@
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 19,
+  "last_24h": 18,
   "previous_24h": 12,
-  "news_24h": 9,
+  "news_24h": 10,
   "examples": [
-   {
-    "title": "Lol heist gone WRONG",
-    "url": "https://kick.com/morecrown/clips/clip_01M8JAG3SBM5M55ACGX51NMH9H"
-   },
    {
     "title": "[DROPS 60FPS] MONEY MOVES ONLY - | Clip",
     "url": "https://kick.com/patgarburgar/clips/clip_01M8JZVPZG4SZZXJNTWXVJJYQ6"
@@ -215,8 +211,12 @@
    {
     "title": "HEIST HOUSE FIT CONTEST! ",
     "url": "https://kick.com/heisthousemiami/clips/clip_01M8JZA5ESGYSA9MWMWB8253T4"
+   },
+   {
+    "title": "Money gun? What is that?",
+    "url": "https://kick.com/grinch/clips/clip_01M8KKYPR88QRYE3BY6EBAC9B1"
    }
   ],
-  "trend": 1.54
+  "trend": 1.46
  }
 }
