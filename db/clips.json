@@ -490994,7 +490994,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-29T21:28:32+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -491036,8 +491036,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-29T23:07:27+00:00",
+  "state": "rejected",
+  "updated_at": "2026-11-30T01:42:15+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 17.6,
@@ -491234,7 +491234,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-11-29T23:05:25+00:00",
-  "viral_potential": 8.02
+  "viral_potential": 8.02,
+  "manual_state": true
  },
  "clip_01M8MK795XE8J4D4KW3RQQWY44": {
   "id": "clip_01M8MK795XE8J4D4KW3RQQWY44",
@@ -492353,7 +492354,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-29T21:28:33+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -492395,8 +492396,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-29T23:07:27+00:00",
+  "state": "rejected",
+  "updated_at": "2026-11-30T01:42:17+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 29.9,
@@ -492541,7 +492542,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-11-29T22:51:11+00:00",
-  "viral_potential": 7.62
+  "viral_potential": 7.62,
+  "manual_state": true
  },
  "clip_01M8MK42NTFHXVERMBYHV4SE7T": {
   "id": "clip_01M8MK42NTFHXVERMBYHV4SE7T",
@@ -495799,7 +495801,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-29T21:28:33+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -495841,8 +495843,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-29T23:07:27+00:00",
+  "state": "rejected",
+  "updated_at": "2026-11-30T01:42:17+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 20.5,
@@ -496039,7 +496041,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-11-29T23:07:27+00:00",
-  "viral_potential": 7.73
+  "viral_potential": 7.73,
+  "manual_state": true
  },
  "clip_01M8MJV3F5WTKDMT1A369J00C7": {
   "id": "clip_01M8MJV3F5WTKDMT1A369J00C7",
@@ -496932,7 +496935,7 @@
   "is_mature": true,
   "discovered_at": "2026-11-29T22:27:18+00:00",
   "status": "analysed",
-  "authenticity": "category_only",
+  "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -496953,9 +496956,10 @@
   "account_url": "https://kick.com/akroza2k",
   "clip_url": "https://clips.kick.com/clips/d6/clip_01M8MPJE3N9P89YECJ653GH0DC/playlist.m3u8",
   "authenticity_evidence": [
-   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)"
+   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)",
+   "Frame sheet reviewed 2026-11-30"
   ],
-  "category": "VIRAL MOMENTS & CHAOS",
+  "category": "RACING & VEHICLES",
   "subcategory": "",
   "description": "holy flip",
   "editorial_notes": "",
@@ -496974,7 +496978,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-11-29T23:07:28+00:00",
+  "updated_at": "2026-11-30T01:42:18+00:00",
   "metrics": {
    "motion": 31.5,
    "still": 0.0,
@@ -496995,11 +496999,11 @@
    "share_potential": 6.1,
    "clarity": 10.0,
    "french_relevance": 4.0,
-   "category": 8.0,
+   "category": 7.0,
    "source_quality": 5.6,
    "originality": null,
    "storytelling": null,
-   "total": 7.6,
+   "total": 7.56,
    "method": {
     "first_second": "measured",
     "hook_potential": "heuristic",
@@ -497011,12 +497015,12 @@
     "french_relevance": "heuristic",
     "category": "heuristic",
     "source_quality": "measured",
-    "originality": "not_assessed",
-    "storytelling": "not_assessed"
+    "originality": "review",
+    "storytelling": "review"
    },
    "coverage": 0.86,
    "model": "v2.0",
-   "reviewed": false
+   "reviewed": true
   },
   "analysis": {
    "start": 18.0,
@@ -497136,17 +497140,17 @@
   },
   "brief": {
    "treatment": "REACTION",
-   "series": "ALERTE LEONIDA",
-   "category": "VIRAL MOMENTS & CHAOS",
+   "series": "LE BANC D'ESSAI",
+   "category": "RACING & VEHICLES",
    "hooks": [
-    "IL N'AURAIT PAS DÛ FAIRE ÇA",
-    "ÇA DÉRAPE EN QUELQUES SECONDES",
-    "REGARDE JUSQU'À LA FIN"
+    "LA VOITURE FAIT UN TONNEAU !",
+    "CARNAGE SUR L'AUTOROUTE",
+    "ÇA PART EN VRILLE À 200 KM/H"
    ],
-   "best_hook": "IL N'AURAIT PAS DÛ FAIRE ÇA",
-   "title": "IL N'AURAIT PAS DÛ FAIRE ÇA 😱 GTA 6",
-   "description": "Un moment repéré en live sur GTA 6. Créateur : @akroza2k (Kick).",
-   "caption": "IL N'AURAIT PAS DÛ FAIRE ÇA 😱 Tu l'avais déjà vu ? Réponds en commentaire 👇 🎥 @akroza2k #GTA6 #GTA6FR #GTAVI #pourtoi",
+   "best_hook": "LA VOITURE FAIT UN TONNEAU !",
+   "title": "LA VOITURE FAIT UN TONNEAU ! 😱 GTA 6",
+   "description": "Sur l'autoroute, une voiture se retourne en plein vol et une autre rouge se fait percuter plus loin. Créateur : @akroza2k (Kick).",
+   "caption": "LA VOITURE FAIT UN TONNEAU ! 😱 Tu l'avais déjà vu ? Réponds en commentaire 👇 🎥 @akroza2k #GTA6 #GTA6FR #GTAVI #pourtoi",
    "narration": null,
    "cta": "Tu l'avais déjà vu ? Réponds en commentaire",
    "editing": [
@@ -497165,11 +497169,12 @@
     ],
     "tiktok": []
    },
-   "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
+   "needs_review": null
   },
   "analysed_at": "2026-11-29T23:00:17+00:00",
-  "viral_potential": 7.6,
-  "views_per_hour_recent": 0.0
+  "viral_potential": 7.56,
+  "views_per_hour_recent": 0.0,
+  "category_reviewed": true
  },
  "clip_01M8MPHYDEE6RE9K03SEG51KCA": {
   "id": "clip_01M8MPHYDEE6RE9K03SEG51KCA",
@@ -497378,7 +497383,7 @@
   "is_mature": true,
   "discovered_at": "2026-11-29T22:27:18+00:00",
   "status": "analysed",
-  "authenticity": "category_only",
+  "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -497399,7 +497404,8 @@
   "account_url": "https://kick.com/v1xenbeast",
   "clip_url": "https://clips.kick.com/clips/0c/clip_01M8MPHAT6M0YSCJEAVXNAXYAN/master.m3u8",
   "authenticity_evidence": [
-   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)"
+   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)",
+   "Frame sheet reviewed 2026-11-30"
   ],
   "category": "VIRAL MOMENTS & CHAOS",
   "subcategory": "",
@@ -497420,7 +497426,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-11-29T23:07:28+00:00",
+  "updated_at": "2026-11-30T01:42:15+00:00",
   "metrics": {
    "motion": 16.4,
    "still": 0.12,
@@ -497457,12 +497463,12 @@
     "french_relevance": "heuristic",
     "category": "heuristic",
     "source_quality": "measured",
-    "originality": "not_assessed",
-    "storytelling": "not_assessed"
+    "originality": "review",
+    "storytelling": "review"
    },
    "coverage": 0.86,
    "model": "v2.0",
-   "reviewed": false
+   "reviewed": true
   },
   "analysis": {
    "start": 6.5,
@@ -497558,14 +497564,14 @@
    "series": "ALERTE LEONIDA",
    "category": "VIRAL MOMENTS & CHAOS",
    "hooks": [
-    "LE CHAOS TOTAL À LEONIDA",
-    "IL N'AURAIT PAS DÛ FAIRE ÇA",
-    "ÇA DÉRAPE EN QUELQUES SECONDES"
+    "UNE VOITURE PLONGE DU PONT !",
+    "ELLE FINIT DANS LES MARAIS",
+    "CRASH DANS L'EAU DE LEONIDA"
    ],
-   "best_hook": "LE CHAOS TOTAL À LEONIDA",
-   "title": "LE CHAOS TOTAL À LEONIDA 😱 GTA 6",
-   "description": "Un moment repéré en live sur GTA 6. Créateur : @v1xenbeast (Kick).",
-   "caption": "LE CHAOS TOTAL À LEONIDA 😱 Note ce moment sur 10 👇 🎥 @v1xenbeast #GTA6 #GTA6FR #GTAVI #pourtoi",
+   "best_hook": "UNE VOITURE PLONGE DU PONT !",
+   "title": "UNE VOITURE PLONGE DU PONT ! 😱 GTA 6",
+   "description": "Une voiture quitte la route, bascule d'un pont et finit dans l'eau. Créateur : @v1xenbeast (Kick).",
+   "caption": "UNE VOITURE PLONGE DU PONT ! 😱 Note ce moment sur 10 👇 🎥 @v1xenbeast #GTA6 #GTA6FR #GTAVI #pourtoi",
    "narration": null,
    "cta": "Note ce moment sur 10",
    "editing": [
@@ -497584,11 +497590,12 @@
     ],
     "tiktok": []
    },
-   "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
+   "needs_review": null
   },
   "analysed_at": "2026-11-29T23:00:43+00:00",
   "viral_potential": 7.96,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "category_reviewed": true
  },
  "clip_01M8MPH3QA7GZDB8HYFBBE17A7": {
   "id": "clip_01M8MPH3QA7GZDB8HYFBBE17A7",
