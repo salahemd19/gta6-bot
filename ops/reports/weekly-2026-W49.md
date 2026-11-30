@@ -1,9 +1,9 @@
 # VICECITY INTEL — Weekly report (2026-11-30)
 
 ## Youtube
-- Videos published in the last 7 days with data: 21
+- Videos published in the last 7 days with data: 27
 - Median 24 h views: 207 (n=11)
-- Most viewed: TOP 3 PIRES FAILS SUR GTA 6 😂 le numéro 1 est une catastrophe (1568)
+- Most viewed: TOP 3 PIRES FAILS SUR GTA 6 😂 le numéro 1 est une catastrophe (1591)
 - Not collected: shares, impressions, avg_watch_s, retention, completion, rewatches, followers_gained
 
 ## Tiktok

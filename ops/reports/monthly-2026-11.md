@@ -1,7 +1,7 @@
 # VICECITY INTEL — Monthly strategic review (2026-11-30)
 
 ## Youtube
-- Videos published in the last 30 days with data: 81
+- Videos published in the last 30 days with data: 87
 - Median 24 h views: 207 (n=11)
 - Most viewed: GTA 6 story explained: the dark side of Leonida (1708)
 - Not collected: shares, impressions, avg_watch_s, retention, completion, rewatches, followers_gained
