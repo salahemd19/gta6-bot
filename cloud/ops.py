@@ -143,9 +143,10 @@ def job_verify_youtube():
     return analytics.verify_youtube()
 
 
-JOBS = {"approvals": job_approvals, "reviews": job_reviews, "produce": job_produce, "calendar": job_calendar,
+JOBS = {"approvals": job_approvals, "reviews": job_reviews, "calendar": job_calendar,
         "post_buffer": job_post_buffer, "verify_youtube": job_verify_youtube,
-        "analytics_collect": job_analytics_collect, "analytics_report": job_analytics_report}
+        "analytics_collect": job_analytics_collect, "analytics_report": job_analytics_report,
+        "produce": job_produce}  # last: rendering is slow and must never hold back approvals or posting
 
 
 def run_jobs(state, over, only=None):

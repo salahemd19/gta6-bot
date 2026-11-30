@@ -38,8 +38,14 @@ LOGO = ROOT / "docs" / "icon-1024.png"
 W, H, FPS = 1080, 1920, 30
 
 
-def run(cmd, cwd=None, check=True):
-    r = subprocess.run([str(c) for c in cmd], cwd=cwd, capture_output=True, text=True, encoding="utf-8", errors="replace")
+def run(cmd, cwd=None, check=True, timeout=420):
+    try:
+        r = subprocess.run([str(c) for c in cmd], cwd=cwd, capture_output=True, text=True, encoding="utf-8", errors="replace",
+                           timeout=timeout, stdin=subprocess.DEVNULL)
+    except subprocess.TimeoutExpired:
+        names = [str(c) for c in cmd]
+        step = names[names.index("-filter_complex") + 1][:160] if "-filter_complex" in names else names[-1][-80:]
+        raise RuntimeError(f"{names[0]} still running after {timeout} s ({step})") from None
     if check and r.returncode:
         raise RuntimeError(f"{cmd[0]} failed: {r.stderr[-700:]}")
     return r
