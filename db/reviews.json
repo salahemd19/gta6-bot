@@ -2686,5 +2686,85 @@
    "fight_or_crime": false
   },
   "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-03ed6fe7ff": {
+  "verdict": "reject",
+  "reason": "marche calme puis cinématique, facecam",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-d77b042a86": {
+  "verdict": "reject",
+  "reason": "cinématique d'histoire, facecam",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-93c1b02b9f": {
+  "verdict": "reject",
+  "reason": "marche, menu, rien de clair, facecam",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-4dbbd11654": {
+  "verdict": "reject",
+  "reason": "voiture à l'arrêt, téléphone et menus, facecam",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-61cc2f9769": {
+  "verdict": "reject",
+  "reason": "cinématique sombre, sang visible, illisible",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-870df2c8ba": {
+  "verdict": "reject",
+  "reason": "course à pied calme dans un parking, sombre, facecam",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-a97e7ca8af": {
+  "verdict": "reject",
+  "reason": "personnages costumés, menus, sombre, facecam",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-c5b36ee42f": {
+  "verdict": "keep",
+  "action_fr": "Un motard percute un obstacle près d'un camion blindé et chute sur le bord de la route.",
+  "hooks_fr": [
+   "IL NE L'A PAS VU VENIR",
+   "CHUTE EN MOTO ÉPIQUE",
+   "QUI A MIS CE PANNEAU ICI ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 5,
+  "window": [
+   7.0,
+   13.0
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-50b9bd2020": {
+  "verdict": "reject",
+  "reason": "marche en forêt, menu, rien ne se passe, facecam",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-b17d6b4fc9": {
+  "verdict": "reject",
+  "reason": "scène de carjacking peu lisible, facecam",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-72e3685ddc": {
+  "verdict": "reject",
+  "reason": "conduite de moto calme, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-074f80848a": {
+  "verdict": "reject",
+  "reason": "personnage armé dans des bureaux, scène peu claire, facecam",
+  "by": "Cloud Claude review 2026-12-01"
  }
 }
