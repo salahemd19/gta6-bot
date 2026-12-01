@@ -2504,5 +2504,87 @@
   "verdict": "reject",
   "reason": "facecam, personnage éjecté et scène confuse, nudité possible, incertain",
   "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-eb61256b9b": {
+  "verdict": "reject",
+  "reason": "femme au sol, scène confuse, pas d'action lisible",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-66a07481e8": {
+  "verdict": "keep",
+  "action_fr": "Une voiture rose part en tonneaux sur l'autoroute et percute un camion.",
+  "hooks_fr": [
+   "ELLE SE CRASHE SUR L'AUTOROUTE !",
+   "LA VOITURE ROSE PART EN TONNEAUX",
+   "ACCIDENT VIOLENT SUR LA HIGHWAY"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 7,
+  "window": [
+   21.0,
+   29.0
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-b58d52c203": {
+  "verdict": "reject",
+  "reason": "pas GTA 6 (Free Fire)",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-dfcceee350": {
+  "verdict": "reject",
+  "reason": "pas GTA 6 (jeu d'horreur)",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-57008e4552": {
+  "verdict": "reject",
+  "reason": "nudité visible en fin de clip, facecam",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-68e000fe07": {
+  "verdict": "reject",
+  "reason": "marche calme en intérieur, nudité, sombre",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-eb03fd11c0": {
+  "verdict": "reject",
+  "reason": "cinématique d'histoire dans un magasin",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-74c24b4127": {
+  "verdict": "reject",
+  "reason": "marche calme, accident de moto trop petit et peu lisible",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-72bd9cd366": {
+  "verdict": "reject",
+  "reason": "chute de scooter petite, sombre, peu lisible",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-b80ac474f7": {
+  "verdict": "reject",
+  "reason": "conduite calme, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-49f537a586": {
+  "verdict": "reject",
+  "reason": "tir de sniper calme, rien de lisible",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-6cec08fe91": {
+  "verdict": "reject",
+  "reason": "marche de nuit, trop sombre, pas d'action claire",
+  "by": "Cloud Claude review 2026-12-01"
  }
 }
