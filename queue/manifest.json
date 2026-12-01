@@ -1803,11 +1803,13 @@
   "score": 0,
   "render_seconds": 114,
   "slot": "2026-11-28T16:04:28+00:00",
-  "youtube": "pending",
+  "youtube": "scheduled 2026-12-03T19:15+00:00",
   "tiktok": "pending",
   "issue": 21,
   "tg": 14,
-  "feedback_applied": "approved"
+  "feedback_applied": "approved",
+  "slot_youtube": "2026-12-03T19:15+00:00",
+  "youtube_buffer_id": "6b0e0f80d7825bcd3c6ae506"
  },
  {
   "id": "vci-20261128-191407",
@@ -2023,11 +2025,13 @@
   "score": 0,
   "render_seconds": 94,
   "slot": "2026-11-29T04:17:59+00:00",
-  "youtube": "pending",
+  "youtube": "scheduled 2026-12-03T11:30+00:00",
   "tiktok": "rejected by owner: cancelled before publication (high TikTok risk)",
   "issue": 23,
   "tg": 16,
-  "feedback_applied": "approved"
+  "feedback_applied": "approved",
+  "slot_youtube": "2026-12-03T11:30+00:00",
+  "youtube_buffer_id": "6b0e0f7f28d82d57f6a16f95"
  },
  {
   "id": "vci-20261129-100847",
