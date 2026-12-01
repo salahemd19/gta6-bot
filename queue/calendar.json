@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T13:23+00:00",
+ "generated": "2026-12-01T16:20+00:00",
  "level": 0,
  "timezone": "Europe/Paris",
  "platforms": {
@@ -14,7 +14,7 @@
        "utc": "2026-12-01T11:30+00:00",
        "window": "fixed",
        "id": "vci-20261130-084500",
-       "status": "scheduled",
+       "status": "posted",
        "title": "UN CAMION ÉCRASE SA VOITURE 😱 GTA 6 #Shorts"
       },
       {
@@ -92,14 +92,6 @@
        "title": "L'AVION S'ÉCRASE EN PLEIN CHAMP 😱 GTA 6 #Shorts"
       },
       {
-       "local": "17:00",
-       "utc": "2026-12-01T16:00+00:00",
-       "window": "tiktok_priority",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
        "local": "20:15",
        "utc": "2026-12-01T19:15+00:00",
        "window": "evening",
@@ -173,7 +165,7 @@
    "target": 12,
    "cap": 3,
    "filled_today": 1,
-   "empty_next_days": 7
+   "empty_next_days": 6
   }
  },
  "blocked": [

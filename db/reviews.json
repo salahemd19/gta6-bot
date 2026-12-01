@@ -2586,5 +2586,105 @@
   "verdict": "reject",
   "reason": "marche de nuit, trop sombre, pas d'action claire",
   "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-f8bf26d202": {
+  "verdict": "reject",
+  "reason": "fusillade avec armes, facecam, scène confuse",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-0bdf350b23": {
+  "verdict": "reject",
+  "reason": "chute de moto brève, personnage peu vêtu, facecam",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-e9a01c6c76": {
+  "verdict": "reject",
+  "reason": "piéton percuté, scène peu lisible",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-d0ea294968": {
+  "verdict": "reject",
+  "reason": "voiture dans le fossé peu lisible, personnage nu dans un garage, facecam",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-2e3e70fbee": {
+  "verdict": "reject",
+  "reason": "cinématique dans un couloir, sombre, facecam",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-68377cf9f3": {
+  "verdict": "reject",
+  "reason": "personnage presque nu, menu, facecam",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-31b4f17c56": {
+  "verdict": "reject",
+  "reason": "conduite calme, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-81a4a5e5eb": {
+  "verdict": "reject",
+  "reason": "marche et trottinette calmes, facecam",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-3db70044e5": {
+  "verdict": "reject",
+  "reason": "conduite calme, marche, écran de téléphone",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-ca6d5d0ffe": {
+  "verdict": "reject",
+  "reason": "marche calme sur la plage, facecam",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-0c6a18fdcf": {
+  "verdict": "keep",
+  "action_fr": "Une voiture jaune percute un véhicule blanc et une moto verte tombe au sol à l'intersection.",
+  "hooks_fr": [
+   "COLLISION VIOLENTE EN PLEIN CARREFOUR",
+   "LA MOTO VERTE EST PROJETÉE !",
+   "LE CHAUFFEUR JAUNE PERD LE CONTRÔLE"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 6,
+  "window": [
+   6.0,
+   14.0
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-f8ec7314ad": {
+  "verdict": "keep",
+  "action_fr": "Un motard percute un obstacle sur l'autoroute et est projeté sur la chaussée.",
+  "hooks_fr": [
+   "LA MOTO SE CRASHE SUR L'AUTOROUTE",
+   "LE MOTARD EST PROJETÉ !",
+   "CHUTE VIOLENTE SOUS LE PONT"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 5,
+  "window": [
+   5.0,
+   13.0
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-01"
  }
 }

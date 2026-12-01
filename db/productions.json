@@ -1830,5 +1830,111 @@
     "alternatives": []
    }
   }
+ },
+ {
+  "id": "vci-20261201-162042",
+  "created": "2026-12-01T16:21:40+00:00",
+  "template": "racing",
+  "format": "top3",
+  "category": "RACING & VEHICLES",
+  "duration_s": 19.5,
+  "hook": "ELLE SE CRASHE SUR L'AUTOROUTE !",
+  "sources": [
+   {
+    "content_id": "VCI-66a07481e8",
+    "creator": "gozdebae",
+    "platform": "kick",
+    "url": "https://kick.com/gozdebae/clips/clip_01M8RCMMWTH0C1WBHC7TJX75CH",
+    "rights": "credited_third_party",
+    "start": 21.0,
+    "end": 27.5,
+    "at": 0.0,
+    "len": 6.5,
+    "height": 1080,
+    "dhash": "e8e2e3cccc87494c",
+    "rank": 3
+   },
+   {
+    "content_id": "VCI-1fbcd8cc6b",
+    "creator": "riki-chann",
+    "platform": "kick",
+    "url": "https://kick.com/riki-chann/clips/clip_01M8PHM9KT2D1026CGZEM1WWJ3",
+    "rights": "credited_third_party",
+    "start": 3.0,
+    "end": 9.5,
+    "at": 6.5,
+    "len": 6.5,
+    "height": 720,
+    "dhash": "9f999196cc24664f",
+    "rank": 2
+   },
+   {
+    "content_id": "VCI-fd0ffbcab5",
+    "creator": "kufaz",
+    "platform": "kick",
+    "url": "https://kick.com/kufaz/clips/clip_01M8R200PRAMM64VCQP3H2ZYEK",
+    "rights": "credited_third_party",
+    "start": 11.0,
+    "end": 17.5,
+    "at": 13.0,
+    "len": 6.5,
+    "height": 1080,
+    "dhash": "3773f2f0f8ececa4",
+    "rank": 1
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 133,
+  "qc": {
+   "youtube": "pass",
+   "tiktok": "pass"
+  },
+  "copy": {
+   "youtube": {
+    "title": "ELLE SE CRASHE SUR L'AUTOROUTE ! 😱 GTA 6 #Shorts",
+    "description": "Une voiture noire percute le décor et se retourne plusieurs fois sur une route de Leonida.\nTu le conduirais ? 👇\n🎥 Créateurs (Kick) : gozdebae, riki-chann, kufaz\nVoix : Piper, voix fr_FR-siwis (corpus SIWIS, CC BY 4.0)\n#GTA6 #GTAVI #GTA6FR #Shorts"
+   },
+   "tiktok": {
+    "caption": "ELLE SE CRASHE SUR L'AUTOROUTE ! 😱 GTA 6 Tu le conduirais ? 👇 🎥 gozdebae, riki-chann, kufaz (Kick) #GTA6 #GTA6FR #GTAVI #pourtoi"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   }
+  }
  }
 ]

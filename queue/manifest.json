@@ -2137,7 +2137,7 @@
   "score": 0,
   "render_seconds": 97,
   "slot": "2026-11-29T10:09:27+00:00",
-  "youtube": "scheduled 2026-12-01T14:05+00:00",
+  "youtube": "posted 2026-12-01T14:05+00:00",
   "tiktok": "scheduled 2026-12-02T16:00+00:00",
   "issue": 24,
   "tg": 17,
@@ -2145,7 +2145,8 @@
   "slot_tiktok": "2026-12-02T16:00+00:00",
   "youtube_buffer_id": "6b0d38b1e88bd9210b37bc62",
   "tiktok_buffer_id": "6b0d38b4e88bd9210b37bd41",
-  "feedback_applied": "approved"
+  "feedback_applied": "approved",
+  "youtube_url": "https://www.youtube.com/shorts/9wnm0Z-kZQ0"
  },
  {
   "id": "vci-20261130-084500",
@@ -2703,5 +2704,113 @@
   "tiktok": "awaiting approval",
   "issue": 30,
   "tg": 27
+ },
+ {
+  "id": "vci-20261201-162042",
+  "type": "top3",
+  "created": "2026-12-01T16:21:40+00:00",
+  "title": "ELLE SE CRASHE SUR L'AUTOROUTE ! 😱 GTA 6 #Shorts",
+  "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261201-162042_youtube.mp4",
+  "video_url_tiktok": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261201-162042_tiktok.mp4",
+  "sheet_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261201-162042_youtube_sheet.jpg",
+  "youtube_description": "Une voiture noire percute le décor et se retourne plusieurs fois sur une route de Leonida.\nTu le conduirais ? 👇\n🎥 Créateurs (Kick) : gozdebae, riki-chann, kufaz\nVoix : Piper, voix fr_FR-siwis (corpus SIWIS, CC BY 4.0)\n#GTA6 #GTAVI #GTA6FR #Shorts",
+  "tiktok_caption": "ELLE SE CRASHE SUR L'AUTOROUTE ! 😱 GTA 6 Tu le conduirais ? 👇 🎥 gozdebae, riki-chann, kufaz (Kick) #GTA6 #GTA6FR #GTAVI #pourtoi",
+  "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   }
+  },
+  "sources": [
+   {
+    "content_id": "VCI-66a07481e8",
+    "creator": "gozdebae",
+    "platform": "kick",
+    "url": "https://kick.com/gozdebae/clips/clip_01M8RCMMWTH0C1WBHC7TJX75CH",
+    "rights": "credited_third_party",
+    "start": 21.0,
+    "end": 27.5,
+    "at": 0.0,
+    "len": 6.5,
+    "height": 1080,
+    "dhash": "e8e2e3cccc87494c",
+    "rank": 3
+   },
+   {
+    "content_id": "VCI-1fbcd8cc6b",
+    "creator": "riki-chann",
+    "platform": "kick",
+    "url": "https://kick.com/riki-chann/clips/clip_01M8PHM9KT2D1026CGZEM1WWJ3",
+    "rights": "credited_third_party",
+    "start": 3.0,
+    "end": 9.5,
+    "at": 6.5,
+    "len": 6.5,
+    "height": 720,
+    "dhash": "9f999196cc24664f",
+    "rank": 2
+   },
+   {
+    "content_id": "VCI-fd0ffbcab5",
+    "creator": "kufaz",
+    "platform": "kick",
+    "url": "https://kick.com/kufaz/clips/clip_01M8R200PRAMM64VCQP3H2ZYEK",
+    "rights": "credited_third_party",
+    "start": 11.0,
+    "end": 17.5,
+    "at": 13.0,
+    "len": 6.5,
+    "height": 1080,
+    "dhash": "3773f2f0f8ececa4",
+    "rank": 1
+   }
+  ],
+  "streamer": "gozdebae,riki-chann,kufaz",
+  "rights": "credited_third_party",
+  "authenticity": "verified_by_review",
+  "category": "RACING & VEHICLES",
+  "series": "LE BANC D'ESSAI",
+  "template": "racing",
+  "hook": "ELLE SE CRASHE SUR L'AUTOROUTE !",
+  "duration_s": 19.5,
+  "score": 0,
+  "render_seconds": 133,
+  "slot": "2026-12-01T16:21:40+00:00",
+  "youtube": "awaiting approval",
+  "tiktok": "awaiting approval",
+  "issue": 32
  }
 ]
