@@ -2,8 +2,8 @@
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 6,
-  "previous_24h": 6,
-  "news_24h": 48,
+  "previous_24h": 5,
+  "news_24h": 46,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
@@ -26,18 +26,14 @@
     "url": "https://kick.com/djmariio"
    }
   ],
-  "trend": 1.0
+  "trend": 1.17
  },
  "races": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 3,
-  "previous_24h": 3,
-  "news_24h": 3,
+  "last_24h": 2,
+  "previous_24h": 4,
+  "news_24h": 4,
   "examples": [
-   {
-    "title": "GTA 6 elimination race: it got personal",
-    "url": "https://kick.com/mordkill/clips/clip_01M8PB333DQGAQ6A20QQ2FHYJA"
-   },
    {
     "title": "STREET RACE",
     "url": "https://kick.com/flackotheog/clips/clip_01M8PHPR7739ZNGVJ4FZ9XHHAJ"
@@ -47,13 +43,13 @@
     "url": "https://kick.com/dlit-entertainment/clips/clip_01M8PH16QRAH5NT4SZRSYFZDNK"
    }
   ],
-  "trend": 1.0
+  "trend": 0.6
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
   "last_24h": 9,
-  "previous_24h": 11,
-  "news_24h": 12,
+  "previous_24h": 10,
+  "news_24h": 9,
   "examples": [
    {
     "title": "PLANE DRIVING PART-02",
@@ -76,13 +72,13 @@
     "url": "https://kick.com/jukolensfv/clips/clip_01M8PQYB08ZJWE8HJDCGRFSTVP"
    }
   ],
-  "trend": 0.83
+  "trend": 0.91
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
   "last_24h": 4,
   "previous_24h": 1,
-  "news_24h": 5,
+  "news_24h": 6,
   "examples": [
    {
     "title": "Ghost or Tommy cause it definitely Power 🤷🏽‍♂️ ",
@@ -105,38 +101,38 @@
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 36,
-  "previous_24h": 51,
-  "news_24h": 2,
+  "last_24h": 31,
+  "previous_24h": 54,
+  "news_24h": 0,
   "examples": [
    {
     "title": "These crash cams are funny",
     "url": "https://kick.com/levelup-ruben/clips/clip_01M8C2Q4CWYQPMQJ4ZW2ZHPP2R"
    },
    {
-    "title": "lo hizo a propósito jajaj",
-    "url": "https://kick.com/gaelgamemaster/clips/clip_01M8PBVNEDYPHNBRHGZ298X6Q1"
+    "title": "DISTURBIOS EN LA VIA PUBLICA AJAJAJ",
+    "url": "https://kick.com/damianortega07/clips/clip_01M8PH9SEA94GAYF04AD9HNN2Q"
    },
    {
-    "title": "cómo se divierte! jajaja ",
-    "url": "https://kick.com/gaelgamemaster/clips/clip_01M8PBS2T03H0CVS1SFGM1PY3D"
+    "title": "lol",
+    "url": "https://kick.com/jeanemarie/clips/clip_01M8PGYVFS7QRJSEY5195MR9MR"
    },
    {
-    "title": "mdryyf",
-    "url": "https://kick.com/achrafsabiri/clips/clip_01M8PBPV1WHEY6VXMRGVJ68K86"
+    "title": "13 years of development btw lol",
+    "url": "https://kick.com/gattouz0/clips/clip_01M8PGVA6P6QHZN0HCK5N0ENH9"
    },
    {
-    "title": "jajajaja",
-    "url": "https://kick.com/rufus5z/clips/clip_01M8PAS35NNY7GQWZEAVKDY0ZC"
+    "title": "Funny moment",
+    "url": "https://kick.com/abz/clips/clip_01M8PR3YT7ZRPSSH2D9W807CJW"
    }
   ],
-  "trend": 0.71
+  "trend": 0.58
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 11,
-  "previous_24h": 17,
-  "news_24h": 0,
+  "last_24h": 12,
+  "previous_24h": 14,
+  "news_24h": 2,
   "examples": [
    {
     "title": "😱",
@@ -159,12 +155,12 @@
     "url": "https://kick.com/dasgasd3m/clips/clip_01M8PVVRTQM4N58XHJ8TR9ZD9Y"
    }
   ],
-  "trend": 0.67
+  "trend": 0.87
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
   "last_24h": 5,
-  "previous_24h": 8,
+  "previous_24h": 7,
   "news_24h": 6,
   "examples": [
    {
@@ -188,12 +184,12 @@
     "url": "https://kick.com/pmoshowtime/clips/clip_01M8RD3NQVPQXXGGDCM67VE3PM"
    }
   ],
-  "trend": 0.67
+  "trend": 0.75
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 15,
-  "previous_24h": 19,
+  "last_24h": 18,
+  "previous_24h": 13,
   "news_24h": 10,
   "examples": [
    {
@@ -217,6 +213,6 @@
     "url": "https://kick.com/raeken/clips/clip_01M8QQGV4MN9JBJQVPVMDK6G5J"
    }
   ],
-  "trend": 0.8
+  "trend": 1.36
  }
 }
