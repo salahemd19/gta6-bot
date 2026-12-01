@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T00:06+00:00",
+ "generated": "2026-12-01T02:13+00:00",
  "level": 0,
  "timezone": "Europe/Paris",
  "platforms": {
@@ -56,68 +56,18 @@
       {
        "local": "12:30",
        "utc": "2026-12-03T11:30+00:00",
-       "window": "lunch",
+       "window": "fixed",
        "id": "vci-20261129-041721",
-       "status": "assigned",
-       "title": "FUSILLADE DE NUIT AVEC LA POLICE 😱 GTA 6 #Shorts",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261129-041721_youtube.mp4",
-        "title": "FUSILLADE DE NUIT AVEC LA POLICE 😱 GTA 6 #Shorts",
-        "description": "Une explosion embrase un balcon de motel et le feu se propage.\nTon préféré ? Dis-le en commentaire 👇\n🎥 Créateurs (Kick) : the-ressay, ifatality, eusouosk\nVoix : Piper, voix fr_FR-siwis (corpus SIWIS, CC BY 4.0)\n#GTA6 #GTAVI #GTA6FR #Shorts",
-        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-drift",
-         "title": "VCI Drift",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": []
-        }
-       }
+       "status": "scheduled",
+       "title": "FUSILLADE DE NUIT AVEC LA POLICE 😱 GTA 6 #Shorts"
       },
       {
        "local": "20:15",
        "utc": "2026-12-03T19:15+00:00",
-       "window": "evening",
+       "window": "fixed",
        "id": "vci-20261128-160344",
-       "status": "assigned",
-       "title": "LA VOITURE ROSE PERCUTE UNE AUTRE 😱 GTA 6 #Shorts",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261128-160344_youtube.mp4",
-        "title": "LA VOITURE ROSE PERCUTE UNE AUTRE 😱 GTA 6 #Shorts",
-        "description": "Une supercar rouge fonce dans la ville et percute plusieurs voitures en laissant de la fumée.\nTon préféré ? Dis-le en commentaire 👇\n🎥 Créateurs (Kick) : 2koldsnipz, elexetube, fitddiva\nVoix : Piper, voix fr_FR-siwis (corpus SIWIS, CC BY 4.0)\n#GTA6 #GTAVI #GTA6FR #Shorts",
-        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-drift",
-         "title": "VCI Drift",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [
-          "VCI Heist - VICECITY INTEL (original)"
-         ]
-        }
-       }
+       "status": "scheduled",
+       "title": "LA VOITURE ROSE PERCUTE UNE AUTRE 😱 GTA 6 #Shorts"
       }
      ]
     }
@@ -245,7 +195,7 @@
   {
    "id": "vci-20261130-131632",
    "platform": "tiktok",
-   "why": "risque TikTok élevé (sinbadx98 : arme visible; sinbadx98 : tirs; sinbadx98 : explosion ou incendie; v1xenbeast : aucune évaluation visuelle des risques; davyjones : sang; titre : ar)"
+   "why": "risque TikTok élevé (sinbadx98 : arme visible; sinbadx98 : tirs; sinbadx98 : explosion ou incendie; v1xenbeast : aucune évaluation visuelle des risques; davyjones : sang; titre : ti)"
   },
   {
    "id": "vci-20261130-131850",

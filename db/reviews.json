@@ -2353,5 +2353,65 @@
    "fight_or_crime": false
   },
   "by": "Cloud Claude review 2026-11-30"
+ },
+ "VCI-3b60ebc990": {
+  "verdict": "reject",
+  "reason": "facecam, moto calme puis personnage au sol, crash pas clair",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-84e61cfc2b": {
+  "verdict": "reject",
+  "reason": "facecam, marche et armes, action peu lisible",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-f7b175db38": {
+  "verdict": "reject",
+  "reason": "facecam, course de motos calme sur circuit",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-fca667eb6e": {
+  "verdict": "reject",
+  "reason": "scène d'intérieur confuse, rien de clair, contenu possiblement violent",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-142c8447ca": {
+  "verdict": "reject",
+  "reason": "scène sombre, personnage rampant, illisible",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-1156ac7f8f": {
+  "verdict": "reject",
+  "reason": "conduite de nuit calme, rien de net",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-1200d0719b": {
+  "verdict": "reject",
+  "reason": "conduite calme puis cinématique de dialogue",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-648b1796fb": {
+  "verdict": "reject",
+  "reason": "menu de vêtements et personnage en maillot, présentation",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-3ba592a145": {
+  "verdict": "reject",
+  "reason": "conduite de nuit calme, facecam",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-c52afae8ae": {
+  "verdict": "reject",
+  "reason": "cinématique / mission sombre avec facecam",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-a27b2fbbed": {
+  "verdict": "reject",
+  "reason": "conduite en ville calme, menu téléphone",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-d8519066d8": {
+  "verdict": "reject",
+  "reason": "conduite de nuit calme, pas d'action claire",
+  "by": "Cloud Claude review 2026-12-01"
  }
 }
