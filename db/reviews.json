@@ -2413,5 +2413,15 @@
   "verdict": "reject",
   "reason": "conduite de nuit calme, pas d'action claire",
   "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-94996a54bf": {
+  "verdict": "reject",
+  "reason": "cinématique d'histoire puis conduite calme de nuit, facecam/overlay",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-592c9fee45": {
+  "verdict": "reject",
+  "reason": "conduite calme puis bagarre de rue entre piétons, peu lisible",
+  "by": "Cloud Claude review 2026-12-01"
  }
 }
