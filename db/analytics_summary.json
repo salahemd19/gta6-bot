@@ -1,13 +1,13 @@
 {
- "generated": "2026-11-30T21:04+00:00",
+ "generated": "2026-12-01T10:52+00:00",
  "platforms": {
   "youtube": {
    "videos": 134,
-   "measured_24h": 11,
-   "median_24h": 207,
-   "median_latest_views": 371.5,
+   "measured_24h": 13,
+   "median_24h": 155,
+   "median_latest_views": 384.0,
    "median_like_rate_pct": 1.71,
-   "views_per_follower_median": 6.9,
+   "views_per_follower_median": 5.17,
    "top_share_of_views": 0.03,
    "not_collected": [
     "shares",
@@ -22,19 +22,19 @@
     "category": [
      {
       "group": "VIRAL MOMENTS & CHAOS",
-      "n": 3,
-      "median_24h": 456,
-      "vs_platform": 2.2,
-      "enough": false
+      "n": 5,
+      "median_24h": 284,
+      "vs_platform": 1.83,
+      "enough": true
      }
     ],
     "series": [
      {
       "group": "ALERTE LEONIDA",
-      "n": 3,
-      "median_24h": 456,
-      "vs_platform": 2.2,
-      "enough": false
+      "n": 5,
+      "median_24h": 284,
+      "vs_platform": 1.83,
+      "enough": true
      }
     ],
     "hook": [
@@ -42,69 +42,83 @@
       "group": "LE BRAQUAGE DE LA BIJOUTERIE",
       "n": 1,
       "median_24h": 890,
-      "vs_platform": 4.3,
+      "vs_platform": 5.74,
       "enough": false
      },
      {
       "group": "LA SUPERCAR EXPLOSE SON AVANT",
       "n": 1,
       "median_24h": 456,
-      "vs_platform": 2.2,
+      "vs_platform": 2.94,
       "enough": false
      },
      {
       "group": "IL FONCE DROIT SUR LA POLICE",
       "n": 1,
       "median_24h": 284,
-      "vs_platform": 1.37,
+      "vs_platform": 1.83,
+      "enough": false
+     },
+     {
+      "group": "L'AVION S'ÉCRASE EN PLEIN CHAMP",
+      "n": 1,
+      "median_24h": 155,
+      "vs_platform": 1.0,
+      "enough": false
+     },
+     {
+      "group": "UNE VOITURE PREND FEU EN PLEINE RUE",
+      "n": 1,
+      "median_24h": 90,
+      "vs_platform": 0.58,
       "enough": false
      }
     ],
     "format": [
      {
-      "group": "top3",
-      "n": 3,
-      "median_24h": 456,
-      "vs_platform": 2.2,
-      "enough": false
-     },
-     {
       "group": "top",
       "n": 4,
       "median_24h": 407.5,
-      "vs_platform": 1.97,
+      "vs_platform": 2.63,
       "enough": false
+     },
+     {
+      "group": "top3",
+      "n": 5,
+      "median_24h": 284,
+      "vs_platform": 1.83,
+      "enough": true
      },
      {
       "group": "top5",
       "n": 1,
       "median_24h": 141,
-      "vs_platform": 0.68,
+      "vs_platform": 0.91,
       "enough": false
      }
     ],
     "length": [
      {
       "group": "under 20 s",
-      "n": 3,
-      "median_24h": 456,
-      "vs_platform": 2.2,
-      "enough": false
+      "n": 5,
+      "median_24h": 284,
+      "vs_platform": 1.83,
+      "enough": true
      }
     ],
     "source_type": [
      {
       "group": "compilation of several creators",
-      "n": 4,
-      "median_24h": 370.0,
-      "vs_platform": 1.79,
-      "enough": false
+      "n": 6,
+      "median_24h": 219.5,
+      "vs_platform": 1.42,
+      "enough": true
      },
      {
       "group": "single creator",
       "n": 7,
       "median_24h": 56,
-      "vs_platform": 0.27,
+      "vs_platform": 0.36,
       "enough": true
      }
     ],
@@ -113,15 +127,22 @@
       "group": "Friday",
       "n": 5,
       "median_24h": 284,
-      "vs_platform": 1.37,
+      "vs_platform": 1.83,
       "enough": true
      },
      {
       "group": "Thursday",
       "n": 6,
       "median_24h": 174.0,
-      "vs_platform": 0.84,
+      "vs_platform": 1.12,
       "enough": true
+     },
+     {
+      "group": "Monday",
+      "n": 2,
+      "median_24h": 122.5,
+      "vs_platform": 0.79,
+      "enough": false
      }
     ],
     "window": [
@@ -129,28 +150,28 @@
       "group": "outside windows",
       "n": 1,
       "median_24h": 1212,
-      "vs_platform": 5.86,
+      "vs_platform": 7.82,
       "enough": false
      },
      {
       "group": "evening",
       "n": 7,
       "median_24h": 284,
-      "vs_platform": 1.37,
+      "vs_platform": 1.83,
       "enough": true
      },
      {
       "group": "afternoon",
-      "n": 2,
-      "median_24h": 98.5,
-      "vs_platform": 0.48,
+      "n": 3,
+      "median_24h": 141,
+      "vs_platform": 0.91,
       "enough": false
      },
      {
       "group": "lunch",
-      "n": 1,
-      "median_24h": 37,
-      "vs_platform": 0.18,
+      "n": 2,
+      "median_24h": 63.5,
+      "vs_platform": 0.41,
       "enough": false
      }
     ]
@@ -190,7 +211,7 @@
   {
    "platform": "youtube",
    "level": "wait",
-   "text": "11 videos have a 24 h reading; 20 are needed before recommending changes."
+   "text": "13 videos have a 24 h reading; 20 are needed before recommending changes."
   },
   {
    "platform": "tiktok",
@@ -227,13 +248,13 @@
     },
     {
      "group": "afternoon",
-     "n": 2,
-     "median_24h": 98.5
+     "n": 3,
+     "median_24h": 141
     },
     {
      "group": "lunch",
-     "n": 1,
-     "median_24h": 37
+     "n": 2,
+     "median_24h": 63.5
     }
    ],
    "status": "collecting"
@@ -246,14 +267,14 @@
    "started": "2026-11-27",
    "arms": [
     {
-     "group": "top3",
-     "n": 3,
-     "median_24h": 456
-    },
-    {
      "group": "top",
      "n": 4,
      "median_24h": 407.5
+    },
+    {
+     "group": "top3",
+     "n": 5,
+     "median_24h": 284
     },
     {
      "group": "top5",
@@ -272,8 +293,8 @@
    "arms": [
     {
      "group": "under 20 s",
-     "n": 3,
-     "median_24h": 456
+     "n": 5,
+     "median_24h": 284
     }
    ],
    "status": "collecting"
@@ -285,7 +306,7 @@
    "platform": "youtube",
    "title": "BRAQUAGE DE SUPÉRETTE EN PLEIN JOUR 😱 GTA 6 #Shorts",
    "published_at": "2026-11-30T20:55:29Z",
-   "views": 0,
+   "views": 22,
    "views_24h": null,
    "item": "vci-20261130-084639"
   },
@@ -293,7 +314,7 @@
    "platform": "youtube",
    "title": "BRAQUAGE : ÇA EXPLOSE ! 😱 GTA 6 #Shorts",
    "published_at": "2026-11-30T19:45:39Z",
-   "views": 35,
+   "views": 77,
    "views_24h": null,
    "item": "vci-20261128-013722"
   },
@@ -301,7 +322,7 @@
    "platform": "youtube",
    "title": "LA VOITURE FAIT UN TONNEAU 😱 GTA 6 #Shorts",
    "published_at": "2026-11-30T18:40:33Z",
-   "views": 284,
+   "views": 443,
    "views_24h": null,
    "item": "vci-20261128-013508"
   },
@@ -309,7 +330,7 @@
    "platform": "youtube",
    "title": "L'HÉLICO FINIT DANS LES ARBRES 😱 GTA 6 #Shorts",
    "published_at": "2026-11-30T17:30:21Z",
-   "views": 13,
+   "views": 22,
    "views_24h": null,
    "item": "vci-20261127-221449"
   },
@@ -317,16 +338,16 @@
    "platform": "youtube",
    "title": "L'AVION S'ÉCRASE EN PLEIN CHAMP 😱 GTA 6 #Shorts",
    "published_at": "2026-11-30T14:05:34Z",
-   "views": 149,
-   "views_24h": null,
+   "views": 155,
+   "views_24h": 155,
    "item": "vci-20261127-221225"
   },
   {
    "platform": "youtube",
    "title": "UNE VOITURE PREND FEU EN PLEINE RUE 😱 GTA 6 #Shorts",
    "published_at": "2026-11-30T11:30:21Z",
-   "views": 75,
-   "views_24h": null,
+   "views": 90,
+   "views_24h": 90,
    "item": "vci-20261128-082345"
   },
   {
@@ -349,7 +370,7 @@
    "platform": "youtube",
    "title": "ILS ONT FAIT ÇA SUR GTA 6 (TOP 3) 🤯 le numéro 1 est irréel",
    "published_at": "2026-11-27T20:55:24Z",
-   "views": 330,
+   "views": 329,
    "views_24h": null,
    "item": "engine-20261126-2224-1"
   },
@@ -389,7 +410,7 @@
    "platform": "youtube",
    "title": "FUSILLADE DE NUIT DANS L'ENTREPÔT 🔫 razzgo sur GTA 6",
    "published_at": "2026-11-27T11:30:38Z",
-   "views": 48,
+   "views": 49,
    "views_24h": 37,
    "item": "20261126-1009-razzgo-clip02"
   },
@@ -397,7 +418,7 @@
    "platform": "youtube",
    "title": "TOP 3 PIRES FAILS SUR GTA 6 😂 le numéro 1 est une catastrophe",
    "published_at": "2026-11-26T21:30:30Z",
-   "views": 1591,
+   "views": 1604,
    "views_24h": 1212,
    "item": "20261126-V4"
   },
