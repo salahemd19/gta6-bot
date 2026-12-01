@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-01T10:52+00:00",
+ "generated": "2026-12-01T22:58+00:00",
  "platforms": {
   "youtube": {
-   "videos": 134,
-   "measured_24h": 13,
+   "videos": 136,
+   "measured_24h": 17,
    "median_24h": 155,
-   "median_latest_views": 384.0,
+   "median_latest_views": 384.5,
    "median_like_rate_pct": 1.71,
    "views_per_follower_median": 5.17,
    "top_share_of_views": 0.03,
@@ -21,19 +21,33 @@
    "dimensions": {
     "category": [
      {
+      "group": "RACING & VEHICLES",
+      "n": 1,
+      "median_24h": 288,
+      "vs_platform": 1.86,
+      "enough": false
+     },
+     {
       "group": "VIRAL MOMENTS & CHAOS",
-      "n": 5,
-      "median_24h": 284,
-      "vs_platform": 1.83,
+      "n": 8,
+      "median_24h": 219.5,
+      "vs_platform": 1.42,
       "enough": true
      }
     ],
     "series": [
      {
+      "group": "LE BANC D'ESSAI",
+      "n": 1,
+      "median_24h": 288,
+      "vs_platform": 1.86,
+      "enough": false
+     },
+     {
       "group": "ALERTE LEONIDA",
-      "n": 5,
-      "median_24h": 284,
-      "vs_platform": 1.83,
+      "n": 8,
+      "median_24h": 219.5,
+      "vs_platform": 1.42,
       "enough": true
      }
     ],
@@ -50,6 +64,20 @@
       "n": 1,
       "median_24h": 456,
       "vs_platform": 2.94,
+      "enough": false
+     },
+     {
+      "group": "LA VOITURE FAIT UN TONNEAU",
+      "n": 1,
+      "median_24h": 446,
+      "vs_platform": 2.88,
+      "enough": false
+     },
+     {
+      "group": "BRAQUAGE DE SUPÉRETTE EN PLEIN JOUR",
+      "n": 1,
+      "median_24h": 288,
+      "vs_platform": 1.86,
       "enough": false
      },
      {
@@ -72,6 +100,20 @@
       "median_24h": 90,
       "vs_platform": 0.58,
       "enough": false
+     },
+     {
+      "group": "BRAQUAGE : ÇA EXPLOSE !",
+      "n": 1,
+      "median_24h": 79,
+      "vs_platform": 0.51,
+      "enough": false
+     },
+     {
+      "group": "L'HÉLICO FINIT DANS LES ARBRES",
+      "n": 1,
+      "median_24h": 22,
+      "vs_platform": 0.14,
+      "enough": false
      }
     ],
     "format": [
@@ -84,7 +126,7 @@
      },
      {
       "group": "top3",
-      "n": 5,
+      "n": 9,
       "median_24h": 284,
       "vs_platform": 1.83,
       "enough": true
@@ -100,7 +142,7 @@
     "length": [
      {
       "group": "under 20 s",
-      "n": 5,
+      "n": 9,
       "median_24h": 284,
       "vs_platform": 1.83,
       "enough": true
@@ -109,7 +151,7 @@
     "source_type": [
      {
       "group": "compilation of several creators",
-      "n": 6,
+      "n": 10,
       "median_24h": 219.5,
       "vs_platform": 1.42,
       "enough": true
@@ -139,10 +181,10 @@
      },
      {
       "group": "Monday",
-      "n": 2,
+      "n": 6,
       "median_24h": 122.5,
       "vs_platform": 0.79,
-      "enough": false
+      "enough": true
      }
     ],
     "window": [
@@ -155,7 +197,7 @@
      },
      {
       "group": "evening",
-      "n": 7,
+      "n": 11,
       "median_24h": 284,
       "vs_platform": 1.83,
       "enough": true
@@ -211,7 +253,7 @@
   {
    "platform": "youtube",
    "level": "wait",
-   "text": "13 videos have a 24 h reading; 20 are needed before recommending changes."
+   "text": "17 videos have a 24 h reading; 20 are needed before recommending changes."
   },
   {
    "platform": "tiktok",
@@ -243,7 +285,7 @@
     },
     {
      "group": "evening",
-     "n": 7,
+     "n": 11,
      "median_24h": 284
     },
     {
@@ -273,7 +315,7 @@
     },
     {
      "group": "top3",
-     "n": 5,
+     "n": 9,
      "median_24h": 284
     },
     {
@@ -293,7 +335,7 @@
    "arms": [
     {
      "group": "under 20 s",
-     "n": 5,
+     "n": 9,
      "median_24h": 284
     }
    ],
@@ -304,41 +346,57 @@
  "recent": [
   {
    "platform": "youtube",
+   "title": "CARAMBOLAGE MONSTRE SUR L'AUTOROUTE 😱 GTA 6 #Shorts",
+   "published_at": "2026-12-01T14:07:54Z",
+   "views": 73,
+   "views_24h": null,
+   "item": "vci-20261129-100847"
+  },
+  {
+   "platform": "youtube",
+   "title": "UN CAMION ÉCRASE SA VOITURE 😱 GTA 6 #Shorts",
+   "published_at": "2026-12-01T11:31:13Z",
+   "views": 321,
+   "views_24h": null,
+   "item": "vci-20261130-084500"
+  },
+  {
+   "platform": "youtube",
    "title": "BRAQUAGE DE SUPÉRETTE EN PLEIN JOUR 😱 GTA 6 #Shorts",
    "published_at": "2026-11-30T20:55:29Z",
-   "views": 22,
-   "views_24h": null,
+   "views": 382,
+   "views_24h": 288,
    "item": "vci-20261130-084639"
   },
   {
    "platform": "youtube",
    "title": "BRAQUAGE : ÇA EXPLOSE ! 😱 GTA 6 #Shorts",
    "published_at": "2026-11-30T19:45:39Z",
-   "views": 77,
-   "views_24h": null,
+   "views": 78,
+   "views_24h": 79,
    "item": "vci-20261128-013722"
   },
   {
    "platform": "youtube",
    "title": "LA VOITURE FAIT UN TONNEAU 😱 GTA 6 #Shorts",
    "published_at": "2026-11-30T18:40:33Z",
-   "views": 443,
-   "views_24h": null,
+   "views": 612,
+   "views_24h": 446,
    "item": "vci-20261128-013508"
   },
   {
    "platform": "youtube",
    "title": "L'HÉLICO FINIT DANS LES ARBRES 😱 GTA 6 #Shorts",
    "published_at": "2026-11-30T17:30:21Z",
-   "views": 22,
-   "views_24h": null,
+   "views": 89,
+   "views_24h": 22,
    "item": "vci-20261127-221449"
   },
   {
    "platform": "youtube",
    "title": "L'AVION S'ÉCRASE EN PLEIN CHAMP 😱 GTA 6 #Shorts",
    "published_at": "2026-11-30T14:05:34Z",
-   "views": 155,
+   "views": 222,
    "views_24h": 155,
    "item": "vci-20261127-221225"
   },
@@ -346,7 +404,7 @@
    "platform": "youtube",
    "title": "UNE VOITURE PREND FEU EN PLEINE RUE 😱 GTA 6 #Shorts",
    "published_at": "2026-11-30T11:30:21Z",
-   "views": 90,
+   "views": 847,
    "views_24h": 90,
    "item": "vci-20261128-082345"
   },
@@ -483,22 +541,6 @@
    "title": "GTA 6 en live : ça devient fou 🔥",
    "published_at": "2026-11-24T19:44:32Z",
    "views": 344,
-   "views_24h": null,
-   "item": null
-  },
-  {
-   "platform": "youtube",
-   "title": "Ce moment GTA 6 chez Tobias 🔥",
-   "published_at": "2026-11-24T19:43:16Z",
-   "views": 221,
-   "views_24h": null,
-   "item": null
-  },
-  {
-   "platform": "youtube",
-   "title": "Quand le live GTA 6 devient n'importe quoi 😂",
-   "published_at": "2026-11-24T15:30:39Z",
-   "views": 117,
    "views_24h": null,
    "item": null
   }

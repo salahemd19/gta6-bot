@@ -2766,5 +2766,25 @@
   "verdict": "reject",
   "reason": "personnage armé dans des bureaux, scène peu claire, facecam",
   "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-15250e8601": {
+  "verdict": "reject",
+  "reason": "conduite calme, facecam, puis course à pied sans action claire",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-6593f8aed8": {
+  "verdict": "reject",
+  "reason": "cinématique d'histoire dans un restaurant, facecam",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-4741328261": {
+  "verdict": "reject",
+  "reason": "scène de cuisine statique, facecam, rien de clair",
+  "by": "Cloud Claude review 2026-12-01"
+ },
+ "VCI-9471627a16": {
+  "verdict": "reject",
+  "reason": "sang visible, personnes frappées, rendu ressemblant à un mod",
+  "by": "Cloud Claude review 2026-12-01"
  }
 }
