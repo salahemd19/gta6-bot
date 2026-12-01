@@ -1,9 +1,9 @@
 {
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 5,
-  "previous_24h": 7,
-  "news_24h": 36,
+  "last_24h": 6,
+  "previous_24h": 6,
+  "news_24h": 40,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
@@ -26,18 +26,14 @@
     "url": "https://kick.com/djmariio"
    }
   ],
-  "trend": 0.75
+  "trend": 1.0
  },
  "races": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 4,
-  "previous_24h": 5,
-  "news_24h": 3,
+  "last_24h": 3,
+  "previous_24h": 6,
+  "news_24h": 4,
   "examples": [
-   {
-    "title": "Last Race, Banger",
-    "url": "https://kick.com/omareloff/clips/clip_01M8NFR5A0MC7HX1EW49E41PTX"
-   },
    {
     "title": "GTA 6 elimination race: it got personal",
     "url": "https://kick.com/mordkill/clips/clip_01M8PB333DQGAQ6A20QQ2FHYJA"
@@ -51,7 +47,7 @@
     "url": "https://kick.com/dlit-entertainment/clips/clip_01M8PH16QRAH5NT4SZRSYFZDNK"
    }
   ],
-  "trend": 0.83
+  "trend": 0.57
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
@@ -86,7 +82,7 @@
   "pillar": "CHALLENGES & EXPERIMENTS",
   "last_24h": 3,
   "previous_24h": 1,
-  "news_24h": 4,
+  "news_24h": 3,
   "examples": [
    {
     "title": "Ghost or Tommy cause it definitely Power 🤷🏽‍♂️ ",
@@ -105,8 +101,8 @@
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 42,
-  "previous_24h": 56,
+  "last_24h": 39,
+  "previous_24h": 60,
   "news_24h": 2,
   "examples": [
    {
@@ -114,27 +110,27 @@
     "url": "https://kick.com/levelup-ruben/clips/clip_01M8C2Q4CWYQPMQJ4ZW2ZHPP2R"
    },
    {
-    "title": "saliendo del jangueo😂😂😂",
-    "url": "https://kick.com/ayalagabz/clips/clip_01M8N8KKH5KEJAXKKK7Z2VCJMP"
+    "title": "lol",
+    "url": "https://kick.com/juice-992/clips/clip_01M8NRDVZPEX7WQC32GXRBJG4Z"
    },
    {
-    "title": "pool party gone wrong🍌😂",
-    "url": "https://kick.com/gattouz0/clips/clip_01M8N8KD0YD8EPB7BEFANRPTNV"
+    "title": "lol chatting while playing gta6",
+    "url": "https://kick.com/smileymonroe/clips/clip_01M8NY27AXW2RWQ1AGS2X6E7PD"
    },
    {
-    "title": "GOZOU PARTE 1 KKKKKKKKKKKKKKK",
-    "url": "https://kick.com/2mhzin/clips/clip_01M8NFQYE9TB1G4HGEYRCHSDJD"
+    "title": "Mdrr",
+    "url": "https://kick.com/sepholey/clips/clip_01M8NXDBGEX38KJKCWAE04CVGV"
    },
    {
-    "title": "GOZOU KKKKKKKKKK",
-    "url": "https://kick.com/2mhzin/clips/clip_01M8NFNT50F3HHV0WG841N70Y8"
+    "title": "Fails to Break Into Building",
+    "url": "https://kick.com/mattlafff/clips/clip_01M8P3GQZ2K39PHZBA5GE5HQBR"
    }
   ],
-  "trend": 0.75
+  "trend": 0.66
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 13,
+  "last_24h": 14,
   "previous_24h": 17,
   "news_24h": 0,
   "examples": [
@@ -159,13 +155,13 @@
     "url": "https://kick.com/loochy/clips/clip_01M8PH7RC3PXEBT62P1NW2MDBM"
    }
   ],
-  "trend": 0.78
+  "trend": 0.83
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 5,
-  "previous_24h": 8,
-  "news_24h": 3,
+  "last_24h": 6,
+  "previous_24h": 7,
+  "news_24h": 4,
   "examples": [
    {
     "title": "los NPC de GTA 6 te tienden trampas. ",
@@ -188,13 +184,13 @@
     "url": "https://kick.com/k33lstreams/clips/clip_01M8QQNY0M6J33BAG64MXM6MBX"
    }
   ],
-  "trend": 0.67
+  "trend": 0.88
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 8,
+  "last_24h": 9,
   "previous_24h": 20,
-  "news_24h": 18,
+  "news_24h": 16,
   "examples": [
    {
     "title": "An insane airport heist in GTA 6! 😱 Watch this ",
@@ -217,6 +213,6 @@
     "url": "https://kick.com/ilyjye/clips/clip_01M8Q52CE5FD6DGH8VBRW4TKB6"
    }
   ],
-  "trend": 0.43
+  "trend": 0.48
  }
 }
