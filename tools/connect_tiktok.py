@@ -29,7 +29,8 @@ REDIRECT = "https://salahemd19.github.io/gta6-bot/callback.html"
 def main():
     if not github_signed_in():
         sys.exit("GitHub is not signed in here. In this window run: gh auth login   (then run this again)")
-    key = input("TikTok client key (not secret, type or paste it): ").strip()
+    print("Use the SANDBOX keys: developer page > the app > Sandbox tab > Credentials (click the arrow next to each).")
+    key = input("Sandbox client key (type or paste it): ").strip()
     input("In TikTok's developer page, reveal the client secret and COPY it, then press Enter here (it is read from the clipboard): ")
     secret = clipboard().strip()
     clear_clipboard()
@@ -46,11 +47,14 @@ def main():
     body = r.json() if r.headers.get("content-type", "").startswith("application/json") else {}
     if r.status_code >= 400 or "refresh_token" not in body:
         sys.exit(f"TikTok refused: {body.get('error')} - {str(body.get('error_description'))[:150]}")
-    saved = subprocess.run(["gh", "secret", "set", "TIKTOK_REFRESH_TOKEN", "--repo", REPO], input=body["refresh_token"],
-                           text=True, capture_output=True)
-    if saved.returncode:
-        sys.exit(f"Could not save the secret: {saved.stderr.strip()[-200:]}")
-    print("saved TIKTOK_REFRESH_TOKEN for open_id", body.get("open_id"))
+    # The production app is still in review, so this uses the app's SANDBOX keys: stored under their own names so the
+    # production secrets are never overwritten.
+    for name, value in (("TIKTOK_SANDBOX_CLIENT_KEY", key), ("TIKTOK_SANDBOX_CLIENT_SECRET", secret),
+                        ("TIKTOK_SANDBOX_REFRESH_TOKEN", body["refresh_token"])):
+        saved = subprocess.run(["gh", "secret", "set", name, "--repo", REPO], input=value, text=True, capture_output=True)
+        if saved.returncode:
+            sys.exit(f"Could not save {name}: {saved.stderr.strip()[-200:]}")
+    print("saved the TikTok sandbox secrets for open_id", body.get("open_id"))
     print("Done. Tell Claude, so the private test can run.")
 
 
