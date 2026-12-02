@@ -2867,5 +2867,107 @@
   "reason": "images réelles, pas GTA 6",
   "not_gta6": true,
   "by": "Cloud Claude review 2026-12-02"
+ },
+ "VCI-ab15292ee2": {
+  "verdict": "reject",
+  "reason": "marche calme, facecam",
+  "by": "Cloud Claude review 2026-12-02"
+ },
+ "VCI-9eec649258": {
+  "verdict": "keep",
+  "action_fr": "Un motard fonce dans un véhicule blanc en pleine rue après une course-poursuite avec la police.",
+  "hooks_fr": [
+   "LE MOTARD PERCUTE UN VAN EN PLEINE COURSE",
+   "POURSUITE POLICE : ÇA FINIT EN CRASH",
+   "LA POLICE SUR LES TALONS... CRASH !"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 6,
+  "window": [
+   21.0,
+   28.5
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-02"
+ },
+ "VCI-7f120a30bc": {
+  "verdict": "reject",
+  "reason": "scène d'intérieur avec dialogues, pas d'action claire",
+  "by": "Cloud Claude review 2026-12-02"
+ },
+ "VCI-058d422f29": {
+  "verdict": "reject",
+  "reason": "boîte de nuit, tenues légères, pas d'action",
+  "by": "Cloud Claude review 2026-12-02"
+ },
+ "VCI-50571cc48c": {
+  "verdict": "reject",
+  "reason": "conduite calme, facecam",
+  "by": "Cloud Claude review 2026-12-02"
+ },
+ "VCI-ba07d47160": {
+  "verdict": "reject",
+  "reason": "scène de mission avec armes et tirs, facecam",
+  "by": "Cloud Claude review 2026-12-02"
+ },
+ "VCI-d75967839b": {
+  "verdict": "reject",
+  "reason": "exploration calme, cadavres visibles",
+  "by": "Cloud Claude review 2026-12-02"
+ },
+ "VCI-3f06edb089": {
+  "verdict": "reject",
+  "reason": "pas GTA 6, facecam",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-12-02"
+ },
+ "VCI-4abba00311": {
+  "verdict": "reject",
+  "reason": "menus et carte, marche calme",
+  "by": "Cloud Claude review 2026-12-02"
+ },
+ "VCI-723ea617d6": {
+  "verdict": "keep",
+  "action_fr": "Un SUV se retrouve retourné sur le toit au milieu de la route, puis le joueur s'enfuit en courant vers un autre véhicule.",
+  "hooks_fr": [
+   "LE SUV FINIT SUR LE TOIT EN PLEINE ROUTE",
+   "CRASH : LE 4X4 S'EST RETOURNÉ !",
+   "IL SORT DE LA ROUTE ET SE RETOURNE"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 5,
+  "window": [
+   2.5,
+   10.5
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-02"
+ },
+ "VCI-857b2a3cc6": {
+  "verdict": "reject",
+  "reason": "pas GTA 6 (autre jeu)",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-12-02"
+ },
+ "VCI-1cdd711013": {
+  "verdict": "reject",
+  "reason": "course et chute banales, rien de marquant",
+  "by": "Cloud Claude review 2026-12-02"
  }
 }
