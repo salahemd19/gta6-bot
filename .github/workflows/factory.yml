@@ -23,15 +23,15 @@ jobs:
       - run: pip install requests numpy tzdata faster-whisper piper-tts
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: mkdir -p cloud/fonts && curl -sL -o cloud/fonts/Anton-Regular.ttf https://github.com/google/fonts/raw/main/ofl/anton/Anton-Regular.ttf
-      - name: French voice (and its licence)
+      - name: English voice (and its licence)
         run: |
-          python -m piper.download_voices fr_FR-siwis-medium --data-dir "$RUNNER_TEMP/voices"
-          curl -sL https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/siwis/medium/MODEL_CARD
+          python -m piper.download_voices en_US-ljspeech-medium --data-dir "$RUNNER_TEMP/voices"
+          curl -sL https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/ljspeech/medium/MODEL_CARD
       - name: Render
         env:
-          PIPER_VOICE: fr_FR-siwis-medium
+          PIPER_VOICE: en_US-ljspeech-medium
           PIPER_DIR: ${{ runner.temp }}/voices
-          PIPER_CREDIT: "Piper, voix fr_FR-siwis (corpus SIWIS, CC BY 4.0)"
+          PIPER_CREDIT: "Piper, voice en_US-ljspeech (LJ Speech dataset, public domain)"
           IDS: ${{ github.event.inputs.ids }}
           TPL: ${{ github.event.inputs.template }}
         run: python cloud/factory.py produce $IDS --template "$TPL" --id example --test

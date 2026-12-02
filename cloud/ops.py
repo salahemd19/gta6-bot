@@ -75,7 +75,7 @@ def candidates():
                 why = why + [f"risque TikTok élevé: {', '.join(risks)}"]
             if not why and not r.get("media_url") and not (ROOT.parent / "kickclips" / f"{r['id']}.mp4").exists():
                 why = ["source file not retrievable from here"]
-            out.append({"id": cid, "creator": r["creator"], "category": r.get("category"), "what": rv.get("action_fr"),
+            out.append({"id": cid, "creator": r["creator"], "category": r.get("category"), "what": rv.get("action_en") or rv.get("action_fr"),
                         "blockers": why, "strength": rv.get("strength", 5)})
     return out
 

@@ -1,8 +1,10 @@
 import datetime as dt
+import os
 import sys
 import unittest
 from pathlib import Path
 
+os.environ['VCI_LANG'] = 'fr'  # these tests use French review text
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "cloud"))
 import buffer_post as B  # noqa: E402
 import monitor as M  # noqa: E402

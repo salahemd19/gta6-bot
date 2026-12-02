@@ -224,6 +224,16 @@ HOOKS = {
 }
 CTAS = ["Tu aurais fait quoi ? Dis-le en commentaire", "Note ce moment sur 10", "Abonne-toi pour la suite du dossier",
         "Envoie ça à ton pote qui joue à GTA 6", "Tu l'avais déjà vu ? Réponds en commentaire"]
+HOOKS_EN = {
+    "VIRAL MOMENTS & CHAOS": ["HE SHOULD NEVER HAVE DONE THAT", "IT GOES WRONG IN SECONDS", "WATCH UNTIL THE END", "TOTAL CHAOS IN LEONIDA"],
+    "RACING & VEHICLES": ["THIS VEHICLE IS OUT OF CONTROL", "HOLD ON TIGHT", "COULD YOU HAVE AVOIDED THAT?", "FLOORING IT IN LEONIDA"],
+    "MAP & SECRET DISCOVERIES": ["YOU MISSED THIS", "LOOK CLOSELY AT THIS PLACE", "WHAT IS THAT DOING THERE?"],
+    "CHALLENGES & EXPERIMENTS": ["WILL IT WORK?", "HE ATTEMPTS THE IMPOSSIBLE", "PLACE YOUR BET BEFORE THE END"],
+    "CHEATS, TIPS & MONEY": ["WATCH THIS TECHNIQUE", "YOU PROBABLY DID IT DIFFERENTLY", "TRY THIS IN YOUR GAME"],
+    "LEONIDA LIFE & DETAILS": ["THE DETAIL NOBODY NOTICES", "LEONIDA IS TRULY ALIVE", "STOP AND LOOK AT THIS SCENE"],
+}
+CTAS_EN = ["What would you have done? Tell us below", "Rate this moment out of 10", "Subscribe for the next file",
+           "Send this to your GTA 6 friend", "Had you seen it already? Answer below"]
 
 
 def pick(seq, key, k=1):
@@ -256,12 +266,14 @@ def brief(rec, review=None):
     cat = cat if cat in HOOKS else "VIRAL MOMENTS & CHAOS"
     t = treatment(rec)
     edit, mood, narrate = STYLE[t]
-    seen = (review or {}).get("action_fr")  # what actually happens, written by whoever watched it
-    hooks = (review or {}).get("hooks_fr") or pick(HOOKS[cat], rec["content_id"], 3)
-    hook, cta = hooks[0], pick(CTAS, rec["content_id"] + "cta")[0]
+    import lang
+    en = lang.code() == "en"
+    seen = lang.action(review)  # what actually happens, written by whoever watched it
+    hooks = lang.hooks(review) or pick((HOOKS_EN if en else HOOKS)[cat], rec["content_id"], 3)
+    hook, cta = hooks[0], pick(CTAS_EN if en else CTAS, rec["content_id"] + "cta")[0]
     s0 = a["start"]
     rel = [round(p - s0, 1) for p in a["peaks_s"] if s0 <= p <= a["end"]]
-    desc = seen or "Un moment repéré en live sur GTA 6."
+    desc = seen or ("A moment spotted live in GTA 6." if en else "Un moment repéré en live sur GTA 6.")
     steps = [f"Cut source {s0:.2f}s -> {a['end']:.2f}s ({a['duration']:.1f}s).", edit,
              f"Emphasise peaks at {', '.join(f'{p}s' for p in rel) or 'the middle'} of the cut.",
              "9:16, gameplay centre crop, creator credit on screen the whole time."]
@@ -277,10 +289,10 @@ def brief(rec, review=None):
         music = {}
     script = None
     if narrate:
-        script = f"[0 s] {hook.capitalize()}. [{max(2, round(a['duration'] / 2))} s] {desc} [fin] {cta} !"
+        script = f"[0 s] {hook.capitalize()}. [{max(2, round(a['duration'] / 2))} s] {desc} [{'end' if en else 'fin'}] {cta}"
     return {"treatment": t, "series": CFG["series"][cat], "category": cat, "hooks": hooks, "best_hook": hook,
-            "title": f"{hook} 😱 GTA 6", "description": f"{desc} Créateur : @{rec['creator']} ({rec['platform'].title()}).",
-            "caption": f"{hook} 😱 {cta} 👇 🎥 @{rec['creator']} #GTA6 #GTA6FR #GTAVI #pourtoi", "narration": script, "cta": cta,
+            "title": f"{hook} 😱 GTA 6", "description": f"{desc} {'Creator' if en else 'Créateur'}: @{rec['creator']} ({rec['platform'].title()}).",
+            "caption": f"{hook} 😱 {cta} 👇 🎥 @{rec['creator']} {lang.s('hashtags_tiktok')}", "narration": script, "cta": cta,
             "editing": steps, "duration_s": a["duration"], "music_mood": mood, "music": music,
             "needs_review": None if seen else "Hooks are generic: nobody has described what happens yet. Check the footage before using."}
 

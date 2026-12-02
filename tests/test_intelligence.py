@@ -1,7 +1,9 @@
+import os
 import sys
 import unittest
 from pathlib import Path
 
+os.environ['VCI_LANG'] = 'fr'  # these tests use French review text
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "cloud"))
 import intelligence as I  # noqa: E402
 

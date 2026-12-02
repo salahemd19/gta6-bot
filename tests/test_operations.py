@@ -1,9 +1,11 @@
 import datetime as dt
+import os
 import sys
 import tempfile
 import unittest
 from pathlib import Path
 
+os.environ['VCI_LANG'] = 'fr'  # these tests use French review text
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "cloud"))
 import analytics as A  # noqa: E402
 import factory as F  # noqa: E402
@@ -63,8 +65,8 @@ class Publishing(Sandbox):
         self.assertEqual(B.post_input(it, "tiktok", "ch")["schedulingType"], "notification")
         self.assertEqual(B.post_input(it, "youtube", "ch")["schedulingType"], "automatic")
 
-    def test_slots_follow_paris_time_in_winter_and_summer(self):
-        for day, offset in ((dt.date(2027, 1, 15), 1), (dt.date(2027, 7, 15), 2)):
+    def test_slots_follow_local_time_in_winter_and_summer(self):
+        for day, offset in ((dt.date(2027, 1, 15), 0), (dt.date(2027, 7, 15), 1)):
             first = P.slot_times(day, "youtube", 6, P.cfg())[0][0]
             self.assertEqual(first.utcoffset(), dt.timedelta(hours=offset))
             self.assertTrue(dt.time(11, 30) <= first.time() < dt.time(13, 30))

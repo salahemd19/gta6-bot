@@ -8,7 +8,7 @@ approves every video.
   python cloud/review.py apply-remote       record the verdicts the cloud reviewer pushed to claude/review-verdicts
 
 Verdict file: {"VCI-...": {"verdict": "reject", "reason": "...", "not_gta6": false},
-               "VCI-...": {"verdict": "keep", "action_fr": "...", "hooks_fr": ["", "", ""], "category": "...",
+               "VCI-...": {"verdict": "keep", "action_en": "...", "hooks_en": ["", "", ""], "category": "...",  # _fr if French
                            "strength": 1-10, "window": [start_s, end_s]}}
 
 A countdown shows only the first 6.5 s of the window: the key moment must fall inside them.
@@ -27,6 +27,7 @@ sys.path.insert(0, str(HERE))
 import contentdb  # noqa: E402
 import factory  # noqa: E402
 import intelligence  # noqa: E402
+import lang  # noqa: E402
 
 OUT = ROOT / "work" / "review"
 REVIEWS = ROOT / "db" / "reviews.json"
@@ -49,8 +50,11 @@ def ready_count(db, revs):
 def candidates(db, revs, n):
     """Newest first, one clip per creator per batch, analysed clips with a usable source. (Kick's "mature" flag is not
     used: every GTA 6 stream carries it.)"""
+    # also the clips kept in another language: they must be reviewed again to get hooks in the content language
+    again = {cid for cid, rv in revs.items() if rv.get("verdict") == "keep" and not (lang.action(rv) and lang.hooks(rv))}
     pool = [r for r in db.values() if r.get("status") == "analysed" and r.get("media_url") and not r.get("used_in")
-            and r["content_id"] not in revs and r.get("state") == "active" and r.get("rights") in contentdb.PUBLISHABLE]
+            and (r["content_id"] not in revs or r["content_id"] in again) and r.get("state") == "active"
+            and r.get("rights") in contentdb.PUBLISHABLE]
     recent = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=3)).isoformat()
     pool.sort(key=lambda r: (str(r.get("discovered_at", "")) >= recent, (r.get("scores") or {}).get("total", 0)), reverse=True)
     out, creators = [], set()
@@ -183,12 +187,13 @@ def problems(cid, v, rec):
         return "risk must be an object of true/false values"
     if rec.get("state") != "active" or rec.get("used_in"):
         return "clip is not available (rejected, expired or already used)"
-    action = v.get("action_fr")
+    c = lang.code()
+    action = v.get(f"action_{c}")
     if not isinstance(action, str) or not 0 < len(action.strip()) <= 220:
-        return "action_fr is missing or too long"
-    hooks = v.get("hooks_fr")
+        return f"action_{c} is missing or too long"
+    hooks = v.get(f"hooks_{c}")
     if not isinstance(hooks, list) or len(hooks) != 3 or not all(isinstance(h, str) and 0 < len(h) <= 48 for h in hooks):
-        return "hooks_fr needs 3 short French hooks (48 characters at most)"
+        return f"hooks_{c} needs 3 short hooks in the content language ({c}), 48 characters at most"
     if v.get("category") not in CATEGORIES:
         return "category must be one of the six pillars"
     if not isinstance(v.get("strength"), (int, float)) or not 1 <= v["strength"] <= 10:

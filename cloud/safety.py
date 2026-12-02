@@ -22,14 +22,20 @@ FLAGS = {"weapons": (HIGH, "arme visible"), "gunfire": (HIGH, "tirs"), "blood": 
          "violence_on_person": (HIGH, "violence contre une personne"), "sexual": (HIGH, "nudité ou contenu sexuel"),
          "explosion": (REVIEW, "explosion ou incendie"), "fight_or_crime": (REVIEW, "bagarre, vol ou police")}
 WORDS = {
-    "gunfire": r"fusill|\btir(?:e|es|ent|s)?\b|coups? de feu|mitraill",
-    "weapons": r"\barm[ée]e?s?\b|\bfusil|pistolet|\bflingue|mena[cç]",
-    "blood": r"\bsang\b|sanglant|écran (?:vire au )?rouge",
+    # French, then English (the content language is English since 2 Dec 2026; old French text is still checked)
+    "gunfire": r"fusill|\btir(?:e|es|ent|s)?\b|coups? de feu|mitraill"
+               r"|shoot(?:ing|out|s)?\b|gunfire|gunshot|firefight|machine ?gun|opens? fire",
+    "weapons": r"\barm[ée]e?s?\b|\bfusil|pistolet|\bflingue|mena[cç]"
+               r"|\bguns?\b|\bpistols?\b|\brifles?\b|\bweapons?\b|\bknife|\bthreaten|\barmed\b",
+    "blood": r"\bsang\b|sanglant|écran (?:vire au )?rouge|\bblood|bloody|red screen",
     "violence_on_person": r"coups? de (?:pied|poing)|(?:piéton|piétonne|joggeu|motard|pilote)\w*[^.]{0,60}(?:percut|projet|renvers|écras|au sol)"
-                          r"|(?:percut|écras|renvers)\w*[^.]{0,40}(?:piéton|piétonne|joggeu|motard)",
-    "sexual": r"\bnue?s?\b|nudit|strip",
-    "explosion": r"explo|embrase|incendie|\bfeu\b|flamme",
-    "fight_or_crime": r"bagarre|braqu|police|voleur|poursuite",
+                          r"|(?:percut|écras|renvers)\w*[^.]{0,40}(?:piéton|piétonne|joggeu|motard)"
+                          r"|\b(?:kicks?|kicked|punch(?:es|ed)?|punching)\b"
+                          r"|(?:pedestrian|jogger|cyclist|biker|motorcyclist|rider)\w*[^.]{0,60}(?:\bhit\b|run over|thrown|flung|knocked|crush|slam)"
+                          r"|(?:\bhits?\b|run over|runs over|crush\w*|knocks?|slams?)\w*[^.]{0,40}(?:pedestrian|jogger|cyclist|biker|motorcyclist)",
+    "sexual": r"\bnue?s?\b|nudit|strip|\bnude|naked",
+    "explosion": r"explo|embrase|incendie|\bfeu\b|flamme|\bfire\b|\bburn|flames?\b|blaze",
+    "fight_or_crime": r"bagarre|braqu|police|voleur|poursuite|\bfight|robber|\bheist|\bcops?\b|\bthief|\bchase|\bcrime",
 }
 UTC = dt.timezone.utc
 
@@ -49,7 +55,8 @@ def clip(review):
     review = review or {}
     declared = review.get("risk") if isinstance(review.get("risk"), dict) else None
     flags = {k for k, v in (declared or {}).items() if v is True and k in FLAGS}
-    flags |= text_flags(" ".join([str(review.get("action_fr", ""))] + [str(h) for h in review.get("hooks_fr", [])]))
+    flags |= text_flags(" ".join([str(review.get(f"action_{c}", "")) for c in ("fr", "en")]
+                                 + [str(h) for c in ("fr", "en") for h in review.get(f"hooks_{c}", [])]))
     reasons = [FLAGS[f][1] for f in FLAGS if f in flags]
     if any(FLAGS[f][0] == HIGH for f in flags):
         return HIGH, reasons
@@ -126,7 +133,7 @@ def alternative(issue, count=3):
     item = next(i for i in P.load(P.MANIFEST, []) if str(i.get("issue")) == str(issue))
     db, revs, used = factory.index(contentdb.load()), reviews(), factory.used_sources()
     risky = [s["content_id"] for s in item.get("sources", []) if clip(revs.get(s["content_id"]))[0] == HIGH]
-    options = [(clip(rv)[0] != SAFE, -rv.get("strength", 5), cid, clip(rv)[0], rv.get("action_fr", ""))
+    options = [(clip(rv)[0] != SAFE, -rv.get("strength", 5), cid, clip(rv)[0], rv.get("action_en") or rv.get("action_fr", ""))
                for cid, rv in revs.items() if cid in db and rv.get("verdict") == "keep" and clip(rv)[0] != HIGH
                and not factory.blockers(db[cid], rv, used)]
     return {"replace": risky, "with": [{"id": o[2], "level": o[3], "what": o[4]} for o in sorted(options)[:count]]}

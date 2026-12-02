@@ -30,13 +30,13 @@ jobs:
       - run: pip install requests numpy tzdata faster-whisper piper-tts
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: mkdir -p cloud/fonts && curl -sL -o cloud/fonts/Anton-Regular.ttf https://github.com/google/fonts/raw/main/ofl/anton/Anton-Regular.ttf
-      - name: French voice
+      - name: English voice
         continue-on-error: true
         run: |
-          python -m piper.download_voices fr_FR-siwis-medium --data-dir "$RUNNER_TEMP/voices"
-          echo "PIPER_VOICE=fr_FR-siwis-medium" >> "$GITHUB_ENV"
+          python -m piper.download_voices en_US-ljspeech-medium --data-dir "$RUNNER_TEMP/voices"
+          echo "PIPER_VOICE=en_US-ljspeech-medium" >> "$GITHUB_ENV"
           echo "PIPER_DIR=$RUNNER_TEMP/voices" >> "$GITHUB_ENV"
-          echo "PIPER_CREDIT=Piper, voix fr_FR-siwis (corpus SIWIS, CC BY 4.0)" >> "$GITHUB_ENV"
+          echo "PIPER_CREDIT=Piper, voice en_US-ljspeech (LJ Speech dataset, public domain)" >> "$GITHUB_ENV"
       - name: Orchestrate
         env:
           GH_TOKEN: ${{ github.token }}

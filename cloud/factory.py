@@ -26,6 +26,7 @@ ROOT = HERE.parent
 sys.path[:0] = [str(HERE), str(ROOT / "music")]
 import contentdb  # noqa: E402
 import intelligence  # noqa: E402
+import lang  # noqa: E402
 import publisher  # noqa: E402
 import recommend  # noqa: E402
 
@@ -53,7 +54,10 @@ def run(cmd, cwd=None, check=True, timeout=420):
 
 def template(name):
     t = CFG["templates"][name]
-    return {**CFG["templates"][t["base"]], **t} if "base" in t else dict(t)
+    out = {**CFG["templates"][t["base"]], **t} if "base" in t else dict(t)
+    for key in ("badge", "cta"):  # the badge and call to action are shown in the content language
+        out[key] = lang.tpl(out, key)
+    return out
 
 
 def registry():
@@ -69,8 +73,8 @@ def blockers(rec, rv, used):
     why = []
     if rec.get("rights") not in contentdb.PUBLISHABLE:
         why.append(f"rights not publishable ({rec.get('rights')})")
-    if not rv or rv.get("verdict") != "keep" or not rv.get("action_fr") or not rv.get("hooks_fr"):
-        why.append("not approved: no 'keep' review with French description and hooks")
+    if not rv or rv.get("verdict") != "keep" or not lang.action(rv) or not lang.hooks(rv):
+        why.append(f"not approved: no 'keep' review with a description and hooks in the content language ({lang.code()})")
     if rec.get("state") in ("rejected", "duplicated", "rights_unverified"):
         why.append(f"state {rec['state']}")
     if rec.get("authenticity") != "verified_by_review":
@@ -135,7 +139,7 @@ def french_speech(f, start, end):
         except Exception:  # noqa: BLE001
             model = WhisperModel("base", device="cpu", compute_type="int8")
         segs, info = model.transcribe(np.frombuffer(pcm, np.float32).copy(), vad_filter=True, word_timestamps=True)
-        if info.language != "fr" or info.language_probability < 0.7:
+        if info.language != lang.s("whisper") or info.language_probability < 0.7:
             return [], info.language
         cues = []
         for s in segs:
@@ -143,7 +147,7 @@ def french_speech(f, start, end):
             for i in range(0, len(words), 4):
                 g = words[i:i + 4]
                 cues.append((g[0].start, g[-1].end, "".join(w.word for w in g).strip()))
-        return cues, "fr"
+        return cues, lang.s("whisper")
     except Exception as e:  # noqa: BLE001
         print("speech subtitles skipped:", e)
         return [], None
@@ -415,11 +419,11 @@ def produce(ids, name=None, tpl_name=None, media=None, test=False):
     run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", "list.txt", "-c", "copy", base.name], cwd=work)
 
     main = revs[ids[-1]]
-    hook = revs[ids[0]]["hooks_fr"][0]
+    hook = lang.hooks(revs[ids[0]])[0]
     if single:
-        lines = [(0.15, hook.capitalize()), (2.6, main["action_fr"]), (total - 2.1, tpl["cta"])]
+        lines = [(0.15, hook.capitalize()), (2.6, lang.action(main)), (total - 2.1, tpl["cta"])]
     else:
-        lines = [(s["at"] + (0.15 if i == 0 else 0.35), f"Numéro {s['rank']}. {revs[s['content_id']]['hooks_fr'][0].capitalize()}")
+        lines = [(s["at"] + (0.15 if i == 0 else 0.35), f"{lang.s('number', n=s['rank'])} {lang.hooks(revs[s['content_id']])[0].capitalize()}")
                  for i, s in enumerate(segs)] + [(total - 2.1, tpl["cta"])]
     voices, subs, dropped, spoken, free = [], [], [], [], 0.0
     for i, (at, text) in enumerate(lines):
@@ -454,8 +458,8 @@ def produce(ids, name=None, tpl_name=None, media=None, test=False):
     meta = {"id": name, "created": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "template": tpl_name,
             "badge": tpl["badge"], "format": "single" if single else f"top{len(recs)}",
             "category": recs[-1].get("category"), "duration_s": total, "sources": segs,
-            "hook": hook, "alternative_hooks": revs[ids[0]]["hooks_fr"][1:],
-            "narration": {"status": "generated" if voices else "skipped: no French voice available", "lines": spoken,
+            "hook": hook, "alternative_hooks": lang.hooks(revs[ids[0]])[1:], "language": lang.code(),
+            "narration": {"status": "generated" if voices else "skipped: no voice available", "lines": spoken,
                           "dropped": dropped, "voice": os.environ.get("PIPER_VOICE"),
                           "voice_credit": os.environ.get("PIPER_CREDIT")},
             "subtitles": subs, "speech_languages": langs,
@@ -464,11 +468,11 @@ def produce(ids, name=None, tpl_name=None, media=None, test=False):
     cuts = [s["at"] for s in segs[1:]]
     credits = ", ".join(dict.fromkeys(s["creator"] for s in segs))
     title = f"{hook} 😱 GTA 6"
-    credit_line = f"\nVoix : {os.environ['PIPER_CREDIT']}" if voices and os.environ.get("PIPER_CREDIT") else ""
+    credit_line = f"\n{lang.s('voice')}: {os.environ['PIPER_CREDIT']}" if voices and os.environ.get("PIPER_CREDIT") else ""
     copy = {"youtube": {"title": f"{title} #Shorts"[:100],
-                        "description": f"{main['action_fr']}\n{tpl['cta']} 👇\n🎥 Créateurs (Kick) : {credits}{credit_line}\n"
-                                       "#GTA6 #GTAVI #GTA6FR #Shorts"},
-            "tiktok": {"caption": f"{title} {tpl['cta']} 👇 🎥 {credits} (Kick) #GTA6 #GTA6FR #GTAVI #pourtoi"}}
+                        "description": f"{lang.action(main)}\n{tpl['cta']} 👇\n🎥 {lang.s('creators')}: {credits}{credit_line}\n"
+                                       f"{lang.s('hashtags_youtube')}"},
+            "tiktok": {"caption": f"{title} {tpl['cta']} 👇 🎥 {credits} (Kick) {lang.s('hashtags_tiktok')}"}}
     for platform in ("youtube", "tiktok"):
         mix, mmeta = music_for(tpl, platform, total)
         out = work / f"{name}_{platform}.mp4"
