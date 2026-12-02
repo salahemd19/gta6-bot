@@ -4,5 +4,7 @@
 <body><h1>Authorisation received</h1>
 <p>Copy this code back into the terminal:</p>
 <p><code id="c">(no code in the URL)</code></p>
-<script>const p=new URLSearchParams(location.search);document.getElementById('c').textContent=p.get('code')||'(no code in the URL)';</script>
+<p><button id="b" style="font:16px system-ui;padding:10px 18px;border-radius:8px;border:0;background:#00e5ff;color:#0b0b12;cursor:pointer">Copy the code</button> <span id="m"></span></p>
+<script>const p=new URLSearchParams(location.search);const code=p.get('code')||'';document.getElementById('c').textContent=code||'(no code in the URL)';
+document.getElementById('b').onclick=()=>{navigator.clipboard.writeText(code).then(()=>{document.getElementById('m').textContent='Copied. Go back to the terminal and press Enter.'},()=>{document.getElementById('m').textContent='Copy failed: select the code above and press Ctrl+C.'})};</script>
 </body></html>
