@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T10:26+00:00",
+ "generated": "2026-12-02T10:27+00:00",
  "level": 0,
  "timezone": "Europe/Paris",
  "platforms": {
@@ -64,80 +64,10 @@
       {
        "local": "20:15",
        "utc": "2026-12-04T19:15+00:00",
-       "id": "vci-20261130-172219",
-       "window": "evening",
-       "status": "assigned",
-       "title": "LA VOITURE PREND FEU EN PLEINE COURSE 😱 GTA 6 #Shorts",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261130-172219_youtube.mp4",
-        "title": "LA VOITURE PREND FEU EN PLEINE COURSE 😱 GTA 6 #Shorts",
-        "description": "Une voiture beige poursuivie par la police percute violemment un pick-up sur la route.\nTu le conduirais ? 👇\n🎥 Créateurs (Kick) : senhormafioso, cerocinco, plutooo\nVoix : Piper, voix fr_FR-siwis (corpus SIWIS, CC BY 4.0)\n#GTA6 #GTAVI #GTA6FR #Shorts",
-        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-drift",
-         "title": "VCI Drift",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": []
-        }
-       }
-      }
-     ]
-    },
-    {
-     "date": "2026-12-04",
-     "cap": 2,
-     "slots": [
-      {
-       "local": "12:30",
-       "utc": "2026-12-04T11:30+00:00",
        "window": "fixed",
-       "id": "vci-20261128-191407",
-       "status": "scheduled",
-       "title": "LA MOTO SLALOME ENTRE LES VOITURES 😱 GTA 6 #Shorts"
-      },
-      {
-       "local": "20:15",
-       "utc": "2026-12-04T19:15+00:00",
-       "window": "evening",
        "id": "vci-20261201-162042",
-       "status": "assigned",
-       "title": "ELLE SE CRASHE SUR L'AUTOROUTE ! 😱 GTA 6 #Shorts",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261201-162042_youtube.mp4",
-        "title": "ELLE SE CRASHE SUR L'AUTOROUTE ! 😱 GTA 6 #Shorts",
-        "description": "Une voiture noire percute le décor et se retourne plusieurs fois sur une route de Leonida.\nTu le conduirais ? 👇\n🎥 Créateurs (Kick) : gozdebae, riki-chann, kufaz\nVoix : Piper, voix fr_FR-siwis (corpus SIWIS, CC BY 4.0)\n#GTA6 #GTAVI #GTA6FR #Shorts",
-        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-heist",
-         "title": "VCI Heist",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": []
-        }
-       }
+       "status": "scheduled",
+       "title": "ELLE SE CRASHE SUR L'AUTOROUTE ! 😱 GTA 6 #Shorts"
       }
      ]
     }
@@ -156,32 +86,10 @@
       {
        "local": "12:30",
        "utc": "2026-12-02T11:30+00:00",
-       "id": "vci-20261130-172219",
-       "window": "lunch",
-       "status": "assigned",
-       "title": "LA VOITURE PREND FEU EN PLEINE COURSE 😱 GTA 6 #Shorts",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261130-172219_tiktok.mp4",
-        "caption": "LA VOITURE PREND FEU EN PLEINE COURSE 😱 GTA 6 Tu le conduirais ? 👇 🎥 senhormafioso, cerocinco, plutooo (Kick) #GTA6 #GTA6FR #GTAVI #pourtoi",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-heist",
-         "title": "VCI Heist",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": []
-        }
-       }
+       "window": "fixed",
+       "id": "vci-20261201-162042",
+       "status": "scheduled",
+       "title": "ELLE SE CRASHE SUR L'AUTOROUTE ! 😱 GTA 6 #Shorts"
       },
       {
        "local": "17:00",
@@ -194,32 +102,10 @@
       {
        "local": "20:15",
        "utc": "2026-12-02T19:15+00:00",
-       "id": "vci-20261201-162042",
-       "window": "evening",
-       "status": "assigned",
-       "title": "ELLE SE CRASHE SUR L'AUTOROUTE ! 😱 GTA 6 #Shorts",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261201-162042_tiktok.mp4",
-        "caption": "ELLE SE CRASHE SUR L'AUTOROUTE ! 😱 GTA 6 Tu le conduirais ? 👇 🎥 gozdebae, riki-chann, kufaz (Kick) #GTA6 #GTA6FR #GTAVI #pourtoi",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-drift",
-         "title": "VCI Drift",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": []
-        }
-       }
+       "window": "fixed",
+       "id": "vci-20261202-095016",
+       "status": "scheduled",
+       "title": "LE PICK-UP DÉCOLLE SUR L'AUTOROUTE 😱 GTA 6 #Shorts"
       }
      ]
     },
@@ -230,32 +116,10 @@
       {
        "local": "12:30",
        "utc": "2026-12-03T11:30+00:00",
-       "window": "lunch",
-       "id": "vci-20261202-095016",
-       "status": "assigned",
-       "title": "LE PICK-UP DÉCOLLE SUR L'AUTOROUTE 😱 GTA 6 #Shorts",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261202-095016_tiktok.mp4",
-        "caption": "LE PICK-UP DÉCOLLE SUR L'AUTOROUTE 😱 GTA 6 Ton préféré ? Dis-le en commentaire 👇 🎥 jeixxon-co, efedinx, toad (Kick) #GTA6 #GTA6FR #GTAVI #pourtoi",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-heist",
-         "title": "VCI Heist",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": []
-        }
-       }
+       "window": "fixed",
+       "id": "vci-20261130-172219",
+       "status": "scheduled",
+       "title": "LA VOITURE PREND FEU EN PLEINE COURSE 😱 GTA 6 #Shorts"
       },
       {
        "local": "17:00",
@@ -304,132 +168,6 @@
        "title": null
       }
      ]
-    },
-    {
-     "date": "2026-12-02",
-     "cap": 3,
-     "slots": [
-      {
-       "local": "12:30",
-       "utc": "2026-12-02T11:30+00:00",
-       "window": "lunch",
-       "id": "vci-20261201-162042",
-       "status": "assigned",
-       "title": "ELLE SE CRASHE SUR L'AUTOROUTE ! 😱 GTA 6 #Shorts",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261201-162042_tiktok.mp4",
-        "caption": "ELLE SE CRASHE SUR L'AUTOROUTE ! 😱 GTA 6 Tu le conduirais ? 👇 🎥 gozdebae, riki-chann, kufaz (Kick) #GTA6 #GTA6FR #GTAVI #pourtoi",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-drift",
-         "title": "VCI Drift",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": []
-        }
-       }
-      },
-      {
-       "local": "17:00",
-       "utc": "2026-12-02T16:00+00:00",
-       "window": "fixed",
-       "id": "vci-20261129-100847",
-       "status": "scheduled",
-       "title": "CARAMBOLAGE MONSTRE SUR L'AUTOROUTE 😱 GTA 6 #Shorts"
-      },
-      {
-       "local": "20:15",
-       "utc": "2026-12-02T19:15+00:00",
-       "window": "evening",
-       "id": "vci-20261202-095016",
-       "status": "assigned",
-       "title": "LE PICK-UP DÉCOLLE SUR L'AUTOROUTE 😱 GTA 6 #Shorts",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261202-095016_tiktok.mp4",
-        "caption": "LE PICK-UP DÉCOLLE SUR L'AUTOROUTE 😱 GTA 6 Ton préféré ? Dis-le en commentaire 👇 🎥 jeixxon-co, efedinx, toad (Kick) #GTA6 #GTA6FR #GTAVI #pourtoi",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-heist",
-         "title": "VCI Heist",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": []
-        }
-       }
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "cap": 3,
-     "slots": [
-      {
-       "local": "12:30",
-       "utc": "2026-12-03T11:30+00:00",
-       "window": "lunch",
-       "id": "vci-20261130-172219",
-       "status": "assigned",
-       "title": "LA VOITURE PREND FEU EN PLEINE COURSE 😱 GTA 6 #Shorts",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261130-172219_tiktok.mp4",
-        "caption": "LA VOITURE PREND FEU EN PLEINE COURSE 😱 GTA 6 Tu le conduirais ? 👇 🎥 senhormafioso, cerocinco, plutooo (Kick) #GTA6 #GTA6FR #GTAVI #pourtoi",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-heist",
-         "title": "VCI Heist",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": []
-        }
-       }
-      },
-      {
-       "local": "17:00",
-       "utc": "2026-12-03T16:00+00:00",
-       "window": "tiktok_priority",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "20:15",
-       "utc": "2026-12-03T19:15+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
-      }
-     ]
     }
    ],
    "target": 12,
@@ -440,7 +178,7 @@
  },
  "blocked": [
   {
-   "id": "vci-20261201-162042",
+   "id": "vci-20261130-172219",
    "platform": "youtube",
    "why": "no free slot or same footage already planned"
   },
@@ -468,11 +206,6 @@
    "id": "vci-20261130-131850",
    "platform": "tiktok",
    "why": "risque TikTok élevé (gattouz0 : aucune évaluation visuelle des risques; bistecone : violence contre une personne; madpatart : aucune évaluation visuelle des risques)"
-  },
-  {
-   "id": "vci-20261130-172219",
-   "platform": "youtube",
-   "why": "no free slot or same footage already planned"
   }
  ],
  "waiting_approval": [],
