@@ -1915,11 +1915,13 @@
   "score": 0,
   "render_seconds": 92,
   "slot": "2026-11-28T19:14:43+00:00",
-  "youtube": "pending",
+  "youtube": "scheduled 2026-12-04T11:30+00:00",
   "tiktok": "pending",
   "issue": 22,
   "tg": 15,
-  "feedback_applied": "approved"
+  "feedback_applied": "approved",
+  "slot_youtube": "2026-12-04T11:30+00:00",
+  "youtube_buffer_id": "6b0f6cbef77e1a4f4a99af14"
  },
  {
   "id": "vci-20261129-041721",

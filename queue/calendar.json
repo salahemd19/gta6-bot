@@ -1,32 +1,10 @@
 {
- "generated": "2026-12-01T22:58+00:00",
+ "generated": "2026-12-02T00:56+00:00",
  "level": 0,
  "timezone": "Europe/Paris",
  "platforms": {
   "youtube": {
    "days": [
-    {
-     "date": "2026-12-01",
-     "cap": 2,
-     "slots": [
-      {
-       "local": "12:30",
-       "utc": "2026-12-01T11:30+00:00",
-       "window": "fixed",
-       "id": "vci-20261130-084500",
-       "status": "posted",
-       "title": "UN CAMION ÉCRASE SA VOITURE 😱 GTA 6 #Shorts"
-      },
-      {
-       "local": "15:05",
-       "utc": "2026-12-01T14:05+00:00",
-       "window": "fixed",
-       "id": "vci-20261129-100847",
-       "status": "posted",
-       "title": "CARAMBOLAGE MONSTRE SUR L'AUTOROUTE 😱 GTA 6 #Shorts"
-      }
-     ]
-    },
     {
      "date": "2026-12-02",
      "cap": 2,
@@ -70,29 +48,61 @@
        "title": "LA VOITURE ROSE PERCUTE UNE AUTRE 😱 GTA 6 #Shorts"
       }
      ]
+    },
+    {
+     "date": "2026-12-04",
+     "cap": 2,
+     "slots": [
+      {
+       "local": "12:30",
+       "utc": "2026-12-04T11:30+00:00",
+       "window": "lunch",
+       "id": "vci-20261128-191407",
+       "status": "assigned",
+       "title": "LA MOTO SLALOME ENTRE LES VOITURES 😱 GTA 6 #Shorts",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261128-191407_youtube.mp4",
+        "title": "LA MOTO SLALOME ENTRE LES VOITURES 😱 GTA 6 #Shorts",
+        "description": "Une joggeuse court sur une avenue et une voiture blanche la percute et l'envoie au sol.\nTon préféré ? Dis-le en commentaire 👇\n🎥 Créateurs (Kick) : bruninhogamer1, zaptomark, 6ubble\nVoix : Piper, voix fr_FR-siwis (corpus SIWIS, CC BY 4.0)\n#GTA6 #GTAVI #GTA6FR #Shorts",
+        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-heist",
+         "title": "VCI Heist",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": []
+        }
+       }
+      },
+      {
+       "local": "20:15",
+       "utc": "2026-12-04T19:15+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      }
+     ]
     }
    ],
    "target": 8,
    "cap": 2,
    "filled_today": 2,
-   "empty_next_days": 0
+   "empty_next_days": 1
   },
   "tiktok": {
    "days": [
-    {
-     "date": "2026-12-01",
-     "cap": 3,
-     "slots": [
-      {
-       "local": "12:30",
-       "utc": "2026-12-01T11:30+00:00",
-       "window": "fixed",
-       "id": "vci-20261127-221225",
-       "status": "scheduled",
-       "title": "L'AVION S'ÉCRASE EN PLEIN CHAMP 😱 GTA 6 #Shorts"
-      }
-     ]
-    },
     {
      "date": "2026-12-02",
      "cap": 3,
@@ -152,20 +162,45 @@
        "title": null
       }
      ]
+    },
+    {
+     "date": "2026-12-04",
+     "cap": 3,
+     "slots": [
+      {
+       "local": "12:30",
+       "utc": "2026-12-04T11:30+00:00",
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "17:00",
+       "utc": "2026-12-04T16:00+00:00",
+       "window": "tiktok_priority",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "20:15",
+       "utc": "2026-12-04T19:15+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      }
+     ]
     }
    ],
    "target": 12,
    "cap": 3,
    "filled_today": 1,
-   "empty_next_days": 5
+   "empty_next_days": 8
   }
  },
  "blocked": [
-  {
-   "id": "vci-20261128-191407",
-   "platform": "youtube",
-   "why": "no free slot or same footage already planned"
-  },
   {
    "id": "vci-20261128-160344",
    "platform": "tiktok",

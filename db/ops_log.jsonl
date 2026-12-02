@@ -471,3 +471,11 @@
 {"at": "2026-12-01T22:58:20+00:00", "job": "analytics_collect", "result": "ok", "detail": "87 YouTube readings (TikTok needs a CSV import)"}
 {"at": "2026-12-01T22:58:20+00:00", "job": "analytics_report", "result": "ok", "detail": "youtube: 136 videos, 17 with 24 h; tiktok: 5 videos, 0 with 24 h"}
 {"at": "2026-12-01T22:58:20+00:00", "job": "monitor", "result": "ok", "detail": "2 checks; alerts: ['vidéo leonida_nuit_golden tiktok : non publiée à 7d']; unexpected state changes: 0"}
+{"at": "2026-12-02T00:56:19+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-12-02T00:56:28+00:00", "job": "reviews", "result": "ok", "detail": "12 verdicts recorded, 0 refused"}
+{"at": "2026-12-02T00:56:28+00:00", "job": "calendar", "result": "ok", "detail": "youtube 2/2 today | tiktok 1/3 today"}
+{"at": "2026-12-02T00:56:30+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled ['vci-20261128-191407 youtube']; confirmed ['vci-20261127-221225 tiktok sent by Buffer, public page not confirmed yet']"}
+{"at": "2026-12-02T00:56:30+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
+{"at": "2026-12-02T00:56:31+00:00", "job": "analytics_collect", "result": "ok", "detail": "87 YouTube readings (TikTok needs a CSV import)"}
+{"at": "2026-12-02T00:56:31+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
+{"at": "2026-12-02T00:56:32+00:00", "job": "produce", "result": "ok", "detail": "waiting: 1 approved clips ready from 1 creators; 3 clips from different creators needed"}
