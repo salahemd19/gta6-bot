@@ -68,7 +68,9 @@ def eligible(item, platform, done, now):
 def post_input(item, platform, channel):
     pack = P.package(item, platform)
     due = P.when(item[f"slot_{platform}"]).astimezone(UTC).strftime("%Y-%m-%dT%H:%M:%S.000Z")
-    data = {"channelId": channel, "schedulingType": "automatic", "mode": "customScheduled", "dueAt": due,
+    # owner rule: the platform's own sound is added by hand, which Buffer only allows as a phone notification
+    kind = "notification" if platform in P.cfg().get("platform_sound", []) else "automatic"
+    data = {"channelId": channel, "schedulingType": kind, "mode": "customScheduled", "dueAt": due,
             "text": pack.get("description") if platform == "youtube" else pack.get("caption"),
             "assets": [{"video": {"url": pack["video_url"]}}]}
     if platform == "youtube":

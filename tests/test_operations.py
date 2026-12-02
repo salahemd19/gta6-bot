@@ -53,6 +53,16 @@ class Publishing(Sandbox):
         P.save(P.MANIFEST, [item(1, music={})])
         self.assertEqual(self.assigned(P.plan(now=self.now)), [])
 
+    def test_platform_sound_posts_go_out_as_phone_notifications(self):
+        import buffer_post as B
+        it = item(1, slot_youtube="2026-12-03T11:30+00:00", slot_tiktok="2026-12-03T11:30+00:00", title="T",
+                  youtube_description="d", tiktok_caption="c")
+        real = P.cfg()
+        self.addCleanup(setattr, P, "cfg", P.cfg)
+        P.cfg = lambda: {**real, "platform_sound": ["tiktok"]}
+        self.assertEqual(B.post_input(it, "tiktok", "ch")["schedulingType"], "notification")
+        self.assertEqual(B.post_input(it, "youtube", "ch")["schedulingType"], "automatic")
+
     def test_slots_follow_paris_time_in_winter_and_summer(self):
         for day, offset in ((dt.date(2027, 1, 15), 1), (dt.date(2027, 7, 15), 2)):
             first = P.slot_times(day, "youtube", 6, P.cfg())[0][0]
