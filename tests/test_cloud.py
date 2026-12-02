@@ -72,7 +72,7 @@ class Buffer(Sandbox):
         B.run(NOW)
         self.assertEqual(sorted(s["channelId"] for s in self.sent), ["T", "Y"])
         self.assertEqual(self.sent[0]["metadata"]["youtube"]["categoryId"], "20")
-        self.assertEqual(self.sent[0]["dueAt"], "2026-11-28T11:00:00.000Z")
+        self.assertEqual(self.sent[0]["dueAt"], "2026-11-28T11:10:00.000Z")  # slot + fallback_minutes
         self.assertTrue(self.get()["youtube"].startswith("scheduled"))
         B.run(NOW)
         self.assertEqual(len(self.sent), 2)

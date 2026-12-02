@@ -55,6 +55,7 @@
  "lead_minutes": 25,
  "daily_limit": {},
  "platform_sound": ["youtube", "tiktok"],
+ "fallback_minutes": 10,
  "poster": "buffer",
  "production": {
   "enabled": true,

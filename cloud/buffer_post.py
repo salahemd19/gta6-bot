@@ -67,9 +67,13 @@ def eligible(item, platform, done, now):
 
 def post_input(item, platform, channel):
     pack = P.package(item, platform)
-    due = P.when(item[f"slot_{platform}"]).astimezone(UTC).strftime("%Y-%m-%dT%H:%M:%S.000Z")
-    # owner rule: the platform's own sound is added by hand, which Buffer only allows as a phone notification
+    slot = P.when(item[f"slot_{platform}"])
+    # owner rule: the platform's own sound is added by hand, which Buffer only allows as a phone notification.
+    # Claude in Chrome (laptop) tries first at the slot; the phone reminder is the fallback, fallback_minutes later.
     kind = "notification" if platform in P.cfg().get("platform_sound", []) else "automatic"
+    if kind == "notification":
+        slot += dt.timedelta(minutes=int(P.cfg().get("fallback_minutes", 0)))
+    due = slot.astimezone(UTC).strftime("%Y-%m-%dT%H:%M:%S.000Z")
     data = {"channelId": channel, "schedulingType": kind, "mode": "customScheduled", "dueAt": due,
             "text": pack.get("description") if platform == "youtube" else pack.get("caption"),
             "assets": [{"video": {"url": pack["video_url"]}}]}
