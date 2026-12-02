@@ -9,7 +9,7 @@
 
 The redirect address https://salahemd19.github.io/gta6-bot/callback.html must be registered in the TikTok app.
 """
-import getpass
+import re
 import secrets
 import subprocess
 import sys
@@ -20,6 +20,7 @@ from pathlib import Path
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from connect_telegram import clear_clipboard, clipboard  # noqa: E402
 from renew_youtube_secrets import REPO, github_signed_in  # noqa: E402
 
 REDIRECT = "https://salahemd19.github.io/gta6-bot/callback.html"
@@ -28,10 +29,12 @@ REDIRECT = "https://salahemd19.github.io/gta6-bot/callback.html"
 def main():
     if not github_signed_in():
         sys.exit("GitHub is not signed in here. In this window run: gh auth login   (then run this again)")
-    key = getpass.getpass("TikTok client key (hidden): ").strip()
-    secret = getpass.getpass("TikTok client secret (hidden): ").strip()
-    if not key or not secret:
-        sys.exit("Both the client key and the client secret are needed.")
+    key = input("TikTok client key (not secret, type or paste it): ").strip()
+    input("In TikTok's developer page, reveal the client secret and COPY it, then press Enter here (it is read from the clipboard): ")
+    secret = clipboard().strip()
+    clear_clipboard()
+    if not key or not re.fullmatch(r"[!-~]{16,100}", secret) or "://" in secret:
+        sys.exit(f"The clipboard does not hold a client secret ({len(secret)} characters, content not shown). Copy it again and rerun.")
     url = "https://www.tiktok.com/v2/auth/authorize/?" + urllib.parse.urlencode({
         "client_key": key, "scope": "user.info.basic,video.publish,video.upload", "response_type": "code",
         "redirect_uri": REDIRECT, "state": secrets.token_urlsafe(12)})
