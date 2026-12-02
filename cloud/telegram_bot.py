@@ -107,6 +107,51 @@ def send_requests(limit=4):
     return sent
 
 
+def kit_buttons(issue, platform):
+    return json.dumps({"inline_keyboard": [[{"text": "✅ Published", "callback_data": f"pub:{issue}:{platform[0]}"}]]})
+
+
+def send_kits(limit=4):
+    """For every post Buffer only reminded the owner's phone about: the video, its text and a 'Published' button."""
+    sent = []
+    for item in P.load(P.MANIFEST, []):
+        for p in P.PLATFORMS:
+            if not (item.get(f"{p}_phone") and not item.get(f"{p}_kit") and P.kind(item.get(p)) == "scheduled"
+                    and item.get("issue") and len(sent) < limit):
+                continue
+            pack = P.package(item, p)
+            text = (pack.get("description") if p == "youtube" else pack.get("caption")) or ""
+            head = f"📲 {p.title()}: add the sound, then publish.\n"
+            if p == "youtube":
+                head += f"Title: {pack.get('title', '')}\n"
+            cap = (head + "\n" + text)[:1000]
+            with tempfile.TemporaryDirectory() as tmp:
+                video = fetch(pack["video_url"], tmp)
+                if video.stat().st_size <= MAX_UPLOAD:
+                    with open(video, "rb") as f:
+                        msg = call("sendVideo", files={"video": (f"{item['id']}.mp4", f, "video/mp4")}, chat_id=owner(), caption=cap,
+                                   reply_markup=kit_buttons(item["issue"], p), supports_streaming="true", http_timeout=600)
+                else:
+                    msg = send(cap + f"\nVideo: {pack['video_url']}", reply_markup=kit_buttons(item["issue"], p))
+            items = P.load(P.MANIFEST, [])
+            next(i for i in items if i["id"] == item["id"])[f"{p}_kit"] = msg["message_id"]
+            P.save(P.MANIFEST, items)
+            sent.append(f"{item['issue']} {p}")
+    return sent
+
+
+def confirm_published(issue, letter):
+    """The owner says the video is live: recorded as posted by the owner (no public link needed)."""
+    p = {"y": "youtube", "t": "tiktok"}.get(letter)
+    item = next((i for i in P.load(P.MANIFEST, []) if i.get("issue") == issue), None)
+    if not p or not item:
+        return "Unknown video."
+    if P.kind(item.get(p)) == "posted":
+        return f"Video {issue} on {p.title()} was already recorded as published."
+    P.mark(item["id"], p, "posted", by_owner=True)
+    return f"✅ Video {issue} recorded as published on {p.title()}."
+
+
 def label(issue, approve):
     """Record the decision on the GitHub issue."""
     h = {"Authorization": f"Bearer {os.environ['GH_TOKEN']}", "Accept": "application/vnd.github+json"}
@@ -175,9 +220,15 @@ def handle(update):
         if str(cq.get("from", {}).get("id")) != owner() or str(msg.get("chat", {}).get("id")) != owner():
             return None
         action, _, number = str(cq.get("data", "")).partition(":")
-        if action not in ("ok", "no") or not number.isdigit():
+        if action == "pub":
+            issue, _, letter = number.partition(":")
+            if not issue.isdigit():
+                return None
+            answer = confirm_published(int(issue), letter)
+        elif action not in ("ok", "no") or not number.isdigit():
             return None
-        answer = decide(int(number), action == "ok")
+        else:
+            answer = decide(int(number), action == "ok")
         for method, extra in (("answerCallbackQuery", {"callback_query_id": cq["id"], "text": answer[:190]}),
                               ("editMessageReplyMarkup", {"chat_id": owner(), "message_id": msg.get("message_id"),
                                                           "reply_markup": json.dumps({"inline_keyboard": []})})):
@@ -249,8 +300,9 @@ def run(listen=0):
     info = call("getWebhookInfo")
     print("bot", call("getMe").get("username"), "| webhook set:", bool(info.get("url")), "| waiting updates:", info.get("pending_update_count"))
     sent = send_requests()
+    kits = send_kits()
     answers = handle_updates(listen)
-    return f"sent {sent or 'nothing'}; {len(answers)} answers applied"
+    return f"sent {sent or 'nothing'}; publishing kits {kits or 'none'}; {len(answers)} answers applied"
 
 
 def main():

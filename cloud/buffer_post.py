@@ -178,7 +178,11 @@ def verify(now):
             post = post_status(item[f"{p}_buffer_id"])
             state = str(post.get("status", "")).lower()
             if state == "sent" and not is_public(p, post.get("externalLink")):
-                done.append(f"{item['id']} {p} sent by Buffer, public page not confirmed yet")
+                if p in P.cfg().get("platform_sound", []) and not item.get(f"{p}_phone"):
+                    items = P.load(P.MANIFEST, [])  # Buffer only reminded the owner's phone: the owner publishes by hand
+                    next(i for i in items if i["id"] == item["id"])[f"{p}_phone"] = post.get("sentAt") or now.isoformat(timespec="seconds")
+                    P.save(P.MANIFEST, items)
+                done.append(f"{item['id']} {p} reminder sent to the phone, waiting for the owner to publish")
             elif state == "sent":
                 P.mark(item["id"], p, "posted", url=post.get("externalLink"), at=t.isoformat(timespec="minutes"))
                 done.append(f"{item['id']} {p} posted")
