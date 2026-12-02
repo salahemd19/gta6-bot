@@ -3170,5 +3170,86 @@
   "verdict": "reject",
   "reason": "cinématique de dialogue, facecam",
   "by": "Cloud Claude review 2026-12-02"
+ },
+ "VCI-4ff71bbcd1": {
+  "verdict": "reject",
+  "reason": "quad en conduite calme, facecam",
+  "by": "Cloud Claude review 2026-12-02"
+ },
+ "VCI-907bb19d3e": {
+  "verdict": "reject",
+  "reason": "scène cinématique dans une pièce, facecam",
+  "by": "Cloud Claude review 2026-12-02"
+ },
+ "VCI-fc82720e3e": {
+  "verdict": "reject",
+  "reason": "cinématique et dialogue, rien de lisible sans son",
+  "by": "Cloud Claude review 2026-12-02"
+ },
+ "VCI-e0ddb44473": {
+  "verdict": "reject",
+  "reason": "conduite calme, arrestation peu lisible, facecam",
+  "by": "Cloud Claude review 2026-12-02"
+ },
+ "VCI-b52e42aba2": {
+  "verdict": "reject",
+  "reason": "boutique de vêtements, menus, carte",
+  "by": "Cloud Claude review 2026-12-02"
+ },
+ "VCI-767e689f3d": {
+  "verdict": "reject",
+  "reason": "voiture à l'arrêt, carte, facecam",
+  "by": "Cloud Claude review 2026-12-02"
+ },
+ "VCI-dea61dfea6": {
+  "verdict": "reject",
+  "reason": "cinématique de salle de sport, facecam",
+  "by": "Cloud Claude review 2026-12-02"
+ },
+ "VCI-91ecf548be": {
+  "verdict": "reject",
+  "reason": "pas GTA 6 (décor type GTA V)",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-12-02"
+ },
+ "VCI-30b13feadc": {
+  "verdict": "reject",
+  "reason": "cinématique dans une maison, rien de lisible",
+  "by": "Cloud Claude review 2026-12-02"
+ },
+ "VCI-d280c58882": {
+  "verdict": "reject",
+  "reason": "générique et cinématique",
+  "by": "Cloud Claude review 2026-12-02"
+ },
+ "VCI-06610f3532": {
+  "verdict": "reject",
+  "reason": "personne frappée au sol, facecam, violence",
+  "by": "Cloud Claude review 2026-12-02"
+ },
+ "VCI-074af0b162": {
+  "verdict": "keep",
+  "action_fr": "Un motard est éjecté de sa moto sur l'autoroute et roule sur la chaussée.",
+  "hooks_fr": [
+   "IL EST ÉJECTÉ DE SA MOTO",
+   "CHUTE VIOLENTE SUR L'AUTOROUTE",
+   "LE CRASH QU'IL N'A PAS VU VENIR"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 6,
+  "window": [
+   11.5,
+   18.0
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-02"
  }
 }

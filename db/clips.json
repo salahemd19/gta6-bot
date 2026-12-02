@@ -499217,7 +499217,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-29T22:27:19+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -499263,8 +499263,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-29T23:07:28+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-02T20:17:28+00:00",
   "metrics": {
    "motion": 15.5,
    "still": 0.15,
@@ -499442,7 +499442,8 @@
   },
   "analysed_at": "2026-11-29T22:51:42+00:00",
   "viral_potential": 7.4,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8MPDKJTAMX0NBE3M4H7VWD8": {
   "id": "clip_01M8MPDKJTAMX0NBE3M4H7VWD8",
@@ -503063,7 +503064,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-29T23:25:55+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -503105,8 +503106,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-30T01:47:16+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-02T20:17:28+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 27.1,
@@ -503269,7 +503270,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-11-30T01:27:17+00:00",
-  "viral_potential": 7.4
+  "viral_potential": 7.4,
+  "manual_state": true
  },
  "clip_01M8MSS4AAHDJD0XW1TPH5E1MT": {
   "id": "clip_01M8MSS4AAHDJD0XW1TPH5E1MT",
@@ -577864,7 +577866,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-30T17:39:51+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -577906,8 +577908,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-30T19:42:58+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-02T20:17:28+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 16.6,
@@ -578065,7 +578067,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-11-30T19:31:35+00:00",
-  "viral_potential": 7.41
+  "viral_potential": 7.41,
+  "manual_state": true
  },
  "clip_01M8PRK9XCWPPW7BYT4GE27F7A": {
   "id": "clip_01M8PRK9XCWPPW7BYT4GE27F7A",
@@ -582205,7 +582208,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-30T17:39:51+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -582247,8 +582250,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-30T19:42:58+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-02T20:17:28+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 18.8,
@@ -582433,7 +582436,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-11-30T19:20:34+00:00",
-  "viral_potential": 7.41
+  "viral_potential": 7.41,
+  "manual_state": true
  },
  "clip_01M8PR43DF2B4KYG9P41FPCX5Y": {
   "id": "clip_01M8PR43DF2B4KYG9P41FPCX5Y",
@@ -593986,8 +593990,8 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-30T20:24:10+00:00",
-  "status": "analysed",
-  "authenticity": "category_only",
+  "status": "rejected_review",
+  "authenticity": "not_gta6",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -594032,8 +594036,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-30T21:03:10+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-02T20:17:28+00:00",
   "metrics": {
    "motion": 26.8,
    "still": 0.0,
@@ -594256,7 +594260,8 @@
   },
   "analysed_at": "2026-11-30T20:52:26+00:00",
   "viral_potential": 7.41,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8Q1SKC2RG9TH3Z8MPYK0MDJ": {
   "id": "clip_01M8Q1SKC2RG9TH3Z8MPYK0MDJ",
@@ -663212,7 +663217,7 @@
   "is_mature": true,
   "discovered_at": "2026-12-01T17:27:32+00:00",
   "status": "analysed",
-  "authenticity": "category_only",
+  "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -663233,7 +663238,8 @@
   "account_url": "https://kick.com/beamom",
   "clip_url": "https://clips.kick.com/clips/00/clip_01M8SA0WNX0EF8HN2YZKKME16X/master.m3u8",
   "authenticity_evidence": [
-   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)"
+   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)",
+   "Frame sheet reviewed 2026-12-02"
   ],
   "category": "VIRAL MOMENTS & CHAOS",
   "subcategory": "",
@@ -663254,7 +663260,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-01T18:15:08+00:00",
+  "updated_at": "2026-12-02T20:17:28+00:00",
   "metrics": {
    "motion": 23.4,
    "still": 0.0,
@@ -663291,12 +663297,12 @@
     "french_relevance": "heuristic",
     "category": "heuristic",
     "source_quality": "measured",
-    "originality": "not_assessed",
-    "storytelling": "not_assessed"
+    "originality": "review",
+    "storytelling": "review"
    },
    "coverage": 0.86,
    "model": "v2.0",
-   "reviewed": false
+   "reviewed": true
   },
   "analysis": {
    "start": 11.5,
@@ -663369,14 +663375,14 @@
    "series": "ALERTE LEONIDA",
    "category": "VIRAL MOMENTS & CHAOS",
    "hooks": [
-    "IL N'AURAIT PAS DÛ FAIRE ÇA",
-    "ÇA DÉRAPE EN QUELQUES SECONDES",
-    "REGARDE JUSQU'À LA FIN"
+    "IL EST ÉJECTÉ DE SA MOTO",
+    "CHUTE VIOLENTE SUR L'AUTOROUTE",
+    "LE CRASH QU'IL N'A PAS VU VENIR"
    ],
-   "best_hook": "IL N'AURAIT PAS DÛ FAIRE ÇA",
-   "title": "IL N'AURAIT PAS DÛ FAIRE ÇA 😱 GTA 6",
-   "description": "Un moment repéré en live sur GTA 6. Créateur : @beamom (Kick).",
-   "caption": "IL N'AURAIT PAS DÛ FAIRE ÇA 😱 Envoie ça à ton pote qui joue à GTA 6 👇 🎥 @beamom #GTA6 #GTA6FR #GTAVI #pourtoi",
+   "best_hook": "IL EST ÉJECTÉ DE SA MOTO",
+   "title": "IL EST ÉJECTÉ DE SA MOTO 😱 GTA 6",
+   "description": "Un motard est éjecté de sa moto sur l'autoroute et roule sur la chaussée. Créateur : @beamom (Kick).",
+   "caption": "IL EST ÉJECTÉ DE SA MOTO 😱 Envoie ça à ton pote qui joue à GTA 6 👇 🎥 @beamom #GTA6 #GTA6FR #GTAVI #pourtoi",
    "narration": null,
    "cta": "Envoie ça à ton pote qui joue à GTA 6",
    "editing": [
@@ -663395,11 +663401,12 @@
     ],
     "tiktok": []
    },
-   "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
+   "needs_review": null
   },
   "analysed_at": "2026-12-01T18:05:39+00:00",
   "viral_potential": 7.41,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "category_reviewed": true
  },
  "clip_01M8SA0SBCP9KA3BMXJQV7JJMZ": {
   "id": "clip_01M8SA0SBCP9KA3BMXJQV7JJMZ",
@@ -686561,7 +686568,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-01T23:25:41+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -686603,8 +686610,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-02T00:03:05+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-02T20:17:28+00:00",
   "metrics": {
    "motion": 22.0,
    "still": 0.0,
@@ -686759,7 +686766,8 @@
   },
   "analysed_at": "2026-12-01T23:50:25+00:00",
   "viral_potential": 7.41,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8SY51FXE2APTKT7ADZQE9QY": {
   "id": "clip_01M8SY51FXE2APTKT7ADZQE9QY",
@@ -719566,7 +719574,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-02T10:07:33+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -719608,8 +719616,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-02T12:28:19+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-02T20:17:28+00:00",
   "metrics": {
    "motion": 23.7,
    "still": 0.0,
@@ -719783,7 +719791,8 @@
   },
   "analysed_at": "2026-12-02T12:15:32+00:00",
   "viral_potential": 8.38,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8V2VS6YB6087RVEJRHA34E9": {
   "id": "clip_01M8V2VS6YB6087RVEJRHA34E9",
@@ -724527,7 +724536,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-02T12:46:24+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -724569,8 +724578,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-02T16:41:29+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-02T20:17:28+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 16.9,
@@ -724821,7 +724830,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-02T16:23:16+00:00",
-  "viral_potential": 7.88
+  "viral_potential": 7.88,
+  "manual_state": true
  },
  "clip_01M8VCJMKQRCMD1VA88S7WPYVF": {
   "id": "clip_01M8VCJMKQRCMD1VA88S7WPYVF",
@@ -725025,7 +725035,7 @@
   "vod_starts_at": 0,
   "is_mature": false,
   "discovered_at": "2026-12-02T12:46:24+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -725067,8 +725077,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-02T16:41:29+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-02T20:17:28+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 31.9,
@@ -725301,7 +725311,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-02T16:36:21+00:00",
-  "viral_potential": 7.62
+  "viral_potential": 7.62,
+  "manual_state": true
  },
  "clip_01M8VCFZMDH99P6QCEAY0WEMNQ": {
   "id": "clip_01M8VCFZMDH99P6QCEAY0WEMNQ",
@@ -729645,7 +729656,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-02T12:46:25+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -729687,8 +729698,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-02T16:41:29+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-02T20:17:28+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 15.8,
@@ -729868,7 +729879,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-02T16:24:30+00:00",
-  "viral_potential": 7.47
+  "viral_potential": 7.47,
+  "manual_state": true
  },
  "clip_01M8VBQVKMWDBJQ0XQQ8QXVKSE": {
   "id": "clip_01M8VBQVKMWDBJQ0XQQ8QXVKSE",
@@ -736082,7 +736094,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-02T15:53:48+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -736124,8 +736136,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-02T16:41:29+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-02T20:17:28+00:00",
   "metrics": {
    "motion": 18.1,
    "still": 0.0,
@@ -736307,7 +736319,8 @@
   },
   "analysed_at": "2026-12-02T16:35:32+00:00",
   "viral_potential": 7.93,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8VPMM21241BMQBP66CVG8YH": {
   "id": "clip_01M8VPMM21241BMQBP66CVG8YH",
