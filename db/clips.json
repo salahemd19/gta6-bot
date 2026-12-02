@@ -710645,7 +710645,7 @@
   "is_mature": true,
   "discovered_at": "2026-12-02T06:48:09+00:00",
   "status": "analysed",
-  "authenticity": "category_only",
+  "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -710666,7 +710666,8 @@
   "account_url": "https://kick.com/say_guz",
   "clip_url": "https://clips.kick.com/clips/de/clip_01M8TQNWX3HRJZWQBS2WR400W7/playlist.m3u8",
   "authenticity_evidence": [
-   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)"
+   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)",
+   "Frame sheet reviewed 2026-12-02"
   ],
   "category": "VIRAL MOMENTS & CHAOS",
   "subcategory": "",
@@ -710687,7 +710688,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-02T08:42:34+00:00",
+  "updated_at": "2026-12-02T10:26:10+00:00",
   "metrics": {
    "motion": 15.8,
    "still": 0.11,
@@ -710724,12 +710725,12 @@
     "french_relevance": "heuristic",
     "category": "heuristic",
     "source_quality": "measured",
-    "originality": "not_assessed",
-    "storytelling": "not_assessed"
+    "originality": "review",
+    "storytelling": "review"
    },
    "coverage": 0.86,
    "model": "v2.0",
-   "reviewed": false
+   "reviewed": true
   },
   "analysis": {
    "start": 21.0,
@@ -710799,14 +710800,14 @@
    "series": "ALERTE LEONIDA",
    "category": "VIRAL MOMENTS & CHAOS",
    "hooks": [
-    "REGARDE JUSQU'À LA FIN",
-    "LE CHAOS TOTAL À LEONIDA",
-    "IL N'AURAIT PAS DÛ FAIRE ÇA"
+    "IL PERD LE CONTRÔLE ET PERCUTE UN POTEAU",
+    "LA MOTO FINIT CONTRE LE POTEAU",
+    "CRASH EN MOTO SUR LA ROUTE"
    ],
-   "best_hook": "REGARDE JUSQU'À LA FIN",
-   "title": "REGARDE JUSQU'À LA FIN 😱 GTA 6",
-   "description": "Un moment repéré en live sur GTA 6. Créateur : @say_guz (Kick).",
-   "caption": "REGARDE JUSQU'À LA FIN 😱 Tu l'avais déjà vu ? Réponds en commentaire 👇 🎥 @say_guz #GTA6 #GTA6FR #GTAVI #pourtoi",
+   "best_hook": "IL PERD LE CONTRÔLE ET PERCUTE UN POTEAU",
+   "title": "IL PERD LE CONTRÔLE ET PERCUTE UN POTEAU 😱 GTA 6",
+   "description": "Une moto quitte la route et percute un poteau, le pilote tombe. Créateur : @say_guz (Kick).",
+   "caption": "IL PERD LE CONTRÔLE ET PERCUTE UN POTEAU 😱 Tu l'avais déjà vu ? Réponds en commentaire 👇 🎥 @say_guz #GTA6 #GTA6FR #GTAVI #pourtoi",
    "narration": null,
    "cta": "Tu l'avais déjà vu ? Réponds en commentaire",
    "editing": [
@@ -710825,11 +710826,12 @@
     ],
     "tiktok": []
    },
-   "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
+   "needs_review": null
   },
   "analysed_at": "2026-12-02T08:31:53+00:00",
   "viral_potential": 7.98,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "category_reviewed": true
  },
  "clip_01M8TQNDX302X9GVZV8HM5Q4HF": {
   "id": "clip_01M8TQNDX302X9GVZV8HM5Q4HF",
@@ -711420,7 +711422,7 @@
   "is_mature": true,
   "discovered_at": "2026-12-02T06:48:09+00:00",
   "status": "analysed",
-  "authenticity": "category_only",
+  "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -711445,9 +711447,10 @@
   "account_url": "https://kick.com/soyxsonic",
   "clip_url": "https://clips.kick.com/clips/77/clip_01M8TQH621Z5DFT78VF9WCWEC5/master.m3u8",
   "authenticity_evidence": [
-   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)"
+   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)",
+   "Frame sheet reviewed 2026-12-02"
   ],
-  "category": "CHALLENGES & EXPERIMENTS",
+  "category": "RACING & VEHICLES",
   "subcategory": "challenges",
   "description": "toreto",
   "editorial_notes": "",
@@ -711466,7 +711469,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-02T08:42:34+00:00",
+  "updated_at": "2026-12-02T10:26:24+00:00",
   "metrics": {
    "motion": 23.1,
    "still": 0.0,
@@ -711501,12 +711504,12 @@
     "french_relevance": "heuristic",
     "category": "heuristic",
     "source_quality": "measured",
-    "originality": "not_assessed",
-    "storytelling": "not_assessed"
+    "originality": "review",
+    "storytelling": "review"
    },
    "coverage": 0.86,
    "model": "v2.0",
-   "reviewed": false
+   "reviewed": true
   },
   "analysis": {
    "start": 2.0,
@@ -711573,17 +711576,17 @@
   },
   "brief": {
    "treatment": "ACTION_CUT",
-   "series": "MYTHE OU RÉALITÉ ?",
-   "category": "CHALLENGES & EXPERIMENTS",
+   "series": "LE BANC D'ESSAI",
+   "category": "RACING & VEHICLES",
    "hooks": [
-    "EST-CE QUE ÇA PASSE ?",
-    "IL TENTE L'IMPOSSIBLE",
-    "FAIS TON PARI AVANT LA FIN"
+    "LE PICK-UP SE RETOURNE SUR LE PONT",
+    "CRASH SUR LE PONT",
+    "IL FINIT SUR LE TOIT"
    ],
-   "best_hook": "EST-CE QUE ÇA PASSE ?",
-   "title": "EST-CE QUE ÇA PASSE ? 😱 GTA 6",
-   "description": "Un moment repéré en live sur GTA 6. Créateur : @soyxsonic (Kick).",
-   "caption": "EST-CE QUE ÇA PASSE ? 😱 Tu l'avais déjà vu ? Réponds en commentaire 👇 🎥 @soyxsonic #GTA6 #GTA6FR #GTAVI #pourtoi",
+   "best_hook": "LE PICK-UP SE RETOURNE SUR LE PONT",
+   "title": "LE PICK-UP SE RETOURNE SUR LE PONT 😱 GTA 6",
+   "description": "Un pick-up roule sur un pont puis se retourne sur le toit au bord de l'eau. Créateur : @soyxsonic (Kick).",
+   "caption": "LE PICK-UP SE RETOURNE SUR LE PONT 😱 Tu l'avais déjà vu ? Réponds en commentaire 👇 🎥 @soyxsonic #GTA6 #GTA6FR #GTAVI #pourtoi",
    "narration": null,
    "cta": "Tu l'avais déjà vu ? Réponds en commentaire",
    "editing": [
@@ -711605,11 +711608,12 @@
      "METAMORPHOSIS - INTERWORLD"
     ]
    },
-   "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
+   "needs_review": null
   },
   "analysed_at": "2026-12-02T08:28:52+00:00",
   "viral_potential": 7.45,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "category_reviewed": true
  },
  "clip_01M8TQGGMDTYA13JKCZQKAGQT3": {
   "id": "clip_01M8TQGGMDTYA13JKCZQKAGQT3",
@@ -711627,7 +711631,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-02T06:48:09+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -711669,8 +711673,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-02T08:42:34+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-02T10:26:10+00:00",
   "metrics": {
    "motion": 29.0,
    "still": 0.01,
@@ -711842,7 +711846,8 @@
   },
   "analysed_at": "2026-12-02T08:38:08+00:00",
   "viral_potential": 8.4,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8TQF42AMZ5MK4ECCTX52SDW": {
   "id": "clip_01M8TQF42AMZ5MK4ECCTX52SDW",
@@ -712614,7 +712619,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-02T06:48:09+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -712660,8 +712665,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-02T08:42:34+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-02T10:26:10+00:00",
   "metrics": {
    "motion": 30.1,
    "still": 0.0,
@@ -712853,7 +712858,8 @@
   },
   "analysed_at": "2026-12-02T08:28:13+00:00",
   "viral_potential": 8.29,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8TQ9Q5J5D2YM9K2TP6NWYAG": {
   "id": "clip_01M8TQ9Q5J5D2YM9K2TP6NWYAG",
@@ -715847,7 +715853,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-02T08:25:38+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -715877,8 +715883,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-02T08:42:34+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-02T10:26:10+00:00",
   "metrics": {
    "motion": 18.7,
    "still": 0.07,
@@ -716041,7 +716047,8 @@
     "funny"
    ]
   },
-  "origin": "original"
+  "origin": "original",
+  "manual_state": true
  },
  "clip_01M8QJXKD4V69R4Y6Z3DP5ECW9": {
   "id": "clip_01M8QJXKD4V69R4Y6Z3DP5ECW9",

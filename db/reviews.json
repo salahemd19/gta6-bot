@@ -3025,5 +3025,70 @@
    "fight_or_crime": false
   },
   "by": "Cloud Claude review 2026-12-02"
+ },
+ "VCI-0142971fb8": {
+  "verdict": "reject",
+  "reason": "personnage qui court dans l'herbe, rien de clair ne se passe",
+  "by": "Cloud Claude review 2026-12-02"
+ },
+ "VCI-bf3da2a642": {
+  "verdict": "reject",
+  "reason": "conduite calme sur route et plage",
+  "by": "Cloud Claude review 2026-12-02"
+ },
+ "VCI-a3a1f8a312": {
+  "verdict": "reject",
+  "reason": "présentation de voiture dans un garage",
+  "by": "Cloud Claude review 2026-12-02"
+ },
+ "VCI-055bf488ac": {
+  "verdict": "keep",
+  "action_fr": "Une moto quitte la route et percute un poteau, le pilote tombe.",
+  "hooks_fr": [
+   "IL PERD LE CONTRÔLE ET PERCUTE UN POTEAU",
+   "LA MOTO FINIT CONTRE LE POTEAU",
+   "CRASH EN MOTO SUR LA ROUTE"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 5,
+  "window": [
+   25.0,
+   32.0
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-02"
+ },
+ "VCI-33a9bce49f": {
+  "verdict": "keep",
+  "action_fr": "Un pick-up roule sur un pont puis se retourne sur le toit au bord de l'eau.",
+  "hooks_fr": [
+   "LE PICK-UP SE RETOURNE SUR LE PONT",
+   "CRASH SUR LE PONT",
+   "IL FINIT SUR LE TOIT"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 6,
+  "window": [
+   14.5,
+   22.0
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-02"
  }
 }
