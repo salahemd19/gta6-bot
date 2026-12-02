@@ -1,13 +1,17 @@
 {
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 3,
-  "previous_24h": 6,
-  "news_24h": 36,
+  "last_24h": 4,
+  "previous_24h": 7,
+  "news_24h": 33,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
     "url": "https://kick.com/f8taljay/clips/clip_01M8C286HFJG889Z9208RYTVDF"
+   },
+   {
+    "title": "DEMON EASTER EGG! GTA 6",
+    "url": "https://kick.com/wylin3dd/clips/clip_01M8T4VSZFVYBJSS0AY7ES5Z99"
    },
    {
     "title": "GTA 6 HOY TOCA EASTER EGG DE VICE CITY ESO DIRIA SI HUBIERAMOS HECHO EL EASTER EGG DE VICE CITY",
@@ -18,13 +22,13 @@
     "url": "https://kick.com/djmariio"
    }
   ],
-  "trend": 0.57
+  "trend": 0.62
  },
  "races": {
   "pillar": "RACING & VEHICLES",
   "last_24h": 1,
   "previous_24h": 4,
-  "news_24h": 2,
+  "news_24h": 1,
   "examples": [
    {
     "title": "primera carrera ganada ",
@@ -36,7 +40,7 @@
  "vehicles": {
   "pillar": "RACING & VEHICLES",
   "last_24h": 2,
-  "previous_24h": 15,
+  "previous_24h": 14,
   "news_24h": 11,
   "examples": [
    {
@@ -48,7 +52,7 @@
     "url": "https://kick.com/garydavid/clips/clip_01M8S9MJDJB33RQ8EYKBQR97SJ"
    }
   ],
-  "trend": 0.19
+  "trend": 0.2
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
@@ -69,17 +73,13 @@
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 18,
-  "previous_24h": 45,
+  "last_24h": 23,
+  "previous_24h": 40,
   "news_24h": 1,
   "examples": [
    {
     "title": "These crash cams are funny",
     "url": "https://kick.com/levelup-ruben/clips/clip_01M8C2Q4CWYQPMQJ4ZW2ZHPP2R"
-   },
-   {
-    "title": "WTF",
-    "url": "https://kick.com/pedrodbr/clips/clip_01M8QG0X4RWPQG9YSE4RWB3K84"
    },
    {
     "title": "This might be the best GTA stream lol",
@@ -92,14 +92,18 @@
    {
     "title": "jaja",
     "url": "https://kick.com/tupapiyeisson/clips/clip_01M8QQHN4AK3VFCQWA9A9R0M5T"
+   },
+   {
+    "title": "El día sigue con sorpresas JAJAJA XDD",
+    "url": "https://kick.com/desst3/clips/clip_01M8QQ7RXDFCMN3P34XHQDCGW1"
    }
   ],
-  "trend": 0.41
+  "trend": 0.59
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 8,
-  "previous_24h": 15,
+  "last_24h": 12,
+  "previous_24h": 13,
   "news_24h": 2,
   "examples": [
    {
@@ -119,15 +123,15 @@
     "url": "https://kick.com/quasar/clips/clip_01M8S9QX6QGVTVHB85V4SAH8VQ"
    },
    {
-    "title": "MORE GTA6 - GAMES - REACTS",
-    "url": "https://kick.com/lowtiergod"
+    "title": "ROID RAGE",
+    "url": "https://kick.com/dasgasd3m/clips/clip_01M8RKANHRR3PQS90D5Z4C8BXV"
    }
   ],
-  "trend": 0.56
+  "trend": 0.93
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 5,
+  "last_24h": 6,
   "previous_24h": 3,
   "news_24h": 5,
   "examples": [
@@ -152,18 +156,14 @@
     "url": "https://kick.com/linx6ix/clips/clip_01M8SRM9VQYB2QCA541YNM92QW"
    }
   ],
-  "trend": 1.5
+  "trend": 1.75
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 16,
-  "previous_24h": 8,
+  "last_24h": 15,
+  "previous_24h": 9,
   "news_24h": 8,
   "examples": [
-   {
-    "title": "Money money",
-    "url": "https://kick.com/grimtarsier/clips/clip_01M8QG6RG7800QMT3JC7AXVGTQ"
-   },
    {
     "title": "buen hack de dinero ",
     "url": "https://kick.com/raeken/clips/clip_01M8QQGV4MN9JBJQVPVMDK6G5J"
@@ -179,8 +179,12 @@
    {
     "title": "GTA 6 - The Cartel Heist pt2",
     "url": "https://kick.com/real-playthroughs/clips/clip_01M8RCMG5MT9TDVD7BJM6F3EDA"
+   },
+   {
+    "title": "GTA 6 - The Cartel Heist pt1",
+    "url": "https://kick.com/real-playthroughs/clips/clip_01M8RCJ3JMWCYWG0FVEMD40EQM"
    }
   ],
-  "trend": 1.89
+  "trend": 1.6
  }
 }
