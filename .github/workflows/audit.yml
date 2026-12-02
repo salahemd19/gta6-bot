@@ -6,6 +6,12 @@ on:
       cancel_tiktok:
         description: "issue numbers whose waiting TikTok post must be cancelled"
         default: ""
+      again_tiktok:
+        description: "issue numbers whose waiting TikTok post is taken back to be sent again as a notification"
+        default: ""
+      again_youtube:
+        description: "issue numbers whose waiting YouTube post is taken back to be sent again as a notification"
+        default: ""
 permissions:
   contents: write
 jobs:
@@ -24,8 +30,17 @@ jobs:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           IDS: ${{ github.event.inputs.cancel_tiktok }}
         run: python cloud/buffer_cancel.py tiktok $IDS
+      - name: Take back for notification (owner decision)
+        if: github.event.inputs.again_tiktok != '' || github.event.inputs.again_youtube != ''
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          TT: ${{ github.event.inputs.again_tiktok }}
+          YT: ${{ github.event.inputs.again_youtube }}
+        run: |
+          if [ -n "$TT" ]; then python cloud/buffer_cancel.py tiktok --again $TT; fi
+          if [ -n "$YT" ]; then python cloud/buffer_cancel.py youtube --again $YT; fi
       - name: Save the queue
-        if: always() && github.event.inputs.cancel_tiktok != ''
+        if: always() && (github.event.inputs.cancel_tiktok != '' || github.event.inputs.again_tiktok != '' || github.event.inputs.again_youtube != '')
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

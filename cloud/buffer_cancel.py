@@ -23,7 +23,8 @@ def delete(post_id):
         raise RuntimeError(f"{out['__typename']}: {out.get('message')}")
 
 
-def cancel(platform, issues):
+def cancel(platform, issues, again=False):
+    """again=True: the video stays approved and goes back to waiting for a new slot (sent again as a notification)."""
     results = {}
     for number in issues:
         items = P.load(P.MANIFEST, [])
@@ -41,17 +42,18 @@ def cancel(platform, issues):
         except RuntimeError as e:
             results[number] = f"FAILED: {str(e)[:150]}"
             continue
-        item[platform] = "rejected by owner: cancelled before publication (high TikTok risk)"
+        item[platform] = "pending" if again else "rejected by owner: cancelled before publication (high TikTok risk)"
         item.pop(f"{platform}_buffer_id", None)
         item.pop(f"slot_{platform}", None)
         P.save(P.MANIFEST, items)
-        results[number] = "cancelled"
+        results[number] = "taken back, waiting for a new slot" if again else "cancelled"
     P.record()
     return results
 
 
 if __name__ == "__main__":
-    out = cancel(sys.argv[1], sys.argv[2:])
+    args = [a for a in sys.argv[1:] if a != "--again"]
+    out = cancel(args[0], args[1:], again="--again" in sys.argv)
     for k, v in out.items():
         print("video", k, v)
     if any(v.startswith("FAILED") for v in out.values()):
