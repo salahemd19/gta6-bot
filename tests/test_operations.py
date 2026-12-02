@@ -14,7 +14,8 @@ UTC = dt.timezone.utc
 
 def item(n, **kw):
     base = {"id": f"v{n}", "title": f"Titre {n}", "rights": "licensed", "category": "A", "youtube": "pending",
-            "tiktok": "pending", "sources": [{"content_id": f"c{n}"}], "video_url": "https://x/v.mp4"}
+            "tiktok": "pending", "sources": [{"content_id": f"c{n}"}], "video_url": "https://x/v.mp4",
+            "music": {p: {"mode": "mixed into file"} for p in ("youtube", "tiktok")}}
     return {**base, **kw}
 
 
@@ -44,6 +45,13 @@ class Publishing(Sandbox):
         self.assertEqual(len([i for i in self.assigned(cal) if i in ("v1", "v5")]), 1)
         self.assertEqual(set(self.assigned(cal)) - {"v1", "v5"}, set())
         self.assertIn("v3", [w["id"] for w in cal["waiting_approval"]])
+
+    def test_a_video_without_music_is_never_published(self):
+        self.assertEqual(P.gate(item(1), "youtube"), [])
+        for music in ({}, {"youtube": {"mode": "none"}}):
+            self.assertIn("no music in the video file", P.gate(item(1, music=music), "youtube"))
+        P.save(P.MANIFEST, [item(1, music={})])
+        self.assertEqual(self.assigned(P.plan(now=self.now)), [])
 
     def test_slots_follow_paris_time_in_winter_and_summer(self):
         for day, offset in ((dt.date(2027, 1, 15), 1), (dt.date(2027, 7, 15), 2)):

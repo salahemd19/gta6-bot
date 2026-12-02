@@ -329,7 +329,7 @@ def qc(video, meta):
     put("duplicate_footage", not meta["duplicates"], meta["duplicates"] or "none")
     m = meta["music"]
     put("music_licence", m.get("mode", "").startswith(("none", "add in")) or m.get("permitted") == "APPROVED", m.get("mode"))
-    put("music_present", m.get("mode") == "mixed into file", m.get("mode"), "warn")
+    put("music_present", m.get("mode") == "mixed into file", m.get("mode"))  # owner rule: never a video without music
     put("attribution", not str(m.get("attribution", "")).startswith("CHECK"), m.get("attribution", "none"), "warn")
     return res
 

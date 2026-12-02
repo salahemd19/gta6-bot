@@ -82,6 +82,9 @@ def gate(item, platform=None):
     if platform:
         import safety
         why += safety.blockers(item, platform)
+        # owner rule: never publish a video without music (the platforms' algorithms favour it)
+        if ((item.get("music") or {}).get(platform) or {}).get("mode") != "mixed into file":
+            why.append("no music in the video file")
     if item.get("rights", "unverified") not in RIGHTS:
         why.append(f"rights {item.get('rights', 'unverified')}")
     if item.get("authenticity") in ("unresolved", "not_gta6"):
