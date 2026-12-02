@@ -2,8 +2,8 @@
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 5,
-  "previous_24h": 5,
-  "news_24h": 35,
+  "previous_24h": 3,
+  "news_24h": 34,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
@@ -26,13 +26,13 @@
     "url": "https://kick.com/razzgo"
    }
   ],
-  "trend": 1.0
+  "trend": 1.5
  },
  "races": {
   "pillar": "RACING & VEHICLES",
   "last_24h": 3,
-  "previous_24h": 4,
-  "news_24h": 2,
+  "previous_24h": 1,
+  "news_24h": 1,
   "examples": [
    {
     "title": "primera carrera ganada ",
@@ -47,13 +47,13 @@
     "url": "https://kick.com/luminousgamerodyssey1/clips/clip_01M8TPZFRSVSZD99EHV9ZJWYTD"
    }
   ],
-  "trend": 0.8
+  "trend": 2.0
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 4,
-  "previous_24h": 9,
-  "news_24h": 16,
+  "last_24h": 5,
+  "previous_24h": 6,
+  "news_24h": 14,
   "examples": [
    {
     "title": "Instantly it's just a helicopter!",
@@ -70,9 +70,13 @@
    {
     "title": "Here comes the AIR PLANE chat!!!",
     "url": "https://kick.com/savannah_rayne/clips/clip_01M8VBGWYC7G3VXBB95DRX69JS"
+   },
+   {
+    "title": "ME ESCONDO del HELICOPTERO en el AGUA en GTA VI",
+    "url": "https://kick.com/santaok/clips/clip_01M8VQ389H3QSV6AD5Z88SAM61"
    }
   ],
-  "trend": 0.5
+  "trend": 0.86
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
@@ -94,8 +98,8 @@
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
   "last_24h": 20,
-  "previous_24h": 37,
-  "news_24h": 1,
+  "previous_24h": 30,
+  "news_24h": 0,
   "examples": [
    {
     "title": "These crash cams are funny",
@@ -118,13 +122,13 @@
     "url": "https://kick.com/sixsan01/clips/clip_01M8T4M64BFDEYCXF4PVBKZWP6"
    }
   ],
-  "trend": 0.55
+  "trend": 0.68
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 9,
-  "previous_24h": 14,
-  "news_24h": 2,
+  "last_24h": 8,
+  "previous_24h": 13,
+  "news_24h": 1,
   "examples": [
    {
     "title": "insane flip",
@@ -143,11 +147,11 @@
     "url": "https://kick.com/tazo/clips/clip_01M8VC0RDBQV32A7CHCS6KRZ0N"
    },
    {
-    "title": "(REACT) The Seal Is Broken | !adv | V-ILY",
-    "url": "https://kick.com/undpancake"
+    "title": "RED LIGHT = YOU'RE DEAD! 😱",
+    "url": "https://kick.com/untitledchaos/clips/clip_01M8VQ0GQX888EKANRZSYG1Z6H"
    }
   ],
-  "trend": 0.67
+  "trend": 0.64
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
@@ -180,22 +184,10 @@
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 7,
-  "previous_24h": 16,
-  "news_24h": 14,
+  "last_24h": 5,
+  "previous_24h": 19,
+  "news_24h": 15,
   "examples": [
-   {
-    "title": "GTA 6 High-Speed Heist",
-    "url": "https://kick.com/haritoowavy/clips/clip_01M8S07G3X0G2638VMY3GY8QZM"
-   },
-   {
-    "title": "Chapter 3 Heists Confirmed",
-    "url": "https://kick.com/mattlafff/clips/clip_01M8S06668QYEAHMPQ47H9QWSE"
-   },
-   {
-    "title": "Extraction: Train Heist, Kidnapping & Trust Chaos",
-    "url": "https://kick.com/haritoowavy/clips/clip_01M8S05N9X8KHKF59AMP3D8RT5"
-   },
    {
     "title": "cheating on lucia wit her otp",
     "url": "https://kick.com/billiondollababy0/clips/clip_01M8SR4E72SHV521EQ6XW4FXGZ"
@@ -203,8 +195,20 @@
    {
     "title": "Spread your legs’ heist command line",
     "url": "https://kick.com/knotty/clips/clip_01M8TQQ61HCP6EKNZMS3GY4BK7"
+   },
+   {
+    "title": "Brother Reunion in GTA VI Heist",
+    "url": "https://kick.com/knotty/clips/clip_01M8V2W6VG7B0Y1Q6NGSKHFP09"
+   },
+   {
+    "title": "HE FLIGHTED! Victory in the heist",
+    "url": "https://kick.com/knotty/clips/clip_01M8V29PE12T8BEJV4V6H0C97K"
+   },
+   {
+    "title": "jason y lucia haciendo dinero para su casa",
+    "url": "https://kick.com/vzprime/clips/clip_01M8VQ3VJ4QJ0DKYM3H7D02VGT"
    }
   ],
-  "trend": 0.47
+  "trend": 0.3
  }
 }
