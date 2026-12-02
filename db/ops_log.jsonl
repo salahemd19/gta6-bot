@@ -536,3 +536,10 @@
 {"at": "2026-12-02T15:35:58+00:00", "job": "analytics_collect", "result": "ok", "detail": "88 YouTube readings (TikTok needs a CSV import)"}
 {"at": "2026-12-02T15:35:59+00:00", "job": "monitor", "result": "ok", "detail": "4 checks; alerts: ['vidéo 28 youtube : non publiée à 3h', 'vidéo 32 tiktok : non publiée à 3h']; unexpected state changes: 0"}
 {"at": "2026-12-02T15:35:59+00:00", "job": "produce", "result": "ok", "detail": "waiting: 2 approved clips ready from 2 creators; 3 clips from different creators needed"}
+{"at": "2026-12-02T18:08:49+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-12-02T18:09:00+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
+{"at": "2026-12-02T18:09:00+00:00", "job": "calendar", "result": "ok", "detail": "youtube 3/3 today | tiktok 3/3 today"}
+{"at": "2026-12-02T18:09:02+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled nothing; confirmed ['vci-20261127-221225 tiktok sent by Buffer, public page not confirmed yet', 'vci-20261130-131632 youtube sent by Buffer, public page not confirmed yet', 'vci-20261201-162042 tiktok sent by Buffer, public page not confirmed yet']"}
+{"at": "2026-12-02T18:09:02+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
+{"at": "2026-12-02T18:09:03+00:00", "job": "analytics_collect", "result": "ok", "detail": "88 YouTube readings (TikTok needs a CSV import)"}
+{"at": "2026-12-02T18:09:03+00:00", "job": "monitor", "result": "ok", "detail": "2 checks; alerts: none; unexpected state changes: 0"}
