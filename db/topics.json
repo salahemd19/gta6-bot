@@ -2,8 +2,8 @@
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 6,
-  "previous_24h": 3,
-  "news_24h": 28,
+  "previous_24h": 2,
+  "news_24h": 20,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
@@ -26,7 +26,7 @@
     "url": "https://kick.com/imogensunteu"
    }
   ],
-  "trend": 1.75
+  "trend": 2.33
  },
  "races": {
   "pillar": "RACING & VEHICLES",
@@ -47,8 +47,8 @@
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 5,
-  "previous_24h": 3,
+  "last_24h": 6,
+  "previous_24h": 2,
   "news_24h": 14,
   "examples": [
    {
@@ -72,13 +72,13 @@
     "url": "https://kick.com/mustaplayz1/clips/clip_01M8W7NNW9XKTT6VXKCM2WEJB6"
    }
   ],
-  "trend": 1.5
+  "trend": 2.33
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
   "last_24h": 3,
-  "previous_24h": 2,
-  "news_24h": 2,
+  "previous_24h": 1,
+  "news_24h": 1,
   "examples": [
    {
     "title": "Ghost or Tommy cause it definitely Power 🤷🏽‍♂️ ",
@@ -93,21 +93,17 @@
     "url": "https://kick.com/garydavid"
    }
   ],
-  "trend": 1.33
+  "trend": 2.0
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 24,
-  "previous_24h": 26,
+  "last_24h": 28,
+  "previous_24h": 21,
   "news_24h": 0,
   "examples": [
    {
     "title": "These crash cams are funny",
     "url": "https://kick.com/levelup-ruben/clips/clip_01M8C2Q4CWYQPMQJ4ZW2ZHPP2R"
-   },
-   {
-    "title": "😂😂😂😂😂",
-    "url": "https://kick.com/in77e/clips/clip_01M8SYDGR33T908HHBV4DNKQWN"
    },
    {
     "title": "Achar o código é uma m3erda no GTA 6 kkkkkk",
@@ -120,15 +116,19 @@
    {
     "title": "i helped with the song 😂🔥",
     "url": "https://kick.com/gtrill999/clips/clip_01M8T4KMXHVYVKYVQYZAV6SXGQ"
+   },
+   {
+    "title": "HAY Q HP SUSTO. JAJAJA",
+    "url": "https://kick.com/kino007/clips/clip_01M8T4J8PPS57K8HN0J0YE0CF8"
    }
   ],
-  "trend": 0.93
+  "trend": 1.32
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 6,
-  "previous_24h": 14,
-  "news_24h": 0,
+  "last_24h": 7,
+  "previous_24h": 12,
+  "news_24h": 1,
   "examples": [
    {
     "title": "Omgggg...",
@@ -151,21 +151,17 @@
     "url": "https://kick.com/lopera-as/clips/clip_01M8W01WWNAG0D8ARKARFGHYQ7"
    }
   ],
-  "trend": 0.47
+  "trend": 0.62
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 7,
-  "previous_24h": 3,
+  "last_24h": 6,
+  "previous_24h": 4,
   "news_24h": 3,
   "examples": [
    {
     "title": "los NPC de GTA 6 te tienden trampas. ",
     "url": "https://kick.com/rdjohanx/clips/clip_01M8C2APVZW9E7ABRK4PD819X3"
-   },
-   {
-    "title": "Alligator food ",
-    "url": "https://kick.com/linx6ix/clips/clip_01M8SRM9VQYB2QCA541YNM92QW"
    },
    {
     "title": "Nombra a la competencia y npc chilangos",
@@ -178,20 +174,20 @@
    {
     "title": "Call the Cops on NPCs",
     "url": "https://kick.com/dtanmanb/clips/clip_01M8VBQVKMWDBJQ0XQQ8QXVKSE"
+   },
+   {
+    "title": "impresionado con el realismo 😱 ",
+    "url": "https://kick.com/lopera-as/clips/clip_01M8W01WWNAG0D8ARKARFGHYQ7"
    }
   ],
-  "trend": 2.0
+  "trend": 1.4
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 6,
-  "previous_24h": 18,
-  "news_24h": 12,
+  "last_24h": 5,
+  "previous_24h": 17,
+  "news_24h": 13,
   "examples": [
-   {
-    "title": "cheating on lucia wit her otp",
-    "url": "https://kick.com/billiondollababy0/clips/clip_01M8SR4E72SHV521EQ6XW4FXGZ"
-   },
    {
     "title": "Spread your legs’ heist command line",
     "url": "https://kick.com/knotty/clips/clip_01M8TQQ61HCP6EKNZMS3GY4BK7"
@@ -207,8 +203,12 @@
    {
     "title": "jason y lucia haciendo dinero para su casa",
     "url": "https://kick.com/vzprime/clips/clip_01M8VQ3VJ4QJ0DKYM3H7D02VGT"
+   },
+   {
+    "title": "robbery gone wronggggg",
+    "url": "https://kick.com/ssteph-24/clips/clip_01M8W77M23W3XZV1WYZT28641Y"
    }
   ],
-  "trend": 0.37
+  "trend": 0.33
  }
 }
