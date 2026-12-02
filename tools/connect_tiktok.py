@@ -31,13 +31,12 @@ def main():
         sys.exit("GitHub is not signed in here. In this window run: gh auth login   (then run this again)")
     print("Everything is read from the clipboard: you only copy, then press Enter. Never type or paste anything here.")
     print("Use the SANDBOX keys: developer page > the app > Sandbox tab > Credentials.")
-    input("1/3  COPY the sandbox CLIENT KEY (the short one), then press Enter: ")
-    key = clipboard().strip()
-    input("2/3  COPY the sandbox CLIENT SECRET (the long one, 32 characters), then press Enter: ")
+    key = sys.argv[1].strip() if len(sys.argv) > 1 else ""   # the client key is not secret: it is given on the command line
+    if not re.fullmatch(r"[A-Za-z0-9]{12,20}", key):
+        sys.exit("Give the sandbox client key (short, about 16 characters) after the script name.")
+    input("1/2  COPY the sandbox CLIENT SECRET (the long one, 32 characters), then press Enter: ")
     secret = clipboard().strip()
     clear_clipboard()
-    if not re.fullmatch(r"[A-Za-z0-9]{12,20}", key):
-        sys.exit(f"The client key should be short (about 16 characters), the clipboard held {len(key)}. Rerun and copy the KEY first.")
     if not re.fullmatch(r"[A-Za-z0-9]{28,40}", secret):
         sys.exit(f"The client secret should be about 32 characters, the clipboard held {len(secret)}. Rerun.")
     url = "https://www.tiktok.com/v2/auth/authorize/?" + urllib.parse.urlencode({
@@ -45,7 +44,7 @@ def main():
         "redirect_uri": REDIRECT, "state": secrets.token_urlsafe(12)})
     print("Opening TikTok's consent page. Sign in as the account, approve, then copy the code the page shows.")
     webbrowser.open(url)
-    input("3/3  On the page that opens: sign in, approve, then COPY the code it shows, and press Enter here (fast: codes expire): ")
+    input("2/2  On the page that opens: sign in, approve, then COPY the code it shows, and press Enter here (fast: codes expire): ")
     code = urllib.parse.unquote(clipboard().strip())
     clear_clipboard()
     if len(code) < 30 or " " in code:
