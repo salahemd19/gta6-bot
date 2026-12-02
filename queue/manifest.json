@@ -2702,10 +2702,12 @@
   "score": 0,
   "render_seconds": 102,
   "slot": "2026-11-30T17:23:02+00:00",
-  "youtube": "awaiting approval",
-  "tiktok": "awaiting approval",
+  "youtube": "pending",
+  "tiktok": "pending",
   "issue": 30,
-  "tg": 27
+  "tg": 27,
+  "slot_youtube": "2026-12-04T19:15+00:00",
+  "slot_tiktok": "2026-12-02T11:30+00:00"
  },
  {
   "id": "vci-20261201-162042",
@@ -2811,10 +2813,11 @@
   "score": 0,
   "render_seconds": 133,
   "slot": "2026-12-01T16:21:40+00:00",
-  "youtube": "awaiting approval",
-  "tiktok": "awaiting approval",
+  "youtube": "pending",
+  "tiktok": "pending",
   "issue": 32,
-  "tg": 31
+  "tg": 31,
+  "slot_tiktok": "2026-12-02T19:15+00:00"
  },
  {
   "id": "vci-20261202-095016",
@@ -2920,8 +2923,9 @@
   "score": 0,
   "render_seconds": 73,
   "slot": "2026-12-02T09:50:47+00:00",
-  "youtube": "awaiting approval",
-  "tiktok": "awaiting approval",
-  "issue": 34
+  "youtube": "pending",
+  "tiktok": "pending",
+  "issue": 34,
+  "slot_tiktok": "2026-12-03T11:30+00:00"
  }
 ]
