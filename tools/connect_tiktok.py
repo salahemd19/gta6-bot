@@ -29,19 +29,27 @@ REDIRECT = "https://salahemd19.github.io/gta6-bot/callback.html"
 def main():
     if not github_signed_in():
         sys.exit("GitHub is not signed in here. In this window run: gh auth login   (then run this again)")
-    print("Use the SANDBOX keys: developer page > the app > Sandbox tab > Credentials (click the arrow next to each).")
-    key = input("Sandbox client key (type or paste it): ").strip()
-    input("In TikTok's developer page, reveal the client secret and COPY it, then press Enter here (it is read from the clipboard): ")
+    print("Everything is read from the clipboard: you only copy, then press Enter. Never type or paste anything here.")
+    print("Use the SANDBOX keys: developer page > the app > Sandbox tab > Credentials.")
+    input("1/3  COPY the sandbox CLIENT KEY (the short one), then press Enter: ")
+    key = clipboard().strip()
+    input("2/3  COPY the sandbox CLIENT SECRET (the long one, 32 characters), then press Enter: ")
     secret = clipboard().strip()
     clear_clipboard()
-    if not key or not re.fullmatch(r"[!-~]{16,100}", secret) or "://" in secret:
-        sys.exit(f"The clipboard does not hold a client secret ({len(secret)} characters, content not shown). Copy it again and rerun.")
+    if not re.fullmatch(r"[A-Za-z0-9]{12,20}", key):
+        sys.exit(f"The client key should be short (about 16 characters), the clipboard held {len(key)}. Rerun and copy the KEY first.")
+    if not re.fullmatch(r"[A-Za-z0-9]{28,40}", secret):
+        sys.exit(f"The client secret should be about 32 characters, the clipboard held {len(secret)}. Rerun.")
     url = "https://www.tiktok.com/v2/auth/authorize/?" + urllib.parse.urlencode({
         "client_key": key, "scope": "user.info.basic,video.publish,video.upload", "response_type": "code",
         "redirect_uri": REDIRECT, "state": secrets.token_urlsafe(12)})
     print("Opening TikTok's consent page. Sign in as the account, approve, then copy the code the page shows.")
     webbrowser.open(url)
-    code = urllib.parse.unquote(input("Paste the code: ").strip())
+    input("3/3  On the page that opens: sign in, approve, then COPY the code it shows, and press Enter here (fast: codes expire): ")
+    code = urllib.parse.unquote(clipboard().strip())
+    clear_clipboard()
+    if len(code) < 30 or " " in code:
+        sys.exit(f"The clipboard does not hold the code ({len(code)} characters). Rerun.")
     r = requests.post("https://open.tiktokapis.com/v2/oauth/token/", timeout=30, data={
         "client_key": key, "client_secret": secret, "code": code, "grant_type": "authorization_code", "redirect_uri": REDIRECT})
     body = r.json() if r.headers.get("content-type", "").startswith("application/json") else {}
