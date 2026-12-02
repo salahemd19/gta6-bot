@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-02T20:17+00:00",
+ "generated": "2026-12-02T22:13+00:00",
  "level": 0,
- "timezone": "Europe/Paris",
+ "timezone": "Europe/London",
  "platforms": {
   "youtube": {
    "days": [
@@ -10,7 +10,7 @@
      "cap": 3,
      "slots": [
       {
-       "local": "12:30",
+       "local": "11:30",
        "utc": "2026-12-02T11:30+00:00",
        "window": "fixed",
        "id": "vci-20261130-131632",
@@ -18,7 +18,7 @@
        "title": "FUSILLADE DANS UNE CASSE AUTO 😱 GTA 6 #Shorts"
       },
       {
-       "local": "19:20",
+       "local": "18:20",
        "utc": "2026-12-02T18:20+00:00",
        "window": "fixed",
        "id": "vci-20261201-162042",
@@ -26,7 +26,7 @@
        "title": "ELLE SE CRASHE SUR L'AUTOROUTE ! 😱 GTA 6 #Shorts"
       },
       {
-       "local": "21:05",
+       "local": "20:05",
        "utc": "2026-12-02T20:05+00:00",
        "window": "fixed",
        "id": "vci-20261202-095016",
@@ -40,7 +40,7 @@
      "cap": 3,
      "slots": [
       {
-       "local": "12:45",
+       "local": "11:45",
        "utc": "2026-12-03T11:45+00:00",
        "window": "fixed",
        "id": "vci-20261130-172219",
@@ -48,7 +48,7 @@
        "title": "LA VOITURE PREND FEU EN PLEINE COURSE 😱 GTA 6 #Shorts"
       },
       {
-       "local": "19:20",
+       "local": "18:20",
        "utc": "2026-12-03T18:20+00:00",
        "window": "fixed",
        "id": "vci-20261128-160344",
@@ -56,7 +56,7 @@
        "title": "LA VOITURE ROSE PERCUTE UNE AUTRE 😱 GTA 6 #Shorts"
       },
       {
-       "local": "21:05",
+       "local": "20:05",
        "utc": "2026-12-03T20:05+00:00",
        "window": "fixed",
        "id": "vci-20261130-131850",
@@ -70,7 +70,7 @@
      "cap": 3,
      "slots": [
       {
-       "local": "12:45",
+       "local": "11:45",
        "utc": "2026-12-04T11:45+00:00",
        "window": "fixed",
        "id": "vci-20261128-191407",
@@ -78,20 +78,20 @@
        "title": "LA MOTO SLALOME ENTRE LES VOITURES 😱 GTA 6 #Shorts"
       },
       {
-       "local": "19:20",
+       "local": "12:45",
+       "utc": "2026-12-04T12:45+00:00",
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "18:20",
        "utc": "2026-12-04T18:20+00:00",
        "window": "fixed",
        "id": "vci-20261129-041721",
        "status": "scheduled",
        "title": "FUSILLADE DE NUIT AVEC LA POLICE 😱 GTA 6 #Shorts"
-      },
-      {
-       "local": "21:05",
-       "utc": "2026-12-04T20:05+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
       }
      ]
     }
@@ -108,7 +108,7 @@
      "cap": 3,
      "slots": [
       {
-       "local": "12:30",
+       "local": "11:30",
        "utc": "2026-12-02T11:30+00:00",
        "window": "fixed",
        "id": "vci-20261201-162042",
@@ -116,7 +116,7 @@
        "title": "ELLE SE CRASHE SUR L'AUTOROUTE ! 😱 GTA 6 #Shorts"
       },
       {
-       "local": "19:20",
+       "local": "18:20",
        "utc": "2026-12-02T18:20+00:00",
        "window": "fixed",
        "id": "vci-20261202-095016",
@@ -124,7 +124,7 @@
        "title": "LE PICK-UP DÉCOLLE SUR L'AUTOROUTE 😱 GTA 6 #Shorts"
       },
       {
-       "local": "21:50",
+       "local": "20:50",
        "utc": "2026-12-02T20:50+00:00",
        "window": "fixed",
        "id": "vci-20261130-172219",
@@ -138,7 +138,7 @@
      "cap": 3,
      "slots": [
       {
-       "local": "12:45",
+       "local": "11:45",
        "utc": "2026-12-03T11:45+00:00",
        "window": "fixed",
        "id": "vci-20261129-100847",
@@ -147,7 +147,7 @@
       },
       {
        "local": "19:20",
-       "utc": "2026-12-03T18:20+00:00",
+       "utc": "2026-12-03T19:20+00:00",
        "window": "evening",
        "id": null,
        "status": "empty",
@@ -155,7 +155,7 @@
       },
       {
        "local": "21:50",
-       "utc": "2026-12-03T20:50+00:00",
+       "utc": "2026-12-03T21:50+00:00",
        "window": "evening",
        "id": null,
        "status": "empty",
@@ -169,7 +169,7 @@
      "slots": [
       {
        "local": "12:45",
-       "utc": "2026-12-04T11:45+00:00",
+       "utc": "2026-12-04T12:45+00:00",
        "window": "lunch",
        "id": null,
        "status": "empty",
@@ -177,7 +177,7 @@
       },
       {
        "local": "19:20",
-       "utc": "2026-12-04T18:20+00:00",
+       "utc": "2026-12-04T19:20+00:00",
        "window": "evening",
        "id": null,
        "status": "empty",
@@ -185,7 +185,7 @@
       },
       {
        "local": "21:50",
-       "utc": "2026-12-04T20:50+00:00",
+       "utc": "2026-12-04T21:50+00:00",
        "window": "evening",
        "id": null,
        "status": "empty",

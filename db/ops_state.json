@@ -2,7 +2,7 @@
  "jobs": {
   "approvals": {
    "failures": 0,
-   "last_ok": "2026-12-02T20:17:27+00:00",
+   "last_ok": "2026-12-02T22:13:30+00:00",
    "result": "no new decision",
    "error": null
   },
@@ -14,13 +14,13 @@
   },
   "calendar": {
    "failures": 0,
-   "last_ok": "2026-12-02T20:17:33+00:00",
+   "last_ok": "2026-12-02T22:13:52+00:00",
    "result": "youtube 3/3 today | tiktok 3/3 today",
    "error": null
   },
   "analytics_collect": {
    "failures": 0,
-   "last_ok": "2026-12-02T20:17:35+00:00",
+   "last_ok": "2026-12-02T22:13:54+00:00",
    "result": "88 YouTube readings (TikTok needs a CSV import)",
    "error": null
   },
@@ -32,26 +32,26 @@
   },
   "reviews": {
    "failures": 0,
-   "last_ok": "2026-12-02T20:17:33+00:00",
-   "result": "12 verdicts recorded, 0 refused",
+   "last_ok": "2026-12-02T22:13:52+00:00",
+   "result": "7 verdicts recorded, 0 refused",
    "error": null
   },
   "post_buffer": {
    "failures": 0,
-   "last_ok": "2026-12-02T20:17:35+00:00",
-   "result": "scheduled nothing; confirmed ['vci-20261127-221225 tiktok sent by Buffer, public page not confirmed yet', 'vci-20261130-131632 youtube sent by Buffer, public page not confirmed yet', 'vci-20261201-162042 youtube sent by Buffer, public page not confirmed yet', 'vci-20261201-162042 tiktok sent by Buffer, public page not confirmed yet', 'vci-20261202-095016 youtube sent by Buffer, public page not confirmed yet', 'vci-20261202-095016 tiktok sent by Buffer, public page not confirmed yet']",
+   "last_ok": "2026-12-02T22:13:53+00:00",
+   "result": "scheduled nothing; confirmed ['vci-20261127-221225 tiktok sent by Buffer, public page not confirmed yet', 'vci-20261130-131632 youtube sent by Buffer, public page not confirmed yet', 'vci-20261130-172219 tiktok sent by Buffer, public page not confirmed yet', 'vci-20261201-162042 youtube sent by Buffer, public page not confirmed yet', 'vci-20261201-162042 tiktok sent by Buffer, public page not confirmed yet', 'vci-20261202-095016 youtube sent by Buffer, public page not confirmed yet', 'vci-20261202-095016 tiktok sent by Buffer, public page not confirmed yet']",
    "error": null
   },
   "verify_youtube": {
    "failures": 0,
-   "last_ok": "2026-12-02T20:17:35+00:00",
+   "last_ok": "2026-12-02T22:13:53+00:00",
    "result": "nothing to verify",
    "error": null
   },
   "monitor": {
    "failures": 0,
-   "last_ok": "2026-12-02T20:17:36+00:00",
-   "result": "5 checks; alerts: none; unexpected state changes: 0",
+   "last_ok": "2026-12-02T22:13:55+00:00",
+   "result": "5 checks; alerts: ['vidéo 32 youtube : non publiée à 3h', 'vidéo 34 tiktok : non publiée à 3h']; unexpected state changes: 0",
    "error": null
   }
  },
@@ -59,37 +59,39 @@
   "radar.yml": {
    "name": "Discovery radar",
    "health": "ok",
-   "age_h": 1.7,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/46941568686"
+   "age_h": 1.5,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/46966364762"
   },
   "engine.yml": {
    "name": "Ingest and analysis",
    "health": "ok",
    "age_h": 0.3,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/46924822574"
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/46980099590"
   },
   "backup.yml": {
    "name": "Database backup",
    "health": "ok",
-   "age_h": 15.1,
+   "age_h": 17.1,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/46815121728"
   },
   "post.yml": {
    "name": "Publisher",
    "health": "ok",
-   "age_h": 0.4,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/46957531964"
+   "age_h": 0.3,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/46979948990"
   },
   "telegram.yml": {
    "name": "Telegram approvals",
    "health": "ok",
-   "age_h": 0.7,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/46954117952"
+   "age_h": 0.6,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/46976713956"
   }
  },
  "alerts": [
   "Not confirmed public: vci-20261127-221225 on tiktok",
   "Not confirmed public: vci-20261130-131632 on youtube",
-  "Not confirmed public: vci-20261201-162042 on tiktok"
+  "Not confirmed public: vci-20261201-162042 on tiktok",
+  "Not confirmed public: vci-20261201-162042 on youtube",
+  "Not confirmed public: vci-20261202-095016 on tiktok"
  ]
 }
