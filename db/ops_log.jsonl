@@ -654,3 +654,9 @@
 {"at": "2026-12-03T18:21:30+00:00", "job": "analytics_collect", "result": "ok", "detail": "95 YouTube readings (TikTok needs a CSV import)"}
 {"at": "2026-12-03T18:21:31+00:00", "job": "monitor", "result": "ok", "detail": "2 checks; alerts: ['vidéo 20261126-V1 tiktok : non publiée à 7d']; unexpected state changes: 0"}
 {"at": "2026-12-03T18:21:31+00:00", "job": "produce", "result": "ok", "detail": "waiting: 4 approved clips ready from 4 creators; 3 clips from different creators needed"}
+{"at": "2026-12-03T18:48:06+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-12-03T18:48:20+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
+{"at": "2026-12-03T18:48:20+00:00", "job": "calendar", "result": "ok", "detail": "youtube 8/3 today | tiktok 4/3 today"}
+{"at": "2026-12-03T18:48:21+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled nothing; confirmed ['vci-20261127-221225 tiktok reminder sent to the phone, waiting for the owner to publish', 'vci-20261130-131632 youtube reminder sent to the phone, waiting for the owner to publish', 'vci-20261201-162042 tiktok reminder sent to the phone, waiting for the owner to publis"}
+{"at": "2026-12-03T18:48:21+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
+{"at": "2026-12-03T18:48:22+00:00", "job": "monitor", "result": "ok", "detail": "1 checks; alerts: none; unexpected state changes: 0"}
