@@ -12724,3 +12724,11 @@
 {"at": "2026-12-03T18:54:51+00:00", "id": "VCI-ccc1369362", "by": "review", "changes": {"status": ["analysed", "rejected_review"], "state": ["active", "rejected"], "manual_state": [null, true]}, "note": "calm bike riding"}
 {"at": "2026-12-03T18:54:51+00:00", "id": "VCI-dee9636e54", "by": "review", "changes": {"status": ["analysed", "rejected_review"], "state": ["active", "rejected"], "manual_state": [null, true]}, "note": "calm walking, phone menu"}
 {"at": "2026-12-03T18:54:51+00:00", "id": "VCI-34ca01d4e1", "by": "review", "changes": {"status": ["analysed", "rejected_review"], "state": ["active", "rejected"], "manual_state": [null, true]}, "note": "talking, furniture, no action"}
+{"at": "2026-12-03T19:00:00+00:00", "id": "VCI-344ad67cbf", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2026-12-03T19:00:00+00:00", "id": "VCI-f849e27825", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2026-12-03T19:00:00+00:00", "id": "VCI-344ad67cbf", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}
+{"at": "2026-12-03T19:00:00+00:00", "id": "VCI-f849e27825", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}
+{"at": "2026-12-03T19:01:15+00:00", "id": "VCI-a35b3178ac", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2026-12-03T19:01:15+00:00", "id": "VCI-74a9d8f2ee", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2026-12-03T19:01:15+00:00", "id": "VCI-a35b3178ac", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}
+{"at": "2026-12-03T19:01:15+00:00", "id": "VCI-74a9d8f2ee", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}

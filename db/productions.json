@@ -2148,5 +2148,189 @@
     "alternatives": []
    }
   }
+ },
+ {
+  "id": "vci-20261203-185856",
+  "created": "2026-12-03T18:59:22+00:00",
+  "template": "racing",
+  "format": "top2",
+  "category": "RACING & VEHICLES",
+  "duration_s": 12.5,
+  "hook": "THIS RACE CRASH IS WILD",
+  "sources": [
+   {
+    "content_id": "VCI-f849e27825",
+    "creator": "davizera-007",
+    "platform": "kick",
+    "url": "https://kick.com/davizera-007/clips/clip_01M8X1F5R93F1GD54GWKSN99XA",
+    "rights": "credited_third_party",
+    "start": 9,
+    "end": 15,
+    "at": 0.0,
+    "len": 6.0,
+    "height": 1080,
+    "dhash": "7874fef41c1ecec6",
+    "rank": 2
+   },
+   {
+    "content_id": "VCI-344ad67cbf",
+    "creator": "reynatj",
+    "platform": "kick",
+    "url": "https://kick.com/reynatj/clips/clip_01M8QEGWEN91X2HE6MP6VGESKY",
+    "rights": "credited_third_party",
+    "start": 44,
+    "end": 50.5,
+    "at": 6.0,
+    "len": 6.5,
+    "height": 1080,
+    "dhash": "3030e1ece8743899",
+    "rank": 1
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 60,
+  "qc": {
+   "youtube": "pass",
+   "tiktok": "pass"
+  },
+  "copy": {
+   "youtube": {
+    "title": "Which GTA 6 moment wins? Ranking 2",
+    "description": "2 GTA 6 moments from Kick streams, ranked #2 to #1.\nWould you drive it? 👇\n🎥 Creators (Kick): davizera-007, reynatj\nVoice: Piper, voice en_US-ljspeech (LJ Speech dataset, public domain)\n#GTA6 #GTAVI #Shorts"
+   },
+   "tiktok": {
+    "caption": "Which GTA 6 moment wins? Ranking 2 Would you drive it? 👇 🎥 davizera-007, reynatj (Kick) #GTA6 #GTAVI #fyp"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   }
+  }
+ },
+ {
+  "id": "vci-20261203-190001",
+  "created": "2026-12-03T19:00:34+00:00",
+  "template": "chaos",
+  "format": "top2",
+  "category": "VIRAL MOMENTS & CHAOS",
+  "duration_s": 13.0,
+  "hook": "WHAT HAPPENED TO THIS FISHING BOAT?",
+  "sources": [
+   {
+    "content_id": "VCI-74a9d8f2ee",
+    "creator": "uriahdumass",
+    "platform": "kick",
+    "url": "https://kick.com/uriahdumass/clips/clip_01M8XBEEX356G5XBSVW52X81CW",
+    "rights": "credited_third_party",
+    "start": 34.5,
+    "end": 41.0,
+    "at": 0.0,
+    "len": 6.5,
+    "height": 1080,
+    "dhash": "0000000000000103",
+    "rank": 2
+   },
+   {
+    "content_id": "VCI-a35b3178ac",
+    "creator": "iceterps",
+    "platform": "kick",
+    "url": "https://kick.com/iceterps/clips/clip_01M8X1N5HPMFS43TMD38ZBBZHQ",
+    "rights": "credited_third_party",
+    "start": 17.5,
+    "end": 24.0,
+    "at": 6.5,
+    "len": 6.5,
+    "height": 1080,
+    "dhash": "321034a4c050b0a1",
+    "rank": 1
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 70,
+  "qc": {
+   "youtube": "warn",
+   "tiktok": "warn"
+  },
+  "copy": {
+   "youtube": {
+    "title": "Which GTA 6 moment wins? Ranking 2",
+    "description": "2 GTA 6 moments from Kick streams, ranked #2 to #1.\nWhich one is your favourite? Tell us below 👇\n🎥 Creators (Kick): uriahdumass, iceterps\nVoice: Piper, voice en_US-ljspeech (LJ Speech dataset, public domain)\n#GTA6 #GTAVI #Shorts"
+   },
+   "tiktok": {
+    "caption": "Which GTA 6 moment wins? Ranking 2 Which one is your favourite? Tell us below 👇 🎥 uriahdumass, iceterps (Kick) #GTA6 #GTAVI #fyp"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   }
+  }
  }
 ]

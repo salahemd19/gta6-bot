@@ -745957,10 +745957,12 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-02T19:58:11+00:00",
-  "status": "analysed",
+  "status": "produced",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
-  "used_in": [],
+  "used_in": [
+   "vci-20261203-185856"
+  ],
   "duplicate_of": null,
   "content_id": "VCI-344ad67cbf",
   "platform": "kick",
@@ -745979,7 +745981,7 @@
   "attribution": "@reynatj (Kick)",
   "suggested_hook": "ILS ONT FAIT ÇA SUR GTA 6",
   "suggested_title": "Ils ont fait ça sur gta 6 😱 (@reynatj)",
-  "production_status": "none",
+  "production_status": "produced",
   "approval": {
    "editorial": null,
    "production": null,
@@ -745987,9 +745989,9 @@
   },
   "publications": [],
   "analytics": {},
-  "stage": "RIGHTS_RECORDED",
+  "stage": "PRODUCED",
   "state": "active",
-  "updated_at": "2026-12-02T22:13:52+00:00",
+  "updated_at": "2026-12-03T19:00:00+00:00",
   "metrics": {
    "motion": 21.6,
    "still": 0.0,
@@ -776856,10 +776858,12 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-03T04:13:27+00:00",
-  "status": "analysed",
+  "status": "produced",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
-  "used_in": [],
+  "used_in": [
+   "vci-20261203-190001"
+  ],
   "duplicate_of": null,
   "seen_at": "2026-12-03T18:36:23+00:00",
   "radar": {
@@ -776890,7 +776894,7 @@
   "attribution": "@iceterps (Kick)",
   "suggested_hook": "ILS ONT FAIT ÇA SUR GTA 6",
   "suggested_title": "Ils ont fait ça sur gta 6 😱 (@iceterps)",
-  "production_status": "none",
+  "production_status": "produced",
   "approval": {
    "editorial": null,
    "production": null,
@@ -776898,9 +776902,9 @@
   },
   "publications": [],
   "analytics": {},
-  "stage": "RIGHTS_RECORDED",
+  "stage": "PRODUCED",
   "state": "active",
-  "updated_at": "2026-12-03T14:39:21+00:00",
+  "updated_at": "2026-12-03T19:01:15+00:00",
   "metrics": {
    "motion": 23.0,
    "still": 0.0,
@@ -777909,10 +777913,12 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-03T04:13:27+00:00",
-  "status": "analysed",
+  "status": "produced",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
-  "used_in": [],
+  "used_in": [
+   "vci-20261203-185856"
+  ],
   "duplicate_of": null,
   "seen_at": "2026-12-03T18:36:23+00:00",
   "radar": {
@@ -777943,7 +777949,7 @@
   "attribution": "@davizera-007 (Kick)",
   "suggested_hook": "ILS ONT FAIT ÇA SUR GTA 6",
   "suggested_title": "Ils ont fait ça sur gta 6 😱 (@davizera-007)",
-  "production_status": "none",
+  "production_status": "produced",
   "approval": {
    "editorial": null,
    "production": null,
@@ -777951,9 +777957,9 @@
   },
   "publications": [],
   "analytics": {},
-  "stage": "RIGHTS_RECORDED",
+  "stage": "PRODUCED",
   "state": "active",
-  "updated_at": "2026-12-03T08:57:02+00:00",
+  "updated_at": "2026-12-03T19:00:00+00:00",
   "metrics": {
    "motion": 23.9,
    "still": 0.11,
@@ -784437,10 +784443,12 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-03T07:05:51+00:00",
-  "status": "analysed",
+  "status": "produced",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
-  "used_in": [],
+  "used_in": [
+   "vci-20261203-190001"
+  ],
   "duplicate_of": null,
   "seen_at": "2026-12-03T18:36:23+00:00",
   "radar": {
@@ -784471,7 +784479,7 @@
   "attribution": "@uriahdumass (Kick)",
   "suggested_hook": "ILS ONT FAIT ÇA SUR GTA 6",
   "suggested_title": "Ils ont fait ça sur gta 6 😱 (@uriahdumass)",
-  "production_status": "none",
+  "production_status": "produced",
   "approval": {
    "editorial": null,
    "production": null,
@@ -784479,9 +784487,9 @@
   },
   "publications": [],
   "analytics": {},
-  "stage": "RIGHTS_RECORDED",
+  "stage": "PRODUCED",
   "state": "active",
-  "updated_at": "2026-12-03T14:39:18+00:00",
+  "updated_at": "2026-12-03T19:01:15+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 25.5,
