@@ -468,7 +468,7 @@ def produce(ids, name=None, tpl_name=None, media=None, test=False):
             "duplicates": [] if test else duplicates(hashes, ids), "test": test, "exports": {}}
     cuts = [s["at"] for s in segs[1:]]
     credits = ", ".join(dict.fromkeys(s["creator"] for s in segs))
-    title = packaging.title(hook, len(recs)) if lang.code() == "en" else f"{hook} 😱 GTA 6"
+    title = packaging.title(hook, len(recs), recs[-1].get("category")) if lang.code() == "en" else f"{hook} 😱 GTA 6"
     credit_line = f"\n{lang.s('voice')}: {os.environ['PIPER_CREDIT']}" if voices and os.environ.get("PIPER_CREDIT") else ""
     if lang.code() == "en":
         yt_desc = packaging.description(lang.action(main), len(recs), tpl["cta"], credits, credit_line,

@@ -32,10 +32,14 @@ def sentence(text):
     return t[:1].upper() + t[1:].lower().replace("gta", "GTA") if t.isupper() else t
 
 
-def title(hook, n):
+NOUN = {"RACING & VEHICLES": "vehicle", "VIRAL MOMENTS & CHAOS": "chaos", "MAP & SECRET DISCOVERIES": "map",
+        "CHEATS, TIPS & MONEY": "cheat", "CHALLENGES & EXPERIMENTS": "challenge", "LEONIDA LIFE & DETAILS": "Leonida"}
+
+
+def title(hook, n, category=None):
     """Ranking of n clips: named for what it is. A single clip: its own hook, sentence case, with the game name."""
-    if n > 1:
-        return f"Which GTA 6 moment wins? Ranking {n}"  # question/matchup pattern (yt-viral)
+    if n > 1:  # question/matchup pattern (yt-viral); the pillar word keeps two videos from sharing one title
+        return f"Which GTA 6 {NOUN.get(category, 'moment')} moment wins? Ranking {n}"
     t = f"{sentence(hook)}: GTA 6"
     if issues(t) and issues(t) != ["no concrete number"]:
         return "GTA 6 moment from a Kick stream"
