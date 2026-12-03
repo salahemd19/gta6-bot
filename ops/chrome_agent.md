@@ -7,6 +7,9 @@ For the due item (queue/manifest.json, `slot_<platform>` <= now, status not post
 1. Fresh Chrome tab. Open TikTok Studio / YouTube Studio (signed in as the owner). Never type passwords or codes.
 2. Upload the video (`video_url`), paste caption / title + description from `package()`.
 3. Add a platform sound if the editor offers it; otherwise keep the baked music. Publish.
+   **VOLUME RULE (owner):** a platform sound is added at 15% volume at most, so the clips' own sound stays clearly
+   audible (TikTok editor: Audio panel on the sound track, set Volume down before saving; 15% is about -16 dB).
+   Only when the clips carry no sound of their own may the platform sound be louder (up to 100%).
 4. Copy the public URL, then run: `python cloud/publisher.py mark <id> <platform> posted --url <url>` and
    `python cloud/save.py "posted <id> <platform>" queue/manifest.json`.
 5. Cancel the Buffer reminder so the phone is not alerted: audit workflow `cancel_<platform>` for the issue.
