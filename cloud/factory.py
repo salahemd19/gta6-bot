@@ -404,10 +404,10 @@ def produce(ids, name=None, tpl_name=None, media=None, test=False):
                 (a.get("window") or {}).get("brightness", 99) < 60)
             t += float(run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", part]).stdout)
             parts.append(part)
-        cues, lang = french_speech(f, start, end)
+        cues, spoken = french_speech(f, start, end)
         offset = t - (end - start)
         speech += [(round(a_ + offset, 2), round(min(b + offset, t), 2), x) for a_, b, x in cues]
-        langs.append(lang)
+        langs.append(spoken)
         hashes.append(frame_hash(f, (start + end) / 2))
         segs.append({"content_id": rec["content_id"], "creator": rec["creator"], "platform": rec["platform"], "url": rec.get("url"),
                      "rights": rec["rights"], "start": round(start, 2), "end": round(end, 2), "at": round(first, 3),

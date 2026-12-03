@@ -87,14 +87,27 @@ def job_produce():
     import factory
     ready = [c for c in candidates() if not c["blockers"]]
     made = []
+    # the owner's pillar mix: every video comes from ONE pillar, and the pillar used least in the videos made so far
+    # (posted, queued or just produced) goes first, so no pillar takes over the channel
+    seen = {}
+    for i in P.load(P.MANIFEST, []):
+        cat = i.get("category") or i.get("type")
+        seen[cat] = seen.get(cat, 0) + 1
     for _ in range(conf["max_videos_per_run"]):
-        pick, creators = [], set()
-        for c in sorted(ready, key=lambda c: -c["strength"]):
-            if len(pick) < conf["min_clips"] and c["creator"] not in creators:
-                pick.append(c)
-                creators.add(c["creator"])
-        if len(pick) < conf["min_clips"]:
+        best = None
+        for cat in sorted({c["category"] for c in ready}, key=lambda k: (seen.get(k, 0), k or "")):
+            pick, creators = [], set()
+            for c in sorted((c for c in ready if c["category"] == cat), key=lambda c: -c["strength"]):
+                if len(pick) < conf["min_clips"] and c["creator"] not in creators:
+                    pick.append(c)
+                    creators.add(c["creator"])
+            if len(pick) >= conf["min_clips"]:
+                best = (cat, pick)
+                break
+        if not best:
             break
+        pick = best[1]
+        seen[best[0]] = seen.get(best[0], 0) + 1
         media = ROOT.parent / "kickclips"
         ordered = factory.countdown(pick)
         meta = factory.produce([c["id"] for c in ordered], media=str(media) if media.exists() else None)
