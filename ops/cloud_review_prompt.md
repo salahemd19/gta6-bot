@@ -22,6 +22,9 @@ approve, upload, label issues or change any file other than the one verdict file
    Hook rules (scored by the owner's yt-script tool): each hook names a concrete visible thing (a vehicle, a place, an
    object), opens a question the viewer wants answered, and never gives away the outcome ("THE TRUCK DID WHAT?" beats
    "TRUCK FLIES OFF BRIDGE"); no "insane/crazy/epic/wild"; the 3 hooks must differ in wording.
+   When a main character of the game (Lucia Caminos, Jason Duval) is clearly recognisable in the frames, name them in at
+   least one hook ("WHO ESCAPES: LUCIA OR THE COPS?"); never name anyone you cannot identify from what is visible.
+   Prefer a question or a matchup ("A OR B?") to a statement (these patterns lead the #gta6 Shorts hashtag).
    Every keep must also carry "risk", judged from the frames inside the window, true when visible, true when unsure:
    {"weapons": b, "gunfire": b, "blood": b, "violence_on_person": b, "sexual": b, "explosion": b, "fight_or_crime": b}.
    Prefer keeping moments without weapons, blood or people being hit (vehicle stunts and crashes).

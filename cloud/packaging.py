@@ -35,7 +35,7 @@ def sentence(text):
 def title(hook, n):
     """Ranking of n clips: named for what it is. A single clip: its own hook, sentence case, with the game name."""
     if n > 1:
-        return f"Ranking {n} GTA 6 moments from Kick streams"
+        return f"Which GTA 6 moment wins? Ranking {n}"  # question/matchup pattern (yt-viral)
     t = f"{sentence(hook)}: GTA 6"
     if issues(t) and issues(t) != ["no concrete number"]:
         return "GTA 6 moment from a Kick stream"
