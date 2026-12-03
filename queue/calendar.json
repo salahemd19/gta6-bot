@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T10:54+00:00",
+ "generated": "2026-12-03T10:55+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -74,34 +74,10 @@
       {
        "local": "12:45",
        "utc": "2026-12-04T12:45+00:00",
-       "window": "lunch",
+       "window": "fixed",
        "id": "vci-20261203-103343",
-       "status": "assigned",
-       "title": "HE FLEW OFF THE BIKE 😱 GTA 6 #Shorts",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261203-103343_youtube.mp4",
-        "title": "HE FLEW OFF THE BIKE 😱 GTA 6 #Shorts",
-        "description": "A pickup truck launches off a broken bridge and flies through the air over the sea.\nWhich one is your favourite? Tell us below 👇\n🎥 Creators (Kick): alexomar, luukkzz, soyxsonic\nVoice: Piper, voice en_US-ljspeech (LJ Speech dataset, public domain)\n#GTA6 #GTAVI #Shorts",
-        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-heist",
-         "title": "VCI Heist",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": []
-        }
-       }
+       "status": "scheduled",
+       "title": "HE FLEW OFF THE BIKE 😱 GTA 6 #Shorts"
       },
       {
        "local": "19:20",
@@ -196,32 +172,10 @@
       {
        "local": "12:45",
        "utc": "2026-12-04T12:45+00:00",
-       "window": "lunch",
+       "window": "fixed",
        "id": "vci-20261203-103343",
-       "status": "assigned",
-       "title": "HE FLEW OFF THE BIKE 😱 GTA 6 #Shorts",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261203-103343_tiktok.mp4",
-        "caption": "HE FLEW OFF THE BIKE 😱 GTA 6 Which one is your favourite? Tell us below 👇 🎥 alexomar, luukkzz, soyxsonic (Kick) #GTA6 #GTAVI #fyp",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-drift",
-         "title": "VCI Drift",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": []
-        }
-       }
+       "status": "scheduled",
+       "title": "HE FLEW OFF THE BIKE 😱 GTA 6 #Shorts"
       },
       {
        "local": "19:20",

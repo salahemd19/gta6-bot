@@ -2,8 +2,8 @@
  "jobs": {
   "approvals": {
    "failures": 0,
-   "last_ok": "2026-12-03T10:54:35+00:00",
-   "result": "owner decisions applied",
+   "last_ok": "2026-12-03T10:55:34+00:00",
+   "result": "no new decision",
    "error": null
   },
   "produce": {
@@ -14,7 +14,7 @@
   },
   "calendar": {
    "failures": 0,
-   "last_ok": "2026-12-03T10:54:49+00:00",
+   "last_ok": "2026-12-03T10:55:45+00:00",
    "result": "youtube 7/3 today | tiktok 3/3 today",
    "error": null
   },
@@ -32,25 +32,25 @@
   },
   "reviews": {
    "failures": 0,
-   "last_ok": "2026-12-03T10:54:49+00:00",
+   "last_ok": "2026-12-03T10:55:45+00:00",
    "result": "no new verdict",
    "error": null
   },
   "post_buffer": {
    "failures": 0,
-   "last_ok": "2026-12-03T10:54:51+00:00",
-   "result": "scheduled ['vci-20261203-103343 tiktok', 'vci-20261203-103343 youtube']; confirmed ['vci-20261127-221225 tiktok reminder sent to the phone, waiting for the owner to publish', 'vci-20261130-131632 youtube reminder sent to the phone, waiting for the owner to publish', 'vci-20261201-162042 tiktok reminder sent to the phone, waiting for the owner to publish']",
+   "last_ok": "2026-12-03T10:55:46+00:00",
+   "result": "scheduled nothing; confirmed ['vci-20261127-221225 tiktok reminder sent to the phone, waiting for the owner to publish', 'vci-20261130-131632 youtube reminder sent to the phone, waiting for the owner to publish', 'vci-20261201-162042 tiktok reminder sent to the phone, waiting for the owner to publish']",
    "error": null
   },
   "verify_youtube": {
    "failures": 0,
-   "last_ok": "2026-12-03T10:54:51+00:00",
+   "last_ok": "2026-12-03T10:55:46+00:00",
    "result": "nothing to verify",
    "error": null
   },
   "monitor": {
    "failures": 0,
-   "last_ok": "2026-12-03T10:54:52+00:00",
+   "last_ok": "2026-12-03T10:55:46+00:00",
    "result": "0 checks; alerts: none; unexpected state changes: 0",
    "error": null
   }
