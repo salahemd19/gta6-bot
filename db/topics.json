@@ -1,9 +1,9 @@
 {
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 4,
+  "last_24h": 5,
   "previous_24h": 5,
-  "news_24h": 22,
+  "news_24h": 29,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
@@ -14,6 +14,10 @@
     "url": "https://kick.com/wylin3dd/clips/clip_01M8XB44R7SJDWG951N1ANGJD4"
    },
    {
+    "title": "GTA6!!! hurricane easter egg ",
+    "url": "https://kick.com/sweeneybomb/clips/clip_01M8YT23C008ZT5J3561N6S0WA"
+   },
+   {
     "title": "easter egg avı + %100 çabası [TÜRKÇE + 60FPS]",
     "url": "https://kick.com/videoyun"
    },
@@ -22,12 +26,12 @@
     "url": "https://kick.com/djmariio"
    }
   ],
-  "trend": 0.83
+  "trend": 1.0
  },
  "races": {
   "pillar": "RACING & VEHICLES",
   "last_24h": 6,
-  "previous_24h": 3,
+  "previous_24h": 2,
   "news_24h": 1,
   "examples": [
    {
@@ -51,18 +55,14 @@
     "url": "https://kick.com/deeu2fly/clips/clip_01M8XP2EZ6GFP5P8RGF1N7R438"
    }
   ],
-  "trend": 1.75
+  "trend": 2.33
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 8,
-  "previous_24h": 4,
-  "news_24h": 7,
+  "last_24h": 7,
+  "previous_24h": 5,
+  "news_24h": 8,
   "examples": [
-   {
-    "title": "another supercar GTA 6",
-    "url": "https://kick.com/mustaplayz1/clips/clip_01M8W7NNW9XKTT6VXKCM2WEJB6"
-   },
    {
     "title": "Encontre una joya escondida, moto veloz!",
     "url": "https://kick.com/klkreny/clips/clip_01M8WGWM3259YX01XHXGFA7MF3"
@@ -78,9 +78,13 @@
    {
     "title": "pilotage moto gp nitro lucia",
     "url": "https://kick.com/klava-67/clips/clip_01M8XB5ZXEN3Z78BYFJTK0QYZE"
+   },
+   {
+    "title": "course poursuite en moto gp lucia ",
+    "url": "https://kick.com/klava-67/clips/clip_01M8XAQD6J5MX2B0S4Z7ZD9DKD"
    }
   ],
-  "trend": 1.8
+  "trend": 1.33
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
@@ -106,7 +110,7 @@
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
   "last_24h": 37,
-  "previous_24h": 33,
+  "previous_24h": 32,
   "news_24h": 3,
   "examples": [
    {
@@ -130,7 +134,7 @@
     "url": "https://kick.com/ladigeek/clips/clip_01M8WGKFAAMCEMN85N88PEC8GE"
    }
   ],
-  "trend": 1.12
+  "trend": 1.15
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
@@ -163,7 +167,7 @@
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 6,
+  "last_24h": 8,
   "previous_24h": 6,
   "news_24h": 9,
   "examples": [
@@ -188,18 +192,14 @@
     "url": "https://kick.com/tionewg/clips/clip_01M8YABTXHW6RR28CM6NYHC70H"
    }
   ],
-  "trend": 1.0
+  "trend": 1.29
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 3,
-  "previous_24h": 6,
+  "last_24h": 2,
+  "previous_24h": 7,
   "news_24h": 9,
   "examples": [
-   {
-    "title": "robbery gone wronggggg",
-    "url": "https://kick.com/ssteph-24/clips/clip_01M8W77M23W3XZV1WYZT28641Y"
-   },
    {
     "title": "Way Over the Top for a Car Robbery",
     "url": "https://kick.com/loochy/clips/clip_01M8YA4DCAHSA1FG9348MSVBSR"
@@ -209,6 +209,6 @@
     "url": "https://kick.com/arab/clips/clip_01M8YJNC1YBTH5VA9MB7N50MZG"
    }
   ],
-  "trend": 0.57
+  "trend": 0.38
  }
 }
