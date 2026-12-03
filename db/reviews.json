@@ -3747,5 +3747,20 @@
   "verdict": "reject",
   "reason": "walking up stairs, menu, nothing happens",
   "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-90da402f3a": {
+  "verdict": "reject",
+  "reason": "facecam overlay, pickup crash minor",
+  "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-9816053532": {
+  "verdict": "reject",
+  "reason": "street brawl on person, facecam overlay, then calm walking indoors",
+  "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-5ddb9a4ebf": {
+  "verdict": "reject",
+  "reason": "facecam overlay, mostly calm driving, minor bumps",
+  "by": "Cloud Claude review 2026-12-03"
  }
 }

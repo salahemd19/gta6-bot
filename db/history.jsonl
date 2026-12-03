@@ -12604,3 +12604,7 @@
 {"at": "2026-12-03T16:06:10+00:00", "id": "VCI-3b37e8fe91", "by": "pipeline", "changes": {"created": [null, "https://kick.com/rooyyz/clips/clip_01M8Y98MC7BBA27E71GAVG9K4P"]}, "note": ""}
 {"at": "2026-12-03T16:06:10+00:00", "id": "VCI-f50807c073", "by": "pipeline", "changes": {"created": [null, "https://kick.com/tionewg/clips/clip_01M8Y97ZH0QHED46YD092AED00"]}, "note": ""}
 {"at": "2026-12-03T16:06:10+00:00", "id": "VCI-613ff38874", "by": "pipeline", "changes": {"created": [null, "https://kick.com/kayybully/clips/clip_01M8Y97PA10XN2GS7YGEWFVDV3"]}, "note": ""}
+{"at": "2026-12-03T17:21:49+00:00", "id": "VCI-90da402f3a", "by": "review", "changes": {"status": ["analysed", "rejected_review"], "state": ["active", "rejected"], "manual_state": [null, true]}, "note": "facecam overlay, pickup crash minor"}
+{"at": "2026-12-03T17:21:49+00:00", "id": "VCI-9816053532", "by": "review", "changes": {"status": ["analysed", "rejected_review"], "state": ["active", "rejected"], "manual_state": [null, true]}, "note": "street brawl on person, facecam overlay, then calm walking indoors"}
+{"at": "2026-12-03T17:21:49+00:00", "id": "VCI-5ddb9a4ebf", "by": "review", "changes": {"status": ["analysed", "rejected_review"], "state": ["active", "rejected"], "manual_state": [null, true]}, "note": "facecam overlay, mostly calm driving, minor bumps"}
+{"at": "2026-12-03T17:21:49+00:00", "id": "VCI-a88de5d75b", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
