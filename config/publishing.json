@@ -1,4 +1,4 @@
-{
+﻿{
  "timezone": "Europe/London",
  "targets": {
   "youtube": 8,
@@ -59,7 +59,7 @@
  "poster": "buffer",
  "production": {
   "enabled": true,
-  "min_clips": 3,
+  "min_clips": 2,
   "max_videos_per_run": 2
  }
 }
