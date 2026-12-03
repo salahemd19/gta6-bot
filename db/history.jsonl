@@ -12732,3 +12732,71 @@
 {"at": "2026-12-03T19:01:15+00:00", "id": "VCI-74a9d8f2ee", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
 {"at": "2026-12-03T19:01:15+00:00", "id": "VCI-a35b3178ac", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}
 {"at": "2026-12-03T19:01:15+00:00", "id": "VCI-74a9d8f2ee", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}
+{"at": "2026-12-03T20:13:25+00:00", "id": "VCI-6f2dcb22cd", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-03T20:13:25+00:00", "id": "VCI-4c0530ff10", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-03T20:13:25+00:00", "id": "VCI-acd768e2a6", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-03T20:13:25+00:00", "id": "VCI-5a6c52b443", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-03T20:13:25+00:00", "id": "VCI-1f3366de5d", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-03T20:13:25+00:00", "id": "VCI-e9447484db", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-03T20:13:25+00:00", "id": "VCI-6b75a61435", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-03T20:13:25+00:00", "id": "VCI-5ce68c9eb2", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-03T20:13:25+00:00", "id": "VCI-475e589de4", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-03T20:13:25+00:00", "id": "VCI-83b2677bc7", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-03T20:13:25+00:00", "id": "VCI-cc1742c326", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-03T20:13:25+00:00", "id": "VCI-2e4bcbd460", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-03T20:13:25+00:00", "id": "VCI-c28dc52263", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-03T20:13:25+00:00", "id": "VCI-96954cc839", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-03T20:13:25+00:00", "id": "VCI-7e5be55806", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-03T20:13:25+00:00", "id": "VCI-043dd6f85a", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-03T20:13:25+00:00", "id": "VCI-878d0dd880", "by": "pipeline", "changes": {"created": [null, "https://kick.com/darthaiden/clips/clip_01M8T3DDJGY5XN6QVV7KXYGV8R"]}, "note": ""}
+{"at": "2026-12-03T20:13:25+00:00", "id": "VCI-98bca511a6", "by": "pipeline", "changes": {"created": [null, "https://kick.com/theburntpeanut/clips/clip_01M8B33RDEF3TK156M5KCDSQDC"]}, "note": ""}
+{"at": "2026-12-03T20:13:25+00:00", "id": "VCI-98bca511a6", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-03T20:13:25+00:00", "id": "VCI-869bb6e703", "by": "pipeline", "changes": {"created": [null, "https://kick.com/theburntpeanut/clips/clip_01M8B7MW7EWFKE61AKBM02V613"]}, "note": ""}
+{"at": "2026-12-03T20:13:25+00:00", "id": "VCI-869bb6e703", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-a813ccfea3", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-8410a46fd4", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-7941724a63", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-0a1f6ac408", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-708c98d331", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-b591199910", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-838dd5391d", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-404f6364a0", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-cb8f253f2f", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-2ce8e4b97f", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-db948e03c5", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-2de7a6ec43", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-6c0cc11bd0", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-f016f81fde", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-6ea5a9b501", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-a6ef3f4100", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "duplicated"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-51bbe6f2b1", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 6.04], "suggested_hook": ["", "ILS ONT FAIT ÇA SUR GTA 6"], "suggested_title": ["", "Ils ont fait ça sur gta 6 😱 (@hicarimuja)"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-92c6cb7644", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-20c31e5316", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-53acc7479a", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-640165e9ca", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 6.69], "suggested_hook": ["", "ILS ONT FAIT ÇA SUR GTA 6"], "suggested_title": ["", "Ils ont fait ça sur gta 6 😱 (@juegath3k1ng)"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-cf302fe3fd", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-747d575feb", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-9beea876af", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 6.61], "suggested_hook": ["", "ILS ONT FAIT ÇA SUR GTA 6"], "suggested_title": ["", "Ils ont fait ça sur gta 6 😱 (@exsaublanco)"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-e247780a1e", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "duplicated"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-b7fc7b3e03", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-8c69138be8", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-24ae1047c3", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 7.47], "suggested_hook": ["", "ILS ONT FAIT ÇA SUR GTA 6"], "suggested_title": ["", "Ils ont fait ça sur gta 6 😱 (@goes_x)"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-519bd16f1b", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-5831305f90", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 7.43], "suggested_hook": ["", "ILS ONT FAIT ÇA SUR GTA 6"], "suggested_title": ["", "Ils ont fait ça sur gta 6 😱 (@arab)"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-e4eafb3411", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-34e2dac0ff", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-81284074e9", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 5.79], "suggested_hook": ["", "ILS ONT FAIT ÇA SUR GTA 6"], "suggested_title": ["", "Ils ont fait ça sur gta 6 😱 (@smileymonroe)"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-abd8c26dfe", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-08056723e8", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-30c11922c5", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 6.7], "suggested_hook": ["", "ILS ONT FAIT ÇA SUR GTA 6"], "suggested_title": ["", "Ils ont fait ça sur gta 6 😱 (@aditminocha)"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-8ace8a2b10", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-63b53c275f", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-d344f5b806", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-f3a66ff589", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-a04777b989", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 8.4], "suggested_hook": ["", "ILS ONT FAIT ÇA SUR GTA 6"], "suggested_title": ["", "Ils ont fait ça sur gta 6 😱 (@arriagod)"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-d64d2785e9", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 7.43], "suggested_hook": ["", "ILS ONT FAIT ÇA SUR GTA 6"], "suggested_title": ["", "Ils ont fait ça sur gta 6 😱 (@juegath3k1ng)"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-88e9a72adf", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-41ebe7cbb4", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 8.15], "suggested_hook": ["", "ILS ONT FAIT ÇA SUR GTA 6"], "suggested_title": ["", "Ils ont fait ça sur gta 6 😱 (@sebasgato937)"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-bd00f77751", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 7.36], "suggested_hook": ["", "ILS ONT FAIT ÇA SUR GTA 6"], "suggested_title": ["", "Ils ont fait ça sur gta 6 😱 (@war7illa)"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-2c9534a4d6", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "duplicated"]}, "note": "sync"}
+{"at": "2026-12-03T20:23:06+00:00", "id": "VCI-878d0dd880", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 6.78], "suggested_hook": ["", "ILS ONT FAIT ÇA SUR GTA 6"], "suggested_title": ["", "Ils ont fait ça sur gta 6 😱 (@darthaiden)"]}, "note": "sync"}
