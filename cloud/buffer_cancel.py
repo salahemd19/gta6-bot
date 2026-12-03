@@ -51,8 +51,42 @@ def cancel(platform, issues, again=False):
     return results
 
 
+def retire(platform, issues):
+    """The owner (or Claude in Chrome) already published the video by hand: delete its waiting Buffer post so no phone
+    reminder follows. Only items already recorded as posted; a post Buffer has already sent is left alone."""
+    results = {}
+    for number in issues:
+        items = P.load(P.MANIFEST, [])
+        item = next((i for i in items if i.get("issue") == int(number)), None)
+        post_id = item and item.get(f"{platform}_buffer_id")
+        if not post_id:
+            results[number] = "nothing waiting in Buffer"
+            continue
+        if P.kind(item.get(platform)) != "posted":
+            results[number] = "left alone: not recorded as posted"
+            continue
+        try:
+            state = str(status(post_id)).lower()
+            if state != "scheduled":
+                results[number] = f"left alone: Buffer says '{state}'"
+                continue
+            delete(post_id)
+        except RuntimeError as e:
+            results[number] = f"FAILED: {str(e)[:150]}"
+            continue
+        item.pop(f"{platform}_buffer_id", None)
+        P.save(P.MANIFEST, items)
+        results[number] = "Buffer reminder deleted"
+    return results
+
+
 if __name__ == "__main__":
-    args = [a for a in sys.argv[1:] if a != "--again"]
+    args = [a for a in sys.argv[1:] if a not in ("--again", "--retire")]
+    if "--retire" in sys.argv:
+        out = retire(args[0], args[1:])
+        for k, v in out.items():
+            print("video", k, v)
+        raise SystemExit(1 if any(v.startswith("FAILED") for v in out.values()) else 0)
     out = cancel(args[0], args[1:], again="--again" in sys.argv)
     for k, v in out.items():
         print("video", k, v)

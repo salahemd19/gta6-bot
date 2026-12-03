@@ -12,6 +12,12 @@ on:
       again_youtube:
         description: "issue numbers whose waiting YouTube post is taken back to be sent again as a notification"
         default: ""
+      retire_tiktok:
+        description: "issue numbers already published on TikTok: delete their Buffer reminder"
+        default: ""
+      retire_youtube:
+        description: "issue numbers already published on YouTube: delete their Buffer reminder"
+        default: ""
 permissions:
   contents: write
 jobs:
@@ -39,8 +45,17 @@ jobs:
         run: |
           if [ -n "$TT" ]; then python cloud/buffer_cancel.py tiktok --again $TT; fi
           if [ -n "$YT" ]; then python cloud/buffer_cancel.py youtube --again $YT; fi
+      - name: Delete reminders of videos already published
+        if: github.event.inputs.retire_tiktok != '' || github.event.inputs.retire_youtube != ''
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          TT: ${{ github.event.inputs.retire_tiktok }}
+          YT: ${{ github.event.inputs.retire_youtube }}
+        run: |
+          if [ -n "$TT" ]; then python cloud/buffer_cancel.py tiktok --retire $TT; fi
+          if [ -n "$YT" ]; then python cloud/buffer_cancel.py youtube --retire $YT; fi
       - name: Save the queue
-        if: always() && (github.event.inputs.cancel_tiktok != '' || github.event.inputs.again_tiktok != '' || github.event.inputs.again_youtube != '')
+        if: always() && (github.event.inputs.cancel_tiktok != '' || github.event.inputs.again_tiktok != '' || github.event.inputs.again_youtube != '' || github.event.inputs.retire_tiktok != '' || github.event.inputs.retire_youtube != '')
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
