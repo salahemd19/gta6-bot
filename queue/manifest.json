@@ -2141,7 +2141,7 @@
   "render_seconds": 97,
   "slot": "2026-11-29T10:09:27+00:00",
   "youtube": "posted 2026-12-01T14:05+00:00",
-  "tiktok": "scheduled 2026-12-03T11:45+00:00",
+  "tiktok": "posted 2026-12-03T00:11+00:00",
   "issue": 24,
   "tg": 17,
   "slot_youtube": "2026-12-01T14:05+00:00",
@@ -2149,7 +2149,8 @@
   "feedback_applied": "approved",
   "youtube_url": "https://www.youtube.com/shorts/9wnm0Z-kZQ0",
   "slot_tiktok": "2026-12-03T11:45+00:00",
-  "tiktok_buffer_id": "6b1006d7e555b876c8cd06be"
+  "tiktok_buffer_id": "6b1006d7e555b876c8cd06be",
+  "tiktok_owner_confirmed": "2026-12-03T00:11+00:00"
  },
  {
   "id": "vci-20261130-084500",
@@ -2937,7 +2938,7 @@
   "render_seconds": 73,
   "slot": "2026-12-02T09:50:47+00:00",
   "youtube": "scheduled 2026-12-02T20:05+00:00",
-  "tiktok": "scheduled 2026-12-02T18:20+00:00",
+  "tiktok": "posted 2026-12-03T00:12+00:00",
   "issue": 34,
   "slot_youtube": "2026-12-02T20:05+00:00",
   "slot_tiktok": "2026-12-02T18:20+00:00",
@@ -2945,6 +2946,7 @@
   "youtube_buffer_id": "6b1006d5e555b876c8cd05d8",
   "feedback_applied": "approved",
   "youtube_phone": "2026-12-02T23:48:14+00:00",
-  "tiktok_phone": "2026-12-02T23:48:14+00:00"
+  "tiktok_phone": "2026-12-02T23:48:14+00:00",
+  "tiktok_owner_confirmed": "2026-12-03T00:12+00:00"
  }
 ]
