@@ -624,3 +624,10 @@
 {"at": "2026-12-03T10:55:46+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled nothing; confirmed ['vci-20261127-221225 tiktok reminder sent to the phone, waiting for the owner to publish', 'vci-20261130-131632 youtube reminder sent to the phone, waiting for the owner to publish', 'vci-20261201-162042 tiktok reminder sent to the phone, waiting for the owner to publis"}
 {"at": "2026-12-03T10:55:46+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
 {"at": "2026-12-03T10:55:46+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
+{"at": "2026-12-03T11:41:34+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-12-03T11:41:48+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
+{"at": "2026-12-03T11:41:48+00:00", "job": "calendar", "result": "ok", "detail": "youtube 8/3 today | tiktok 4/3 today"}
+{"at": "2026-12-03T11:41:49+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled nothing; confirmed ['vci-20261127-221225 tiktok reminder sent to the phone, waiting for the owner to publish', 'vci-20261130-131632 youtube reminder sent to the phone, waiting for the owner to publish', 'vci-20261201-162042 tiktok reminder sent to the phone, waiting for the owner to publis"}
+{"at": "2026-12-03T11:41:49+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
+{"at": "2026-12-03T11:41:49+00:00", "job": "analytics_report", "result": "ok", "detail": "youtube: 145 videos, 20 with 24 h; tiktok: 5 videos, 0 with 24 h"}
+{"at": "2026-12-03T11:41:50+00:00", "job": "monitor", "result": "ok", "detail": "6 checks; alerts: ['vidéo 16 tiktok : non publiée à 48h', 'vidéo 28 youtube : non publiée à 24h', 'vidéo 32 tiktok : non publiée à 24h']; unexpected state changes: 0"}

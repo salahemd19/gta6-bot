@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T10:55+00:00",
+ "generated": "2026-12-03T11:41+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -64,6 +64,14 @@
        "id": "vci-20261202-095016",
        "status": "posted",
        "title": "LE PICK-UP DÉCOLLE SUR L'AUTOROUTE 😱 GTA 6 #Shorts"
+      },
+      {
+       "local": "10:55",
+       "utc": "2026-12-03T10:55+00:00",
+       "window": "fixed",
+       "id": "vci-20261203-103343",
+       "status": "posted",
+       "title": "HE FLEW OFF THE BIKE 😱 GTA 6 #Shorts"
       }
      ]
     },
@@ -74,10 +82,10 @@
       {
        "local": "12:45",
        "utc": "2026-12-04T12:45+00:00",
-       "window": "fixed",
-       "id": "vci-20261203-103343",
-       "status": "scheduled",
-       "title": "HE FLEW OFF THE BIKE 😱 GTA 6 #Shorts"
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
       },
       {
        "local": "19:20",
@@ -130,8 +138,8 @@
    ],
    "target": 8,
    "cap": 3,
-   "filled_today": 7,
-   "empty_next_days": 5
+   "filled_today": 8,
+   "empty_next_days": 6
   },
   "tiktok": {
    "days": [
@@ -162,6 +170,14 @@
        "id": "vci-20261202-095016",
        "status": "posted",
        "title": "LE PICK-UP DÉCOLLE SUR L'AUTOROUTE 😱 GTA 6 #Shorts"
+      },
+      {
+       "local": "10:55",
+       "utc": "2026-12-03T10:55+00:00",
+       "window": "fixed",
+       "id": "vci-20261203-103343",
+       "status": "posted",
+       "title": "HE FLEW OFF THE BIKE 😱 GTA 6 #Shorts"
       }
      ]
     },
@@ -172,10 +188,10 @@
       {
        "local": "12:45",
        "utc": "2026-12-04T12:45+00:00",
-       "window": "fixed",
-       "id": "vci-20261203-103343",
-       "status": "scheduled",
-       "title": "HE FLEW OFF THE BIKE 😱 GTA 6 #Shorts"
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
       },
       {
        "local": "19:20",
@@ -228,8 +244,8 @@
    ],
    "target": 12,
    "cap": 3,
-   "filled_today": 3,
-   "empty_next_days": 5
+   "filled_today": 4,
+   "empty_next_days": 6
   }
  },
  "blocked": [
@@ -246,7 +262,7 @@
   {
    "id": "vci-20261130-131632",
    "platform": "tiktok",
-   "why": "risque TikTok élevé (sinbadx98 : arme visible; sinbadx98 : tirs; sinbadx98 : explosion ou incendie; v1xenbeast : aucune évaluation visuelle des risques; davyjones : sang; titre : ar)"
+   "why": "risque TikTok élevé (sinbadx98 : arme visible; sinbadx98 : tirs; sinbadx98 : explosion ou incendie; v1xenbeast : aucune évaluation visuelle des risques; davyjones : sang; titre : ti)"
   },
   {
    "id": "vci-20261130-131850",

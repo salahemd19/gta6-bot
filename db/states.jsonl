@@ -101,3 +101,5 @@
 {"at": "2026-12-03T10:33:43+00:00", "item": "vci-20261128-160344", "issue": 21, "platform": "youtube", "state": "PUBLICATION_CONFIRMED", "evidence": "public link and statistics: https://www.youtube.com/shorts/FyIaBtbWKuQ", "from": "ANALYTICS_PENDING"}
 {"at": "2026-12-03T10:54:52+00:00", "item": "vci-20261203-103343", "issue": 35, "platform": "youtube", "state": "SCHEDULED", "evidence": "scheduled 2026-12-04T12:45+00:00", "from": null}
 {"at": "2026-12-03T10:54:52+00:00", "item": "vci-20261203-103343", "issue": 35, "platform": "tiktok", "state": "SCHEDULED", "evidence": "scheduled 2026-12-04T12:45+00:00", "from": null}
+{"at": "2026-12-03T11:41:50+00:00", "item": "vci-20261203-103343", "issue": 35, "platform": "youtube", "state": "PUBLICATION_CONFIRMED", "evidence": "public link and statistics: https://youtube.com/shorts/cEiCWl6kzVE", "from": "SCHEDULED"}
+{"at": "2026-12-03T11:41:50+00:00", "item": "vci-20261203-103343", "issue": 35, "platform": "tiktok", "state": "ANALYTICS_PENDING", "evidence": "public link, no statistics yet: https://www.tiktok.com/@vicecity_intel1", "from": "SCHEDULED"}
