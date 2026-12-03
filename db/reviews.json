@@ -3856,5 +3856,140 @@
   "verdict": "reject",
   "reason": "talking, furniture, no action",
   "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-a04777b989": {
+  "verdict": "reject",
+  "reason": "calm shop browsing, menu screens",
+  "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-41ebe7cbb4": {
+  "verdict": "reject",
+  "reason": "calm walking in apartment, facecam",
+  "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-4497f25e61": {
+  "verdict": "reject",
+  "reason": "calm truck driving, nothing happens",
+  "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-24ae1047c3": {
+  "verdict": "reject",
+  "reason": "weapons, smoke, menus, unclear action",
+  "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-5831305f90": {
+  "verdict": "reject",
+  "reason": "nothing clear happens, facecam",
+  "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-d64d2785e9": {
+  "verdict": "reject",
+  "reason": "calm talking scene, revealing outfits",
+  "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-bd00f77751": {
+  "verdict": "reject",
+  "reason": "cars hitting pedestrians, unclear, violence",
+  "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-27a7631221": {
+  "verdict": "reject",
+  "reason": "music video, not GTA 6",
+  "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-f49fe30f98": {
+  "verdict": "reject",
+  "reason": "calm prison dialogue",
+  "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-9c110e9269": {
+  "verdict": "reject",
+  "reason": "gunfire with police",
+  "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-59e0bbb182": {
+  "verdict": "reject",
+  "reason": "not GTA 6",
+  "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-f20dcdd886": {
+  "verdict": "reject",
+  "reason": "calm garage, phone screen, car showcase",
+  "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-9d93095f89": {
+  "verdict": "reject",
+  "reason": "calm walking, nothing happens",
+  "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-70bd41d19f": {
+  "verdict": "reject",
+  "reason": "unclear action, facecam",
+  "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-a4c35c89e3": {
+  "verdict": "reject",
+  "reason": "calm parking lot driving",
+  "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-d7eea059fe": {
+  "verdict": "reject",
+  "reason": "gunfire, weapons",
+  "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-d68caf99b1": {
+  "verdict": "reject",
+  "reason": "calm bike riding, nothing happens",
+  "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-ee6f8c5903": {
+  "verdict": "keep",
+  "action_en": "A woman in a dress runs across a terrace and falls over a railing down the side of a building.",
+  "hooks_en": [
+   "WHAT IS SHE RUNNING FROM ON THIS TERRACE?",
+   "WHERE DOES THIS RAILING LEAD?",
+   "CAN SHE MAKE THIS JUMP?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 5,
+  "window": [
+   8,
+   16
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-f33088e654": {
+  "verdict": "keep",
+  "action_en": "A motorbike rider launches off a parking garage roof at night and flies out over the city.",
+  "hooks_en": [
+   "WHERE IS THIS BIKE GOING FROM THE ROOF?",
+   "CAN THE BIKE CLEAR THE GARAGE EDGE?",
+   "WHAT WAITS BELOW THIS ROOFTOP JUMP?"
+  ],
+  "category": "CHALLENGES & EXPERIMENTS",
+  "strength": 6,
+  "window": [
+   12.5,
+   20.5
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-03"
  }
 }

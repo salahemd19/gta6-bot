@@ -57698,8 +57698,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-11-26T22:33:57+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-03T22:30:05+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M8CZMZ0HS61WGXE1XFH7BAZ4": {
@@ -57968,8 +57968,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-11-26T22:33:57+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-03T22:30:05+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M8CZMPYZWA20J741KQA4A008": {
@@ -58034,8 +58034,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-11-26T22:33:57+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-03T22:30:05+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M8CZMHE4DY4FHEDCNGTYE54Z": {
@@ -58592,8 +58592,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-11-26T22:33:57+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-03T22:30:05+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M8CZK4HZHB75WVJRX1BQXYPY": {
@@ -58654,8 +58654,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-11-26T22:33:57+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-03T22:30:05+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M8CZK2S4KS1X9E9JYJB6VNPV": {
@@ -58957,8 +58957,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-11-26T22:33:57+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-03T22:30:05+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M8CZJVYT46DC3GS7SPZMZ40W": {
@@ -600530,7 +600530,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-30T21:32:57+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -600572,8 +600572,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-30T23:40:05+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-03T22:30:04+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 22.2,
@@ -600700,7 +600700,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-11-30T23:36:13+00:00",
-  "viral_potential": 7.27
+  "viral_potential": 7.27,
+  "manual_state": true
  },
  "clip_01M8Q5VEJJVN4MWHMAYMMB732Y": {
   "id": "clip_01M8Q5VEJJVN4MWHMAYMMB732Y",
@@ -608513,7 +608514,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-30T22:45:56+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -608555,8 +608556,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-30T23:40:05+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-03T22:30:04+00:00",
   "metrics": {
    "motion": 31.1,
    "still": 0.0,
@@ -608725,7 +608726,8 @@
   },
   "analysed_at": "2026-11-30T23:29:31+00:00",
   "viral_potential": 7.28,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8Q9TNVEJHSTRAN1M9KWC2MQ": {
   "id": "clip_01M8Q9TNVEJHSTRAN1M9KWC2MQ",
@@ -614848,7 +614850,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-01T00:36:19+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -614890,8 +614892,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-01T02:12:17+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-03T22:30:04+00:00",
   "metrics": {
    "motion": 21.6,
    "still": 0.12,
@@ -615116,7 +615118,8 @@
   },
   "analysed_at": "2026-12-01T02:05:34+00:00",
   "viral_potential": 7.28,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8MWSM7K8865H0XH2RW54ZKT": {
   "id": "clip_01M8MWSM7K8865H0XH2RW54ZKT",
@@ -646287,7 +646290,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-01T09:11:40+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -646329,8 +646332,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-01T10:53:28+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-03T22:30:04+00:00",
   "metrics": {
    "motion": 21.4,
    "still": 0.12,
@@ -646519,7 +646522,8 @@
   },
   "analysed_at": "2026-12-01T10:50:13+00:00",
   "viral_potential": 7.28,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8RD1AJFXQ0A1SPKXSAWTC5Z": {
   "id": "clip_01M8RD1AJFXQ0A1SPKXSAWTC5Z",
@@ -662285,7 +662289,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-01T17:27:31+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -662327,8 +662331,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-01T18:15:08+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-03T22:30:04+00:00",
   "metrics": {
    "motion": 38.0,
    "still": 0.0,
@@ -662493,7 +662497,8 @@
   },
   "analysed_at": "2026-12-01T18:10:38+00:00",
   "viral_potential": 7.29,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8SA5GABJ3JSRA4YP4817VEV": {
   "id": "clip_01M8SA5GABJ3JSRA4YP4817VEV",
@@ -668443,7 +668448,7 @@
   "is_mature": true,
   "discovered_at": "2026-12-01T19:29:22+00:00",
   "status": "analysed",
-  "authenticity": "category_only",
+  "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -668464,7 +668469,8 @@
   "account_url": "https://kick.com/mochizel",
   "clip_url": "https://clips.kick.com/clips/c6/clip_01M8SH75DVDJYWW6ANB7RSSGGJ/playlist.m3u8",
   "authenticity_evidence": [
-   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)"
+   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)",
+   "Frame sheet reviewed 2026-12-03"
   ],
   "category": "VIRAL MOMENTS & CHAOS",
   "subcategory": "",
@@ -668485,7 +668491,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-01T20:11:54+00:00",
+  "updated_at": "2026-12-03T22:30:04+00:00",
   "metrics": {
    "motion": 32.6,
    "still": 0.07,
@@ -668522,12 +668528,12 @@
     "french_relevance": "heuristic",
     "category": "heuristic",
     "source_quality": "measured",
-    "originality": "not_assessed",
-    "storytelling": "not_assessed"
+    "originality": "review",
+    "storytelling": "review"
    },
    "coverage": 0.86,
    "model": "v2.0",
-   "reviewed": false
+   "reviewed": true
   },
   "analysis": {
    "start": 10.5,
@@ -668618,16 +668624,16 @@
    "series": "ALERTE LEONIDA",
    "category": "VIRAL MOMENTS & CHAOS",
    "hooks": [
-    "ÇA DÉRAPE EN QUELQUES SECONDES",
-    "REGARDE JUSQU'À LA FIN",
-    "LE CHAOS TOTAL À LEONIDA"
+    "WHAT IS SHE RUNNING FROM ON THIS TERRACE?",
+    "WHERE DOES THIS RAILING LEAD?",
+    "CAN SHE MAKE THIS JUMP?"
    ],
-   "best_hook": "ÇA DÉRAPE EN QUELQUES SECONDES",
-   "title": "ÇA DÉRAPE EN QUELQUES SECONDES 😱 GTA 6",
-   "description": "Un moment repéré en live sur GTA 6. Créateur : @mochizel (Kick).",
-   "caption": "ÇA DÉRAPE EN QUELQUES SECONDES 😱 Tu l'avais déjà vu ? Réponds en commentaire 👇 🎥 @mochizel #GTA6 #GTA6FR #GTAVI #pourtoi",
+   "best_hook": "WHAT IS SHE RUNNING FROM ON THIS TERRACE?",
+   "title": "WHAT IS SHE RUNNING FROM ON THIS TERRACE? 😱 GTA 6",
+   "description": "A woman in a dress runs across a terrace and falls over a railing down the side of a building. Creator: @mochizel (Kick).",
+   "caption": "WHAT IS SHE RUNNING FROM ON THIS TERRACE? 😱 Had you seen it already? Answer below 👇 🎥 @mochizel #GTA6 #GTAVI #fyp",
    "narration": null,
-   "cta": "Tu l'avais déjà vu ? Réponds en commentaire",
+   "cta": "Had you seen it already? Answer below",
    "editing": [
     "Cut source 10.50s -> 17.00s (6.5s).",
     "Keep the original voice loud, one big French reaction caption on the peak, punch-in zoom on the burst.",
@@ -668644,11 +668650,12 @@
     ],
     "tiktok": []
    },
-   "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
+   "needs_review": null
   },
   "analysed_at": "2026-12-01T20:02:57+00:00",
   "viral_potential": 7.28,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "category_reviewed": true
  },
  "clip_01M8SH6R2FYQVJ2B98C4Y7RYPZ": {
   "id": "clip_01M8SH6R2FYQVJ2B98C4Y7RYPZ",
@@ -694602,7 +694609,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-02T01:17:31+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -694644,8 +694651,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-02T02:22:46+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-03T22:30:04+00:00",
   "metrics": {
    "motion": 22.2,
    "still": 0.05,
@@ -694804,7 +694811,8 @@
   },
   "analysed_at": "2026-12-02T02:10:20+00:00",
   "viral_potential": 7.28,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8T4RYVNX7PKDFJQGRCCQ00P": {
   "id": "clip_01M8T4RYVNX7PKDFJQGRCCQ00P",
@@ -721047,7 +721055,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-02T10:07:33+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -721089,8 +721097,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-02T12:28:19+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-03T22:30:04+00:00",
   "metrics": {
    "motion": 25.8,
    "still": 0.03,
@@ -721239,7 +721247,8 @@
   },
   "analysed_at": "2026-12-02T12:25:18+00:00",
   "viral_potential": 7.28,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8V2MPEMKVY9WJTBQRNNHX4A": {
   "id": "clip_01M8V2MPEMKVY9WJTBQRNNHX4A",
@@ -721721,7 +721730,7 @@
   "vod_starts_at": 0,
   "is_mature": false,
   "discovered_at": "2026-12-02T10:07:34+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -721763,8 +721772,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-02T12:28:19+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-03T22:30:04+00:00",
   "metrics": {
    "motion": 29.6,
    "still": 0.02,
@@ -721947,7 +721956,8 @@
   },
   "analysed_at": "2026-12-02T12:25:43+00:00",
   "viral_potential": 7.28,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8V2EZB3YK6TZGPY3QPGSGQA": {
   "id": "clip_01M8V2EZB3YK6TZGPY3QPGSGQA",
@@ -732172,7 +732182,7 @@
   "vod_starts_at": 0,
   "is_mature": false,
   "discovered_at": "2026-12-02T15:53:46+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -732214,8 +732224,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-02T16:41:29+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-03T22:30:04+00:00",
   "metrics": {
    "motion": 28.8,
    "still": 0.0,
@@ -732346,7 +732356,8 @@
   },
   "analysed_at": "2026-12-02T16:25:41+00:00",
   "viral_potential": 7.28,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8VQ1V8EJ4NDGEMN5QV34P8P": {
   "id": "clip_01M8VQ1V8EJ4NDGEMN5QV34P8P",
@@ -763032,7 +763043,7 @@
   "vod_starts_at": 0,
   "is_mature": false,
   "discovered_at": "2026-12-03T01:34:35+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -763074,8 +763085,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-03T02:51:20+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-03T22:30:04+00:00",
   "metrics": {
    "motion": 19.9,
    "still": 0.03,
@@ -763238,7 +763249,8 @@
   },
   "analysed_at": "2026-12-03T02:30:56+00:00",
   "viral_potential": 7.29,
-  "views_per_hour_recent": 0.5
+  "views_per_hour_recent": 0.5,
+  "manual_state": true
  },
  "clip_01M8T34EZS19RS36BYM9A33WK8": {
   "id": "clip_01M8T34EZS19RS36BYM9A33WK8",
@@ -779116,7 +779128,7 @@
   "is_mature": true,
   "discovered_at": "2026-12-03T04:13:28+00:00",
   "status": "analysed",
-  "authenticity": "category_only",
+  "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -779137,9 +779149,10 @@
   "account_url": "https://kick.com/matito",
   "clip_url": "https://clips.kick.com/clips/6d/clip_01M8X19S5M7FS6RM6KKC5TWJAS/playlist.m3u8",
   "authenticity_evidence": [
-   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)"
+   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)",
+   "Frame sheet reviewed 2026-12-03"
   ],
-  "category": "VIRAL MOMENTS & CHAOS",
+  "category": "CHALLENGES & EXPERIMENTS",
   "subcategory": "",
   "description": "que pasaria si te sacai la chucha",
   "editorial_notes": "",
@@ -779158,7 +779171,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-03T06:36:18+00:00",
+  "updated_at": "2026-12-03T22:30:05+00:00",
   "metrics": {
    "motion": 14.4,
    "still": 0.08,
@@ -779179,11 +779192,11 @@
    "share_potential": 4.9,
    "clarity": 8.0,
    "french_relevance": 4.0,
-   "category": 8.0,
+   "category": 7.0,
    "source_quality": 10.0,
    "originality": null,
    "storytelling": null,
-   "total": 7.28,
+   "total": 7.23,
    "method": {
     "first_second": "measured",
     "hook_potential": "heuristic",
@@ -779195,12 +779208,12 @@
     "french_relevance": "heuristic",
     "category": "heuristic",
     "source_quality": "measured",
-    "originality": "not_assessed",
-    "storytelling": "not_assessed"
+    "originality": "review",
+    "storytelling": "review"
    },
    "coverage": 0.86,
    "model": "v2.0",
-   "reviewed": false
+   "reviewed": true
   },
   "analysis": {
    "start": 20.5,
@@ -779297,17 +779310,17 @@
   },
   "brief": {
    "treatment": "REACTION",
-   "series": "ALERTE LEONIDA",
-   "category": "VIRAL MOMENTS & CHAOS",
+   "series": "MYTHE OU RÉALITÉ ?",
+   "category": "CHALLENGES & EXPERIMENTS",
    "hooks": [
-    "HE SHOULD NEVER HAVE DONE THAT",
-    "IT GOES WRONG IN SECONDS",
-    "WATCH UNTIL THE END"
+    "WHERE IS THIS BIKE GOING FROM THE ROOF?",
+    "CAN THE BIKE CLEAR THE GARAGE EDGE?",
+    "WHAT WAITS BELOW THIS ROOFTOP JUMP?"
    ],
-   "best_hook": "HE SHOULD NEVER HAVE DONE THAT",
-   "title": "HE SHOULD NEVER HAVE DONE THAT 😱 GTA 6",
-   "description": "A moment spotted live in GTA 6. Creator: @matito (Kick).",
-   "caption": "HE SHOULD NEVER HAVE DONE THAT 😱 What would you have done? Tell us below 👇 🎥 @matito #GTA6 #GTAVI #fyp",
+   "best_hook": "WHERE IS THIS BIKE GOING FROM THE ROOF?",
+   "title": "WHERE IS THIS BIKE GOING FROM THE ROOF? 😱 GTA 6",
+   "description": "A motorbike rider launches off a parking garage roof at night and flies out over the city. Creator: @matito (Kick).",
+   "caption": "WHERE IS THIS BIKE GOING FROM THE ROOF? 😱 What would you have done? Tell us below 👇 🎥 @matito #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "What would you have done? Tell us below",
    "editing": [
@@ -779326,11 +779339,12 @@
     ],
     "tiktok": []
    },
-   "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
+   "needs_review": null
   },
   "analysed_at": "2026-12-03T06:23:53+00:00",
-  "viral_potential": 7.28,
-  "views_per_hour_recent": 0.0
+  "viral_potential": 7.23,
+  "views_per_hour_recent": 0.0,
+  "category_reviewed": true
  },
  "clip_01M8X19KX7ZFM9W3KKNGNX22KE": {
   "id": "clip_01M8X19KX7ZFM9W3KKNGNX22KE",
@@ -799707,7 +799721,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-03T12:57:48+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -799749,8 +799763,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-03T14:18:11+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-03T22:30:04+00:00",
   "metrics": {
    "motion": 29.3,
    "still": 0.0,
@@ -799905,7 +799919,8 @@
   },
   "analysed_at": "2026-12-03T14:17:33+00:00",
   "viral_potential": 7.51,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8XYCJZ7ZZQHQA9ETAQ296X8": {
   "id": "clip_01M8XYCJZ7ZZQHQA9ETAQ296X8",
@@ -811301,7 +811316,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-03T18:36:27+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -811343,8 +811358,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-03T20:23:06+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-03T22:30:04+00:00",
   "metrics": {
    "motion": 19.5,
    "still": 0.0,
@@ -811488,7 +811503,8 @@
   },
   "analysed_at": "2026-12-03T20:17:28+00:00",
   "viral_potential": 7.47,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8YJNEX4XX0Y6FGMDN8N3QQG": {
   "id": "clip_01M8YJNEX4XX0Y6FGMDN8N3QQG",
@@ -811581,7 +811597,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-03T18:36:27+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -811628,8 +811644,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-03T20:23:06+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-03T22:30:04+00:00",
   "metrics": {
    "motion": 25.3,
    "still": 0.01,
@@ -811798,7 +811814,8 @@
   },
   "analysed_at": "2026-12-03T20:13:56+00:00",
   "viral_potential": 7.43,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8YJN14MMR6JYRCB3J5S7QN3": {
   "id": "clip_01M8YJN14MMR6JYRCB3J5S7QN3",
@@ -813588,7 +813605,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-03T18:36:28+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -813630,8 +813647,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-03T20:23:06+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-03T22:30:04+00:00",
   "metrics": {
    "motion": 28.0,
    "still": 0.09,
@@ -813891,7 +813908,8 @@
   },
   "analysed_at": "2026-12-03T20:22:21+00:00",
   "viral_potential": 8.4,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8YJCSQSPEVCW5GD28HEWJR5": {
   "id": "clip_01M8YJCSQSPEVCW5GD28HEWJR5",
@@ -813971,7 +813989,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-03T18:36:28+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -814013,8 +814031,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-03T20:23:06+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-03T22:30:04+00:00",
   "metrics": {
    "motion": 19.0,
    "still": 0.0,
@@ -814170,7 +814188,8 @@
   },
   "analysed_at": "2026-12-03T20:18:42+00:00",
   "viral_potential": 7.43,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8YJBS8AD81JC2RZYWMN3787": {
   "id": "clip_01M8YJBS8AD81JC2RZYWMN3787",
@@ -814387,7 +814406,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-03T18:36:28+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -814433,8 +814452,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-03T20:23:06+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-03T22:30:04+00:00",
   "metrics": {
    "motion": 30.2,
    "still": 0.0,
@@ -814571,7 +814590,8 @@
   },
   "analysed_at": "2026-12-03T20:14:05+00:00",
   "viral_potential": 8.15,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8YJANAHH8CMNZET9EWX8ZMH": {
   "id": "clip_01M8YJANAHH8CMNZET9EWX8ZMH",
@@ -814589,7 +814609,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-03T18:36:28+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -814631,8 +814651,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-03T20:23:06+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-03T22:30:04+00:00",
   "metrics": {
    "motion": 19.0,
    "still": 0.0,
@@ -814795,7 +814815,8 @@
   },
   "analysed_at": "2026-12-03T20:22:46+00:00",
   "viral_potential": 7.36,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8YJ9PTV9F074JK78KK9D7R2": {
   "id": "clip_01M8YJ9PTV9F074JK78KK9D7R2",
