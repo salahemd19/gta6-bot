@@ -36,7 +36,7 @@ OUT = ROOT / "work" / "factory"
 REG = ROOT / "db" / "productions.json"
 SFX = ROOT / "music" / "sfx"
 MUSIC = ROOT / "music" / "files"  # local only, <track id>.mp3: licences do not allow redistributing the audio files
-LOGO = ROOT / "docs" / "icon-1024.png"
+LOGO = ROOT / "docs" / "logo.jpg"  # the owner's own channel logo (VICECITY INTEL)
 W, H, FPS = 1080, 1920, 30
 
 
@@ -250,7 +250,7 @@ def export(work, base, total, voices, music, cuts, tpl, out):
     v = "[0:v]"
     if LOGO.exists():
         logo = add("-i", LOGO)
-        fc.append(f"[{logo}:v]scale=110:110[lg];{v}[lg]overlay=60:40[v1]")
+        fc.append(f"[{logo}:v]scale=130:130[lg];{v}[lg]overlay=60:40[v1]")
         v = "[v1]"
     fc.append(f"{v}[{bar}:v]overlay=x='-{W}+{W}*t/{total:.2f}':y=1908:eof_action=pass,subtitles=brand.ass:fontsdir=.[v]")
     layers = []
