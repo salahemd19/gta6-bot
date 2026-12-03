@@ -669,3 +669,9 @@
 {"at": "2026-12-03T18:55:02+00:00", "job": "post_buffer", "result": "error (attempt 1/1)", "detail": "JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)"}
 {"at": "2026-12-03T18:55:02+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
 {"at": "2026-12-03T18:55:02+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
+{"at": "2026-12-03T18:56:19+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-12-03T18:56:35+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
+{"at": "2026-12-03T18:56:35+00:00", "job": "calendar", "result": "ok", "detail": "youtube 8/3 today | tiktok 4/3 today"}
+{"at": "2026-12-03T18:56:36+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled nothing; confirmed ['vci-20261127-221225 tiktok reminder sent to the phone, waiting for the owner to publish', 'vci-20261130-131632 youtube reminder sent to the phone, waiting for the owner to publish', 'vci-20261201-162042 tiktok reminder sent to the phone, waiting for the owner to publis"}
+{"at": "2026-12-03T18:56:36+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
+{"at": "2026-12-03T18:56:36+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
