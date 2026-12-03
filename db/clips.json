@@ -86215,8 +86215,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-11-27T01:59:31+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-03T08:57:02+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M8BQT6J8PERDMSSNJMHNPCWE": {
@@ -742298,7 +742298,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-02T18:33:31+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -742340,8 +742340,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-02T20:16:57+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-03T08:57:02+00:00",
   "metrics": {
    "motion": 21.0,
    "still": 0.08,
@@ -742498,7 +742498,8 @@
   },
   "analysed_at": "2026-12-02T20:03:06+00:00",
   "viral_potential": 7.52,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8VZNCSGDK56ENXM7BCVEEV9": {
   "id": "clip_01M8VZNCSGDK56ENXM7BCVEEV9",
@@ -752351,7 +752352,7 @@
   "is_mature": true,
   "discovered_at": "2026-12-02T20:43:00+00:00",
   "status": "analysed",
-  "authenticity": "category_only",
+  "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -752372,7 +752373,8 @@
   "account_url": "https://kick.com/luukkzz",
   "clip_url": "https://clips.kick.com/clips/e9/clip_01M8W7D8M8K86H83P3JX9JE92D/playlist.m3u8",
   "authenticity_evidence": [
-   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)"
+   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)",
+   "Frame sheet reviewed 2026-12-03"
   ],
   "category": "VIRAL MOMENTS & CHAOS",
   "subcategory": "",
@@ -752393,7 +752395,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-02T21:24:25+00:00",
+  "updated_at": "2026-12-03T08:57:02+00:00",
   "metrics": {
    "motion": 24.0,
    "still": 0.08,
@@ -752430,12 +752432,12 @@
     "french_relevance": "heuristic",
     "category": "heuristic",
     "source_quality": "measured",
-    "originality": "not_assessed",
-    "storytelling": "not_assessed"
+    "originality": "review",
+    "storytelling": "review"
    },
    "coverage": 0.86,
    "model": "v2.0",
-   "reviewed": false
+   "reviewed": true
   },
   "analysis": {
    "start": 19.0,
@@ -752585,14 +752587,14 @@
    "series": "ALERTE LEONIDA",
    "category": "VIRAL MOMENTS & CHAOS",
    "hooks": [
-    "WATCH UNTIL THE END",
-    "TOTAL CHAOS IN LEONIDA",
-    "HE SHOULD NEVER HAVE DONE THAT"
+    "THE ROAD IS ON FIRE",
+    "BURNING WRECKS EVERYWHERE",
+    "GTA 6 CHAOS ON THE HIGHWAY"
    ],
-   "best_hook": "WATCH UNTIL THE END",
-   "title": "WATCH UNTIL THE END 😱 GTA 6",
-   "description": "A moment spotted live in GTA 6. Creator: @luukkzz (Kick).",
-   "caption": "WATCH UNTIL THE END 😱 Had you seen it already? Answer below 👇 🎥 @luukkzz #GTA6 #GTAVI #fyp",
+   "best_hook": "THE ROAD IS ON FIRE",
+   "title": "THE ROAD IS ON FIRE 😱 GTA 6",
+   "description": "A quad bike rides past burning, wrecked cars on a road with smoke rising. Creator: @luukkzz (Kick).",
+   "caption": "THE ROAD IS ON FIRE 😱 Had you seen it already? Answer below 👇 🎥 @luukkzz #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "Had you seen it already? Answer below",
    "editing": [
@@ -752611,11 +752613,12 @@
     ],
     "tiktok": []
    },
-   "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
+   "needs_review": null
   },
   "analysed_at": "2026-12-02T21:14:11+00:00",
   "viral_potential": 7.52,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "category_reviewed": true
  },
  "clip_01M8W7CYT3H21FXA2RBQFCRBQA": {
   "id": "clip_01M8W7CYT3H21FXA2RBQFCRBQA",
@@ -763998,8 +764001,8 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-03T01:34:35+00:00",
-  "status": "analysed",
-  "authenticity": "category_only",
+  "status": "rejected_review",
+  "authenticity": "not_gta6",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -764040,8 +764043,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-03T02:51:20+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-03T08:57:02+00:00",
   "metrics": {
    "motion": 13.9,
    "still": 0.05,
@@ -764218,7 +764221,8 @@
   },
   "analysed_at": "2026-12-03T02:36:37+00:00",
   "viral_potential": 7.5,
-  "views_per_hour_recent": 0.3
+  "views_per_hour_recent": 0.3,
+  "manual_state": true
  },
  "clip_01M8T5BCDVBSA97CT60KRSRNWS": {
   "id": "clip_01M8T5BCDVBSA97CT60KRSRNWS",
@@ -764842,8 +764846,8 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-03T01:34:35+00:00",
-  "status": "analysed",
-  "authenticity": "category_only",
+  "status": "rejected_review",
+  "authenticity": "not_gta6",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -764884,8 +764888,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-03T02:51:20+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-03T08:56:56+00:00",
   "metrics": {
    "motion": 27.6,
    "still": 0.08,
@@ -765076,7 +765080,8 @@
   },
   "analysed_at": "2026-12-03T02:37:47+00:00",
   "viral_potential": 7.69,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8T1XJVZMFBN67MAM6NMP6WT": {
   "id": "clip_01M8T1XJVZMFBN67MAM6NMP6WT",
@@ -777862,7 +777867,7 @@
   "is_mature": true,
   "discovered_at": "2026-12-03T04:13:27+00:00",
   "status": "analysed",
-  "authenticity": "category_only",
+  "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -777883,9 +777888,10 @@
   "account_url": "https://kick.com/davizera-007",
   "clip_url": "https://clips.kick.com/clips/de/clip_01M8X1F5R93F1GD54GWKSN99XA/playlist.m3u8",
   "authenticity_evidence": [
-   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)"
+   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)",
+   "Frame sheet reviewed 2026-12-03"
   ],
-  "category": "VIRAL MOMENTS & CHAOS",
+  "category": "RACING & VEHICLES",
   "subcategory": "",
   "description": "nada a comentar ",
   "editorial_notes": "",
@@ -777904,7 +777910,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-03T06:36:18+00:00",
+  "updated_at": "2026-12-03T08:57:02+00:00",
   "metrics": {
    "motion": 23.9,
    "still": 0.11,
@@ -777925,11 +777931,11 @@
    "share_potential": 6.4,
    "clarity": 10.0,
    "french_relevance": 5.0,
-   "category": 8.0,
+   "category": 7.0,
    "source_quality": 10.0,
    "originality": null,
    "storytelling": null,
-   "total": 7.64,
+   "total": 7.6,
    "method": {
     "first_second": "measured",
     "hook_potential": "heuristic",
@@ -777941,12 +777947,12 @@
     "french_relevance": "heuristic",
     "category": "heuristic",
     "source_quality": "measured",
-    "originality": "not_assessed",
-    "storytelling": "not_assessed"
+    "originality": "review",
+    "storytelling": "review"
    },
    "coverage": 0.86,
    "model": "v2.0",
-   "reviewed": false
+   "reviewed": true
   },
   "analysis": {
    "start": 9.5,
@@ -778012,17 +778018,17 @@
   },
   "brief": {
    "treatment": "REACTION",
-   "series": "ALERTE LEONIDA",
-   "category": "VIRAL MOMENTS & CHAOS",
+   "series": "LE BANC D'ESSAI",
+   "category": "RACING & VEHICLES",
    "hooks": [
-    "TOTAL CHAOS IN LEONIDA",
-    "HE SHOULD NEVER HAVE DONE THAT",
-    "IT GOES WRONG IN SECONDS"
+    "THIS RACE CRASH IS WILD",
+    "ONE MISTAKE AT FULL SPEED",
+    "GTA 6 HIGHWAY WIPEOUT"
    ],
-   "best_hook": "TOTAL CHAOS IN LEONIDA",
-   "title": "TOTAL CHAOS IN LEONIDA 😱 GTA 6",
-   "description": "A moment spotted live in GTA 6. Creator: @davizera-007 (Kick).",
-   "caption": "TOTAL CHAOS IN LEONIDA 😱 Subscribe for the next file 👇 🎥 @davizera-007 #GTA6 #GTAVI #fyp",
+   "best_hook": "THIS RACE CRASH IS WILD",
+   "title": "THIS RACE CRASH IS WILD 😱 GTA 6",
+   "description": "A pink sports car loses control during a highway race and flips through the air. Creator: @davizera-007 (Kick).",
+   "caption": "THIS RACE CRASH IS WILD 😱 Subscribe for the next file 👇 🎥 @davizera-007 #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "Subscribe for the next file",
    "editing": [
@@ -778041,11 +778047,12 @@
     ],
     "tiktok": []
    },
-   "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
+   "needs_review": null
   },
   "analysed_at": "2026-12-03T06:32:20+00:00",
-  "viral_potential": 7.64,
-  "views_per_hour_recent": 0.0
+  "viral_potential": 7.6,
+  "views_per_hour_recent": 0.0,
+  "category_reviewed": true
  },
  "clip_01M8X1EAQ6GWQ4P7N1P9XEG05P": {
   "id": "clip_01M8X1EAQ6GWQ4P7N1P9XEG05P",
@@ -779981,7 +779988,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-03T04:13:28+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -780023,8 +780030,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-03T06:36:18+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-03T08:56:56+00:00",
   "metrics": {
    "motion": 17.6,
    "still": 0.0,
@@ -780168,7 +780175,8 @@
   },
   "analysed_at": "2026-12-03T06:33:39+00:00",
   "viral_potential": 7.89,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8X160F9E483RRRMKZWCHQ14": {
   "id": "clip_01M8X160F9E483RRRMKZWCHQ14",
@@ -780323,7 +780331,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-03T04:13:28+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -780365,8 +780373,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-03T06:36:18+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-03T08:56:56+00:00",
   "metrics": {
    "motion": 24.7,
    "still": 0.0,
@@ -780535,7 +780543,8 @@
   },
   "analysed_at": "2026-12-03T06:33:56+00:00",
   "viral_potential": 7.65,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8X15JFB4FNQ1X2YZZ5Y7G0E": {
   "id": "clip_01M8X15JFB4FNQ1X2YZZ5Y7G0E",
@@ -781323,7 +781332,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-03T04:13:29+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -781365,8 +781374,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-03T06:36:18+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-03T08:56:56+00:00",
   "metrics": {
    "motion": 19.1,
    "still": 0.01,
@@ -781525,7 +781534,8 @@
   },
   "analysed_at": "2026-12-03T06:29:45+00:00",
   "viral_potential": 8.13,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8X13A80SPJ3GX0PQ648WR5A": {
   "id": "clip_01M8X13A80SPJ3GX0PQ648WR5A",
