@@ -40,4 +40,4 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           python cloud/save.py "engine: database and queue update" db queue/manifest.json music/usage_log.json ops/evaluation_dashboard.html
       - name: Publish frame sheets for the cloud reviewer
-        run: python cloud/review.py publish --n 12
+        run: python cloud/review.py publish --n 24
