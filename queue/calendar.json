@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T18:56+00:00",
+ "generated": "2026-12-03T19:16+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -83,9 +83,33 @@
        "local": "12:45",
        "utc": "2026-12-04T12:45+00:00",
        "window": "lunch",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261203-190001",
+       "status": "assigned",
+       "title": "Which GTA 6 moment wins? Ranking 2",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261203-190001_youtube.mp4",
+        "title": "Which GTA 6 moment wins? Ranking 2",
+        "description": "2 GTA 6 moments from Kick streams, ranked #2 to #1.\nWhich one is your favourite? Tell us below 👇\n🎥 Creators (Kick): uriahdumass, iceterps\nVoice: Piper, voice en_US-ljspeech (LJ Speech dataset, public domain)\n#GTA6 #GTAVI #Shorts",
+        "tags": "GTA 6, GTA VI, GTA 6 gameplay, GTA 6 clips, Vice City, Leonida, Kick clips",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-heist",
+         "title": "VCI Heist",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": []
+        }
+       }
       },
       {
        "local": "19:20",
@@ -139,7 +163,7 @@
    "target": 8,
    "cap": 3,
    "filled_today": 8,
-   "empty_next_days": 6
+   "empty_next_days": 5
   },
   "tiktok": {
    "days": [
@@ -189,9 +213,31 @@
        "local": "12:45",
        "utc": "2026-12-04T12:45+00:00",
        "window": "lunch",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261203-190001",
+       "status": "assigned",
+       "title": "Which GTA 6 moment wins? Ranking 2",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261203-190001_tiktok.mp4",
+        "caption": "Which GTA 6 moment wins? Ranking 2 Which one is your favourite? Tell us below 👇 🎥 uriahdumass, iceterps (Kick) #GTA6 #GTAVI #fyp",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-drift",
+         "title": "VCI Drift",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": []
+        }
+       }
       },
       {
        "local": "19:20",
@@ -245,10 +291,15 @@
    "target": 12,
    "cap": 3,
    "filled_today": 4,
-   "empty_next_days": 6
+   "empty_next_days": 5
   }
  },
  "blocked": [
+  {
+   "id": "vci-20261203-185856",
+   "platform": "youtube",
+   "why": "no free slot or same footage already planned"
+  },
   {
    "id": "vci-20261128-160344",
    "platform": "tiktok",
@@ -262,12 +313,17 @@
   {
    "id": "vci-20261130-131632",
    "platform": "tiktok",
-   "why": "risque TikTok élevé (sinbadx98 : arme visible; sinbadx98 : tirs; sinbadx98 : explosion ou incendie; v1xenbeast : aucune évaluation visuelle des risques; davyjones : sang; titre : ar)"
+   "why": "risque TikTok élevé (sinbadx98 : arme visible; sinbadx98 : tirs; sinbadx98 : explosion ou incendie; v1xenbeast : aucune évaluation visuelle des risques; davyjones : sang; titre : ti)"
   },
   {
    "id": "vci-20261130-131850",
    "platform": "tiktok",
    "why": "risque TikTok élevé (gattouz0 : aucune évaluation visuelle des risques; bistecone : violence contre une personne; madpatart : aucune évaluation visuelle des risques)"
+  },
+  {
+   "id": "vci-20261203-185856",
+   "platform": "tiktok",
+   "why": "no free slot or same footage already planned"
   }
  ],
  "waiting_approval": [],
