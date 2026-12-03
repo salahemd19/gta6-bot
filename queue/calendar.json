@@ -1,40 +1,10 @@
 {
- "generated": "2026-12-02T23:48+00:00",
+ "generated": "2026-12-03T00:12+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
   "youtube": {
    "days": [
-    {
-     "date": "2026-12-02",
-     "cap": 3,
-     "slots": [
-      {
-       "local": "11:30",
-       "utc": "2026-12-02T11:30+00:00",
-       "window": "fixed",
-       "id": "vci-20261130-131632",
-       "status": "scheduled",
-       "title": "FUSILLADE DANS UNE CASSE AUTO 😱 GTA 6 #Shorts"
-      },
-      {
-       "local": "18:20",
-       "utc": "2026-12-02T18:20+00:00",
-       "window": "fixed",
-       "id": "vci-20261201-162042",
-       "status": "scheduled",
-       "title": "ELLE SE CRASHE SUR L'AUTOROUTE ! 😱 GTA 6 #Shorts"
-      },
-      {
-       "local": "20:05",
-       "utc": "2026-12-02T20:05+00:00",
-       "window": "fixed",
-       "id": "vci-20261202-095016",
-       "status": "scheduled",
-       "title": "LE PICK-UP DÉCOLLE SUR L'AUTOROUTE 😱 GTA 6 #Shorts"
-      }
-     ]
-    },
     {
      "date": "2026-12-03",
      "cap": 3,
@@ -94,49 +64,57 @@
        "title": "FUSILLADE DE NUIT AVEC LA POLICE 😱 GTA 6 #Shorts"
       }
      ]
+    },
+    {
+     "date": "2026-12-05",
+     "cap": 3,
+     "slots": [
+      {
+       "local": "12:45",
+       "utc": "2026-12-05T12:45+00:00",
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "19:20",
+       "utc": "2026-12-05T19:20+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "21:05",
+       "utc": "2026-12-05T21:05+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      }
+     ]
     }
    ],
    "target": 8,
    "cap": 3,
    "filled_today": 3,
-   "empty_next_days": 1
+   "empty_next_days": 4
   },
   "tiktok": {
    "days": [
     {
-     "date": "2026-12-02",
-     "cap": 3,
-     "slots": [
-      {
-       "local": "11:30",
-       "utc": "2026-12-02T11:30+00:00",
-       "window": "fixed",
-       "id": "vci-20261201-162042",
-       "status": "scheduled",
-       "title": "ELLE SE CRASHE SUR L'AUTOROUTE ! 😱 GTA 6 #Shorts"
-      },
-      {
-       "local": "18:20",
-       "utc": "2026-12-02T18:20+00:00",
-       "window": "fixed",
-       "id": "vci-20261202-095016",
-       "status": "scheduled",
-       "title": "LE PICK-UP DÉCOLLE SUR L'AUTOROUTE 😱 GTA 6 #Shorts"
-      },
-      {
-       "local": "20:50",
-       "utc": "2026-12-02T20:50+00:00",
-       "window": "fixed",
-       "id": "vci-20261130-172219",
-       "status": "scheduled",
-       "title": "LA VOITURE PREND FEU EN PLEINE COURSE 😱 GTA 6 #Shorts"
-      }
-     ]
-    },
-    {
      "date": "2026-12-03",
      "cap": 3,
      "slots": [
+      {
+       "local": "00:04",
+       "utc": "2026-12-03T00:04+00:00",
+       "window": "fixed",
+       "id": "vci-20261130-172219",
+       "status": "posted",
+       "title": "LA VOITURE PREND FEU EN PLEINE COURSE 😱 GTA 6 #Shorts"
+      },
       {
        "local": "11:45",
        "utc": "2026-12-03T11:45+00:00",
@@ -148,14 +126,6 @@
       {
        "local": "19:20",
        "utc": "2026-12-03T19:20+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "21:50",
-       "utc": "2026-12-03T21:50+00:00",
        "window": "evening",
        "id": null,
        "status": "empty",
@@ -192,12 +162,42 @@
        "title": null
       }
      ]
+    },
+    {
+     "date": "2026-12-05",
+     "cap": 3,
+     "slots": [
+      {
+       "local": "12:45",
+       "utc": "2026-12-05T12:45+00:00",
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "19:20",
+       "utc": "2026-12-05T19:20+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "21:50",
+       "utc": "2026-12-05T21:50+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      }
+     ]
     }
    ],
    "target": 12,
    "cap": 3,
-   "filled_today": 3,
-   "empty_next_days": 5
+   "filled_today": 2,
+   "empty_next_days": 7
   }
  },
  "blocked": [
@@ -214,7 +214,7 @@
   {
    "id": "vci-20261130-131632",
    "platform": "tiktok",
-   "why": "risque TikTok élevé (sinbadx98 : arme visible; sinbadx98 : tirs; sinbadx98 : explosion ou incendie; v1xenbeast : aucune évaluation visuelle des risques; davyjones : sang; titre : ar)"
+   "why": "risque TikTok élevé (sinbadx98 : arme visible; sinbadx98 : tirs; sinbadx98 : explosion ou incendie; v1xenbeast : aucune évaluation visuelle des risques; davyjones : sang; titre : ti)"
   },
   {
    "id": "vci-20261130-131850",
