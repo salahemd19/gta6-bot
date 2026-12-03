@@ -1,9 +1,47 @@
 {
  "min_samples_per_arm": 5,
  "experiments": [
-  {"id": "tiktok-window", "platform": "tiktok", "dimension": "window", "question": "Which TikTok window gets the highest median 24 h views?", "started": "2026-11-26"},
-  {"id": "youtube-window", "platform": "youtube", "dimension": "window", "question": "Which YouTube window gets the highest median 24 h views?", "started": "2026-11-26"},
-  {"id": "youtube-format", "platform": "youtube", "dimension": "format", "question": "Countdown compilation or single moment?", "started": "2026-11-27"},
-  {"id": "youtube-length", "platform": "youtube", "dimension": "length", "question": "Which length band performs best?", "started": "2026-11-27"}
+  {
+   "id": "tiktok-window",
+   "platform": "tiktok",
+   "dimension": "window",
+   "question": "Which TikTok window gets the highest median 24 h views?",
+   "started": "2026-11-26"
+  },
+  {
+   "id": "youtube-window",
+   "platform": "youtube",
+   "dimension": "window",
+   "question": "Which YouTube window gets the highest median 24 h views?",
+   "started": "2026-11-26"
+  },
+  {
+   "id": "youtube-format",
+   "platform": "youtube",
+   "dimension": "format",
+   "question": "Countdown compilation or single moment?",
+   "started": "2026-11-27"
+  },
+  {
+   "id": "youtube-length",
+   "platform": "youtube",
+   "dimension": "length",
+   "question": "Which length band performs best?",
+   "started": "2026-11-27"
+  },
+  {
+   "id": "hook-style",
+   "platform": "youtube",
+   "dimension": "hook_style",
+   "question": "Question/matchup hook or statement hook: which holds viewers longer?",
+   "started": "2026-12-03"
+  },
+  {
+   "id": "english-audio",
+   "platform": "tiktok",
+   "dimension": "audio",
+   "question": "Streamer audio + subtitles + music at 15% or less, or the same clip with English voice-over?",
+   "started": "2026-12-03"
+  }
  ]
 }

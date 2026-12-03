@@ -154,6 +154,35 @@ def collect_youtube(limit=100):
     return store(rows)
 
 
+def collect_youtube_analytics(days=28):
+    """Retention numbers (average view duration and percentage, shares, subscribers gained) from the YouTube Analytics API.
+    Needs the yt-analytics.readonly scope; without it we say so and keep the CSV import (Studio export) as the way in."""
+    import requests
+    import yt
+    token = yt.access_token() if os.environ.get("YT_REFRESH_TOKEN") else laptop_token()
+    if not token:
+        return "no YouTube authorisation on this machine"
+    end = dt.datetime.now(UTC).date()
+    r = requests.get("https://youtubeanalytics.googleapis.com/v2/reports", headers={"Authorization": f"Bearer {token}"},
+                     params={"ids": "channel==MINE", "startDate": str(end - dt.timedelta(days=days)), "endDate": str(end),
+                             "dimensions": "video", "sort": "-views", "maxResults": 200,
+                             "metrics": "views,averageViewDuration,averageViewPercentage,shares,subscribersGained"},
+                     timeout=30)
+    if r.status_code != 200:
+        return f"YouTube Analytics refused ({r.status_code}): authorise the yt-analytics.readonly scope, or import the Studio CSV"
+    at = dt.datetime.now(UTC).isoformat(timespec="minutes")
+    titles = {}
+    for row in P.lines(METRICS):
+        if row.get("platform") == "youtube":
+            titles[row["key"]] = row.get("title", "")
+    rows = []
+    for vid, views, avg_s, avg_pct, shares, subs in r.json().get("rows", []):
+        rows.append({"platform": "youtube", "key": vid, "title": titles.get(vid, vid), "at": at, "views": views,
+                     "avg_watch_s": avg_s, "retention": avg_pct, "shares": shares, "followers_gained": subs,
+                     "source": "youtube_analytics_api"})
+    return f"{store(rows)} new retention readings"
+
+
 def import_csv(path, platform=None):
     rows = []
     with open(path, encoding="utf-8-sig", newline="") as f:
@@ -330,6 +359,7 @@ def main():
     a = ap.parse_args()
     if a.cmd == "collect":
         print(collect_youtube(), "new YouTube readings")
+        print(collect_youtube_analytics())
     elif a.cmd == "import":
         print(import_csv(a.file, a.platform), "new readings")
     else:

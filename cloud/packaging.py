@@ -26,6 +26,24 @@ def issues(title):
     return out
 
 
+def hook_score(hook):
+    """Cheap gate that mirrors the yt-script rules: short, concrete, a question beats a statement, no hype words, no spoiler
+    verbs that give the outcome away. 0-100; only used to pick the best of the reviewer's three hooks."""
+    h = EMOJI.sub("", hook).strip()
+    words = re.findall(r"[A-Za-z0-9'-]+", h)
+    s = 50
+    s += 15 if 3 <= len(words) <= 6 else (-10 if len(words) > 8 else 0)
+    s += 15 if h.endswith("?") or " OR " in h.upper() or " VS " in h.upper() else 0
+    s -= 20 if any(w.lower() in VAGUE for w in words) else 0
+    s += 10 if re.search(r"\d", h) or any(w.lower() in ("lucia", "jason") for w in words) else 0
+    s -= 10 if len(h) > 40 else 0
+    return max(0, min(100, s))
+
+
+def best_hook(hooks):
+    return max(hooks, key=hook_score) if hooks else ""
+
+
 def sentence(text):
     """HE FLEW OFF THE BIKE -> He flew off the bike (the hook is shouted on screen, spoken softly in the title)."""
     t = EMOJI.sub("", text).strip()

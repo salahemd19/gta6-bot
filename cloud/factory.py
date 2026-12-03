@@ -420,11 +420,11 @@ def produce(ids, name=None, tpl_name=None, media=None, test=False):
     run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", "list.txt", "-c", "copy", base.name], cwd=work)
 
     main = revs[ids[-1]]
-    hook = lang.hooks(revs[ids[0]])[0]
+    hook = packaging.best_hook(lang.hooks(revs[ids[0]]))
     if single:
         lines = [(0.15, hook.capitalize()), (2.6, lang.action(main)), (total - 2.1, tpl["cta"])]
     else:
-        lines = [(s["at"] + (0.15 if i == 0 else 0.35), f"{lang.s('number', n=s['rank'])} {lang.hooks(revs[s['content_id']])[0].capitalize()}")
+        lines = [(s["at"] + (0.15 if i == 0 else 0.35), f"{lang.s('number', n=s['rank'])} {packaging.best_hook(lang.hooks(revs[s['content_id']])).capitalize()}")
                  for i, s in enumerate(segs)] + [(total - 2.1, tpl["cta"])]
     voices, subs, dropped, spoken, free = [], [], [], [], 0.0
     for i, (at, text) in enumerate(lines):

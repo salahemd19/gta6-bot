@@ -136,7 +136,12 @@ def job_analytics_collect():
         if old.exists():
             return f"{analytics.import_csv(old)} readings imported from the laptop log"
         return "skipped: YouTube credentials only exist in the cloud"
-    return f"{analytics.collect_youtube()} YouTube readings (TikTok needs a CSV import)"
+    n = analytics.collect_youtube()
+    try:
+        extra = analytics.collect_youtube_analytics()
+    except Exception as e:  # noqa: BLE001 - retention is a bonus; never break the job
+        extra = f"retention unavailable: {str(e)[:100]}"
+    return f"{n} YouTube readings; {extra} (TikTok needs a CSV import)"
 
 
 def job_analytics_report():

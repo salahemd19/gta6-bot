@@ -6,14 +6,14 @@
  },
  "levels": {
   "youtube": [
-   3,
-   3,
-   3
+   2,
+   2,
+   2
   ],
   "tiktok": [
-   3,
-   3,
-   3
+   2,
+   2,
+   2
   ]
  },
  "level": 0,
@@ -54,7 +54,10 @@
  "missed_after_minutes": 90,
  "lead_minutes": 25,
  "daily_limit": {},
- "platform_sound": ["youtube", "tiktok"],
+ "platform_sound": [
+  "youtube",
+  "tiktok"
+ ],
  "fallback_minutes": 10,
  "poster": "buffer",
  "production": {
