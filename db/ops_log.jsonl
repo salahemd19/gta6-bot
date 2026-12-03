@@ -683,3 +683,4 @@
 {"at": "2026-12-03T19:16:48+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
 {"at": "2026-12-03T19:16:49+00:00", "job": "analytics_collect", "result": "ok", "detail": "97 YouTube readings (TikTok needs a CSV import)"}
 {"at": "2026-12-03T19:16:49+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
+{"at": "2026-12-03T19:32:54+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
