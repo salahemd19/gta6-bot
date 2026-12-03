@@ -2,19 +2,19 @@
  "jobs": {
   "approvals": {
    "failures": 0,
-   "last_ok": "2026-12-03T10:04:26+00:00",
+   "last_ok": "2026-12-03T10:33:33+00:00",
    "result": "no new decision",
    "error": null
   },
   "produce": {
-   "failures": 2,
-   "last_ok": "2026-12-03T02:48:15+00:00",
-   "result": "failed",
-   "error": "'str' object has no attribute 'hooks'"
+   "failures": 0,
+   "last_ok": "2026-12-03T10:35:45+00:00",
+   "result": "produced vci-20261203-103343",
+   "error": null
   },
   "calendar": {
    "failures": 0,
-   "last_ok": "2026-12-03T10:04:41+00:00",
+   "last_ok": "2026-12-03T10:33:41+00:00",
    "result": "youtube 7/3 today | tiktok 3/3 today",
    "error": null
   },
@@ -32,26 +32,26 @@
   },
   "reviews": {
    "failures": 0,
-   "last_ok": "2026-12-03T10:04:41+00:00",
-   "result": "no new verdict",
+   "last_ok": "2026-12-03T10:33:41+00:00",
+   "result": "17 verdicts recorded, 0 refused",
    "error": null
   },
   "post_buffer": {
    "failures": 0,
-   "last_ok": "2026-12-03T10:04:43+00:00",
+   "last_ok": "2026-12-03T10:33:42+00:00",
    "result": "scheduled nothing; confirmed ['vci-20261127-221225 tiktok reminder sent to the phone, waiting for the owner to publish', 'vci-20261130-131632 youtube reminder sent to the phone, waiting for the owner to publish', 'vci-20261201-162042 tiktok reminder sent to the phone, waiting for the owner to publish']",
    "error": null
   },
   "verify_youtube": {
    "failures": 0,
-   "last_ok": "2026-12-03T10:04:43+00:00",
+   "last_ok": "2026-12-03T10:33:42+00:00",
    "result": "nothing to verify",
    "error": null
   },
   "monitor": {
    "failures": 0,
-   "last_ok": "2026-12-03T10:04:44+00:00",
-   "result": "0 checks; alerts: none; unexpected state changes: 0",
+   "last_ok": "2026-12-03T10:33:43+00:00",
+   "result": "5 checks; alerts: none; unexpected state changes: 0",
    "error": null
   }
  },
@@ -59,36 +59,35 @@
   "radar.yml": {
    "name": "Discovery radar",
    "health": "ok",
-   "age_h": 3.0,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47055106460"
+   "age_h": 0.2,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47085230117"
   },
   "engine.yml": {
    "name": "Ingest and analysis",
    "health": "ok",
-   "age_h": 3.7,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47049532115"
+   "age_h": 0.4,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47083219651"
   },
   "backup.yml": {
    "name": "Database backup",
    "health": "ok",
-   "age_h": 4.8,
+   "age_h": 5.3,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47041260447"
   },
   "post.yml": {
    "name": "Publisher",
    "health": "ok",
-   "age_h": 2.7,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47057844990"
+   "age_h": 0.3,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47084202252"
   },
   "telegram.yml": {
    "name": "Telegram approvals",
    "health": "ok",
-   "age_h": 0.7,
+   "age_h": 1.2,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47075859953"
   }
  },
  "alerts": [
-  "Job produce: 'str' object has no attribute 'hooks'",
   "Not confirmed public: vci-20261127-221225 on tiktok",
   "Not confirmed public: vci-20261130-131632 on youtube",
   "Not confirmed public: vci-20261201-162042 on tiktok"

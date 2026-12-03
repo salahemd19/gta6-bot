@@ -3494,5 +3494,111 @@
   "reason": "not GTA 6, real-life suitcase footage",
   "not_gta6": true,
   "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-e177e05878": {
+  "verdict": "reject",
+  "reason": "bull pen, mostly walking, person hit by bull",
+  "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-abd9a96265": {
+  "verdict": "reject",
+  "reason": "calm driving",
+  "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-e86bdf596c": {
+  "verdict": "reject",
+  "reason": "calm driving",
+  "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-81250ad816": {
+  "verdict": "reject",
+  "reason": "cutscene / menus",
+  "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-80c834db77": {
+  "verdict": "reject",
+  "reason": "calm walking",
+  "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-a6b3178828": {
+  "verdict": "reject",
+  "reason": "calm riding, nothing happens",
+  "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-3340d9356d": {
+  "verdict": "reject",
+  "reason": "sexual content, cutscene",
+  "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-955cceb62c": {
+  "verdict": "reject",
+  "reason": "calm driving, tiny bump",
+  "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-a41405f67b": {
+  "verdict": "reject",
+  "reason": "calm driving",
+  "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-a860862ace": {
+  "verdict": "reject",
+  "reason": "cutscene, gym",
+  "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-9af9d87a63": {
+  "verdict": "reject",
+  "reason": "facecam, shirtless streamer",
+  "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-7dbada2b4e": {
+  "verdict": "reject",
+  "reason": "cutscene, menu, dark",
+  "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-c3a99a5f51": {
+  "verdict": "reject",
+  "reason": "street brawl, violence on people",
+  "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-0595105536": {
+  "verdict": "reject",
+  "reason": "shop robbery, gun, bodies",
+  "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-2b6ee7a913": {
+  "verdict": "reject",
+  "reason": "unclear, dark, facecam",
+  "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-ad7fea2183": {
+  "verdict": "reject",
+  "reason": "not GTA 6, other game",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-8b59c55096": {
+  "verdict": "keep",
+  "action_en": "A rider crashes a motorbike at an intersection and the character is flung through the air.",
+  "hooks_en": [
+   "HE FLEW OFF THE BIKE",
+   "BRUTAL INTERSECTION WIPEOUT",
+   "GTA 6 RAGDOLL IS INSANE"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 6,
+  "window": [
+   10.5,
+   17
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-03"
  }
 }

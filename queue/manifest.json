@@ -2954,5 +2954,113 @@
   "tiktok_owner_confirmed": "2026-12-03T00:12+00:00",
   "youtube_kit": 40,
   "youtube_owner_confirmed": "2026-12-03T09:38+00:00"
+ },
+ {
+  "id": "vci-20261203-103343",
+  "type": "top3",
+  "created": "2026-12-03T10:34:32+00:00",
+  "title": "HE FLEW OFF THE BIKE 😱 GTA 6 #Shorts",
+  "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261203-103343_youtube.mp4",
+  "video_url_tiktok": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261203-103343_tiktok.mp4",
+  "sheet_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261203-103343_youtube_sheet.jpg",
+  "youtube_description": "A pickup truck launches off a broken bridge and flies through the air over the sea.\nWhich one is your favourite? Tell us below 👇\n🎥 Creators (Kick): alexomar, luukkzz, soyxsonic\nVoice: Piper, voice en_US-ljspeech (LJ Speech dataset, public domain)\n#GTA6 #GTAVI #Shorts",
+  "tiktok_caption": "HE FLEW OFF THE BIKE 😱 GTA 6 Which one is your favourite? Tell us below 👇 🎥 alexomar, luukkzz, soyxsonic (Kick) #GTA6 #GTAVI #fyp",
+  "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   }
+  },
+  "sources": [
+   {
+    "content_id": "VCI-8b59c55096",
+    "creator": "alexomar",
+    "platform": "kick",
+    "url": "https://kick.com/alexomar/clips/clip_01M8Q1FWJ753HBGAEQW9TESRS9",
+    "rights": "credited_third_party",
+    "start": 10.5,
+    "end": 17,
+    "at": 0.0,
+    "len": 6.5,
+    "height": 1080,
+    "dhash": "e88782b0b4fcf8f8",
+    "rank": 3
+   },
+   {
+    "content_id": "VCI-fb91867e8c",
+    "creator": "luukkzz",
+    "platform": "kick",
+    "url": "https://kick.com/luukkzz/clips/clip_01M8W7D8M8K86H83P3JX9JE92D",
+    "rights": "credited_third_party",
+    "start": 16,
+    "end": 22,
+    "at": 6.5,
+    "len": 6.0,
+    "height": 1080,
+    "dhash": "c1263b1f171c1e8e",
+    "rank": 2
+   },
+   {
+    "content_id": "VCI-564e52039f",
+    "creator": "soyxsonic",
+    "platform": "kick",
+    "url": "https://kick.com/soyxsonic/clips/clip_01M8WGGDN8FVPTS2WV8S663SP2",
+    "rights": "credited_third_party",
+    "start": 4.5,
+    "end": 11.0,
+    "at": 12.5,
+    "len": 6.5,
+    "height": 1080,
+    "dhash": "47b070e8f8aca425",
+    "rank": 1
+   }
+  ],
+  "streamer": "alexomar,luukkzz,soyxsonic",
+  "rights": "credited_third_party",
+  "authenticity": "verified_by_review",
+  "category": "VIRAL MOMENTS & CHAOS",
+  "series": "LEONIDA ALERT",
+  "template": "chaos",
+  "hook": "HE FLEW OFF THE BIKE",
+  "duration_s": 19.0,
+  "score": 0,
+  "render_seconds": 115,
+  "slot": "2026-12-03T10:34:32+00:00",
+  "youtube": "awaiting approval",
+  "tiktok": "awaiting approval",
+  "issue": 35
  }
 ]
