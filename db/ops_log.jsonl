@@ -596,3 +596,11 @@
 {"at": "2026-12-03T08:57:05+00:00", "job": "analytics_collect", "result": "ok", "detail": "88 YouTube readings (TikTok needs a CSV import)"}
 {"at": "2026-12-03T08:57:05+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
 {"at": "2026-12-03T08:57:38+00:00", "job": "produce", "result": "error (attempt 1/1)", "detail": "AttributeError: 'str' object has no attribute 'hooks'"}
+{"at": "2026-12-03T10:04:26+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-12-03T10:04:41+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
+{"at": "2026-12-03T10:04:41+00:00", "job": "calendar", "result": "ok", "detail": "youtube 7/3 today | tiktok 3/3 today"}
+{"at": "2026-12-03T10:04:43+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled nothing; confirmed ['vci-20261127-221225 tiktok reminder sent to the phone, waiting for the owner to publish', 'vci-20261130-131632 youtube reminder sent to the phone, waiting for the owner to publish', 'vci-20261201-162042 tiktok reminder sent to the phone, waiting for the owner to publis"}
+{"at": "2026-12-03T10:04:43+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
+{"at": "2026-12-03T10:04:44+00:00", "job": "analytics_collect", "result": "ok", "detail": "94 YouTube readings (TikTok needs a CSV import)"}
+{"at": "2026-12-03T10:04:44+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
+{"at": "2026-12-03T10:05:37+00:00", "job": "produce", "result": "error (attempt 1/1)", "detail": "AttributeError: 'str' object has no attribute 'hooks'"}
