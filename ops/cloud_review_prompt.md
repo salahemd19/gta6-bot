@@ -19,6 +19,9 @@ approve, upload, label issues or change any file other than the one verdict file
    reject: {"verdict": "reject", "reason": "..."}
    keep: {"verdict": "keep", "action_en": "<one English sentence>", "hooks_en": ["<3 English hooks in capitals, 48
    characters max, true to the footage>"], "category": "<one of queue.json categories>", "strength": <1-10>, "window": [<start s>, <end s>]}
+   Hook rules (scored by the owner's yt-script tool): each hook names a concrete visible thing (a vehicle, a place, an
+   object), opens a question the viewer wants answered, and never gives away the outcome ("THE TRUCK DID WHAT?" beats
+   "TRUCK FLIES OFF BRIDGE"); no "insane/crazy/epic/wild"; the 3 hooks must differ in wording.
    Every keep must also carry "risk", judged from the frames inside the window, true when visible, true when unsure:
    {"weapons": b, "gunfire": b, "blood": b, "violence_on_person": b, "sexual": b, "explosion": b, "fight_or_crime": b}.
    Prefer keeping moments without weapons, blood or people being hit (vehicle stunts and crashes).

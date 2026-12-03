@@ -27,6 +27,7 @@ sys.path[:0] = [str(HERE), str(ROOT / "music")]
 import contentdb  # noqa: E402
 import intelligence  # noqa: E402
 import lang  # noqa: E402
+import packaging  # noqa: E402
 import publisher  # noqa: E402
 import recommend  # noqa: E402
 
@@ -467,11 +468,17 @@ def produce(ids, name=None, tpl_name=None, media=None, test=False):
             "duplicates": [] if test else duplicates(hashes, ids), "test": test, "exports": {}}
     cuts = [s["at"] for s in segs[1:]]
     credits = ", ".join(dict.fromkeys(s["creator"] for s in segs))
-    title = f"{hook} 😱 GTA 6"
+    title = packaging.title(hook, len(recs)) if lang.code() == "en" else f"{hook} 😱 GTA 6"
     credit_line = f"\n{lang.s('voice')}: {os.environ['PIPER_CREDIT']}" if voices and os.environ.get("PIPER_CREDIT") else ""
-    copy = {"youtube": {"title": f"{title} #Shorts"[:100],
-                        "description": f"{lang.action(main)}\n{tpl['cta']} 👇\n🎥 {lang.s('creators')}: {credits}{credit_line}\n"
-                                       f"{lang.s('hashtags_youtube')}"},
+    if lang.code() == "en":
+        yt_desc = packaging.description(lang.action(main), len(recs), tpl["cta"], credits, credit_line,
+                                        lang.s("hashtags_youtube"))
+        yt_title = title
+    else:
+        yt_desc = (f"{lang.action(main)}\n{tpl['cta']} 👇\n🎥 {lang.s('creators')}: {credits}{credit_line}\n"
+                   f"{lang.s('hashtags_youtube')}")
+        yt_title = f"{title} #Shorts"[:100]
+    copy = {"youtube": {"title": yt_title, "description": yt_desc},
             "tiktok": {"caption": f"{title} {tpl['cta']} 👇 🎥 {credits} (Kick) {lang.s('hashtags_tiktok')}"}}
     for platform in ("youtube", "tiktok"):
         mix, mmeta = music_for(tpl, platform, total)
@@ -525,7 +532,7 @@ def submit(meta):
     entry = {"id": meta["id"], "type": meta["format"], "created": meta["created"], "title": yt["copy"]["title"],
              "video_url": base + yt["file"], "video_url_tiktok": base + tt["file"], "sheet_url": base + sheet.name,
              "youtube_description": yt["copy"]["description"], "tiktok_caption": tt["copy"]["caption"],
-             "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City", "music": {p: e["music"] for p, e in meta["exports"].items()},
+             "tags": packaging.TAGS if lang.code() == "en" else "GTA 6, GTA VI, GTA 6 FR, Vice City", "music": {p: e["music"] for p, e in meta["exports"].items()},
              "sources": meta["sources"], "streamer": creators, "rights": meta["sources"][0]["rights"],
              "authenticity": "verified_by_review", "category": meta["category"], "series": meta["badge"],
              "template": meta["template"], "hook": meta["hook"], "duration_s": meta["duration_s"], "score": 0,
