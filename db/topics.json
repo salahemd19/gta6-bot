@@ -1,7 +1,7 @@
 {
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 5,
+  "last_24h": 6,
   "previous_24h": 5,
   "news_24h": 29,
   "examples": [
@@ -26,7 +26,7 @@
     "url": "https://kick.com/djmariio"
    }
   ],
-  "trend": 1.0
+  "trend": 1.17
  },
  "races": {
   "pillar": "RACING & VEHICLES",
@@ -59,14 +59,10 @@
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 7,
-  "previous_24h": 5,
+  "last_24h": 6,
+  "previous_24h": 6,
   "news_24h": 8,
   "examples": [
-   {
-    "title": "Encontre una joya escondida, moto veloz!",
-    "url": "https://kick.com/klkreny/clips/clip_01M8WGWM3259YX01XHXGFA7MF3"
-   },
    {
     "title": "voce pilota muito de moto ",
     "url": "https://kick.com/davizera-007/clips/clip_01M8WRGMD4JGXZ8BFQNJ9T57SK"
@@ -82,19 +78,27 @@
    {
     "title": "course poursuite en moto gp lucia ",
     "url": "https://kick.com/klava-67/clips/clip_01M8XAQD6J5MX2B0S4Z7ZD9DKD"
+   },
+   {
+    "title": "Driving off with the bike",
+    "url": "https://kick.com/loochy/clips/clip_01M8XZ8Z2ZGZS1WM3BXFTEN0YN"
    }
   ],
-  "trend": 1.33
+  "trend": 1.0
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
-  "last_24h": 3,
+  "last_24h": 4,
   "previous_24h": 2,
   "news_24h": 1,
   "examples": [
    {
     "title": "Ghost or Tommy cause it definitely Power 🤷🏽‍♂️ ",
     "url": "https://kick.com/jackyburner/clips/clip_01M8C2KXQREE5ADG2SGXXKYZK1"
+   },
+   {
+    "title": "Experimenta con belico",
+    "url": "https://kick.com/belicome/clips/clip_01M8Z1MWNPDQSK7HWT93CWT4D1"
    },
    {
     "title": "GTA VI con el reto de no desvivir a nadie.",
@@ -105,12 +109,12 @@
     "url": "https://kick.com/merptv"
    }
   ],
-  "trend": 1.33
+  "trend": 1.67
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 37,
-  "previous_24h": 32,
+  "last_24h": 40,
+  "previous_24h": 35,
   "news_24h": 3,
   "examples": [
    {
@@ -122,23 +126,23 @@
     "url": "https://kick.com/gamelegend100/clips/clip_01M8WH7DKBKYH080PYK2SRHFPD"
    },
    {
-    "title": "Funny moment",
-    "url": "https://kick.com/morecrown/clips/clip_01M8WGY83K11P99DGJCZTTZ8G6"
+    "title": "Como subir uma escada kkkk",
+    "url": "https://kick.com/bugajohn/clips/clip_01M8WRBYY9QVPV1NMQDNPWZMWM"
    },
    {
-    "title": "Yea i bet he did play blind lol",
-    "url": "https://kick.com/gamelegend100/clips/clip_01M8WGR44JKRCNAVPA0FAHRNB8"
+    "title": "bro wtf",
+    "url": "https://kick.com/ssanthebomb275/clips/clip_01M8WR9H2QKBHJRY1MF2JB8KV1"
    },
    {
-    "title": "Elder Abuse LOL",
-    "url": "https://kick.com/ladigeek/clips/clip_01M8WGKFAAMCEMN85N88PEC8GE"
+    "title": "On a communiqué sans se parler mdr ",
+    "url": "https://kick.com/queen_aceone/clips/clip_01M8WR58C5VF020S0662FF0H0Q"
    }
   ],
-  "trend": 1.15
+  "trend": 1.14
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 10,
+  "last_24h": 11,
   "previous_24h": 9,
   "news_24h": 3,
   "examples": [
@@ -163,12 +167,12 @@
     "url": "https://kick.com/spybrothers/clips/clip_01M8YACWAVJWWGR9YM5RZ9RWJ4"
    }
   ],
-  "trend": 1.1
+  "trend": 1.2
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
   "last_24h": 8,
-  "previous_24h": 6,
+  "previous_24h": 5,
   "news_24h": 9,
   "examples": [
    {
@@ -192,12 +196,12 @@
     "url": "https://kick.com/tionewg/clips/clip_01M8YABTXHW6RR28CM6NYHC70H"
    }
   ],
-  "trend": 1.29
+  "trend": 1.5
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
   "last_24h": 2,
-  "previous_24h": 7,
+  "previous_24h": 6,
   "news_24h": 9,
   "examples": [
    {
@@ -209,6 +213,80 @@
     "url": "https://kick.com/arab/clips/clip_01M8YJNC1YBTH5VA9MB7N50MZG"
    }
   ],
-  "trend": 0.38
+  "trend": 0.43
+ },
+ "english_hype": {
+  "pillar": "VIRAL MOMENTS & CHAOS",
+  "last_24h": 9,
+  "previous_24h": 4,
+  "news_24h": 0,
+  "examples": [
+   {
+    "title": "DeenTheGreat crash out 3 stars",
+    "url": "https://kick.com/deenthegreat/clips/clip_01M880HM3W0XYMX8ZH2GK3QCB8"
+   },
+   {
+    "title": "These crash cams are funny",
+    "url": "https://kick.com/levelup-ruben/clips/clip_01M8C2Q4CWYQPMQJ4ZW2ZHPP2R"
+   },
+   {
+    "title": "Bike is bait — race chaos incoming",
+    "url": "https://kick.com/tazo/clips/clip_01M8WR2XJT8NWN95PDB4AAXCTD"
+   },
+   {
+    "title": "gta crash ",
+    "url": "https://kick.com/ryanheinz/clips/clip_01M8XYKQBJNYQTZDM95FDXJTZT"
+   },
+   {
+    "title": "PS5 crash",
+    "url": "https://kick.com/ryanheinz/clips/clip_01M8XYJM3VB7EHZSY5KRXGDE4K"
+   }
+  ],
+  "trend": 2.0
+ },
+ "english_vehicles": {
+  "pillar": "RACING & VEHICLES",
+  "last_24h": 0,
+  "previous_24h": 1,
+  "news_24h": 0,
+  "examples": [],
+  "trend": 0.5
+ },
+ "english_secrets": {
+  "pillar": "MAP & SECRET DISCOVERIES",
+  "last_24h": 6,
+  "previous_24h": 6,
+  "news_24h": 25,
+  "examples": [
+   {
+    "title": "GTA 6 Easter Egg hunting Come say | Clip",
+    "url": "https://kick.com/f8taljay/clips/clip_01M8C286HFJG889Z9208RYTVDF"
+   },
+   {
+    "title": "Easter egg?",
+    "url": "https://kick.com/wylin3dd/clips/clip_01M8XB44R7SJDWG951N1ANGJD4"
+   },
+   {
+    "title": "GTA6!!! hurricane easter egg ",
+    "url": "https://kick.com/sweeneybomb/clips/clip_01M8YT23C008ZT5J3561N6S0WA"
+   },
+   {
+    "title": "easter egg avı + %100 çabası [TÜRKÇE + 60FPS]",
+    "url": "https://kick.com/videoyun"
+   },
+   {
+    "title": "ROAD TO 100% DEL JUEGO EN GTA 6 Y EASTER EGGS | MAÑANA EVENTAZO PREMIER EN FC 27 (REGALAN 1 SOBRE SOLO POR ENTRAR)",
+    "url": "https://kick.com/djmariio"
+   }
+  ],
+  "trend": 1.0
+ },
+ "english_life": {
+  "pillar": "LEONIDA LIFE & DETAILS",
+  "last_24h": 0,
+  "previous_24h": 0,
+  "news_24h": 3,
+  "examples": [],
+  "trend": 1.0
  }
 }
