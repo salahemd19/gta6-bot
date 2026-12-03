@@ -69078,8 +69078,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-11-27T00:34:04+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-03T05:35:14+00:00",
   "views_per_hour_recent": 171.5
  },
  "clip_01M8CAZ39KBKT5R0C7T98PVSR6": {
@@ -740734,7 +740734,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-02T18:33:30+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -740776,8 +740776,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-02T20:16:57+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-03T05:35:14+00:00",
   "metrics": {
    "motion": 17.1,
    "still": 0.01,
@@ -740920,7 +740920,8 @@
   },
   "analysed_at": "2026-12-02T20:01:00+00:00",
   "viral_potential": 7.57,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8VZVR5HPX5SW1YNH5J6DA9X": {
   "id": "clip_01M8VZVR5HPX5SW1YNH5J6DA9X",
@@ -759417,7 +759418,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-02T23:30:14+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -759459,8 +759460,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-03T00:08:18+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-03T05:35:14+00:00",
   "metrics": {
    "motion": 25.2,
    "still": 0.0,
@@ -759609,7 +759610,8 @@
   },
   "analysed_at": "2026-12-03T00:07:38+00:00",
   "viral_potential": 7.76,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8WGKRFJCVS30YSBWAQ1BM59": {
   "id": "clip_01M8WGKRFJCVS30YSBWAQ1BM59",
@@ -764458,7 +764460,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-03T01:34:35+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -764504,8 +764506,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-03T02:51:20+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-03T05:35:14+00:00",
   "metrics": {
    "motion": 27.2,
    "still": 0.12,
@@ -764747,7 +764749,8 @@
   },
   "analysed_at": "2026-12-03T02:25:17+00:00",
   "viral_potential": 8.64,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8T1X0DBZPR0KQNHT1TYJKKN": {
   "id": "clip_01M8T1X0DBZPR0KQNHT1TYJKKN",
@@ -766902,7 +766905,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-03T01:34:36+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -766944,8 +766947,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-03T02:51:20+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-03T05:35:14+00:00",
   "metrics": {
    "motion": 19.0,
    "still": 0.03,
@@ -767107,7 +767110,8 @@
   },
   "analysed_at": "2026-12-03T02:39:00+00:00",
   "viral_potential": 7.77,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8WRHH8KAA3HRJG1Y8WSMPZ8": {
   "id": "clip_01M8WRHH8KAA3HRJG1Y8WSMPZ8",
@@ -768469,8 +768473,8 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-03T01:34:37+00:00",
-  "status": "analysed",
-  "authenticity": "category_only",
+  "status": "rejected_review",
+  "authenticity": "not_gta6",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -768511,8 +768515,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-03T02:51:20+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-03T05:35:14+00:00",
   "metrics": {
    "motion": 14.9,
    "still": 0.11,
@@ -768672,7 +768676,8 @@
   },
   "analysed_at": "2026-12-03T02:30:23+00:00",
   "viral_potential": 7.54,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8WR9ZV94ZWFR3W704445RGF": {
   "id": "clip_01M8WR9ZV94ZWFR3W704445RGF",
@@ -770328,7 +770333,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-03T01:34:38+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -770370,8 +770375,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-03T02:51:20+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-03T05:35:14+00:00",
   "metrics": {
    "motion": 17.3,
    "still": 0.0,
@@ -770516,7 +770521,8 @@
   },
   "analysed_at": "2026-12-03T02:27:57+00:00",
   "viral_potential": 7.58,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8WR1V9RD0TG2ZK23VRQ13VZ": {
   "id": "clip_01M8WR1V9RD0TG2ZK23VRQ13VZ",
@@ -771669,7 +771675,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-03T01:34:38+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -771711,8 +771717,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-03T02:51:20+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-03T05:35:14+00:00",
   "metrics": {
    "motion": 20.0,
    "still": 0.0,
@@ -771909,7 +771915,8 @@
   },
   "analysed_at": "2026-12-03T02:33:39+00:00",
   "viral_potential": 7.83,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8WQWHXKV28JXH5BPZ351DAF": {
   "id": "clip_01M8WQWHXKV28JXH5BPZ351DAF",
