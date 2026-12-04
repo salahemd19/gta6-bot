@@ -5,16 +5,16 @@
   "CHEATS, TIPS & MONEY": "tips", "CHALLENGES & EXPERIMENTS": "challenges", "LEONIDA LIFE & DETAILS": "leonida"
  },
  "templates": {
-  "map-secrets": {"badge": "DOSSIER LEONIDA", "badge_en": "LEONIDA FILES", "accent": "cyan", "music": "secrets", "flash": false, "zoom": 0.06, "grade": "eq=contrast=1.1:saturation=1.1", "cta": "Tu connaissais ce lieu ?", "cta_en": "Did you know this place?"},
-  "racing": {"badge": "LE BANC D'ESSAI", "badge_en": "THE TEST DRIVE", "accent": "magenta", "music": "racing", "flash": true, "zoom": 0.1, "grade": "eq=contrast=1.1:saturation=1.3", "cta": "Tu le conduirais ?", "cta_en": "Would you drive it?"},
-  "chaos": {"badge": "ALERTE LEONIDA", "badge_en": "LEONIDA ALERT", "accent": "magenta", "music": "chaos", "flash": true, "zoom": 0.1, "grade": "eq=contrast=1.08:saturation=1.25", "cta": "Ton préféré ? Dis-le en commentaire", "cta_en": "Which one is your favourite? Tell us below"},
-  "tips": {"badge": "LE CODE", "badge_en": "THE CODE", "accent": "cyan", "music": "tips", "flash": false, "zoom": 0.06, "grade": "eq=contrast=1.05:saturation=1.15", "cta": "Enregistre pour plus tard", "cta_en": "Save it for later"},
-  "challenges": {"badge": "LE DÉFI", "badge_en": "THE CHALLENGE", "accent": "magenta", "music": "challenges", "flash": true, "zoom": 0.08, "grade": "eq=contrast=1.12:saturation=1.15", "cta": "Quel défi ensuite ?", "cta_en": "What challenge next?"},
-  "leonida": {"badge": "LEONIDA VIVANTE", "badge_en": "LIVING LEONIDA", "accent": "cyan", "music": "leonida", "flash": false, "zoom": 0.04, "grade": "eq=contrast=1.03:saturation=1.2", "cta": "Tu avais remarqué ce détail ?", "cta_en": "Did you spot this detail?"},
+  "map-secrets": {"badge": "DOSSIER LEONIDA", "badge_en": "LEONIDA FILES", "accent": "cyan", "music": "secrets", "flash": false, "zoom": 0.06, "grade": "eq=contrast=1.1:saturation=1.1", "cta": "Tu connaissais ce lieu ?", "cta_en": "Send this to a friend who missed it"},
+  "racing": {"badge": "LE BANC D'ESSAI", "badge_en": "THE TEST DRIVE", "accent": "magenta", "music": "racing", "flash": true, "zoom": 0.1, "grade": "eq=contrast=1.1:saturation=1.3", "cta": "Tu le conduirais ?", "cta_en": "Send it to who would drive it"},
+  "chaos": {"badge": "ALERTE LEONIDA", "badge_en": "LEONIDA ALERT", "accent": "magenta", "music": "chaos", "flash": true, "zoom": 0.1, "grade": "eq=contrast=1.08:saturation=1.25", "cta": "Ton préféré ? Dis-le en commentaire", "cta_en": "Send this to a friend. Which wins?"},
+  "tips": {"badge": "LE CODE", "badge_en": "THE CODE", "accent": "cyan", "music": "tips", "flash": false, "zoom": 0.06, "grade": "eq=contrast=1.05:saturation=1.15", "cta": "Enregistre pour plus tard", "cta_en": "Save it, send it to a friend"},
+  "challenges": {"badge": "LE DÉFI", "badge_en": "THE CHALLENGE", "accent": "magenta", "music": "challenges", "flash": true, "zoom": 0.08, "grade": "eq=contrast=1.12:saturation=1.15", "cta": "Quel défi ensuite ?", "cta_en": "Send it to who could do this"},
+  "leonida": {"badge": "LEONIDA VIVANTE", "badge_en": "LIVING LEONIDA", "accent": "cyan", "music": "leonida", "flash": false, "zoom": 0.04, "grade": "eq=contrast=1.03:saturation=1.2", "cta": "Tu avais remarqué ce détail ?", "cta_en": "Send it to who missed this"},
   "map-intel": {"base": "map-secrets", "badge": "MAP INTEL", "badge_en": "MAP INTEL"},
-  "rare-car-alert": {"base": "racing", "badge": "RARE CAR ALERT", "badge_en": "RARE CAR ALERT", "cta": "Tu l'as déjà trouvée ?", "cta_en": "Have you found it yet?"},
-  "mythbusters": {"base": "challenges", "badge": "GTA 6 MYTHBUSTERS", "badge_en": "GTA 6 MYTHBUSTERS", "cta": "Quel mythe on teste ensuite ?", "cta_en": "Which myth should we test next?"},
+  "rare-car-alert": {"base": "racing", "badge": "RARE CAR ALERT", "badge_en": "RARE CAR ALERT", "cta": "Tu l'as déjà trouvée ?", "cta_en": "Send it to who needs this car"},
+  "mythbusters": {"base": "challenges", "badge": "GTA 6 MYTHBUSTERS", "badge_en": "GTA 6 MYTHBUSTERS", "cta": "Quel mythe on teste ensuite ?", "cta_en": "Send it to who believes this"},
   "leonida-life": {"base": "leonida", "badge": "LEONIDA LIFE", "badge_en": "LEONIDA LIFE"},
-  "police-intel": {"base": "chaos", "badge": "POLICE INTEL", "badge_en": "POLICE INTEL", "accent": "cyan", "cta": "Tu t'en sortirais ?", "cta_en": "Could you get away?"}
+  "police-intel": {"base": "chaos", "badge": "POLICE INTEL", "badge_en": "POLICE INTEL", "accent": "cyan", "cta": "Tu t'en sortirais ?", "cta_en": "Send it to who would get caught"}
  }
 }
