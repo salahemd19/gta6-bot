@@ -273,7 +273,16 @@ def compare(pubs):
         ages = [x["latest"]["views"] for x in rows]
         likes = [100 * x["latest"].get("likes", 0) / x["latest"]["views"] for x in rows if x["latest"]["views"] >= 50]
         per_f = [value(x) / x["checkpoints"]["24h"]["followers"] for x in measured if x["checkpoints"]["24h"].get("followers")]
-        out[p] = {"videos": len(rows), "measured_24h": len(measured), "median_24h": overall,
+        ret = {}  # average % viewed by group (latest reading, >= 300 views): the number that says where viewers leave
+        for d in ("category", "series", "hook", "format", "length", "source_type"):
+            g = {}
+            for x in rows:
+                r = x["latest"].get("retention")
+                if r is not None and x["latest"]["views"] >= 300 and x["dims"].get(d):
+                    g.setdefault(x["dims"][d], []).append(r)
+            ret[d] = sorted(({"group": k, "n": len(v), "median_retention_pct": round(statistics.median(v), 1)}
+                             for k, v in g.items()), key=lambda z: -z["median_retention_pct"])
+        out[p] = {"retention_by": ret, "videos": len(rows), "measured_24h": len(measured), "median_24h": overall,
                   "median_latest_views": statistics.median(ages) if ages else None,
                   "median_like_rate_pct": round(statistics.median(likes), 2) if likes else None,
                   "views_per_follower_median": round(statistics.median(per_f), 2) if per_f else None,

@@ -42,6 +42,20 @@
    "dimension": "audio",
    "question": "Streamer audio + subtitles + music at 15% or less, or the same clip with English voice-over?",
    "started": "2026-12-03"
+  },
+  {
+   "id": "ending-cta",
+   "platform": "youtube",
+   "dimension": "cta",
+   "question": "Share CTA ('Send this to a friend') or question CTA: which gets more shares per 1000 views?",
+   "started": "2026-12-04"
+  },
+  {
+   "id": "first-second",
+   "platform": "youtube",
+   "dimension": "opening",
+   "question": "Action in frame 1 or hook text first: which keeps more viewers past 3 s (average % viewed)?",
+   "started": "2026-12-04"
   }
  ]
 }
