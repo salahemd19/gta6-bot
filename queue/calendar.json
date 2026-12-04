@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T09:32+00:00",
+ "generated": "2026-12-04T09:54+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -13,9 +13,33 @@
        "local": "12:45",
        "utc": "2026-12-04T12:45+00:00",
        "window": "lunch",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261204-092832",
+       "status": "assigned",
+       "title": "Which GTA 6 chaos moment wins? Ranking 3",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261204-092832_youtube.mp4",
+        "title": "Which GTA 6 chaos moment wins? Ranking 3",
+        "description": "3 GTA 6 moments from Kick streams, ranked #3 to #1.\nSend this to a friend. Which wins? 👇\n🎥 Creators (Kick): senor_marshal, mochizel, gavin_croghan\nVoice: Piper, voice en_US-ljspeech (LJ Speech dataset, public domain)\n#GTA6 #GTAVI #Shorts",
+        "tags": "GTA 6, GTA VI, GTA 6 gameplay, GTA 6 clips, Vice City, Leonida, Kick clips",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-drift",
+         "title": "VCI Drift",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": []
+        }
+       }
       },
       {
        "local": "20:15",
@@ -74,8 +98,8 @@
    ],
    "target": 8,
    "cap": 2,
-   "filled_today": 0,
-   "empty_next_days": 6
+   "filled_today": 1,
+   "empty_next_days": 5
   },
   "tiktok": {
    "days": [
@@ -87,9 +111,31 @@
        "local": "12:45",
        "utc": "2026-12-04T12:45+00:00",
        "window": "lunch",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261204-092832",
+       "status": "assigned",
+       "title": "Which GTA 6 chaos moment wins? Ranking 3",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261204-092832_tiktok.mp4",
+        "caption": "Which GTA 6 chaos moment wins? Ranking 3 Send this to a friend. Which wins? 👇 🎥 senor_marshal, mochizel, gavin_croghan (Kick) #GTA6 #GTAVI #fyp",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-heist",
+         "title": "VCI Heist",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": []
+        }
+       }
       },
       {
        "local": "20:15",
@@ -148,8 +194,8 @@
    ],
    "target": 12,
    "cap": 2,
-   "filled_today": 0,
-   "empty_next_days": 6
+   "filled_today": 1,
+   "empty_next_days": 5
   }
  },
  "blocked": [
@@ -174,19 +220,6 @@
    "why": "risque TikTok élevé (gattouz0 : aucune évaluation visuelle des risques; bistecone : violence contre une personne; madpatart : aucune évaluation visuelle des risques)"
   }
  ],
- "waiting_approval": [
-  {
-   "id": "vci-20261204-092832",
-   "platform": "youtube",
-   "issue": 38,
-   "title": "Which GTA 6 chaos moment wins? Ranking 3"
-  },
-  {
-   "id": "vci-20261204-092832",
-   "platform": "tiktok",
-   "issue": 38,
-   "title": "Which GTA 6 chaos moment wins? Ranking 3"
-  }
- ],
+ "waiting_approval": [],
  "missed": []
 }
