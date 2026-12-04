@@ -12,7 +12,16 @@ approve, upload, label issues or change any file other than the one verdict file
    inventory screen for most of the moment, car or clothes showcase, facecam or talking, calm walking or driving, nothing
    happens, any nudity or sexual content, extreme gore, too dark or unreadable, or the same scene as another clip.
    Be strict: when unsure, reject.
-   KEEP only clear action a viewer understands without sound (crash, chase, stunt, explosion).
+   KEEP clear action a viewer understands without sound (crash, chase, stunt, explosion) as VIRAL MOMENTS & CHAOS or
+   RACING & VEHICLES. The pillars below are under-supplied: a clip that shows ONE clear beat for them is a keep even
+   when it is calm, and the "calm / nothing happens" reject does not apply to them:
+   - LEONIDA LIFE & DETAILS: an NPC doing something odd or funny, wildlife (alligator, birds, dogs), a visible
+     environment or physics detail (water, crowds, weather, reflections) that a viewer can name in one sentence.
+   - MAP & SECRET DISCOVERIES: the streamer reaches or reveals a specific place, hidden object or easter-egg-like find that is
+     visible in the frames. Say "community find"; never name a location unless its name is visible on screen.
+   - CHEATS, TIPS & MONEY: only when the frames show the tip working on screen (money counter, result screen). With no
+     visible proof, reject.
+   Set "category" to the pillar the clip really belongs to; do not default to chaos.
    Describe in English only what is visible; never invent events, names or outcomes. Some clips were kept before and
    are shown again so they get English text: judge them again from scratch.
 5. Write verdicts/latest.json, a JSON object keyed by clip id:
