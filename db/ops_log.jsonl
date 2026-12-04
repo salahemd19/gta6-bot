@@ -750,3 +750,9 @@
 {"at": "2026-12-04T09:02:18+00:00", "job": "analytics_collect", "result": "error (attempt 3/3)", "detail": "HTTPError: 401 Client Error: Unauthorized for url: https://oauth2.googleapis.com/token"}
 {"at": "2026-12-04T09:03:41+00:00", "job": "analytics_collect", "result": "ok", "detail": "97 YouTube readings; 1 new retention readings (TikTok needs a CSV import)"}
 {"at": "2026-12-04T09:30:43+00:00", "job": "produce", "result": "ok", "detail": "produced vci-20261204-092832"}
+{"at": "2026-12-04T09:32:36+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-12-04T09:32:53+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
+{"at": "2026-12-04T09:32:53+00:00", "job": "calendar", "result": "ok", "detail": "youtube 0/2 today | tiktok 0/2 today"}
+{"at": "2026-12-04T09:32:55+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled nothing; confirmed ['vci-20261127-221225 tiktok reminder sent to the phone, waiting for the owner to publish', 'vci-20261130-131632 youtube reminder sent to the phone, waiting for the owner to publish', 'vci-20261201-162042 tiktok reminder sent to the phone, waiting for the owner to publis"}
+{"at": "2026-12-04T09:32:55+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
+{"at": "2026-12-04T09:32:55+00:00", "job": "monitor", "result": "ok", "detail": "7 checks; alerts: ['vidéo 22 youtube : non publiée à 24h', 'vidéo 23 youtube : non publiée à 24h', 'vidéo 29 youtube : non publiée à 24h', 'vidéo 30 youtube : non publiée à 24h', 'vidéo 32 youtube : non publiée à 24h', 'vidéo 34 youtube : non publiée à 24h']; unexpected state changes: 0"}
