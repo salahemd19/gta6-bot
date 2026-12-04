@@ -14897,3 +14897,5 @@
 {"at": "2026-12-04T13:14:52+00:00", "id": "VCI-3bdfa38925", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 6.8], "suggested_hook": ["", "ILS ONT FAIT ÇA SUR GTA 6"], "suggested_title": ["", "Ils ont fait ça sur gta 6 😱 (@supercorris84)"]}, "note": "sync"}
 {"at": "2026-12-04T13:14:52+00:00", "id": "VCI-4a0084803b", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
 {"at": "2026-12-04T13:14:52+00:00", "id": "VCI-c8ad6d9bc3", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 8.01], "suggested_hook": ["", "ILS ONT FAIT ÇA SUR GTA 6"], "suggested_title": ["", "Ils ont fait ça sur gta 6 😱 (@ilyjye)"]}, "note": "sync"}
+{"at": "2026-12-04T13:18:27+00:00", "id": "VCI-ee7f4c9d02", "by": "pipeline", "changes": {"created": [null, "https://www.youtube.com/watch?v=nQeYqSSmZbk"]}, "note": ""}
+{"at": "2026-12-04T13:18:27+00:00", "id": "VCI-ee7f4c9d02", "by": "pipeline", "changes": {"duplicate_of": [null, "yt-ukm35epSgYo"], "state": ["active", "duplicated"]}, "note": "same URL"}
