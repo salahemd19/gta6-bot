@@ -2,8 +2,8 @@
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 6,
-  "previous_24h": 4,
-  "news_24h": 31,
+  "previous_24h": 3,
+  "news_24h": 29,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
@@ -26,7 +26,7 @@
     "url": "https://kick.com/djmariio"
    }
   ],
-  "trend": 1.4
+  "trend": 1.75
  },
  "races": {
   "pillar": "RACING & VEHICLES",
@@ -59,9 +59,9 @@
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 5,
+  "last_24h": 6,
   "previous_24h": 8,
-  "news_24h": 7,
+  "news_24h": 6,
   "examples": [
    {
     "title": "pilotage moto gp nitro lucia",
@@ -84,12 +84,12 @@
     "url": "https://kick.com/xenathewitch/clips/clip_01M8Y2R822XNW41MWYS6QR9EHC"
    }
   ],
-  "trend": 0.67
+  "trend": 0.78
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
-  "last_24h": 4,
-  "previous_24h": 2,
+  "last_24h": 3,
+  "previous_24h": 3,
   "news_24h": 1,
   "examples": [
    {
@@ -101,20 +101,16 @@
     "url": "https://kick.com/belicome/clips/clip_01M8Z1MWNPDQSK7HWT93CWT4D1"
    },
    {
-    "title": "GTA VI con el reto de no desvivir a nadie.",
-    "url": "https://kick.com/alkapone"
-   },
-   {
     "title": "✅ GTA VI 60FPS + DLSS5  |  CHAPTER 2  | !ChallengeMerp !Blerp",
     "url": "https://kick.com/merptv"
    }
   ],
-  "trend": 1.67
+  "trend": 1.0
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 41,
-  "previous_24h": 28,
+  "last_24h": 47,
+  "previous_24h": 31,
   "news_24h": 3,
   "examples": [
    {
@@ -138,13 +134,13 @@
     "url": "https://kick.com/drewwwtv/clips/clip_01M8X18JRJ6319F19KQB7SW8G1"
    }
   ],
-  "trend": 1.45
+  "trend": 1.5
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 13,
-  "previous_24h": 10,
-  "news_24h": 4,
+  "last_24h": 12,
+  "previous_24h": 9,
+  "news_24h": 3,
   "examples": [
    {
     "title": "course de drone insane !",
@@ -167,11 +163,11 @@
     "url": "https://kick.com/dannydontcare/clips/clip_01M8Y9NTEY55EEVFNP8X55TYV8"
    }
   ],
-  "trend": 1.27
+  "trend": 1.3
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 9,
+  "last_24h": 10,
   "previous_24h": 4,
   "news_24h": 11,
   "examples": [
@@ -196,13 +192,13 @@
     "url": "https://kick.com/tionewg/clips/clip_01M8YABTXHW6RR28CM6NYHC70H"
    }
   ],
-  "trend": 2.0
+  "trend": 2.2
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 2,
-  "previous_24h": 6,
-  "news_24h": 8,
+  "last_24h": 3,
+  "previous_24h": 7,
+  "news_24h": 6,
   "examples": [
    {
     "title": "Way Over the Top for a Car Robbery",
@@ -211,9 +207,13 @@
    {
     "title": "THE HEIST ALMOST ENDED IN 45s 💀🥀",
     "url": "https://kick.com/arab/clips/clip_01M8YJNC1YBTH5VA9MB7N50MZG"
+   },
+   {
+    "title": "money bag yo",
+    "url": "https://kick.com/jackyburner/clips/clip_01M8ZHS1795KCVXJ4N67KB214N"
    }
   ],
-  "trend": 0.43
+  "trend": 0.5
  },
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
@@ -255,8 +255,8 @@
  "english_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 6,
-  "previous_24h": 5,
-  "news_24h": 28,
+  "previous_24h": 4,
+  "news_24h": 26,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
@@ -279,7 +279,7 @@
     "url": "https://kick.com/djmariio"
    }
   ],
-  "trend": 1.17
+  "trend": 1.4
  },
  "english_life": {
   "pillar": "LEONIDA LIFE & DETAILS",
