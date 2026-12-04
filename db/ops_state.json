@@ -19,7 +19,7 @@
    "error": null
   },
   "analytics_collect": {
-   "failures": 1,
+   "failures": 2,
    "last_ok": "2026-12-04T07:53:01+00:00",
    "result": "failed",
    "error": "400 Client Error: Bad Request for url: https://oauth2.googleapis.com/token"
@@ -88,6 +88,7 @@
   }
  },
  "alerts": [
+  "Job analytics_collect: 400 Client Error: Bad Request for url: https://oauth2.googleapis.com/token",
   "Not confirmed public: vci-20261127-221225 on tiktok",
   "Not confirmed public: vci-20261130-131632 on youtube",
   "Not confirmed public: vci-20261201-162042 on tiktok"
