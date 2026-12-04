@@ -219,5 +219,53 @@ class RenderPieces(Sandbox):
         self.assertEqual(Image.open(png).size, (1920, 1080))
 
 
+class Collect(Sandbox):
+    """Weekly API research, against a fake YouTube Data API: levels, carry-over, quota, nothing written outside db."""
+
+    def test_levels_carry_over_and_competitor_listing(self):
+        from longform import collect as CL
+        RS_dir = self.tmp / "db" / "research"
+        RS_dir.mkdir(parents=True)
+        C.save(RS_dir / "landscape_20261201.json", {"at": "2026-12-01", "facts": [{"claim": "f", "status": "CONFIRMED", "sources": ["s"]}],
+                                                     "saturation": [{"topic": "old topic", "level": "OPEN", "evidence": "e"}]})
+
+        class Resp:
+            def __init__(self, j):
+                self.status_code, self._j = 200, j
+
+            def json(self):
+                return self._j
+
+        def vid(i, views, ch="c1"):
+            return {"id": f"v{i}", "snippet": {"channelTitle": ch.upper(), "channelId": "UC" + ch, "title": f"t{i}", "publishedAt": "2026-12-01T00:00:00Z"},
+                    "statistics": {"viewCount": str(views)}, "contentDetails": {"duration": "PT10M"}}
+
+        class Fake:
+            def get(self, url, params, timeout):
+                if url.endswith("search"):
+                    return Resp({"items": [{"id": {"videoId": f"v{i}"}} for i in range(5)]})
+                if url.endswith("playlistItems"):
+                    return Resp({"items": [{"contentDetails": {"videoId": f"v{i}"}} for i in range(5)]})
+                return Resp({"items": [vid(i, 150000 if i < 4 else 50) for i in range(5)]})
+
+        cfg = {"window_days": 14, "big_views": 100000, "saturated_at": 4, "crowded_at": 2, "channels": 3, "max_units": 400,
+               "topics": [{"topic": "a", "query": "qa"}, {"topic": "b", "query": "qb"}, {"topic": "c", "query": "qc"}, {"topic": "d", "query": "qd"}]}
+        with mock.patch.object(RS, "RESEARCH", RS_dir), mock.patch.object(CL, "_cfg", return_value=cfg):
+            import datetime as dt
+            out = CL.collect(key="k", session=Fake(), today=dt.date(2026, 12, 7))
+            land = RS.latest()
+        self.assertEqual(out["levels"]["a"], "SATURATED")
+        self.assertLessEqual(out["quota_units"], 400)
+        self.assertEqual(out["topics"], 3)  # the fourth search would pass the unit cap
+        self.assertEqual(land["facts"][0]["claim"], "f")
+        self.assertTrue(any(s["topic"] == "old topic" and s.get("carried_over_from") == "2026-12-01" for s in land["saturation"]))
+        self.assertTrue((RS_dir / "competitors_20261207_api.json").exists())
+
+    def test_no_key_means_no_call(self):
+        from longform import collect as CL
+        with mock.patch.dict("os.environ", {"YT_API_KEY": ""}):
+            self.assertFalse(CL.collect(session=object())["collected"])
+
+
 if __name__ == "__main__":
     unittest.main()

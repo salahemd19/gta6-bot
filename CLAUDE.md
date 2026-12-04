@@ -34,6 +34,8 @@ never uploadable. A claim is TESTED only with a filmed result; open `[RESULT]` s
 - Dashboards: `python cloud/ops.py build` (Shorts, `ops/control_center.html`), `python -m longform.studio dashboard`
   (`ops/longform_studio.html` + hub `ops/studios.html`). Both rewrite a timestamp: revert the HTML if nothing else
   changed.
+- Weekly research: `python -m longform.studio collect` (needs `YT_API_KEY`; runs on GitHub every Monday).
+- CapClip (`C:\Users\salah\CapClip`) is the owner's click-driven editor for hand polish; automated renders use ffmpeg.
 - Set `PYTHONUTF8=1` on Windows. Whisper runs offline (`HF_HUB_OFFLINE=1`); keep project paths short (260-char limit).
 
 ## Local-only files (gitignored, copy by hand to a new checkout)

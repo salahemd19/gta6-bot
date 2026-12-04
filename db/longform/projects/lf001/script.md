@@ -16,7 +16,7 @@ Pillar B - Experiments & game mechanics | format: investigation | band: standard
 
 | id | claim | label | protocol | result |
 |---|---|---|---|---|
-| C0 | Leonida has more than 170 animal species, including about 60 birds and over 30 land mammals. | **CONFIRMED** | - | not a test - context only |
+| C0 | Leonida has more than 170 animal species, including more than 60 birds and over 30 land mammals. | **CONFIRMED** | - | not a test - context only |
 | C1 | Alligators attack a player who swims next to them. | **UNVERIFIED** | Swim to within about 5 m of a resting alligator, 5 times by day and 5 by night, two different swamps. Record: ignored / watched / approached / attacked; time to reaction. | NOT FILMED YET |
 | C2 | Invasive species - green iguanas, cane toads and rhesus macaques - live in the wild in Leonida. | **COMMUNITY DISCOVERY** | Search the areas the guide names, 30 in-game minutes each. Film each species found in the wild (not a pet shop, not a cutscene). | NOT FILMED YET |
 | C3 | Animals interact with each other - a raccoon was filmed fighting an iguana. | **COMMUNITY DISCOVERY** | Watch the same spot for 3 in-game nights. Record every animal-to-animal interaction. Reproduce, do not reuse, their clip. | NOT FILMED YET |
