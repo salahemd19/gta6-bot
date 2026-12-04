@@ -93,9 +93,16 @@ def job_produce():
     for i in P.load(P.MANIFEST, []):
         cat = i.get("category") or i.get("type")
         seen[cat] = seen.get(cat, 0) + 1
+    # the owner's rule: all six pillars rotate. A pillar already ahead of the least-used one by more than max_pillar_lead
+    # videos is paused (nothing is produced from it) until the others catch up, even when its footage is the only footage ready.
+    six = ["RACING & VEHICLES", "MAP & SECRET DISCOVERIES", "VIRAL MOMENTS & CHAOS", "CHALLENGES & EXPERIMENTS",
+           "LEONIDA LIFE & DETAILS", "CHEATS, TIPS & MONEY"]
+    floor = min(seen.get(k, 0) for k in six)
+    lead = conf.get("max_pillar_lead", 2)
+    paused = {k for k in six if seen.get(k, 0) - floor > lead}
     for _ in range(conf["max_videos_per_run"]):
         best = None
-        for cat in sorted({c["category"] for c in ready}, key=lambda k: (seen.get(k, 0), k or "")):
+        for cat in sorted({c["category"] for c in ready if c["category"] not in paused}, key=lambda k: (seen.get(k, 0), k or "")):
             pick, creators = [], set()
             for c in sorted((c for c in ready if c["category"] == cat), key=lambda c: -c["strength"]):
                 if len(pick) < conf["min_clips"] and c["creator"] not in creators:
