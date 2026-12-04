@@ -42,5 +42,22 @@
     "daily_quota_assumed": 10000,
     "shorts_reserved_units": 6400
   },
-  "brand": {"bg": "#07060d", "cyan": "#00f0ff", "magenta": "#ff2bd6", "white": "#f4f6ff", "amber": "#ffb020"}
+  "brand": {"bg": "#07060d", "cyan": "#00f0ff", "magenta": "#ff2bd6", "white": "#f4f6ff", "amber": "#ffb020"},
+  "research": {
+    "_note": "Weekly YouTube Data API run (longform/collect.py, .github/workflows/longform-research.yml). Topic names match the landscape so the idea scorer picks the new levels up.",
+    "window_days": 14, "big_views": 100000, "saturated_at": 4, "crowded_at": 2, "channels": 10, "max_units": 1400,
+    "topics": [
+      {"topic": "police / wanted system", "query": "gta 6 wanted system police"},
+      {"topic": "secrets / things you missed lists", "query": "gta 6 secrets things you missed"},
+      {"topic": "patch 1.003 rundown", "query": "gta 6 patch update changes"},
+      {"topic": "Tommy Vercetti / Vice City portal egg", "query": "gta 6 tommy vercetti easter egg"},
+      {"topic": "NPC lives / following NPCs", "query": "gta 6 following npcs"},
+      {"topic": "myth busting (general)", "query": "gta 6 myths busted"},
+      {"topic": "wildlife behaviour TESTS", "query": "gta 6 animals tested"},
+      {"topic": "real Florida vs Leonida", "query": "gta 6 leonida vs real florida"},
+      {"topic": "Skunk Ape / cryptids", "query": "gta 6 skunk ape bigfoot"},
+      {"topic": "weather / hurricane behaviour", "query": "gta 6 hurricane weather"},
+      {"topic": "missable story moments", "query": "gta 6 missable story moments"}
+    ]
+  }
 }

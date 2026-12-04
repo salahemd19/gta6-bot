@@ -85,9 +85,11 @@ FOOTAGE_NEEDED; `studio approve` refuses it. The render is an ANIMATIC (cards + 
 - The gated private upload (deliberately never executed)
 
 **AVAILABLE BUT NOT CONNECTED**
-- Continuous monitoring: the Short-Form radar (`cloud/radar.py`: Reddit, Kick, Twitch, news) already collects topics;
-  long-form reads them read-only but no scheduled long-form research job exists yet
-- No `.github/workflows/longform.yml` was added (nothing runs on a schedule)
+- Weekly research job `.github/workflows/longform-research.yml` (Mondays 05:15 UTC, `longform/collect.py`, YouTube
+  Data API with the existing `YT_API_KEY` secret, capped at 1,400 units): topic saturation, competitor outliers,
+  re-scored backlog, dashboard. Tested against a fake API; its first live run happens on GitHub
+- CapClip (the owner's browser-based editor in `C:\Users\salah\CapClip`) can be used for hand polish of a final; the
+  automated render stays in ffmpeg because CapClip is driven by clicks and keeps its projects in the browser
 
 **REQUIRES EXTERNAL SERVICE**
 - YouTube Data API upload (existing OAuth; Google locks API uploads private until the project audit passes)
@@ -97,8 +99,9 @@ FOOTAGE_NEEDED; `studio approve` refuses it. The render is an ANIMATIC (cards + 
 - Capture the 7 protocols on PS5 and fill the 8 [RESULT] slots; drop clips as `footage/beat_<n>_*.mp4`
 - Record the narration yourself (`vo/beat_<n>.wav`) or install Piper; the Windows voice is draft only
 - Real thumbnail frames from capture; final music pick in YouTube's Audio Library
-- Link the primary Game Informer/Rockstar source for "170+ species"; set each Short's Related video in Studio
-- Review `~/.claude/youtube/voice.md`; answer yt-plan's two questions (hours per week, best day)
+- Set each Short's Related video in Studio; review `~/.claude/youtube/voice.md` (still inferred)
+- Done 2026-12-04: primary source for "170+ species" linked (Game Informer exclusive, 28 Sep 2026; the script now says
+  "more than 60 birds", as the source does); yt-plan answered (0 owner hours, Thursday from the channel's own export)
 
 **REQUIRES HUMAN APPROVAL**
 - `studio approve <id>` after watching the final; `studio upload <id> --i-am-the-owner`; the Short-Form reviewer

@@ -2,6 +2,7 @@
 
   python -m longform.studio status                       queue, statuses, gates
   python -m longform.studio skills                       the 11 yt-* skills: installed, stage, runs
+  python -m longform.studio collect                      weekly YouTube Data API research (needs YT_API_KEY)
   python -m longform.studio research                     competitor outliers (yt-viral) + saturation, saved
   python -m longform.studio score                        score the idea backlog (/100) -> db/longform/backlog.json
   python -m longform.studio script <id>                  validate script, re-score hooks (yt-script), write script.md
@@ -20,6 +21,7 @@ import argparse
 import json
 
 from . import analytics as A
+from . import collect as CL
 from . import common as C
 from . import dashboard as D
 from . import music as M
@@ -46,6 +48,8 @@ def main(argv=None):
     elif a.cmd == "skills":
         show({"available": skills.available(), "stage_plan": skills.stage_plan(),
               "runs": {k: sum(1 for r in skills.runs() if r["skill"] == k and r["status"] == "executed") for k in skills.REGISTRY}})
+    elif a.cmd == "collect":
+        show(CL.collect())
     elif a.cmd == "research":
         out = RS.competitor_outliers()
         if out:
