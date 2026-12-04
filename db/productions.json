@@ -2332,5 +2332,111 @@
     "alternatives": []
    }
   }
+ },
+ {
+  "id": "vci-20261204-092832",
+  "created": "2026-12-04T09:29:27+00:00",
+  "template": "chaos",
+  "format": "top3",
+  "category": "VIRAL MOMENTS & CHAOS",
+  "duration_s": 19.5,
+  "hook": "WHAT BLOWS UP NEXT TO HIM?",
+  "sources": [
+   {
+    "content_id": "VCI-b23e91b597",
+    "creator": "senor_marshal",
+    "platform": "kick",
+    "url": "https://kick.com/senor_marshal/clips/clip_01M8ZJ57JZ4EBDRQDVZ4T0RPCM",
+    "rights": "credited_third_party",
+    "start": 17.5,
+    "end": 24.0,
+    "at": 0.0,
+    "len": 6.5,
+    "height": 1080,
+    "dhash": "e9f030f0e0f07161",
+    "rank": 3
+   },
+   {
+    "content_id": "VCI-ee6f8c5903",
+    "creator": "mochizel",
+    "platform": "kick",
+    "url": "https://kick.com/mochizel/clips/clip_01M8SH75DVDJYWW6ANB7RSSGGJ",
+    "rights": "credited_third_party",
+    "start": 8,
+    "end": 14.5,
+    "at": 6.5,
+    "len": 6.5,
+    "height": 1080,
+    "dhash": "40cecac2969692f2",
+    "rank": 2
+   },
+   {
+    "content_id": "VCI-b5aea04a5b",
+    "creator": "gavin_croghan",
+    "platform": "kick",
+    "url": "https://kick.com/gavin_croghan/clips/clip_01M8Z1NE4HP6F80NEN3XR9RHK4",
+    "rights": "credited_third_party",
+    "start": 6.5,
+    "end": 13.0,
+    "at": 13.0,
+    "len": 6.5,
+    "height": 1080,
+    "dhash": "53f2f268584c4f4e",
+    "rank": 1
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 125,
+  "qc": {
+   "youtube": "warn",
+   "tiktok": "warn"
+  },
+  "copy": {
+   "youtube": {
+    "title": "Which GTA 6 chaos moment wins? Ranking 3",
+    "description": "3 GTA 6 moments from Kick streams, ranked #3 to #1.\nSend this to a friend. Which wins? 👇\n🎥 Creators (Kick): senor_marshal, mochizel, gavin_croghan\nVoice: Piper, voice en_US-ljspeech (LJ Speech dataset, public domain)\n#GTA6 #GTAVI #Shorts"
+   },
+   "tiktok": {
+    "caption": "Which GTA 6 chaos moment wins? Ranking 3 Send this to a friend. Which wins? 👇 🎥 senor_marshal, mochizel, gavin_croghan (Kick) #GTA6 #GTAVI #fyp"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   }
+  }
  }
 ]

@@ -749,3 +749,4 @@
 {"at": "2026-12-04T09:01:58+00:00", "job": "analytics_collect", "result": "error (attempt 2/3)", "detail": "HTTPError: 401 Client Error: Unauthorized for url: https://oauth2.googleapis.com/token"}
 {"at": "2026-12-04T09:02:18+00:00", "job": "analytics_collect", "result": "error (attempt 3/3)", "detail": "HTTPError: 401 Client Error: Unauthorized for url: https://oauth2.googleapis.com/token"}
 {"at": "2026-12-04T09:03:41+00:00", "job": "analytics_collect", "result": "ok", "detail": "97 YouTube readings; 1 new retention readings (TikTok needs a CSV import)"}
+{"at": "2026-12-04T09:30:43+00:00", "job": "produce", "result": "ok", "detail": "produced vci-20261204-092832"}

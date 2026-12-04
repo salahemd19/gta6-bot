@@ -14296,3 +14296,32 @@
 {"at": "2026-12-04T09:29:20+00:00", "id": "VCI-32aa3a7402", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
 {"at": "2026-12-04T09:29:20+00:00", "id": "VCI-71c28c38c3", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 7.02], "suggested_hook": ["", "CETTE VOITURE N'AURAIT JAMAIS DÛ FAIRE ÇA"], "suggested_title": ["", "Cette voiture n'aurait jamais dû faire ça 😱 (@hotdropfps)"]}, "note": "sync"}
 {"at": "2026-12-04T09:29:20+00:00", "id": "VCI-fa7c2d2fa0", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 6.53], "suggested_hook": ["", "ILS ONT FAIT ÇA SUR GTA 6"], "suggested_title": ["", "Ils ont fait ça sur gta 6 😱 (@jabakumargaming)"]}, "note": "sync"}
+{"at": "2026-12-04T09:30:42+00:00", "id": "VCI-ee6f8c5903", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2026-12-04T09:30:42+00:00", "id": "VCI-b5aea04a5b", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2026-12-04T09:30:42+00:00", "id": "VCI-b23e91b597", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2026-12-04T09:30:42+00:00", "id": "VCI-19345796c7", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-04T09:30:42+00:00", "id": "VCI-39ca449b47", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-04T09:30:42+00:00", "id": "VCI-0d7040f584", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-04T09:30:42+00:00", "id": "VCI-4948857ad9", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-04T09:30:42+00:00", "id": "VCI-2a15b34b19", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-04T09:30:42+00:00", "id": "VCI-bf33a22f71", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-04T09:30:42+00:00", "id": "VCI-13ae680e79", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-04T09:30:42+00:00", "id": "VCI-97eea9fe52", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-04T09:30:42+00:00", "id": "VCI-e6d45536a5", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-04T09:30:42+00:00", "id": "VCI-327bc77e56", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-04T09:30:42+00:00", "id": "VCI-d827bae4b8", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-04T09:30:42+00:00", "id": "VCI-a0d0ee219d", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-04T09:30:42+00:00", "id": "VCI-914653cf1d", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-04T09:30:42+00:00", "id": "VCI-21e057dd91", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-04T09:30:42+00:00", "id": "VCI-f852e97fb9", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-04T09:30:42+00:00", "id": "VCI-a5578781a8", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-04T09:30:42+00:00", "id": "VCI-007309da5c", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-04T09:30:42+00:00", "id": "VCI-66ca062f1f", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-04T09:30:42+00:00", "id": "VCI-55fda433a8", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-04T09:30:42+00:00", "id": "VCI-a7d5aedece", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-04T09:30:42+00:00", "id": "VCI-5658ae980a", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-04T09:30:42+00:00", "id": "VCI-005aab5bb1", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-04T09:30:42+00:00", "id": "VCI-1b0fd3a585", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-04T09:30:42+00:00", "id": "VCI-ee6f8c5903", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}
+{"at": "2026-12-04T09:30:42+00:00", "id": "VCI-b5aea04a5b", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}
+{"at": "2026-12-04T09:30:42+00:00", "id": "VCI-b23e91b597", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}
