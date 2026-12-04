@@ -67,8 +67,12 @@ def discover_twitch(db, days=14, limit=300):
     if not (cid and sec):
         print("twitch: skipped (TWITCH_CLIENT_ID / TWITCH_CLIENT_SECRET not set)")
         return 0
-    tok = requests.post("https://id.twitch.tv/oauth2/token", data={"client_id": cid, "client_secret": sec,
-                        "grant_type": "client_credentials"}, timeout=20).json()["access_token"]
+    tr = requests.post("https://id.twitch.tv/oauth2/token", data={"client_id": cid, "client_secret": sec,
+                       "grant_type": "client_credentials"}, timeout=20)
+    if tr.status_code != 200:  # never print the secret; Twitch's own message says which part is wrong
+        print(f"twitch: sign-in refused ({tr.status_code}): {tr.json().get('message', '?')} (id length {len(cid)}, secret length {len(sec)})")
+        return 0
+    tok = tr.json()["access_token"]
     h = {"Client-Id": cid, "Authorization": "Bearer " + tok}
     g = requests.get("https://api.twitch.tv/helix/games", headers=h, params={"name": "Grand Theft Auto VI"}, timeout=20).json().get("data")
     if not g:
