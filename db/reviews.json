@@ -4981,5 +4981,185 @@
   "verdict": "reject",
   "reason": "calm, no clear single beat, or fight/gunfire/menu/talking",
   "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-3d691d8a90": {
+  "verdict": "reject",
+  "reason": "rooftop parkour, no clear beat",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-f79809f363": {
+  "verdict": "reject",
+  "reason": "nudity",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-54897e0f48": {
+  "verdict": "reject",
+  "reason": "calm walking, facecam",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-30c4e25460": {
+  "verdict": "reject",
+  "reason": "calm walking, nothing happens",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-7c62f1773b": {
+  "verdict": "reject",
+  "reason": "cluttered, unclear, facecam",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-0ed959435e": {
+  "verdict": "reject",
+  "reason": "robbery with weapons, unclear",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-4c0e16b527": {
+  "verdict": "reject",
+  "reason": "not GTA 6",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-9eb7d093e1": {
+  "verdict": "reject",
+  "reason": "story cutscene dialogue",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-1c85518ef3": {
+  "verdict": "reject",
+  "reason": "nudity",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-37d83488aa": {
+  "verdict": "reject",
+  "reason": "gunfight and gore",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-e22b257567": {
+  "verdict": "reject",
+  "reason": "calm driving, nothing happens",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-88c1e020b8": {
+  "verdict": "reject",
+  "reason": "calm walking indoors",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-cb12804ab3": {
+  "verdict": "reject",
+  "reason": "brawl, people on ground",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-3088aa71dc": {
+  "verdict": "reject",
+  "reason": "dark, gun, unclear",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-0b4461d941": {
+  "verdict": "reject",
+  "reason": "calm driving, phone screen",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-406e7290b9": {
+  "verdict": "reject",
+  "reason": "calm walking, nothing happens",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-1f7e82513e": {
+  "verdict": "keep",
+  "action_en": "A dark sports car sideswipes a white SUV in city traffic, then keeps going past a pedestrian on the ground.",
+  "hooks_en": [
+   "DID THE SUV SEE THE PORSCHE?",
+   "WHAT HAPPENED AT THIS INTERSECTION?",
+   "PORSCHE OR SUV: WHO WINS?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 5,
+  "window": [
+   4.5,
+   11
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-a86336e04f": {
+  "verdict": "keep",
+  "action_en": "A rider on an electric scooter hits a concrete wall and tumbles into the grass.",
+  "hooks_en": [
+   "WHAT STOPPED THE SCOOTER?",
+   "SCOOTER OR WALL: WHO WINS?",
+   "WHY DID HE BAIL HERE?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 5,
+  "window": [
+   0,
+   7
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-50bfb0c4d4": {
+  "verdict": "keep",
+  "action_en": "A yellow classic taxi tips onto two wheels while turning on a city street.",
+  "hooks_en": [
+   "WHAT HAPPENS TO THE YELLOW TAXI?",
+   "CAN THE TAXI STAY ON TWO WHEELS?",
+   "DID THE TAXI MAKE THE TURN?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 6,
+  "window": [
+   6.5,
+   13
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-aa09161bca": {
+  "verdict": "keep",
+  "action_en": "A blue SUV rears up over a motorcycle at a gas station with a rider next to it.",
+  "hooks_en": [
+   "HOW DID THE SUV END UP ON THE BIKE?",
+   "SUV OR MOTORCYCLE: WHO WINS?",
+   "WHO PARKED THIS ON A MOTORCYCLE?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 6,
+  "window": [
+   5,
+   12
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-04"
  }
 }
