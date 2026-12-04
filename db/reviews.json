@@ -4329,5 +4329,182 @@
   "verdict": "reject",
   "reason": "story cutscene and phone screen",
   "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-38ad18eb82": {
+  "verdict": "reject",
+  "reason": "gunfight with blood and gore",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-eb4731224c": {
+  "verdict": "reject",
+  "reason": "calm truck driving, looks like not GTA 6",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-53eac5f7d3": {
+  "verdict": "reject",
+  "reason": "sniper scope and menu, nothing happens",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-0e3c097aac": {
+  "verdict": "reject",
+  "reason": "story cutscene",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-c4cf437285": {
+  "verdict": "reject",
+  "reason": "car showcase with facecam",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-b7f68a6ca7": {
+  "verdict": "reject",
+  "reason": "clothes shop browsing",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-c48b2e06fc": {
+  "verdict": "reject",
+  "reason": "calm scooter ride then death and fail screens",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-fdd6841bdc": {
+  "verdict": "reject",
+  "reason": "calm van driving, menu, nothing happens",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-623d415282": {
+  "verdict": "reject",
+  "reason": "clothes shop menu",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-7ba33b0fb5": {
+  "verdict": "reject",
+  "reason": "armed player mostly walking, weapons",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-1c384c4bc1": {
+  "verdict": "reject",
+  "reason": "calm basketball court, no clear beat",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-c9bbbe6951": {
+  "verdict": "reject",
+  "reason": "real-life footage, not GTA 6",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-e7e28e7286": {
+  "verdict": "reject",
+  "reason": "sexual content and cutscene",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-865686aaf9": {
+  "verdict": "reject",
+  "reason": "armed house raid, gore, facecam",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-afe80e5277": {
+  "verdict": "reject",
+  "reason": "no clear flip visible, unsure",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-ab18bb8fa8": {
+  "verdict": "keep",
+  "action_en": "A grey sports car speeds down a highway and ends up in a multi-car pile-up.",
+  "hooks_en": [
+   "WHAT HIT THE GREY SPORTS CAR?",
+   "CAN IT DODGE THE HIGHWAY TRAFFIC?",
+   "SPORTS CAR OR TRAFFIC: WHO WINS?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 5,
+  "window": [
+   23,
+   30
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-8e3f98a421": {
+  "verdict": "keep",
+  "action_en": "A rider pops a wheelie on a red motorbike along a highway, then is thrown off.",
+  "hooks_en": [
+   "HOW LONG CAN THE WHEELIE LAST?",
+   "THE RED BIKE FLIPPED WHERE?",
+   "WHEELIE OR WIPEOUT ON THE HIGHWAY?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 6,
+  "window": [
+   10,
+   18
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-ca48ff48d2": {
+  "verdict": "keep",
+  "action_en": "A blue sports car races along a highway and spins out into the barrier.",
+  "hooks_en": [
+   "WHY DID THE BLUE CAR SPIN?",
+   "CAN THE BLUE CAR HOLD THE ROAD?",
+   "SPEED OR CONTROL ON THE HIGHWAY?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 5,
+  "window": [
+   34,
+   43
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-d2c3a37805": {
+  "verdict": "keep",
+  "action_en": "A pickup truck on a country road collides with a car, then a tractor appears.",
+  "hooks_en": [
+   "WHAT DID THE TRACTOR DO TO THE PICKUP?",
+   "WHO CAUSED THE COUNTRY ROAD CRASH?",
+   "PICKUP OR TRACTOR: WHO WINS?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 6,
+  "window": [
+   7,
+   15
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-04"
  }
 }

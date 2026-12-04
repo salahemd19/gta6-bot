@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T09:54+00:00",
+ "generated": "2026-12-04T11:17+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -10,41 +10,17 @@
      "cap": 2,
      "slots": [
       {
+       "local": "10:09",
+       "utc": "2026-12-04T10:09+00:00",
+       "window": "fixed",
+       "id": "vci-20261204-092832",
+       "status": "posted",
+       "title": "Which GTA 6 chaos moment wins? Ranking 3"
+      },
+      {
        "local": "12:45",
        "utc": "2026-12-04T12:45+00:00",
        "window": "lunch",
-       "id": "vci-20261204-092832",
-       "status": "assigned",
-       "title": "Which GTA 6 chaos moment wins? Ranking 3",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261204-092832_youtube.mp4",
-        "title": "Which GTA 6 chaos moment wins? Ranking 3",
-        "description": "3 GTA 6 moments from Kick streams, ranked #3 to #1.\nSend this to a friend. Which wins? 👇\n🎥 Creators (Kick): senor_marshal, mochizel, gavin_croghan\nVoice: Piper, voice en_US-ljspeech (LJ Speech dataset, public domain)\n#GTA6 #GTAVI #Shorts",
-        "tags": "GTA 6, GTA VI, GTA 6 gameplay, GTA 6 clips, Vice City, Leonida, Kick clips",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-drift",
-         "title": "VCI Drift",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": []
-        }
-       }
-      },
-      {
-       "local": "20:15",
-       "utc": "2026-12-04T20:15+00:00",
-       "window": "evening",
        "id": null,
        "status": "empty",
        "title": null
@@ -108,39 +84,17 @@
      "cap": 2,
      "slots": [
       {
+       "local": "10:09",
+       "utc": "2026-12-04T10:09+00:00",
+       "window": "fixed",
+       "id": "vci-20261204-092832",
+       "status": "posted",
+       "title": "Which GTA 6 chaos moment wins? Ranking 3"
+      },
+      {
        "local": "12:45",
        "utc": "2026-12-04T12:45+00:00",
        "window": "lunch",
-       "id": "vci-20261204-092832",
-       "status": "assigned",
-       "title": "Which GTA 6 chaos moment wins? Ranking 3",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261204-092832_tiktok.mp4",
-        "caption": "Which GTA 6 chaos moment wins? Ranking 3 Send this to a friend. Which wins? 👇 🎥 senor_marshal, mochizel, gavin_croghan (Kick) #GTA6 #GTAVI #fyp",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-heist",
-         "title": "VCI Heist",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": []
-        }
-       }
-      },
-      {
-       "local": "20:15",
-       "utc": "2026-12-04T20:15+00:00",
-       "window": "evening",
        "id": null,
        "status": "empty",
        "title": null
@@ -198,28 +152,7 @@
    "empty_next_days": 5
   }
  },
- "blocked": [
-  {
-   "id": "vci-20261128-160344",
-   "platform": "tiktok",
-   "why": "risque TikTok élevé (2koldsnipz : aucune évaluation visuelle des risques; elexetube : violence contre une personne; fitddiva : aucune évaluation visuelle des risques)"
-  },
-  {
-   "id": "vci-20261128-191407",
-   "platform": "tiktok",
-   "why": "risque TikTok élevé (bruninhogamer1 : aucune évaluation visuelle des risques; zaptomark : aucune évaluation visuelle des risques; 6ubble : violence contre une personne)"
-  },
-  {
-   "id": "vci-20261130-131632",
-   "platform": "tiktok",
-   "why": "risque TikTok élevé (sinbadx98 : arme visible; sinbadx98 : tirs; sinbadx98 : explosion ou incendie; v1xenbeast : aucune évaluation visuelle des risques; davyjones : sang; titre : ar)"
-  },
-  {
-   "id": "vci-20261130-131850",
-   "platform": "tiktok",
-   "why": "risque TikTok élevé (gattouz0 : aucune évaluation visuelle des risques; bistecone : violence contre une personne; madpatart : aucune évaluation visuelle des risques)"
-  }
- ],
+ "blocked": [],
  "waiting_approval": [],
  "missed": []
 }

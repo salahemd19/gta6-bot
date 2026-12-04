@@ -757,3 +757,11 @@
 {"at": "2026-12-04T09:32:55+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
 {"at": "2026-12-04T09:32:55+00:00", "job": "monitor", "result": "ok", "detail": "7 checks; alerts: ['vidéo 22 youtube : non publiée à 24h', 'vidéo 23 youtube : non publiée à 24h', 'vidéo 29 youtube : non publiée à 24h', 'vidéo 30 youtube : non publiée à 24h', 'vidéo 32 youtube : non publiée à 24h', 'vidéo 34 youtube : non publiée à 24h']; unexpected state changes: 0"}
 {"at": "2026-12-04T10:05:34+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-12-04T11:17:00+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-12-04T11:17:19+00:00", "job": "reviews", "result": "ok", "detail": "19 verdicts recorded, 0 refused"}
+{"at": "2026-12-04T11:17:19+00:00", "job": "calendar", "result": "ok", "detail": "youtube 1/2 today | tiktok 1/2 today"}
+{"at": "2026-12-04T11:17:20+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled nothing; confirmed nothing"}
+{"at": "2026-12-04T11:17:20+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
+{"at": "2026-12-04T11:17:22+00:00", "job": "analytics_collect", "result": "ok", "detail": "98 YouTube readings; 1 new retention readings (TikTok needs a CSV import)"}
+{"at": "2026-12-04T11:20:39+00:00", "job": "music_trends", "result": "ok", "detail": "2115 songs tracked"}
+{"at": "2026-12-04T11:20:40+00:00", "job": "monitor", "result": "ok", "detail": "5 checks; alerts: none; unexpected state changes: 2"}
