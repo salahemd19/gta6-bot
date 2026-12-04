@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T11:17+00:00",
+ "generated": "2026-12-04T12:26+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -18,9 +18,9 @@
        "title": "Which GTA 6 chaos moment wins? Ranking 3"
       },
       {
-       "local": "12:45",
-       "utc": "2026-12-04T12:45+00:00",
-       "window": "lunch",
+       "local": "20:15",
+       "utc": "2026-12-04T20:15+00:00",
+       "window": "evening",
        "id": null,
        "status": "empty",
        "title": null
@@ -92,9 +92,9 @@
        "title": "Which GTA 6 chaos moment wins? Ranking 3"
       },
       {
-       "local": "12:45",
-       "utc": "2026-12-04T12:45+00:00",
-       "window": "lunch",
+       "local": "20:15",
+       "utc": "2026-12-04T20:15+00:00",
+       "window": "evening",
        "id": null,
        "status": "empty",
        "title": null
@@ -153,6 +153,19 @@
   }
  },
  "blocked": [],
- "waiting_approval": [],
+ "waiting_approval": [
+  {
+   "id": "vci-20261204-122309",
+   "platform": "youtube",
+   "issue": 40,
+   "title": "Which GTA 6 vehicle moment wins? Ranking 3"
+  },
+  {
+   "id": "vci-20261204-122309",
+   "platform": "tiktok",
+   "issue": 40,
+   "title": "Which GTA 6 vehicle moment wins? Ranking 3"
+  }
+ ],
  "missed": []
 }

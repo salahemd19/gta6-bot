@@ -2,28 +2,31 @@
 
 ## Youtube
 - Videos published in the last 7 days with data: 27
-- Median 24 h views: 224 (n=14)
+- Median 24 h views: 117 (n=21)
 - Most viewed: TOP 3 MOMENTS LES PLUS FOUS SUR GTA 6 🤯 le numéro 1 est irréel (1031)
-- Not collected: shares, impressions, avg_watch_s, retention, completion, rewatches, followers_gained
+- Not collected: completion, rewatches
 
 ## Tiktok
 - Videos published in the last 7 days with data: 0
 - Median 24 h views: no 24 h readings yet
 - Most viewed: none
-- Not collected: shares, impressions, avg_watch_s, retention, completion, rewatches, followers_gained, followers
+- Not collected: impressions, avg_watch_s, retention, completion, rewatches, followers_gained, followers
 
 ## Recommendations
-- [youtube] source_type: 'compilation of several creators' (n=13, median 284) is ahead of 'single creator' (n=7, median 56). Give it more slots and keep measuring; this is a correlation.
-- [youtube] weekday: 'Friday' (n=5, median 284) is ahead of 'Monday' (n=6, median 122). Give it more slots and keep measuring; this is a correlation.
-- [youtube] window: 'evening' (n=9, median 288) is ahead of 'outside windows' (n=11, median 155). Give it more slots and keep measuring; this is a correlation.
+- [youtube] source_type: 'compilation of several creators' (n=21, median 141) is ahead of 'single creator' (n=7, median 56). Give it more slots and keep measuring; this is a correlation.
+- [youtube] weekday: 'Friday' (n=5, median 284) is ahead of 'Thursday' (n=14, median 93). Give it more slots and keep measuring; this is a correlation.
+- [youtube] window: 'evening' (n=9, median 288) is ahead of 'outside windows' (n=19, median 109). Give it more slots and keep measuring; this is a correlation.
+- [youtube] Possible audience fatigue on ALERTE LEONIDA: median of the last 5 is more than 30% below the 5 before.
 - [tiktok] 0 videos have a 24 h reading; 20 are needed before recommending changes.
 
 ## Experiments
 - tiktok-window: collecting (no data)
-- youtube-window: readable (evening n=9, outside windows n=11)
-- youtube-format: collecting (top n=4, top3 n=12, top5 n=1)
-- youtube-length: collecting (under 20 s n=12)
+- youtube-window: readable (evening n=9, outside windows n=19)
+- youtube-format: collecting (top n=4, top5 n=1, top3 n=20)
+- youtube-length: collecting (under 20 s n=20)
 - hook-style: collecting (no data)
 - english-audio: collecting (no data)
+- ending-cta: collecting (no data)
+- first-second: collecting (no data)
 
 Medians only; no result here proves a cause, and nothing guarantees reach.

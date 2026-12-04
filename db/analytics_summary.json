@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T09:16+00:00",
+ "generated": "2026-12-04T12:26+00:00",
  "platforms": {
   "youtube": {
    "retention_by": {
@@ -10,10 +10,10 @@
     "length": [],
     "source_type": []
    },
-   "videos": 148,
+   "videos": 149,
    "measured_24h": 28,
    "median_24h": 129.0,
-   "median_latest_views": 363.5,
+   "median_latest_views": 361.0,
    "median_like_rate_pct": 1.55,
    "views_per_follower_median": 4.3,
    "top_share_of_views": 0.02,
@@ -481,9 +481,17 @@
  "recent": [
   {
    "platform": "youtube",
+   "title": "Which GTA 6 chaos moment wins? Ranking 3",
+   "published_at": "2026-12-04T10:08:51Z",
+   "views": 0,
+   "views_24h": null,
+   "item": "vci-20261204-092832"
+  },
+  {
+   "platform": "youtube",
    "title": "Which GTA 6 chaos moment wins? Ranking 2",
    "published_at": "2026-12-03T19:04:33Z",
-   "views": 0,
+   "views": 17,
    "views_24h": null,
    "item": "vci-20261203-190001"
   },
@@ -491,7 +499,7 @@
    "platform": "youtube",
    "title": "Which GTA 6 vehicle moment wins? Ranking 2",
    "published_at": "2026-12-03T19:03:34Z",
-   "views": 4,
+   "views": 53,
    "views_24h": null,
    "item": "vci-20261203-185856"
   },
@@ -555,7 +563,7 @@
    "platform": "youtube",
    "title": "LA VOITURE ROSE PERCUTE UNE AUTRE 😱 GTA 6 #Shorts",
    "published_at": "2026-12-03T09:33:25Z",
-   "views": 57,
+   "views": 62,
    "views_24h": 57,
    "item": "vci-20261128-160344"
   },
@@ -627,7 +635,7 @@
    "platform": "youtube",
    "title": "UNE VOITURE PREND FEU EN PLEINE RUE 😱 GTA 6 #Shorts",
    "published_at": "2026-11-30T11:30:21Z",
-   "views": 967,
+   "views": 970,
    "views_24h": 90,
    "item": "vci-20261128-082345"
   },
@@ -670,14 +678,6 @@
    "views": 979,
    "views_24h": 890,
    "item": "vci-20261127-100525"
-  },
-  {
-   "platform": "youtube",
-   "title": "LA SUPERCAR EXPLOSE SON AVANT 😱 GTA 6 #Shorts",
-   "published_at": "2026-11-27T17:30:21Z",
-   "views": 467,
-   "views_24h": 456,
-   "item": "vci-20261127-100652"
   }
  ]
 }

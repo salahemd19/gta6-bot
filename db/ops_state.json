@@ -2,7 +2,7 @@
  "jobs": {
   "approvals": {
    "failures": 0,
-   "last_ok": "2026-12-04T11:17:00+00:00",
+   "last_ok": "2026-12-04T12:26:29+00:00",
    "result": "no new decision",
    "error": null
   },
@@ -14,44 +14,44 @@
   },
   "calendar": {
    "failures": 0,
-   "last_ok": "2026-12-04T11:17:19+00:00",
+   "last_ok": "2026-12-04T12:26:42+00:00",
    "result": "youtube 1/2 today | tiktok 1/2 today",
    "error": null
   },
   "analytics_collect": {
    "failures": 0,
-   "last_ok": "2026-12-04T11:17:22+00:00",
+   "last_ok": "2026-12-04T12:26:44+00:00",
    "result": "98 YouTube readings; 1 new retention readings (TikTok needs a CSV import)",
    "error": null
   },
   "analytics_report": {
    "failures": 0,
-   "last_ok": "2026-12-04T00:25:38+00:00",
-   "result": "youtube: 147 videos, 20 with 24 h; tiktok: 5 videos, 0 with 24 h",
+   "last_ok": "2026-12-04T12:26:44+00:00",
+   "result": "youtube: 149 videos, 28 with 24 h; tiktok: 20 videos, 0 with 24 h",
    "error": null
   },
   "reviews": {
    "failures": 0,
-   "last_ok": "2026-12-04T11:17:19+00:00",
-   "result": "19 verdicts recorded, 0 refused",
+   "last_ok": "2026-12-04T12:26:42+00:00",
+   "result": "no new verdict",
    "error": null
   },
   "post_buffer": {
    "failures": 0,
-   "last_ok": "2026-12-04T11:17:20+00:00",
+   "last_ok": "2026-12-04T12:26:42+00:00",
    "result": "scheduled nothing; confirmed nothing",
    "error": null
   },
   "verify_youtube": {
    "failures": 0,
-   "last_ok": "2026-12-04T11:17:20+00:00",
+   "last_ok": "2026-12-04T12:26:42+00:00",
    "result": "nothing to verify",
    "error": null
   },
   "monitor": {
    "failures": 0,
-   "last_ok": "2026-12-04T11:20:40+00:00",
-   "result": "5 checks; alerts: none; unexpected state changes: 2",
+   "last_ok": "2026-12-04T12:26:44+00:00",
+   "result": "1 checks; alerts: none; unexpected state changes: 0",
    "error": null
   },
   "music_trends": {
