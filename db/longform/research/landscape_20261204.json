@@ -1,0 +1,40 @@
+{
+  "at": "2026-12-04",
+  "method": "Web search (news, guides) + YouTube public search pages (Videos filter, logged out). Every figure below is what the page displayed on 2026-12-04; nothing is extrapolated.",
+  "facts": [
+    {"claim": "GTA VI released on 19 November 2026 on PS5 and Xbox Series X|S; no PC date.", "status": "CONFIRMED",
+     "sources": ["https://mixed-news.com/en/gta-6-launch-day-sales-379-billion-325-million-preorders/", "https://www.pcgamesn.com/gta-6-release-date"]},
+    {"claim": "Title Update 930.087.001 (PS5 01.003.000) released 30 Nov 2026 with 117 listed fixes and no new content (story blockers, crashes, weather that would not change, stunt jumps).", "status": "CONFIRMED",
+     "note": "Reported by Forbes and others quoting Rockstar's support notes; read the Rockstar notes directly before quoting wording.",
+     "sources": ["https://www.forbes.com/sites/brianmazique/2026/12/01/rockstars-new-gta-6-update-doesnt-add-anything-it-tries-to-unstick-the-story-the-weather-and-the-crashes/", "https://www.talkesport.com/gta-6/gta-6-title-update-930-087-001-patch-notes/"]},
+    {"claim": "More than 170 animal species in Leonida, including about 60 birds and over 30 land mammals.", "status": "CONFIRMED",
+     "note": "Rockstar figure as reported via Game Informer, relayed by guide sites. The primary article must be linked in the description before publishing.",
+     "sources": ["https://www.gfinityesports.com/article/gta-6-wildlife-guide-all-confirmed-animals-pets", "https://vacancybee.com/gta-6-animals-guide/"]},
+    {"claim": "Hunting is centred on Mount Kalaga National Park; Bret Vogel gives hunting target decks; legendary/unique animals exist.", "status": "COMMUNITY DISCOVERY",
+     "note": "Guide sites agree on Bret and the decks; counts (15 decks, 8 legendary) differ between sites.",
+     "sources": ["https://gtaculture.com/guides/gta-6-animals-wildlife", "https://www.gta6heistguide.com/animals"]},
+    {"claim": "A Unique Swamp Alligator spawns in Buckskin Swamp.", "status": "UNVERIFIED",
+     "note": "Listed by GameSpot's spawn list and a guide that itself marks it unconfirmed.",
+     "sources": ["https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/"]},
+    {"claim": "Invasive species are in the game: green iguanas, cane (Aga) toads, rhesus macaques.", "status": "COMMUNITY DISCOVERY",
+     "sources": ["https://www.gta6heistguide.com/animals"]},
+    {"claim": "Skunk Ape encounter around Cottonmouth Lake: feeds on a deer, vanishes when chased, a tree structure triggers a knockout cutscene.", "status": "UNVERIFIED",
+     "note": "Single guide source about 10 days old. Real-world skunk ape is Florida folklore.",
+     "sources": ["https://gtaviceguides.com/guides/gta-6-easter-eggs/", "https://en.wikipedia.org/wiki/Skunk_ape"]},
+    {"claim": "A 'Leonida black panther' can be hunted.", "status": "UNVERIFIED",
+     "note": "YouTube guides show it (GuidingLight 47k, MonkeyKingHero 35k); one wiki says unverified in footage. Must be seen in our own capture.",
+     "sources": ["https://www.youtube.com/results?search_query=gta+6+leonida+black+panther"]},
+    {"claim": "Police search by description; changing outfit or car can end a search ('heat' icons).", "status": "UNVERIFIED",
+     "note": "Guides contradict each other. Saturated on YouTube - not our topic.",
+     "sources": ["https://www.leonidahub.co.uk/guides/gta-6-wanted-system-guide", "https://gta6index.com/guides/gta-6-wanted-system/"]}
+  ],
+  "saturation": [
+    {"topic": "police / wanted system", "level": "SATURATED", "evidence": "8+ videos above 100k in 14 days: NextGenPlayz 2.40M, GameV tank 1.53M, Camodo 1.40M, IGN 784k, Cynic 183k+176k, Unchained 169k (17 h old)."},
+    {"topic": "secrets / things you missed lists", "level": "SATURATED", "evidence": "T5G 4.89M, Any Austin 4.98M, gameranx 3.55M + 808k + 659k, MrRoflWaffles 1.27M + 768k + 438k."},
+    {"topic": "patch 1.003 rundown", "level": "SATURATED", "evidence": "TGG 2.44M, MrDalekJD 716k, TmarTn2 700k, IGN 670k + 379k - all within 3 days. Gap: undocumented changes (Ombri Files 4.8k)."},
+    {"topic": "Tommy Vercetti / Vice City portal egg", "level": "SATURATED", "evidence": "TGG 229k, GTA Series Videos 127k, Dan Allen 126k, SNIR 119k, a dozen guides."},
+    {"topic": "NPC lives / following NPCs", "level": "SATURATED", "evidence": "Sonny Evans 6.99M, TmarTn2 1.44M, Vapid 884k, Ando 375k + 220k."},
+    {"topic": "myth busting (general)", "level": "CROWDED", "evidence": "Unchained 1.2M + 694k (FR); MrRoflWaffles 'I Busted 27 MYTHS' posted 2026-12-04."},
+    {"topic": "wildlife behaviour TESTS", "level": "OPEN", "evidence": "Demand: Maya 'we need to talk about animals' 2.5M, Kramer '100 Different Animals' 210k, Dan Allen Bigfoot 425k, Insite 'Every Animal' 236k. Supply of tests: 'I Tested Every Alligator Myth' 83 views, 'Feed another animal to an alligator' 190 views, raccoon-iguana fight 2.9k."}
+  ]
+}

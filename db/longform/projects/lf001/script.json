@@ -1,0 +1,302 @@
+{
+ "id": "lf001",
+ "working_title": "Leonida's wildlife, tested",
+ "pillar": "B",
+ "format": "investigation",
+ "target_duration": "standard",
+ "language": "en",
+ "spoilers": "none (no story missions; Bret Vogel is named only as the source of the hunting decks)",
+ "thesis": "Rockstar's 170+ species are covered as a list everywhere. Nobody has tested what the animals do. We test seven claims under one protocol and show every attempt.",
+ "hooks": [
+  {
+   "id": "A",
+   "formula": "The Warning",
+   "score": 67,
+   "band": "WORKABLE",
+   "text": "Before you spend another night hunting in GTA 6, watch what happened when we tested seven claims about Leonida's animals.",
+   "panel": {
+    "SPECIFICITY": 68,
+    "ADDRESS": 76,
+    "STAKES": 62,
+    "CURIOSITY": 58,
+    "BREVITY": 100
+   }
+  },
+  {
+   "id": "B",
+   "formula": "The Warning",
+   "score": 64,
+   "band": "WORKABLE",
+   "text": "Stop wasting nights in Buckskin Swamp. Before you hunt anything in GTA 6, watch what happened when we tested seven claims about Leonida's animals.",
+   "panel": {
+    "SPECIFICITY": 74,
+    "ADDRESS": 46,
+    "STAKES": 100,
+    "CURIOSITY": 58,
+    "BREVITY": 100
+   }
+  },
+  {
+   "id": "C",
+   "formula": "Unclassified",
+   "score": 51,
+   "band": "WEAK",
+   "text": "You finished GTA 6, but do you know what an alligator does when you swim next to it? We tested it, and six more claims no video we found had tested.",
+   "panel": {
+    "SPECIFICITY": 63,
+    "ADDRESS": 100,
+    "STAKES": 36,
+    "CURIOSITY": 58,
+    "BREVITY": 51
+   }
+  }
+ ],
+ "chosen_hook": "A",
+ "protocol": "Every test: PS5, latest title update at capture time (write the version on screen), same character, no mods, no cheats. Each claim gets at least 5 attempts at different in-game times unless stated. Every attempt is kept on the timeline, including the boring ones (sped up, never cut). A claim is TESTED only if we filmed it; otherwise it stays UNVERIFIED and the video says so.",
+ "claims": [
+  {
+   "id": "C0",
+   "text": "Leonida has more than 170 animal species, including about 60 birds and over 30 land mammals.",
+   "label": "CONFIRMED",
+   "sources": [
+    "Rockstar via Game Informer (link the primary article before publishing)",
+    "https://www.gfinityesports.com/article/gta-6-wildlife-guide-all-confirmed-animals-pets"
+   ],
+   "protocol": null,
+   "result": "not a test - context only"
+  },
+  {
+   "id": "C1",
+   "text": "Alligators attack a player who swims next to them.",
+   "label": "UNVERIFIED",
+   "sources": [
+    "Alligators are confirmed in Trailer 1, Grassrivers screenshots and the cover art (CONFIRMED that they exist, not how they behave)",
+    "https://www.sportskeeda.com/gta/all-confirmed-gta-6-animals-trailer-far"
+   ],
+   "protocol": "Swim to within about 5 m of a resting alligator, 5 times by day and 5 by night, two different swamps. Record: ignored / watched / approached / attacked; time to reaction.",
+   "result": null
+  },
+  {
+   "id": "C2",
+   "text": "Invasive species - green iguanas, cane toads and rhesus macaques - live in the wild in Leonida.",
+   "label": "COMMUNITY DISCOVERY",
+   "sources": [
+    "https://www.gta6heistguide.com/animals"
+   ],
+   "protocol": "Search the areas the guide names, 30 in-game minutes each. Film each species found in the wild (not a pet shop, not a cutscene).",
+   "result": null
+  },
+  {
+   "id": "C3",
+   "text": "Animals interact with each other - a raccoon was filmed fighting an iguana.",
+   "label": "COMMUNITY DISCOVERY",
+   "sources": [
+    "The Mesocosm - 'GTA 6 Rare Animal Encounter - Raccoon Iguana Fight' (YouTube, credit on screen, no footage reused without permission)"
+   ],
+   "protocol": "Watch the same spot for 3 in-game nights. Record every animal-to-animal interaction. Reproduce, do not reuse, their clip.",
+   "result": null
+  },
+  {
+   "id": "C4",
+   "text": "A 'Leonida black panther' can be found and hunted.",
+   "label": "UNVERIFIED",
+   "sources": [
+    "GuidingLight and MonkeyKingHero location guides (YouTube)",
+    "one fan wiki lists it as unverified"
+   ],
+   "protocol": "Go to the guide locations at the times they state, 5 visits. Film it or report that we did not find it.",
+   "result": null
+  },
+  {
+   "id": "C5",
+   "text": "A unique swamp alligator spawns on the islands of Buckskin Swamp.",
+   "label": "UNVERIFIED",
+   "sources": [
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "a hunting guide that marks it unconfirmed itself"
+   ],
+   "protocol": "Search the Buckskin Swamp islands, 5 visits at different times and weather. Compare against C1's ordinary alligators: size, behaviour, pelt.",
+   "result": null
+  },
+  {
+   "id": "C6",
+   "text": "Pristine pelts need a clean kill with the right weapon.",
+   "label": "UNVERIFIED",
+   "sources": [
+    "https://www.gta6heistguide.com/animals"
+   ],
+   "protocol": "Same species, three weapons, 3 kills each. Record the pelt quality shown in-game.",
+   "result": null
+  },
+  {
+   "id": "C7",
+   "text": "The Skunk Ape feeds on a deer, vanishes when chased, and a tree structure nearby triggers a knockout scene.",
+   "label": "UNVERIFIED",
+   "sources": [
+    "single guide source, about 10 days old: https://gtaviceguides.com/guides/gta-6-easter-eggs/",
+    "the real skunk ape is Florida folklore: https://en.wikipedia.org/wiki/Skunk_ape"
+   ],
+   "protocol": "Cottonmouth Lake area, 5 nights. Record each part of the claim separately: deer feeding / vanishing / tree knockout.",
+   "result": null
+  }
+ ],
+ "beats": [
+  {
+   "id": 1,
+   "chapter": "Seven claims, one swamp",
+   "kind": "hook",
+   "est_s": 15,
+   "music": "tension-low",
+   "narration": "Before you spend another night hunting in GTA 6, watch what happened when we tested seven claims about Leonida's animals.",
+   "on_screen": "Cold open: the most striking moment from the C1 alligator test (pick in the edit), 3 s, then hard cut to black.",
+   "text": "7 CLAIMS. TESTED.",
+   "claims": []
+  },
+  {
+   "id": 2,
+   "chapter": "Seven claims, one swamp",
+   "kind": "turn",
+   "est_s": 30,
+   "music": "tension-low",
+   "narration": "Rockstar says Leonida has more than one hundred and seventy animal species. Every guide tells you where they are. Almost none of them tells you what the animals do once you get there. So here are seven claims about GTA 6's wildlife, from guides, from other players and from one very strange rumour. Same rules for every test. Every attempt stays in the video.",
+   "on_screen": "Animated Leonida map: seven pins drop one by one (Grassrivers, Buckskin Swamp, Cottonmouth Lake, Mount Kalaga). Label each pin with its claim number.",
+   "text": "170+ SPECIES - CONFIRMED (Rockstar)",
+   "claims": [
+    "C0"
+   ]
+  },
+  {
+   "id": 3,
+   "chapter": "The rules",
+   "kind": "body",
+   "est_s": 25,
+   "music": "tension-low",
+   "narration": "The rules. A PS5 on the latest update, no mods, no cheats. At least five attempts per claim, day and night. Each claim gets a label: confirmed by Rockstar, tested by us, a community discovery, or still unverified. If we can't film it, we say so.",
+   "on_screen": "Four label cards slide in: CONFIRMED (cyan), TESTED (white), COMMUNITY DISCOVERY (magenta), UNVERIFIED (amber). Version number of the game on screen.",
+   "text": "5+ ATTEMPTS PER CLAIM",
+   "claims": []
+  },
+  {
+   "id": 4,
+   "chapter": "Claim 1: gators hunt swimmers",
+   "kind": "body",
+   "est_s": 90,
+   "music": "swamp-pulse",
+   "narration": "Claim one. Alligators attack you if you swim next to them. We know the gators exist. Rockstar put them in the first trailer, in a swimming pool and in a convenience store. What the trailers never showed is what one does when you're in the water with it. Ten swims, two swamps, half of them at night. [RESULT C1: say how many of the 10 swims ended in an attack, what the others did, and the fastest reaction time. Do not round up.]",
+   "on_screen": "Attempt counter in the corner (1/10 ... 10/10). Every swim shown; uneventful ones at 4x with the counter running. Freeze-frame on the first reaction.",
+   "text": "CLAIM 1 / UNVERIFIED -> [VERDICT]",
+   "claims": [
+    "C1"
+   ]
+  },
+  {
+   "id": 5,
+   "chapter": "Claim 2: Florida's invaders",
+   "kind": "body",
+   "est_s": 70,
+   "music": "swamp-pulse",
+   "narration": "Claim two is about animals that shouldn't be in Florida at all. Green iguanas, cane toads, rhesus macaques. All three are real invasive species in the real state, and a guide says all three are in Leonida. Half an hour of searching per area, wild animals only. No pet shops, no cutscenes. [RESULT C2: name which of the three we filmed, where, and which we did not find.]",
+   "on_screen": "Split screen: real-world reference photo (licensed or public domain, credited) next to our in-game capture. Map pin for each sighting.",
+   "text": "CLAIM 2 / COMMUNITY -> [VERDICT]",
+   "claims": [
+    "C2"
+   ]
+  },
+  {
+   "id": 6,
+   "chapter": "Claim 3: animals vs animals",
+   "kind": "body",
+   "est_s": 75,
+   "music": "curious-pluck",
+   "narration": "Claim three. The animals don't just react to you, they react to each other. The clip that started this one is by The Mesocosm, a raccoon taking on an iguana. Link in the description. We didn't reuse it. We sat on the same kind of spot for three in-game nights and logged everything that happened without us. [RESULT C3: list each interaction we saw, with the in-game time. If nothing happened, say that, and how long we watched.]",
+   "on_screen": "Credit card: 'Original discovery: The Mesocosm' with channel name. Timelapse of the stake-out with an event log building on the right side.",
+   "text": "CLAIM 3 / COMMUNITY -> [VERDICT]",
+   "claims": [
+    "C3"
+   ]
+  },
+  {
+   "id": 7,
+   "chapter": "Claim 4: the black panther",
+   "kind": "body",
+   "est_s": 75,
+   "music": "tension-rise",
+   "narration": "Claim four is the one people argue about. A black panther, hunted in Leonida. Two location guides show one. A fan wiki still lists it as unverified. Five visits, at the times the guides give. [RESULT C4: say whether we found it, how many visits it took, and whether it matched what the guides showed.]",
+   "on_screen": "Guide thumbnails blurred with channel names readable (credit, not reuse). Our approach in first person, night vision off, real darkness.",
+   "text": "CLAIM 4 / UNVERIFIED -> [VERDICT]",
+   "claims": [
+    "C4"
+   ]
+  },
+  {
+   "id": 8,
+   "chapter": "Claim 5: the unique swamp alligator",
+   "kind": "body",
+   "est_s": 80,
+   "music": "tension-rise",
+   "narration": "Claim five goes back to the gators, but not the ordinary ones. GameSpot's spawn list puts a unique swamp alligator on the islands of Buckskin Swamp, and one hunting guide lists it too, then marks it unconfirmed itself. If it's real, it should look and act differently from the ten we already swam next to. [RESULT C5: found or not; if found, compare size, behaviour and pelt against claim one's alligators, side by side.]",
+   "on_screen": "Side-by-side comparison card: ordinary alligator (from beat 4) vs the unique one. Scale bar from the same camera distance.",
+   "text": "CLAIM 5 / UNVERIFIED -> [VERDICT]",
+   "claims": [
+    "C5"
+   ]
+  },
+  {
+   "id": 9,
+   "chapter": "Claim 6: the perfect pelt",
+   "kind": "body",
+   "est_s": 60,
+   "music": "curious-pluck",
+   "narration": "Claim six is for anyone grinding Bret Vogel's hunting decks. Pristine pelts need a clean kill with the right weapon. Same species, three weapons, three kills each. Nine pelts. [RESULT C6: show the nine results as a table: weapon by pelt quality. Say whether the claim holds.]",
+   "on_screen": "Results table filling in row by row: weapon | kill 1 | kill 2 | kill 3.",
+   "text": "CLAIM 6 / UNVERIFIED -> [VERDICT]",
+   "claims": [
+    "C6"
+   ]
+  },
+  {
+   "id": 10,
+   "chapter": "Claim 7: the Skunk Ape",
+   "kind": "body",
+   "est_s": 100,
+   "music": "mystery-drone",
+   "narration": "And claim seven. The strangest one. In real Florida, the skunk ape is folklore, a swamp Bigfoot most scientists put down to hoaxes and misidentification. In Leonida, one guide says it's an actual encounter near Cottonmouth Lake. It eats a deer, it disappears if you chase it, and a structure of trees nearby knocks you out. That's three claims in one, from a single source, so we tested each part on its own. [RESULT C7: for each of the three parts - deer, vanishing, tree knockout - say seen, not seen, or partly, and on which night.]",
+   "on_screen": "Three-part checklist on the right (DEER / VANISH / TREE), each ticking or crossing as the footage reaches it. Night swamp, no music for the 5 seconds before any sighting.",
+   "text": "CLAIM 7 / UNVERIFIED -> [VERDICT]",
+   "claims": [
+    "C7"
+   ]
+  },
+  {
+   "id": 11,
+   "chapter": "The scoreboard",
+   "kind": "payoff",
+   "est_s": 45,
+   "music": "resolve",
+   "narration": "So, seven claims. Here's the scoreboard, exactly as the footage came out. [RESULT SUMMARY: read each claim's final label in one short line. Use only the words TESTED, NOT REPRODUCED or STILL UNVERIFIED.] Every location and every attempt count is in the description, so you can check them yourself.",
+   "on_screen": "Scoreboard: 7 rows, claim -> final label, colour-coded. Hold 3 s per row. Description card at the end of the row.",
+   "text": "THE SCOREBOARD",
+   "claims": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7"
+   ]
+  },
+  {
+   "id": 12,
+   "chapter": "The scoreboard",
+   "kind": "close",
+   "est_s": 20,
+   "music": "resolve",
+   "narration": "If you've seen one of these animals do something we didn't, tell us where and when in the comments. The best one gets tested in the next video, with credit.",
+   "on_screen": "End screen: next video slot (left), subscribe (right). Map of Leonida with a blank pin labelled 'YOUR CLAIM?'.",
+   "text": "YOUR CLAIM?",
+   "claims": []
+  }
+ ],
+ "ending_cta": "One ask: send us a claim to test (comment with place and in-game time). Credit promised and given."
+}

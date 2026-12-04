@@ -1,0 +1,223 @@
+"""Long-Form Studio: isolation from the Short-Form Studio, gates, scoring, script rules, analytics separation, skills."""
+import csv
+import json
+import shutil
+import subprocess
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+from unittest import mock
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+from longform import analytics as A  # noqa: E402
+from longform import common as C  # noqa: E402
+from longform import publish as P  # noqa: E402
+from longform import render as R  # noqa: E402
+from longform import research as RS  # noqa: E402
+from longform import scoring  # noqa: E402
+from longform import script as S  # noqa: E402
+from longform import skills  # noqa: E402
+
+HAVE_SKILLS = (skills.SKILLS_DIR / "yt-script" / "hookscore.py").exists()
+HAVE_FFMPEG = shutil.which("ffmpeg") is not None
+
+
+class Sandbox(unittest.TestCase):
+    """Every test writes into a temporary db/longform and manifest, never the real ones."""
+
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp())
+        self.patches = [mock.patch.object(C, "DB", self.tmp / "db"), mock.patch.object(C, "PROJECTS", self.tmp / "db" / "projects"),
+                        mock.patch.object(C, "MANIFEST", self.tmp / "manifest.json"),
+                        mock.patch.object(A, "METRICS", self.tmp / "db" / "metrics.jsonl"),
+                        mock.patch.object(skills, "LOG", self.tmp / "db" / "skill_runs.jsonl"),
+                        mock.patch.object(scoring, "IDEAS", self.tmp / "db" / "ideas.json")]
+        for p in self.patches:
+            p.start()
+
+    def tearDown(self):
+        for p in self.patches:
+            p.stop()
+        shutil.rmtree(self.tmp, ignore_errors=True)
+
+
+def mini_script(**over):
+    s = {"id": "t1", "working_title": "t", "pillar": "B", "format": "experiment", "target_duration": "short", "spoilers": "none",
+         "thesis": "x", "protocol": "p", "chosen_hook": "A", "hooks": [{"id": "A", "text": "h", "score": 1, "band": "WEAK", "formula": "f"}],
+         "claims": [{"id": "C1", "text": "c", "label": "UNVERIFIED", "sources": ["s"], "protocol": "p", "result": None}],
+         "beats": [{"id": i, "chapter": f"ch{i // 2}", "kind": "body", "est_s": 60, "music": "tension-low", "on_screen": "x",
+                    "text": "T", "claims": ["C1"], "narration": "We test it here."} for i in range(1, 8)]}
+    s.update(over)
+    return s
+
+
+class Isolation(Sandbox):
+    def test_refuses_to_write_short_form_files(self):
+        for f in ("queue/manifest.json", "config/publishing.json", "db/metrics.jsonl", "cloud/states.py"):
+            with self.assertRaises(PermissionError):
+                C.save(ROOT / f, {})
+            with self.assertRaises(PermissionError):
+                C.append(ROOT / f, {})
+
+    def test_long_form_queue_is_its_own_file(self):
+        C.upsert({"id": "x", "title": "t"})
+        self.assertTrue(C.MANIFEST.exists())
+        self.assertNotEqual(C.MANIFEST.resolve(), (ROOT / "queue" / "manifest.json").resolve())
+
+    def test_status_machine_refuses_skipping_the_approval(self):
+        C.upsert({"id": "x", "title": "t"})
+        for st in ("RESEARCHED", "SCORED", "SCRIPTED", "PACKAGED", "EDITING", "RENDERED", "QC_PASSED"):
+            C.move("x", st)
+        with self.assertRaises(ValueError):
+            C.move("x", "PUBLISHED")
+        with self.assertRaises(ValueError):
+            C.move("x", "SCHEDULED")
+
+
+class Scoring(Sandbox):
+    def idea(self, **over):
+        r = {c: {"value": 8, "why": ""} for c in scoring.CRITERIA}
+        i = {"id": "i", "title_working": "w", "pillar": "B", "format": "experiment", "topic_words": [], "ratings": r}
+        i.update(over)
+        return i
+
+    def test_hard_reject_wins_over_a_high_score(self):
+        out = scoring.score(self.idea(flags=["pre_launch_speculation"]))
+        self.assertGreater(out["score"], 75)
+        self.assertEqual(out["verdict"], "REJECT")
+
+    def test_research_saturation_overrides_the_hand_rating(self):
+        land = {"saturation": [{"topic": "police / wanted system", "level": "SATURATED", "evidence": "e"}]}
+        with mock.patch.object(RS, "latest", return_value=land):
+            out = scoring.score(self.idea(saturation_topic="police / wanted system"))
+        self.assertEqual(out["ratings"]["saturation_inverse"]["value"], 1.5)
+        self.assertEqual(out["saturation"], "SATURATED")
+
+    def test_one_shared_word_is_not_a_saturation_match(self):
+        land = {"saturation": [{"topic": "NPC lives / following NPCs", "level": "SATURATED", "evidence": "e"}]}
+        with mock.patch.object(RS, "latest", return_value=land):
+            self.assertIsNone(RS.saturation(["weather", "npc"]))
+
+
+class ScriptRules(unittest.TestCase):
+    def test_tested_label_needs_a_filmed_result(self):
+        s = mini_script()
+        s["claims"][0]["label"] = "TESTED"
+        self.assertTrue(any("without a filmed result" in p for p in S.validate(s)["problems"]))
+
+    def test_open_result_blocks_approval_but_is_not_an_error(self):
+        s = mini_script()
+        s["beats"][0]["narration"] = "Ten swims. [RESULT C1: fill]"
+        r = S.validate(s)
+        self.assertTrue(r["ok"])
+        self.assertFalse(r["ready_for_approval"])
+
+    def test_banned_words_and_unlabelled_claims_are_reported(self):
+        s = mini_script()
+        s["beats"][0]["narration"] = "This is insane."
+        s["claims"][0]["label"] = "PROBABLY"
+        probs = " ".join(S.validate(s)["problems"])
+        self.assertIn("insane", probs)
+        self.assertIn("PROBABLY", probs)
+
+    def test_padding_is_refused(self):
+        s = mini_script()
+        for b in s["beats"]:
+            b["est_s"] = 300
+        self.assertTrue(any("never pad" in p for p in S.validate(s)["problems"]))
+
+    def test_unfilled_results_are_spoken_as_pending_only_in_animatics(self):
+        s = mini_script()
+        s["beats"][0]["narration"] = "Ten swims. [RESULT C1: x]"
+        self.assertNotIn("RESULT", S.narration_text(s)[0]["text"])
+        self.assertIn("not been filmed", S.narration_text(s, fill_results=True)[0]["text"])
+
+
+class Publishing(Sandbox):
+    def test_chapter_rules(self):
+        self.assertEqual(P.chapters_ok([{"start_s": 0, "title": "a"}, {"start_s": 30, "title": "b"}, {"start_s": 60, "title": "c"}]), [])
+        self.assertTrue(P.chapters_ok([{"start_s": 5, "title": "a"}]))
+        self.assertTrue(P.chapters_ok([{"start_s": 0, "title": "a"}, {"start_s": 5, "title": "b"}, {"start_s": 60, "title": "c"}]))
+
+    def test_query_test(self):
+        q = P.query_test("We Tested 7 Claims About GTA 6's Animals", "alligators and the black panther", ["gta 6 animals", "gta 6 bigfoot"])
+        self.assertTrue(q[0]["covered"])
+        self.assertEqual(q[1]["missing"], ["bigfoot"])
+
+    def test_upload_refuses_without_approval_and_owner_flag(self):
+        C.upsert({"id": "x", "title": "t", "status": "QC_PASSED"})
+        with mock.patch("requests.post") as post:
+            out = P.upload("x", "none.mp4")
+        self.assertFalse(out["uploaded"])
+        self.assertEqual(len(out["blockers"]), 4)
+        post.assert_not_called()
+
+
+class AnalyticsSeparation(Sandbox):
+    def test_studio_export_keeps_long_form_and_skips_shorts(self):
+        f = self.tmp / "export.csv"
+        with open(f, "w", encoding="utf-8-sig", newline="") as h:
+            w = csv.writer(h)
+            w.writerow(["Contenu", "Titre de la vidéo", "Durée", "Vues", "Pourcentage moyen de vidéo regardé (%)", "Taux de clics sur la miniature (%)"])
+            w.writerow(["Total", "", "", "100", "", ""])
+            w.writerow(["short1", "a short", "31", "900", "55,0", "2,1"])
+            w.writerow(["long1", "a long video", "612", "4000", "41.5", "5.2"])
+        out = A.import_studio(f)
+        self.assertEqual((out["long_form_kept"], out["shorts_skipped"]), (1, 1))
+        rows = C.lines(A.METRICS)
+        self.assertEqual(rows[0]["key"], "long1")
+        self.assertEqual(rows[0]["avg_pct"], 41.5)
+
+    def test_small_groups_are_not_compared(self):
+        C.upsert({"id": "p", "title": "t", "pillar": "B", "format": "experiment", "youtube_id": "v1"})
+        C.append(A.METRICS, {"at": "x", "source": "studio_csv", "key": "v1", "project": "p", "views": 10, "duration_s": 600})
+        g = A.compare()["groups"]["pillar"]["B"]
+        self.assertIn("not enough", g["verdict"])
+
+
+@unittest.skipUnless(HAVE_SKILLS, "yt-* skills not installed on this machine")
+class Skills(Sandbox):
+    def test_hookscore_and_title_lint_run_and_are_logged(self):
+        h = skills.hookscore(["Before you spend another night hunting in GTA 6, watch this.", "A hook."], project="t")
+        self.assertEqual(len(h), 2)
+        self.assertGreaterEqual(h[0]["verdict"], h[1]["verdict"])
+        t = skills.titles(["We Tested 7 Claims About GTA 6's Animals"], "GATOR TEST", project="t")
+        self.assertEqual(t[0]["score"], 100)
+        self.assertEqual({r["status"] for r in skills.runs("t")}, {"executed"})
+
+    def test_retention_skill_reads_a_studio_style_curve(self):
+        f = self.tmp / "retention.csv"   # synthetic curve: an integration check, not an analysis
+        with open(f, "w", newline="") as h:
+            w = csv.writer(h)
+            w.writerow(["Video position (%)", "Absolute audience retention (%)"])
+            for i in range(0, 101, 5):
+                w.writerow([i, 100 - i * 0.5 - (25 if i >= 5 else 0) - (10 if i >= 50 else 0)])
+        out = skills.retention(str(f), duration=600, project="t")
+        self.assertIsNotNone(out)
+        self.assertEqual(skills.runs("t")[-1]["status"], "executed")
+
+    def test_all_eleven_skills_are_mapped_to_stages(self):
+        self.assertEqual(len(skills.REGISTRY), 11)
+        mapped = {k for v in skills.stage_plan().values() for k in v}
+        self.assertEqual(mapped, set(skills.REGISTRY))
+
+
+@unittest.skipUnless(HAVE_FFMPEG, "ffmpeg not installed")
+class RenderPieces(Sandbox):
+    def test_footage_is_mapped_to_its_beat_and_cards_render(self):
+        fd = C.folder("t1") / "footage"
+        fd.mkdir(parents=True)
+        subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", "testsrc=size=1280x720:rate=30", "-t", "1",
+                        str(fd / "beat_2_a.mp4")], check=True)
+        self.assertEqual(len(R.footage_for("t1", 2)), 1)
+        self.assertEqual(R.footage_for("t1", 3), [])
+        png = self.tmp / "c.png"
+        R.card({"chapter": "c", "text": "CLAIM 1 / UNVERIFIED -> [VERDICT]", "on_screen": "x"}, 1, 3, png)
+        from PIL import Image
+        self.assertEqual(Image.open(png).size, (1920, 1080))
+
+
+if __name__ == "__main__":
+    unittest.main()
