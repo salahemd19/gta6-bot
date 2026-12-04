@@ -631949,7 +631949,7 @@
   "is_mature": true,
   "discovered_at": "2026-12-01T02:48:59+00:00",
   "status": "analysed",
-  "authenticity": "category_only",
+  "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -631970,7 +631970,8 @@
   "account_url": "https://kick.com/akroza2k",
   "clip_url": "https://clips.kick.com/clips/2a/clip_01M8QQ6TM0WW46F3ACZ16ZPD87/playlist.m3u8",
   "authenticity_evidence": [
-   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)"
+   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)",
+   "Frame sheet reviewed 2026-12-04"
   ],
   "category": "VIRAL MOMENTS & CHAOS",
   "subcategory": "",
@@ -631991,7 +631992,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-01T04:24:07+00:00",
+  "updated_at": "2026-12-04T02:40:12+00:00",
   "metrics": {
    "motion": 40.2,
    "still": 0.0,
@@ -632028,12 +632029,12 @@
     "french_relevance": "heuristic",
     "category": "heuristic",
     "source_quality": "measured",
-    "originality": "not_assessed",
-    "storytelling": "not_assessed"
+    "originality": "review",
+    "storytelling": "review"
    },
    "coverage": 0.86,
    "model": "v2.0",
-   "reviewed": false
+   "reviewed": true
   },
   "analysis": {
    "start": 4.0,
@@ -632106,16 +632107,16 @@
    "series": "ALERTE LEONIDA",
    "category": "VIRAL MOMENTS & CHAOS",
    "hooks": [
-    "REGARDE JUSQU'À LA FIN",
-    "LE CHAOS TOTAL À LEONIDA",
-    "IL N'AURAIT PAS DÛ FAIRE ÇA"
+    "WHO JUST FELL OUT OF THE RED PLANE?",
+    "WHAT HAPPENS WHEN THE PLANE PASSES THE FIELD?",
+    "CAN ANYONE LAND THIS FALL?"
    ],
-   "best_hook": "REGARDE JUSQU'À LA FIN",
-   "title": "REGARDE JUSQU'À LA FIN 😱 GTA 6",
-   "description": "Un moment repéré en live sur GTA 6. Créateur : @akroza2k (Kick).",
-   "caption": "REGARDE JUSQU'À LA FIN 😱 Tu aurais fait quoi ? Dis-le en commentaire 👇 🎥 @akroza2k #GTA6 #GTA6FR #GTAVI #pourtoi",
+   "best_hook": "WHO JUST FELL OUT OF THE RED PLANE?",
+   "title": "WHO JUST FELL OUT OF THE RED PLANE? 😱 GTA 6",
+   "description": "A character falls from a red plane and lands hard on a road beside a fence. Creator: @akroza2k (Kick).",
+   "caption": "WHO JUST FELL OUT OF THE RED PLANE? 😱 What would you have done? Tell us below 👇 🎥 @akroza2k #GTA6 #GTAVI #fyp",
    "narration": null,
-   "cta": "Tu aurais fait quoi ? Dis-le en commentaire",
+   "cta": "What would you have done? Tell us below",
    "editing": [
     "Cut source 4.00s -> 10.50s (6.5s).",
     "Keep the original voice loud, one big French reaction caption on the peak, punch-in zoom on the burst.",
@@ -632132,11 +632133,12 @@
     ],
     "tiktok": []
    },
-   "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
+   "needs_review": null
   },
   "analysed_at": "2026-12-01T04:08:37+00:00",
   "viral_potential": 7.27,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "category_reviewed": true
  },
  "clip_01M8QQ66J20VM63GYX6EJJ0PFX": {
   "id": "clip_01M8QQ66J20VM63GYX6EJJ0PFX",
@@ -799170,7 +799172,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-03T12:57:47+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -799212,8 +799214,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-03T14:18:11+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-04T02:40:12+00:00",
   "metrics": {
    "motion": 34.9,
    "still": 0.0,
@@ -799369,7 +799371,8 @@
   },
   "analysed_at": "2026-12-03T14:16:45+00:00",
   "viral_potential": 7.4,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8XYHTZJ3G34MAG791AN5CTW": {
   "id": "clip_01M8XYHTZJ3G34MAG791AN5CTW",
@@ -816218,7 +816221,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-03T20:43:59+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -816260,8 +816263,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-03T22:03:18+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-04T02:40:12+00:00",
   "metrics": {
    "motion": 18.4,
    "still": 0.0,
@@ -816391,7 +816394,8 @@
   },
   "analysed_at": "2026-12-03T21:58:15+00:00",
   "viral_potential": 7.28,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8YT4C09411GANDGMX0W2W9Q": {
   "id": "clip_01M8YT4C09411GANDGMX0W2W9Q",
@@ -816752,7 +816756,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-03T20:43:59+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -816794,8 +816798,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-03T22:03:18+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-04T02:40:12+00:00",
   "metrics": {
    "motion": 28.9,
    "still": 0.0,
@@ -816960,7 +816964,8 @@
   },
   "analysed_at": "2026-12-03T21:58:37+00:00",
   "viral_potential": 7.5,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8YT11K8BY6P14ATCJ3P07KR": {
   "id": "clip_01M8YT11K8BY6P14ATCJ3P07KR",
@@ -817444,7 +817449,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-03T20:43:59+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -817486,8 +817491,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-03T22:03:18+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-04T02:40:12+00:00",
   "metrics": {
    "motion": 21.8,
    "still": 0.02,
@@ -817682,7 +817687,8 @@
   },
   "analysed_at": "2026-12-03T22:00:49+00:00",
   "viral_potential": 7.62,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8YSZCTJ53SBQ82WBXC9SYTV": {
   "id": "clip_01M8YSZCTJ53SBQ82WBXC9SYTV",
@@ -819885,7 +819891,7 @@
   "is_mature": true,
   "discovered_at": "2026-12-03T20:44:01+00:00",
   "status": "analysed",
-  "authenticity": "category_only",
+  "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -819906,9 +819912,10 @@
   "account_url": "https://kick.com/filthyvex",
   "clip_url": "https://clips.kick.com/clips/d6/clip_01M8YSB9F0D53CHVKN52WKKFN6/playlist.m3u8",
   "authenticity_evidence": [
-   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)"
+   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)",
+   "Frame sheet reviewed 2026-12-04"
   ],
-  "category": "VIRAL MOMENTS & CHAOS",
+  "category": "RACING & VEHICLES",
   "subcategory": "",
   "description": "360",
   "editorial_notes": "",
@@ -819927,7 +819934,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-03T22:03:18+00:00",
+  "updated_at": "2026-12-04T02:40:13+00:00",
   "metrics": {
    "motion": 21.4,
    "still": 0.0,
@@ -819948,11 +819955,11 @@
    "share_potential": 5.6,
    "clarity": 10.0,
    "french_relevance": 4.0,
-   "category": 8.0,
+   "category": 7.0,
    "source_quality": 6.9,
    "originality": null,
    "storytelling": null,
-   "total": 7.66,
+   "total": 7.61,
    "method": {
     "first_second": "measured",
     "hook_potential": "heuristic",
@@ -819964,12 +819971,12 @@
     "french_relevance": "heuristic",
     "category": "heuristic",
     "source_quality": "measured",
-    "originality": "not_assessed",
-    "storytelling": "not_assessed"
+    "originality": "review",
+    "storytelling": "review"
    },
    "coverage": 0.86,
    "model": "v2.0",
-   "reviewed": false
+   "reviewed": true
   },
   "analysis": {
    "start": 7.5,
@@ -820062,17 +820069,17 @@
   },
   "brief": {
    "treatment": "REACTION",
-   "series": "ALERTE LEONIDA",
-   "category": "VIRAL MOMENTS & CHAOS",
+   "series": "LE BANC D'ESSAI",
+   "category": "RACING & VEHICLES",
    "hooks": [
-    "WATCH UNTIL THE END",
-    "TOTAL CHAOS IN LEONIDA",
-    "HE SHOULD NEVER HAVE DONE THAT"
+    "CAN THE JET SKI LAND THIS JUMP?",
+    "WHY IS THE RIDER UPSIDE DOWN OVER THE BAY?",
+    "WHO WINS THE RACE TO THE YACHT?"
    ],
-   "best_hook": "WATCH UNTIL THE END",
-   "title": "WATCH UNTIL THE END 😱 GTA 6",
-   "description": "A moment spotted live in GTA 6. Creator: @filthyvex (Kick).",
-   "caption": "WATCH UNTIL THE END 😱 What would you have done? Tell us below 👇 🎥 @filthyvex #GTA6 #GTAVI #fyp",
+   "best_hook": "CAN THE JET SKI LAND THIS JUMP?",
+   "title": "CAN THE JET SKI LAND THIS JUMP? 😱 GTA 6",
+   "description": "A rider on a jet ski launches off a ramp and flips through the air near the Miami skyline. Creator: @filthyvex (Kick).",
+   "caption": "CAN THE JET SKI LAND THIS JUMP? 😱 What would you have done? Tell us below 👇 🎥 @filthyvex #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "What would you have done? Tell us below",
    "editing": [
@@ -820091,11 +820098,12 @@
     ],
     "tiktok": []
    },
-   "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
+   "needs_review": null
   },
   "analysed_at": "2026-12-03T22:02:23+00:00",
-  "viral_potential": 7.66,
-  "views_per_hour_recent": 0.0
+  "viral_potential": 7.61,
+  "views_per_hour_recent": 0.0,
+  "category_reviewed": true
  },
  "clip_01M8YSB31NSEJ5Q8JQQF6WKBXP": {
   "id": "clip_01M8YSB31NSEJ5Q8JQQF6WKBXP",
@@ -822277,7 +822285,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-03T23:22:17+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -822319,8 +822327,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-04T00:07:55+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-04T02:40:08+00:00",
   "metrics": {
    "motion": 24.8,
    "still": 0.0,
@@ -822598,7 +822606,8 @@
   },
   "analysed_at": "2026-12-03T23:59:39+00:00",
   "viral_potential": 7.67,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8Z36H4FPJGP808Y18VGTT0Y": {
   "id": "clip_01M8Z36H4FPJGP808Y18VGTT0Y",
@@ -822616,7 +822625,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-03T23:22:17+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -822658,8 +822667,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-04T00:07:55+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-04T02:40:08+00:00",
   "metrics": {
    "motion": 26.9,
    "still": 0.05,
@@ -822836,7 +822845,8 @@
   },
   "analysed_at": "2026-12-03T23:51:52+00:00",
   "viral_potential": 7.96,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8Z32HCJ5J3S06QY1PT5MMHF": {
   "id": "clip_01M8Z32HCJ5J3S06QY1PT5MMHF",
@@ -823957,7 +823967,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-03T23:22:17+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -823999,8 +824009,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-04T00:07:55+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-04T02:40:01+00:00",
   "metrics": {
    "motion": 39.2,
    "still": 0.0,
@@ -824213,7 +824223,8 @@
   },
   "analysed_at": "2026-12-04T00:05:08+00:00",
   "viral_potential": 8.35,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8Z2R122FEP52C5TSVM3VGYX": {
   "id": "clip_01M8Z2R122FEP52C5TSVM3VGYX",
@@ -824635,7 +824646,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-03T23:22:17+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -824677,8 +824688,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-04T00:07:55+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-04T02:40:12+00:00",
   "metrics": {
    "motion": 23.9,
    "still": 0.13,
@@ -824853,7 +824864,8 @@
   },
   "analysed_at": "2026-12-04T00:06:00+00:00",
   "viral_potential": 7.54,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8Z2M0Z1E8CSTSVM66VABD41": {
   "id": "clip_01M8Z2M0Z1E8CSTSVM66VABD41",
@@ -824871,8 +824883,8 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-03T23:22:17+00:00",
-  "status": "analysed",
-  "authenticity": "category_only",
+  "status": "rejected_review",
+  "authenticity": "not_gta6",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -824913,8 +824925,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-04T00:07:55+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-04T02:40:01+00:00",
   "metrics": {
    "motion": 24.2,
    "still": 0.04,
@@ -825099,7 +825111,8 @@
   },
   "analysed_at": "2026-12-04T00:06:13+00:00",
   "viral_potential": 8.36,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8Z2KW1NZH9JHJJMRQ5RGS07": {
   "id": "clip_01M8Z2KW1NZH9JHJJMRQ5RGS07",
@@ -825899,7 +825912,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-03T23:22:17+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -825941,8 +825954,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-04T00:07:55+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-04T02:40:12+00:00",
   "metrics": {
    "motion": 30.5,
    "still": 0.0,
@@ -826077,7 +826090,8 @@
   },
   "analysed_at": "2026-12-03T23:53:32+00:00",
   "viral_potential": 7.65,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8Z2GTCKSH2T030SDW4CHYXD": {
   "id": "clip_01M8Z2GTCKSH2T030SDW4CHYXD",
@@ -826232,7 +826246,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-03T23:22:17+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -826274,8 +826288,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-04T00:07:55+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-04T02:40:01+00:00",
   "metrics": {
    "motion": 31.7,
    "still": 0.0,
@@ -826433,7 +826447,8 @@
   },
   "analysed_at": "2026-12-03T23:50:37+00:00",
   "viral_potential": 8.15,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8Z2DQ6G3KH4XHJ61P32FTSK": {
   "id": "clip_01M8Z2DQ6G3KH4XHJ61P32FTSK",
@@ -826638,7 +826653,7 @@
   "is_mature": true,
   "discovered_at": "2026-12-03T23:22:18+00:00",
   "status": "analysed",
-  "authenticity": "category_only",
+  "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -826659,9 +826674,10 @@
   "account_url": "https://kick.com/volenyun",
   "clip_url": "https://clips.kick.com/clips/89/clip_01M8Z2B0C67KCHDE60399812S6/playlist.m3u8",
   "authenticity_evidence": [
-   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)"
+   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)",
+   "Frame sheet reviewed 2026-12-04"
   ],
-  "category": "VIRAL MOMENTS & CHAOS",
+  "category": "RACING & VEHICLES",
   "subcategory": "",
   "description": "wasted",
   "editorial_notes": "",
@@ -826680,7 +826696,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-04T00:07:55+00:00",
+  "updated_at": "2026-12-04T02:40:13+00:00",
   "metrics": {
    "motion": 28.5,
    "still": 0.0,
@@ -826701,11 +826717,11 @@
    "share_potential": 6.1,
    "clarity": 10.0,
    "french_relevance": 5.0,
-   "category": 8.0,
+   "category": 7.0,
    "source_quality": 9.1,
    "originality": null,
    "storytelling": null,
-   "total": 7.67,
+   "total": 7.63,
    "method": {
     "first_second": "measured",
     "hook_potential": "heuristic",
@@ -826717,12 +826733,12 @@
     "french_relevance": "heuristic",
     "category": "heuristic",
     "source_quality": "measured",
-    "originality": "not_assessed",
-    "storytelling": "not_assessed"
+    "originality": "review",
+    "storytelling": "review"
    },
    "coverage": 0.86,
    "model": "v2.0",
-   "reviewed": false
+   "reviewed": true
   },
   "analysis": {
    "start": 11.5,
@@ -826783,17 +826799,17 @@
   },
   "brief": {
    "treatment": "REACTION",
-   "series": "ALERTE LEONIDA",
-   "category": "VIRAL MOMENTS & CHAOS",
+   "series": "LE BANC D'ESSAI",
+   "category": "RACING & VEHICLES",
    "hooks": [
-    "WATCH UNTIL THE END",
-    "TOTAL CHAOS IN LEONIDA",
-    "HE SHOULD NEVER HAVE DONE THAT"
+    "WHERE DID THE PURPLE SUPERCAR END UP?",
+    "CAN ANY DRIVER SURVIVE THIS ROAD?",
+    "WHAT STOPPED THE SUPERCAR SO FAST?"
    ],
-   "best_hook": "WATCH UNTIL THE END",
-   "title": "WATCH UNTIL THE END 😱 GTA 6",
-   "description": "A moment spotted live in GTA 6. Creator: @volenyun (Kick).",
-   "caption": "WATCH UNTIL THE END 😱 Had you seen it already? Answer below 👇 🎥 @volenyun #GTA6 #GTAVI #fyp",
+   "best_hook": "WHERE DID THE PURPLE SUPERCAR END UP?",
+   "title": "WHERE DID THE PURPLE SUPERCAR END UP? 😱 GTA 6",
+   "description": "A purple supercar speeds down a city road and crashes, throwing the driver onto the asphalt before the wasted screen. Creator: @volenyun (Kick).",
+   "caption": "WHERE DID THE PURPLE SUPERCAR END UP? 😱 Had you seen it already? Answer below 👇 🎥 @volenyun #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "Had you seen it already? Answer below",
    "editing": [
@@ -826812,11 +826828,12 @@
     ],
     "tiktok": []
    },
-   "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
+   "needs_review": null
   },
   "analysed_at": "2026-12-03T23:52:23+00:00",
-  "viral_potential": 7.67,
-  "views_per_hour_recent": 0.0
+  "viral_potential": 7.63,
+  "views_per_hour_recent": 0.0,
+  "category_reviewed": true
  },
  "clip_01M8Z2ADFBTNXFTTT68TCFM2JV": {
   "id": "clip_01M8Z2ADFBTNXFTTT68TCFM2JV",
@@ -827606,7 +827623,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-03T23:22:18+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -827648,8 +827665,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-04T00:07:55+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-04T02:40:12+00:00",
   "metrics": {
    "motion": 13.1,
    "still": 0.1,
@@ -827871,7 +827888,8 @@
   },
   "analysed_at": "2026-12-03T23:53:09+00:00",
   "viral_potential": 7.54,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8Z25EX0E30KVFXQ84X0DQ9Q": {
   "id": "clip_01M8Z25EX0E30KVFXQ84X0DQ9Q",
@@ -829985,8 +830003,8 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-03T23:22:19+00:00",
-  "status": "analysed",
-  "authenticity": "category_only",
+  "status": "rejected_review",
+  "authenticity": "not_gta6",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -830027,8 +830045,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-04T00:07:55+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-04T02:40:08+00:00",
   "metrics": {
    "motion": 33.5,
    "still": 0.0,
@@ -830169,7 +830187,8 @@
   },
   "analysed_at": "2026-12-03T23:49:18+00:00",
   "viral_potential": 7.88,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8Z1R4KTDDJ90GA5W4TSWGA0": {
   "id": "clip_01M8Z1R4KTDDJ90GA5W4TSWGA0",
@@ -830476,7 +830495,7 @@
   "is_mature": true,
   "discovered_at": "2026-12-03T23:22:19+00:00",
   "status": "analysed",
-  "authenticity": "category_only",
+  "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -830497,7 +830516,8 @@
   "account_url": "https://kick.com/gavin_croghan",
   "clip_url": "https://clips.kick.com/clips/b3/clip_01M8Z1NE4HP6F80NEN3XR9RHK4/playlist.m3u8",
   "authenticity_evidence": [
-   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)"
+   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)",
+   "Frame sheet reviewed 2026-12-04"
   ],
   "category": "VIRAL MOMENTS & CHAOS",
   "subcategory": "",
@@ -830518,7 +830538,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-04T00:07:55+00:00",
+  "updated_at": "2026-12-04T02:40:01+00:00",
   "metrics": {
    "motion": 21.1,
    "still": 0.0,
@@ -830555,12 +830575,12 @@
     "french_relevance": "heuristic",
     "category": "heuristic",
     "source_quality": "measured",
-    "originality": "not_assessed",
-    "storytelling": "not_assessed"
+    "originality": "review",
+    "storytelling": "review"
    },
    "coverage": 0.86,
    "model": "v2.0",
-   "reviewed": false
+   "reviewed": true
   },
   "analysis": {
    "start": 8.5,
@@ -830633,14 +830653,14 @@
    "series": "ALERTE LEONIDA",
    "category": "VIRAL MOMENTS & CHAOS",
    "hooks": [
-    "WATCH UNTIL THE END",
-    "TOTAL CHAOS IN LEONIDA",
-    "HE SHOULD NEVER HAVE DONE THAT"
+    "WHY ARE THE TRUCKS FLYING OFF THE BRIDGE?",
+    "DOES THIS BRIDGE EVEN CONNECT?",
+    "WHO MADE IT ACROSS: THE TRUCKS OR THE BRIDGE?"
    ],
-   "best_hook": "WATCH UNTIL THE END",
-   "title": "WATCH UNTIL THE END 😱 GTA 6",
-   "description": "A moment spotted live in GTA 6. Creator: @gavin_croghan (Kick).",
-   "caption": "WATCH UNTIL THE END 😱 Rate this moment out of 10 👇 🎥 @gavin_croghan #GTA6 #GTAVI #fyp",
+   "best_hook": "WHY ARE THE TRUCKS FLYING OFF THE BRIDGE?",
+   "title": "WHY ARE THE TRUCKS FLYING OFF THE BRIDGE? 😱 GTA 6",
+   "description": "Pickup trucks fly off a bridge and tumble through the air over the sea. Creator: @gavin_croghan (Kick).",
+   "caption": "WHY ARE THE TRUCKS FLYING OFF THE BRIDGE? 😱 Rate this moment out of 10 👇 🎥 @gavin_croghan #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "Rate this moment out of 10",
    "editing": [
@@ -830659,11 +830679,12 @@
     ],
     "tiktok": []
    },
-   "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
+   "needs_review": null
   },
   "analysed_at": "2026-12-03T23:53:43+00:00",
   "viral_potential": 8.04,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "category_reviewed": true
  },
  "clip_01M8Z1MWNPDQSK7HWT93CWT4D1": {
   "id": "clip_01M8Z1MWNPDQSK7HWT93CWT4D1",
@@ -832344,8 +832365,8 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-03T23:22:19+00:00",
-  "status": "analysed",
-  "authenticity": "category_only",
+  "status": "rejected_review",
+  "authenticity": "not_gta6",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -832386,8 +832407,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-04T00:07:55+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-04T02:40:12+00:00",
   "metrics": {
    "motion": 21.5,
    "still": 0.09,
@@ -832544,7 +832565,8 @@
   },
   "analysed_at": "2026-12-03T23:57:11+00:00",
   "viral_potential": 7.29,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8Z15XC6PRX43ME0T6FWBMM6": {
   "id": "clip_01M8Z15XC6PRX43ME0T6FWBMM6",
@@ -833938,7 +833960,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-03T23:22:19+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -833980,8 +834002,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-04T00:07:55+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-04T02:40:12+00:00",
   "metrics": {
    "motion": 24.2,
    "still": 0.0,
@@ -834183,7 +834205,8 @@
   },
   "analysed_at": "2026-12-04T00:03:57+00:00",
   "viral_potential": 7.59,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M8Z10TW8X3XNFJ53S1ZHCPT6": {
   "id": "clip_01M8Z10TW8X3XNFJ53S1ZHCPT6",

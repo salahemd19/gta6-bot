@@ -3991,5 +3991,183 @@
    "fight_or_crime": false
   },
   "by": "Cloud Claude review 2026-12-03"
+ },
+ "VCI-dccbc3e747": {
+  "verdict": "reject",
+  "reason": "streamer parachute and 'Eliminado' screen, looks like a different game/mode, not GTA 6",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-e378da4453": {
+  "verdict": "reject",
+  "reason": "real-life facecam, no game footage",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-01fca2300d": {
+  "verdict": "reject",
+  "reason": "calm running along rail tracks, nothing happens",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-b5aea04a5b": {
+  "verdict": "keep",
+  "action_en": "Pickup trucks fly off a bridge and tumble through the air over the sea.",
+  "hooks_en": [
+   "WHY ARE THE TRUCKS FLYING OFF THE BRIDGE?",
+   "DOES THIS BRIDGE EVEN CONNECT?",
+   "WHO MADE IT ACROSS: THE TRUCKS OR THE BRIDGE?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 6,
+  "window": [
+   6.5,
+   14.5
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-2275a766a5": {
+  "verdict": "reject",
+  "reason": "sniper scope shooting people, mostly nothing happens",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-2210aa03cf": {
+  "verdict": "reject",
+  "reason": "modded older game HUD and RAGE billboard, not GTA 6",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-4027507640": {
+  "verdict": "reject",
+  "reason": "street fight between women, violence on people",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-457a85c85f": {
+  "verdict": "keep",
+  "action_en": "A purple supercar speeds down a city road and crashes, throwing the driver onto the asphalt before the wasted screen.",
+  "hooks_en": [
+   "WHERE DID THE PURPLE SUPERCAR END UP?",
+   "CAN ANY DRIVER SURVIVE THIS ROAD?",
+   "WHAT STOPPED THE SUPERCAR SO FAST?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 6,
+  "window": [
+   8,
+   14.5
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-2b3bbfb2fe": {
+  "verdict": "keep",
+  "action_en": "A rider on a jet ski launches off a ramp and flips through the air near the Miami skyline.",
+  "hooks_en": [
+   "CAN THE JET SKI LAND THIS JUMP?",
+   "WHY IS THE RIDER UPSIDE DOWN OVER THE BAY?",
+   "WHO WINS THE RACE TO THE YACHT?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 7,
+  "window": [
+   1.5,
+   9
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-15b3b00a1e": {
+  "verdict": "reject",
+  "reason": "motorbike ride then parkour on highway, nothing clear happens",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-998391acf1": {
+  "verdict": "reject",
+  "reason": "jewelry store robbery with a gun, calm and crime",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-10d2071663": {
+  "verdict": "reject",
+  "reason": "calm walking carrying a tire",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-d8f1a4b854": {
+  "verdict": "reject",
+  "reason": "car showcase and map screen",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-89005bb34b": {
+  "verdict": "reject",
+  "reason": "clothes shop with near nudity, menus, cutscene",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-1fc365b52e": {
+  "verdict": "reject",
+  "reason": "police arrest with weapons, busted screen",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-c19e215a6e": {
+  "verdict": "reject",
+  "reason": "calm bicycle ride, nothing happens",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-af68399caa": {
+  "verdict": "reject",
+  "reason": "real-life facecam, not GTA 6 footage",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-e23ff3e3c7": {
+  "verdict": "reject",
+  "reason": "calm driving, nothing happens",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-9fdcd4d4ce": {
+  "verdict": "keep",
+  "action_en": "A character falls from a red plane and lands hard on a road beside a fence.",
+  "hooks_en": [
+   "WHO JUST FELL OUT OF THE RED PLANE?",
+   "WHAT HAPPENS WHEN THE PLANE PASSES THE FIELD?",
+   "CAN ANYONE LAND THIS FALL?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 5,
+  "window": [
+   4,
+   11
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-04"
  }
 }
