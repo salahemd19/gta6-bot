@@ -131,3 +131,4 @@
 {"at": "2026-12-04T11:20:40+00:00", "item": "vci-20261204-092832", "issue": 38, "platform": "tiktok", "state": "ANALYTICS_PENDING", "evidence": "public link, no statistics yet: https://www.tiktok.com/@vicecity_intel1/video/7715388404422233366", "from": "READY_FOR_REVIEW", "anomaly": true}
 {"at": "2026-12-04T12:26:44+00:00", "item": "vci-20261204-122309", "issue": 40, "platform": "youtube", "state": "READY_FOR_REVIEW", "evidence": "waiting for the owner", "from": null}
 {"at": "2026-12-04T12:26:44+00:00", "item": "vci-20261204-122309", "issue": 40, "platform": "tiktok", "state": "READY_FOR_REVIEW", "evidence": "waiting for the owner", "from": null}
+{"at": "2026-12-04T14:35:36+00:00", "item": "20261126-1033-ac7ionman-clip01", "issue": 3, "platform": "youtube", "state": "COMPLETED", "evidence": "public link and 7-day check recorded: https://youtube.com/shorts/KDS7LLUlRWA", "from": "ANALYTICS_PENDING"}

@@ -4506,5 +4506,163 @@
    "fight_or_crime": false
   },
   "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-c11b77a514": {
+  "verdict": "reject",
+  "reason": "calm bike ride with map screens, facecam",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-20010a5195": {
+  "verdict": "reject",
+  "reason": "not GTA 6, another shooter game",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-6b9c3d3bf0": {
+  "verdict": "reject",
+  "reason": "unclear street scene, nothing readable happens",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-e8cc6d63e7": {
+  "verdict": "reject",
+  "reason": "real-life footage, not GTA 6",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-1ebbf2c4ec": {
+  "verdict": "reject",
+  "reason": "dark flickering shop scene with a gun, unreadable",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-80324615c8": {
+  "verdict": "reject",
+  "reason": "calm looting and walking, nothing happens",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-847a92bbfa": {
+  "verdict": "reject",
+  "reason": "facecam stream, calm night driving",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-b8907f56db": {
+  "verdict": "reject",
+  "reason": "story cutscene",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-918608d437": {
+  "verdict": "reject",
+  "reason": "streamer facecam, no gameplay moment",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-b6dc006466": {
+  "verdict": "reject",
+  "reason": "street fight on a person, facecam, unclear",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-f526eb0106": {
+  "verdict": "reject",
+  "reason": "calm swimming, near-nude character, no clear moment",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-c7b60b31c7": {
+  "verdict": "reject",
+  "reason": "not GTA 6, TV show footage",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-d2b990f6ef": {
+  "verdict": "reject",
+  "reason": "calm night driving, unclear game",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-f88304ca8a": {
+  "verdict": "reject",
+  "reason": "dark, no clear readable beat",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-56351f9489": {
+  "verdict": "reject",
+  "reason": "nightclub dancing, sexual content",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-8be4508989": {
+  "verdict": "reject",
+  "reason": "map and menu screens, car showcase",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-26fd72a1bc": {
+  "verdict": "keep",
+  "action_en": "A dirt-bike rider races on a dusty track among buggies and trucks while a vehicle flies through the air.",
+  "hooks_en": [
+   "WHAT IS FLYING OVER THE DIRT TRACK?",
+   "BIKES OR BUGGIES: WHO LEADS THE PACK?",
+   "WHO SURVIVES THIS DIRT RACE?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 6,
+  "window": [
+   2,
+   9
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-173905f631": {
+  "verdict": "keep",
+  "action_en": "A red sports car races through the city and swerves onto railroad tracks as a train arrives.",
+  "hooks_en": [
+   "WHAT IS THE RED CAR DOING ON THE TRACKS?",
+   "RED CAR OR TRAIN: WHO MOVES FIRST?",
+   "DID THE RED CAR SEE THE TRAIN?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 7,
+  "window": [
+   15.5,
+   22
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-8803f3d8f7": {
+  "verdict": "keep",
+  "action_en": "A red car drives through a rainy street, spins out and ends up wrecked.",
+  "hooks_en": [
+   "WHAT DID THE RED CAR HIT IN THE RAIN?",
+   "WHERE WAS THE RED CAR GOING?",
+   "RAIN OR SPEED: WHAT CAUSED THIS?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 6,
+  "window": [
+   11.5,
+   18
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-04"
  }
 }
