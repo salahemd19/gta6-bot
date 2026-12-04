@@ -19,10 +19,10 @@
    "error": null
   },
   "analytics_collect": {
-   "failures": 0,
+   "failures": 1,
    "last_ok": "2026-12-04T07:53:01+00:00",
-   "result": "97 YouTube readings; YouTube Analytics refused (403): authorise the yt-analytics.readonly scope, or import the Studio CSV (TikTok needs a CSV import)",
-   "error": null
+   "result": "failed",
+   "error": "400 Client Error: Bad Request for url: https://oauth2.googleapis.com/token"
   },
   "analytics_report": {
    "failures": 0,
@@ -59,32 +59,32 @@
   "radar.yml": {
    "name": "Discovery radar",
    "health": "ok",
-   "age_h": 0.4,
+   "age_h": 0.9,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47294564078"
   },
   "engine.yml": {
    "name": "Ingest and analysis",
    "health": "ok",
-   "age_h": 1.1,
+   "age_h": 1.6,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47288612006"
   },
   "backup.yml": {
    "name": "Database backup",
    "health": "ok",
-   "age_h": 4.1,
+   "age_h": 4.6,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47266072924"
   },
   "post.yml": {
    "name": "Publisher",
    "health": "ok",
-   "age_h": 0.5,
+   "age_h": 1.0,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47293966854"
   },
   "telegram.yml": {
    "name": "Telegram approvals",
    "health": "ok",
-   "age_h": 1.0,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47289264917"
+   "age_h": 0.2,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47300739979"
   }
  },
  "alerts": [
