@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-03T11:41+00:00",
+ "generated": "2026-12-04T00:25+00:00",
  "platforms": {
   "youtube": {
-   "videos": 145,
+   "videos": 147,
    "measured_24h": 20,
    "median_24h": 185.0,
-   "median_latest_views": 366,
-   "median_like_rate_pct": 1.7,
+   "median_latest_views": 361.0,
+   "median_like_rate_pct": 1.69,
    "views_per_follower_median": 6.08,
    "top_share_of_views": 0.02,
    "not_collected": [
@@ -361,15 +361,49 @@
     }
    ],
    "status": "collecting"
+  },
+  {
+   "id": "hook-style",
+   "platform": "youtube",
+   "dimension": "hook_style",
+   "question": "Question/matchup hook or statement hook: which holds viewers longer?",
+   "started": "2026-12-03",
+   "arms": [],
+   "status": "collecting"
+  },
+  {
+   "id": "english-audio",
+   "platform": "tiktok",
+   "dimension": "audio",
+   "question": "Streamer audio + subtitles + music at 15% or less, or the same clip with English voice-over?",
+   "started": "2026-12-03",
+   "arms": [],
+   "status": "collecting"
   }
  ],
  "scoring": "Score weights are not changed automatically: needs at least 30 published factory videos with 24 h views.",
  "recent": [
   {
    "platform": "youtube",
+   "title": "Which GTA 6 chaos moment wins? Ranking 2",
+   "published_at": "2026-12-03T19:04:33Z",
+   "views": 0,
+   "views_24h": null,
+   "item": "vci-20261203-190001"
+  },
+  {
+   "platform": "youtube",
+   "title": "Which GTA 6 vehicle moment wins? Ranking 2",
+   "published_at": "2026-12-03T19:03:34Z",
+   "views": 2,
+   "views_24h": null,
+   "item": "vci-20261203-185856"
+  },
+  {
+   "platform": "youtube",
    "title": "3 INSANE GTA 6 STUNTS RANKED 😱 #Shorts",
    "published_at": "2026-12-03T10:52:40Z",
-   "views": 0,
+   "views": 109,
    "views_24h": null,
    "item": "vci-20261203-103343"
   },
@@ -377,7 +411,7 @@
    "platform": "youtube",
    "title": "LE PICK-UP DÉCOLLE SUR L'AUTOROUTE 😱 GTA 6 #Shorts",
    "published_at": "2026-12-03T09:38:36Z",
-   "views": 0,
+   "views": 117,
    "views_24h": null,
    "item": "vci-20261202-095016"
   },
@@ -385,7 +419,7 @@
    "platform": "youtube",
    "title": "ELLE SE CRASHE SUR L'AUTOROUTE ! 😱 GTA 6 #Shorts",
    "published_at": "2026-12-03T09:37:51Z",
-   "views": 0,
+   "views": 198,
    "views_24h": null,
    "item": "vci-20261201-162042"
   },
@@ -393,7 +427,7 @@
    "platform": "youtube",
    "title": "LA VOITURE PREND FEU EN PLEINE COURSE 😱 GTA 6 #Shorts",
    "published_at": "2026-12-03T09:37:04Z",
-   "views": 0,
+   "views": 37,
    "views_24h": null,
    "item": "vci-20261130-172219"
   },
@@ -401,7 +435,7 @@
    "platform": "youtube",
    "title": "IL TAMPONNE UN PICK-UP EN PLEIN CARREFOUR 😱 GTA 6 #Shorts",
    "published_at": "2026-12-03T09:36:16Z",
-   "views": 1,
+   "views": 44,
    "views_24h": null,
    "item": "vci-20261130-131850"
   },
@@ -409,7 +443,7 @@
    "platform": "youtube",
    "title": "FUSILLADE DE NUIT AVEC LA POLICE 😱 GTA 6 #Shorts",
    "published_at": "2026-12-03T09:35:28Z",
-   "views": 3,
+   "views": 77,
    "views_24h": null,
    "item": "vci-20261129-041721"
   },
@@ -417,7 +451,7 @@
    "platform": "youtube",
    "title": "LA MOTO SLALOME ENTRE LES VOITURES 😱 GTA 6 #Shorts",
    "published_at": "2026-12-03T09:34:29Z",
-   "views": 1,
+   "views": 73,
    "views_24h": null,
    "item": "vci-20261128-191407"
   },
@@ -425,7 +459,7 @@
    "platform": "youtube",
    "title": "LA VOITURE ROSE PERCUTE UNE AUTRE 😱 GTA 6 #Shorts",
    "published_at": "2026-12-03T09:33:25Z",
-   "views": 0,
+   "views": 42,
    "views_24h": null,
    "item": "vci-20261128-160344"
   },
@@ -433,7 +467,7 @@
    "platform": "youtube",
    "title": "FUSILLADE DANS UNE CASSE AUTO 😱 GTA 6 #Shorts",
    "published_at": "2026-12-02T11:32:01Z",
-   "views": 530,
+   "views": 549,
    "views_24h": 530,
    "item": "vci-20261130-131632"
   },
@@ -449,7 +483,7 @@
    "platform": "youtube",
    "title": "UN CAMION ÉCRASE SA VOITURE 😱 GTA 6 #Shorts",
    "published_at": "2026-12-01T11:31:13Z",
-   "views": 497,
+   "views": 502,
    "views_24h": 469,
    "item": "vci-20261130-084500"
   },
@@ -457,7 +491,7 @@
    "platform": "youtube",
    "title": "BRAQUAGE DE SUPÉRETTE EN PLEIN JOUR 😱 GTA 6 #Shorts",
    "published_at": "2026-11-30T20:55:29Z",
-   "views": 577,
+   "views": 578,
    "views_24h": 288,
    "item": "vci-20261130-084639"
   },
@@ -465,7 +499,7 @@
    "platform": "youtube",
    "title": "BRAQUAGE : ÇA EXPLOSE ! 😱 GTA 6 #Shorts",
    "published_at": "2026-11-30T19:45:39Z",
-   "views": 78,
+   "views": 81,
    "views_24h": 79,
    "item": "vci-20261128-013722"
   },
@@ -497,7 +531,7 @@
    "platform": "youtube",
    "title": "UNE VOITURE PREND FEU EN PLEINE RUE 😱 GTA 6 #Shorts",
    "published_at": "2026-11-30T11:30:21Z",
-   "views": 948,
+   "views": 965,
    "views_24h": 90,
    "item": "vci-20261128-082345"
   },
@@ -537,7 +571,7 @@
    "platform": "youtube",
    "title": "LE BRAQUAGE DE LA BIJOUTERIE 😱 GTA 6 #Shorts",
    "published_at": "2026-11-27T18:40:01Z",
-   "views": 978,
+   "views": 979,
    "views_24h": 890,
    "item": "vci-20261127-100525"
   },
@@ -548,22 +582,6 @@
    "views": 467,
    "views_24h": 456,
    "item": "vci-20261127-100652"
-  },
-  {
-   "platform": "youtube",
-   "title": "CARNAGE CHEZ LE CONCESSIONNAIRE 😱 ac7ionman sur GTA 6",
-   "published_at": "2026-11-27T14:05:07Z",
-   "views": 85,
-   "views_24h": 56,
-   "item": "20261126-1033-ac7ionman-clip01"
-  },
-  {
-   "platform": "youtube",
-   "title": "FUSILLADE DE NUIT DANS L'ENTREPÔT 🔫 razzgo sur GTA 6",
-   "published_at": "2026-11-27T11:30:38Z",
-   "views": 49,
-   "views_24h": 37,
-   "item": "20261126-1009-razzgo-clip02"
   }
  ]
 }

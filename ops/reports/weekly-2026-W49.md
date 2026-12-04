@@ -1,9 +1,9 @@
-# VICECITY INTEL — Weekly report (2026-12-03)
+# VICECITY INTEL — Weekly report (2026-12-04)
 
 ## Youtube
-- Videos published in the last 7 days with data: 32
-- Median 24 h views: 185 (n=20)
-- Most viewed: TOP 3 PIRES FAILS SUR GTA 6 😂 le numéro 1 est une catastrophe (1604)
+- Videos published in the last 7 days with data: 27
+- Median 24 h views: 224 (n=14)
+- Most viewed: TOP 3 MOMENTS LES PLUS FOUS SUR GTA 6 🤯 le numéro 1 est irréel (1031)
 - Not collected: shares, impressions, avg_watch_s, retention, completion, rewatches, followers_gained
 
 ## Tiktok
@@ -23,5 +23,7 @@
 - youtube-window: readable (evening n=9, outside windows n=11)
 - youtube-format: collecting (top n=4, top3 n=12, top5 n=1)
 - youtube-length: collecting (under 20 s n=12)
+- hook-style: collecting (no data)
+- english-audio: collecting (no data)
 
 Medians only; no result here proves a cause, and nothing guarantees reach.
