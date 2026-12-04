@@ -50,6 +50,8 @@ def sentence(text):
     return t[:1].upper() + t[1:].lower().replace("gta", "GTA") if t.isupper() else t
 
 
+BRIDGE = ["Wait for it", "Watch the end", "Look closely"]  # second on-screen beat at ~2.3 s, where viewers start to leave
+
 NOUN = {"RACING & VEHICLES": "vehicle", "VIRAL MOMENTS & CHAOS": "chaos", "MAP & SECRET DISCOVERIES": "map",
         "CHEATS, TIPS & MONEY": "cheat", "CHALLENGES & EXPERIMENTS": "challenge", "LEONIDA LIFE & DETAILS": "Leonida"}
 

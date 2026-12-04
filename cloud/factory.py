@@ -422,10 +422,16 @@ def produce(ids, name=None, tpl_name=None, media=None, test=False):
     main = revs[ids[-1]]
     hook = packaging.best_hook(lang.hooks(revs[ids[0]]))
     if single:
-        lines = [(0.15, hook.capitalize()), (2.6, lang.action(main)), (total - 2.1, tpl["cta"])]
+        lines = [(0.15, hook.capitalize()), (2.1, lang.action(main)), (total - 2.1, tpl["cta"])]  # 2.1: see retention note below
     else:
         lines = [(s["at"] + (0.15 if i == 0 else 0.35), f"{lang.s('number', n=s['rank'])} {packaging.best_hook(lang.hooks(revs[s['content_id']])).capitalize()}")
                  for i, s in enumerate(segs)] + [(total - 2.1, tpl["cta"])]
+        if lang.code() == "en":  # re-hook inside each moment (see retention note below)
+            lines += [(s["at"] + 2.3, packaging.BRIDGE[i % len(packaging.BRIDGE)]) for i, s in enumerate(segs)]
+            lines.sort()
+    # Retention note (YouTube Analytics, 45 Shorts, 3 Dec 2026): viewers hold above 100% for the first 10% of a Short, then lose
+    # about 40% of the audience between 10% and 30% (about 1.5-4 s of a 13 s Short) - exactly when the hook text has gone and
+    # nothing new is promised. So a second on-screen beat now lands at about 2-2.5 s of every moment.
     voices, subs, dropped, spoken, free = [], [], [], [], 0.0
     for i, (at, text) in enumerate(lines):
         at = max(at, free)
