@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T12:26+00:00",
+ "generated": "2026-12-04T12:31+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -153,19 +153,6 @@
   }
  },
  "blocked": [],
- "waiting_approval": [
-  {
-   "id": "vci-20261204-122309",
-   "platform": "youtube",
-   "issue": 40,
-   "title": "Which GTA 6 vehicle moment wins? Ranking 3"
-  },
-  {
-   "id": "vci-20261204-122309",
-   "platform": "tiktok",
-   "issue": 40,
-   "title": "Which GTA 6 vehicle moment wins? Ranking 3"
-  }
- ],
+ "waiting_approval": [],
  "missed": []
 }
