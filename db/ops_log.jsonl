@@ -738,3 +738,4 @@
 {"at": "2026-12-04T07:52:59+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
 {"at": "2026-12-04T07:53:01+00:00", "job": "analytics_collect", "result": "ok", "detail": "97 YouTube readings; YouTube Analytics refused (403): authorise the yt-analytics.readonly scope, or import the Studio CSV (TikTok needs a CSV import)"}
 {"at": "2026-12-04T07:53:01+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
+{"at": "2026-12-04T08:29:22+00:00", "job": "calendar", "result": "ok", "detail": "youtube 0/2 today | tiktok 0/2 today"}
