@@ -1,0 +1,467 @@
+{
+ "at": "2026-12-04T11:08:09+00:00",
+ "ideas": [
+  {
+   "id": "lf001",
+   "title_working": "Leonida's wildlife, tested",
+   "pillar": "B",
+   "format": "investigation",
+   "duration": "standard",
+   "topic_words": [
+    "wildlife",
+    "behaviour",
+    "tests",
+    "alligator",
+    "animals"
+   ],
+   "angle": "Seven claims the internet makes about GTA VI's animals, each labelled and tested on camera under a stated protocol. Verdicts only from our own footage.",
+   "new_value": "Nobody has tested wildlife behaviour at scale: the only alligator myth-test found had 83 views, while animal videos pull 210k-2.5M.",
+   "ratings": {
+    "audience_interest": {
+     "value": 8,
+     "why": "animal videos: 2.5M, 425k, 236k, 210k in two weeks"
+    },
+    "novelty": {
+     "value": 9,
+     "why": "behaviour TESTS essentially absent"
+    },
+    "search_demand": {
+     "value": 6,
+     "why": "'gta 6 animals' / 'alligator' searched; not as big as police"
+    },
+    "saturation_inverse": {
+     "value": 10.0,
+     "why": "research says OPEN: Demand: Maya 'we need to talk about animals' 2.5M, Kramer '100 Different Animals' 210k, Dan Allen Bigfoot 425k, Insite '"
+    },
+    "entertainment": {
+     "value": 8,
+     "why": "escalating tests, animal chaos is inherently watchable"
+    },
+    "visual": {
+     "value": 9,
+     "why": "gators, panthers, swamp at night"
+    },
+    "genuine_value": {
+     "value": 8,
+     "why": "tells players what actually works: where, when, how animals react"
+    },
+    "evidence": {
+     "value": 7,
+     "why": "Rockstar 170+ species figure; spawn claims checkable by playing"
+    },
+    "production_ease": {
+     "value": 5,
+     "why": "needs ~6-10 h of capture in the swamp and park"
+    }
+   },
+   "saturation_topic": "wildlife behaviour TESTS",
+   "score": 81.0,
+   "verdict": "PRIORITY",
+   "reject_reasons": [],
+   "saturation": "OPEN"
+  },
+  {
+   "id": "lf-004-leonida-real-florida",
+   "title_working": "Leonida vs real Florida wildlife: what Rockstar got right",
+   "pillar": "D",
+   "format": "comparison",
+   "duration": "standard",
+   "topic_words": [
+    "wildlife",
+    "realism",
+    "florida",
+    "animals"
+   ],
+   "angle": "Invasive species (iguanas, cane toads, macaques) and alligators in-game vs documented real behaviour.",
+   "new_value": "Realism comparisons exist for cities, not for ecology.",
+   "ratings": {
+    "audience_interest": {
+     "value": 7,
+     "why": "crossover audience"
+    },
+    "novelty": {
+     "value": 8,
+     "why": "ecology angle unused"
+    },
+    "search_demand": {
+     "value": 5,
+     "why": "weak search"
+    },
+    "saturation_inverse": {
+     "value": 9,
+     "why": "see research"
+    },
+    "entertainment": {
+     "value": 6,
+     "why": ""
+    },
+    "visual": {
+     "value": 8,
+     "why": ""
+    },
+    "genuine_value": {
+     "value": 7,
+     "why": "educational"
+    },
+    "evidence": {
+     "value": 7,
+     "why": "real-world sources plentiful"
+    },
+    "production_ease": {
+     "value": 5,
+     "why": "capture + archive research"
+    }
+   },
+   "score": 71.5,
+   "verdict": "BACKLOG",
+   "reject_reasons": [],
+   "saturation": "NO EVIDENCE"
+  },
+  {
+   "id": "lf-002-undocumented-patch",
+   "title_working": "What patch 1.003 changed that the notes don't say",
+   "pillar": "G",
+   "format": "comparison",
+   "duration": "short",
+   "topic_words": [
+    "undocumented",
+    "changes"
+   ],
+   "angle": "Before/after tests of behaviour NOT in the 117-fix notes, using pre-patch footage already in the Short-Form clip library.",
+   "new_value": "Rundowns are saturated; undocumented changes are not (Ombri Files 4.8k).",
+   "ratings": {
+    "audience_interest": {
+     "value": 7,
+     "why": "patch videos 2.4M/716k/700k"
+    },
+    "novelty": {
+     "value": 6,
+     "why": "one small channel already started"
+    },
+    "search_demand": {
+     "value": 8,
+     "why": "'gta 6 update' is a live query"
+    },
+    "saturation_inverse": {
+     "value": 6,
+     "why": "rundowns saturated (TGG 2.4M...), undocumented-change tests are not (Ombri Files 4.8k): rated by hand"
+    },
+    "entertainment": {
+     "value": 5,
+     "why": "comparison"
+    },
+    "visual": {
+     "value": 6,
+     "why": "split screens"
+    },
+    "genuine_value": {
+     "value": 8,
+     "why": "tells players what to expect"
+    },
+    "evidence": {
+     "value": 6,
+     "why": "needs pre-patch captures with known settings"
+    },
+    "production_ease": {
+     "value": 5,
+     "why": "depends on pre-patch footage"
+    }
+   },
+   "score": 64.0,
+   "verdict": "BACKLOG",
+   "reject_reasons": [],
+   "saturation": "NO EVIDENCE"
+  },
+  {
+   "id": "lf-008-hurricane-weather-tests",
+   "title_working": "Does weather change how Leonida behaves? Tested",
+   "pillar": "B",
+   "format": "experiment",
+   "duration": "short",
+   "topic_words": [
+    "weather",
+    "experiment",
+    "rain"
+   ],
+   "angle": "Same street, same time, rain vs clear: traffic density, NPC shelter behaviour, police response, wildlife.",
+   "new_value": "Weather videos are visual showcases (GameV rain 17k), not tests. The 1.003 notes mention weather that would not change - verify the fix too.",
+   "ratings": {
+    "audience_interest": {
+     "value": 6,
+     "why": ""
+    },
+    "novelty": {
+     "value": 8,
+     "why": "no tests found"
+    },
+    "search_demand": {
+     "value": 4,
+     "why": "low"
+    },
+    "saturation_inverse": {
+     "value": 5,
+     "why": "no research evidence yet: rated by hand"
+    },
+    "entertainment": {
+     "value": 6,
+     "why": ""
+    },
+    "visual": {
+     "value": 9,
+     "why": "storms"
+    },
+    "genuine_value": {
+     "value": 6,
+     "why": ""
+    },
+    "evidence": {
+     "value": 7,
+     "why": "fully testable by us"
+    },
+    "production_ease": {
+     "value": 6,
+     "why": "weather control needed"
+    }
+   },
+   "score": 63.5,
+   "verdict": "BACKLOG",
+   "reject_reasons": [],
+   "saturation": "NO EVIDENCE"
+  },
+  {
+   "id": "lf-003-skunk-ape-investigation",
+   "title_working": "The Skunk Ape: what triggers it, tested",
+   "pillar": "H",
+   "format": "community-mystery",
+   "duration": "short",
+   "topic_words": [
+    "skunk",
+    "ape",
+    "bigfoot",
+    "easter",
+    "mystery"
+   ],
+   "angle": "A single-source community claim (deer feeding, vanishing, knockout tree) tested condition by condition, crediting the guide.",
+   "new_value": "Bigfoot videos show WHERE; nobody tests WHAT triggers it.",
+   "ratings": {
+    "audience_interest": {
+     "value": 8,
+     "why": "Dan Allen Bigfoot 425k"
+    },
+    "novelty": {
+     "value": 6,
+     "why": "location covered, conditions not"
+    },
+    "search_demand": {
+     "value": 7,
+     "why": "'gta 6 bigfoot' searched"
+    },
+    "saturation_inverse": {
+     "value": 5,
+     "why": "no research evidence yet: rated by hand"
+    },
+    "entertainment": {
+     "value": 8,
+     "why": "cryptid hunt"
+    },
+    "visual": {
+     "value": 7,
+     "why": "night swamp"
+    },
+    "genuine_value": {
+     "value": 6,
+     "why": "niche"
+    },
+    "evidence": {
+     "value": 4,
+     "why": "single source; may not reproduce"
+    },
+    "production_ease": {
+     "value": 4,
+     "why": "random encounter, many nights"
+    }
+   },
+   "score": 62.5,
+   "verdict": "BACKLOG",
+   "reject_reasons": [],
+   "saturation": "NO EVIDENCE"
+  },
+  {
+   "id": "lf-007-story-missables",
+   "title_working": "Story moments you can miss forever (SPOILERS)",
+   "pillar": "E",
+   "format": "deep-dive",
+   "duration": "long",
+   "topic_words": [
+    "story",
+    "missable",
+    "spoilers",
+    "choices"
+   ],
+   "angle": "Missable dialogue, optional scenes and choice consequences, chapter by chapter, spoiler-labelled.",
+   "new_value": "Our best Short was a story explainer (1,709 views, 69.8 %); missables need a full playthrough to verify.",
+   "ratings": {
+    "audience_interest": {
+     "value": 8,
+     "why": "story Short was our #1"
+    },
+    "novelty": {
+     "value": 6,
+     "why": "'things I wish I knew before chapter 3' exists (61k)"
+    },
+    "search_demand": {
+     "value": 7,
+     "why": ""
+    },
+    "saturation_inverse": {
+     "value": 5,
+     "why": "no research evidence yet: rated by hand"
+    },
+    "entertainment": {
+     "value": 6,
+     "why": ""
+    },
+    "visual": {
+     "value": 6,
+     "why": ""
+    },
+    "genuine_value": {
+     "value": 8,
+     "why": ""
+    },
+    "evidence": {
+     "value": 5,
+     "why": "must verify each on a save"
+    },
+    "production_ease": {
+     "value": 3,
+     "why": "multiple saves, many hours"
+    }
+   },
+   "score": 62.0,
+   "verdict": "BACKLOG",
+   "reject_reasons": [],
+   "saturation": "NO EVIDENCE"
+  },
+  {
+   "id": "lf-005-wanted-system-explained",
+   "title_working": "GTA 6 wanted system explained",
+   "pillar": "B",
+   "format": "deep-dive",
+   "duration": "standard",
+   "topic_words": [
+    "police",
+    "wanted",
+    "system"
+   ],
+   "flags": [],
+   "angle": "Generic explainer.",
+   "new_value": "None: Camodo 1.4M, TheProfessional 53k, Cynic x2 already did it.",
+   "ratings": {
+    "audience_interest": {
+     "value": 9,
+     "why": "huge"
+    },
+    "novelty": {
+     "value": 2,
+     "why": "done many times"
+    },
+    "search_demand": {
+     "value": 9,
+     "why": "top query"
+    },
+    "saturation_inverse": {
+     "value": 1.5,
+     "why": "research says SATURATED: 8+ videos above 100k in 14 days: NextGenPlayz 2.40M, GameV tank 1.53M, Camodo 1.40M, IGN 784k, Cynic 183k+176k, Unchaine"
+    },
+    "entertainment": {
+     "value": 6,
+     "why": ""
+    },
+    "visual": {
+     "value": 7,
+     "why": ""
+    },
+    "genuine_value": {
+     "value": 3,
+     "why": "repeats others"
+    },
+    "evidence": {
+     "value": 5,
+     "why": "guides contradict"
+    },
+    "production_ease": {
+     "value": 6,
+     "why": ""
+    }
+   },
+   "saturation_topic": "police / wanted system",
+   "score": 51.8,
+   "verdict": "REJECT",
+   "reject_reasons": [],
+   "saturation": "SATURATED"
+  },
+  {
+   "id": "lf-006-trailer-2-breakdown",
+   "title_working": "Trailer 2 details you missed",
+   "pillar": "A",
+   "format": "ranked",
+   "duration": "short",
+   "topic_words": [
+    "trailer",
+    "speculation"
+   ],
+   "flags": [
+    "outdated",
+    "pre_launch_speculation"
+   ],
+   "angle": "Pre-launch trailer analysis.",
+   "new_value": "None - the game is out; players can see the real thing.",
+   "ratings": {
+    "audience_interest": {
+     "value": 3,
+     "why": "post-launch interest collapsed"
+    },
+    "novelty": {
+     "value": 1,
+     "why": ""
+    },
+    "search_demand": {
+     "value": 3,
+     "why": ""
+    },
+    "saturation_inverse": {
+     "value": 2,
+     "why": ""
+    },
+    "entertainment": {
+     "value": 4,
+     "why": ""
+    },
+    "visual": {
+     "value": 6,
+     "why": ""
+    },
+    "genuine_value": {
+     "value": 1,
+     "why": ""
+    },
+    "evidence": {
+     "value": 6,
+     "why": ""
+    },
+    "production_ease": {
+     "value": 8,
+     "why": ""
+    }
+   },
+   "score": 33.0,
+   "verdict": "REJECT",
+   "reject_reasons": [
+    "outdated",
+    "pre_launch_speculation"
+   ],
+   "saturation": "NO EVIDENCE"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "_note": "Long-form production queue. Separate from queue/manifest.json (Shorts).",
+ "projects": [
+  {
+   "id": "lf001",
+   "title": "We Tested 7 Claims About GTA 6's Animals",
+   "pillar": "B",
+   "format": "investigation",
+   "status": "FOOTAGE_NEEDED",
+   "history": [
+    {
+     "at": "2026-12-04T10:50:45+00:00",
+     "status": "IDEA",
+     "note": "created"
+    },
+    {
+     "at": "2026-12-04T10:50:45+00:00",
+     "status": "RESEARCHED",
+     "note": "landscape_20261204 + yt-viral + yt-audit"
+    },
+    {
+     "at": "2026-12-04T10:50:45+00:00",
+     "status": "SCORED",
+     "note": "81.0/100 PRIORITY"
+    },
+    {
+     "at": "2026-12-04T10:50:45+00:00",
+     "status": "SCRIPTED",
+     "note": "script.json validated; hooks via hookscore"
+    },
+    {
+     "at": "2026-12-04T11:08:24+00:00",
+     "status": "PACKAGED",
+     "note": "package.json checks passed"
+    },
+    {
+     "at": "2026-12-04T11:08:35+00:00",
+     "status": "FOOTAGE_NEEDED",
+     "note": "animatic rendered, QC passed (8/8); 8 [RESULT] slots need capture"
+    }
+   ]
+  }
+ ]
+}

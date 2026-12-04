@@ -1,0 +1,507 @@
+{
+ "id": "lf001",
+ "at": "2026-12-04T11:14:06+00:00",
+ "file": "db\\longform\\projects\\lf001\\r\\lf001_animatic.mp4",
+ "animatic": true,
+ "duration_s": 268.33,
+ "voice_sources": [
+  "sapi (draft voice)"
+ ],
+ "captions": "whisper",
+ "music_bed": "vci-night-drive.mp3",
+ "timeline": [
+  {
+   "beat": 1,
+   "start": 0.0,
+   "dur": 9.03,
+   "voice": "C:\\Users\\salah\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\d05877e7-d8b7-4d46-add8-762d1e85744c\\fd3c3ca3-0917-4c14-a588-f45441897f24\\scratch-2026-12-04-ed270c\\gta6-longform\\db\\longform\\projects\\lf001\\r\\vo\\b01.wav",
+   "source": "sapi (draft voice)"
+  },
+  {
+   "beat": 2,
+   "start": 9.03,
+   "dur": 26.74,
+   "voice": "C:\\Users\\salah\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\d05877e7-d8b7-4d46-add8-762d1e85744c\\fd3c3ca3-0917-4c14-a588-f45441897f24\\scratch-2026-12-04-ed270c\\gta6-longform\\db\\longform\\projects\\lf001\\r\\vo\\b02.wav",
+   "source": "sapi (draft voice)"
+  },
+  {
+   "beat": 3,
+   "start": 35.77,
+   "dur": 22.99,
+   "voice": "C:\\Users\\salah\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\d05877e7-d8b7-4d46-add8-762d1e85744c\\fd3c3ca3-0917-4c14-a588-f45441897f24\\scratch-2026-12-04-ed270c\\gta6-longform\\db\\longform\\projects\\lf001\\r\\vo\\b03.wav",
+   "source": "sapi (draft voice)"
+  },
+  {
+   "beat": 4,
+   "start": 58.76,
+   "dur": 26.27,
+   "voice": "C:\\Users\\salah\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\d05877e7-d8b7-4d46-add8-762d1e85744c\\fd3c3ca3-0917-4c14-a588-f45441897f24\\scratch-2026-12-04-ed270c\\gta6-longform\\db\\longform\\projects\\lf001\\r\\vo\\b04.wav",
+   "source": "sapi (draft voice)"
+  },
+  {
+   "beat": 5,
+   "start": 85.03,
+   "dur": 27.2,
+   "voice": "C:\\Users\\salah\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\d05877e7-d8b7-4d46-add8-762d1e85744c\\fd3c3ca3-0917-4c14-a588-f45441897f24\\scratch-2026-12-04-ed270c\\gta6-longform\\db\\longform\\projects\\lf001\\r\\vo\\b05.wav",
+   "source": "sapi (draft voice)"
+  },
+  {
+   "beat": 6,
+   "start": 112.23,
+   "dur": 26.82,
+   "voice": "C:\\Users\\salah\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\d05877e7-d8b7-4d46-add8-762d1e85744c\\fd3c3ca3-0917-4c14-a588-f45441897f24\\scratch-2026-12-04-ed270c\\gta6-longform\\db\\longform\\projects\\lf001\\r\\vo\\b06.wav",
+   "source": "sapi (draft voice)"
+  },
+  {
+   "beat": 7,
+   "start": 139.05,
+   "dur": 20.99,
+   "voice": "C:\\Users\\salah\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\d05877e7-d8b7-4d46-add8-762d1e85744c\\fd3c3ca3-0917-4c14-a588-f45441897f24\\scratch-2026-12-04-ed270c\\gta6-longform\\db\\longform\\projects\\lf001\\r\\vo\\b07.wav",
+   "source": "sapi (draft voice)"
+  },
+  {
+   "beat": 8,
+   "start": 160.04,
+   "dur": 25.54,
+   "voice": "C:\\Users\\salah\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\d05877e7-d8b7-4d46-add8-762d1e85744c\\fd3c3ca3-0917-4c14-a588-f45441897f24\\scratch-2026-12-04-ed270c\\gta6-longform\\db\\longform\\projects\\lf001\\r\\vo\\b08.wav",
+   "source": "sapi (draft voice)"
+  },
+  {
+   "beat": 9,
+   "start": 185.58,
+   "dur": 18.98,
+   "voice": "C:\\Users\\salah\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\d05877e7-d8b7-4d46-add8-762d1e85744c\\fd3c3ca3-0917-4c14-a588-f45441897f24\\scratch-2026-12-04-ed270c\\gta6-longform\\db\\longform\\projects\\lf001\\r\\vo\\b09.wav",
+   "source": "sapi (draft voice)"
+  },
+  {
+   "beat": 10,
+   "start": 204.56,
+   "dur": 35.01,
+   "voice": "C:\\Users\\salah\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\d05877e7-d8b7-4d46-add8-762d1e85744c\\fd3c3ca3-0917-4c14-a588-f45441897f24\\scratch-2026-12-04-ed270c\\gta6-longform\\db\\longform\\projects\\lf001\\r\\vo\\b10.wav",
+   "source": "sapi (draft voice)"
+  },
+  {
+   "beat": 11,
+   "start": 239.57,
+   "dur": 17.73,
+   "voice": "C:\\Users\\salah\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\d05877e7-d8b7-4d46-add8-762d1e85744c\\fd3c3ca3-0917-4c14-a588-f45441897f24\\scratch-2026-12-04-ed270c\\gta6-longform\\db\\longform\\projects\\lf001\\r\\vo\\b11.wav",
+   "source": "sapi (draft voice)"
+  },
+  {
+   "beat": 12,
+   "start": 257.3,
+   "dur": 11.03,
+   "voice": "C:\\Users\\salah\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\d05877e7-d8b7-4d46-add8-762d1e85744c\\fd3c3ca3-0917-4c14-a588-f45441897f24\\scratch-2026-12-04-ed270c\\gta6-longform\\db\\longform\\projects\\lf001\\r\\vo\\b12.wav",
+   "source": "sapi (draft voice)"
+  }
+ ],
+ "chapters": [
+  {
+   "start_s": 0,
+   "title": "Seven claims, one swamp"
+  },
+  {
+   "start_s": 36,
+   "title": "The rules"
+  },
+  {
+   "start_s": 59,
+   "title": "Claim 1: gators hunt swimmers"
+  },
+  {
+   "start_s": 85,
+   "title": "Claim 2: Florida's invaders"
+  },
+  {
+   "start_s": 112,
+   "title": "Claim 3: animals vs animals"
+  },
+  {
+   "start_s": 139,
+   "title": "Claim 4: the black panther"
+  },
+  {
+   "start_s": 160,
+   "title": "Claim 5: the unique swamp alligator"
+  },
+  {
+   "start_s": 186,
+   "title": "Claim 6: the perfect pelt"
+  },
+  {
+   "start_s": 205,
+   "title": "Claim 7: the Skunk Ape"
+  },
+  {
+   "start_s": 240,
+   "title": "The scoreboard"
+  }
+ ],
+ "yt_chapters": {
+  "valid": true,
+  "chapters": [
+   {
+    "start": 0.0,
+    "label": "0:00",
+    "draft_title": "Animal Every Guide",
+    "seconds": 35.62
+   },
+   {
+    "start": 35.62,
+    "label": "0:35",
+    "draft_title": "Claim Community Label",
+    "seconds": 23.24
+   },
+   {
+    "start": 58.86,
+    "label": "0:58",
+    "draft_title": "Swim Gators Trailer",
+    "seconds": 26.24
+   },
+   {
+    "start": 85.1,
+    "label": "1:25",
+    "draft_title": "Three Real Claim",
+    "seconds": 27.26
+   },
+   {
+    "start": 112.36,
+    "label": "1:52",
+    "draft_title": "React Started Iguana",
+    "seconds": 26.68
+   },
+   {
+    "start": 139.04,
+    "label": "2:19",
+    "draft_title": "Guides Claim Panther",
+    "seconds": 21.02
+   },
+   {
+    "start": 160.06,
+    "label": "2:40",
+    "draft_title": "Swam List Swamp",
+    "seconds": 25.46
+   },
+   {
+    "start": 185.52,
+    "label": "3:05",
+    "draft_title": "Kill Weapon Three",
+    "seconds": 19.22
+   },
+   {
+    "start": 204.74,
+    "label": "3:24",
+    "draft_title": "Test Near Claim",
+    "seconds": 34.82
+   },
+   {
+    "start": 239.56,
+    "label": "3:59",
+    "draft_title": "Every Test Best",
+    "seconds": 26.96
+   }
+  ]
+ },
+ "yt_edit": {
+  "source": "C:\\Users\\salah\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\d05877e7-d8b7-4d46-add8-762d1e85744c\\fd3c3ca3-0917-4c14-a588-f45441897f24\\scratch-2026-12-04-ed270c\\gta6-longform\\db\\longform\\projects\\lf001\\r\\narration.srt",
+  "duration": 266.52,
+  "cuts": [
+   {
+    "kind": "DEAD",
+    "start": 7.44,
+    "end": 8.9,
+    "why": "2.06s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 13.7,
+    "end": 13.94,
+    "why": "0.84s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 16.4,
+    "end": 16.52,
+    "why": "0.72s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 20.44,
+    "end": 20.68,
+    "why": "0.84s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 34.36,
+    "end": 35.32,
+    "why": "1.56s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 36.88,
+    "end": 37.12,
+    "why": "0.84s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 45.7,
+    "end": 45.96,
+    "why": "0.86s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 57.32,
+    "end": 58.56,
+    "why": "1.84s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 60.12,
+    "end": 60.36,
+    "why": "0.84s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 65.44,
+    "end": 65.78,
+    "why": "0.94s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 70.88,
+    "end": 71.1,
+    "why": "0.82s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 75.34,
+    "end": 75.48,
+    "why": "0.74s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 79.56,
+    "end": 79.9,
+    "why": "0.94s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 83.54,
+    "end": 84.8,
+    "why": "1.86s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 89.0,
+    "end": 89.24,
+    "why": "0.84s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 93.26,
+    "end": 93.44,
+    "why": "0.78s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 99.2,
+    "end": 99.58,
+    "why": "0.98s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 103.48,
+    "end": 103.84,
+    "why": "0.96s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 106.7,
+    "end": 107.0,
+    "why": "0.90s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 110.72,
+    "end": 112.06,
+    "why": "1.94s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 123.88,
+    "end": 124.16,
+    "why": "0.88s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 125.72,
+    "end": 125.82,
+    "why": "0.70s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 127.82,
+    "end": 127.9,
+    "why": "0.68s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 133.64,
+    "end": 133.88,
+    "why": "0.84s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 137.56,
+    "end": 138.74,
+    "why": "1.78s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 145.2,
+    "end": 145.36,
+    "why": "0.76s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 147.84,
+    "end": 148.04,
+    "why": "0.80s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 151.0,
+    "end": 151.2,
+    "why": "0.80s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 154.54,
+    "end": 154.8,
+    "why": "0.86s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 158.56,
+    "end": 159.76,
+    "why": "1.80s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 164.5,
+    "end": 164.56,
+    "why": "0.66s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 174.52,
+    "end": 174.56,
+    "why": "0.64s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 180.14,
+    "end": 180.38,
+    "why": "0.84s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 184.12,
+    "end": 185.22,
+    "why": "1.70s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 189.56,
+    "end": 189.62,
+    "why": "0.66s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 193.06,
+    "end": 193.38,
+    "why": "0.92s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 197.46,
+    "end": 197.78,
+    "why": "0.92s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 199.16,
+    "end": 199.22,
+    "why": "0.66s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 203.1,
+    "end": 204.44,
+    "why": "1.94s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 216.48,
+    "end": 216.54,
+    "why": "0.66s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 221.78,
+    "end": 221.96,
+    "why": "0.78s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 234.18,
+    "end": 234.46,
+    "why": "0.88s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 238.08,
+    "end": 239.26,
+    "why": "1.78s gap"
+   },
+   {
+    "kind": "FILLER",
+    "start": 239.56,
+    "end": 240.2,
+    "why": "So,"
+   },
+   {
+    "kind": "DEAD",
+    "start": 241.88,
+    "end": 242.12,
+    "why": "0.84s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 246.04,
+    "end": 246.34,
+    "why": "0.90s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 249.98,
+    "end": 250.12,
+    "why": "0.74s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 255.72,
+    "end": 257.0,
+    "why": "1.88s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 262.66,
+    "end": 262.96,
+    "why": "0.90s gap"
+   }
+  ],
+  "removed": 22.14,
+  "out": 244.38
+ }
+}

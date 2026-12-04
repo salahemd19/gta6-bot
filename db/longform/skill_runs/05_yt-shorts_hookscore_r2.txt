@@ -1,0 +1,58 @@
+
+  Three animals in GTA 6 should not live in Florida. Can you name them before we find them?
+  ------------------------------------------------------------------------
+    SPECIFICITY   74  ##############
+    ADDRESS       46  #########
+    STAKES        62  ############
+    CURIOSITY     59  ###########
+    BREVITY      100  ####################
+    VERDICT       59  WORKABLE
+    formula      The Question  (1 pattern matched)
+    weakest      ADDRESS - say 'you' in the first six words
+
+  Before you hunt the GTA 6 black panther, watch this: the guides and the wiki don't agree it exists.
+  ------------------------------------------------------------------------
+    SPECIFICITY   62  ############
+    ADDRESS       76  ###############
+    STAKES        62  ############
+    CURIOSITY     41  ########
+    BREVITY      100  ####################
+    VERDICT       57  WORKABLE
+    formula      The Warning  (1 pattern matched)
+    weakest      CURIOSITY - cut the half of the sentence that answers itself
+
+  You swim past alligators in GTA 6 all the time. Here's what happens when you swim right up to one.
+  ------------------------------------------------------------------------
+    SPECIFICITY   68  #############
+    ADDRESS       96  ###################
+    STAKES        36  #######
+    CURIOSITY     41  ########
+    BREVITY      100  ####################
+    VERDICT       55  WORKABLE
+    formula      Unclassified  (no formula matched - that is usually a summary, not a hook)
+    weakest      STAKES - name what it costs them to keep doing it the current way
+
+  You've seen GTA 6's Skunk Ape rumour. Here's what happened when we tested all three parts of it.
+  ------------------------------------------------------------------------
+    SPECIFICITY   74  ##############
+    ADDRESS       76  ###############
+    STAKES        36  #######
+    CURIOSITY     41  ########
+    BREVITY      100  ####################
+    VERDICT       54  WEAK
+    formula      Unclassified  (no formula matched - that is usually a summary, not a hook)
+    weakest      STAKES - name what it costs them to keep doing it the current way
+
+  You might be ruining your GTA 6 pelts with the wrong weapon. We tested three on the same animal.
+  ------------------------------------------------------------------------
+    SPECIFICITY   68  #############
+    ADDRESS       96  ###################
+    STAKES        36  #######
+    CURIOSITY     24  ####
+    BREVITY      100  ####################
+    VERDICT       48  WEAK
+    formula      Unclassified  (no formula matched - that is usually a summary, not a hook)
+    weakest      CURIOSITY - cut the half of the sentence that answers itself
+
+  winner: Three animals in GTA 6 should not live in Florida. Can you name them before we find them?  (59, WORKABLE)
+

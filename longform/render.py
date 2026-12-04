@@ -1,0 +1,261 @@
+"""Long-form editing plan, 16:9 render and quality control (independent of cloud/factory.py, which is 9:16).
+
+edit_plan(pid)  -> edit_plan.json: per beat the footage to capture, overlays, transition, music section, sfx,
+                   target length in the final cut; it maps any capture dropped in projects/<id>/footage/ to its beat.
+render(pid)     -> r/<id>_animatic.mp4 (or _final.mp4 when every beat has footage and every [RESULT] is filled):
+                   cards or footage per beat, slow push-in, voice per beat, whisper captions (ASS, burned in),
+                   music bed ducked under the voice, chapter transition sfx, EBU R128 loudness to -14 LUFS.
+qc(pid)         -> r/qc.json: resolution, fps, duration, audio present, integrated loudness and true peak, black
+                   segments, open results, frames extracted for a person to look at. Animatics never pass as finals.
+"""
+import json
+import re
+import subprocess
+import wave
+from pathlib import Path
+
+from PIL import Image, ImageDraw
+
+from . import common as C
+from . import music as M
+from . import narrate as N
+from . import script as S
+from . import skills
+from .thumbs import font, hexrgb
+
+LABEL_COL = {"CONFIRMED": "cyan", "TESTED": "white", "COMMUNITY": "magenta", "UNVERIFIED": "amber"}
+BED = C.ROOT / "music" / "original" / "vci-night-drive.mp3"   # channel-owned original, APPROVED for YouTube
+SFX = C.ROOT / "music" / "sfx" / "vci_transition.wav"
+
+
+def rdir(pid):
+    d = C.folder(pid) / "r"
+    d.mkdir(parents=True, exist_ok=True)
+    return d
+
+
+def footage_for(pid, beat):
+    fd = C.folder(pid) / "footage"
+    return sorted(str(p) for p in fd.glob(f"beat_{beat}_*.mp4")) + sorted(str(p) for p in fd.glob(f"beat_{beat}.mp4")) if fd.exists() else []
+
+
+def edit_plan(pid):
+    s = S.load(pid)
+    mp = M.plan(s)
+    cue_of = {b: sec for sec in mp["sections"] for b in sec["beats"]}
+    beats, prev_ch = [], None
+    for b in s["beats"]:
+        new_ch = b["chapter"] != prev_ch
+        prev_ch = b["chapter"]
+        sec = cue_of.get(b["id"], {})
+        beats.append({
+            "beat": b["id"], "chapter": b["chapter"], "kind": b["kind"], "final_cut_target_s": b.get("est_s"),
+            "capture": b["on_screen"], "overlay_text": b.get("text"), "claims": b.get("claims", []),
+            "transition_in": "chapter card 0.6 s + transition sfx" if new_ch and b["id"] != 1 else ("cold open, hard cut" if b["id"] == 1 else "straight cut on action"),
+            "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
+            "map": "animated pin on the Leonida map" if re.search(r"map|pin", b["on_screen"], re.I) else None,
+            "music": {"cue": b.get("music"), "track_options": [t["id"] for t in sec.get("tracks", [])], "brief": sec.get("audio_library_brief")},
+            "sfx": ["vci-transition"] if new_ch and b["id"] != 1 else [],
+            "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
+            "footage_files": footage_for(pid, b["id"]),
+            "results_open": bool(S.RESULT.search(b["narration"]))})
+    plan = {"id": pid, "at": C.now(), "frame": "1920x1080 30 fps", "beats": beats, "music": mp,
+            "audio_mix": {"voice": "-14 LUFS integrated after mix", "music_under_voice_db": C.cfg()["render"]["music_db_under_voice"],
+                          "ducking": "sidechain on the voice, 250 ms release", "true_peak": C.cfg()["render"]["loudness_tp"]},
+            "missing_footage": [x["beat"] for x in beats if not x["footage_files"]],
+            "open_results": [x["beat"] for x in beats if x["results_open"]]}
+    C.save(C.folder(pid) / "edit_plan.json", plan)
+    return plan
+
+
+def card(b, chapter_no, total, path, animatic=True):
+    brand = C.cfg()["brand"]
+    W, H = 1920, 1080
+    im = Image.new("RGB", (W, H))
+    d = ImageDraw.Draw(im, "RGBA")
+    for y in range(H):
+        t = y / H
+        d.line([(0, y), (W, y)], fill=(int(7 + 12 * t), int(6 + 26 * t), int(16 + 14 * (1 - t))))
+    cyan, mag, white, amber = (hexrgb(brand[k]) for k in ("cyan", "magenta", "white", "amber"))
+    d.rectangle((0, 0, 14, H), fill=cyan + (255,))
+    d.text((70, 60), f"{chapter_no:02d} / {total:02d}   {b['chapter'].upper()}", font=font(44), fill=cyan + (255,))
+    big = (b.get("text") or "").replace("[VERDICT]", "VERDICT PENDING")
+    size = 120
+    while size > 50 and d.textbbox((0, 0), big, font=font(size))[2] > W - 200:
+        size -= 6
+    d.text((W // 2, H // 2 - 80), big, font=font(size), fill=white + (255,), anchor="mm", stroke_width=6, stroke_fill=(0, 0, 0, 255))
+    for i, lab in enumerate(re.findall(r"[/-]\s*(CONFIRMED|TESTED|COMMUNITY|UNVERIFIED)", big)):  # explicit labels only
+        col = {"cyan": cyan, "white": white, "magenta": mag, "amber": amber}[LABEL_COL[lab]]
+        d.rounded_rectangle((W // 2 - 220 + i * 460, H // 2 + 20, W // 2 + 220 + i * 460, H // 2 + 90), 14, fill=col + (230,))
+        d.text((W // 2 + i * 460, H // 2 + 55), lab, font=font(46), fill=(5, 5, 12, 255), anchor="mm")
+    if animatic:
+        d.rounded_rectangle((70, H - 330, W - 70, H - 200), 16, fill=(255, 255, 255, 16), outline=(255, 255, 255, 60), width=2)
+        cap = "FOOTAGE TO CAPTURE: " + b["on_screen"]
+        f = font(30)
+        lines, cur = [], ""
+        for w in cap.split():
+            if d.textbbox((0, 0), cur + " " + w, font=f)[2] > W - 200:
+                lines.append(cur)
+                cur = w
+            else:
+                cur = (cur + " " + w).strip()
+        lines.append(cur)
+        for i, ln in enumerate(lines[:3]):
+            d.text((100, H - 315 + i * 38), ln, font=f, fill=(210, 215, 235, 230))
+        d.text((W - 70, 60), "ANIMATIC - NOT FOR UPLOAD", font=font(40), fill=amber + (255,), anchor="ra")
+    logo = C.ROOT / "docs" / "logo.jpg"
+    if logo.exists():
+        im.paste(Image.open(logo).convert("RGB").resize((96, 96)), (W - 166, H - 136))
+    im.save(path)
+
+
+def _probe(f):
+    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type,width,height,r_frame_rate:format=duration",
+                        "-of", "json", str(f)], capture_output=True, text=True)
+    return json.loads(r.stdout or "{}")
+
+
+def _ass(cues, path):
+    head = ("[Script Info]\nScriptType: v4.00+\nPlayResX: 1920\nPlayResY: 1080\n\n[V4+ Styles]\n"
+            "Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV\n"
+            "Style: Cap,Bahnschrift,52,&H00FFFFFF,&H00000000,&H64000000,1,1,4,1,2,200,200,40\n\n[Events]\n"
+            "Format: Layer, Start, End, Style, Text\n")
+
+    def t(x):
+        cs = int(round(x * 100))
+        return f"{cs // 360000}:{cs % 360000 // 6000:02d}:{cs % 6000 // 100:02d}.{cs % 100:02d}"
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(head)
+        for a, b, txt in cues:
+            f.write(f"Dialogue: 0,{t(a)},{t(b)},Cap,{txt.replace(chr(10), ' ')}\n")
+
+
+def render(pid, quality="final"):
+    s = S.load(pid)
+    plan = edit_plan(pid)
+    animatic = bool(plan["missing_footage"] or plan["open_results"])
+    out = rdir(pid)
+    voices = N.voice_beats(pid, fill_results=True)
+    chapters = []
+    timeline, t = [], 0.0
+    seen = []
+    for b, v in zip(s["beats"], voices):
+        if b["chapter"] not in seen:
+            seen.append(b["chapter"])
+            chapters.append({"start_s": round(t), "title": b["chapter"]})
+        dur = max(4.0, v["seconds"] + 1.2)
+        timeline.append({"beat": b["id"], "start": round(t, 3), "dur": round(dur, 3), "voice": v["file"], "source": v["source"]})
+        t += dur
+    total = t
+    seg_list = out / "segments.txt"
+    crf = str(C.cfg()["render"]["crf"])
+    with open(seg_list, "w", encoding="utf-8") as sl:
+        for b, tl in zip(s["beats"], timeline):
+            seg = out / f"s{b['id']:02d}.mp4"
+            files = footage_for(pid, b["id"])
+            dur = f"{tl['dur']:.3f}"
+            if files:
+                N.ffmpeg("-stream_loop", "-1", "-i", files[0], "-t", dur, "-an", "-vf",
+                         "scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30,format=yuv420p",
+                         "-c:v", "libx264", "-preset", "veryfast", "-crf", crf, seg)
+            else:
+                png = out / f"c{b['id']:02d}.png"
+                card(b, seen.index(b["chapter"]) + 1, len(seen), png, animatic)
+                frames = max(1, int(round(tl["dur"] * 30)))
+                # centred 5 % push-in over the beat (zoompan keeps the frame centred; a moving crop would pan)
+                N.ffmpeg("-i", png, "-vf", f"zoompan=z='1+0.05*on/{frames}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
+                         f":d={frames}:s=1920x1080:fps=30,format=yuv420p", "-frames:v", frames,
+                         "-c:v", "libx264", "-preset", "veryfast", "-crf", crf, seg)
+            sl.write(f"file '{seg.name}'\n")
+    N.ffmpeg("-f", "concat", "-safe", "0", "-i", seg_list.name, "-c", "copy", "video.mp4", cwd=out)
+    # narration: each beat's voice padded to its slot, then joined
+    vlist = out / "voice.txt"
+    with open(vlist, "w", encoding="utf-8") as vl:
+        for tl in timeline:
+            pad = out / f"v{tl['beat']:02d}.wav"
+            N.ffmpeg("-i", tl["voice"], "-af", f"adelay=300|300,apad=whole_dur={tl['dur']:.3f}", "-ar", "48000", "-ac", "1", pad)
+            vl.write(f"file '{pad.name}'\n")
+    N.ffmpeg("-f", "concat", "-safe", "0", "-i", vlist.name, "-c", "pcm_s16le", "narration.wav", cwd=out)
+    how, cues = N.transcribe(out / "narration.wav", out / "narration.srt",
+                             [(tl["start"] + 0.3, tl["start"] + 0.3 + v["seconds"], v["text"]) for tl, v in zip(timeline, voices)],
+                             terms=N.glossary(v["text"] for v in voices))
+    _ass(cues, out / "captions.ass")
+    # mix: voice + ducked owned bed + transition sfx at each chapter start after the first
+    r = C.cfg()["render"]
+    inputs = ["-i", "narration.wav"]
+    fc = []
+    if BED.exists():
+        inputs += ["-stream_loop", "-1", "-i", str(BED)]
+        fc.append(f"[1:a]atrim=0:{total:.3f},volume={r['music_db_alone']}dB,aformat=channel_layouts=stereo[bed]")
+        fc.append("[0:a]aformat=channel_layouts=stereo,asplit=2[vo][key]")
+        fc.append("[bed][key]sidechaincompress=threshold=0.02:ratio=12:attack=20:release=250[duck]")
+        mix = ["[vo]", "[duck]"]
+    else:
+        fc.append("[0:a]aformat=channel_layouts=stereo[vo]")
+        mix = ["[vo]"]
+    if SFX.exists():
+        k = 1 if not BED.exists() else 2   # next input index: 0 = narration, 1 = bed (when present)
+        for i, ch in enumerate(chapters[1:]):
+            inputs += ["-i", str(SFX)]
+            k += 1 if i else 0
+            ms = int(ch["start_s"] * 1000)
+            fc.append(f"[{k}:a]volume=-6dB,adelay={ms}|{ms},aformat=channel_layouts=stereo[s{i}]")
+            mix.append(f"[s{i}]")
+    fc.append("".join(mix) + f"amix=inputs={len(mix)}:normalize=0:duration=first,"
+              f"loudnorm=I={r['loudness_i']}:TP={r['loudness_tp']}:LRA=11,aresample=48000[mix]")
+    N.ffmpeg(*inputs, "-filter_complex", ";".join(fc), "-map", "[mix]", "-c:a", "pcm_s16le", "mix.wav", cwd=out)
+    name = f"{pid}_{'animatic' if animatic else 'final'}.mp4"
+    N.ffmpeg("-i", "video.mp4", "-i", "mix.wav", "-vf", "subtitles=captions.ass", "-c:v", "libx264", "-preset", r["preset"],
+             "-crf", crf, "-maxrate", r["maxrate"], "-bufsize", r["bufsize"], "-pix_fmt", "yuv420p", "-c:a", "aac",
+             "-b:a", "192k", "-shortest", "-movflags", "+faststart", name, cwd=out)
+    # skills on the REAL transcript: chapter boundaries and an edit decision list
+    ych = skills.chapters(out / "narration.srt", target=len(chapters), project=pid)
+    edl = skills.deadair(out / "narration.srt", floor=0.6, project=pid)  # 0.6 s: long-form keeps sentence breaths
+    info = {"id": pid, "at": C.now(), "file": str((out / name).relative_to(C.ROOT)), "animatic": animatic,
+            "duration_s": round(total, 2), "voice_sources": sorted({tl["source"] for tl in timeline}),
+            "captions": how, "music_bed": BED.name if BED.exists() else None, "timeline": timeline,
+            "chapters": chapters, "yt_chapters": ych, "yt_edit": edl}
+    C.save(out / "render.json", info)
+    return info
+
+
+def qc(pid):
+    out = rdir(pid)
+    info = C.read(out / "render.json")
+    f = C.ROOT / info["file"]
+    p = _probe(f)
+    v = next((x for x in p.get("streams", []) if x["codec_type"] == "video"), {})
+    a = [x for x in p.get("streams", []) if x["codec_type"] == "audio"]
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(f), "-af", "ebur128=peak=true", "-vf",
+                        "blackdetect=d=1.5:pix_th=0.05", "-f", "null", "-"], capture_output=True, text=True, encoding="utf-8", errors="replace")
+    log = r.stderr
+    I = re.findall(r"I:\s+(-?[\d.]+) LUFS", log)
+    peak = re.findall(r"Peak:\s+(-?[\d.]+) dBFS", log)
+    blacks = re.findall(r"black_start:([\d.]+) black_end:([\d.]+)", log)
+    dur = float(p.get("format", {}).get("duration", 0))
+    frames = []
+    for i, frac in enumerate((0.08, 0.5, 0.92)):
+        img = out / f"qc_{i}.png"
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{dur * frac:.2f}", "-i", str(f), "-frames:v", "1", str(img)])
+        frames.append(str(img.relative_to(C.ROOT)))
+    target = C.cfg()["render"]
+    checks = {
+        "resolution_1920x1080": (v.get("width"), v.get("height")) == (1920, 1080),
+        "fps_30": v.get("r_frame_rate") == "30/1",
+        "audio_present": bool(a),
+        "duration_matches_timeline": abs(dur - info["duration_s"]) < 1.0,
+        "loudness_within_1.5_LU": bool(I) and abs(float(I[-1]) - target["loudness_i"]) <= 1.5,
+        "true_peak_ok": bool(peak) and float(peak[-1]) <= target["loudness_tp"] + 0.5,
+        "no_black_over_1.5s": not blacks,
+        "chapters_valid": (info.get("yt_chapters") or {}).get("valid", False) or len(info["chapters"]) >= 3}
+    res = {"at": C.now(), "file": info["file"], "duration_s": round(dur, 2), "integrated_lufs": float(I[-1]) if I else None,
+           "true_peak_dbfs": float(peak[-1]) if peak else None, "black_segments": blacks, "checks": checks,
+           "pass": all(checks.values()), "animatic": info["animatic"], "frames_to_inspect": frames,
+           "uploadable": all(checks.values()) and not info["animatic"]}
+    C.save(out / "qc.json", res)
+    return res
+
+
+def wav_seconds(f):
+    with wave.open(str(f)) as w:
+        return w.getnframes() / w.getframerate()

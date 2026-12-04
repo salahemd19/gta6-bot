@@ -1,0 +1,683 @@
+{
+ "id": "lf001",
+ "at": "2026-12-04T11:11:29+00:00",
+ "frame": "1920x1080 30 fps",
+ "beats": [
+  {
+   "beat": 1,
+   "chapter": "Seven claims, one swamp",
+   "kind": "hook",
+   "final_cut_target_s": 15,
+   "capture": "Cold open: the most striking moment from the C1 alligator test (pick in the edit), 3 s, then hard cut to black.",
+   "overlay_text": "7 CLAIMS. TESTED.",
+   "claims": [],
+   "transition_in": "cold open, hard cut",
+   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
+   "map": null,
+   "music": {
+    "cue": "tension-low",
+    "track_options": [
+     "ytal-mirror-mirror",
+     "ytal-legend",
+     "ytal-digital-sunlight"
+    ],
+    "brief": "dark ambient, slow pulse, no drums for the first 20 s"
+   },
+   "sfx": [],
+   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
+   "footage_files": [],
+   "results_open": false
+  },
+  {
+   "beat": 2,
+   "chapter": "Seven claims, one swamp",
+   "kind": "turn",
+   "final_cut_target_s": 30,
+   "capture": "Animated Leonida map: seven pins drop one by one (Grassrivers, Buckskin Swamp, Cottonmouth Lake, Mount Kalaga). Label each pin with its claim number.",
+   "overlay_text": "170+ SPECIES - CONFIRMED (Rockstar)",
+   "claims": [
+    "C0"
+   ],
+   "transition_in": "straight cut on action",
+   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
+   "map": "animated pin on the Leonida map",
+   "music": {
+    "cue": "tension-low",
+    "track_options": [
+     "ytal-mirror-mirror",
+     "ytal-legend",
+     "ytal-digital-sunlight"
+    ],
+    "brief": "dark ambient, slow pulse, no drums for the first 20 s"
+   },
+   "sfx": [],
+   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
+   "footage_files": [],
+   "results_open": false
+  },
+  {
+   "beat": 3,
+   "chapter": "The rules",
+   "kind": "body",
+   "final_cut_target_s": 25,
+   "capture": "Four label cards slide in: CONFIRMED (cyan), TESTED (white), COMMUNITY DISCOVERY (magenta), UNVERIFIED (amber). Version number of the game on screen.",
+   "overlay_text": "5+ ATTEMPTS PER CLAIM",
+   "claims": [],
+   "transition_in": "chapter card 0.6 s + transition sfx",
+   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
+   "map": null,
+   "music": {
+    "cue": "tension-low",
+    "track_options": [
+     "ytal-mirror-mirror",
+     "ytal-legend",
+     "ytal-digital-sunlight"
+    ],
+    "brief": "dark ambient, slow pulse, no drums for the first 20 s"
+   },
+   "sfx": [
+    "vci-transition"
+   ],
+   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
+   "footage_files": [],
+   "results_open": false
+  },
+  {
+   "beat": 4,
+   "chapter": "Claim 1: gators hunt swimmers",
+   "kind": "body",
+   "final_cut_target_s": 90,
+   "capture": "Attempt counter in the corner (1/10 ... 10/10). Every swim shown; uneventful ones at 4x with the counter running. Freeze-frame on the first reaction.",
+   "overlay_text": "CLAIM 1 / UNVERIFIED -> [VERDICT]",
+   "claims": [
+    "C1"
+   ],
+   "transition_in": "chapter card 0.6 s + transition sfx",
+   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
+   "map": null,
+   "music": {
+    "cue": "swamp-pulse",
+    "track_options": [
+     "ytal-digital-sunlight",
+     "ytal-legend",
+     "vci-night-drive"
+    ],
+    "brief": "humid synth pulse, sparse percussion, 80-95 bpm"
+   },
+   "sfx": [
+    "vci-transition"
+   ],
+   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
+   "footage_files": [],
+   "results_open": true
+  },
+  {
+   "beat": 5,
+   "chapter": "Claim 2: Florida's invaders",
+   "kind": "body",
+   "final_cut_target_s": 70,
+   "capture": "Split screen: real-world reference photo (licensed or public domain, credited) next to our in-game capture. Map pin for each sighting.",
+   "overlay_text": "CLAIM 2 / COMMUNITY -> [VERDICT]",
+   "claims": [
+    "C2"
+   ],
+   "transition_in": "chapter card 0.6 s + transition sfx",
+   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
+   "map": "animated pin on the Leonida map",
+   "music": {
+    "cue": "swamp-pulse",
+    "track_options": [
+     "ytal-digital-sunlight",
+     "ytal-legend",
+     "vci-night-drive"
+    ],
+    "brief": "humid synth pulse, sparse percussion, 80-95 bpm"
+   },
+   "sfx": [
+    "vci-transition"
+   ],
+   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
+   "footage_files": [],
+   "results_open": true
+  },
+  {
+   "beat": 6,
+   "chapter": "Claim 3: animals vs animals",
+   "kind": "body",
+   "final_cut_target_s": 75,
+   "capture": "Credit card: 'Original discovery: The Mesocosm' with channel name. Timelapse of the stake-out with an event log building on the right side.",
+   "overlay_text": "CLAIM 3 / COMMUNITY -> [VERDICT]",
+   "claims": [
+    "C3"
+   ],
+   "transition_in": "chapter card 0.6 s + transition sfx",
+   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
+   "map": null,
+   "music": {
+    "cue": "curious-pluck",
+    "track_options": [
+     "ytal-vibe-check",
+     "ytal-comin-wit-it",
+     "ytal-travelling-light"
+    ],
+    "brief": "light plucked synth or marimba, playful but not comic"
+   },
+   "sfx": [
+    "vci-transition"
+   ],
+   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
+   "footage_files": [],
+   "results_open": true
+  },
+  {
+   "beat": 7,
+   "chapter": "Claim 4: the black panther",
+   "kind": "body",
+   "final_cut_target_s": 75,
+   "capture": "Guide thumbnails blurred with channel names readable (credit, not reuse). Our approach in first person, night vision off, real darkness.",
+   "overlay_text": "CLAIM 4 / UNVERIFIED -> [VERDICT]",
+   "claims": [
+    "C4"
+   ],
+   "transition_in": "chapter card 0.6 s + transition sfx",
+   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
+   "map": null,
+   "music": {
+    "cue": "tension-rise",
+    "track_options": [
+     "vci-heist",
+     "ytal-ego-chall",
+     "ytal-cutscene-crush"
+    ],
+    "brief": "rising strings or synth swell, builds for 60-90 s"
+   },
+   "sfx": [
+    "vci-transition"
+   ],
+   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
+   "footage_files": [],
+   "results_open": true
+  },
+  {
+   "beat": 8,
+   "chapter": "Claim 5: the unique swamp alligator",
+   "kind": "body",
+   "final_cut_target_s": 80,
+   "capture": "Side-by-side comparison card: ordinary alligator (from beat 4) vs the unique one. Scale bar from the same camera distance.",
+   "overlay_text": "CLAIM 5 / UNVERIFIED -> [VERDICT]",
+   "claims": [
+    "C5"
+   ],
+   "transition_in": "chapter card 0.6 s + transition sfx",
+   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
+   "map": null,
+   "music": {
+    "cue": "tension-rise",
+    "track_options": [
+     "vci-heist",
+     "ytal-ego-chall",
+     "ytal-cutscene-crush"
+    ],
+    "brief": "rising strings or synth swell, builds for 60-90 s"
+   },
+   "sfx": [
+    "vci-transition"
+   ],
+   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
+   "footage_files": [],
+   "results_open": true
+  },
+  {
+   "beat": 9,
+   "chapter": "Claim 6: the perfect pelt",
+   "kind": "body",
+   "final_cut_target_s": 60,
+   "capture": "Results table filling in row by row: weapon | kill 1 | kill 2 | kill 3.",
+   "overlay_text": "CLAIM 6 / UNVERIFIED -> [VERDICT]",
+   "claims": [
+    "C6"
+   ],
+   "transition_in": "chapter card 0.6 s + transition sfx",
+   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
+   "map": null,
+   "music": {
+    "cue": "curious-pluck",
+    "track_options": [
+     "ytal-vibe-check",
+     "ytal-travelling-light",
+     "ytal-comin-wit-it"
+    ],
+    "brief": "light plucked synth or marimba, playful but not comic"
+   },
+   "sfx": [
+    "vci-transition"
+   ],
+   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
+   "footage_files": [],
+   "results_open": true
+  },
+  {
+   "beat": 10,
+   "chapter": "Claim 7: the Skunk Ape",
+   "kind": "body",
+   "final_cut_target_s": 100,
+   "capture": "Three-part checklist on the right (DEER / VANISH / TREE), each ticking or crossing as the footage reaches it. Night swamp, no music for the 5 seconds before any sighting.",
+   "overlay_text": "CLAIM 7 / UNVERIFIED -> [VERDICT]",
+   "claims": [
+    "C7"
+   ],
+   "transition_in": "chapter card 0.6 s + transition sfx",
+   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
+   "map": null,
+   "music": {
+    "cue": "mystery-drone",
+    "track_options": [
+     "ytal-legend",
+     "vci-night-drive",
+     "ytal-taking-flight"
+    ],
+    "brief": "low drone with distant texture; leave gaps of silence"
+   },
+   "sfx": [
+    "vci-transition"
+   ],
+   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
+   "footage_files": [],
+   "results_open": true
+  },
+  {
+   "beat": 11,
+   "chapter": "The scoreboard",
+   "kind": "payoff",
+   "final_cut_target_s": 45,
+   "capture": "Scoreboard: 7 rows, claim -> final label, colour-coded. Hold 3 s per row. Description card at the end of the row.",
+   "overlay_text": "THE SCOREBOARD",
+   "claims": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7"
+   ],
+   "transition_in": "chapter card 0.6 s + transition sfx",
+   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
+   "map": null,
+   "music": {
+    "cue": "resolve",
+    "track_options": [
+     "ytal-taking-flight",
+     "ytal-cutscene-crush",
+     "ytal-visions"
+    ],
+    "brief": "warm synthwave resolve, steady tempo for a scoreboard"
+   },
+   "sfx": [
+    "vci-transition"
+   ],
+   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
+   "footage_files": [],
+   "results_open": true
+  },
+  {
+   "beat": 12,
+   "chapter": "The scoreboard",
+   "kind": "close",
+   "final_cut_target_s": 20,
+   "capture": "End screen: next video slot (left), subscribe (right). Map of Leonida with a blank pin labelled 'YOUR CLAIM?'.",
+   "overlay_text": "YOUR CLAIM?",
+   "claims": [],
+   "transition_in": "straight cut on action",
+   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
+   "map": "animated pin on the Leonida map",
+   "music": {
+    "cue": "resolve",
+    "track_options": [
+     "ytal-taking-flight",
+     "ytal-cutscene-crush",
+     "ytal-visions"
+    ],
+    "brief": "warm synthwave resolve, steady tempo for a scoreboard"
+   },
+   "sfx": [],
+   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
+   "footage_files": [],
+   "results_open": false
+  }
+ ],
+ "music": {
+  "sections": [
+   {
+    "cue": "tension-low",
+    "seconds": 70,
+    "energy": "low",
+    "audio_library_brief": "dark ambient, slow pulse, no drums for the first 20 s",
+    "tracks": [
+     {
+      "id": "ytal-mirror-mirror",
+      "title": "Mirror Mirror",
+      "artist": "Anno Domini Beats",
+      "mood": "Dramatic",
+      "energy": "medium",
+      "duration": 148,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "ytal-legend",
+      "title": "Legend",
+      "artist": "Anno Domini Beats",
+      "mood": "Calm",
+      "energy": "low",
+      "duration": 178,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "ytal-digital-sunlight",
+      "title": "Digital Sunlight (feat. Annie Elise)",
+      "artist": "half.cool",
+      "mood": "Romantic",
+      "energy": "medium",
+      "duration": 208,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     }
+    ],
+    "beats": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "cue": "swamp-pulse",
+    "seconds": 160,
+    "energy": "medium",
+    "audio_library_brief": "humid synth pulse, sparse percussion, 80-95 bpm",
+    "tracks": [
+     {
+      "id": "ytal-digital-sunlight",
+      "title": "Digital Sunlight (feat. Annie Elise)",
+      "artist": "half.cool",
+      "mood": "Romantic",
+      "energy": "medium",
+      "duration": 208,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "ytal-legend",
+      "title": "Legend",
+      "artist": "Anno Domini Beats",
+      "mood": "Calm",
+      "energy": "low",
+      "duration": 178,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "vci-night-drive",
+      "title": "VCI Night Drive",
+      "artist": "VICECITY INTEL (original)",
+      "mood": "neon synthwave",
+      "energy": "medium",
+      "duration": 36.9,
+      "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+      "loop_needed": true
+     }
+    ],
+    "beats": [
+     4,
+     5
+    ]
+   },
+   {
+    "cue": "curious-pluck",
+    "seconds": 75,
+    "energy": "medium",
+    "audio_library_brief": "light plucked synth or marimba, playful but not comic",
+    "tracks": [
+     {
+      "id": "ytal-vibe-check",
+      "title": "Vibe Check",
+      "artist": "Blue Deer Studio",
+      "mood": "Inspiring",
+      "energy": "medium",
+      "duration": 249,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "ytal-comin-wit-it",
+      "title": "Comin Wit It",
+      "artist": "Anno Domini Beats",
+      "mood": "Funky",
+      "energy": "medium",
+      "duration": 134,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "ytal-travelling-light",
+      "title": "Travelling Light",
+      "artist": "Blue Deer Studio",
+      "mood": "Upbeat",
+      "energy": "medium",
+      "duration": 72,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": true
+     }
+    ],
+    "beats": [
+     6
+    ]
+   },
+   {
+    "cue": "tension-rise",
+    "seconds": 155,
+    "energy": "high",
+    "audio_library_brief": "rising strings or synth swell, builds for 60-90 s",
+    "tracks": [
+     {
+      "id": "vci-heist",
+      "title": "VCI Heist",
+      "artist": "VICECITY INTEL (original)",
+      "mood": "tense dark trap",
+      "energy": "high",
+      "duration": 27.4,
+      "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+      "loop_needed": true
+     },
+     {
+      "id": "ytal-ego-chall",
+      "title": "Ego Chall",
+      "artist": "Blue Deer Studio",
+      "mood": "Dramatic",
+      "energy": "high",
+      "duration": 200,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "ytal-cutscene-crush",
+      "title": "Cutscene Crush",
+      "artist": "Blue Deer Studio",
+      "mood": "Inspiring",
+      "energy": "medium",
+      "duration": 108,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": true
+     }
+    ],
+    "beats": [
+     7,
+     8
+    ]
+   },
+   {
+    "cue": "curious-pluck",
+    "seconds": 60,
+    "energy": "medium",
+    "audio_library_brief": "light plucked synth or marimba, playful but not comic",
+    "tracks": [
+     {
+      "id": "ytal-vibe-check",
+      "title": "Vibe Check",
+      "artist": "Blue Deer Studio",
+      "mood": "Inspiring",
+      "energy": "medium",
+      "duration": 249,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "ytal-travelling-light",
+      "title": "Travelling Light",
+      "artist": "Blue Deer Studio",
+      "mood": "Upbeat",
+      "energy": "medium",
+      "duration": 72,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "ytal-comin-wit-it",
+      "title": "Comin Wit It",
+      "artist": "Anno Domini Beats",
+      "mood": "Funky",
+      "energy": "medium",
+      "duration": 134,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     }
+    ],
+    "beats": [
+     9
+    ]
+   },
+   {
+    "cue": "mystery-drone",
+    "seconds": 100,
+    "energy": "low",
+    "audio_library_brief": "low drone with distant texture; leave gaps of silence",
+    "tracks": [
+     {
+      "id": "ytal-legend",
+      "title": "Legend",
+      "artist": "Anno Domini Beats",
+      "mood": "Calm",
+      "energy": "low",
+      "duration": 178,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "vci-night-drive",
+      "title": "VCI Night Drive",
+      "artist": "VICECITY INTEL (original)",
+      "mood": "neon synthwave",
+      "energy": "medium",
+      "duration": 36.9,
+      "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+      "loop_needed": true
+     },
+     {
+      "id": "ytal-taking-flight",
+      "title": "Taking Flight",
+      "artist": "Blue Deer Studio",
+      "mood": "Inspiring",
+      "energy": "medium",
+      "duration": 106,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     }
+    ],
+    "beats": [
+     10
+    ]
+   },
+   {
+    "cue": "resolve",
+    "seconds": 65,
+    "energy": "medium",
+    "audio_library_brief": "warm synthwave resolve, steady tempo for a scoreboard",
+    "tracks": [
+     {
+      "id": "ytal-taking-flight",
+      "title": "Taking Flight",
+      "artist": "Blue Deer Studio",
+      "mood": "Inspiring",
+      "energy": "medium",
+      "duration": 106,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "ytal-cutscene-crush",
+      "title": "Cutscene Crush",
+      "artist": "Blue Deer Studio",
+      "mood": "Inspiring",
+      "energy": "medium",
+      "duration": 108,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "ytal-visions",
+      "title": "Visions",
+      "artist": "Patrick Jordan Patrikios",
+      "mood": "Inspiring",
+      "energy": "medium",
+      "duration": 148,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     }
+    ],
+    "beats": [
+     11,
+     12
+    ]
+   }
+  ],
+  "mix": {
+   "voice_lufs_target": -14,
+   "music_under_voice_db": -22
+  },
+  "chart_reference": {
+   "available": false,
+   "note": "db/songs.json not present on this branch (it lives in the Short-Form dev checkout)"
+  }
+ },
+ "audio_mix": {
+  "voice": "-14 LUFS integrated after mix",
+  "music_under_voice_db": -22,
+  "ducking": "sidechain on the voice, 250 ms release",
+  "true_peak": -1.5
+ },
+ "missing_footage": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "open_results": [
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ]
+}

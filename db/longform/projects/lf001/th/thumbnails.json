@@ -1,0 +1,129 @@
+{
+ "concepts": [
+  {
+   "id": "T1",
+   "pairs_with": "We Tested 7 Claims About GTA 6's Animals",
+   "words": "WHICH ARE TRUE?",
+   "lines": [
+    "WHICH ARE",
+    "TRUE?"
+   ],
+   "accent": "cyan",
+   "badge": "7 CLAIMS",
+   "focal": "Alligator head at water level / eye + jaw toward lens / player small at frame edge",
+   "brief": "Tension, not gore: the gator's eye nearest the lens, sharp; player small and blurred behind. Dark green-black water holds contrast for white text on the left third."
+  },
+  {
+   "id": "T2",
+   "pairs_with": "Do GTA 6 Alligators Really Hunt You? We Tested It",
+   "words": "GATOR TEST",
+   "lines": [
+    "GATOR",
+    "TEST"
+   ],
+   "accent": "magenta",
+   "badge": "TESTED",
+   "focal": "Split frame / left: calm gator on bank / right: same gator reacting (only if filmed)",
+   "brief": "Before/after split with a magenta seam. Use ONLY a real reaction from capture; if no attack was filmed, use T1 - the thumbnail must not promise an attack that did not happen."
+  },
+  {
+   "id": "T3",
+   "pairs_with": "Is the GTA 6 Black Panther Real? 7 Wildlife Claims Tested",
+   "words": "FOUND IT?",
+   "lines": [
+    "FOUND",
+    "IT?"
+   ],
+   "accent": "magenta",
+   "badge": "UNVERIFIED",
+   "focal": "Two eyes in dark undergrowth / magenta rim light / torch beam from the player",
+   "brief": "Mystery: near-black frame, eyes are the only bright point. If the panther was not found, show the empty spot the guides name and use the honest title variant."
+  }
+ ],
+ "renders": [
+  {
+   "id": "T1",
+   "file": "db\\longform\\projects\\lf001\\th\\thumb_T1.png",
+   "feed_preview": "db\\longform\\projects\\lf001\\th\\thumb_T1_feed.png",
+   "mockup": true,
+   "words": 3,
+   "text_contrast": [
+    17.35,
+    12.87
+   ],
+   "contrast_ok": true
+  },
+  {
+   "id": "T2",
+   "file": "db\\longform\\projects\\lf001\\th\\thumb_T2.png",
+   "feed_preview": "db\\longform\\projects\\lf001\\th\\thumb_T2_feed.png",
+   "mockup": true,
+   "words": 2,
+   "text_contrast": [
+    17.24,
+    5.51
+   ],
+   "contrast_ok": true
+  },
+  {
+   "id": "T3",
+   "file": "db\\longform\\projects\\lf001\\th\\thumb_T3.png",
+   "feed_preview": "db\\longform\\projects\\lf001\\th\\thumb_T3_feed.png",
+   "mockup": true,
+   "words": 2,
+   "text_contrast": [
+    17.24,
+    5.51
+   ],
+   "contrast_ok": true
+  }
+ ],
+ "pair_lint": [
+  {
+   "title": "We Tested 7 Claims About GTA 6's Animals",
+   "chars": 40,
+   "score": 100,
+   "issues": [],
+   "good": [
+    "40 characters, inside the 60-character desktop cut",
+    "1 all-caps word for emphasis",
+    "carries a concrete figure (7, 6)",
+    "thumbnail and title carry different words"
+   ]
+  },
+  {
+   "title": "Do GTA 6 Alligators Really Hunt You? We Tested It",
+   "chars": 49,
+   "score": 100,
+   "issues": [
+    [
+     "mobile",
+     "a mobile feed shows about \"Do GTA 6 Alligators Really Hunt You? We...\" - check the subject survives"
+    ]
+   ],
+   "good": [
+    "49 characters, inside the 60-character desktop cut",
+    "1 all-caps word for emphasis",
+    "carries a concrete figure (6)",
+    "thumbnail and title carry different words"
+   ]
+  },
+  {
+   "title": "Is the GTA 6 Black Panther Real? 7 Wildlife Claims Tested",
+   "chars": 57,
+   "score": 100,
+   "issues": [
+    [
+     "mobile",
+     "a mobile feed shows about \"Is the GTA 6 Black Panther Real? 7...\" - check the subject survives"
+    ]
+   ],
+   "good": [
+    "57 characters, inside the 60-character desktop cut",
+    "1 all-caps word for emphasis",
+    "carries a concrete figure (6, 7)",
+    "thumbnail and title carry different words"
+   ]
+  }
+ ]
+}

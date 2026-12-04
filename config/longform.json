@@ -1,0 +1,46 @@
+{
+  "_note": "Long-Form Studio settings. Independent of config/publishing.json, config/templates.json and the Shorts queue.",
+  "language": "en",
+  "channel_name": "VICECITY INTEL",
+  "render": {"width": 1920, "height": 1080, "fps": 30, "crf": 18, "preset": "medium", "maxrate": "16M", "bufsize": "32M",
+             "loudness_i": -14, "loudness_tp": -1.5, "music_db_under_voice": -22, "music_db_alone": -14},
+  "words_per_minute": 150,
+  "durations": {"short": [300, 480], "standard": [480, 720], "long": [720, 1200]},
+  "formats": {
+    "investigation": "One question, a chain of evidence, a verdict. Claims labelled; the viewer sees the proof.",
+    "experiment": "A protocol stated on screen (conditions, attempts), then results shown as they happened.",
+    "challenge": "Rules up front, real attempts, failures kept in. Never faked success.",
+    "documentary": "A subject told chronologically or spatially with a narrative spine.",
+    "deep-dive": "One mechanic or story thread explained to players who already know the basics.",
+    "comparison": "Same test, two or more subjects, identical conditions, a table at the end.",
+    "ranked": "Ranked discoveries with a stated ranking rule, best last.",
+    "community-mystery": "A community claim, credited, tested by us, with a verdict."
+  },
+  "pillars": {
+    "A": "Hidden discoveries & advanced secrets",
+    "B": "Experiments & game mechanics",
+    "C": "Challenges for experienced players",
+    "D": "World immersion & realism",
+    "E": "Story, characters & deep analysis",
+    "F": "Vehicles, racing & advanced tests",
+    "G": "Patches, changes & new developments",
+    "H": "Community discoveries & mysteries"
+  },
+  "claim_labels": ["CONFIRMED", "TESTED", "COMMUNITY DISCOVERY", "UNVERIFIED", "RUMOUR"],
+  "scoring": {
+    "weights": {"audience_interest": 15, "novelty": 15, "search_demand": 10, "saturation_inverse": 15, "entertainment": 10,
+                "visual": 10, "genuine_value": 10, "evidence": 10, "production_ease": 5},
+    "reject_below": 55,
+    "hard_rejects": ["outdated", "pre_launch_speculation", "unsupported", "misleading", "repost"]
+  },
+  "publishing": {
+    "privacy_on_upload": "private",
+    "category_id": "20",
+    "default_playlists": {"A": "Leonida Files", "B": "GTA 6 Experiments", "C": "GTA 6 Challenges", "D": "Living Leonida",
+                          "E": "GTA 6 Story Explained", "F": "The Test Drive", "G": "What Changed", "H": "Community Mysteries"},
+    "quota_units": {"videos.insert": 1600, "thumbnails.set": 50, "playlistItems.insert": 50, "videos.list": 1},
+    "daily_quota_assumed": 10000,
+    "shorts_reserved_units": 6400
+  },
+  "brand": {"bg": "#07060d", "cyan": "#00f0ff", "magenta": "#ff2bd6", "white": "#f4f6ff", "amber": "#ffb020"}
+}
