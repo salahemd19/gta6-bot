@@ -24,6 +24,7 @@ from pathlib import Path
 import requests
 
 HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
 ROOT = HERE.parent
 DB = ROOT / "db" / "songs.json"
 HIST = ROOT / "db" / "song_history.jsonl"
@@ -399,6 +400,14 @@ def collect():
     db = load_db()
     songs = build(rows, db["songs"])
     ls = lists(songs)
+    try:  # BPM from free iTunes previews (music/bpm.py); a bonus, never blocks the run
+        import bpm
+        listed = [k for v in ls.values() for k in v]
+        cache = bpm.update(songs, limit=60, wanted=listed)
+        for k, s_ in songs.items():
+            s_["bpm"] = (cache.get(k) or {}).get("bpm")
+    except Exception as e:  # noqa: BLE001
+        print("bpm skipped:", type(e).__name__)
     DB.write_text(json.dumps({"updated": TODAY(), "sources": sorted({r["src"] for r in rows}), "songs": songs}, ensure_ascii=False, indent=0), encoding="utf-8")
     LISTS.write_text(json.dumps({"updated": TODAY(), "titles": LIST_TITLES, "lists": ls}, ensure_ascii=False), encoding="utf-8")
     with HIST.open("a", encoding="utf-8") as f:
@@ -410,7 +419,7 @@ def collect():
 
 def build_page(songs, ls):
     keep = ("title", "artist", "tags", "heat", "score", "score_parts", "status", "momentum", "platforms", "regions", "best_rank", "editorial",
-            "first_seen", "last_checked", "year", "seconds", "cover", "links", "search", "charts", "key")
+            "first_seen", "last_checked", "year", "seconds", "cover", "links", "search", "charts", "key", "bpm")
     slim = {k: {f: s.get(f) for f in keep} for k, s in songs.items()}
     cats = {c: [x["title"] + "|" + x["artist"] for x in recommend_for(songs, c)] for c in TAGS_FOR}
     cat_full = {c: recommend_for(songs, c) for c in TAGS_FOR}

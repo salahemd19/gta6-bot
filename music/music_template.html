@@ -47,7 +47,7 @@ img.cv{width:40px;height:40px;border-radius:6px;object-fit:cover;background:#222
   <select id="fp"><option value="">any source</option></select>
   <select id="sort"><option value="rank">list order</option><option value="score">viral score</option><option value="heat">chart heat</option><option value="new">newest discovered</option><option value="title">title</option></select>
 </div>
-<div class="wrap"><table><thead><tr><th>#</th><th></th><th>Song</th><th>Status</th><th>Score</th><th>Heat</th><th>Charts</th><th>Links</th><th>Fav</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="wrap"><table><thead><tr><th>#</th><th></th><th>Song</th><th>Status</th><th>Score</th><th>Heat</th><th>BPM</th><th>Charts</th><th>Links</th><th>Fav</th></tr></thead><tbody id="rows"></tbody></table></div>
 <p class="note" id="foot"></p>
 
 <script>
@@ -100,9 +100,9 @@ function render(){
     return `<tr><td class="n">${i+1}</td><td>${s.cover?`<img class="cv" loading="lazy" src="${esc(s.cover)}" alt="">`:''}</td>
     <td class="t"><b>${esc(s.title)}</b><span>${esc(s.artist)}${s.year?' - '+s.year:''}${s.tags.length?' - '+esc(s.tags.slice(0,4).join(', ')):''}</span></td>
     <td><span class="st ${s.status}">${s.status}</span>${s.momentum!=null?`<div class="note">${s.momentum>0?'+':''}${s.momentum}</div>`:''}</td>
-    <td class="sc" title="${esc(parts)}">${s.score}</td><td>${s.editorial?'n/a':s.heat}</td><td>${ch}</td>
+    <td class="sc" title="${esc(parts)}">${s.score}</td><td>${s.editorial?'n/a':s.heat}</td><td>${s.bpm||'n/a'}</td><td>${ch}</td>
     <td>${src}<br><a target="_blank" rel="noopener" href="${esc(s.links.tiktok_search)}">find in TikTok</a> <a target="_blank" rel="noopener" href="${esc(s.links.youtube_search)}">YouTube</a></td>
-    <td><span class="star ${FAV.has(k)?'on':''}" data-k="${esc(k)}">&#9733;</span></td></tr>`}).join('')||'<tr><td colspan="9" class="note">Nothing here yet.</td></tr>';
+    <td><span class="star ${FAV.has(k)?'on':''}" data-k="${esc(k)}">&#9733;</span></td></tr>`}).join('')||'<tr><td colspan="10" class="note">Nothing here yet.</td></tr>';
   $('foot').textContent=`${ks.length} songs shown. Score = transparent 100-point estimate (hover a score for its parts); it is not a promise of virality.`;
 }
 $('rows').onclick=e=>{const k=e.target.dataset&&e.target.dataset.k;if(!k)return;FAV.has(k)?FAV.delete(k):FAV.add(k);saveFav();render()};
