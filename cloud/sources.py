@@ -62,7 +62,7 @@ def _pillar(title, hint=None):
 
 
 # ------------------------------------------------------------------------------------------------ Twitch
-def discover_twitch(db, days=14, limit=300):
+def discover_twitch(db, days=14, limit=600):
     cid, sec = os.environ.get("TWITCH_CLIENT_ID", "").strip(), os.environ.get("TWITCH_CLIENT_SECRET", "").strip()
     if not (cid and sec):
         print("twitch: skipped (TWITCH_CLIENT_ID / TWITCH_CLIENT_SECRET not set)")

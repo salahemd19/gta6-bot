@@ -181,10 +181,20 @@ def score(rec):
     return s
 
 
+QUIET = ("MAP & SECRET DISCOVERIES", "CHEATS, TIPS & MONEY", "LEONIDA LIFE & DETAILS")  # pillars the owner wants more of
+
+
+def lead_score(r):
+    """Analysis order. Clips whose title points to a quiet pillar come first (Kick's top list is mostly chaos and driving),
+    Twitch clips next (a main source), then the radar's own priority."""
+    boost = 1000 if r.get("pillar") in QUIET and r.get("pillar_method") == "keyword" else 0
+    return boost + (100 if r.get("source") == "twitch" else 0) + (r.get("radar") or {}).get("priority", 0)
+
+
 def analyse(db, limit):
     todo = sorted((r for r in db.values() if r["status"] == "discovered" and r.get("media_url") and r["duration"] <= 65
                    and r.get("state", "active") == "active"),
-                  key=lambda r: -(r.get("radar") or {}).get("priority", 0))[:limit]  # radar's best leads first
+                  key=lambda r: -lead_score(r))[:limit]  # the owner's quiet pillars first, then radar's best leads
     hashes = {r["id"]: r["dhash"] for r in db.values() if r.get("dhash")}
     (WORK / "src").mkdir(parents=True, exist_ok=True)
     for rec in todo:
