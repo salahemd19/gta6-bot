@@ -4664,5 +4664,162 @@
    "fight_or_crime": false
   },
   "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-42905998b8": {
+  "verdict": "keep",
+  "action_en": "A man carrying a red gas can pours a trail behind a house and a line of flames ignites across the grass.",
+  "hooks_en": [
+   "WHAT IS HE DOING WITH THAT GAS CAN?",
+   "FIRE TRAIL: WHO IS IT FOR?",
+   "WHY IS THE YARD ON FIRE?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 5,
+  "window": [
+   16.0,
+   22.5
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": true,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-ba752be4ce": {
+  "verdict": "reject",
+  "reason": "sexual content, facecam",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-b6b17f133e": {
+  "verdict": "reject",
+  "reason": "nudity",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-8cc34f5da4": {
+  "verdict": "reject",
+  "reason": "not GTA 6, wrestling game",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-c8ad6d9bc3": {
+  "verdict": "reject",
+  "reason": "no clearly visible animal or event",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-eaa5df537c": {
+  "verdict": "reject",
+  "reason": "nothing usable: calm, menu, cutscene or unclear footage",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-acab78bde4": {
+  "verdict": "reject",
+  "reason": "people hit on the sidewalk, violence on a person",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-bafd91a9bd": {
+  "verdict": "reject",
+  "reason": "nothing usable: calm, menu, cutscene or unclear footage",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-4c504b966d": {
+  "verdict": "reject",
+  "reason": "nothing usable: calm, menu, cutscene or unclear footage",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-7f4c71edb8": {
+  "verdict": "keep",
+  "action_en": "A blue sports car drives down a city street and slams into the side of a Candybox truck, flipping up on impact.",
+  "hooks_en": [
+   "WHY DID THE BLUE COUPE HIT THE TRUCK?",
+   "CANDYBOX TRUCK OR BLUE CAR: WHO WINS?",
+   "THAT CORNER WAS A TRAP, RIGHT?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 7,
+  "window": [
+   10.5,
+   17.0
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-fd922fd31d": {
+  "verdict": "reject",
+  "reason": "nothing usable: calm, menu, cutscene or unclear footage",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-54ceaf2122": {
+  "verdict": "reject",
+  "reason": "not GTA 6, another shooter game",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-3dd1045b7d": {
+  "verdict": "reject",
+  "reason": "nothing usable: calm, menu, cutscene or unclear footage",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-4d96ebbb4f": {
+  "verdict": "reject",
+  "reason": "story cutscene",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-b41ab2acc2": {
+  "verdict": "reject",
+  "reason": "story cutscene on an airboat",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-6c6be6fd43": {
+  "verdict": "reject",
+  "reason": "nothing usable: calm, menu, cutscene or unclear footage",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-31d640710b": {
+  "verdict": "reject",
+  "reason": "nothing usable: calm, menu, cutscene or unclear footage",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-023664ab0c": {
+  "verdict": "reject",
+  "reason": "nothing usable: calm, menu, cutscene or unclear footage",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-bd63fb8983": {
+  "verdict": "keep",
+  "action_en": "A character runs across a rooftop, jumps off the edge and falls to the street before a Wasted screen.",
+  "hooks_en": [
+   "HOW FAR CAN HE JUMP OFF THE ROOF?",
+   "ROOFTOP JUMP: WILL HE MAKE IT?",
+   "WHAT WAS WAITING BELOW THAT ROOFTOP?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 6,
+  "window": [
+   12.5,
+   19.0
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-04"
  }
 }
