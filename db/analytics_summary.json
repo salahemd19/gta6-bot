@@ -1,106 +1,20 @@
 {
- "generated": "2026-12-04T09:09+00:00",
+ "generated": "2026-12-04T09:16+00:00",
  "platforms": {
   "youtube": {
    "retention_by": {
-    "category": [
-     {
-      "group": "RACING & VEHICLES",
-      "n": 1,
-      "median_retention_pct": 115.8
-     },
-     {
-      "group": "VIRAL MOMENTS & CHAOS",
-      "n": 6,
-      "median_retention_pct": 59.5
-     }
-    ],
-    "series": [
-     {
-      "group": "LE BANC D'ESSAI",
-      "n": 1,
-      "median_retention_pct": 115.8
-     },
-     {
-      "group": "ALERTE LEONIDA",
-      "n": 6,
-      "median_retention_pct": 59.5
-     }
-    ],
-    "hook": [
-     {
-      "group": "BRAQUAGE DE SUPÉRETTE EN PLEIN JOUR",
-      "n": 1,
-      "median_retention_pct": 115.8
-     },
-     {
-      "group": "FUSILLADE DANS UNE CASSE AUTO",
-      "n": 1,
-      "median_retention_pct": 65.0
-     },
-     {
-      "group": "UNE VOITURE PREND FEU EN PLEINE RUE",
-      "n": 1,
-      "median_retention_pct": 64.0
-     },
-     {
-      "group": "LA VOITURE FAIT UN TONNEAU",
-      "n": 1,
-      "median_retention_pct": 61.6
-     },
-     {
-      "group": "LA SUPERCAR EXPLOSE SON AVANT",
-      "n": 1,
-      "median_retention_pct": 57.5
-     },
-     {
-      "group": "LE BRAQUAGE DE LA BIJOUTERIE",
-      "n": 1,
-      "median_retention_pct": 45.5
-     },
-     {
-      "group": "UN CAMION ÉCRASE SA VOITURE",
-      "n": 1,
-      "median_retention_pct": 34.7
-     }
-    ],
-    "format": [
-     {
-      "group": "top",
-      "n": 2,
-      "median_retention_pct": 67.9
-     },
-     {
-      "group": "top3",
-      "n": 9,
-      "median_retention_pct": 61.6
-     }
-    ],
-    "length": [
-     {
-      "group": "under 20 s",
-      "n": 7,
-      "median_retention_pct": 61.6
-     }
-    ],
-    "source_type": [
-     {
-      "group": "single creator",
-      "n": 2,
-      "median_retention_pct": 67.9
-     },
-     {
-      "group": "compilation of several creators",
-      "n": 9,
-      "median_retention_pct": 61.6
-     }
-    ]
+    "category": [],
+    "series": [],
+    "hook": [],
+    "format": [],
+    "length": [],
+    "source_type": []
    },
    "videos": 148,
    "measured_24h": 28,
    "median_24h": 129.0,
    "median_latest_views": 363.5,
-   "median_like_rate_pct": 1.69,
+   "median_like_rate_pct": 1.55,
    "views_per_follower_median": 4.3,
    "top_share_of_views": 0.02,
    "not_collected": [
@@ -263,8 +177,8 @@
      {
       "group": "LA VOITURE ROSE PERCUTE UNE AUTRE",
       "n": 1,
-      "median_24h": 54,
-      "vs_platform": 0.42,
+      "median_24h": 57,
+      "vs_platform": 0.44,
       "enough": false
      },
      {
@@ -401,15 +315,14 @@
     "length": [],
     "source_type": []
    },
-   "videos": 5,
+   "videos": 20,
    "measured_24h": 0,
    "median_24h": null,
-   "median_latest_views": 215.0,
-   "median_like_rate_pct": 1.4,
+   "median_latest_views": 639.5,
+   "median_like_rate_pct": 1.77,
    "views_per_follower_median": null,
-   "top_share_of_views": 0.26,
+   "top_share_of_views": 0.08,
    "not_collected": [
-    "shares",
     "impressions",
     "avg_watch_s",
     "retention",
@@ -578,7 +491,7 @@
    "platform": "youtube",
    "title": "Which GTA 6 vehicle moment wins? Ranking 2",
    "published_at": "2026-12-03T19:03:34Z",
-   "views": 2,
+   "views": 4,
    "views_24h": null,
    "item": "vci-20261203-185856"
   },
@@ -642,15 +555,15 @@
    "platform": "youtube",
    "title": "LA VOITURE ROSE PERCUTE UNE AUTRE 😱 GTA 6 #Shorts",
    "published_at": "2026-12-03T09:33:25Z",
-   "views": 54,
-   "views_24h": 54,
+   "views": 57,
+   "views_24h": 57,
    "item": "vci-20261128-160344"
   },
   {
    "platform": "youtube",
    "title": "FUSILLADE DANS UNE CASSE AUTO 😱 GTA 6 #Shorts",
    "published_at": "2026-12-02T11:32:01Z",
-   "views": 531.0,
+   "views": 549,
    "views_24h": 530,
    "item": "vci-20261130-131632"
   },
@@ -658,7 +571,7 @@
    "platform": "youtube",
    "title": "CARAMBOLAGE MONSTRE SUR L'AUTOROUTE 😱 GTA 6 #Shorts",
    "published_at": "2026-12-01T14:07:54Z",
-   "views": 216.0,
+   "views": 214,
    "views_24h": 163,
    "item": "vci-20261129-100847"
   },
@@ -666,7 +579,7 @@
    "platform": "youtube",
    "title": "UN CAMION ÉCRASE SA VOITURE 😱 GTA 6 #Shorts",
    "published_at": "2026-12-01T11:31:13Z",
-   "views": 502.0,
+   "views": 502,
    "views_24h": 469,
    "item": "vci-20261130-084500"
   },
@@ -674,7 +587,7 @@
    "platform": "youtube",
    "title": "BRAQUAGE DE SUPÉRETTE EN PLEIN JOUR 😱 GTA 6 #Shorts",
    "published_at": "2026-11-30T20:55:29Z",
-   "views": 581.0,
+   "views": 581,
    "views_24h": 288,
    "item": "vci-20261130-084639"
   },
@@ -682,7 +595,7 @@
    "platform": "youtube",
    "title": "BRAQUAGE : ÇA EXPLOSE ! 😱 GTA 6 #Shorts",
    "published_at": "2026-11-30T19:45:39Z",
-   "views": 78.0,
+   "views": 81,
    "views_24h": 79,
    "item": "vci-20261128-013722"
   },
@@ -690,7 +603,7 @@
    "platform": "youtube",
    "title": "LA VOITURE FAIT UN TONNEAU 😱 GTA 6 #Shorts",
    "published_at": "2026-11-30T18:40:33Z",
-   "views": 922.0,
+   "views": 917,
    "views_24h": 446,
    "item": "vci-20261128-013508"
   },
@@ -698,7 +611,7 @@
    "platform": "youtube",
    "title": "L'HÉLICO FINIT DANS LES ARBRES 😱 GTA 6 #Shorts",
    "published_at": "2026-11-30T17:30:21Z",
-   "views": 131.0,
+   "views": 131,
    "views_24h": 22,
    "item": "vci-20261127-221449"
   },
@@ -706,7 +619,7 @@
    "platform": "youtube",
    "title": "L'AVION S'ÉCRASE EN PLEIN CHAMP 😱 GTA 6 #Shorts",
    "published_at": "2026-11-30T14:05:34Z",
-   "views": 271.0,
+   "views": 271,
    "views_24h": 155,
    "item": "vci-20261127-221225"
   },
@@ -714,7 +627,7 @@
    "platform": "youtube",
    "title": "UNE VOITURE PREND FEU EN PLEINE RUE 😱 GTA 6 #Shorts",
    "published_at": "2026-11-30T11:30:21Z",
-   "views": 954.0,
+   "views": 967,
    "views_24h": 90,
    "item": "vci-20261128-082345"
   },
@@ -722,7 +635,7 @@
    "platform": "youtube",
    "title": "TOP 3 MOMENTS LES PLUS FOUS SUR GTA 6 🤯 le numéro 1 est irréel",
    "published_at": "2026-11-28T11:30:35Z",
-   "views": 1031.0,
+   "views": 1031,
    "views_24h": null,
    "item": "engine-20261126-2225-2"
   },
@@ -738,7 +651,7 @@
    "platform": "youtube",
    "title": "ILS ONT FAIT ÇA SUR GTA 6 (TOP 3) 🤯 le numéro 1 est irréel",
    "published_at": "2026-11-27T20:55:24Z",
-   "views": 328.0,
+   "views": 328,
    "views_24h": null,
    "item": "engine-20261126-2224-1"
   },
@@ -746,7 +659,7 @@
    "platform": "youtube",
    "title": "IL FONCE DROIT SUR LA POLICE 😱 GTA 6 #Shorts",
    "published_at": "2026-11-27T19:45:18Z",
-   "views": 282.0,
+   "views": 282,
    "views_24h": 284,
    "item": "vci-20261127-130516"
   },
@@ -754,7 +667,7 @@
    "platform": "youtube",
    "title": "LE BRAQUAGE DE LA BIJOUTERIE 😱 GTA 6 #Shorts",
    "published_at": "2026-11-27T18:40:01Z",
-   "views": 978.0,
+   "views": 979,
    "views_24h": 890,
    "item": "vci-20261127-100525"
   },
@@ -762,7 +675,7 @@
    "platform": "youtube",
    "title": "LA SUPERCAR EXPLOSE SON AVANT 😱 GTA 6 #Shorts",
    "published_at": "2026-11-27T17:30:21Z",
-   "views": 467.0,
+   "views": 467,
    "views_24h": 456,
    "item": "vci-20261127-100652"
   }
