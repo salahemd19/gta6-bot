@@ -26,6 +26,7 @@ sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(ROOT / "bot"))
 sys.path.insert(0, str(ROOT / "music"))
 import contentdb  # noqa: E402
+import sources  # noqa: E402
 import montage  # noqa: E402
 from clipper import visual  # noqa: E402
 
@@ -116,6 +117,7 @@ def discover(db, pages=4):
             cur = data.get("nextCursor")
             if not cur:
                 break
+    new += sources.discover_all(db)  # Twitch, YouTube Creative Commons (strict screen), Reddit (needs permission)
     log("discover", f"{new} new clips, {len(db)} in database")
     return new
 
@@ -189,8 +191,8 @@ def analyse(db, limit):
         f = WORK / "src" / f"{rec['id']}.mp4"
         try:
             if not f.exists():
-                subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", rec["media_url"], "-t", "65", "-c", "copy", str(f)],
-                               timeout=240, check=True)
+                if not sources.grab(rec, f):
+                    raise RuntimeError("source not retrievable")
             v = visual(f, 0, min(rec["duration"], 60))
             peak, crest, loud = audio_peak(f)
             h = dhash(f, min(rec["duration"] / 2, 30))
@@ -261,8 +263,7 @@ def produce(db, items, vid_id):
         f = WORK / "src" / f"{r['id']}.mp4"
         if not f.exists():
             f.parent.mkdir(parents=True, exist_ok=True)
-            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", r["media_url"], "-t", "65", "-c", "copy", str(f)],
-                           timeout=240)
+            sources.grab(r, f)
     moments = [{"slug": r["creator"], "video": str((WORK / "src" / f"{r['id']}.mp4").resolve()),
                 "start": max(0.0, min(r["metrics"]["peak_start"], r["duration"] - SEG)), "len": SEG,
                 "score": 10 - i} for i, r in enumerate(chosen)]

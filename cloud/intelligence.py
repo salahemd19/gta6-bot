@@ -313,8 +313,8 @@ def media_for(rec, folder):
         return None
     WORK.mkdir(parents=True, exist_ok=True)
     f = WORK / f"{rec['id']}.mp4"
-    r = subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", rec["media_url"], "-t", "65", "-c", "copy", str(f)], timeout=240)
-    return f if r.returncode == 0 and f.exists() else None
+    import sources
+    return f if sources.grab(rec, f) else None
 
 
 def process(rec, f, rv=None, speech=True, reuse=True):
