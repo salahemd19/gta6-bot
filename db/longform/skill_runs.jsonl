@@ -34,3 +34,4 @@
 {"at": "2026-12-04T13:17:11+00:00", "skill": "yt-package", "status": "executed", "project": "lf001", "stage": "seo", "detail": "455 bytes of json"}
 {"at": "2026-12-04T13:17:12+00:00", "skill": "yt-package", "status": "executed", "project": "lf001", "stage": "seo", "detail": "303 bytes of json"}
 {"at": "2026-12-04T13:19:08+00:00", "skill": "yt-viral", "status": "skipped", "project": null, "stage": "research", "detail": "tool not found: C:\\nonexistent\\yt-viral\\swipe.py"}
+{"at": "2026-12-04T13:25:05+00:00", "skill": "yt-viral", "status": "skipped", "project": null, "stage": "research", "detail": "tool not found: /home/runner/.claude/skills/yt-viral/swipe.py"}
