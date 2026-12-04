@@ -162,6 +162,13 @@ def job_monitor():
     return f"{result['checks']} checks; alerts: {result['alerts'] or 'none'}; unexpected state changes: {len(odd)}"
 
 
+def job_music_trends():
+    sys.path.insert(0, str(ROOT / "music"))
+    import trends
+    songs = trends.collect()
+    return f"{len(songs)} songs tracked"
+
+
 def job_post_buffer():
     import buffer_post
     return buffer_post.run()
@@ -176,7 +183,7 @@ def job_verify_youtube():
 JOBS = {"approvals": job_approvals, "reviews": job_reviews, "calendar": job_calendar,
         "post_buffer": job_post_buffer, "verify_youtube": job_verify_youtube,
         "analytics_collect": job_analytics_collect, "analytics_report": job_analytics_report,
-        "monitor": job_monitor, "produce": job_produce}  # last: rendering is slow and must never hold back approvals or posting
+        "music_trends": job_music_trends, "monitor": job_monitor, "produce": job_produce}  # last: rendering is slow and must never hold back approvals or posting
 
 
 def run_jobs(state, over, only=None):

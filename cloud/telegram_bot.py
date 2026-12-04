@@ -61,6 +61,16 @@ def waiting(item):
     return any(P.kind(item.get(p)) == "review" for p in P.PLATFORMS)
 
 
+def music(item, platform=None):
+    """Five trend-tracker songs for this video (music/trends.py); empty when the tracker has no data."""
+    try:
+        sys.path.insert(0, str(P.ROOT / "music"))
+        import trends
+        return trends.picks_text(item, platform)
+    except Exception:  # noqa: BLE001
+        return ""
+
+
 def caption(item):
     lines = [f"🎬 {item.get('title', item['id'])}", f"Créateurs : {item.get('streamer', '?')}"]
     if item.get("category"):
@@ -73,7 +83,7 @@ def caption(item):
     if level == safety.HIGH:
         lines.append(f"Publier = YouTube seulement. Pour TikTok aussi, envoyer : forcer {item['issue']}")
     lines.append(f"https://github.com/{REPO}/issues/{item['issue']}")
-    return "\n".join(lines)[:1000]
+    return "\n".join(lines)[:1000] if not (m := music(item)) else ("\n".join(lines)[:520] + "\n" + m)[:1000]
 
 
 def fetch(url, folder):
@@ -124,7 +134,8 @@ def send_kits(limit=4):
             head = f"📲 {p.title()}: add the sound, then publish.\n"
             if p == "youtube":
                 head += f"Title: {pack.get('title', '')}\n"
-            cap = (head + "\n" + text)[:1000]
+            tracks = music(item, p)
+            cap = (head + "\n" + text)[:1000 - (len(tracks) + 2 if tracks else 0)] + (("\n\n" + tracks) if tracks else "")
             with tempfile.TemporaryDirectory() as tmp:
                 video = fetch(pack["video_url"], tmp)
                 if video.stat().st_size <= MAX_UPLOAD:

@@ -64,6 +64,10 @@
    "retries": 3,
    "every_h": 0
   },
+  "music_trends": {
+   "retries": 2,
+   "every_h": 24
+  },
   "monitor": {
    "retries": 2,
    "every_h": 0

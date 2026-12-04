@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VICECITY INTEL Music Radar</title>
+<style>
+:root{--bg:#0b0b12;--card:#141424;--line:#262642;--fg:#f2f0ff;--mut:#9a97bd;--cy:#00e5ff;--mg:#ff2bd6;--ok:#3ddc97;--warn:#ffc857;--bad:#ff6b6b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.5 system-ui,Segoe UI,sans-serif;padding:0 max(14px,env(safe-area-inset-left)) 40px}
+h1{font:400 30px/1.1 Anton,Impact,sans-serif;letter-spacing:.04em;margin:22px 0 2px}h1 b{color:var(--mg);font-weight:400}
+.sub{color:var(--mut);margin-bottom:14px}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}.tab{background:var(--card);border:1px solid var(--line);color:var(--fg);padding:6px 10px;border-radius:999px;cursor:pointer;font-size:12px}
+.tab.on{background:var(--mg);border-color:var(--mg);color:#fff}
+input,select{background:var(--card);border:1px solid var(--line);color:var(--fg);padding:7px 10px;border-radius:8px;font:inherit;min-width:0}
+input[type=search]{flex:1;min-width:180px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:12px 0}
+.recs{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}.rec{border:1px solid var(--line);border-radius:10px;padding:10px;background:#101020}
+.rec b{display:block}.rec small{color:var(--mut)}
+.wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:860px}th,td{text-align:left;padding:8px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
+th{color:var(--mut);font-weight:600;font-size:12px;cursor:pointer;white-space:nowrap}td.n{color:var(--mut);width:34px}
+img.cv{width:40px;height:40px;border-radius:6px;object-fit:cover;background:#222}
+.t b{display:block}.t span{color:var(--mut);font-size:12px}
+.st{font-size:11px;padding:2px 8px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}
+.RISING{color:var(--ok);border-color:var(--ok)}.VIRAL{color:var(--cy);border-color:var(--cy)}.PEAKING{color:var(--warn);border-color:var(--warn)}
+.DECLINING,.OUTDATED{color:var(--bad);border-color:var(--bad)}.UNRATED,.EDITORIAL{color:var(--mut)}
+.tag{font-size:11px;color:var(--mut);margin-right:6px}a{color:var(--cy);text-decoration:none}a:hover{text-decoration:underline}
+.star{cursor:pointer;font-size:18px;color:var(--mut);user-select:none}.star.on{color:var(--warn)}
+.sc{font-variant-numeric:tabular-nums;cursor:help}.copy{cursor:pointer;color:var(--cy);font-size:12px;border:0;background:none;padding:0}
+.note{color:var(--mut);font-size:12px}
+</style>
+</head>
+<body>
+<h1>VICECITY <b>INTEL</b> MUSIC RADAR</h1>
+<div class="sub" id="sub"></div>
+
+<div class="panel">
+  <div class="row"><b>Music for the next video</b>
+    <select id="cat"></select><select id="plat"><option value="">any platform</option><option value="tiktok">TikTok</option><option value="youtube">YouTube Shorts</option></select></div>
+  <div class="recs" id="recs"></div>
+  <div class="note">Search the song name in TikTok's or YouTube's own music picker and add it yourself. Keep platform music at 15% or lower.</div>
+</div>
+
+<div class="tabs" id="tabs"></div>
+<div class="row">
+  <input type="search" id="q" placeholder="Search song, artist or tag">
+  <select id="fs"><option value="">any status</option></select>
+  <select id="fp"><option value="">any source</option></select>
+  <select id="sort"><option value="rank">list order</option><option value="score">viral score</option><option value="heat">chart heat</option><option value="new">newest discovered</option><option value="title">title</option></select>
+</div>
+<div class="wrap"><table><thead><tr><th>#</th><th></th><th>Song</th><th>Status</th><th>Score</th><th>Heat</th><th>Charts</th><th>Links</th><th>Fav</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p class="note" id="foot"></p>
+
+<script>
+const D=/*DATA*/null;
+const S=D.songs, FAV=(()=>{try{return new Set(JSON.parse(localStorage.getItem('vci_fav')||'[]'))}catch(e){return new Set()}})();
+const saveFav=()=>{try{localStorage.setItem('vci_fav',JSON.stringify([...FAV]))}catch(e){}};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const live=Object.values(S).filter(s=>!s.editorial);
+$('sub').textContent=`Updated ${D.updated} - ${Object.keys(S).length} songs, ${live.length} on live charts. Real chart data: Deezer, Apple Music, Spotify (kworb), YouTube. TikTok per-sound use counts are not public (n/a).`;
+const views={favs:'My favourites',new:'Newly discovered'};
+const tabs=[...Object.entries(D.titles),['new','NEWLY DISCOVERED'],['favs','MY FAVOURITES']];
+let cur='viral';
+$('tabs').innerHTML=tabs.map(([k,t])=>`<button class="tab" data-k="${k}">${esc(t)}</button>`).join('');
+$('tabs').onclick=e=>{if(e.target.dataset.k){cur=e.target.dataset.k;render()}};
+const cats={racing:'Racing and vehicles',mysteries:'Mysteries and discoveries',viral:'Viral moments',challenges:'Challenges',leonida:'Leonida lifestyle',money:'Tips and money'};
+$('cat').innerHTML=Object.entries(cats).map(([k,v])=>`<option value="${k}">${v}</option>`).join('');
+$('fs').innerHTML+=[...new Set(Object.values(S).map(s=>s.status))].sort().map(x=>`<option>${x}</option>`).join('');
+$('fp').innerHTML+=['deezer','apple','spotify','youtube','editorial'].map(x=>`<option>${x}</option>`).join('');
+function recs(){
+  const c=$('cat').value,p=$('plat').value;
+  const r=(D.categories[c]||[]).filter(x=>!p||(x.popular_on||'').includes(p==='tiktok'?'':'youtube')||x.popular_on.startsWith('editorial'));
+  $('recs').innerHTML=(r.length?r:(D.categories[c]||[])).slice(0,5).map(x=>`<div class="rec"><b>${esc(x.title)}</b>${esc(x.artist)}<br><small>${esc(x.status)} - viral score ${x.viral_score} - fit ${x.fit_score}<br>popular on: ${esc(x.popular_on)}<br>${esc(x.why)}</small><br>
+  <button class="copy" onclick="navigator.clipboard&&navigator.clipboard.writeText('${esc(x.search_name).replace(/'/g,"\\'")}')">copy search name</button> -
+  <a target="_blank" rel="noopener" href="${esc(x.tiktok_search)}">TikTok</a> - <a target="_blank" rel="noopener" href="${esc(x.youtube_search)}">YouTube</a></div>`).join('');
+}
+$('cat').onchange=$('plat').onchange=recs;
+function items(){
+  let ks;
+  if(cur==='favs')ks=[...FAV].filter(k=>S[k]);
+  else if(cur==='new')ks=Object.keys(S).filter(k=>!S[k].editorial).sort((a,b)=>S[b].first_seen.localeCompare(S[a].first_seen)||S[b].heat-S[a].heat).slice(0,60);
+  else ks=D.lists[cur]||[];
+  const q=$('q').value.toLowerCase(),fs=$('fs').value,fp=$('fp').value;
+  ks=ks.filter(k=>{const s=S[k];if(!s)return false;
+    if(q&&!(s.title+' '+s.artist+' '+s.tags.join(' ')).toLowerCase().includes(q))return false;
+    if(fs&&s.status!==fs)return false;
+    if(fp&&!(fp==='editorial'?s.editorial:s.platforms.includes(fp)))return false;return true});
+  const so=$('sort').value;
+  if(so==='score')ks.sort((a,b)=>S[b].score-S[a].score);else if(so==='heat')ks.sort((a,b)=>S[b].heat-S[a].heat);
+  else if(so==='new')ks.sort((a,b)=>S[b].first_seen.localeCompare(S[a].first_seen));else if(so==='title')ks.sort((a,b)=>S[a].title.localeCompare(S[b].title));
+  return ks;
+}
+function render(){
+  document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t.dataset.k===cur));
+  const ks=items();
+  $('rows').innerHTML=ks.map((k,i)=>{const s=S[k];
+    const parts=(s.score_parts||[]).map(p=>`${p.name}: ${p.points}/${p.max} (${p.basis})`).join('\n');
+    const ch=s.editorial?'<span class="tag">editorial pick - no trend metric</span>':s.platforms.map(p=>`<span class="tag">${p}</span>`).join('')+`<span class="tag">${s.regions.slice(0,4).join(' ')}</span>`+(s.best_rank?`<span class="tag">best #${s.best_rank}</span>`:'');
+    const src=Object.entries(s.links).filter(([n])=>!n.endsWith('search')).map(([n,u])=>`<a target="_blank" rel="noopener" href="${esc(u)}">${esc(n)}</a>`).join(' ');
+    return `<tr><td class="n">${i+1}</td><td>${s.cover?`<img class="cv" loading="lazy" src="${esc(s.cover)}" alt="">`:''}</td>
+    <td class="t"><b>${esc(s.title)}</b><span>${esc(s.artist)}${s.year?' - '+s.year:''}${s.tags.length?' - '+esc(s.tags.slice(0,4).join(', ')):''}</span></td>
+    <td><span class="st ${s.status}">${s.status}</span>${s.momentum!=null?`<div class="note">${s.momentum>0?'+':''}${s.momentum}</div>`:''}</td>
+    <td class="sc" title="${esc(parts)}">${s.score}</td><td>${s.editorial?'n/a':s.heat}</td><td>${ch}</td>
+    <td>${src}<br><a target="_blank" rel="noopener" href="${esc(s.links.tiktok_search)}">find in TikTok</a> <a target="_blank" rel="noopener" href="${esc(s.links.youtube_search)}">YouTube</a></td>
+    <td><span class="star ${FAV.has(k)?'on':''}" data-k="${esc(k)}">&#9733;</span></td></tr>`}).join('')||'<tr><td colspan="9" class="note">Nothing here yet.</td></tr>';
+  $('foot').textContent=`${ks.length} songs shown. Score = transparent 100-point estimate (hover a score for its parts); it is not a promise of virality.`;
+}
+$('rows').onclick=e=>{const k=e.target.dataset&&e.target.dataset.k;if(!k)return;FAV.has(k)?FAV.delete(k):FAV.add(k);saveFav();render()};
+['q','fs','fp','sort'].forEach(id=>$(id).oninput=render);
+recs();render();
+</script>
+</body>
+</html>
