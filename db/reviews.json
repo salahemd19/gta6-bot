@@ -4169,5 +4169,30 @@
    "fight_or_crime": false
   },
   "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-03c9de6f89": {
+  "verdict": "reject",
+  "reason": "airboat idle in swamp, nothing happens",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-d61f464bc1": {
+  "verdict": "reject",
+  "reason": "calm field driving and standing around, nothing happens",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-f0e77ce518": {
+  "verdict": "reject",
+  "reason": "character selfie and bikini tourists, no action, risk of sexual content",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-e640afa81f": {
+  "verdict": "reject",
+  "reason": "calm highway riding, minor tumble then walking",
+  "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-e4995d528c": {
+  "verdict": "reject",
+  "reason": "walking in hangar and phone screen, nothing happens",
+  "by": "Cloud Claude review 2026-12-04"
  }
 }
