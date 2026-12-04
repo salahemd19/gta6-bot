@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m unittest:*)",
+      "Bash(PYTHONUTF8=1 python -m unittest:*)",
+      "Bash(python -m longform.studio status)",
+      "Bash(python -m longform.studio skills)",
+      "Bash(python -m longform.studio dashboard)",
+      "Bash(python cloud/ops.py build)",
+      "Bash(ffprobe:*)",
+      "Bash(git status:*)",
+      "Bash(git log:*)",
+      "Bash(git diff:*)"
+    ],
+    "deny": [
+      "Read(../.env)",
+      "Read(../yt_token.json)",
+      "Read(../tiktok_sandbox.env)",
+      "Edit(../.env)",
+      "Edit(../yt_token.json)",
+      "Edit(../tiktok_sandbox.env)",
+      "Read(.env)",
+      "Read(yt_token.json)"
+    ]
+  }
+}
