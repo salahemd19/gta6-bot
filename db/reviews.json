@@ -5161,5 +5161,285 @@
    "fight_or_crime": false
   },
   "by": "Cloud Claude review 2026-12-04"
+ },
+ "VCI-bc727417c0": {
+  "verdict": "reject",
+  "reason": "calm driving, no clear beat",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-902aa50013": {
+  "verdict": "reject",
+  "reason": "calm walking, no clear beat",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-f30f218fe8": {
+  "verdict": "reject",
+  "reason": "gunplay on NPCs, cluttered",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-eb2b99d89c": {
+  "verdict": "reject",
+  "reason": "unclear, facecam",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-3099d56d2c": {
+  "verdict": "reject",
+  "reason": "calm walking, nothing happens",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-30ee87ec4a": {
+  "verdict": "reject",
+  "reason": "fishing, unclear beat",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-d7f4f3435e": {
+  "verdict": "reject",
+  "reason": "nudity",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-f50d51e961": {
+  "verdict": "reject",
+  "reason": "calm shop scene, nudity risk",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-2814521b5f": {
+  "verdict": "reject",
+  "reason": "calm walking, nothing happens",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-922b092491": {
+  "verdict": "reject",
+  "reason": "weapons, bodies",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-841380acbc": {
+  "verdict": "reject",
+  "reason": "gunfire, cluttered",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-bb41abcb17": {
+  "verdict": "reject",
+  "reason": "no visible beat, mostly facecam and phone",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-fa425a4fcf": {
+  "verdict": "reject",
+  "reason": "calm driving, death screen, facecam",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-6eee2522f8": {
+  "verdict": "reject",
+  "reason": "calm, nothing happens",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-4f03a22da7": {
+  "verdict": "reject",
+  "reason": "gunfire and violence, facecam",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-e55aef2956": {
+  "verdict": "reject",
+  "reason": "map screen, facecam",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-1f723c01f8": {
+  "verdict": "keep",
+  "action_en": "A player walks through a parking lot where cars render as flat, boxy low-poly shapes.",
+  "hooks_en": [
+   "WHY ARE THESE CARS BOXES?",
+   "BUG OR EASTER EGG: THE PARKING LOT?",
+   "WHAT HAPPENED TO THESE TRUCKS?"
+  ],
+  "category": "LEONIDA LIFE & DETAILS",
+  "strength": 5,
+  "window": [
+   17,
+   25
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-48ba4ecaf9": {
+  "verdict": "keep",
+  "action_en": "A woman in a swimsuit runs through a park after a raccoon on the path.",
+  "hooks_en": [
+   "WHO IS CHASING THE RACCOON?",
+   "RACCOON OR RUNNER: WHO WINS?",
+   "WHAT IS THAT THING ON THE PATH?"
+  ],
+  "category": "LEONIDA LIFE & DETAILS",
+  "strength": 4,
+  "window": [
+   3,
+   11
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-96cde1194e": {
+  "verdict": "keep",
+  "action_en": "A streamer in a white tank top stumbles through tall grass as an alligator closes in on him.",
+  "hooks_en": [
+   "WHAT IS HIDING IN THE GRASS?",
+   "GATOR OR PLAYER: WHO WINS?",
+   "WHY DID HE FREEZE IN THE SWAMP?"
+  ],
+  "category": "LEONIDA LIFE & DETAILS",
+  "strength": 7,
+  "window": [
+   4,
+   12
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": true,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-2c887e5a9a": {
+  "verdict": "keep",
+  "action_en": "A red buggy drives across a park lawn leaving a line of fire, then ends up burning.",
+  "hooks_en": [
+   "WHY IS THE BUGGY ON FIRE?",
+   "WHAT IS THAT FLAME TRAIL?",
+   "BUGGY OR FIRE: WHICH WINS?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 7,
+  "window": [
+   32,
+   40
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": true,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-21c8a3179c": {
+  "verdict": "keep",
+  "action_en": "A dark SUV on a city road is caught in a multi-car pileup, with cars spinning and flipping.",
+  "hooks_en": [
+   "WHO CAUSED THIS PILEUP?",
+   "CAN THE SUV ESCAPE THE WRECK?",
+   "WHAT HIT THE DARK SUV?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 6,
+  "window": [
+   2,
+   10
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-6fdd8ebd45": {
+  "verdict": "keep",
+  "action_en": "A woman walks down a sunny street and the sky suddenly turns overcast.",
+  "hooks_en": [
+   "WHY DID THE SKY CHANGE?",
+   "SUN OR CLOUDS: WHAT JUST HAPPENED?",
+   "WHEN DID THE WEATHER FLIP?"
+  ],
+  "category": "LEONIDA LIFE & DETAILS",
+  "strength": 5,
+  "window": [
+   5,
+   11
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-f743f2fd6a": {
+  "verdict": "keep",
+  "action_en": "A grey sports car drives a dusk highway and a white minivan ends up on top of it.",
+  "hooks_en": [
+   "WHAT LANDED ON THE SPORTS CAR?",
+   "MINIVAN OR SPORTS CAR: WHO WINS?",
+   "WHERE DID THAT VAN COME FROM?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 6,
+  "window": [
+   9,
+   16
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-467c9f1311": {
+  "verdict": "keep",
+  "action_en": "A player stands in a hotel driveway while a black car sits propped vertically against a pillar.",
+  "hooks_en": [
+   "WHY IS THE CAR STANDING UP?",
+   "CAR OR PILLAR: WHO IS WINNING?",
+   "WHAT PUT THAT SUV ON ITS NOSE?"
+  ],
+  "category": "LEONIDA LIFE & DETAILS",
+  "strength": 6,
+  "window": [
+   6,
+   13
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-05"
  }
 }

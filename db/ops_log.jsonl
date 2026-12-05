@@ -871,3 +871,4 @@
 {"at": "2026-12-05T06:17:12+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
 {"at": "2026-12-05T06:17:13+00:00", "job": "produce", "result": "ok", "detail": "waiting: 14 approved clips ready from 12 creators; 3 clips from different creators needed"}
 {"at": "2026-12-05T06:52:58+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
+{"at": "2026-12-05T07:02:43+00:00", "job": "reviews", "result": "ok", "detail": "24 verdicts recorded, 0 refused"}
