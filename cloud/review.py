@@ -41,6 +41,26 @@ VERDICT_BRANCH = "claude/review-verdicts"     # written by the cloud reviewer
 VERDICT_FILE = "verdicts/latest.json"
 
 
+QUIET = ("MAP & SECRET DISCOVERIES", "CHEATS, TIPS & MONEY", "LEONIDA LIFE & DETAILS")
+QUIET_TARGET = 6     # approved clips each quiet pillar should have waiting (a video needs 3 from different creators)
+
+
+def ready_by_pillar(db, revs):
+    by, used = factory.index(db), factory.used_sources()
+    out = {}
+    for cid, rv in revs.items():
+        if cid in by and rv.get("verdict") == "keep" and not factory.blockers(by[cid], rv, used):
+            cat = rv.get("category") or by[cid].get("category") or by[cid].get("pillar")
+            out[cat] = out.get(cat, 0) + 1
+    return out
+
+
+def short_pillars(db, revs):
+    """Quiet pillars with too little approved footage: the review queue must keep running for them even when the total is high."""
+    have = ready_by_pillar(db, revs)
+    return {p for p in QUIET if have.get(p, 0) < QUIET_TARGET}
+
+
 def ready_count(db, revs):
     by, used = factory.index(db), factory.used_sources()
     return sum(1 for cid, rv in revs.items() if cid in by and rv.get("verdict") == "keep"
@@ -56,7 +76,9 @@ def candidates(db, revs, n):
             and (r["content_id"] not in revs or r["content_id"] in again) and r.get("state") == "active"
             and r.get("rights") in contentdb.PUBLISHABLE]
     recent = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=3)).isoformat()
-    pool.sort(key=lambda r: (str(r.get("discovered_at", "")) >= recent, (r.get("scores") or {}).get("total", 0)), reverse=True)
+    need = short_pillars(db, revs)
+    pool.sort(key=lambda r: ((r.get("pillar") or r.get("category")) in need and r.get("pillar_method") == "keyword",
+                             str(r.get("discovered_at", "")) >= recent, (r.get("scores") or {}).get("total", 0)), reverse=True)
     out, creators = [], set()
     for r in pool:
         if r["creator"] not in creators:
@@ -79,7 +101,8 @@ def block(f, length, path):
 def queue(n):
     db, revs = contentdb.load(), intelligence.reviews()
     ready = ready_count(db, revs)
-    if ready >= ENOUGH:
+    short = short_pillars(db, revs)
+    if ready >= ENOUGH and not short:
         return {"ready": ready, "clips": [], "note": "enough approved footage; nothing to review"}
     OUT.mkdir(parents=True, exist_ok=True)
     for old in OUT.glob("*.jpg"):
