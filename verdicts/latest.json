@@ -1,0 +1,158 @@
+{
+ "VCI-d6e08944d7": {
+  "verdict": "reject",
+  "reason": "facecam; nude NPCs"
+ },
+ "VCI-f91f80cdb0": {
+  "verdict": "reject",
+  "reason": "tip without visible proof"
+ },
+ "VCI-c1d19cad73": {
+  "verdict": "reject",
+  "reason": "too dark, nothing happens"
+ },
+ "VCI-4df93a95f4": {
+  "verdict": "reject",
+  "reason": "character creator menu"
+ },
+ "VCI-bb27388aa8": {
+  "verdict": "reject",
+  "reason": "nudity"
+ },
+ "VCI-e94e0b639f": {
+  "verdict": "reject",
+  "reason": "calm walking, weak beat"
+ },
+ "VCI-28201c73b5": {
+  "verdict": "reject",
+  "reason": "NPC fight, violence"
+ },
+ "VCI-4d0c328818": {
+  "verdict": "reject",
+  "reason": "unclear, calm driving in window"
+ },
+ "VCI-27f5b3990d": {
+  "verdict": "reject",
+  "reason": "nothing happens"
+ },
+ "VCI-0261fc22dd": {
+  "verdict": "reject",
+  "reason": "calm walking/driving"
+ },
+ "VCI-5d47a5a221": {
+  "verdict": "reject",
+  "reason": "unclear, weak moment"
+ },
+ "VCI-c537080a29": {
+  "verdict": "reject",
+  "reason": "NPC fight"
+ },
+ "VCI-ef8723a68e": {
+  "verdict": "reject",
+  "reason": "fight, facecam"
+ },
+ "VCI-4862d5c109": {
+  "verdict": "reject",
+  "reason": "calm driving"
+ },
+ "VCI-40889bdb70": {
+  "verdict": "reject",
+  "reason": "calm, map screen"
+ },
+ "VCI-d85e0412ff": {
+  "verdict": "reject",
+  "reason": "car showcase, death screen"
+ },
+ "VCI-f00f08a907": {
+  "verdict": "reject",
+  "reason": "vehicle hits pedestrian, violence"
+ },
+ "VCI-c6b139bbf0": {
+  "verdict": "reject",
+  "reason": "partial nudity, nothing clear"
+ },
+ "VCI-d3a6fa0156": {
+  "verdict": "reject",
+  "reason": "gym, nothing happens"
+ },
+ "VCI-b88a9bda83": {
+  "verdict": "reject",
+  "reason": "calm walking"
+ },
+ "VCI-141d7a575b": {
+  "verdict": "reject",
+  "reason": "calm walking"
+ },
+ "VCI-1302e03096": {
+  "verdict": "keep",
+  "action_en": "A motorbike rider crashes on a highway and is thrown off before the Wasted screen.",
+  "hooks_en": [
+   "WHY DID THE BIKE STOP DEAD?",
+   "CAN THIS RIDER SURVIVE THE BRIDGE?",
+   "THE MOTORBIKE HIT WHAT ON THE HIGHWAY?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 6,
+  "window": [
+   6.0,
+   12.0
+  ],
+  "risk": {
+   "violence_on_person": false,
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  }
+ },
+ "VCI-b612208f9e": {
+  "verdict": "keep",
+  "action_en": "A seaplane descends over a swamp and ends up nose-down in the trees.",
+  "hooks_en": [
+   "CAN THE SEAPLANE LAND IN THE SWAMP?",
+   "WHERE DID THE SEAPLANE END UP?",
+   "SEAPLANE OR MANGROVES: WHO WINS?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 7,
+  "window": [
+   18.0,
+   26.0
+  ],
+  "risk": {
+   "violence_on_person": false,
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  }
+ },
+ "VCI-5dc5821119": {
+  "verdict": "keep",
+  "action_en": "A blue sports car swerves into police cars on a city street and keeps driving.",
+  "hooks_en": [
+   "THE BLUE CAR VS THE POLICE: WHO WINS?",
+   "DID THE BLUE CAR REALLY DO THAT?",
+   "CAN THE BLUE CAR ESCAPE THE COPS?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 6,
+  "window": [
+   2.5,
+   10.0
+  ],
+  "risk": {
+   "violence_on_person": false,
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": true
+  }
+ }
+}
