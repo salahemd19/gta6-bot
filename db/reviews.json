@@ -6083,5 +6083,166 @@
    "fight_or_crime": false
   },
   "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-0af33799e6": {
+  "verdict": "reject",
+  "reason": "person hit, facecam, unclear beat",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-dc3c174ef9": {
+  "verdict": "reject",
+  "reason": "mass brawl, facecam",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-934a7e1cb8": {
+  "verdict": "reject",
+  "reason": "dark, safe cracking, no action",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-59c7e3e8dd": {
+  "verdict": "reject",
+  "reason": "facecam, not game footage",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-4c36a55ff2": {
+  "verdict": "reject",
+  "reason": "calm boat, facecam",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-82e5f3b86e": {
+  "verdict": "reject",
+  "reason": "calm riding, facecam, no clear beat",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-e52c2d3071": {
+  "verdict": "reject",
+  "reason": "calm walking, facecam",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-7c1c5ea954": {
+  "verdict": "reject",
+  "reason": "calm walking, no clear beat",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-4c509d6c8d": {
+  "verdict": "reject",
+  "reason": "facecam, menus, mud",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-a98b1a135b": {
+  "verdict": "reject",
+  "reason": "nudity risk, facecam",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-c3fd18fd9b": {
+  "verdict": "reject",
+  "reason": "calm driving, facecam",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-2ff50d7fef": {
+  "verdict": "reject",
+  "reason": "cutscene, facecam",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-6c6615e104": {
+  "verdict": "reject",
+  "reason": "gym cutscene, facecam, sexual content risk",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-d35abe197c": {
+  "verdict": "reject",
+  "reason": "phone, calm walking, facecam",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-095455ce2c": {
+  "verdict": "reject",
+  "reason": "no gator visible, gun, calm",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-fc7aba065b": {
+  "verdict": "reject",
+  "reason": "calm shop, crime",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-2262fbd03c": {
+  "verdict": "reject",
+  "reason": "nudity",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-3a253b48fd": {
+  "verdict": "reject",
+  "reason": "fight on person, facecam",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-7b9e769ec2": {
+  "verdict": "reject",
+  "reason": "nudity",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-17637114e5": {
+  "verdict": "reject",
+  "reason": "facecam, not gameplay",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-f96bbddd05": {
+  "verdict": "reject",
+  "reason": "calm climbing, nothing happens",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-efa7376fe3": {
+  "verdict": "reject",
+  "reason": "not GTA 6 (modded GTA V)",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-3d20bd602e": {
+  "verdict": "keep",
+  "action_en": "A pink supercar clips something on a city street and flips sideways before the driver recovers.",
+  "hooks_en": [
+   "WHY DID THIS PINK SUPERCAR FLIP?",
+   "CAN THE PINK SUPERCAR SURVIVE THIS STREET?",
+   "WHAT HIT THE PINK SUPERCAR?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 6,
+  "window": [
+   3.5,
+   10.5
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-bbc3517c48": {
+  "verdict": "keep",
+  "action_en": "Vehicles burn on a roadside and one explodes while the player stands nearby.",
+  "hooks_en": [
+   "WHAT BLEW UP BEHIND THE VAN?",
+   "WHO LIT THE TRUCK ON FIRE?",
+   "WILL THE BURNING PICKUP MAKE IT?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 5,
+  "window": [
+   17.5,
+   24.5
+  ],
+  "risk": {
+   "weapons": true,
+   "gunfire": true,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": true,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-05"
  }
 }
