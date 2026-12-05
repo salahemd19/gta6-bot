@@ -28,11 +28,16 @@ def _cfg():
     return C.cfg()["research"]
 
 
-def _get(session, path, key, units, **params):
-    if isinstance(key, tuple):  # ("bearer", token)
-        r = session.get(API + path, params=params, headers={"Authorization": f"Bearer {key[1]}"}, timeout=30)
-    else:
-        r = session.get(API + path, params={**params, "key": key}, timeout=30)
+def _get(session, path, key, units, wait=(15, 60), **params):
+    import time  # noqa: PLC0415
+    for pause in (*wait, None):
+        if isinstance(key, tuple):  # ("bearer", token)
+            r = session.get(API + path, params=params, headers={"Authorization": f"Bearer {key[1]}"}, timeout=30)
+        else:
+            r = session.get(API + path, params={**params, "key": key}, timeout=30)
+        if r.status_code != 429 or pause is None:
+            break
+        time.sleep(pause)  # rate limited: back off, then retry
     if r.status_code != 200:
         why = ""
         try:
@@ -83,12 +88,17 @@ def collect(key=None, session=None, today=None):
     today = today or dt.date.today()
     after = (today - dt.timedelta(days=cfg["window_days"])).isoformat() + "T00:00:00Z"
     sat, seen = [], {}
+    stopped = None
     for t in cfg["topics"]:
         if units[0] + 110 > cfg["max_units"]:
             break
-        res = _get(session, "search", key, units, part="id", q=t["query"], type="video", order="viewCount",
+        try:
+            res = _get(session, "search", key, units, part="id", q=t["query"], type="video", order="viewCount",
                    videoDuration="medium" if t.get("medium") else "any", publishedAfter=after, maxResults=25,
                    relevanceLanguage="en")
+        except RuntimeError as e:  # keep what was collected so far
+            stopped = str(e)
+            break
         ids = [i["id"]["videoId"] for i in res.get("items", [])]
         vids = [v for v in _videos(session, key, units, ids) if (v["duration"] or 0) >= 240]
         for v in vids:
@@ -115,6 +125,8 @@ def collect(key=None, session=None, today=None):
             med = statistics.median(v["views"] for v in vids)
             listing += [{"channel": v["channel"], "title": v["title"], "views": v["views"], "url": v["url"],
                          "duration": v["duration"], "channel_median": med} for v in vids]
+    if not sat:
+        return {"collected": False, "why": stopped or "no topic searched", "quota_units": units[0]}
     prev = RS.latest()
     searched = {s["topic"] for s in sat}
     carried = [dict(s, carried_over_from=prev.get("at")) for s in prev.get("saturation", []) if s["topic"] not in searched]
@@ -125,7 +137,7 @@ def collect(key=None, session=None, today=None):
     C.save(RS.RESEARCH / f"landscape_{stamp}_api.json", land)
     if listing:
         C.save(RS.RESEARCH / f"competitors_{stamp}_api.json", listing)
-    return {"collected": True, "auth": "oauth" if isinstance(key, tuple) else "api_key", "topics": len(sat), "channels": len({x['channel'] for x in listing}),
+    return {"collected": True, "stopped_early": stopped, "auth": "oauth" if isinstance(key, tuple) else "api_key", "topics": len(sat), "channels": len({x['channel'] for x in listing}),
             "quota_units": units[0], "levels": {s["topic"]: s["level"] for s in sat}}
 
 
