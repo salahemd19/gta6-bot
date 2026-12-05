@@ -5682,5 +5682,185 @@
    "fight_or_crime": false
   },
   "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-8d46d3b712": {
+  "verdict": "reject",
+  "reason": "calm cutscene-like apartment, facecam",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-98d65e3f51": {
+  "verdict": "reject",
+  "reason": "C4 explosion on a person, weapons, facecam",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-a46c72e5d9": {
+  "verdict": "reject",
+  "reason": "unclear beat, NPCs crowd",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-89e7885853": {
+  "verdict": "reject",
+  "reason": "calm night driving, facecam",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-5811ed70c1": {
+  "verdict": "reject",
+  "reason": "calm driving and map screens",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-fbc8e756b6": {
+  "verdict": "reject",
+  "reason": "calm airboat, nothing happens",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-91d36b5b79": {
+  "verdict": "reject",
+  "reason": "calm boat ride, cutscene",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-10f3cb1548": {
+  "verdict": "reject",
+  "reason": "story cutscene",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-9e292064f0": {
+  "verdict": "reject",
+  "reason": "unclear, revealing outfit",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-172c9ae7b3": {
+  "verdict": "reject",
+  "reason": "robbery, weapons, no clear beat",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-8fcc87bc7e": {
+  "verdict": "reject",
+  "reason": "dark, calm walking, facecam",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-3d5aea9275": {
+  "verdict": "reject",
+  "reason": "NPC hit by cars, unclear, phone menu",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-8239f22514": {
+  "verdict": "reject",
+  "reason": "nudity",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-4d38df1d36": {
+  "verdict": "reject",
+  "reason": "too dark, NPCs hit",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-4747fb33fb": {
+  "verdict": "reject",
+  "reason": "nudity and gunplay",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-fdf3659b21": {
+  "verdict": "reject",
+  "reason": "unclear beat, fire on person",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-4433df73da": {
+  "verdict": "reject",
+  "reason": "calm driving, phone screen",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-26721dd782": {
+  "verdict": "reject",
+  "reason": "phone, dark, calm",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-2ddaa73e4a": {
+  "verdict": "reject",
+  "reason": "inventory screen, fight",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-bfb94e9770": {
+  "verdict": "reject",
+  "reason": "story cutscene",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-d5fe6c3d79": {
+  "verdict": "reject",
+  "reason": "shooting, calm walking",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-87d20260ce": {
+  "verdict": "keep",
+  "action_en": "A player points a phone camera at an alligator lying on a dirt bank, then the alligator moves away.",
+  "hooks_en": [
+   "WHAT IS THE ALLIGATOR DOING?",
+   "WILL THE PHONE CAMERA SCARE IT?",
+   "ALLIGATOR OR PLAYER: WHO RUNS?"
+  ],
+  "category": "LEONIDA LIFE & DETAILS",
+  "strength": 5,
+  "window": [
+   11.0,
+   19.0
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-64a19cad30": {
+  "verdict": "keep",
+  "action_en": "A race car loses control beside a riverbank and flips into the water.",
+  "hooks_en": [
+   "WHERE DID THE RACE CAR GO?",
+   "CAN THE RACE CAR SURVIVE THE RIVER?",
+   "RACE OR RIVER: WHO WINS?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 7,
+  "window": [
+   7.5,
+   14.5
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-17b051d921": {
+  "verdict": "keep",
+  "action_en": "A rider on a dirt bike races beside a train, then a Wasted screen appears.",
+  "hooks_en": [
+   "CAN THE BIKE BEAT THE TRAIN?",
+   "WHAT HAPPENED NEXT TO THE TRAIN?",
+   "BIKE OR TRAIN: WHO WINS?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 6,
+  "window": [
+   9.0,
+   16.0
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-05"
  }
 }

@@ -2806,5 +2806,161 @@
     "alternatives": []
    }
   }
+ },
+ {
+  "id": "vci-20261205-132634",
+  "created": "2026-12-05T13:26:57+00:00",
+  "template": "map-secrets",
+  "format": "single",
+  "category": "MAP & SECRET DISCOVERIES",
+  "duration_s": 8.0,
+  "hook": "WHAT WAS HIDDEN IN THE NEST?",
+  "sources": [
+   {
+    "content_id": "VCI-b84b73ee34",
+    "creator": "missmikkaa",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/missmikkaa/clip/CarelessRichGerbilChocolateRain-T7ZayO3EIbg8mNhG",
+    "rights": "credited_third_party",
+    "start": 29,
+    "end": 37,
+    "at": 0.0,
+    "len": 8.0,
+    "height": 1080,
+    "dhash": "9b2a38189c9c9436",
+    "rank": null
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 53,
+  "qc": {
+   "youtube": "pass",
+   "tiktok": "pass"
+  },
+  "copy": {
+   "youtube": {
+    "title": "What was hidden in the nest?: GTA 6",
+    "description": "A player climbs a crane tower and finds a colourful egg in a nest at the top, a community find.\nSend this to a friend who missed it 👇\n🎥 Creators (Kick): missmikkaa\nVoice: Piper, voice en_US-ljspeech (LJ Speech dataset, public domain)\n#GTA6 #GTAVI #Shorts"
+   },
+   "tiktok": {
+    "caption": "What was hidden in the nest?: GTA 6 Send this to a friend who missed it 👇 🎥 missmikkaa (Kick) #GTA6 #GTAVI #fyp"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   }
+  }
+ },
+ {
+  "id": "vci-20261205-132734",
+  "created": "2026-12-05T13:27:52+00:00",
+  "template": "leonida",
+  "format": "single",
+  "category": "LEONIDA LIFE & DETAILS",
+  "duration_s": 8.0,
+  "hook": "WHAT IS THE ALLIGATOR DOING?",
+  "sources": [
+   {
+    "content_id": "VCI-87d20260ce",
+    "creator": "izzygreenxo",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/izzygreenxo/clip/ToughStupidReubenKevinTurtle-l__2OCk8lCHUm7OE",
+    "rights": "credited_third_party",
+    "start": 11.0,
+    "end": 19.0,
+    "at": 0.0,
+    "len": 8.0,
+    "height": 720,
+    "dhash": "1dc5d7371f5f4d05",
+    "rank": null
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 44,
+  "qc": {
+   "youtube": "pass",
+   "tiktok": "pass"
+  },
+  "copy": {
+   "youtube": {
+    "title": "What is the alligator doing?: GTA 6",
+    "description": "A player points a phone camera at an alligator lying on a dirt bank, then the alligator moves away.\nSend it to who missed this 👇\n🎥 Creators (Kick): izzygreenxo\nVoice: Piper, voice en_US-ljspeech (LJ Speech dataset, public domain)\n#GTA6 #GTAVI #Shorts"
+   },
+   "tiktok": {
+    "caption": "What is the alligator doing?: GTA 6 Send it to who missed this 👇 🎥 izzygreenxo (Kick) #GTA6 #GTAVI #fyp"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-night-drive",
+    "title": "VCI Night Drive",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-night-drive.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-night-drive",
+    "title": "VCI Night Drive",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-night-drive.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   }
+  }
  }
 ]
