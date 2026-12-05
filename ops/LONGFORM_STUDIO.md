@@ -84,6 +84,32 @@ FOOTAGE_NEEDED; `studio approve` refuses it. The render is an ANIMATIC (cards + 
 - YouTube Analytics API collection, traffic sources, publication confirmation (no long-form video exists yet)
 - The gated private upload (deliberately never executed)
 
+**FOOTAGE LIBRARY (2026-12-05)** - `longform/footage.py`, bar in `ops/FOOTAGE_REVIEW.md`
+- The owner has no console and no captures: every frame comes from online footage, measured (resolution, bitrate,
+  black/frozen/static share, streamer-camera crop >= 66 % width) and then reviewed on a 12-frame sheet
+- 87 candidates: 21 usable (strength >= 7), 8 weak, 58 rejected. All 21 usable clips are Rockstar's official trailer
+  footage (credited "Rockstar Games"): flamingos over a swamp, an alligator walking into a store, an alligator pulled
+  from a pool, an iguana on a road, a wing-walker biplane, a dirt-bike jump off a train track, a vault heist...
+- 0 of 33 streamer clips from the Shorts pool passed review: most were nudity, strip clubs or story cutscenes, and 7
+  streamer cameras were not detected by the face finder (the review caught them). Their creators now score lower
+- Consequence for lf001: "We Tested 7 Claims" cannot be filmed. With library footage only, claims can be CONFIRMED
+  (official footage, primary source) or COMMUNITY DISCOVERY (credited clip), never TESTED
+- lf001 REWRITTEN (2026-12-05): "GTA 6 Has 170 Animals. The Trailers Show 11 Seconds". A frame count of Rockstar's
+  four main videos (376.7 s, 2 fps + scene cuts, checked by eye): six animal shots, about 11 s. The flamingo shot hides
+  at least two alligators in the grass (the "Did you catch it?" beat). The seven community claims stay labelled
+  (2 COMMUNITY DISCOVERY, 5 UNVERIFIED); no TESTED claim, no [RESULT] slot. 14 beats, 783 words, hook 73 STRONG,
+  title 100/100 with thumb "WE COUNTED" (real CCTV frame, contrast 14.3). Render: Rockstar clips each cut to their
+  reviewed window and credited, then the beat card; `"graphic": true` beats are finished cards, not missing footage;
+  `"atmosphere": true` clips are credited "atmosphere, not the claim". The description no longer says "captured on
+  PS5" unless the project has its own capture
+- Render 2026-12-05: `lf001_final.mp4`, 5:01, Piper voice (same as the Shorts), -14.4 LUFS, QC 8/8, status
+  QC_PASSED. Annotated stills (`st/`, rebuilt by `st/build_stills.py`) hold each animal beat after its clip: circles
+  on the alligators in the grass, the pool post lifted above the caption band, both seagulls, the iguana checklist and
+  a tally timeline. Captions now take the script's words with whisper's timings (0 words outside the script, was 51)
+- Still open before approval: the scoreboard, credit and Skunk Ape beats are plain title cards (their animated
+  on-screen directions are not built); music is the channel's own bed. The owner watches the final, then
+  `studio approve lf001`; the upload stays private and needs `--i-am-the-owner`
+
 **AVAILABLE BUT NOT CONNECTED**
 - Weekly research job `.github/workflows/longform-research.yml` (Mondays 05:15 UTC, `longform/collect.py`, YouTube
   Data API with the existing `YT_API_KEY` secret, capped at 1,400 units): topic saturation, competitor outliers,
@@ -96,7 +122,8 @@ FOOTAGE_NEEDED; `studio approve` refuses it. The render is an ANIMATIC (cards + 
 - YouTube Analytics API (scope already authorised); impressions/CTR/returning viewers need the Studio export
 
 **REQUIRES MANUAL ACTION**
-- Capture the 7 protocols on PS5 and fill the 8 [RESULT] slots; drop clips as `footage/beat_<n>_*.mp4`
+- ~~Capture the 7 protocols on PS5~~ - not possible (no console, 2026-12-05); lf001 was rewritten around official
+  footage instead (see FOOTAGE LIBRARY)
 - Record the narration yourself (`vo/beat_<n>.wav`) or install Piper; the Windows voice is draft only
 - Real thumbnail frames from capture; final music pick in YouTube's Audio Library
 - Set each Short's Related video in Studio; review `~/.claude/youtube/voice.md` (still inferred)

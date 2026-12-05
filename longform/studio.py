@@ -3,6 +3,10 @@
   python -m longform.studio status                       queue, statuses, gates
   python -m longform.studio skills                       the 11 yt-* skills: installed, stage, runs
   python -m longform.studio collect                      weekly YouTube Data API research (needs YT_API_KEY)
+  python -m longform.studio harvest [N]                  footage library: fetch, measure, sheet the N best unseen clips
+  python -m longform.studio review-queue                 frame sheets waiting for review
+  python -m longform.studio review-apply FILE.json       record footage reviews (keep needs description, tags, window, strength)
+  python -m longform.studio library                      library totals and usable clips per tag
   python -m longform.studio research                     competitor outliers (yt-viral) + saturation, saved
   python -m longform.studio score                        score the idea backlog (/100) -> db/longform/backlog.json
   python -m longform.studio script <id>                  validate script, re-score hooks (yt-script), write script.md
@@ -24,6 +28,7 @@ from . import analytics as A
 from . import collect as CL
 from . import common as C
 from . import dashboard as D
+from . import footage as FT
 from . import music as M
 from . import publish as P
 from . import render as R
@@ -48,6 +53,14 @@ def main(argv=None):
     elif a.cmd == "skills":
         show({"available": skills.available(), "stage_plan": skills.stage_plan(),
               "runs": {k: sum(1 for r in skills.runs() if r["skill"] == k and r["status"] == "executed") for k in skills.REGISTRY}})
+    elif a.cmd == "harvest":
+        show(FT.harvest(int(a.arg or 20)))
+    elif a.cmd == "review-queue":
+        show(FT.pending())
+    elif a.cmd == "review-apply":
+        show(FT.apply(json.loads(open(a.arg, encoding="utf-8").read()), by="frame-sheet review (CLI)"))
+    elif a.cmd == "library":
+        show(FT.report())
     elif a.cmd == "collect":
         try:
             show(CL.collect())

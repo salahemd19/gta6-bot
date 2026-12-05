@@ -45,11 +45,17 @@ def _sapi(text, wav, voice="Microsoft Zira Desktop", rate=0):
     return r.returncode == 0 and Path(wav).exists()
 
 
+SHARED_VOICES = C.ROOT.parent / "shared" / "voices"  # VICECITY-INTEL/shared/voices, outside git
+DEFAULT_VOICE = "en_US-ljspeech-medium"  # the voice the Shorts factory uses, so both formats sound the same
+
+
 def _piper(text, wav):
-    voice = os.environ.get("PIPER_VOICE")
+    voice, data = os.environ.get("PIPER_VOICE"), os.environ.get("PIPER_DIR", ".")
+    if not voice and (SHARED_VOICES / f"{DEFAULT_VOICE}.onnx").exists():
+        voice, data = DEFAULT_VOICE, str(SHARED_VOICES)
     if not voice:
         return False
-    r = subprocess.run([sys.executable, "-m", "piper", "-m", voice, "--data-dir", os.environ.get("PIPER_DIR", "."),
+    r = subprocess.run([sys.executable, "-m", "piper", "-m", voice, "--data-dir", data,
                         "-f", str(wav), "--", text], capture_output=True, text=True, timeout=300)
     return r.returncode == 0 and Path(wav).exists()
 
@@ -111,8 +117,45 @@ def fix_terms(text, terms):
     return "".join(out)
 
 
-def transcribe(wav, srt, fallback_segments=None, terms=()):
-    """Whisper word timings -> SRT cues of <= 7 words. Returns ('whisper'|'estimated', cues)."""
+def norm(w):
+    return re.sub(r"[^a-z0-9]", "", w.lower())
+
+
+def align(script, timed):
+    """Script words carrying whisper's timings. `timed` is [(start, end, word)]. Whisper mishears names ("Rockstar" ->
+    "Rock stur", "macaques" -> "macx"), but the script is what was read, so the caption text comes from the script
+    and only the timing from whisper. Unmatched script words are spread between their matched neighbours. Returns
+    None when the two disagree too much (the recording does not follow the script): keep whisper's text then."""
+    import difflib  # noqa: PLC0415
+    toks = script.split()
+    a, b = [norm(x) for x in toks], [norm(w) for _, _, w in timed]
+    sm = difflib.SequenceMatcher(None, a, b, autojunk=False)
+    if not toks or sm.ratio() < 0.6:
+        return None
+    at = [None] * len(toks)
+    for blk in sm.get_matching_blocks():
+        for k in range(blk.size):
+            at[blk.a + k] = timed[blk.b + k][:2]
+    i = 0
+    while i < len(toks):
+        if at[i] is None:
+            j = i
+            while j < len(toks) and at[j] is None:
+                j += 1
+            lo = at[i - 1][1] if i else (timed[0][0] if timed else 0.0)
+            hi = at[j][0] if j < len(toks) else (timed[-1][1] if timed else lo)
+            step = max(hi - lo, 0.0) / (j - i)
+            for k in range(i, j):
+                at[k] = (lo + step * (k - i), lo + step * (k - i + 1))
+            i = j
+        else:
+            i += 1
+    return [(s, e, w) for (s, e), w in zip(at, toks)]
+
+
+def transcribe(wav, srt, fallback_segments=None, terms=(), script=None):
+    """Whisper word timings -> SRT cues of <= 7 words. With `script` (the exact text that was voiced) the cue text is
+    the script's, timed by whisper (see align). Returns ('whisper'|'whisper+script'|'estimated', cues)."""
     cues = []
     # use the cached model without contacting the hub (the hub check fails on this PC's SSL setup; CI may set 0)
     os.environ.setdefault("HF_HUB_OFFLINE", "1")
@@ -126,16 +169,19 @@ def transcribe(wav, srt, fallback_segments=None, terms=()):
         audio = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768.0
         segs, _ = model.transcribe(audio, language="en", word_timestamps=True, vad_filter=False,
                                   initial_prompt=("GTA 6. " + ", ".join(terms))[:800] if terms else None)
-        words = [w for sg in segs for w in (sg.words or [])]
+        timed = [(w.start, w.end, w.word.strip()) for sg in segs for w in (sg.words or [])]
+        aligned = align(script, timed) if script else None
+        how = "whisper+script" if aligned else "whisper"
         chunk = []
-        for w in words:
+        for w in aligned or timed:
             chunk.append(w)
-            if len(chunk) >= 7 or re.search(r"[.?!,]$", w.word.strip()):
-                cues.append((chunk[0].start, chunk[-1].end, fix_terms("".join(x.word for x in chunk).strip(), terms)))
+            if len(chunk) >= 7 or re.search(r"[.?!,:]$", w[2]):
+                cues.append((chunk[0][0], chunk[-1][1], " ".join(x[2] for x in chunk)))
                 chunk = []
         if chunk:
-            cues.append((chunk[0].start, chunk[-1].end, fix_terms("".join(x.word for x in chunk).strip(), terms)))
-        how = "whisper"
+            cues.append((chunk[0][0], chunk[-1][1], " ".join(x[2] for x in chunk)))
+        if not aligned:
+            cues = [(s, e, fix_terms(x, terms)) for s, e, x in cues]
     except Exception as e:  # noqa: BLE001
         how = f"estimated ({type(e).__name__})"
         for start, end, text in fallback_segments or []:

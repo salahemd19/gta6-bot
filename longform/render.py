@@ -35,8 +35,95 @@ def rdir(pid):
 
 
 def footage_for(pid, beat):
+    """Own capture first (footage/beat_<n>*.mp4), then reviewed library clips assigned to the beat in script.json
+    ({"library": [{"id": ...}]}): only clips the library marks usable, cut to their reviewed window, with a credit."""
     fd = C.folder(pid) / "footage"
-    return sorted(str(p) for p in fd.glob(f"beat_{beat}_*.mp4")) + sorted(str(p) for p in fd.glob(f"beat_{beat}.mp4")) if fd.exists() else []
+    own = sorted(str(p) for p in fd.glob(f"beat_{beat}_*.mp4")) + sorted(str(p) for p in fd.glob(f"beat_{beat}.mp4")) if fd.exists() else []
+    from . import footage as FT  # noqa: PLC0415
+    lib = FT.load()["clips"]
+    b = next((x for x in S.load(pid)["beats"] if x["id"] == beat), {}) if (C.folder(pid) / "script.json").exists() else {}
+    used = []
+    for ref in b.get("library", []):
+        e = lib.get(ref["id"])
+        if e and e["status"] == "kept" and FT.media_for(ref["id"]):
+            w = e["review"]["window"]
+            credit = e["attribution"] + (" - atmosphere, not the claim" if ref.get("atmosphere") else "")
+            used.append({"file": FT.media_for(ref["id"]), "start": w[0], "len": min(w[1] - w[0], FT.cfg()["max_use_seconds"]),
+                         "credit": credit, "id": ref["id"], "crop": FT.crop_px(e)})
+    return own + used
+
+
+def is_graphic(pid, beat):
+    """A beat marked "graphic": true in script.json is meant to be a card (rules, scoreboard, end screen): its card is
+    the finished visual, not a placeholder for missing footage."""
+    if not (C.folder(pid) / "script.json").exists():
+        return False
+    return bool(next((x for x in S.load(pid)["beats"] if x["id"] == beat), {}).get("graphic"))
+
+
+def credit_png(text, path):
+    im = Image.new("RGBA", (1920, 1080), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    f = font(30)
+    label = f"CLIP: {text}"
+    w = d.textlength(label, font=f)
+    d.rounded_rectangle((40, 40, 40 + w + 36, 96), radius=10, fill=(7, 6, 13, 200))
+    d.text((58, 50), label, font=f, fill=(0, 240, 255, 255))
+    im.save(path)
+
+
+def still(frame, out, credit, tag, circles=(), crop=None, rows=(), lift=False):
+    """An annotated freeze-frame (a beat's "still"): the source frame cropped to 16:9, circles on what the narration
+    points at (1920x1080 coordinates after the crop), a tag line at the bottom, optional checklist rows on the right
+    [(label, state, colour)], and the source credit baked in so a still is never shown uncredited."""
+    brand = C.cfg()["brand"]
+    im = Image.open(frame).convert("RGB")
+    if crop:
+        im = im.crop(crop)
+    im = im.resize((1920, 1080), Image.LANCZOS)
+    if lift:  # the frame's own bottom is evidence (an on-screen caption): shrink it above the burned-in caption band
+        k = 0.82
+        small = im.resize((int(1920 * k), int(1080 * k)), Image.LANCZOS)
+        im = Image.new("RGB", (1920, 1080), (7, 6, 13))
+        im.paste(small, ((1920 - small.width) // 2, 20))
+        circles = [((x0 * k) + (1920 - small.width) // 2, y0 * k + 20, (x1 * k) + (1920 - small.width) // 2, y1 * k + 20)
+                   for x0, y0, x1, y1 in circles]
+    d = ImageDraw.Draw(im, "RGBA")
+    cyan, mag = hexrgb(brand["cyan"]), hexrgb(brand["magenta"])
+    for x0, y0, x1, y1 in circles:
+        for k, a in ((14, 70), (6, 255)):
+            d.ellipse((x0 - k, y0 - k, x1 + k, y1 + k), outline=cyan + (a,), width=6)
+    if rows:
+        f = font(46)
+        d.rounded_rectangle((1280, 300, 1880, 330 + 90 * len(rows)), 16, fill=(7, 6, 13, 215))
+        for i, (label, state, col) in enumerate(rows):
+            c = hexrgb(brand[col])
+            d.text((1310, 325 + 90 * i), label, font=f, fill=(240, 242, 255, 255))
+            d.text((1310 + 300, 335 + 90 * i), state, font=font(32), fill=c + (255,))
+    if tag:
+        f = font(54)
+        w = d.textlength(tag, font=f)
+        ty = 120  # under the credit: the bottom band belongs to the burned-in captions
+        d.rounded_rectangle((60, ty, 60 + w + 48, ty + 76), 12, fill=(7, 6, 13, 220))
+        d.text((84, ty + 8), tag, font=f, fill=mag + (255,) if tag.startswith("NOT") else (255, 255, 255, 255))
+    label = f"CLIP: {credit}"
+    f = font(30)
+    d.rounded_rectangle((40, 40, 40 + d.textlength(label, font=f) + 36, 96), 10, fill=(7, 6, 13, 200))
+    d.text((58, 50), label, font=f, fill=cyan + (255,))
+    im.save(out, quality=90)
+    return out
+
+
+def has_still(pid, beat):
+    if not (C.folder(pid) / "script.json").exists():
+        return False
+    return still_for(pid, next((x for x in S.load(pid)["beats"] if x["id"] == beat), {})) is not None
+
+
+def still_for(pid, b):
+    """A beat's annotated still (script.json "still": path inside the project), or None."""
+    p = C.folder(pid) / b["still"] if b.get("still") else None
+    return p if p and p.exists() else None
 
 
 def edit_plan(pid):
@@ -62,7 +149,7 @@ def edit_plan(pid):
     plan = {"id": pid, "at": C.now(), "frame": "1920x1080 30 fps", "beats": beats, "music": mp,
             "audio_mix": {"voice": "-14 LUFS integrated after mix", "music_under_voice_db": C.cfg()["render"]["music_db_under_voice"],
                           "ducking": "sidechain on the voice, 250 ms release", "true_peak": C.cfg()["render"]["loudness_tp"]},
-            "missing_footage": [x["beat"] for x in beats if not x["footage_files"]],
+            "missing_footage": [x["beat"] for x in beats if not x["footage_files"] and not is_graphic(pid, x["beat"]) and not has_still(pid, x["beat"])],
             "open_results": [x["beat"] for x in beats if x["results_open"]]}
     C.save(C.folder(pid) / "edit_plan.json", plan)
     return plan
@@ -154,13 +241,46 @@ def render(pid, quality="final"):
             seg = out / f"s{b['id']:02d}.mp4"
             files = footage_for(pid, b["id"])
             dur = f"{tl['dur']:.3f}"
-            if files:
-                N.ffmpeg("-stream_loop", "-1", "-i", files[0], "-t", dur, "-an", "-vf",
-                         "scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30,format=yuv420p",
+            fit = "scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30,format=yuv420p"
+            if files and isinstance(files[0], dict):
+                # reviewed library clips, each its own window and credit, played in order (never looped: a repeated
+                # 2 s shot reads as filler); the beat's card holds the rest of the narration with a slow push-in
+                parts, used_s = [], 0.0
+                for k, f0 in enumerate(x for x in files if isinstance(x, dict)):
+                    if used_s >= tl["dur"] - 0.5:
+                        break
+                    ln = min(f0["len"], tl["dur"] - used_s)
+                    win = out / f"w{b['id']:02d}_{k}.mp4"
+                    cr = out / f"cr{b['id']:02d}_{k}.png"
+                    credit_png(f0["credit"], cr)
+                    cut = (f"crop={f0['crop'][2]}:{f0['crop'][3]}:{f0['crop'][0]}:{f0['crop'][1]}," if f0.get("crop") else "") + fit
+                    N.ffmpeg("-ss", f"{f0['start']:.2f}", "-t", f"{ln:.3f}", "-i", f0["file"], "-i", cr, "-an", "-filter_complex",
+                             f"[0:v]{cut}[v];[v][1:v]overlay=0:0,format=yuv420p", "-r", "30",
+                             "-c:v", "libx264", "-preset", "veryfast", "-crf", crf, win)
+                    parts.append(win)
+                    used_s += ln
+                rest = tl["dur"] - used_s
+                if rest > 0.05:
+                    png = still_for(pid, b) or out / f"c{b['id']:02d}.png"
+                    if not still_for(pid, b):
+                        card(b, seen.index(b["chapter"]) + 1, len(seen), png, animatic=False)
+                    frames = max(1, int(round(rest * 30)))
+                    hold = out / f"w{b['id']:02d}_card.mp4"
+                    N.ffmpeg("-i", png, "-vf", f"zoompan=z='1+0.04*on/{frames}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
+                             f":d={frames}:s=1920x1080:fps=30,format=yuv420p", "-frames:v", frames,
+                             "-c:v", "libx264", "-preset", "veryfast", "-crf", crf, hold)
+                    parts.append(hold)
+                lst = out / f"w{b['id']:02d}.txt"
+                lst.write_text("".join(f"file '{p.name}'\n" for p in parts), encoding="utf-8")
+                N.ffmpeg("-f", "concat", "-safe", "0", "-i", lst.name, "-t", dur, "-c:v", "libx264", "-preset", "veryfast",
+                         "-crf", crf, "-pix_fmt", "yuv420p", seg.name, cwd=out)
+            elif files:
+                N.ffmpeg("-stream_loop", "-1", "-i", files[0], "-t", dur, "-an", "-vf", fit,
                          "-c:v", "libx264", "-preset", "veryfast", "-crf", crf, seg)
             else:
-                png = out / f"c{b['id']:02d}.png"
-                card(b, seen.index(b["chapter"]) + 1, len(seen), png, animatic)
+                png = still_for(pid, b) or out / f"c{b['id']:02d}.png"
+                if not still_for(pid, b):
+                    card(b, seen.index(b["chapter"]) + 1, len(seen), png, animatic and not b.get("graphic"))
                 frames = max(1, int(round(tl["dur"] * 30)))
                 # centred 5 % push-in over the beat (zoompan keeps the frame centred; a moving crop would pan)
                 N.ffmpeg("-i", png, "-vf", f"zoompan=z='1+0.05*on/{frames}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
@@ -178,7 +298,7 @@ def render(pid, quality="final"):
     N.ffmpeg("-f", "concat", "-safe", "0", "-i", vlist.name, "-c", "pcm_s16le", "narration.wav", cwd=out)
     how, cues = N.transcribe(out / "narration.wav", out / "narration.srt",
                              [(tl["start"] + 0.3, tl["start"] + 0.3 + v["seconds"], v["text"]) for tl, v in zip(timeline, voices)],
-                             terms=N.glossary(v["text"] for v in voices))
+                             terms=N.glossary(v["text"] for v in voices), script=" ".join(v["text"] for v in voices))
     _ass(cues, out / "captions.ass")
     # mix: voice + ducked owned bed + transition sfx at each chapter start after the first
     r = C.cfg()["render"]

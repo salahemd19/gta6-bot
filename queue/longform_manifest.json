@@ -3,10 +3,10 @@
  "projects": [
   {
    "id": "lf001",
-   "title": "We Tested 7 Claims About GTA 6's Animals",
+   "title": "GTA 6 Has 170 Animals. The Trailers Show 11 Seconds",
    "pillar": "B",
    "format": "investigation",
-   "status": "FOOTAGE_NEEDED",
+   "status": "QC_PASSED",
    "history": [
     {
      "at": "2026-12-04T10:50:45+00:00",
@@ -37,6 +37,21 @@
      "at": "2026-12-04T11:08:35+00:00",
      "status": "FOOTAGE_NEEDED",
      "note": "animatic rendered, QC passed (8/8); 8 [RESULT] slots need capture"
+    },
+    {
+     "at": "2026-12-05T08:08:30+00:00",
+     "status": "EDITING",
+     "note": "footage present"
+    },
+    {
+     "at": "2026-12-05T08:08:30+00:00",
+     "status": "RENDERED",
+     "note": "db\\longform\\projects\\lf001\\r\\lf001_final.mp4"
+    },
+    {
+     "at": "2026-12-05T08:08:30+00:00",
+     "status": "QC_PASSED",
+     "note": "{\"resolution_1920x1080\": true, \"fps_30\": true, \"audio_present\": true, \"duration_matches_timeline\": true, \"loudness_within_1.5_LU\": true, \"true_peak_ok\": true, \"no_black_over_1.5s\": true, \"chapters_valid\": true}"
     }
    ]
   }

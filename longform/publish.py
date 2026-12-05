@@ -48,15 +48,29 @@ def description(meta, chs, s):
     lines += ["Every claim in this video carries a label: CONFIRMED (Rockstar), TESTED (filmed by us), "
               "COMMUNITY DISCOVERY (credited), UNVERIFIED.", ""]
     lines += ["Chapters"] + [f"{S.mmss(c['start_s'])} {c['title']}" for c in chs] + [""]
-    lines += ["Test protocol", s["protocol"], ""]
+    tested = any(c["label"] == "TESTED" for c in s["claims"])
+    lines += ["Test protocol" if tested else "Method", s["protocol"], ""]
+    if meta.get("timestamps"):
+        lines += ["Timestamps in the official videos"] + [f"- {t}" for t in meta["timestamps"]] + [""]
     lines += ["Sources and credits"]
     for c in s["claims"]:
         for src in c["sources"]:
             lines.append(f"- {c['id']}: {src}")
+    seen = set()
+    for bt in s["beats"]:  # every third-party clip used is credited by name and link (one line per source video)
+        for ref in bt.get("library", []):
+            from . import footage as FT  # noqa: PLC0415
+            e = FT.load()["clips"].get(ref["id"])
+            if e and e["url"] not in seen:
+                seen.add(e["url"])
+                lines.append(f"- Clip: {e['attribution']} - {e['url']}")
     for extra in meta.get("credits", []):
         lines.append(f"- {extra}")
+    own = (C.folder(s["id"]) / "footage").exists() and any((C.folder(s["id"]) / "footage").glob("beat_*"))
     lines += ["", "Music: " + (meta.get("music_credit") or "[fill from the tracks used - YouTube Audio Library]"),
-              "Game footage captured by VICECITY INTEL on PS5. Grand Theft Auto VI (c) Rockstar Games.",
+              ("Game footage captured by VICECITY INTEL on PS5. " if own else
+               "No footage in this video was captured by us: every game shot is credited on screen. ")
+              + "Grand Theft Auto VI (c) Rockstar Games.",
               "", " ".join(meta["hashtags"][:3])]
     return "\n".join(lines)
 

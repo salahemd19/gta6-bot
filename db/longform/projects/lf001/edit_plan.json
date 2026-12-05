@@ -1,16 +1,18 @@
 {
  "id": "lf001",
- "at": "2026-12-04T11:11:29+00:00",
+ "at": "2026-12-05T08:18:57+00:00",
  "frame": "1920x1080 30 fps",
  "beats": [
   {
    "beat": 1,
-   "chapter": "Seven claims, one swamp",
+   "chapter": "170 species, 11 seconds",
    "kind": "hook",
    "final_cut_target_s": 15,
-   "capture": "Cold open: the most striking moment from the C1 alligator test (pick in the edit), 3 s, then hard cut to black.",
-   "overlay_text": "7 CLAIMS. TESTED.",
-   "claims": [],
+   "capture": "Cold open on Rockstar's own animal shots, each credited: the alligator walking into the store, the flamingos lifting off, the iguana on the road, the pool alligator. Then the counter card.",
+   "overlay_text": "170 SPECIES. HOW MANY SHOWN?",
+   "claims": [
+    "C0"
+   ],
    "transition_in": "cold open, hard cut",
    "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
    "map": null,
@@ -25,22 +27,55 @@
    },
    "sfx": [],
    "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
-   "footage_files": [],
+   "footage_files": [
+    {
+     "file": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_QdBZY2fkU-0_05.mp4",
+     "start": 3.0,
+     "len": 1.5999999999999996,
+     "credit": "Rockstar Games (official video)",
+     "id": "rockstar_QdBZY2fkU-0_05",
+     "crop": null
+    },
+    {
+     "file": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_QdBZY2fkU-0_02.mp4",
+     "start": 1.0,
+     "len": 2.6,
+     "credit": "Rockstar Games (official video)",
+     "id": "rockstar_QdBZY2fkU-0_02",
+     "crop": null
+    },
+    {
+     "file": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_rz1B4B2yBZY_02.mp4",
+     "start": 0.0,
+     "len": 1.2,
+     "credit": "Rockstar Games (official video)",
+     "id": "rockstar_rz1B4B2yBZY_02",
+     "crop": null
+    },
+    {
+     "file": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_QdBZY2fkU-0_04.mp4",
+     "start": 6.7,
+     "len": 1.2999999999999998,
+     "credit": "Rockstar Games (official video)",
+     "id": "rockstar_QdBZY2fkU-0_04",
+     "crop": null
+    }
+   ],
    "results_open": false
   },
   {
    "beat": 2,
-   "chapter": "Seven claims, one swamp",
+   "chapter": "170 species, 11 seconds",
    "kind": "turn",
    "final_cut_target_s": 30,
-   "capture": "Animated Leonida map: seven pins drop one by one (Grassrivers, Buckskin Swamp, Cottonmouth Lake, Mount Kalaga). Label each pin with its claim number.",
-   "overlay_text": "170+ SPECIES - CONFIRMED (Rockstar)",
+   "capture": "Wide Leonida establishing shots from the trailers (credited, marked atmosphere). Overlay: '170+ SPECIES - CONFIRMED (Rockstar via Game Informer)', then four video tiles with their running times adding up to 6:17.",
+   "overlay_text": "170+ SPECIES - CONFIRMED",
    "claims": [
     "C0"
    ],
    "transition_in": "straight cut on action",
    "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
-   "map": "animated pin on the Leonida map",
+   "map": null,
    "music": {
     "cue": "tension-low",
     "track_options": [
@@ -52,16 +87,49 @@
    },
    "sfx": [],
    "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
-   "footage_files": [],
+   "footage_files": [
+    {
+     "file": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_QdBZY2fkU-0_00.mp4",
+     "start": 3.0,
+     "len": 2.0,
+     "credit": "Rockstar Games (official video) - atmosphere, not the claim",
+     "id": "rockstar_QdBZY2fkU-0_00",
+     "crop": null
+    },
+    {
+     "file": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_VQRLujxTm3c_13.mp4",
+     "start": 6.6,
+     "len": 2.4000000000000004,
+     "credit": "Rockstar Games (official video) - atmosphere, not the claim",
+     "id": "rockstar_VQRLujxTm3c_13",
+     "crop": null
+    },
+    {
+     "file": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_QdBZY2fkU-0_03.mp4",
+     "start": 3.3,
+     "len": 1.6000000000000005,
+     "credit": "Rockstar Games (official video) - atmosphere, not the claim",
+     "id": "rockstar_QdBZY2fkU-0_03",
+     "crop": null
+    },
+    {
+     "file": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_rz1B4B2yBZY_00.mp4",
+     "start": 2.0,
+     "len": 2.5999999999999996,
+     "credit": "Rockstar Games (official video) - atmosphere, not the claim",
+     "id": "rockstar_rz1B4B2yBZY_00",
+     "crop": null
+    }
+   ],
    "results_open": false
   },
   {
    "beat": 3,
-   "chapter": "The rules",
+   "chapter": "How we counted",
    "kind": "body",
-   "final_cut_target_s": 25,
-   "capture": "Four label cards slide in: CONFIRMED (cyan), TESTED (white), COMMUNITY DISCOVERY (magenta), UNVERIFIED (amber). Version number of the game on screen.",
-   "overlay_text": "5+ ATTEMPTS PER CLAIM",
+   "final_cut_target_s": 28,
+   "capture": "Contact-sheet grid of trailer frames scrolling past; three label cards slide in: CONFIRMED (cyan), COMMUNITY DISCOVERY (magenta), UNVERIFIED (amber).",
+   "overlay_text": "2 FRAMES A SECOND",
    "claims": [],
    "transition_in": "chapter card 0.6 s + transition sfx",
    "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
@@ -84,13 +152,13 @@
   },
   {
    "beat": 4,
-   "chapter": "Claim 1: gators hunt swimmers",
+   "chapter": "Trailer 1: the marsh and the gators",
    "kind": "body",
-   "final_cut_target_s": 90,
-   "capture": "Attempt counter in the corner (1/10 ... 10/10). Every swim shown; uneventful ones at 4x with the counter running. Freeze-frame on the first reaction.",
-   "overlay_text": "CLAIM 1 / UNVERIFIED -> [VERDICT]",
+   "final_cut_target_s": 30,
+   "capture": "The airboat and flamingo shots (credited Rockstar Games). Then a freeze of the wetland frame with two circles on the alligators in the grass, tag 'TRAILER 1 - 0:20 - 2 ALLIGATORS'.",
+   "overlay_text": "DID YOU CATCH IT?",
    "claims": [
-    "C1"
+    "F1"
    ],
    "transition_in": "chapter card 0.6 s + transition sfx",
    "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
@@ -108,22 +176,31 @@
     "vci-transition"
    ],
    "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
-   "footage_files": [],
-   "results_open": true
+   "footage_files": [
+    {
+     "file": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_QdBZY2fkU-0_02.mp4",
+     "start": 1.0,
+     "len": 2.6,
+     "credit": "Rockstar Games (official video)",
+     "id": "rockstar_QdBZY2fkU-0_02",
+     "crop": null
+    }
+   ],
+   "results_open": false
   },
   {
    "beat": 5,
-   "chapter": "Claim 2: Florida's invaders",
+   "chapter": "Trailer 1: the marsh and the gators",
    "kind": "body",
-   "final_cut_target_s": 70,
-   "capture": "Split screen: real-world reference photo (licensed or public domain, credited) next to our in-game capture. Map pin for each sighting.",
-   "overlay_text": "CLAIM 2 / COMMUNITY -> [VERDICT]",
+   "final_cut_target_s": 20,
+   "capture": "The pool alligator shot (credited Rockstar Games), then a tag 'IN-GAME SOCIAL POST, NOT GAMEPLAY - 0:42 - 1.5 s'.",
+   "overlay_text": "0:42 - 1.5 s - NOT GAMEPLAY",
    "claims": [
-    "C2"
+    "F1"
    ],
-   "transition_in": "chapter card 0.6 s + transition sfx",
+   "transition_in": "straight cut on action",
    "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
-   "map": "animated pin on the Leonida map",
+   "map": null,
    "music": {
     "cue": "swamp-pulse",
     "track_options": [
@@ -133,22 +210,67 @@
     ],
     "brief": "humid synth pulse, sparse percussion, 80-95 bpm"
    },
-   "sfx": [
-    "vci-transition"
-   ],
+   "sfx": [],
    "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
-   "footage_files": [],
-   "results_open": true
+   "footage_files": [
+    {
+     "file": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_QdBZY2fkU-0_04.mp4",
+     "start": 6.7,
+     "len": 1.2999999999999998,
+     "credit": "Rockstar Games (official video)",
+     "id": "rockstar_QdBZY2fkU-0_04",
+     "crop": null
+    }
+   ],
+   "results_open": false
   },
   {
    "beat": 6,
-   "chapter": "Claim 3: animals vs animals",
+   "chapter": "Trailer 1: the marsh and the gators",
    "kind": "body",
-   "final_cut_target_s": 75,
-   "capture": "Credit card: 'Original discovery: The Mesocosm' with channel name. Timelapse of the stake-out with an event log building on the right side.",
-   "overlay_text": "CLAIM 3 / COMMUNITY -> [VERDICT]",
+   "final_cut_target_s": 18,
+   "capture": "The store alligator shot (credited Rockstar Games), then a tag 'TRAILER 1 - 0:47 - 1.1 s'.",
+   "overlay_text": "0:47 - 1.1 s",
    "claims": [
-    "C3"
+    "F1"
+   ],
+   "transition_in": "straight cut on action",
+   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
+   "map": null,
+   "music": {
+    "cue": "swamp-pulse",
+    "track_options": [
+     "ytal-digital-sunlight",
+     "ytal-legend",
+     "vci-night-drive"
+    ],
+    "brief": "humid synth pulse, sparse percussion, 80-95 bpm"
+   },
+   "sfx": [],
+   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
+   "footage_files": [
+    {
+     "file": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_QdBZY2fkU-0_05.mp4",
+     "start": 3.0,
+     "len": 1.5999999999999996,
+     "credit": "Rockstar Games (official video)",
+     "id": "rockstar_QdBZY2fkU-0_05",
+     "crop": null
+    }
+   ],
+   "results_open": false
+  },
+  {
+   "beat": 7,
+   "chapter": "The iguana",
+   "kind": "body",
+   "final_cut_target_s": 38,
+   "capture": "The iguana shot (credited Rockstar Games), tag 'LAUNCH TRAILER - 0:20 - 1.2 s'. Then a three-row checklist: IGUANA (cyan, in official footage) / CANE TOAD (magenta, guide only) / MACAQUE (magenta, guide only). Source line: FWC non-native species list.",
+   "overlay_text": "1 OF 3 ON SCREEN",
+   "claims": [
+    "F1",
+    "R1",
+    "C2"
    ],
    "transition_in": "chapter card 0.6 s + transition sfx",
    "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
@@ -157,8 +279,8 @@
     "cue": "curious-pluck",
     "track_options": [
      "ytal-vibe-check",
-     "ytal-comin-wit-it",
-     "ytal-travelling-light"
+     "ytal-travelling-light",
+     "ytal-comin-wit-it"
     ],
     "brief": "light plucked synth or marimba, playful but not comic"
    },
@@ -166,76 +288,27 @@
     "vci-transition"
    ],
    "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
-   "footage_files": [],
-   "results_open": true
-  },
-  {
-   "beat": 7,
-   "chapter": "Claim 4: the black panther",
-   "kind": "body",
-   "final_cut_target_s": 75,
-   "capture": "Guide thumbnails blurred with channel names readable (credit, not reuse). Our approach in first person, night vision off, real darkness.",
-   "overlay_text": "CLAIM 4 / UNVERIFIED -> [VERDICT]",
-   "claims": [
-    "C4"
+   "footage_files": [
+    {
+     "file": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_rz1B4B2yBZY_02.mp4",
+     "start": 0.0,
+     "len": 1.2,
+     "credit": "Rockstar Games (official video)",
+     "id": "rockstar_rz1B4B2yBZY_02",
+     "crop": null
+    }
    ],
-   "transition_in": "chapter card 0.6 s + transition sfx",
-   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
-   "map": null,
-   "music": {
-    "cue": "tension-rise",
-    "track_options": [
-     "vci-heist",
-     "ytal-ego-chall",
-     "ytal-cutscene-crush"
-    ],
-    "brief": "rising strings or synth swell, builds for 60-90 s"
-   },
-   "sfx": [
-    "vci-transition"
-   ],
-   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
-   "footage_files": [],
-   "results_open": true
+   "results_open": false
   },
   {
    "beat": 8,
-   "chapter": "Claim 5: the unique swamp alligator",
+   "chapter": "Trailer 2: the seagulls",
    "kind": "body",
-   "final_cut_target_s": 80,
-   "capture": "Side-by-side comparison card: ordinary alligator (from beat 4) vs the unique one. Scale bar from the same camera distance.",
-   "overlay_text": "CLAIM 5 / UNVERIFIED -> [VERDICT]",
+   "final_cut_target_s": 24,
+   "capture": "Still of the Trailer 2 frame, cropped past the letterbox, both gulls circled; tag 'TRAILER 2 - 2:09 - 5.0 s - TWO SEAGULLS' (credited Rockstar Games).",
+   "overlay_text": "TRAILER 2 - 2:09 - 5.0 s",
    "claims": [
-    "C5"
-   ],
-   "transition_in": "chapter card 0.6 s + transition sfx",
-   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
-   "map": null,
-   "music": {
-    "cue": "tension-rise",
-    "track_options": [
-     "vci-heist",
-     "ytal-ego-chall",
-     "ytal-cutscene-crush"
-    ],
-    "brief": "rising strings or synth swell, builds for 60-90 s"
-   },
-   "sfx": [
-    "vci-transition"
-   ],
-   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
-   "footage_files": [],
-   "results_open": true
-  },
-  {
-   "beat": 9,
-   "chapter": "Claim 6: the perfect pelt",
-   "kind": "body",
-   "final_cut_target_s": 60,
-   "capture": "Results table filling in row by row: weapon | kill 1 | kill 2 | kill 3.",
-   "overlay_text": "CLAIM 6 / UNVERIFIED -> [VERDICT]",
-   "claims": [
-    "C6"
+    "F1"
    ],
    "transition_in": "chapter card 0.6 s + transition sfx",
    "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
@@ -254,52 +327,18 @@
    ],
    "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
    "footage_files": [],
-   "results_open": true
+   "results_open": false
   },
   {
-   "beat": 10,
-   "chapter": "Claim 7: the Skunk Ape",
-   "kind": "body",
-   "final_cut_target_s": 100,
-   "capture": "Three-part checklist on the right (DEER / VANISH / TREE), each ticking or crossing as the footage reaches it. Night swamp, no music for the 5 seconds before any sighting.",
-   "overlay_text": "CLAIM 7 / UNVERIFIED -> [VERDICT]",
-   "claims": [
-    "C7"
-   ],
-   "transition_in": "chapter card 0.6 s + transition sfx",
-   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
-   "map": null,
-   "music": {
-    "cue": "mystery-drone",
-    "track_options": [
-     "ytal-legend",
-     "vci-night-drive",
-     "ytal-taking-flight"
-    ],
-    "brief": "low drone with distant texture; leave gaps of silence"
-   },
-   "sfx": [
-    "vci-transition"
-   ],
-   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
-   "footage_files": [],
-   "results_open": true
-  },
-  {
-   "beat": 11,
-   "chapter": "The scoreboard",
+   "beat": 9,
+   "chapter": "The count",
    "kind": "payoff",
-   "final_cut_target_s": 45,
-   "capture": "Scoreboard: 7 rows, claim -> final label, colour-coded. Hold 3 s per row. Description card at the end of the row.",
-   "overlay_text": "THE SCOREBOARD",
+   "final_cut_target_s": 30,
+   "capture": "Tally still: the four videos on one time scale with each animal shot at its real position; '6 SHOTS - 11.4 s OF 376.7 s - 3 %'.",
+   "overlay_text": "6 SHOTS - 11 s - 3 %",
    "claims": [
-    "C1",
-    "C2",
-    "C3",
-    "C4",
-    "C5",
-    "C6",
-    "C7"
+    "F1",
+    "C0"
    ],
    "transition_in": "chapter card 0.6 s + transition sfx",
    "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
@@ -318,25 +357,172 @@
    ],
    "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
    "footage_files": [],
-   "results_open": true
+   "results_open": false
+  },
+  {
+   "beat": 10,
+   "chapter": "What no trailer shows",
+   "kind": "body",
+   "final_cut_target_s": 36,
+   "capture": "Swamp and Keys atmosphere from the trailers, each credited 'atmosphere, not the claim'. Four amber UNVERIFIED tags stack on the right, one per claim, with the source name under each.",
+   "overlay_text": "4 CLAIMS - UNVERIFIED",
+   "claims": [
+    "C1",
+    "C4",
+    "C5",
+    "C6"
+   ],
+   "transition_in": "chapter card 0.6 s + transition sfx",
+   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
+   "map": null,
+   "music": {
+    "cue": "tension-rise",
+    "track_options": [
+     "ytal-cutscene-crush",
+     "vci-heist",
+     "ytal-ego-chall"
+    ],
+    "brief": "rising strings or synth swell, builds for 60-90 s"
+   },
+   "sfx": [
+    "vci-transition"
+   ],
+   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
+   "footage_files": [
+    {
+     "file": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_VQRLujxTm3c_12.mp4",
+     "start": 0.0,
+     "len": 1.5,
+     "credit": "Rockstar Games (official video) - atmosphere, not the claim",
+     "id": "rockstar_VQRLujxTm3c_12",
+     "crop": null
+    },
+    {
+     "file": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_rz1B4B2yBZY_01.mp4",
+     "start": 4.9,
+     "len": 1.0999999999999996,
+     "credit": "Rockstar Games (official video) - atmosphere, not the claim",
+     "id": "rockstar_rz1B4B2yBZY_01",
+     "crop": null
+    },
+    {
+     "file": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_VQRLujxTm3c_01.mp4",
+     "start": 0.0,
+     "len": 1.6,
+     "credit": "Rockstar Games (official video) - atmosphere, not the claim",
+     "id": "rockstar_VQRLujxTm3c_01",
+     "crop": null
+    }
+   ],
+   "results_open": false
+  },
+  {
+   "beat": 11,
+   "chapter": "What no trailer shows",
+   "kind": "body",
+   "final_cut_target_s": 20,
+   "capture": "Credit card: 'Original discovery: The Mesocosm - Raccoon Iguana Fight' with the channel name large. No frames from their video.",
+   "overlay_text": "COMMUNITY DISCOVERY",
+   "claims": [
+    "C3"
+   ],
+   "transition_in": "straight cut on action",
+   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
+   "map": null,
+   "music": {
+    "cue": "curious-pluck",
+    "track_options": [
+     "ytal-vibe-check",
+     "ytal-travelling-light",
+     "ytal-comin-wit-it"
+    ],
+    "brief": "light plucked synth or marimba, playful but not comic"
+   },
+   "sfx": [],
+   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
+   "footage_files": [],
+   "results_open": false
   },
   {
    "beat": 12,
-   "chapter": "The scoreboard",
-   "kind": "close",
-   "final_cut_target_s": 20,
-   "capture": "End screen: next video slot (left), subscribe (right). Map of Leonida with a blank pin labelled 'YOUR CLAIM?'.",
-   "overlay_text": "YOUR CLAIM?",
-   "claims": [],
+   "chapter": "What no trailer shows",
+   "kind": "body",
+   "final_cut_target_s": 26,
+   "capture": "Three-part checklist: DEER / VANISH / TREE, each stamped UNVERIFIED in amber. Source line: one guide; folklore reference.",
+   "overlay_text": "SKUNK APE - UNVERIFIED",
+   "claims": [
+    "C7"
+   ],
    "transition_in": "straight cut on action",
    "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
-   "map": "animated pin on the Leonida map",
+   "map": null,
+   "music": {
+    "cue": "mystery-drone",
+    "track_options": [
+     "vci-night-drive",
+     "ytal-legend",
+     "ytal-mirror-mirror"
+    ],
+    "brief": "low drone with distant texture; leave gaps of silence"
+   },
+   "sfx": [],
+   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
+   "footage_files": [],
+   "results_open": false
+  },
+  {
+   "beat": 13,
+   "chapter": "The scoreboard",
+   "kind": "payoff",
+   "final_cut_target_s": 28,
+   "capture": "Scoreboard: three colour-coded columns (CONFIRMED / COMMUNITY DISCOVERY / UNVERIFIED), rows appear one by one.",
+   "overlay_text": "THE SCOREBOARD",
+   "claims": [
+    "F1",
+    "C2",
+    "C3",
+    "C1",
+    "C4",
+    "C5",
+    "C6",
+    "C7"
+   ],
+   "transition_in": "chapter card 0.6 s + transition sfx",
+   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
+   "map": null,
    "music": {
     "cue": "resolve",
     "track_options": [
      "ytal-taking-flight",
-     "ytal-cutscene-crush",
-     "ytal-visions"
+     "ytal-visions",
+     "ytal-cutscene-crush"
+    ],
+    "brief": "warm synthwave resolve, steady tempo for a scoreboard"
+   },
+   "sfx": [
+    "vci-transition"
+   ],
+   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
+   "footage_files": [],
+   "results_open": false
+  },
+  {
+   "beat": 14,
+   "chapter": "The scoreboard",
+   "kind": "close",
+   "final_cut_target_s": 15,
+   "capture": "End screen: next video slot (left), subscribe (right). Blank tile labelled 'YOUR CLIP?'.",
+   "overlay_text": "YOUR CLIP?",
+   "claims": [],
+   "transition_in": "straight cut on action",
+   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
+   "map": null,
+   "music": {
+    "cue": "resolve",
+    "track_options": [
+     "ytal-taking-flight",
+     "ytal-visions",
+     "ytal-cutscene-crush"
     ],
     "brief": "warm synthwave resolve, steady tempo for a scoreboard"
    },
@@ -350,7 +536,7 @@
   "sections": [
    {
     "cue": "tension-low",
-    "seconds": 70,
+    "seconds": 73,
     "energy": "low",
     "audio_library_brief": "dark ambient, slow pulse, no drums for the first 20 s",
     "tracks": [
@@ -393,7 +579,7 @@
    },
    {
     "cue": "swamp-pulse",
-    "seconds": 160,
+    "seconds": 68,
     "energy": "medium",
     "audio_library_brief": "humid synth pulse, sparse percussion, 80-95 bpm",
     "tracks": [
@@ -430,12 +616,13 @@
     ],
     "beats": [
      4,
-     5
+     5,
+     6
     ]
    },
    {
     "cue": "curious-pluck",
-    "seconds": 75,
+    "seconds": 62,
     "energy": "medium",
     "audio_library_brief": "light plucked synth or marimba, playful but not comic",
     "tracks": [
@@ -450,6 +637,16 @@
       "loop_needed": false
      },
      {
+      "id": "ytal-travelling-light",
+      "title": "Travelling Light",
+      "artist": "Blue Deer Studio",
+      "mood": "Upbeat",
+      "energy": "medium",
+      "duration": 72,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
       "id": "ytal-comin-wit-it",
       "title": "Comin Wit It",
       "artist": "Anno Domini Beats",
@@ -458,57 +655,6 @@
       "duration": 134,
       "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
       "loop_needed": false
-     },
-     {
-      "id": "ytal-travelling-light",
-      "title": "Travelling Light",
-      "artist": "Blue Deer Studio",
-      "mood": "Upbeat",
-      "energy": "medium",
-      "duration": 72,
-      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
-      "loop_needed": true
-     }
-    ],
-    "beats": [
-     6
-    ]
-   },
-   {
-    "cue": "tension-rise",
-    "seconds": 155,
-    "energy": "high",
-    "audio_library_brief": "rising strings or synth swell, builds for 60-90 s",
-    "tracks": [
-     {
-      "id": "vci-heist",
-      "title": "VCI Heist",
-      "artist": "VICECITY INTEL (original)",
-      "mood": "tense dark trap",
-      "energy": "high",
-      "duration": 27.4,
-      "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-      "loop_needed": true
-     },
-     {
-      "id": "ytal-ego-chall",
-      "title": "Ego Chall",
-      "artist": "Blue Deer Studio",
-      "mood": "Dramatic",
-      "energy": "high",
-      "duration": 200,
-      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
-      "loop_needed": false
-     },
-     {
-      "id": "ytal-cutscene-crush",
-      "title": "Cutscene Crush",
-      "artist": "Blue Deer Studio",
-      "mood": "Inspiring",
-      "energy": "medium",
-      "duration": 108,
-      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
-      "loop_needed": true
      }
     ],
     "beats": [
@@ -517,90 +663,8 @@
     ]
    },
    {
-    "cue": "curious-pluck",
-    "seconds": 60,
-    "energy": "medium",
-    "audio_library_brief": "light plucked synth or marimba, playful but not comic",
-    "tracks": [
-     {
-      "id": "ytal-vibe-check",
-      "title": "Vibe Check",
-      "artist": "Blue Deer Studio",
-      "mood": "Inspiring",
-      "energy": "medium",
-      "duration": 249,
-      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
-      "loop_needed": false
-     },
-     {
-      "id": "ytal-travelling-light",
-      "title": "Travelling Light",
-      "artist": "Blue Deer Studio",
-      "mood": "Upbeat",
-      "energy": "medium",
-      "duration": 72,
-      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
-      "loop_needed": false
-     },
-     {
-      "id": "ytal-comin-wit-it",
-      "title": "Comin Wit It",
-      "artist": "Anno Domini Beats",
-      "mood": "Funky",
-      "energy": "medium",
-      "duration": 134,
-      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
-      "loop_needed": false
-     }
-    ],
-    "beats": [
-     9
-    ]
-   },
-   {
-    "cue": "mystery-drone",
-    "seconds": 100,
-    "energy": "low",
-    "audio_library_brief": "low drone with distant texture; leave gaps of silence",
-    "tracks": [
-     {
-      "id": "ytal-legend",
-      "title": "Legend",
-      "artist": "Anno Domini Beats",
-      "mood": "Calm",
-      "energy": "low",
-      "duration": 178,
-      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
-      "loop_needed": false
-     },
-     {
-      "id": "vci-night-drive",
-      "title": "VCI Night Drive",
-      "artist": "VICECITY INTEL (original)",
-      "mood": "neon synthwave",
-      "energy": "medium",
-      "duration": 36.9,
-      "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-      "loop_needed": true
-     },
-     {
-      "id": "ytal-taking-flight",
-      "title": "Taking Flight",
-      "artist": "Blue Deer Studio",
-      "mood": "Inspiring",
-      "energy": "medium",
-      "duration": 106,
-      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
-      "loop_needed": false
-     }
-    ],
-    "beats": [
-     10
-    ]
-   },
-   {
     "cue": "resolve",
-    "seconds": 65,
+    "seconds": 30,
     "energy": "medium",
     "audio_library_brief": "warm synthwave resolve, steady tempo for a scoreboard",
     "tracks": [
@@ -636,8 +700,172 @@
      }
     ],
     "beats": [
-     11,
+     9
+    ]
+   },
+   {
+    "cue": "tension-rise",
+    "seconds": 36,
+    "energy": "high",
+    "audio_library_brief": "rising strings or synth swell, builds for 60-90 s",
+    "tracks": [
+     {
+      "id": "ytal-cutscene-crush",
+      "title": "Cutscene Crush",
+      "artist": "Blue Deer Studio",
+      "mood": "Inspiring",
+      "energy": "medium",
+      "duration": 108,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "vci-heist",
+      "title": "VCI Heist",
+      "artist": "VICECITY INTEL (original)",
+      "mood": "tense dark trap",
+      "energy": "high",
+      "duration": 27.4,
+      "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+      "loop_needed": true
+     },
+     {
+      "id": "ytal-ego-chall",
+      "title": "Ego Chall",
+      "artist": "Blue Deer Studio",
+      "mood": "Dramatic",
+      "energy": "high",
+      "duration": 200,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     }
+    ],
+    "beats": [
+     10
+    ]
+   },
+   {
+    "cue": "curious-pluck",
+    "seconds": 20,
+    "energy": "medium",
+    "audio_library_brief": "light plucked synth or marimba, playful but not comic",
+    "tracks": [
+     {
+      "id": "ytal-vibe-check",
+      "title": "Vibe Check",
+      "artist": "Blue Deer Studio",
+      "mood": "Inspiring",
+      "energy": "medium",
+      "duration": 249,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "ytal-travelling-light",
+      "title": "Travelling Light",
+      "artist": "Blue Deer Studio",
+      "mood": "Upbeat",
+      "energy": "medium",
+      "duration": 72,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "ytal-comin-wit-it",
+      "title": "Comin Wit It",
+      "artist": "Anno Domini Beats",
+      "mood": "Funky",
+      "energy": "medium",
+      "duration": 134,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     }
+    ],
+    "beats": [
+     11
+    ]
+   },
+   {
+    "cue": "mystery-drone",
+    "seconds": 26,
+    "energy": "low",
+    "audio_library_brief": "low drone with distant texture; leave gaps of silence",
+    "tracks": [
+     {
+      "id": "vci-night-drive",
+      "title": "VCI Night Drive",
+      "artist": "VICECITY INTEL (original)",
+      "mood": "neon synthwave",
+      "energy": "medium",
+      "duration": 36.9,
+      "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+      "loop_needed": false
+     },
+     {
+      "id": "ytal-legend",
+      "title": "Legend",
+      "artist": "Anno Domini Beats",
+      "mood": "Calm",
+      "energy": "low",
+      "duration": 178,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "ytal-mirror-mirror",
+      "title": "Mirror Mirror",
+      "artist": "Anno Domini Beats",
+      "mood": "Dramatic",
+      "energy": "medium",
+      "duration": 148,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     }
+    ],
+    "beats": [
      12
+    ]
+   },
+   {
+    "cue": "resolve",
+    "seconds": 43,
+    "energy": "medium",
+    "audio_library_brief": "warm synthwave resolve, steady tempo for a scoreboard",
+    "tracks": [
+     {
+      "id": "ytal-taking-flight",
+      "title": "Taking Flight",
+      "artist": "Blue Deer Studio",
+      "mood": "Inspiring",
+      "energy": "medium",
+      "duration": 106,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "ytal-visions",
+      "title": "Visions",
+      "artist": "Patrick Jordan Patrikios",
+      "mood": "Inspiring",
+      "energy": "medium",
+      "duration": 148,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "ytal-cutscene-crush",
+      "title": "Cutscene Crush",
+      "artist": "Blue Deer Studio",
+      "mood": "Inspiring",
+      "energy": "medium",
+      "duration": 108,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     }
+    ],
+    "beats": [
+     13,
+     14
     ]
    }
   ],
@@ -646,8 +874,10 @@
    "music_under_voice_db": -22
   },
   "chart_reference": {
-   "available": false,
-   "note": "db/songs.json not present on this branch (it lives in the Short-Form dev checkout)"
+   "available": true,
+   "count": 3,
+   "use_in_long_form": "DO NOT USE - commercial chart music, Content ID claims",
+   "examples": []
   }
  },
  "audio_mix": {
@@ -656,28 +886,6 @@
   "ducking": "sidechain on the voice, 250 ms release",
   "true_peak": -1.5
  },
- "missing_footage": [
-  1,
-  2,
-  3,
-  4,
-  5,
-  6,
-  7,
-  8,
-  9,
-  10,
-  11,
-  12
- ],
- "open_results": [
-  4,
-  5,
-  6,
-  7,
-  8,
-  9,
-  10,
-  11
- ]
+ "missing_footage": [],
+ "open_results": []
 }

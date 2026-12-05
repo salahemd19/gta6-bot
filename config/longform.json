@@ -43,6 +43,20 @@
     "shorts_reserved_units": 6400
   },
   "brand": {"bg": "#07060d", "cyan": "#00f0ff", "magenta": "#ff2bd6", "white": "#f4f6ff", "amber": "#ffb020"},
+  "footage": {
+    "_note": "Footage library (longform/footage.py): third-party clips under the owner's 26 Nov 2026 policy (credit on screen and in the description, removed on request). A clip is usable only if it passes EVERY measured gate AND a frame-sheet review keeps it at strength >= min_strength.",
+    "allowed_rights": ["credited_third_party", "licensed", "official_media"],
+    "sources": ["kick", "twitch", "youtube"],
+    "min_height": 720, "min_fps": 29, "min_kbps_720": 2500, "min_kbps_1080": 4000, "min_seconds": 8, "require_audio": false,
+    "max_black_share": 0.10, "max_frozen_share": 0.25, "max_static_share": 0.20, "min_audio_db": -50,
+    "min_strength": 7, "max_use_seconds": 20, "min_crop_share": 0.66,
+    "tags": ["wildlife", "alligator", "bird", "marine", "pet", "police", "wanted", "chase", "shootout", "heist", "robbery",
+             "vehicle", "supercar", "motorcycle", "boat", "aircraft", "crash", "stunt", "drift", "race", "customization",
+             "physics", "ragdoll", "npc", "crowd", "weather", "rain", "storm", "night", "sunset", "beach", "swamp", "city",
+             "countryside", "interior", "shop", "money", "mission", "story", "character", "phone", "social-media",
+             "glitch", "easter-egg", "secret", "explosion", "fire", "water", "swimming", "fishing", "hunting", "detail",
+             "graphics", "first-person", "funny", "fail", "skill"]
+  },
   "research": {
     "_note": "Weekly YouTube Data API run (longform/collect.py, .github/workflows/longform-research.yml). Topic names match the landscape so the idea scorer picks the new levels up.",
     "window_days": 14, "big_views": 100000, "saturated_at": 4, "crowded_at": 2, "channels": 10, "max_units": 1400,
