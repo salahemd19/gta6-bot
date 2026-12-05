@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T10:14+00:00",
+ "generated": "2026-12-05T11:11+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -153,6 +153,31 @@
   }
  },
  "blocked": [],
- "waiting_approval": [],
+ "waiting_approval": [
+  {
+   "id": "vci-20261205-101438",
+   "platform": "youtube",
+   "issue": 47,
+   "title": "What waits below this rooftop jump?: GTA 6"
+  },
+  {
+   "id": "vci-20261205-101537",
+   "platform": "youtube",
+   "issue": 48,
+   "title": "Why did the sky change?: GTA 6"
+  },
+  {
+   "id": "vci-20261205-101438",
+   "platform": "tiktok",
+   "issue": 47,
+   "title": "What waits below this rooftop jump?: GTA 6"
+  },
+  {
+   "id": "vci-20261205-101537",
+   "platform": "tiktok",
+   "issue": 48,
+   "title": "Why did the sky change?: GTA 6"
+  }
+ ],
  "missed": []
 }
