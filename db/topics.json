@@ -1,9 +1,9 @@
 {
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 21,
-  "previous_24h": 11,
-  "news_24h": 31,
+  "last_24h": 20,
+  "previous_24h": 13,
+  "news_24h": 29,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
@@ -26,7 +26,7 @@
     "url": "https://kick.com/sway/clips/clip_01M903AHVT97XVWWAYFSNFV6HR"
    }
   ],
-  "trend": 1.83
+  "trend": 1.5
  },
  "races": {
   "pillar": "RACING & VEHICLES",
@@ -59,8 +59,8 @@
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 15,
-  "previous_24h": 8,
+  "last_24h": 18,
+  "previous_24h": 9,
   "news_24h": 2,
   "examples": [
    {
@@ -84,7 +84,7 @@
     "url": "https://kick.com/mattlafff/clips/clip_01M90PHAQ6WBX0FFPD9JZGH1PV"
    }
   ],
-  "trend": 1.78
+  "trend": 1.9
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
@@ -113,8 +113,8 @@
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 90,
-  "previous_24h": 53,
+  "last_24h": 98,
+  "previous_24h": 46,
   "news_24h": 1,
   "examples": [
    {
@@ -138,12 +138,12 @@
     "url": "https://kick.com/poderosobagual/clips/clip_01M8ZB50KPCPRDWSH4CAHBTY8B"
    }
   ],
-  "trend": 1.69
+  "trend": 2.11
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
   "last_24h": 28,
-  "previous_24h": 15,
+  "previous_24h": 14,
   "news_24h": 4,
   "examples": [
    {
@@ -167,12 +167,12 @@
     "url": "https://kick.com/billydaplugg/clips/clip_01M904G7MKTS8SPB8C3JFC96C2"
    }
   ],
-  "trend": 1.81
+  "trend": 1.93
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 18,
-  "previous_24h": 8,
+  "last_24h": 17,
+  "previous_24h": 9,
   "news_24h": 6,
   "examples": [
    {
@@ -196,12 +196,12 @@
     "url": "https://kick.com/xenathewitch/clips/clip_01M90127R2BM4RJAHP5JYNDS13"
    }
   ],
-  "trend": 2.11
+  "trend": 1.8
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
   "last_24h": 21,
-  "previous_24h": 5,
+  "previous_24h": 3,
   "news_24h": 12,
   "examples": [
    {
@@ -225,11 +225,11 @@
     "url": "https://kick.com/ilyjye/clips/clip_01M9041G0JD0C0SCV1B582893J"
    }
   ],
-  "trend": 3.67
+  "trend": 5.5
  },
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 16,
+  "last_24h": 17,
   "previous_24h": 10,
   "news_24h": 0,
   "examples": [
@@ -254,7 +254,7 @@
     "url": "https://kick.com/xenathewitch/clips/clip_01M8ZZMEMS5JSH0TQ5609X5E46"
    }
   ],
-  "trend": 1.55
+  "trend": 1.64
  },
  "english_vehicles": {
   "pillar": "RACING & VEHICLES",
@@ -271,9 +271,9 @@
  },
  "english_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 21,
-  "previous_24h": 11,
-  "news_24h": 28,
+  "last_24h": 20,
+  "previous_24h": 13,
+  "news_24h": 26,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
@@ -296,19 +296,14 @@
     "url": "https://kick.com/sway/clips/clip_01M903AHVT97XVWWAYFSNFV6HR"
    }
   ],
-  "trend": 1.83
+  "trend": 1.5
  },
  "english_life": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 1,
-  "previous_24h": 0,
+  "last_24h": 0,
+  "previous_24h": 1,
   "news_24h": 2,
-  "examples": [
-   {
-    "title": "Alligator",
-    "url": "https://www.twitch.tv/izzygreenxo/clip/ToughStupidReubenKevinTurtle-l__2OCk8lCHUm7OE"
-   }
-  ],
-  "trend": 2.0
+  "examples": [],
+  "trend": 0.5
  }
 }
