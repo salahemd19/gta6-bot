@@ -49,7 +49,10 @@ def main(argv=None):
         show({"available": skills.available(), "stage_plan": skills.stage_plan(),
               "runs": {k: sum(1 for r in skills.runs() if r["skill"] == k and r["status"] == "executed") for k in skills.REGISTRY}})
     elif a.cmd == "collect":
-        show(CL.collect())
+        try:
+            show(CL.collect())
+        except RuntimeError as e:  # a refusal is reported; the rest of the weekly run still scores and rebuilds
+            show({"collected": False, "why": str(e)})
     elif a.cmd == "research":
         out = RS.competitor_outliers()
         if out:

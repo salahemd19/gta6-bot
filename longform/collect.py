@@ -1,4 +1,7 @@
-"""Weekly long-form research from the YouTube Data API (public data only, API key, no account access).
+"""Weekly long-form research from the YouTube Data API (public data only; read requests, never an upload).
+
+Auth: YT_API_KEY when set, else the channel's existing OAuth secrets (YT_CLIENT_ID/SECRET/REFRESH_TOKEN) through
+bot/yt.py's token helper, used read-only.
 
   python -m longform.collect            -> db/longform/research/landscape_<date>_api.json + competitors_<date>_api.json
 
@@ -26,9 +29,17 @@ def _cfg():
 
 
 def _get(session, path, key, units, **params):
-    r = session.get(API + path, params={**params, "key": key}, timeout=30)
+    if isinstance(key, tuple):  # ("bearer", token)
+        r = session.get(API + path, params=params, headers={"Authorization": f"Bearer {key[1]}"}, timeout=30)
+    else:
+        r = session.get(API + path, params={**params, "key": key}, timeout=30)
     if r.status_code != 200:
-        raise RuntimeError(f"YouTube Data API {path} refused ({r.status_code})")
+        why = ""
+        try:
+            why = r.json()["error"]["errors"][0]["reason"]
+        except Exception:  # noqa: BLE001
+            pass
+        raise RuntimeError(f"YouTube Data API {path} refused ({r.status_code} {why})")
     units[0] += 100 if path == "search" else 1
     return r.json()
 
@@ -61,8 +72,13 @@ def level(n_big, cfg):
 def collect(key=None, session=None, today=None):
     import requests  # noqa: PLC0415
     key = key or os.environ.get("YT_API_KEY")
+    if not key and os.environ.get("YT_REFRESH_TOKEN"):
+        import sys  # noqa: PLC0415
+        sys.path.insert(0, str(C.ROOT / "bot"))
+        import yt  # noqa: PLC0415  Short-Form token helper, read-only use
+        key = ("bearer", yt.access_token())
     if not key:
-        return {"collected": False, "why": "YT_API_KEY is not set"}
+        return {"collected": False, "why": "neither YT_API_KEY nor the YT_* OAuth secrets are set"}
     cfg, session, units = _cfg(), session or requests.Session(), [0]
     today = today or dt.date.today()
     after = (today - dt.timedelta(days=cfg["window_days"])).isoformat() + "T00:00:00Z"
@@ -109,7 +125,7 @@ def collect(key=None, session=None, today=None):
     C.save(RS.RESEARCH / f"landscape_{stamp}_api.json", land)
     if listing:
         C.save(RS.RESEARCH / f"competitors_{stamp}_api.json", listing)
-    return {"collected": True, "topics": len(sat), "channels": len({x['channel'] for x in listing}),
+    return {"collected": True, "auth": "oauth" if isinstance(key, tuple) else "api_key", "topics": len(sat), "channels": len({x['channel'] for x in listing}),
             "quota_units": units[0], "levels": {s["topic"]: s["level"] for s in sat}}
 
 

@@ -1,5 +1,5 @@
 name: longform-research
-# Long-Form Studio: weekly public research (YouTube Data API, API key). Updates topic saturation, competitor
+# Long-Form Studio: weekly public research (YouTube Data API: API key, or the channel OAuth read-only). Updates topic saturation, competitor
 # outliers, the scored idea backlog and the long-form dashboard. No upload, no publishing, no Short-Form file written.
 on:
   schedule:
@@ -22,6 +22,9 @@ jobs:
       - name: Collect, rank, score
         env:
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           PYTHONUTF8: "1"
         run: |
           python -m longform.studio collect

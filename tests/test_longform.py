@@ -263,7 +263,7 @@ class Collect(Sandbox):
 
     def test_no_key_means_no_call(self):
         from longform import collect as CL
-        with mock.patch.dict("os.environ", {"YT_API_KEY": ""}):
+        with mock.patch.dict("os.environ", {"YT_API_KEY": "", "YT_REFRESH_TOKEN": ""}):
             self.assertFalse(CL.collect(session=object())["collected"])
 
 
