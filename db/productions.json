@@ -2650,5 +2650,161 @@
     "alternatives": []
    }
   }
+ },
+ {
+  "id": "vci-20261205-101438",
+  "created": "2026-12-05T10:15:05+00:00",
+  "template": "challenges",
+  "format": "single",
+  "category": "CHALLENGES & EXPERIMENTS",
+  "duration_s": 8.0,
+  "hook": "WHAT WAITS BELOW THIS ROOFTOP JUMP?",
+  "sources": [
+   {
+    "content_id": "VCI-f33088e654",
+    "creator": "matito",
+    "platform": "kick",
+    "url": "https://kick.com/matito/clips/clip_01M8X19S5M7FS6RM6KKC5TWJAS",
+    "rights": "credited_third_party",
+    "start": 12.5,
+    "end": 20.5,
+    "at": 0.0,
+    "len": 8.0,
+    "height": 1080,
+    "dhash": "000030fb69f96c64",
+    "rank": null
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 54,
+  "qc": {
+   "youtube": "pass",
+   "tiktok": "pass"
+  },
+  "copy": {
+   "youtube": {
+    "title": "What waits below this rooftop jump?: GTA 6",
+    "description": "A motorbike rider launches off a parking garage roof at night and flies out over the city.\nSend it to who could do this 👇\n🎥 Creators (Kick): matito\nVoice: Piper, voice en_US-ljspeech (LJ Speech dataset, public domain)\n#GTA6 #GTAVI #Shorts"
+   },
+   "tiktok": {
+    "caption": "What waits below this rooftop jump?: GTA 6 Send it to who could do this 👇 🎥 matito (Kick) #GTA6 #GTAVI #fyp"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   }
+  }
+ },
+ {
+  "id": "vci-20261205-101537",
+  "created": "2026-12-05T10:15:52+00:00",
+  "template": "leonida",
+  "format": "single",
+  "category": "LEONIDA LIFE & DETAILS",
+  "duration_s": 6.0,
+  "hook": "WHY DID THE SKY CHANGE?",
+  "sources": [
+   {
+    "content_id": "VCI-6fdd8ebd45",
+    "creator": "ryvandal",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/ryvandal/clip/BlatantAntediluvianArtichokeTF2John-NfkemfGWyb0KKLsg",
+    "rights": "credited_third_party",
+    "start": 5,
+    "end": 11,
+    "at": 0.0,
+    "len": 6.0,
+    "height": 1080,
+    "dhash": "8c880b8393529991",
+    "rank": null
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 38,
+  "qc": {
+   "youtube": "warn",
+   "tiktok": "warn"
+  },
+  "copy": {
+   "youtube": {
+    "title": "Why did the sky change?: GTA 6",
+    "description": "A woman walks down a sunny street and the sky suddenly turns overcast.\nSend it to who missed this 👇\n🎥 Creators (Kick): ryvandal\n#GTA6 #GTAVI #Shorts"
+   },
+   "tiktok": {
+    "caption": "Why did the sky change?: GTA 6 Send it to who missed this 👇 🎥 ryvandal (Kick) #GTA6 #GTAVI #fyp"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-night-drive",
+    "title": "VCI Night Drive",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-night-drive.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-night-drive",
+    "title": "VCI Night Drive",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-night-drive.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   }
+  }
  }
 ]

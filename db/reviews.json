@@ -5441,5 +5441,246 @@
    "fight_or_crime": false
   },
   "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-155f85e134": {
+  "verdict": "reject",
+  "reason": "gunplay on NPCs, facecam",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-c0d6e6f56a": {
+  "verdict": "reject",
+  "reason": "calm running, nothing happens",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-5938d415f6": {
+  "verdict": "reject",
+  "reason": "not Fortnite footage, not GTA 6",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-9893267f22": {
+  "verdict": "reject",
+  "reason": "sexual content",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-85b3a673a4": {
+  "verdict": "reject",
+  "reason": "unclear beat, facecam",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-b9601e131e": {
+  "verdict": "reject",
+  "reason": "calm riding, hit only at the very end",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-d0ece0d152": {
+  "verdict": "reject",
+  "reason": "club crowd, sexual dancing",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-a7207bf9bd": {
+  "verdict": "reject",
+  "reason": "vtuber avatar, no gameplay",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-6bf3376bb7": {
+  "verdict": "reject",
+  "reason": "map screen and walking",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-0c9eca7d86": {
+  "verdict": "reject",
+  "reason": "calm flight, nothing happens",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-5c2c268740": {
+  "verdict": "reject",
+  "reason": "calm driving, map screen",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-fb61ccf308": {
+  "verdict": "reject",
+  "reason": "partial nudity",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-eeb3651b2b": {
+  "verdict": "reject",
+  "reason": "too dark, unreadable",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-a06e5e630e": {
+  "verdict": "reject",
+  "reason": "violence on NPCs, unclear",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-239dec01da": {
+  "verdict": "reject",
+  "reason": "crash with blood and run-over people",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-57378c5acf": {
+  "verdict": "reject",
+  "reason": "sexual content",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-5cf56e5585": {
+  "verdict": "reject",
+  "reason": "unclear NPC fight, no clear beat",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-58ba32d108": {
+  "verdict": "reject",
+  "reason": "calm bike riding, menus",
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-e4a9fe506f": {
+  "verdict": "keep",
+  "action_en": "A tank ploughs down a busy road and ends up flipped over on its side.",
+  "hooks_en": [
+   "WHAT FLIPPED THE TANK?",
+   "TANK VS TRAFFIC: WHO WINS?",
+   "HOW DID THE TANK END UP LIKE THIS?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 5,
+  "window": [
+   45,
+   55
+  ],
+  "risk": {
+   "weapons": true,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": true,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-b84b73ee34": {
+  "verdict": "keep",
+  "action_en": "A player climbs a crane tower and finds a colourful egg in a nest at the top, a community find.",
+  "hooks_en": [
+   "WHAT WAS HIDDEN IN THE NEST?",
+   "WHY CLIMB THIS TOWER?",
+   "A COMMUNITY FIND OR A TROLL?"
+  ],
+  "category": "MAP & SECRET DISCOVERIES",
+  "strength": 6,
+  "window": [
+   29,
+   37
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-bfc0a67bc7": {
+  "verdict": "keep",
+  "action_en": "A biplane with a wing walker flips over the bay and flies under a bridge.",
+  "hooks_en": [
+   "CAN THE BIPLANE FIT UNDER THE BRIDGE?",
+   "WHO IS STANDING ON THAT WING?",
+   "WING WALKER: STUNT OR SUICIDE?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 7,
+  "window": [
+   16,
+   26
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-fb5dea3f73": {
+  "verdict": "keep",
+  "action_en": "A car slams into a Postal van at an intersection, sparks flying.",
+  "hooks_en": [
+   "WHAT HIT THE POSTAL VAN?",
+   "CAN A VAN STOP THIS SEDAN?",
+   "WHY DID THE DRIVER TURN HERE?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 6,
+  "window": [
+   7,
+   15
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-7be1fb40c8": {
+  "verdict": "keep",
+  "action_en": "A player carrying a bag leaves a bank, steals a pink sports car and drives off with police nearby.",
+  "hooks_en": [
+   "WILL THE PINK PORSCHE OUTRUN THE COPS?",
+   "WHAT IS IN THE BAG?",
+   "FOUR STARS: ESCAPE OR BUSTED?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 5,
+  "window": [
+   24,
+   34
+  ],
+  "risk": {
+   "weapons": true,
+   "gunfire": true,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-365927cf1e": {
+  "verdict": "keep",
+  "action_en": "A jet ski rider reaches a beach and runs to a beached whale carcass on the sand.",
+  "hooks_en": [
+   "WHY IS A WHALE ON THE BEACH?",
+   "WHAT DID THE JET SKI FIND?",
+   "A COMMUNITY FIND OR A GLITCH?"
+  ],
+  "category": "MAP & SECRET DISCOVERIES",
+  "strength": 5,
+  "window": [
+   20,
+   29
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": true,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-05"
  }
 }
