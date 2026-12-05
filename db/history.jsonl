@@ -23593,3 +23593,5 @@
 {"at": "2026-12-05T16:28:23+00:00", "id": "VCI-b16c7436ab", "by": "pipeline", "changes": {"created": [null, "https://kick.com/lordkebun/clips/clip_01M93DA5T01X8BYAPCM6J3QVAN"]}, "note": ""}
 {"at": "2026-12-05T16:28:23+00:00", "id": "VCI-0b19f11a95", "by": "pipeline", "changes": {"created": [null, "https://kick.com/mehditeo/clips/clip_01M93D814P42H80YA0NM5TQVGR"]}, "note": ""}
 {"at": "2026-12-05T16:28:23+00:00", "id": "VCI-a78e4d39e8", "by": "pipeline", "changes": {"created": [null, "https://kick.com/lordkebun/clips/clip_01M93D76QMSY3ZXCWFEJQWQPB7"]}, "note": ""}
+{"at": "2026-12-05T17:08:43+00:00", "id": "VCI-48ba4ecaf9", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2026-12-05T17:08:43+00:00", "id": "VCI-48ba4ecaf9", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}

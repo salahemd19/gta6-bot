@@ -3923,5 +3923,85 @@
   "tiktok": "awaiting approval",
   "issue": 51,
   "tg": 57
+ },
+ {
+  "id": "vci-20261205-170756",
+  "type": "single",
+  "created": "2026-12-05T17:08:14+00:00",
+  "title": "Who is chasing the raccoon?: GTA 6",
+  "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261205-170756_youtube.mp4",
+  "video_url_tiktok": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261205-170756_tiktok.mp4",
+  "sheet_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261205-170756_youtube_sheet.jpg",
+  "youtube_description": "A woman in a swimsuit runs through a park after a raccoon on the path.\nSend it to who missed this 👇\n🎥 Creators (Kick): iaaras2\nVoice: Piper, voice en_US-ljspeech (LJ Speech dataset, public domain)\n#GTA6 #GTAVI #Shorts",
+  "tiktok_caption": "Who is chasing the raccoon?: GTA 6 Send it to who missed this 👇 🎥 iaaras2 (Kick) #GTA6 #GTAVI #fyp",
+  "tags": "GTA 6, GTA VI, GTA 6 gameplay, GTA 6 clips, Vice City, Leonida, Kick clips",
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   }
+  },
+  "sources": [
+   {
+    "content_id": "VCI-48ba4ecaf9",
+    "creator": "iaaras2",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/iaaras2/clip/BeautifulBlushingLorisVoteYea-ZEw-B_Nz0VFepVRc",
+    "rights": "credited_third_party",
+    "start": 3,
+    "end": 11,
+    "at": 0.0,
+    "len": 8.0,
+    "height": 1080,
+    "dhash": "1b7b13032fdf96de",
+    "rank": null
+   }
+  ],
+  "streamer": "iaaras2",
+  "rights": "credited_third_party",
+  "authenticity": "verified_by_review",
+  "category": "LEONIDA LIFE & DETAILS",
+  "series": "LIVING LEONIDA",
+  "template": "leonida",
+  "hook": "WHO IS CHASING THE RACCOON?",
+  "duration_s": 8.0,
+  "score": 0,
+  "render_seconds": 42,
+  "slot": "2026-12-05T17:08:14+00:00",
+  "youtube": "awaiting approval",
+  "tiktok": "awaiting approval",
+  "issue": 52
  }
 ]
