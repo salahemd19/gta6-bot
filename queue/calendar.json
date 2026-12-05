@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T06:17+00:00",
+ "generated": "2026-12-05T07:37+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -153,6 +153,19 @@
   }
  },
  "blocked": [],
- "waiting_approval": [],
+ "waiting_approval": [
+  {
+   "id": "vci-20261205-070410",
+   "platform": "youtube",
+   "issue": 46,
+   "title": "Which GTA 6 Leonida moment wins? Ranking 3"
+  },
+  {
+   "id": "vci-20261205-070410",
+   "platform": "tiktok",
+   "issue": 46,
+   "title": "Which GTA 6 Leonida moment wins? Ranking 3"
+  }
+ ],
  "missed": []
 }
