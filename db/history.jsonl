@@ -21285,3 +21285,9 @@
 {"at": "2026-12-05T07:02:43+00:00", "id": "VCI-48ba4ecaf9", "by": "review", "changes": {"viral_potential": [7.73, 7.59]}, "note": "sync"}
 {"at": "2026-12-05T07:02:43+00:00", "id": "VCI-2c887e5a9a", "by": "review", "changes": {"viral_potential": [7.16, 7.12]}, "note": "sync"}
 {"at": "2026-12-05T07:02:43+00:00", "id": "VCI-1f723c01f8", "by": "review", "changes": {"viral_potential": [7.75, 7.61]}, "note": "sync"}
+{"at": "2026-12-05T07:06:05+00:00", "id": "VCI-8c98c7bc27", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2026-12-05T07:06:05+00:00", "id": "VCI-467c9f1311", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2026-12-05T07:06:05+00:00", "id": "VCI-1f723c01f8", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2026-12-05T07:06:05+00:00", "id": "VCI-8c98c7bc27", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}
+{"at": "2026-12-05T07:06:05+00:00", "id": "VCI-467c9f1311", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}
+{"at": "2026-12-05T07:06:05+00:00", "id": "VCI-1f723c01f8", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}

@@ -8,8 +8,8 @@
   },
   "produce": {
    "failures": 0,
-   "last_ok": "2026-12-05T06:17:13+00:00",
-   "result": "waiting: 14 approved clips ready from 12 creators; 3 clips from different creators needed",
+   "last_ok": "2026-12-05T07:06:06+00:00",
+   "result": "produced vci-20261205-070410",
    "error": null
   },
   "calendar": {
@@ -65,13 +65,13 @@
   "radar.yml": {
    "name": "Discovery radar",
    "health": "ok",
-   "age_h": 0.5,
+   "age_h": 0.6,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47489493277"
   },
   "engine.yml": {
    "name": "Ingest and analysis",
    "health": "ok",
-   "age_h": 0.1,
+   "age_h": 0.2,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47491329406"
   },
   "backup.yml": {
@@ -89,7 +89,7 @@
   "telegram.yml": {
    "name": "Telegram approvals",
    "health": "ok",
-   "age_h": 0.1,
+   "age_h": 0.2,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47491504802"
   }
  },

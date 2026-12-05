@@ -975422,10 +975422,12 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-04T16:37:49+00:00",
-  "status": "analysed",
+  "status": "produced",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
-  "used_in": [],
+  "used_in": [
+   "vci-20261205-070410"
+  ],
   "duplicate_of": null,
   "seen_at": "2026-12-05T06:33:07+00:00",
   "radar": {
@@ -975456,7 +975458,7 @@
   "attribution": "@caniolo (Kick)",
   "suggested_hook": "ILS ONT FAIT ÇA SUR GTA 6",
   "suggested_title": "Ils ont fait ça sur gta 6 😱 (@caniolo)",
-  "production_status": "none",
+  "production_status": "produced",
   "approval": {
    "editorial": null,
    "production": null,
@@ -975464,9 +975466,9 @@
   },
   "publications": [],
   "analytics": {},
-  "stage": "RIGHTS_RECORDED",
+  "stage": "PRODUCED",
   "state": "active",
-  "updated_at": "2026-12-04T19:27:33+00:00",
+  "updated_at": "2026-12-05T07:06:05+00:00",
   "metrics": {
    "motion": 25.6,
    "still": 0.0,
@@ -1123977,10 +1123979,12 @@
   "duration": 32.4,
   "created_at": "2026-12-04T20:44:27Z",
   "discovered_at": "2026-12-05T05:58:05+00:00",
-  "status": "analysed",
+  "status": "produced",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
-  "used_in": [],
+  "used_in": [
+   "vci-20261205-070410"
+  ],
   "duplicate_of": null,
   "pillar": "LEONIDA LIFE & DETAILS",
   "pillar_method": "keyword",
@@ -1124000,7 +1124004,7 @@
   "attribution": "@louu (Twitch)",
   "suggested_hook": "CE DÉTAIL DE LEONIDA EST FOU",
   "suggested_title": "Ce détail de leonida est fou 😱 (@louu)",
-  "production_status": "none",
+  "production_status": "produced",
   "approval": {
    "editorial": null,
    "production": null,
@@ -1124008,9 +1124012,9 @@
   },
   "publications": [],
   "analytics": {},
-  "stage": "RIGHTS_RECORDED",
+  "stage": "PRODUCED",
   "state": "active",
-  "updated_at": "2026-12-05T07:02:42+00:00",
+  "updated_at": "2026-12-05T07:06:05+00:00",
   "metrics": {
    "motion": 13.9,
    "still": 0.03,
@@ -1212426,10 +1212430,12 @@
   "duration": 55,
   "created_at": "2026-11-29T23:47:54Z",
   "discovered_at": "2026-12-05T05:58:09+00:00",
-  "status": "analysed",
+  "status": "produced",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
-  "used_in": [],
+  "used_in": [
+   "vci-20261205-070410"
+  ],
   "duplicate_of": null,
   "pillar": "MAP & SECRET DISCOVERIES",
   "pillar_method": "keyword",
@@ -1212449,7 +1212455,7 @@
   "attribution": "@freyja (Twitch)",
   "suggested_hook": "PERSONNE N'A VU CE SECRET SUR GTA 6",
   "suggested_title": "Personne n'a vu ce secret sur gta 6 😱 (@freyja)",
-  "production_status": "none",
+  "production_status": "produced",
   "approval": {
    "editorial": null,
    "production": null,
@@ -1212457,9 +1212463,9 @@
   },
   "publications": [],
   "analytics": {},
-  "stage": "RIGHTS_RECORDED",
+  "stage": "PRODUCED",
   "state": "active",
-  "updated_at": "2026-12-05T07:02:43+00:00",
+  "updated_at": "2026-12-05T07:06:05+00:00",
   "metrics": {
    "motion": 21.9,
    "still": 0.05,

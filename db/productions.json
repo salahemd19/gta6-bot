@@ -2544,5 +2544,111 @@
     "alternatives": []
    }
   }
+ },
+ {
+  "id": "vci-20261205-070410",
+  "created": "2026-12-05T07:04:58+00:00",
+  "template": "leonida",
+  "format": "top3",
+  "category": "LEONIDA LIFE & DETAILS",
+  "duration_s": 19.5,
+  "hook": "WHY IS THE CAR STANDING UP?",
+  "sources": [
+   {
+    "content_id": "VCI-467c9f1311",
+    "creator": "louu",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/louu/clip/SpotlessResourcefulSkirretRickroll-F2RBpH1jieitaGn0",
+    "rights": "credited_third_party",
+    "start": 6,
+    "end": 12.5,
+    "at": 0.0,
+    "len": 6.5,
+    "height": 1080,
+    "dhash": "4dc5451e1e1f1f3f",
+    "rank": 3
+   },
+   {
+    "content_id": "VCI-1f723c01f8",
+    "creator": "freyja",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/freyja/clip/CrowdedCuriousSandstormCoolStoryBro-QBAGo3xlfpCh4HPg",
+    "rights": "credited_third_party",
+    "start": 17,
+    "end": 23.5,
+    "at": 6.5,
+    "len": 6.5,
+    "height": 1080,
+    "dhash": "7fd729cdb7c6a0b8",
+    "rank": 2
+   },
+   {
+    "content_id": "VCI-8c98c7bc27",
+    "creator": "caniolo",
+    "platform": "kick",
+    "url": "https://kick.com/caniolo/clips/clip_01M90YD9M4HFF1SNGPZ35617X3",
+    "rights": "credited_third_party",
+    "start": 0.5,
+    "end": 7.0,
+    "at": 13.0,
+    "len": 6.5,
+    "height": 1080,
+    "dhash": "faf3f3327faca664",
+    "rank": 1
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 112,
+  "qc": {
+   "youtube": "pass",
+   "tiktok": "pass"
+  },
+  "copy": {
+   "youtube": {
+    "title": "Which GTA 6 Leonida moment wins? Ranking 3",
+    "description": "3 GTA 6 moments from Kick streams, ranked #3 to #1.\nSend it to who missed this 👇\n🎥 Creators (Kick): louu, freyja, caniolo\nVoice: Piper, voice en_US-ljspeech (LJ Speech dataset, public domain)\n#GTA6 #GTAVI #Shorts"
+   },
+   "tiktok": {
+    "caption": "Which GTA 6 Leonida moment wins? Ranking 3 Send it to who missed this 👇 🎥 louu, freyja, caniolo (Kick) #GTA6 #GTAVI #fyp"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-night-drive",
+    "title": "VCI Night Drive",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-night-drive.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-night-drive",
+    "title": "VCI Night Drive",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-night-drive.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   }
+  }
  }
 ]
