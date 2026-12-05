@@ -1,24 +1,10 @@
 {
- "generated": "2026-12-04T23:13+00:00",
+ "generated": "2026-12-05T00:11+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
   "youtube": {
    "days": [
-    {
-     "date": "2026-12-04",
-     "cap": 2,
-     "slots": [
-      {
-       "local": "10:09",
-       "utc": "2026-12-04T10:09+00:00",
-       "window": "fixed",
-       "id": "vci-20261204-092832",
-       "status": "posted",
-       "title": "Which GTA 6 chaos moment wins? Ranking 3"
-      }
-     ]
-    },
     {
      "date": "2026-12-05",
      "cap": 2,
@@ -56,6 +42,28 @@
       {
        "local": "20:15",
        "utc": "2026-12-06T20:15+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "cap": 2,
+     "slots": [
+      {
+       "local": "12:45",
+       "utc": "2026-12-07T12:45+00:00",
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "20:15",
+       "utc": "2026-12-07T20:15+00:00",
        "window": "evening",
        "id": null,
        "status": "empty",
@@ -66,25 +74,11 @@
    ],
    "target": 8,
    "cap": 2,
-   "filled_today": 1,
-   "empty_next_days": 4
+   "filled_today": 0,
+   "empty_next_days": 6
   },
   "tiktok": {
    "days": [
-    {
-     "date": "2026-12-04",
-     "cap": 2,
-     "slots": [
-      {
-       "local": "10:09",
-       "utc": "2026-12-04T10:09+00:00",
-       "window": "fixed",
-       "id": "vci-20261204-092832",
-       "status": "posted",
-       "title": "Which GTA 6 chaos moment wins? Ranking 3"
-      }
-     ]
-    },
     {
      "date": "2026-12-05",
      "cap": 2,
@@ -128,12 +122,34 @@
        "title": null
       }
      ]
+    },
+    {
+     "date": "2026-12-07",
+     "cap": 2,
+     "slots": [
+      {
+       "local": "12:45",
+       "utc": "2026-12-07T12:45+00:00",
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "20:15",
+       "utc": "2026-12-07T20:15+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      }
+     ]
     }
    ],
    "target": 12,
    "cap": 2,
-   "filled_today": 1,
-   "empty_next_days": 4
+   "filled_today": 0,
+   "empty_next_days": 6
   }
  },
  "blocked": [],
