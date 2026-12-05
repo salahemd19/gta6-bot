@@ -90,7 +90,9 @@ def job_produce():
     # the owner's pillar mix: every video comes from ONE pillar, and the pillar used least in the videos made so far
     # (posted, queued or just produced) goes first, so no pillar takes over the channel
     seen = {}
-    for i in P.load(P.MANIFEST, []):
+    for i in P.load(P.MANIFEST, []):  # only videos that went out or are waiting: rejected/retired ones do not count
+        if all(str(i.get(p, "")).startswith(("rejected", "retired", "deleted")) for p in P.PLATFORMS):
+            continue
         cat = i.get("category") or i.get("type")
         seen[cat] = seen.get(cat, 0) + 1
     # the owner's rule: all six pillars rotate. A pillar already ahead of the least-used one by more than max_pillar_lead
@@ -104,11 +106,12 @@ def job_produce():
         best = None
         for cat in sorted({c["category"] for c in ready if c["category"] not in paused}, key=lambda k: (seen.get(k, 0), k or "")):
             pick, creators = [], set()
+            need = 1 if conf.get("format") == "single" else conf["min_clips"]
             for c in sorted((c for c in ready if c["category"] == cat), key=lambda c: -c["strength"]):
-                if len(pick) < conf["min_clips"] and c["creator"] not in creators:
+                if len(pick) < need and c["creator"] not in creators:
                     pick.append(c)
                     creators.add(c["creator"])
-            if len(pick) >= conf["min_clips"]:
+            if len(pick) >= need:
                 best = (cat, pick)
                 break
         if not best:
@@ -116,7 +119,8 @@ def job_produce():
         pick = best[1]
         seen[best[0]] = seen.get(best[0], 0) + 1
         media = ROOT.parent / "kickclips"
-        ordered = factory.countdown(pick)
+        # owner, 5 Dec: no more "Top 3" rankings. One strong moment per video, from one pillar.
+        ordered = pick if conf.get("format") == "single" else factory.countdown(pick)
         meta = factory.produce([c["id"] for c in ordered], media=str(media) if media.exists() else None)
         if not meta["publishable"]:
             raise RuntimeError(f"{meta['id']} failed quality control")
