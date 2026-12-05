@@ -62,7 +62,7 @@ def _pillar(title, hint=None):
 
 
 # ------------------------------------------------------------------------------------------------ Twitch
-def discover_twitch(db, days=14, limit=600):
+def discover_twitch(db, days=6, limit=600):  # engine expires clips after 7 days (contentdb.EXPIRE_DAYS)
     cid, sec = os.environ.get("TWITCH_CLIENT_ID", "").strip(), os.environ.get("TWITCH_CLIENT_SECRET", "").strip()
     if not (cid and sec):
         print("twitch: skipped (TWITCH_CLIENT_ID / TWITCH_CLIENT_SECRET not set)")
@@ -78,23 +78,29 @@ def discover_twitch(db, days=14, limit=600):
     if not g:
         print("twitch: category 'Grand Theft Auto VI' not found")
         return 0
-    since = (now() - dt.timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%SZ")
-    new, cur, seen = 0, None, 0
-    while seen < limit:
-        p = {"game_id": g[0]["id"], "first": 100, "started_at": since}
-        if cur:
-            p["after"] = cur
-        r = requests.get("https://api.twitch.tv/helix/clips", headers=h, params=p, timeout=30).json()
-        for c in r.get("data", []):
-            seen += 1
-            if c["duration"] > MAX_S:
-                continue
-            new += _record(db, "tw-" + c["id"], "twitch", c["broadcaster_name"].lower(), c["title"], c["url"], c["thumbnail_url"],
-                           c["view_count"], c["duration"], c["created_at"], "credited_third_party",
-                           pillar=_pillar(c["title"]), pillar_method="keyword" if _pillar(c["title"]) else None)
-        cur = (r.get("pagination") or {}).get("cursor")
-        if not cur or not r.get("data"):
-            break
+    new, seen = 0, 0
+    # Twitch returns a window's clips by views and stops after a few hundred, so ask day by day: otherwise the newest
+    # (least viewed) clips never appear and everything we fetch is older than the engine's 7-day limit.
+    for d in range(days):
+        end = now() - dt.timedelta(days=d)
+        start = end - dt.timedelta(days=1)
+        cur = None
+        for _ in range(3):
+            p = {"game_id": g[0]["id"], "first": 100, "started_at": start.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                 "ended_at": end.strftime("%Y-%m-%dT%H:%M:%SZ")}
+            if cur:
+                p["after"] = cur
+            r = requests.get("https://api.twitch.tv/helix/clips", headers=h, params=p, timeout=30).json()
+            for c in r.get("data", []):
+                seen += 1
+                if c["duration"] > MAX_S:
+                    continue
+                new += _record(db, "tw-" + c["id"], "twitch", c["broadcaster_name"].lower(), c["title"], c["url"], c["thumbnail_url"],
+                               c["view_count"], c["duration"], c["created_at"], "credited_third_party",
+                               pillar=_pillar(c["title"]), pillar_method="keyword" if _pillar(c["title"]) else None)
+            cur = (r.get("pagination") or {}).get("cursor")
+            if not cur or not r.get("data"):
+                break
     print(f"twitch: {new} new clips ({seen} seen)")
     return new
 
