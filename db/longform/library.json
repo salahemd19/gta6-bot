@@ -24,11 +24,28 @@
     "frozen_share": 0.0,
     "mean_db": -13.3,
     "static_share": 0.049,
-    "pass": true,
-    "reasons": []
+    "facecam": {
+     "box": [
+      1278,
+      144,
+      509,
+      355
+     ],
+     "crop": [
+      0,
+      180,
+      1276,
+      718
+     ],
+     "crop_share": 0.665
+    },
+    "pass": false,
+    "reasons": [
+     "facecam [1278, 144, 509, 355]: the clean crop keeps only 66% of the width"
+    ]
    },
    "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M7QBJDMN1VY7V8T20BK39CAC.jpg",
-   "status": "awaiting_review"
+   "status": "rejected_quality"
   },
   "clip_01M7QZ864DK0K76T3Q16X01S9B": {
    "source": "kick",
@@ -90,11 +107,18 @@
     "frozen_share": 0.0,
     "mean_db": -30.9,
     "static_share": 0.037,
+    "facecam": null,
     "pass": true,
     "reasons": []
    },
    "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M7QC168T1H5HPE5KYW7F46XR.jpg",
-   "status": "awaiting_review"
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "strip club entrance; streamer camera top right was not detected",
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
   },
   "clip_01M7QC9ZVPTEWPPHYP95FGBTGT": {
    "source": "kick",
@@ -192,11 +216,32 @@
     "frozen_share": 0.033,
     "mean_db": -26.3,
     "static_share": 0.043,
+    "facecam": {
+     "box": [
+      0,
+      0,
+      426,
+      303
+     ],
+     "crop": [
+      426,
+      118,
+      1492,
+      840
+     ],
+     "crop_share": 0.777
+    },
     "pass": true,
     "reasons": []
    },
    "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M7RP0WZYS0W8VVWWZ4CR5M7B.jpg",
-   "status": "awaiting_review"
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "walking around a house interior with menus open; nothing happens",
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
   },
   "clip_01M7QGDBMYBPHZW071QZAPE1E5": {
    "source": "kick",
@@ -222,11 +267,18 @@
     "frozen_share": 0.0,
     "mean_db": -31.0,
     "static_share": 0.022,
+    "facecam": null,
     "pass": true,
     "reasons": []
    },
    "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M7QGDBMYBPHZW071QZAPE1E5.jpg",
-   "status": "awaiting_review"
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "sexualised bikini close-ups; sponsor panel and camera over the right side",
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
   },
   "clip_01M7QBFF7R3N19QZHX42WGR71H": {
    "source": "kick",
@@ -252,11 +304,32 @@
     "frozen_share": 0.0,
     "mean_db": -14.0,
     "static_share": 0.046,
+    "facecam": {
+     "box": [
+      1436,
+      129,
+      484,
+      342
+     ],
+     "crop": [
+      0,
+      136,
+      1434,
+      806
+     ],
+     "crop_share": 0.747
+    },
     "pass": true,
     "reasons": []
    },
    "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M7QBFF7R3N19QZHX42WGR71H.jpg",
-   "status": "awaiting_review"
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "nudist dock: nudity on screen",
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
   },
   "clip_01M7QDR1R08MN0XHHDKHNMH4M0": {
    "source": "kick",
@@ -282,11 +355,18 @@
     "frozen_share": 0.0,
     "mean_db": -19.0,
     "static_share": 0.034,
+    "facecam": null,
     "pass": true,
     "reasons": []
    },
    "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M7QDR1R08MN0XHHDKHNMH4M0.jpg",
-   "status": "awaiting_review"
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "pool party crowd, generic; undetected camera top right and minimap",
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
   },
   "clip_01M7TQCK5579BJHW9BQYQPYW1S": {
    "source": "kick",
@@ -312,11 +392,28 @@
     "frozen_share": 0.0,
     "mean_db": -23.8,
     "static_share": 0.17,
-    "pass": true,
-    "reasons": []
+    "facecam": {
+     "box": [
+      1220,
+      127,
+      493,
+      342
+     ],
+     "crop": [
+      0,
+      196,
+      1218,
+      686
+     ],
+     "crop_share": 0.634
+    },
+    "pass": false,
+    "reasons": [
+     "facecam [1220, 127, 493, 342]: the clean crop keeps only 63% of the width"
+    ]
    },
    "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M7TQCK5579BJHW9BQYQPYW1S.jpg",
-   "status": "awaiting_review"
+   "status": "rejected_quality"
   },
   "clip_01M7QBHXYNJVTVRB0H39M9YJCM": {
    "source": "kick",
@@ -342,11 +439,32 @@
     "frozen_share": 0.0,
     "mean_db": -15.0,
     "static_share": 0.041,
+    "facecam": {
+     "box": [
+      1439,
+      132,
+      481,
+      335
+     ],
+     "crop": [
+      0,
+      134,
+      1438,
+      808
+     ],
+     "crop_share": 0.749
+    },
     "pass": true,
     "reasons": []
    },
    "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M7QBHXYNJVTVRB0H39M9YJCM.jpg",
-   "status": "awaiting_review"
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "nudist dock: nudity on screen",
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
   },
   "clip_01M7X0MWQ306FPKYJVF9C1KTZD": {
    "source": "kick",
@@ -403,6 +521,21 @@
     "frozen_share": 0.0,
     "mean_db": -21.8,
     "static_share": 0.087,
+    "facecam": {
+     "box": [
+      0,
+      0,
+      586,
+      480
+     ],
+     "crop": [
+      586,
+      164,
+      1332,
+      750
+     ],
+     "crop_share": 0.694
+    },
     "pass": true,
     "reasons": []
    },
@@ -451,11 +584,28 @@
     "frozen_share": 0.0,
     "mean_db": -22.3,
     "static_share": 0.07,
-    "pass": true,
-    "reasons": []
+    "facecam": {
+     "box": [
+      1257,
+      158,
+      517,
+      362
+     ],
+     "crop": [
+      0,
+      186,
+      1256,
+      706
+     ],
+     "crop_share": 0.654
+    },
+    "pass": false,
+    "reasons": [
+     "facecam [1257, 158, 517, 362]: the clean crop keeps only 65% of the width"
+    ]
    },
    "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M7V442ZEKGPY1N6T8DRC2P4A.jpg",
-   "status": "awaiting_review"
+   "status": "rejected_quality"
   },
   "clip_01M7QBFPTK8QBN5V9RFZHHKG1B": {
    "source": "kick",
@@ -481,11 +631,32 @@
     "frozen_share": 0.0,
     "mean_db": -21.8,
     "static_share": 0.017,
+    "facecam": {
+     "box": [
+      0,
+      826,
+      422,
+      254
+     ],
+     "crop": [
+      422,
+      118,
+      1496,
+      842
+     ],
+     "crop_share": 0.779
+    },
     "pass": true,
     "reasons": []
    },
    "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M7QBFPTK8QBN5V9RFZHHKG1B.jpg",
-   "status": "awaiting_review"
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "binocular close-ups of bodies: sexualised",
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
   },
   "clip_01M7RCZPD49SD3EGN5CP3XADDF": {
    "source": "kick",
@@ -542,11 +713,28 @@
     "frozen_share": 0.201,
     "mean_db": -22.5,
     "static_share": 0.197,
-    "pass": true,
-    "reasons": []
+    "facecam": {
+     "box": [
+      0,
+      445,
+      838,
+      635
+     ],
+     "crop": [
+      838,
+      234,
+      1080,
+      608
+     ],
+     "crop_share": 0.562
+    },
+    "pass": false,
+    "reasons": [
+     "facecam [0, 445, 838, 635]: the clean crop keeps only 56% of the width"
+    ]
    },
    "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M85DCD0FCM1EJBKYJYZG88C3.jpg",
-   "status": "awaiting_review"
+   "status": "rejected_quality"
   },
   "clip_01M7QBFJ00SS8XZC0EY5ZR73E2": {
    "source": "kick",
@@ -572,11 +760,32 @@
     "frozen_share": 0.0,
     "mean_db": -12.2,
     "static_share": 0.045,
+    "facecam": {
+     "box": [
+      1445,
+      138,
+      475,
+      321
+     ],
+     "crop": [
+      0,
+      132,
+      1444,
+      812
+     ],
+     "crop_share": 0.752
+    },
     "pass": true,
     "reasons": []
    },
    "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M7QBFJ00SS8XZC0EY5ZR73E2.jpg",
-   "status": "awaiting_review"
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "nudist dock: nudity on screen",
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
   },
   "clip_01M7QJKEVYFGHBFV5ZC7FWW8PG": {
    "source": "kick",
@@ -602,11 +811,32 @@
     "frozen_share": 0.173,
     "mean_db": -40.7,
     "static_share": 0.09,
+    "facecam": {
+     "box": [
+      1412,
+      218,
+      508,
+      328
+     ],
+     "crop": [
+      0,
+      142,
+      1410,
+      794
+     ],
+     "crop_share": 0.734
+    },
     "pass": true,
     "reasons": []
    },
    "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M7QJKEVYFGHBFV5ZC7FWW8PG.jpg",
-   "status": "awaiting_review"
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "story cutscene with a woman in underwear; Polish subtitles",
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
   },
   "clip_01M7QDZ8PVTH7C02R3707BNP9A": {
    "source": "kick",
@@ -632,11 +862,18 @@
     "frozen_share": 0.07,
     "mean_db": -22.6,
     "static_share": 0.038,
+    "facecam": null,
     "pass": true,
     "reasons": []
    },
    "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M7QDZ8PVTH7C02R3707BNP9A.jpg",
-   "status": "awaiting_review"
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "talking to bikini NPCs on a beach, nothing happens; undetected camera top right",
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
   },
   "clip_01M880BJJ2JVDFQ343R3C47Z9P": {
    "source": "kick",
@@ -662,8 +899,25 @@
     "frozen_share": 0.0,
     "mean_db": -27.4,
     "static_share": 0.072,
-    "pass": true,
-    "reasons": []
+    "facecam": {
+     "box": [
+      1246,
+      210,
+      477,
+      328
+     ],
+     "crop": [
+      0,
+      188,
+      1244,
+      700
+     ],
+     "crop_share": 0.648
+    },
+    "pass": false,
+    "reasons": [
+     "facecam [1246, 210, 477, 328]: the clean crop keeps only 65% of the width"
+    ]
    },
    "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M880BJJ2JVDFQ343R3C47Z9P.jpg",
    "status": "kept_weak",
@@ -710,11 +964,28 @@
     "frozen_share": 0.0,
     "mean_db": -25.0,
     "static_share": 0.069,
-    "pass": true,
-    "reasons": []
+    "facecam": {
+     "box": [
+      1248,
+      212,
+      477,
+      328
+     ],
+     "crop": [
+      0,
+      188,
+      1246,
+      700
+     ],
+     "crop_share": 0.649
+    },
+    "pass": false,
+    "reasons": [
+     "facecam [1248, 212, 477, 328]: the clean crop keeps only 65% of the width"
+    ]
    },
    "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M8809J3JQN67R84DWPASE4VD.jpg",
-   "status": "awaiting_review"
+   "status": "rejected_quality"
   },
   "clip_01M80K4HXZDR6858GHQ0HCT6KN": {
    "source": "kick",
@@ -771,11 +1042,32 @@
     "frozen_share": 0.0,
     "mean_db": -33.0,
     "static_share": 0.037,
+    "facecam": {
+     "box": [
+      0,
+      414,
+      591,
+      498
+     ],
+     "crop": [
+      590,
+      166,
+      1328,
+      746
+     ],
+     "crop_share": 0.692
+    },
     "pass": true,
     "reasons": []
    },
    "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M7RKEJNNSGQTGHWAAYFW8NZ1.jpg",
-   "status": "awaiting_review"
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "strip club story mission: sexual content and spoilers",
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
   },
   "clip_01M7Q6J5N0S05KN81CVYDYWNK2": {
    "source": "kick",
@@ -801,11 +1093,32 @@
     "frozen_share": 0.0,
     "mean_db": -15.8,
     "static_share": 0.153,
+    "facecam": {
+     "box": [
+      1298,
+      145,
+      493,
+      342
+     ],
+     "crop": [
+      0,
+      174,
+      1296,
+      728
+     ],
+     "crop_share": 0.675
+    },
     "pass": true,
     "reasons": []
    },
    "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M7Q6J5N0S05KN81CVYDYWNK2.jpg",
-   "status": "awaiting_review"
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "streamers re-broadcasting the official trailer (we use Rockstar's original), ends on nudity",
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
   },
   "clip_01M7WZ18VJJHYGG9M9ZES4XG4H": {
    "source": "kick",
@@ -831,11 +1144,32 @@
     "frozen_share": 0.0,
     "mean_db": -19.4,
     "static_share": 0.044,
+    "facecam": {
+     "box": [
+      0,
+      343,
+      558,
+      512
+     ],
+     "crop": [
+      558,
+      156,
+      1360,
+      764
+     ],
+     "crop_share": 0.708
+    },
     "pass": true,
     "reasons": []
    },
    "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M7WZ18VJJHYGG9M9ZES4XG4H.jpg",
-   "status": "awaiting_review"
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "dark first-person mission with blood splatter; HUD-heavy and murky",
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
   },
   "clip_01M7VAE9CG8NHH6ZQJ724VKFA8": {
    "source": "kick",
@@ -861,11 +1195,18 @@
     "frozen_share": 0.0,
     "mean_db": -16.3,
     "static_share": 0.043,
+    "facecam": null,
     "pass": true,
     "reasons": []
    },
    "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M7VAE9CG8NHH6ZQJ724VKFA8.jpg",
-   "status": "awaiting_review"
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "private lap dance: sexual content",
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
   },
   "clip_01M7QJ13FNNSQCG2R8ZBYYT133": {
    "source": "kick",
@@ -891,11 +1232,32 @@
     "frozen_share": 0.0,
     "mean_db": -21.8,
     "static_share": 0.033,
+    "facecam": {
+     "box": [
+      0,
+      424,
+      520,
+      396
+     ],
+     "crop": [
+      520,
+      146,
+      1398,
+      786
+     ],
+     "crop_share": 0.728
+    },
     "pass": true,
     "reasons": []
    },
    "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M7QJ13FNNSQCG2R8ZBYYT133.jpg",
-   "status": "awaiting_review"
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "story cutscene with a nude character; spoilers",
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
   },
   "clip_01M81TBH7TZRWAKNS5EHXR6M43": {
    "source": "kick",
@@ -921,11 +1283,32 @@
     "frozen_share": 0.0,
     "mean_db": -20.4,
     "static_share": 0.04,
+    "facecam": {
+     "box": [
+      1357,
+      58,
+      563,
+      471
+     ],
+     "crop": [
+      0,
+      158,
+      1356,
+      762
+     ],
+     "crop_share": 0.706
+    },
     "pass": true,
     "reasons": []
    },
    "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M81TBH7TZRWAKNS5EHXR6M43.jpg",
-   "status": "awaiting_review"
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "intimate story cutscene, then morning routine: spoilers, nothing to show",
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
   },
   "clip_01M7S4JGW0Z7AF4NBE073QV4AZ": {
    "source": "kick",
@@ -951,11 +1334,18 @@
     "frozen_share": 0.0,
     "mean_db": -26.0,
     "static_share": 0.141,
+    "facecam": null,
     "pass": true,
     "reasons": []
    },
    "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M7S4JGW0Z7AF4NBE073QV4AZ.jpg",
-   "status": "awaiting_review"
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "story mission dialogue on a boat with Spanish subtitles; nudity at the start; undetected camera",
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
   },
   "clip_01M7RJDNDXAXH2QFNZ7DWGKZJ3": {
    "source": "kick",
@@ -981,11 +1371,28 @@
     "frozen_share": 0.0,
     "mean_db": -19.4,
     "static_share": 0.027,
-    "pass": true,
-    "reasons": []
+    "facecam": {
+     "box": [
+      0,
+      0,
+      250,
+      238
+     ],
+     "crop": [
+      249,
+      69,
+      1029,
+      579
+     ],
+     "crop_share": 0.804
+    },
+    "pass": false,
+    "reasons": [
+     "facecam [0, 0, 250, 238]: the clean crop keeps only 80% of the width"
+    ]
    },
    "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M7RJDNDXAXH2QFNZ7DWGKZJ3.jpg",
-   "status": "awaiting_review"
+   "status": "rejected_quality"
   },
   "clip_01M7WYYTNRS4Z48JXTFXT6STA7": {
    "source": "kick",
@@ -1011,6 +1418,21 @@
     "frozen_share": 0.0,
     "mean_db": -25.1,
     "static_share": 0.055,
+    "facecam": {
+     "box": [
+      0,
+      0,
+      618,
+      470
+     ],
+     "crop": [
+      618,
+      172,
+      1300,
+      732
+     ],
+     "crop_share": 0.677
+    },
     "pass": true,
     "reasons": []
    },
@@ -1057,11 +1479,18 @@
     "frozen_share": 0.0,
     "mean_db": -23.4,
     "static_share": 0.015,
+    "facecam": null,
     "pass": true,
     "reasons": []
    },
    "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M7SNVFD8NQGRGY98AKM6W4SG.jpg",
-   "status": "awaiting_review"
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "camera in the middle of the frame; dark story cutscene with Portuguese subtitles",
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
   },
   "clip_01M7VRW5RA71X4HP9C6P4KQ7KT": {
    "source": "kick",
@@ -1087,11 +1516,32 @@
     "frozen_share": 0.033,
     "mean_db": -29.3,
     "static_share": 0.001,
+    "facecam": {
+     "box": [
+      1555,
+      0,
+      365,
+      382
+     ],
+     "crop": [
+      0,
+      102,
+      1554,
+      874
+     ],
+     "crop_share": 0.809
+    },
     "pass": true,
     "reasons": []
    },
    "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M7VRW5RA71X4HP9C6P4KQ7KT.jpg",
-   "status": "awaiting_review"
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "not GTA VI: this is GTA V (Wasted screen, GTA V map)",
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
   },
   "clip_01M8C286HFJG889Z9208RYTVDF": {
    "source": "kick",
@@ -1117,6 +1567,21 @@
     "frozen_share": 0.0,
     "mean_db": -39.3,
     "static_share": 0.074,
+    "facecam": {
+     "box": [
+      1440,
+      451,
+      480,
+      382
+     ],
+     "crop": [
+      0,
+      134,
+      1438,
+      808
+     ],
+     "crop_share": 0.749
+    },
     "pass": true,
     "reasons": []
    },
@@ -1166,11 +1631,18 @@
     "frozen_share": 0.0,
     "mean_db": -26.1,
     "static_share": 0.162,
+    "facecam": null,
     "pass": true,
     "reasons": []
    },
    "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M7WYV1MX5XH878THXAZKPDTX.jpg",
-   "status": "awaiting_review"
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "dark night boat escape, weapon wheel menus, Turkish subtitles, undetected camera top left",
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
   },
   "clip_01M7V9KMXTQN4FZHZZ32EYM10A": {
    "source": "kick",
@@ -1227,11 +1699,32 @@
     "frozen_share": 0.0,
     "mean_db": -18.0,
     "static_share": 0.041,
+    "facecam": {
+     "box": [
+      1417,
+      0,
+      503,
+      463
+     ],
+     "crop": [
+      0,
+      140,
+      1416,
+      796
+     ],
+     "crop_share": 0.738
+    },
     "pass": true,
     "reasons": []
    },
    "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M7QAAHGR545P8PCMKCMXQ073.jpg",
-   "status": "awaiting_review"
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "generic fistfight ending in death; sponsor panels next to the action",
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
   },
   "clip_01M7Q6S9N9NEHVGYND2HA75QXG": {
    "source": "kick",
@@ -1257,11 +1750,28 @@
     "frozen_share": 0.0,
     "mean_db": -14.2,
     "static_share": 0.04,
-    "pass": true,
-    "reasons": []
+    "facecam": {
+     "box": [
+      0,
+      0,
+      668,
+      484
+     ],
+     "crop": [
+      668,
+      186,
+      1250,
+      704
+     ],
+     "crop_share": 0.651
+    },
+    "pass": false,
+    "reasons": [
+     "facecam [0, 0, 668, 484]: the clean crop keeps only 65% of the width"
+    ]
    },
    "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M7Q6S9N9NEHVGYND2HA75QXG.jpg",
-   "status": "awaiting_review"
+   "status": "rejected_quality"
   },
   "clip_01M7Q5Y0AM65WB7NDSEBFCBNQS": {
    "source": "kick",
@@ -1287,6 +1797,21 @@
     "frozen_share": 0.0,
     "mean_db": -24.7,
     "static_share": 0.032,
+    "facecam": {
+     "box": [
+      0,
+      0,
+      577,
+      395
+     ],
+     "crop": [
+      576,
+      162,
+      1342,
+      754
+     ],
+     "crop_share": 0.699
+    },
     "pass": true,
     "reasons": []
    },
@@ -1336,11 +1861,28 @@
     "frozen_share": 0.039,
     "mean_db": -20.7,
     "static_share": 0.155,
-    "pass": true,
-    "reasons": []
+    "facecam": {
+     "box": [
+      0,
+      409,
+      886,
+      671
+     ],
+     "crop": [
+      886,
+      248,
+      1032,
+      580
+     ],
+     "crop_share": 0.537
+    },
+    "pass": false,
+    "reasons": [
+     "facecam [0, 409, 886, 671]: the clean crop keeps only 54% of the width"
+    ]
    },
    "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M8AJRM2XDAMY4Z8WG535CBKY.jpg",
-   "status": "awaiting_review"
+   "status": "rejected_quality"
   },
   "clip_01M89JSCHXPXSGNP3NGVYKY1YT": {
    "source": "kick",
@@ -1428,11 +1970,42 @@
     "frozen_share": 0.0,
     "mean_db": -19.2,
     "static_share": 0.099,
+    "facecam": {
+     "box": [
+      0,
+      0,
+      564,
+      429
+     ],
+     "crop": [
+      564,
+      158,
+      1354,
+      762
+     ],
+     "crop_share": 0.705
+    },
     "pass": true,
     "reasons": []
    },
    "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M7T8NW38SM5KNMGZVSG8ZKJE.jpg",
-   "status": "awaiting_review"
+   "status": "kept_weak",
+   "review": {
+    "verdict": "keep",
+    "shows": "a man on a pink mobility scooter drives in circles on a residential street while an elderly woman chases him on foot",
+    "tags": [
+     "funny",
+     "npc",
+     "vehicle"
+    ],
+    "window": [
+     2.0,
+     30.0
+    ],
+    "strength": 5,
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
   },
   "clip_01M7TDMD8N4VWCN8M7H53TSH77": {
    "source": "kick",
@@ -1458,11 +2031,32 @@
     "frozen_share": 0.0,
     "mean_db": -17.1,
     "static_share": 0.055,
+    "facecam": {
+     "box": [
+      1377,
+      201,
+      543,
+      376
+     ],
+     "crop": [
+      0,
+      152,
+      1376,
+      774
+     ],
+     "crop_share": 0.717
+    },
     "pass": true,
     "reasons": []
    },
    "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M7TDMD8N4VWCN8M7H53TSH77.jpg",
-   "status": "awaiting_review"
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "strip club private dance: sexual content",
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
   },
   "clip_01M89JQASBAKKV41JNXZQP5MC4": {
    "source": "kick",
@@ -1519,11 +2113,32 @@
     "frozen_share": 0.0,
     "mean_db": -17.3,
     "static_share": 0.108,
+    "facecam": {
+     "box": [
+      1348,
+      0,
+      572,
+      476
+     ],
+     "crop": [
+      0,
+      160,
+      1346,
+      758
+     ],
+     "crop_share": 0.701
+    },
     "pass": true,
     "reasons": []
    },
    "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M7SW9JD97XYD4NFCB3F43XVN.jpg",
-   "status": "awaiting_review"
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "story cutscenes with intimate scenes, Turkish subtitles, sub alerts on the action",
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
   },
   "clip_01M7RKW14PSX0J0JAFP6KXX4XK": {
    "source": "kick",
@@ -1549,11 +2164,1813 @@
     "frozen_share": 0.0,
     "mean_db": -11.6,
     "static_share": 0.194,
+    "facecam": null,
     "pass": true,
     "reasons": []
    },
    "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M7RKW14PSX0J0JAFP6KXX4XK.jpg",
-   "status": "awaiting_review"
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "story cutscene with a nude character; chat column and camera not detected",
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
+  },
+  "rockstar__yl5ELcmugI_00": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video _yl5ELcmugI, 0-8 s",
+   "url": "https://www.youtube.com/watch?v=_yl5ELcmugI",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:13:56+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar__yl5ELcmugI_00.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 8.4,
+    "kbps": 7172,
+    "audio": false,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": null,
+    "static_share": 0.097,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "source_window": [
+    0.0,
+    8.366667
+   ],
+   "status": "rejected_review",
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\rockstar__yl5ELcmugI_00.jpg",
+   "review": {
+    "verdict": "reject",
+    "reason": "PlayStation and GTA VI logo cards; the only gameplay is a 2 s crowd shot",
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
+  },
+  "rockstar__yl5ELcmugI_01": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video _yl5ELcmugI, 8-17 s",
+   "url": "https://www.youtube.com/watch?v=_yl5ELcmugI",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:14:00+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar__yl5ELcmugI_01.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 8.53,
+    "kbps": 8905,
+    "audio": false,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": null,
+    "static_share": 0.109,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "source_window": [
+    8.366667,
+    16.9
+   ],
+   "status": "kept",
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\rockstar__yl5ELcmugI_01.jpg",
+   "review": {
+    "verdict": "keep",
+    "shows": "a white luxury yacht named Ships And Giggles cruises past palm-lined waterfront houses and towers in daylight",
+    "tags": [
+     "boat",
+     "water",
+     "city"
+    ],
+    "window": [
+     2.0,
+     3.5
+    ],
+    "strength": 8,
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
+  },
+  "rockstar__yl5ELcmugI_02": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video _yl5ELcmugI, 17-28 s",
+   "url": "https://www.youtube.com/watch?v=_yl5ELcmugI",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:14:04+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar__yl5ELcmugI_02.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 11.1,
+    "kbps": 7012,
+    "audio": false,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": null,
+    "static_share": 0.106,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "source_window": [
+    16.9,
+    27.966667
+   ],
+   "status": "rejected_review",
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\rockstar__yl5ELcmugI_02.jpg",
+   "review": {
+    "verdict": "reject",
+    "reason": "mostly logo and release-date end card; club shots are dark and generic",
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
+  },
+  "rockstar__yl5ELcmugI_03": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video _yl5ELcmugI, 28-30 s",
+   "url": "https://www.youtube.com/watch?v=_yl5ELcmugI",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:14:05+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar__yl5ELcmugI_03.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 1.97,
+    "kbps": 4688,
+    "audio": false,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": null,
+    "static_share": 0.102,
+    "pass": false,
+    "reasons": [
+     "1.97 s long"
+    ]
+   },
+   "source_window": [
+    27.966667,
+    29.97
+   ],
+   "status": "rejected_quality"
+  },
+  "rockstar_QdBZY2fkU-0_00": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video QdBZY2fkU-0, 0-8 s",
+   "url": "https://www.youtube.com/watch?v=QdBZY2fkU-0",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:14:15+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_QdBZY2fkU-0_00.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 8.5,
+    "kbps": 10078,
+    "audio": false,
+    "black_share": 0.0,
+    "frozen_share": 0.235,
+    "mean_db": null,
+    "static_share": 0.0,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "source_window": [
+    0.0,
+    8.466667
+   ],
+   "status": "kept",
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\rockstar_QdBZY2fkU-0_00.jpg",
+   "review": {
+    "verdict": "keep",
+    "shows": "aerial view of a palm-lined highway with traffic crossing water toward the city skyline under a pink sunset sky",
+    "tags": [
+     "sunset",
+     "city",
+     "vehicle",
+     "graphics"
+    ],
+    "window": [
+     3.0,
+     5.0
+    ],
+    "strength": 8,
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
+  },
+  "rockstar_QdBZY2fkU-0_01": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video QdBZY2fkU-0, 8-18 s",
+   "url": "https://www.youtube.com/watch?v=QdBZY2fkU-0",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:14:20+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_QdBZY2fkU-0_01.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 9.9,
+    "kbps": 13998,
+    "audio": false,
+    "black_share": 0.118,
+    "frozen_share": 0.108,
+    "mean_db": null,
+    "static_share": 0.0,
+    "pass": false,
+    "reasons": [
+     "black 12%"
+    ]
+   },
+   "source_window": [
+    8.466667,
+    18.366667
+   ],
+   "status": "rejected_quality"
+  },
+  "rockstar_QdBZY2fkU-0_02": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video QdBZY2fkU-0, 18-27 s",
+   "url": "https://www.youtube.com/watch?v=QdBZY2fkU-0",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:14:25+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_QdBZY2fkU-0_02.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 9.1,
+    "kbps": 17439,
+    "audio": false,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": null,
+    "static_share": 0.0,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "source_window": [
+    18.366667,
+    27.433333
+   ],
+   "status": "kept",
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\rockstar_QdBZY2fkU-0_02.jpg",
+   "review": {
+    "verdict": "keep",
+    "shows": "an airboat crosses golden marsh grass in hazy light, then a large flock of pink flamingos takes off from a shallow lagoon",
+    "tags": [
+     "wildlife",
+     "bird",
+     "swamp",
+     "boat"
+    ],
+    "window": [
+     1.0,
+     3.6
+    ],
+    "strength": 9,
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
+  },
+  "rockstar_QdBZY2fkU-0_03": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video QdBZY2fkU-0, 27-36 s",
+   "url": "https://www.youtube.com/watch?v=QdBZY2fkU-0",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:14:30+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_QdBZY2fkU-0_03.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 8.23,
+    "kbps": 13678,
+    "audio": false,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": null,
+    "static_share": 0.0,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "source_window": [
+    27.433333,
+    35.666667
+   ],
+   "status": "kept",
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\rockstar_QdBZY2fkU-0_03.jpg",
+   "review": {
+    "verdict": "keep",
+    "shows": "night aerial view of Vice City with lit causeways, marinas and high-rise towers over dark water",
+    "tags": [
+     "city",
+     "night",
+     "graphics",
+     "water"
+    ],
+    "window": [
+     3.3,
+     4.9
+    ],
+    "strength": 7,
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
+  },
+  "rockstar_QdBZY2fkU-0_04": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video QdBZY2fkU-0, 36-44 s",
+   "url": "https://www.youtube.com/watch?v=QdBZY2fkU-0",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:14:35+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_QdBZY2fkU-0_04.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 8.23,
+    "kbps": 12788,
+    "audio": false,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": null,
+    "static_share": 0.0,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "source_window": [
+    35.666667,
+    43.9
+   ],
+   "status": "kept",
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\rockstar_QdBZY2fkU-0_04.jpg",
+   "review": {
+    "verdict": "keep",
+    "shows": "an in-game social media video of a man in a backyard wrestling an alligator out of a swimming pool with a pole",
+    "tags": [
+     "alligator",
+     "wildlife",
+     "social-media",
+     "funny"
+    ],
+    "window": [
+     6.7,
+     8.0
+    ],
+    "strength": 8,
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
+  },
+  "rockstar_QdBZY2fkU-0_05": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video QdBZY2fkU-0, 44-52 s",
+   "url": "https://www.youtube.com/watch?v=QdBZY2fkU-0",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:14:39+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_QdBZY2fkU-0_05.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 8.3,
+    "kbps": 10195,
+    "audio": false,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": null,
+    "static_share": 0.0,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "source_window": [
+    43.9,
+    52.166667
+   ],
+   "status": "kept",
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\rockstar_QdBZY2fkU-0_05.jpg",
+   "review": {
+    "verdict": "keep",
+    "shows": "security-camera footage of an alligator walking through the front door of a convenience store while customers stand inside",
+    "tags": [
+     "alligator",
+     "wildlife",
+     "shop",
+     "interior"
+    ],
+    "window": [
+     3.0,
+     4.6
+    ],
+    "strength": 9,
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
+  },
+  "rockstar_QdBZY2fkU-0_06": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video QdBZY2fkU-0, 52-60 s",
+   "url": "https://www.youtube.com/watch?v=QdBZY2fkU-0",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:14:44+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_QdBZY2fkU-0_06.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 8.3,
+    "kbps": 17419,
+    "audio": false,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": null,
+    "static_share": 0.0,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "source_window": [
+    52.166667,
+    60.466667
+   ],
+   "status": "rejected_review",
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\rockstar_QdBZY2fkU-0_06.jpg",
+   "review": {
+    "verdict": "reject",
+    "reason": "vertical social-media frames, a nude man in a garden, mud party in bikinis; nothing specific to show",
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
+  },
+  "rockstar_QdBZY2fkU-0_07": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video QdBZY2fkU-0, 60-69 s",
+   "url": "https://www.youtube.com/watch?v=QdBZY2fkU-0",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:14:48+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_QdBZY2fkU-0_07.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 8.2,
+    "kbps": 14228,
+    "audio": false,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": null,
+    "static_share": 0.0,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "source_window": [
+    60.466667,
+    68.666667
+   ],
+   "status": "kept",
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\rockstar_QdBZY2fkU-0_07.jpg",
+   "review": {
+    "verdict": "keep",
+    "shows": "a group of dirt bikes and quads ride wheelies down a sunny suburban street while bystanders watch",
+    "tags": [
+     "motorcycle",
+     "stunt",
+     "crowd"
+    ],
+    "window": [
+     4.9,
+     6.0
+    ],
+    "strength": 7,
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
+  },
+  "rockstar_QdBZY2fkU-0_08": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video QdBZY2fkU-0, 69-85 s",
+   "url": "https://www.youtube.com/watch?v=QdBZY2fkU-0",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:14:54+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_QdBZY2fkU-0_08.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 16.0,
+    "kbps": 8314,
+    "audio": false,
+    "black_share": 0.027,
+    "frozen_share": 0.0,
+    "mean_db": null,
+    "static_share": 0.0,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "source_window": [
+    68.666667,
+    84.666667
+   ],
+   "status": "kept",
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\rockstar_QdBZY2fkU-0_08.jpg",
+   "review": {
+    "verdict": "keep",
+    "shows": "an orange muscle car spins its wheels and kicks up dust as it pulls away from a run-down roadside gas station",
+    "tags": [
+     "vehicle",
+     "countryside"
+    ],
+    "window": [
+     1.5,
+     3.6
+    ],
+    "strength": 7,
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
+  },
+  "rockstar_QdBZY2fkU-0_09": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video QdBZY2fkU-0, 85-90 s",
+   "url": "https://www.youtube.com/watch?v=QdBZY2fkU-0",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:14:56+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_QdBZY2fkU-0_09.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 5.33,
+    "kbps": 320,
+    "audio": false,
+    "black_share": 0.288,
+    "frozen_share": 0.588,
+    "mean_db": null,
+    "static_share": 0.776,
+    "pass": false,
+    "reasons": [
+     "320 kbps < 4000",
+     "5.33 s long",
+     "black 29%",
+     "frozen 59%",
+     "static overlay 78% of frame (facecam, alerts or bars)"
+    ]
+   },
+   "source_window": [
+    84.666667,
+    90.03
+   ],
+   "status": "rejected_quality"
+  },
+  "rockstar_rz1B4B2yBZY_00": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video rz1B4B2yBZY, 0-9 s",
+   "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:15:05+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_rz1B4B2yBZY_00.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 9.3,
+    "kbps": 7408,
+    "audio": false,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": null,
+    "static_share": 0.09,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "source_window": [
+    0.0,
+    9.3
+   ],
+   "status": "kept",
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\rockstar_rz1B4B2yBZY_00.jpg",
+   "review": {
+    "verdict": "keep",
+    "shows": "a pickup towing a jet ski passes a roadside billboard reading Welcome to The Keys with a painted heron and fish",
+    "tags": [
+     "vehicle",
+     "detail",
+     "countryside"
+    ],
+    "window": [
+     2.0,
+     4.6
+    ],
+    "strength": 7,
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
+  },
+  "rockstar_rz1B4B2yBZY_01": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video rz1B4B2yBZY, 9-20 s",
+   "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:15:09+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_rz1B4B2yBZY_01.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 11.2,
+    "kbps": 6835,
+    "audio": false,
+    "black_share": 0.0,
+    "frozen_share": 0.149,
+    "mean_db": null,
+    "static_share": 0.097,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "source_window": [
+    9.3,
+    20.5
+   ],
+   "status": "kept",
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\rockstar_rz1B4B2yBZY_01.jpg",
+   "review": {
+    "verdict": "keep",
+    "shows": "a man stands on a small dock beside a floatplane moored in calm turquoise water with a bridge on the horizon",
+    "tags": [
+     "aircraft",
+     "water"
+    ],
+    "window": [
+     4.9,
+     6.0
+    ],
+    "strength": 7,
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
+  },
+  "rockstar_rz1B4B2yBZY_02": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video rz1B4B2yBZY, 20-29 s",
+   "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:15:13+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_rz1B4B2yBZY_02.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 8.23,
+    "kbps": 7764,
+    "audio": false,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": null,
+    "static_share": 0.1,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "source_window": [
+    20.5,
+    28.733333
+   ],
+   "status": "kept",
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\rockstar_rz1B4B2yBZY_02.jpg",
+   "review": {
+    "verdict": "keep",
+    "shows": "a large green iguana walks across a road in close-up while a red car drives under an overpass behind it",
+    "tags": [
+     "wildlife",
+     "detail",
+     "city"
+    ],
+    "window": [
+     0.0,
+     1.2
+    ],
+    "strength": 8,
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
+  },
+  "rockstar_rz1B4B2yBZY_03": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video rz1B4B2yBZY, 29-37 s",
+   "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:15:18+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_rz1B4B2yBZY_03.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 8.6,
+    "kbps": 7134,
+    "audio": false,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": null,
+    "static_share": 0.102,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "source_window": [
+    28.733333,
+    37.333333
+   ],
+   "status": "kept",
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\rockstar_rz1B4B2yBZY_03.jpg",
+   "review": {
+    "verdict": "keep",
+    "shows": "two masked robbers walk through an open bank vault door into a smoky vault with banknotes flying in the air",
+    "tags": [
+     "heist",
+     "robbery",
+     "interior",
+     "money"
+    ],
+    "window": [
+     5.8,
+     7.0
+    ],
+    "strength": 7,
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
+  },
+  "rockstar_rz1B4B2yBZY_04": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video rz1B4B2yBZY, 37-46 s",
+   "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:15:25+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_rz1B4B2yBZY_04.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 9.0,
+    "kbps": 7264,
+    "audio": false,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": null,
+    "static_share": 0.107,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "source_window": [
+    37.333333,
+    46.3
+   ],
+   "status": "kept",
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\rockstar_rz1B4B2yBZY_04.jpg",
+   "review": {
+    "verdict": "keep",
+    "shows": "a pickup truck drives under a parked airliner's wing on a runway, backlit by a low sun over the city skyline",
+    "tags": [
+     "aircraft",
+     "vehicle",
+     "sunset"
+    ],
+    "window": [
+     0.7,
+     1.8
+    ],
+    "strength": 7,
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
+  },
+  "rockstar_rz1B4B2yBZY_05": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video rz1B4B2yBZY, 46-54 s",
+   "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:15:32+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_rz1B4B2yBZY_05.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 8.2,
+    "kbps": 12681,
+    "audio": false,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": null,
+    "static_share": 0.106,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "source_window": [
+    46.3,
+    54.5
+   ],
+   "status": "kept",
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\rockstar_rz1B4B2yBZY_05.jpg",
+   "review": {
+    "verdict": "keep",
+    "shows": "a rider on a red dirt bike jumps off an elevated train track and flies through the air past palm trees",
+    "tags": [
+     "motorcycle",
+     "stunt"
+    ],
+    "window": [
+     2.0,
+     3.6
+    ],
+    "strength": 8,
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
+  },
+  "rockstar_rz1B4B2yBZY_06": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video rz1B4B2yBZY, 54-62 s",
+   "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:15:38+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_rz1B4B2yBZY_06.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 8.0,
+    "kbps": 7886,
+    "audio": false,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": null,
+    "static_share": 0.1,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "source_window": [
+    54.5,
+    62.5
+   ],
+   "status": "kept",
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\rockstar_rz1B4B2yBZY_06.jpg",
+   "review": {
+    "verdict": "keep",
+    "shows": "a pink biplane trailing pink smoke flies low over a crowded beach with a wing walker standing on its upper wing",
+    "tags": [
+     "aircraft",
+     "beach",
+     "stunt",
+     "crowd"
+    ],
+    "window": [
+     0.0,
+     1.6
+    ],
+    "strength": 9,
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
+  },
+  "rockstar_rz1B4B2yBZY_07": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video rz1B4B2yBZY, 62-72 s",
+   "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:15:45+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_rz1B4B2yBZY_07.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 9.6,
+    "kbps": 7574,
+    "audio": false,
+    "black_share": 0.035,
+    "frozen_share": 0.0,
+    "mean_db": null,
+    "static_share": 0.103,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "source_window": [
+    62.5,
+    72.1
+   ],
+   "status": "kept",
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\rockstar_rz1B4B2yBZY_07.jpg",
+   "review": {
+    "verdict": "keep",
+    "shows": "a man climbs out of a helicopter's open side door high above the glittering city at night",
+    "tags": [
+     "aircraft",
+     "night",
+     "city",
+     "stunt"
+    ],
+    "window": [
+     6.0,
+     7.4
+    ],
+    "strength": 7,
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
+  },
+  "rockstar_rz1B4B2yBZY_08": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video rz1B4B2yBZY, 72-88 s",
+   "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:15:54+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_rz1B4B2yBZY_08.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 15.9,
+    "kbps": 4955,
+    "audio": false,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": null,
+    "static_share": 0.108,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "source_window": [
+    72.1,
+    88.0
+   ],
+   "status": "rejected_review",
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\rockstar_rz1B4B2yBZY_08.jpg",
+   "review": {
+    "verdict": "reject",
+    "reason": "logo and release-date end card; the gameplay part is under a second",
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
+  },
+  "rockstar_rz1B4B2yBZY_09": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video rz1B4B2yBZY, 88-90 s",
+   "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:15:56+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_rz1B4B2yBZY_09.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 2.0,
+    "kbps": 4621,
+    "audio": false,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": null,
+    "static_share": 0.102,
+    "pass": false,
+    "reasons": [
+     "2.0 s long"
+    ]
+   },
+   "source_window": [
+    88.0,
+    90.0
+   ],
+   "status": "rejected_quality"
+  },
+  "rockstar_VQRLujxTm3c_00": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video VQRLujxTm3c, 0-8 s",
+   "url": "https://www.youtube.com/watch?v=VQRLujxTm3c",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:16:15+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_VQRLujxTm3c_00.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 8.13,
+    "kbps": 2605,
+    "audio": false,
+    "black_share": 0.439,
+    "frozen_share": 0.677,
+    "mean_db": null,
+    "static_share": 0.191,
+    "pass": false,
+    "reasons": [
+     "2605 kbps < 4000",
+     "black 44%",
+     "frozen 68%"
+    ]
+   },
+   "source_window": [
+    0.0,
+    8.133333
+   ],
+   "status": "rejected_quality"
+  },
+  "rockstar_VQRLujxTm3c_01": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video VQRLujxTm3c, 8-19 s",
+   "url": "https://www.youtube.com/watch?v=VQRLujxTm3c",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:16:23+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_VQRLujxTm3c_01.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 10.7,
+    "kbps": 6762,
+    "audio": false,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": null,
+    "static_share": 0.188,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "source_window": [
+    8.133333,
+    18.833333
+   ],
+   "status": "kept",
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\rockstar_VQRLujxTm3c_01.jpg",
+   "review": {
+    "verdict": "keep",
+    "shows": "a weathered green wooden stilt house with a pickup and a finned classic car parked under it, blue sky and palms",
+    "tags": [
+     "countryside",
+     "detail",
+     "vehicle"
+    ],
+    "window": [
+     0.0,
+     1.6
+    ],
+    "strength": 7,
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
+  },
+  "rockstar_VQRLujxTm3c_02": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video VQRLujxTm3c, 19-35 s",
+   "url": "https://www.youtube.com/watch?v=VQRLujxTm3c",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:16:34+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_VQRLujxTm3c_02.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 15.8,
+    "kbps": 8642,
+    "audio": false,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": null,
+    "static_share": 0.197,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "source_window": [
+    18.833333,
+    34.6
+   ],
+   "status": "rejected_review",
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\rockstar_VQRLujxTm3c_02.jpg",
+   "review": {
+    "verdict": "reject",
+    "reason": "character close-ups and driving dialogue; nothing specific happens",
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
+  },
+  "rockstar_VQRLujxTm3c_03": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video VQRLujxTm3c, 35-45 s",
+   "url": "https://www.youtube.com/watch?v=VQRLujxTm3c",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:16:42+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_VQRLujxTm3c_03.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 10.7,
+    "kbps": 12037,
+    "audio": false,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": null,
+    "static_share": 0.182,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "source_window": [
+    34.6,
+    45.266667
+   ],
+   "status": "kept",
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\rockstar_VQRLujxTm3c_03.jpg",
+   "review": {
+    "verdict": "keep",
+    "shows": "an airliner flies low over a busy highway and green airport exit signs, seen from a car's driver seat",
+    "tags": [
+     "aircraft",
+     "vehicle",
+     "city"
+    ],
+    "window": [
+     2.0,
+     3.6
+    ],
+    "strength": 8,
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
+  },
+  "rockstar_VQRLujxTm3c_04": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video VQRLujxTm3c, 45-61 s",
+   "url": "https://www.youtube.com/watch?v=VQRLujxTm3c",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:16:52+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_VQRLujxTm3c_04.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 15.3,
+    "kbps": 8506,
+    "audio": false,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": null,
+    "static_share": 0.2,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "source_window": [
+    45.266667,
+    60.566667
+   ],
+   "status": "kept_weak",
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\rockstar_VQRLujxTm3c_04.jpg",
+   "review": {
+    "verdict": "keep",
+    "shows": "seen through a car windshield at dusk, police cars with flashing lights stop a group of people beside a mural-covered wall",
+    "tags": [
+     "police",
+     "city",
+     "npc"
+    ],
+    "window": [
+     0.0,
+     2.0
+    ],
+    "strength": 6,
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
+  },
+  "rockstar_VQRLujxTm3c_05": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video VQRLujxTm3c, 61-76 s",
+   "url": "https://www.youtube.com/watch?v=VQRLujxTm3c",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:17:02+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_VQRLujxTm3c_05.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 15.33,
+    "kbps": 7773,
+    "audio": false,
+    "black_share": 0.104,
+    "frozen_share": 0.067,
+    "mean_db": null,
+    "static_share": 0.19,
+    "pass": false,
+    "reasons": [
+     "black 10%"
+    ]
+   },
+   "source_window": [
+    60.566667,
+    75.9
+   ],
+   "status": "rejected_quality"
+  },
+  "rockstar_VQRLujxTm3c_06": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video VQRLujxTm3c, 76-85 s",
+   "url": "https://www.youtube.com/watch?v=VQRLujxTm3c",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:17:09+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_VQRLujxTm3c_06.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 9.2,
+    "kbps": 7728,
+    "audio": false,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": null,
+    "static_share": 0.195,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "source_window": [
+    75.9,
+    85.1
+   ],
+   "status": "kept",
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\rockstar_VQRLujxTm3c_06.jpg",
+   "review": {
+    "verdict": "keep",
+    "shows": "two people sit at the end of a wooden pier strung with lights while the sun sets over the water",
+    "tags": [
+     "sunset",
+     "water"
+    ],
+    "window": [
+     6.8,
+     8.8
+    ],
+    "strength": 7,
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
+  },
+  "rockstar_VQRLujxTm3c_07": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video VQRLujxTm3c, 85-96 s",
+   "url": "https://www.youtube.com/watch?v=VQRLujxTm3c",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:17:17+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_VQRLujxTm3c_07.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 11.03,
+    "kbps": 9231,
+    "audio": false,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": null,
+    "static_share": 0.195,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "source_window": [
+    85.1,
+    96.133333
+   ],
+   "status": "rejected_review",
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\rockstar_VQRLujxTm3c_07.jpg",
+   "review": {
+    "verdict": "reject",
+    "reason": "character and bar scenes, dark hangar; story material, nothing specific",
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
+  },
+  "rockstar_VQRLujxTm3c_08": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video VQRLujxTm3c, 96-111 s",
+   "url": "https://www.youtube.com/watch?v=VQRLujxTm3c",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:17:27+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_VQRLujxTm3c_08.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 15.2,
+    "kbps": 7343,
+    "audio": false,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": null,
+    "static_share": 0.197,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "source_window": [
+    96.133333,
+    111.3
+   ],
+   "status": "rejected_review",
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\rockstar_VQRLujxTm3c_08.jpg",
+   "review": {
+    "verdict": "reject",
+    "reason": "story close-ups, nightclub and dark interiors",
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
+  },
+  "rockstar_VQRLujxTm3c_09": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video VQRLujxTm3c, 111-120 s",
+   "url": "https://www.youtube.com/watch?v=VQRLujxTm3c",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:17:33+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_VQRLujxTm3c_09.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 8.33,
+    "kbps": 9891,
+    "audio": false,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": null,
+    "static_share": 0.19,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "source_window": [
+    111.3,
+    119.633333
+   ],
+   "status": "rejected_review",
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\rockstar_VQRLujxTm3c_09.jpg",
+   "review": {
+    "verdict": "reject",
+    "reason": "story cuts; the car crash shot is under a second",
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
+  },
+  "rockstar_VQRLujxTm3c_10": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video VQRLujxTm3c, 120-129 s",
+   "url": "https://www.youtube.com/watch?v=VQRLujxTm3c",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:17:41+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_VQRLujxTm3c_10.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 9.73,
+    "kbps": 10345,
+    "audio": false,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": null,
+    "static_share": 0.193,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "source_window": [
+    119.633333,
+    129.366667
+   ],
+   "status": "kept_weak",
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\rockstar_VQRLujxTm3c_10.jpg",
+   "review": {
+    "verdict": "keep",
+    "shows": "a pickup truck drags something along a dark tree-lined street at night throwing sparks behind it",
+    "tags": [
+     "vehicle",
+     "night"
+    ],
+    "window": [
+     0.8,
+     2.9
+    ],
+    "strength": 6,
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
+  },
+  "rockstar_VQRLujxTm3c_11": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video VQRLujxTm3c, 129-138 s",
+   "url": "https://www.youtube.com/watch?v=VQRLujxTm3c",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:17:47+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_VQRLujxTm3c_11.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 8.8,
+    "kbps": 5691,
+    "audio": false,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": null,
+    "static_share": 0.211,
+    "pass": false,
+    "reasons": [
+     "static overlay 21% of frame (facecam, alerts or bars)"
+    ]
+   },
+   "source_window": [
+    129.366667,
+    138.133333
+   ],
+   "status": "rejected_quality"
+  },
+  "rockstar_VQRLujxTm3c_12": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video VQRLujxTm3c, 138-147 s",
+   "url": "https://www.youtube.com/watch?v=VQRLujxTm3c",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:17:54+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_VQRLujxTm3c_12.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 9.2,
+    "kbps": 11348,
+    "audio": false,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": null,
+    "static_share": 0.193,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "source_window": [
+    138.133333,
+    147.3
+   ],
+   "status": "kept",
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\rockstar_VQRLujxTm3c_12.jpg",
+   "review": {
+    "verdict": "keep",
+    "shows": "a helicopter flies low over a swamp channel chasing an airboat through the reeds",
+    "tags": [
+     "aircraft",
+     "boat",
+     "swamp",
+     "chase"
+    ],
+    "window": [
+     0.0,
+     1.5
+    ],
+    "strength": 8,
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
+  },
+  "rockstar_VQRLujxTm3c_13": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video VQRLujxTm3c, 147-163 s",
+   "url": "https://www.youtube.com/watch?v=VQRLujxTm3c",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:18:04+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_VQRLujxTm3c_13.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 16.0,
+    "kbps": 7024,
+    "audio": false,
+    "black_share": 0.037,
+    "frozen_share": 0.0,
+    "mean_db": null,
+    "static_share": 0.169,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "source_window": [
+    147.3,
+    163.3
+   ],
+   "status": "kept",
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\rockstar_VQRLujxTm3c_13.jpg",
+   "review": {
+    "verdict": "keep",
+    "shows": "golden-hour view over a palm-lined avenue with traffic and the downtown skyline in hazy sunlight",
+    "tags": [
+     "sunset",
+     "city",
+     "graphics"
+    ],
+    "window": [
+     6.6,
+     9.0
+    ],
+    "strength": 7,
+    "by": "frame-sheet review (CLI)",
+    "at": "2026-12-05T07:29:38+00:00"
+   }
+  },
+  "rockstar_VQRLujxTm3c_14": {
+   "source": "rockstar",
+   "creator": "Rockstar Games",
+   "title": "official video VQRLujxTm3c, 163-167 s",
+   "url": "https://www.youtube.com/watch?v=VQRLujxTm3c",
+   "content_id": null,
+   "views": null,
+   "rights": "official_media",
+   "attribution": "Rockstar Games (official video)",
+   "value": 10.0,
+   "short_form_review": null,
+   "at": "2026-12-05T07:18:06+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_VQRLujxTm3c_14.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 3.43,
+    "kbps": 416,
+    "audio": false,
+    "black_share": 0.408,
+    "frozen_share": 0.398,
+    "mean_db": null,
+    "static_share": 0.759,
+    "pass": false,
+    "reasons": [
+     "416 kbps < 4000",
+     "3.43 s long",
+     "black 41%",
+     "frozen 40%",
+     "static overlay 76% of frame (facecam, alerts or bars)"
+    ]
+   },
+   "source_window": [
+    163.3,
+    166.73
+   ],
+   "status": "rejected_quality"
   }
  }
 }

@@ -45,10 +45,10 @@ def footage_for(pid, beat):
     used = []
     for ref in b.get("library", []):
         e = lib.get(ref["id"])
-        if e and e["status"] == "kept":
+        if e and e["status"] == "kept" and FT.media_for(ref["id"]):
             w = e["review"]["window"]
-            used.append({"file": e["media"], "start": w[0], "len": min(w[1] - w[0], FT.cfg()["max_use_seconds"]),
-                         "credit": e["attribution"], "id": ref["id"]})
+            used.append({"file": FT.media_for(ref["id"]), "start": w[0], "len": min(w[1] - w[0], FT.cfg()["max_use_seconds"]),
+                         "credit": e["attribution"], "id": ref["id"], "crop": FT.crop_px(e)})
     return own + used
 
 
@@ -182,7 +182,8 @@ def render(pid, quality="final"):
             if files and isinstance(files[0], dict):  # reviewed library clip: its window, looped to the beat, credited
                 f0 = files[0]
                 win = out / f"w{b['id']:02d}.mp4"
-                N.ffmpeg("-ss", f"{f0['start']:.2f}", "-t", f"{f0['len']:.2f}", "-i", f0["file"], "-an", "-vf", fit,
+                cut = (f"crop={f0['crop'][2]}:{f0['crop'][3]}:{f0['crop'][0]}:{f0['crop'][1]}," if f0.get("crop") else "") + fit
+                N.ffmpeg("-ss", f"{f0['start']:.2f}", "-t", f"{f0['len']:.2f}", "-i", f0["file"], "-an", "-vf", cut,
                          "-c:v", "libx264", "-preset", "veryfast", "-crf", crf, win)
                 cr = out / f"cr{b['id']:02d}.png"
                 credit_png(f0["credit"], cr)

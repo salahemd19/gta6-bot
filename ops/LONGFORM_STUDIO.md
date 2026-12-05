@@ -84,6 +84,17 @@ FOOTAGE_NEEDED; `studio approve` refuses it. The render is an ANIMATIC (cards + 
 - YouTube Analytics API collection, traffic sources, publication confirmation (no long-form video exists yet)
 - The gated private upload (deliberately never executed)
 
+**FOOTAGE LIBRARY (2026-12-05)** - `longform/footage.py`, bar in `ops/FOOTAGE_REVIEW.md`
+- The owner has no console and no captures: every frame comes from online footage, measured (resolution, bitrate,
+  black/frozen/static share, streamer-camera crop >= 66 % width) and then reviewed on a 12-frame sheet
+- 87 candidates: 21 usable (strength >= 7), 8 weak, 58 rejected. All 21 usable clips are Rockstar's official trailer
+  footage (credited "Rockstar Games"): flamingos over a swamp, an alligator walking into a store, an alligator pulled
+  from a pool, an iguana on a road, a wing-walker biplane, a dirt-bike jump off a train track, a vault heist...
+- 0 of 33 streamer clips from the Shorts pool passed review: most were nudity, strip clubs or story cutscenes, and 7
+  streamer cameras were not detected by the face finder (the review caught them). Their creators now score lower
+- Consequence for lf001: "We Tested 7 Claims" cannot be filmed. With library footage only, claims can be CONFIRMED
+  (official footage, primary source) or COMMUNITY DISCOVERY (credited clip), never TESTED
+
 **AVAILABLE BUT NOT CONNECTED**
 - Weekly research job `.github/workflows/longform-research.yml` (Mondays 05:15 UTC, `longform/collect.py`, YouTube
   Data API with the existing `YT_API_KEY` secret, capped at 1,400 units): topic saturation, competitor outliers,
@@ -96,7 +107,8 @@ FOOTAGE_NEEDED; `studio approve` refuses it. The render is an ANIMATIC (cards + 
 - YouTube Analytics API (scope already authorised); impressions/CTR/returning viewers need the Studio export
 
 **REQUIRES MANUAL ACTION**
-- Capture the 7 protocols on PS5 and fill the 8 [RESULT] slots; drop clips as `footage/beat_<n>_*.mp4`
+- ~~Capture the 7 protocols on PS5~~ - not possible (no console, 2026-12-05); the [RESULT] slots need a rewrite of
+  lf001 around library footage, or captures from a credited creator
 - Record the narration yourself (`vo/beat_<n>.wav`) or install Piper; the Windows voice is draft only
 - Real thumbnail frames from capture; final music pick in YouTube's Audio Library
 - Set each Short's Related video in Studio; review `~/.claude/youtube/voice.md` (still inferred)

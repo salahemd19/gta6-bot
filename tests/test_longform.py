@@ -335,5 +335,30 @@ class FootageGates(Sandbox):
             self.assertEqual(FT.load()["clips"]["c"]["status"], "kept_weak")
 
 
+class FootageLogic(unittest.TestCase):
+    def test_crop_avoids_the_camera_and_keeps_16_9(self):
+        from longform import footage as FT
+        for box in [(0, 0, 480, 400), (1440, 450, 480, 380), (0, 700, 500, 380)]:
+            x, y, w, h = FT.best_crop(1920, 1080, box)
+            self.assertAlmostEqual(w / h, 16 / 9, delta=0.02)
+            bx, by, bw, bh = box
+            overlap = not (x >= bx + bw or x + w <= bx or y >= by + bh or y + h <= by)
+            self.assertFalse(overlap, (box, (x, y, w, h)))
+            self.assertGreater(w, 1300)
+
+    def test_segments_cut_on_scene_changes_within_bounds(self):
+        from longform import footage as FT
+        segs = FT.segments([3, 7, 11, 19, 24, 60], 70)
+        self.assertEqual(segs[0], (0.0, 11))
+        self.assertTrue(all(b - a <= 16 for a, b in segs))
+        self.assertEqual(segs[-1][1], 70)
+
+    def test_creator_track_record(self):
+        from longform import footage as FT
+        self.assertEqual(FT.creator_bonus({"judged": 5, "usable": 0, "weak": 0}), -3.0)
+        self.assertEqual(FT.creator_bonus({"judged": 3, "usable": 3, "weak": 0}), 3.0)
+        self.assertEqual(FT.creator_bonus(None), 0.0)
+
+
 if __name__ == "__main__":
     unittest.main()
