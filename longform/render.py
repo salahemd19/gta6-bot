@@ -35,8 +35,32 @@ def rdir(pid):
 
 
 def footage_for(pid, beat):
+    """Own capture first (footage/beat_<n>*.mp4), then reviewed library clips assigned to the beat in script.json
+    ({"library": [{"id": ...}]}): only clips the library marks usable, cut to their reviewed window, with a credit."""
     fd = C.folder(pid) / "footage"
-    return sorted(str(p) for p in fd.glob(f"beat_{beat}_*.mp4")) + sorted(str(p) for p in fd.glob(f"beat_{beat}.mp4")) if fd.exists() else []
+    own = sorted(str(p) for p in fd.glob(f"beat_{beat}_*.mp4")) + sorted(str(p) for p in fd.glob(f"beat_{beat}.mp4")) if fd.exists() else []
+    from . import footage as FT  # noqa: PLC0415
+    lib = FT.load()["clips"]
+    b = next((x for x in S.load(pid)["beats"] if x["id"] == beat), {}) if (C.folder(pid) / "script.json").exists() else {}
+    used = []
+    for ref in b.get("library", []):
+        e = lib.get(ref["id"])
+        if e and e["status"] == "kept":
+            w = e["review"]["window"]
+            used.append({"file": e["media"], "start": w[0], "len": min(w[1] - w[0], FT.cfg()["max_use_seconds"]),
+                         "credit": e["attribution"], "id": ref["id"]})
+    return own + used
+
+
+def credit_png(text, path):
+    im = Image.new("RGBA", (1920, 1080), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    f = font(30)
+    label = f"CLIP: {text}"
+    w = d.textlength(label, font=f)
+    d.rounded_rectangle((40, 40, 40 + w + 36, 96), radius=10, fill=(7, 6, 13, 200))
+    d.text((58, 50), label, font=f, fill=(0, 240, 255, 255))
+    im.save(path)
 
 
 def edit_plan(pid):
@@ -154,9 +178,18 @@ def render(pid, quality="final"):
             seg = out / f"s{b['id']:02d}.mp4"
             files = footage_for(pid, b["id"])
             dur = f"{tl['dur']:.3f}"
-            if files:
-                N.ffmpeg("-stream_loop", "-1", "-i", files[0], "-t", dur, "-an", "-vf",
-                         "scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30,format=yuv420p",
+            fit = "scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30,format=yuv420p"
+            if files and isinstance(files[0], dict):  # reviewed library clip: its window, looped to the beat, credited
+                f0 = files[0]
+                win = out / f"w{b['id']:02d}.mp4"
+                N.ffmpeg("-ss", f"{f0['start']:.2f}", "-t", f"{f0['len']:.2f}", "-i", f0["file"], "-an", "-vf", fit,
+                         "-c:v", "libx264", "-preset", "veryfast", "-crf", crf, win)
+                cr = out / f"cr{b['id']:02d}.png"
+                credit_png(f0["credit"], cr)
+                N.ffmpeg("-stream_loop", "-1", "-i", win, "-i", cr, "-t", dur, "-filter_complex", "[0:v][1:v]overlay=0:0,format=yuv420p",
+                         "-c:v", "libx264", "-preset", "veryfast", "-crf", crf, seg)
+            elif files:
+                N.ffmpeg("-stream_loop", "-1", "-i", files[0], "-t", dur, "-an", "-vf", fit,
                          "-c:v", "libx264", "-preset", "veryfast", "-crf", crf, seg)
             else:
                 png = out / f"c{b['id']:02d}.png"

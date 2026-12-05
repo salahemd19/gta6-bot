@@ -53,6 +53,14 @@ def description(meta, chs, s):
     for c in s["claims"]:
         for src in c["sources"]:
             lines.append(f"- {c['id']}: {src}")
+    seen = set()
+    for bt in s["beats"]:  # every third-party clip used is credited by name and link
+        for ref in bt.get("library", []):
+            from . import footage as FT  # noqa: PLC0415
+            e = FT.load()["clips"].get(ref["id"])
+            if e and ref["id"] not in seen:
+                seen.add(ref["id"])
+                lines.append(f"- Clip: {e['attribution']} - {e['url']}")
     for extra in meta.get("credits", []):
         lines.append(f"- {extra}")
     lines += ["", "Music: " + (meta.get("music_credit") or "[fill from the tracks used - YouTube Audio Library]"),

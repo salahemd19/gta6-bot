@@ -298,5 +298,42 @@ class Collect(Sandbox):
             self.assertFalse(CL.collect(session=object())["collected"])
 
 
+@unittest.skipUnless(HAVE_FFMPEG, "ffmpeg not installed")
+class FootageGates(Sandbox):
+    """Measured gates reject bad footage; reviews need evidence; only strong keeps are usable."""
+
+    def clip(self, name, vf, size="1920x1080", rate=30, secs=10):
+        out = self.tmp / name
+        subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", (f"{vf}:size={size}:rate={rate}" if "=" in vf else f"{vf}=size={size}:rate={rate}"), "-f", "lavfi", "-i",
+                        "sine=frequency=440", "-t", str(secs), "-b:v", "8M", "-shortest", str(out)], check=True)
+        return out
+
+    def test_good_clip_passes_and_bad_ones_say_why(self):
+        from longform import footage as FT
+        good = FT.measure(self.clip("good.mp4", "mandelbrot"))
+        self.assertTrue(good["pass"], good["reasons"])
+        low = FT.measure(self.clip("low.mp4", "testsrc2", size="640x360"))
+        self.assertIn("resolution", " ".join(low["reasons"]))
+        vertical = FT.measure(self.clip("vert.mp4", "testsrc2", size="1080x1920"))
+        self.assertFalse(vertical["pass"])
+        still = FT.measure(self.clip("still.mp4", "color=c=gray:d=10"))
+        self.assertTrue(any("frozen" in r or "static" in r for r in still["reasons"]))
+
+    def test_review_rules_and_usable_threshold(self):
+        from longform import footage as FT
+        with mock.patch.object(FT, "LIBRARY", self.tmp / "library.json"):
+            C.save(FT.LIBRARY, {"clips": {c: {"status": "awaiting_review", "metrics": {"seconds": 12}, "attribution": "a on Kick",
+                                              "url": "u", "media": "m", "title": "t", "creator": "a", "sheet": "s"} for c in ("a", "b", "c", "d")}})
+            good = {"verdict": "keep", "shows": "a red supercar drifts through a wet city intersection at night",
+                    "tags": ["supercar", "drift", "night"], "window": [1, 9], "strength": 8}
+            out = FT.apply({"a": good, "b": {**good, "tags": ["made-up"]}, "c": {**good, "strength": 5},
+                            "d": {**good, "shows": "car"}}, by="test")
+            self.assertEqual(out["recorded"], 2)
+            self.assertIn("unknown tags", out["refused"]["b"])
+            self.assertIn("literal description", out["refused"]["d"])
+            self.assertEqual([x["id"] for x in FT.supply(["drift"])], ["a"])  # c is kept_weak, never used
+            self.assertEqual(FT.load()["clips"]["c"]["status"], "kept_weak")
+
+
 if __name__ == "__main__":
     unittest.main()
