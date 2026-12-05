@@ -1,16 +1,16 @@
 {
  "titles": [
-  "We Tested 7 Claims About GTA 6's Animals",
-  "Do GTA 6 Alligators Really Hunt You? We Tested It",
-  "Is the GTA 6 Black Panther Real? 7 Wildlife Claims Tested",
-  "GTA 6 Wildlife, Tested: 7 Claims About Leonida's Animals",
-  "7 GTA 6 Animal Myths, Tested on Camera"
+  "GTA 6 Has 170 Animals. The Trailers Show 11 Seconds",
+  "GTA 6's 170 Animals: What Rockstar Actually Showed",
+  "We Counted Every Animal in GTA 6's Trailers",
+  "GTA 6 Animals: We Checked Every Trailer Frame",
+  "The GTA 6 Black Panther Isn't in Any Trailer"
  ],
- "chosen": "We Tested 7 Claims About GTA 6's Animals",
- "thumb_words": "WHICH ARE TRUE?",
+ "chosen": "GTA 6 Has 170 Animals. The Trailers Show 11 Seconds",
+ "thumb_words": "WE COUNTED",
  "description_lead": [
-  "We tested 7 claims about GTA 6 animals in Leonida: do alligators attack swimmers, is the black panther real, and does the Skunk Ape exist?",
-  "Every claim is labelled CONFIRMED, TESTED, COMMUNITY or UNVERIFIED, with locations and attempt counts below."
+  "GTA 6 animals, checked frame by frame: Rockstar says 170+ species, but its four official videos show six animal shots, about 11 seconds, including an alligator walking into a store.",
+  "Then the alligator attacks, the black panther and the Skunk Ape: what's CONFIRMED, what's a COMMUNITY DISCOVERY and what's still UNVERIFIED."
  ],
  "queries": [
   "gta 6 animals",
@@ -25,11 +25,11 @@
   "GTA 6 alligator",
   "GTA 6 black panther",
   "GTA 6 skunk ape",
+  "GTA 6 trailer",
+  "GTA 6 trailer breakdown",
   "Leonida",
-  "Buckskin Swamp",
   "Grand Theft Auto 6",
-  "GTA 6 hunting",
-  "GTA 6 experiment"
+  "GTA 6 iguana"
  ],
  "hashtags": [
   "#GTA6",
@@ -37,9 +37,17 @@
   "#Leonida"
  ],
  "thumbnail": "db/longform/projects/lf001/th/thumb_T1.png",
- "credits": [
-  "The Mesocosm (YouTube) - original raccoon vs iguana encounter (credited; footage not reused)",
-  "GuidingLight, MonkeyKingHero (YouTube) - black panther location guides (credited; footage not reused)"
+ "timestamps": [
+  "Trailer 1 (Rockstar Games): 0:19 airboat and bird flock, 0:20 flamingos with alligators in the grass, 0:42 pool alligator (in-game social post), 0:47 store alligator - https://www.youtube.com/watch?v=QdBZY2fkU-0",
+  "Trailer 2 (Rockstar Games): 2:09 two seagulls - https://www.youtube.com/watch?v=VQRLujxTm3c",
+  "Launch Trailer (Rockstar Games): 0:20 green iguana - https://www.youtube.com/watch?v=rz1B4B2yBZY",
+  "Out Now (Rockstar Games): no animal shots - https://www.youtube.com/watch?v=_yl5ELcmugI"
  ],
- "chapters_source": "animatic timeline (beat starts); recompute from the final cut's transcript with yt-chapters"
+ "credits": [
+  "Rockstar Games - all gameplay footage in this video is from Rockstar's official GTA VI trailers, credited on screen",
+  "The Mesocosm (YouTube) - original raccoon vs iguana encounter (credited; footage not reused)",
+  "GuidingLight, MonkeyKingHero (YouTube) - black panther location guides (credited; footage not reused)",
+  "Species count: Game Informer exclusive, 28 Sep 2026. Real-world invasive species: Florida Fish and Wildlife Conservation Commission"
+ ],
+ "chapters_source": "render timeline (beat starts); recompute from the final cut's transcript with yt-chapters"
 }

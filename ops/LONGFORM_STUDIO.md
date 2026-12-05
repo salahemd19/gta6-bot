@@ -94,6 +94,21 @@ FOOTAGE_NEEDED; `studio approve` refuses it. The render is an ANIMATIC (cards + 
   streamer cameras were not detected by the face finder (the review caught them). Their creators now score lower
 - Consequence for lf001: "We Tested 7 Claims" cannot be filmed. With library footage only, claims can be CONFIRMED
   (official footage, primary source) or COMMUNITY DISCOVERY (credited clip), never TESTED
+- lf001 REWRITTEN (2026-12-05): "GTA 6 Has 170 Animals. The Trailers Show 11 Seconds". A frame count of Rockstar's
+  four main videos (376.7 s, 2 fps + scene cuts, checked by eye): six animal shots, about 11 s. The flamingo shot hides
+  at least two alligators in the grass (the "Did you catch it?" beat). The seven community claims stay labelled
+  (2 COMMUNITY DISCOVERY, 5 UNVERIFIED); no TESTED claim, no [RESULT] slot. 14 beats, 783 words, hook 73 STRONG,
+  title 100/100 with thumb "WE COUNTED" (real CCTV frame, contrast 14.3). Render: Rockstar clips each cut to their
+  reviewed window and credited, then the beat card; `"graphic": true` beats are finished cards, not missing footage;
+  `"atmosphere": true` clips are credited "atmosphere, not the claim". The description no longer says "captured on
+  PS5" unless the project has its own capture
+- Render 2026-12-05: `lf001_final.mp4`, 5:01, Piper voice (same as the Shorts), -14.4 LUFS, QC 8/8, status
+  QC_PASSED. Annotated stills (`st/`, rebuilt by `st/build_stills.py`) hold each animal beat after its clip: circles
+  on the alligators in the grass, the pool post lifted above the caption band, both seagulls, the iguana checklist and
+  a tally timeline. Captions now take the script's words with whisper's timings (0 words outside the script, was 51)
+- Still open before approval: the scoreboard, credit and Skunk Ape beats are plain title cards (their animated
+  on-screen directions are not built); music is the channel's own bed. The owner watches the final, then
+  `studio approve lf001`; the upload stays private and needs `--i-am-the-owner`
 
 **AVAILABLE BUT NOT CONNECTED**
 - Weekly research job `.github/workflows/longform-research.yml` (Mondays 05:15 UTC, `longform/collect.py`, YouTube
@@ -107,8 +122,8 @@ FOOTAGE_NEEDED; `studio approve` refuses it. The render is an ANIMATIC (cards + 
 - YouTube Analytics API (scope already authorised); impressions/CTR/returning viewers need the Studio export
 
 **REQUIRES MANUAL ACTION**
-- ~~Capture the 7 protocols on PS5~~ - not possible (no console, 2026-12-05); the [RESULT] slots need a rewrite of
-  lf001 around library footage, or captures from a credited creator
+- ~~Capture the 7 protocols on PS5~~ - not possible (no console, 2026-12-05); lf001 was rewritten around official
+  footage instead (see FOOTAGE LIBRARY)
 - Record the narration yourself (`vo/beat_<n>.wav`) or install Piper; the Windows voice is draft only
 - Real thumbnail frames from capture; final music pick in YouTube's Audio Library
 - Set each Short's Related video in Studio; review `~/.claude/youtube/voice.md` (still inferred)

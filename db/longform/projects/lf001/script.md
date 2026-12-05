@@ -1,118 +1,134 @@
-# Leonida's wildlife, tested  (lf001)
+# 170 animals, 11 seconds: what GTA 6's trailers actually show  (lf001)
 
-Pillar B - Experiments & game mechanics | format: investigation | band: standard | spoilers: none (no story missions; Bret Vogel is named only as the source of the hunting decks)
+Pillar B - Experiments & game mechanics | format: investigation | band: short | spoilers: none (official trailer footage only; no story missions)
 
-**Thesis.** Rockstar's 170+ species are covered as a list everywhere. Nobody has tested what the animals do. We test seven claims under one protocol and show every attempt.
+**Thesis.** Rockstar says Leonida has 170+ species and every guide lists them. We counted what Rockstar's own four videos actually show: six animal shots, about 11 seconds of a little over six minutes. Everything else people repeat about the animals comes from guides and players, and we label it that way.
 
-**Protocol.** Every test: PS5, latest title update at capture time (write the version on screen), same character, no mods, no cheats. Each claim gets at least 5 attempts at different in-game times unless stated. Every attempt is kept on the timeline, including the boring ones (sped up, never cut). A claim is TESTED only if we filmed it; otherwise it stays UNVERIFIED and the video says so.
+**Protocol.** Frame count, 5 Dec 2026: Rockstar's four main GTA 6 videos (Trailer 1, Trailer 2, Launch Trailer, Out Now; 376.7 s in total) scanned at 2 frames per second plus every scene cut (ffmpeg scene detection, threshold 0.25). An animal counts only when it is the subject of the shot; birds as dots in a sky do not count. Durations are measured from cut to cut (scene detection, then frame-checked by eye: the airboat and flamingo shots are a hard cut at Trailer 1 20.73 s that the detector missed). No gameplay was captured by us, so no claim is labelled TESTED.
 
 ## Hooks (yt-script / hookscore.py)
 
-- **A** [67 WORKABLE, The Warning] <- chosen: Before you spend another night hunting in GTA 6, watch what happened when we tested seven claims about Leonida's animals.
-- **B** [64 WORKABLE, The Warning]: Stop wasting nights in Buckskin Swamp. Before you hunt anything in GTA 6, watch what happened when we tested seven claims about Leonida's animals.
-- **C** [51 WEAK, Unclassified]: You finished GTA 6, but do you know what an alligator does when you swim next to it? We tested it, and six more claims no video we found had tested.
+- **A** [73 STRONG, The Warning] <- chosen: Before you trust another GTA 6 animal guide, ask how many of the game's 170 animals Rockstar's own trailers actually showed you. We counted, frame by frame.
+- **B** [69 WORKABLE, The Warning]: Before you trust another GTA 6 animal guide, look at what Rockstar actually showed: eleven seconds, six animal shots, one alligator in a convenience store.
+- **C** [68 WORKABLE, The Reveal]: Before you go looking for the GTA 6 black panther, check what Rockstar actually put on screen. We went frame by frame, and the list is short.
 
 ## Claims
 
 | id | claim | label | protocol | result |
 |---|---|---|---|---|
-| C0 | Leonida has more than 170 animal species, including more than 60 birds and over 30 land mammals. | **CONFIRMED** | - | not a test - context only |
-| C1 | Alligators attack a player who swims next to them. | **UNVERIFIED** | Swim to within about 5 m of a resting alligator, 5 times by day and 5 by night, two different swamps. Record: ignored / watched / approached / attacked; time to reaction. | NOT FILMED YET |
-| C2 | Invasive species - green iguanas, cane toads and rhesus macaques - live in the wild in Leonida. | **COMMUNITY DISCOVERY** | Search the areas the guide names, 30 in-game minutes each. Film each species found in the wild (not a pet shop, not a cutscene). | NOT FILMED YET |
-| C3 | Animals interact with each other - a raccoon was filmed fighting an iguana. | **COMMUNITY DISCOVERY** | Watch the same spot for 3 in-game nights. Record every animal-to-animal interaction. Reproduce, do not reuse, their clip. | NOT FILMED YET |
-| C4 | A 'Leonida black panther' can be found and hunted. | **UNVERIFIED** | Go to the guide locations at the times they state, 5 visits. Film it or report that we did not find it. | NOT FILMED YET |
-| C5 | A unique swamp alligator spawns on the islands of Buckskin Swamp. | **UNVERIFIED** | Search the Buckskin Swamp islands, 5 visits at different times and weather. Compare against C1's ordinary alligators: size, behaviour, pelt. | NOT FILMED YET |
-| C6 | Pristine pelts need a clean kill with the right weapon. | **UNVERIFIED** | Same species, three weapons, 3 kills each. Record the pelt quality shown in-game. | NOT FILMED YET |
-| C7 | The Skunk Ape feeds on a deer, vanishes when chased, and a tree structure nearby triggers a knockout scene. | **UNVERIFIED** | Cottonmouth Lake area, 5 nights. Record each part of the claim separately: deer feeding / vanishing / tree knockout. | NOT FILMED YET |
+| C0 | Leonida has more than 170 animal species, including more than 60 birds and over 30 land mammals. | **CONFIRMED** | - | context only |
+| F1 | Rockstar's four main GTA 6 videos (6 min 17 s in total) show six animal shots, about 11 seconds: an airboat with a flock of birds overhead (Trailer 1, 0:19, 1.6 s); a wetland with flamingos, white wading birds, smaller water birds and at least two alligators lying in the grass (Trailer 1, 0:20, 1.0 s); an alligator pulled from a pool in an in-game social post (Trailer 1, 0:42, 1.5 s); an alligator walking into a convenience store on CCTV (Trailer 1, 0:47, 1.1 s); two seagulls on a deck (Trailer 2, 2:09, 5.0 s); a green iguana crossing a road (Launch Trailer, 0:20, 1.2 s). The Out Now video shows none. | **CONFIRMED** | - | counted from Rockstar's footage, not from gameplay |
+| R1 | Green iguanas, cane toads and rhesus macaques are non-native species living wild in real Florida. | **CONFIRMED** | - | real-world context only |
+| C1 | Alligators attack a player who swims next to them. | **UNVERIFIED** | - | NOT FILMED YET |
+| C2 | Invasive species - green iguanas, cane toads and rhesus macaques - live in the wild in Leonida. | **COMMUNITY DISCOVERY** | - | NOT FILMED YET |
+| C3 | Animals interact with each other - a raccoon was filmed fighting an iguana. | **COMMUNITY DISCOVERY** | - | NOT FILMED YET |
+| C4 | A 'Leonida black panther' can be found and hunted. | **UNVERIFIED** | - | NOT FILMED YET |
+| C5 | A unique swamp alligator spawns on the islands of Buckskin Swamp. | **UNVERIFIED** | - | NOT FILMED YET |
+| C6 | Pristine pelts need a clean kill with the right weapon. | **UNVERIFIED** | - | NOT FILMED YET |
+| C7 | The Skunk Ape feeds on a deer, vanishes when chased, and a tree structure nearby triggers a knockout scene. | **UNVERIFIED** | - | NOT FILMED YET |
 
 ## Script
 
-### 00:00 - beat 1 (hook) - Seven claims, one swamp
+### 00:00 - beat 1 (hook) - 170 species, 11 seconds
 
-[ON SCREEN: Cold open: the most striking moment from the C1 alligator test (pick in the edit), 3 s, then hard cut to black.]
-[TEXT: 7 CLAIMS. TESTED.]  [MUSIC: tension-low]
+[ON SCREEN: Cold open on Rockstar's own animal shots, each credited: the alligator walking into the store, the flamingos lifting off, the iguana on the road, the pool alligator. Then the counter card.]
+[TEXT: 170 SPECIES. HOW MANY SHOWN?]  [MUSIC: tension-low]
 
-Before you spend another night hunting in GTA 6, watch what happened when we tested seven claims about Leonida's animals.
+Before you trust another GTA 6 animal guide, ask how many of the game's 170 animals Rockstar's own trailers actually showed you. We counted, frame by frame.
 
-### 00:15 - beat 2 (turn) - Seven claims, one swamp
+### 00:15 - beat 2 (turn) - 170 species, 11 seconds
 
-[ON SCREEN: Animated Leonida map: seven pins drop one by one (Grassrivers, Buckskin Swamp, Cottonmouth Lake, Mount Kalaga). Label each pin with its claim number.]
-[TEXT: 170+ SPECIES - CONFIRMED (Rockstar)]  [MUSIC: tension-low]
+[ON SCREEN: Wide Leonida establishing shots from the trailers (credited, marked atmosphere). Overlay: '170+ SPECIES - CONFIRMED (Rockstar via Game Informer)', then four video tiles with their running times adding up to 6:17.]
+[TEXT: 170+ SPECIES - CONFIRMED]  [MUSIC: tension-low]
 
-Rockstar says Leonida has more than one hundred and seventy animal species. Every guide tells you where they are. Almost none of them tells you what the animals do once you get there. So here are seven claims about GTA 6's wildlife, from guides, from other players and from one very strange rumour. Same rules for every test. Every attempt stays in the video.
+Rockstar's figure is more than one hundred and seventy species. More than sixty birds, over thirty land mammals. That comes from Rockstar, through a Game Informer exclusive in September. Since launch, every guide has turned that number into a list. We asked a smaller question. Rockstar put out four main videos for this game: two trailers, a launch trailer and an Out Now video. A little over six minutes in total. How much of that is animals?
 
-### 00:45 - beat 3 (body) - The rules
+### 00:45 - beat 3 (body) - How we counted
 
-[ON SCREEN: Four label cards slide in: CONFIRMED (cyan), TESTED (white), COMMUNITY DISCOVERY (magenta), UNVERIFIED (amber). Version number of the game on screen.]
-[TEXT: 5+ ATTEMPTS PER CLAIM]  [MUSIC: tension-low]
+[ON SCREEN: Contact-sheet grid of trailer frames scrolling past; three label cards slide in: CONFIRMED (cyan), COMMUNITY DISCOVERY (magenta), UNVERIFIED (amber).]
+[TEXT: 2 FRAMES A SECOND]  [MUSIC: tension-low]
 
-The rules. A PS5 on the latest update, no mods, no cheats. At least five attempts per claim, day and night. Each claim gets a label: confirmed by Rockstar, tested by us, a community discovery, or still unverified. If we can't film it, we say so.
+Here's how we counted. Every video at two frames a second, plus every cut. An animal counts only when it's the subject of the shot. A dot in the sky doesn't count. Then every claim gets a label. Confirmed, when it's in Rockstar's own footage or Rockstar's own words. Community discovery, when a player found it and showed it. Unverified, when the only source is a guide.
 
-### 01:10 - beat 4 (body) - Claim 1: gators hunt swimmers
+### 01:13 - beat 4 (body) - Trailer 1: the marsh and the gators
 
-[ON SCREEN: Attempt counter in the corner (1/10 ... 10/10). Every swim shown; uneventful ones at 4x with the counter running. Freeze-frame on the first reaction.]
-[TEXT: CLAIM 1 / UNVERIFIED -> [VERDICT]]  [MUSIC: swamp-pulse]
+[ON SCREEN: The airboat and flamingo shots (credited Rockstar Games). Then a freeze of the wetland frame with two circles on the alligators in the grass, tag 'TRAILER 1 - 0:20 - 2 ALLIGATORS'.]
+[TEXT: DID YOU CATCH IT?]  [MUSIC: swamp-pulse]
 
-Claim one. Alligators attack you if you swim next to them. We know the gators exist. Rockstar put them in the first trailer, in a swimming pool and in a convenience store. What the trailers never showed is what one does when you're in the water with it. Ten swims, two swamps, half of them at night. [RESULT C1: say how many of the 10 swims ended in an attack, what the others did, and the fastest reaction time. Do not round up.]
+Trailer one, nineteen seconds in. An airboat cuts through a golden marsh, with a flock of birds overhead. Then a hard cut to a wetland: flamingos taking off, and white wading birds we can't name from these frames, so we won't. Two shots, two and a half seconds. Now look at the grass under the flamingos. Did you catch it? At least two alligators, lying still.
 
-### 02:40 - beat 5 (body) - Claim 2: Florida's invaders
+### 01:43 - beat 5 (body) - Trailer 1: the marsh and the gators
 
-[ON SCREEN: Split screen: real-world reference photo (licensed or public domain, credited) next to our in-game capture. Map pin for each sighting.]
-[TEXT: CLAIM 2 / COMMUNITY -> [VERDICT]]  [MUSIC: swamp-pulse]
+[ON SCREEN: The pool alligator shot (credited Rockstar Games), then a tag 'IN-GAME SOCIAL POST, NOT GAMEPLAY - 0:42 - 1.5 s'.]
+[TEXT: 0:42 - 1.5 s - NOT GAMEPLAY]  [MUSIC: swamp-pulse]
 
-Claim two is about animals that shouldn't be in Florida at all. Green iguanas, cane toads, rhesus macaques. All three are real invasive species in the real state, and a guide says all three are in Leonida. Half an hour of searching per area, wild animals only. No pet shops, no cutscenes. [RESULT C2: name which of the three we filmed, where, and which we did not find.]
+Forty-two seconds in, an alligator is pulled out of a backyard pool. Look at the frame. This isn't gameplay. It's a post on the game's own social feed, warning people to check the pool before a party. About a second and a half.
 
-### 03:50 - beat 6 (body) - Claim 3: animals vs animals
+### 02:03 - beat 6 (body) - Trailer 1: the marsh and the gators
 
-[ON SCREEN: Credit card: 'Original discovery: The Mesocosm' with channel name. Timelapse of the stake-out with an event log building on the right side.]
-[TEXT: CLAIM 3 / COMMUNITY -> [VERDICT]]  [MUSIC: curious-pluck]
+[ON SCREEN: The store alligator shot (credited Rockstar Games), then a tag 'TRAILER 1 - 0:47 - 1.1 s'.]
+[TEXT: 0:47 - 1.1 s]  [MUSIC: swamp-pulse]
 
-Claim three. The animals don't just react to you, they react to each other. The clip that started this one is by The Mesocosm, a raccoon taking on an iguana. Link in the description. We didn't reuse it. We sat on the same kind of spot for three in-game nights and logged everything that happened without us. [RESULT C3: list each interaction we saw, with the in-game time. If nothing happened, say that, and how long we watched.]
+Five seconds later, the shot this video opened on. A security camera, a convenience store, and an alligator walking in. Just over one second. That's alligators in three of Trailer one's four animal shots.
 
-### 05:05 - beat 7 (body) - Claim 4: the black panther
+### 02:21 - beat 7 (body) - The iguana
 
-[ON SCREEN: Guide thumbnails blurred with channel names readable (credit, not reuse). Our approach in first person, night vision off, real darkness.]
-[TEXT: CLAIM 4 / UNVERIFIED -> [VERDICT]]  [MUSIC: tension-rise]
+[ON SCREEN: The iguana shot (credited Rockstar Games), tag 'LAUNCH TRAILER - 0:20 - 1.2 s'. Then a three-row checklist: IGUANA (cyan, in official footage) / CANE TOAD (magenta, guide only) / MACAQUE (magenta, guide only). Source line: FWC non-native species list.]
+[TEXT: 1 OF 3 ON SCREEN]  [MUSIC: curious-pluck]
 
-Claim four is the one people argue about. A black panther, hunted in Leonida. Two location guides show one. A fan wiki still lists it as unverified. Five visits, at the times the guides give. [RESULT C4: say whether we found it, how many visits it took, and whether it matched what the guides showed.]
+The launch trailer adds one more. Twenty seconds in, a green iguana crosses the road. About a second. That one matters. Green iguanas are a real invasive species in Florida, along with cane toads and rhesus macaques. A community guide says Leonida has all three in the wild. The iguana is now in Rockstar's own footage. The cane toads and the macaques are not, in any of the four videos. So that claim stays a community discovery, with one of its three animals on Rockstar's screen.
 
-### 06:20 - beat 8 (body) - Claim 5: the unique swamp alligator
+### 02:59 - beat 8 (body) - Trailer 2: the seagulls
 
-[ON SCREEN: Side-by-side comparison card: ordinary alligator (from beat 4) vs the unique one. Scale bar from the same camera distance.]
-[TEXT: CLAIM 5 / UNVERIFIED -> [VERDICT]]  [MUSIC: tension-rise]
+[ON SCREEN: Still of the Trailer 2 frame, cropped past the letterbox, both gulls circled; tag 'TRAILER 2 - 2:09 - 5.0 s - TWO SEAGULLS' (credited Rockstar Games).]
+[TEXT: TRAILER 2 - 2:09 - 5.0 s]  [MUSIC: curious-pluck]
 
-Claim five goes back to the gators, but not the ordinary ones. GameSpot's spawn list puts a unique swamp alligator on the islands of Buckskin Swamp, and one hunting guide lists it too, then marks it unconfirmed itself. If it's real, it should look and act differently from the ten we already swam next to. [RESULT C5: found or not; if found, compare size, behaviour and pelt against claim one's alligators, side by side.]
+Trailer two has one animal shot, two minutes nine seconds in. Two seagulls on a deck, seen past a television. Five seconds, the longest animal shot in all four videos. Black bars cover too much of that shot for our moving-footage rules, so here it is as a still.
 
-### 07:40 - beat 9 (body) - Claim 6: the perfect pelt
+### 03:23 - beat 9 (payoff) - The count
 
-[ON SCREEN: Results table filling in row by row: weapon | kill 1 | kill 2 | kill 3.]
-[TEXT: CLAIM 6 / UNVERIFIED -> [VERDICT]]  [MUSIC: curious-pluck]
+[ON SCREEN: Tally still: the four videos on one time scale with each animal shot at its real position; '6 SHOTS - 11.4 s OF 376.7 s - 3 %'.]
+[TEXT: 6 SHOTS - 11 s - 3 %]  [MUSIC: resolve]
 
-Claim six is for anyone grinding Bret Vogel's hunting decks. Pristine pelts need a clean kill with the right weapon. Same species, three weapons, three kills each. Nine pelts. [RESULT C6: show the nine results as a table: weapon by pelt quality. Say whether the claim holds.]
+So here's what the proof actually says. Four videos, six minutes and seventeen seconds. Six animal shots, about eleven seconds. Roughly three percent. Alligators turn up in three of them, and one of those isn't even gameplay. The Out Now video has no animals at all. A hundred and seventy species, and about eleven seconds of them on Rockstar's screen.
 
-### 08:40 - beat 10 (body) - Claim 7: the Skunk Ape
+### 03:53 - beat 10 (body) - What no trailer shows
 
-[ON SCREEN: Three-part checklist on the right (DEER / VANISH / TREE), each ticking or crossing as the footage reaches it. Night swamp, no music for the 5 seconds before any sighting.]
-[TEXT: CLAIM 7 / UNVERIFIED -> [VERDICT]]  [MUSIC: mystery-drone]
+[ON SCREEN: Swamp and Keys atmosphere from the trailers, each credited 'atmosphere, not the claim'. Four amber UNVERIFIED tags stack on the right, one per claim, with the source name under each.]
+[TEXT: 4 CLAIMS - UNVERIFIED]  [MUSIC: tension-rise]
 
-And claim seven. The strangest one. In real Florida, the skunk ape is folklore, a swamp Bigfoot most scientists put down to hoaxes and misidentification. In Leonida, one guide says it's an actual encounter near Cottonmouth Lake. It eats a deer, it disappears if you chase it, and a structure of trees nearby knocks you out. That's three claims in one, from a single source, so we tested each part on its own. [RESULT C7: for each of the three parts - deer, vanishing, tree knockout - say seen, not seen, or partly, and on which night.]
+Which means every other animal claim you've read comes from somewhere else. Four of the most repeated: alligators attack you if you swim next to them. A black panther can be hunted. A unique alligator lives on the islands of Buckskin Swamp. And pristine pelts need a clean kill with the right weapon. None of the four is in Rockstar's videos. Each comes from guides, and one of those guides marks its own entry unconfirmed. Until someone shows it on video, all four stay unverified.
 
-### 10:20 - beat 11 (payoff) - The scoreboard
+### 04:29 - beat 11 (body) - What no trailer shows
 
-[ON SCREEN: Scoreboard: 7 rows, claim -> final label, colour-coded. Hold 3 s per row. Description card at the end of the row.]
+[ON SCREEN: Credit card: 'Original discovery: The Mesocosm - Raccoon Iguana Fight' with the channel name large. No frames from their video.]
+[TEXT: COMMUNITY DISCOVERY]  [MUSIC: curious-pluck]
+
+One claim does have video behind it. A player channel, The Mesocosm, filmed a raccoon fighting an iguana. That's a community discovery: real footage, from a player, not from Rockstar. We haven't reused it. The link is in the description.
+
+### 04:49 - beat 12 (body) - What no trailer shows
+
+[ON SCREEN: Three-part checklist: DEER / VANISH / TREE, each stamped UNVERIFIED in amber. Source line: one guide; folklore reference.]
+[TEXT: SKUNK APE - UNVERIFIED]  [MUSIC: mystery-drone]
+
+And the strangest one. In real Florida, the skunk ape is folklore, a swamp Bigfoot. One guide says Leonida has it near Cottonmouth Lake. It eats a deer, it vanishes when you chase it, and a structure of trees nearby knocks you out. One source, three claims, and no video we could check. Unverified, all three parts.
+
+### 05:15 - beat 13 (payoff) - The scoreboard
+
+[ON SCREEN: Scoreboard: three colour-coded columns (CONFIRMED / COMMUNITY DISCOVERY / UNVERIFIED), rows appear one by one.]
 [TEXT: THE SCOREBOARD]  [MUSIC: resolve]
 
-So, seven claims. Here's the scoreboard, exactly as the footage came out. [RESULT SUMMARY: read each claim's final label in one short line. Use only the words TESTED, NOT REPRODUCED or STILL UNVERIFIED.] Every location and every attempt count is in the description, so you can check them yourself.
+The scoreboard. Confirmed in Rockstar's own footage: flamingos, white wading birds, alligators in three shots, two seagulls and one iguana. Community discovery: the raccoon fight, and the cane toads and macaques. Unverified: the swimmer attacks, the black panther, the unique alligator, the pelts and the skunk ape. If we missed a frame, tell us.
 
-### 11:05 - beat 12 (close) - The scoreboard
+### 05:43 - beat 14 (close) - The scoreboard
 
-[ON SCREEN: End screen: next video slot (left), subscribe (right). Map of Leonida with a blank pin labelled 'YOUR CLAIM?'.]
-[TEXT: YOUR CLAIM?]  [MUSIC: resolve]
+[ON SCREEN: End screen: next video slot (left), subscribe (right). Blank tile labelled 'YOUR CLIP?'.]
+[TEXT: YOUR CLIP?]  [MUSIC: resolve]
 
-If you've seen one of these animals do something we didn't, tell us where and when in the comments. The best one gets tested in the next video, with credit.
+If you've filmed one of these animals, send us the clip and where you found it. The best ones get checked frame by frame in the next video, with your name on screen.
 
 ## Checks
 
-- spoken words: 546 -> 03:38 of narration at 150 wpm; planned cut 11:25
+- spoken words: 778 -> 05:11 of narration at 150 wpm; planned cut 05:58
 - validation: OK
-- open [RESULT] slots: 8 (cannot be approved until filled from capture)
+- open [RESULT] slots: 0 (cannot be approved until filled from capture)

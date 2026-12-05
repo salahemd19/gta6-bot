@@ -1,139 +1,145 @@
 {
  "id": "lf001",
- "at": "2026-12-05T06:18:07+00:00",
- "file": "db\\longform\\projects\\lf001\\r\\lf001_animatic.mp4",
- "animatic": true,
- "duration_s": 237.81,
+ "at": "2026-12-05T08:24:25+00:00",
+ "file": "db\\longform\\projects\\lf001\\r\\lf001_final.mp4",
+ "animatic": false,
+ "duration_s": 301.39,
  "voice_sources": [
   "piper"
  ],
- "captions": "whisper",
+ "captions": "whisper+script",
  "music_bed": "vci-night-drive.mp3",
  "timeline": [
   {
    "beat": 1,
    "start": 0.0,
-   "dur": 9.21,
+   "dur": 12.53,
    "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf001\\r\\vo\\b01.wav",
    "source": "piper"
   },
   {
    "beat": 2,
-   "start": 9.21,
-   "dur": 22.75,
+   "start": 12.53,
+   "dur": 29.47,
    "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf001\\r\\vo\\b02.wav",
    "source": "piper"
   },
   {
    "beat": 3,
-   "start": 31.96,
-   "dur": 19.61,
+   "start": 42.0,
+   "dur": 25.36,
    "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf001\\r\\vo\\b03.wav",
    "source": "piper"
   },
   {
    "beat": 4,
-   "start": 51.57,
-   "dur": 22.54,
+   "start": 67.36,
+   "dur": 25.29,
    "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf001\\r\\vo\\b04.wav",
    "source": "piper"
   },
   {
    "beat": 5,
-   "start": 74.11,
-   "dur": 25.17,
+   "start": 92.65,
+   "dur": 14.57,
    "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf001\\r\\vo\\b05.wav",
    "source": "piper"
   },
   {
    "beat": 6,
-   "start": 99.28,
-   "dur": 23.17,
+   "start": 107.22,
+   "dur": 15.43,
    "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf001\\r\\vo\\b06.wav",
    "source": "piper"
   },
   {
    "beat": 7,
-   "start": 122.45,
-   "dur": 17.59,
+   "start": 122.65,
+   "dur": 32.41,
    "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf001\\r\\vo\\b07.wav",
    "source": "piper"
   },
   {
    "beat": 8,
-   "start": 140.04,
-   "dur": 24.58,
+   "start": 155.06,
+   "dur": 18.64,
    "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf001\\r\\vo\\b08.wav",
    "source": "piper"
   },
   {
    "beat": 9,
-   "start": 164.62,
-   "dur": 16.82,
+   "start": 173.7,
+   "dur": 23.91,
    "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf001\\r\\vo\\b09.wav",
    "source": "piper"
   },
   {
    "beat": 10,
-   "start": 181.44,
-   "dur": 30.72,
+   "start": 197.61,
+   "dur": 29.98,
    "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf001\\r\\vo\\b10.wav",
    "source": "piper"
   },
   {
    "beat": 11,
-   "start": 212.16,
-   "dur": 15.48,
+   "start": 227.59,
+   "dur": 16.28,
    "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf001\\r\\vo\\b11.wav",
    "source": "piper"
   },
   {
    "beat": 12,
-   "start": 227.64,
-   "dur": 10.17,
+   "start": 243.87,
+   "dur": 22.92,
    "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf001\\r\\vo\\b12.wav",
+   "source": "piper"
+  },
+  {
+   "beat": 13,
+   "start": 266.79,
+   "dur": 24.2,
+   "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf001\\r\\vo\\b13.wav",
+   "source": "piper"
+  },
+  {
+   "beat": 14,
+   "start": 290.99,
+   "dur": 10.4,
+   "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf001\\r\\vo\\b14.wav",
    "source": "piper"
   }
  ],
  "chapters": [
   {
    "start_s": 0,
-   "title": "Seven claims, one swamp"
+   "title": "170 species, 11 seconds"
   },
   {
-   "start_s": 32,
-   "title": "The rules"
+   "start_s": 42,
+   "title": "How we counted"
   },
   {
-   "start_s": 52,
-   "title": "Claim 1: gators hunt swimmers"
+   "start_s": 67,
+   "title": "Trailer 1: the marsh and the gators"
   },
   {
-   "start_s": 74,
-   "title": "Claim 2: Florida's invaders"
+   "start_s": 123,
+   "title": "The iguana"
   },
   {
-   "start_s": 99,
-   "title": "Claim 3: animals vs animals"
+   "start_s": 155,
+   "title": "Trailer 2: the seagulls"
   },
   {
-   "start_s": 122,
-   "title": "Claim 4: the black panther"
+   "start_s": 174,
+   "title": "The count"
   },
   {
-   "start_s": 140,
-   "title": "Claim 5: the unique swamp alligator"
+   "start_s": 198,
+   "title": "What no trailer shows"
   },
   {
-   "start_s": 165,
-   "title": "Claim 6: the perfect pelt"
-  },
-  {
-   "start_s": 181,
-   "title": "Claim 7: the Skunk Ape"
-  },
-  {
-   "start_s": 212,
+   "start_s": 267,
    "title": "The scoreboard"
   }
  ],
@@ -143,185 +149,101 @@
    {
     "start": 0.0,
     "label": "0:00",
-    "draft_title": "Every Animal Tells",
-    "seconds": 31.66
+    "draft_title": "Rockstar Frame Second",
+    "seconds": 107.7
    },
    {
-    "start": 31.66,
-    "label": "0:31",
-    "draft_title": "Claim Can't Attempts",
-    "seconds": 19.96
+    "start": 107.7,
+    "label": "1:47",
+    "draft_title": "Alligator Second Shot",
+    "seconds": 15.22
    },
    {
-    "start": 51.62,
-    "label": "0:51",
-    "draft_title": "Swim Gators Trailer",
-    "seconds": 22.4
-   },
-   {
-    "start": 74.02,
-    "label": "1:14",
-    "draft_title": "Three Real Animals",
-    "seconds": 25.26
-   },
-   {
-    "start": 99.28,
-    "label": "1:39",
-    "draft_title": "React Link Three",
-    "seconds": 23.36
-   },
-   {
-    "start": 122.64,
+    "start": 122.92,
     "label": "2:02",
-    "draft_title": "Guides Panther Black",
-    "seconds": 17.34
+    "draft_title": "Iguana Rockstar's Community",
+    "seconds": 31.6
    },
    {
-    "start": 139.98,
-    "label": "2:19",
-    "draft_title": "Swam Swamp List",
-    "seconds": 24.48
+    "start": 154.52,
+    "label": "2:34",
+    "draft_title": "Shot Animal Seconds",
+    "seconds": 19.34
    },
    {
-    "start": 164.46,
-    "label": "2:44",
-    "draft_title": "Three Kill Weapon",
-    "seconds": 17.08
+    "start": 173.86,
+    "label": "2:53",
+    "draft_title": "Video Even Four",
+    "seconds": 62.8
    },
    {
-    "start": 181.54,
-    "label": "3:01",
-    "draft_title": "Near Claim Test",
-    "seconds": 30.8
+    "start": 236.66,
+    "label": "3:56",
+    "draft_title": "Three Real Near",
+    "seconds": 30.38
    },
    {
-    "start": 212.34,
-    "label": "3:32",
-    "draft_title": "Test Every Came",
-    "seconds": 24.26
+    "start": 267.04,
+    "label": "4:27",
+    "draft_title": "Rockstar's Community Three",
+    "seconds": 17.8
+   },
+   {
+    "start": 284.84,
+    "label": "4:44",
+    "draft_title": "Frame Checked Name",
+    "seconds": 15.28
    }
   ]
  },
  "yt_edit": {
   "source": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf001\\r\\narration.srt",
-  "duration": 236.6,
+  "duration": 300.12,
   "cuts": [
    {
     "kind": "DEAD",
-    "start": 8.22,
-    "end": 9.06,
-    "why": "1.44s gap"
+    "start": 106.58,
+    "end": 107.4,
+    "why": "1.42s gap"
    },
    {
     "kind": "DEAD",
-    "start": 31.16,
-    "end": 31.36,
-    "why": "0.80s gap"
+    "start": 121.76,
+    "end": 122.62,
+    "why": "1.46s gap"
    },
    {
     "kind": "DEAD",
-    "start": 50.76,
-    "end": 51.32,
-    "why": "1.16s gap"
+    "start": 154.1,
+    "end": 154.22,
+    "why": "0.72s gap"
    },
    {
     "kind": "DEAD",
-    "start": 70.6,
-    "end": 70.8,
-    "why": "0.80s gap"
-   },
-   {
-    "kind": "DEAD",
-    "start": 73.26,
-    "end": 73.72,
-    "why": "1.06s gap"
-   },
-   {
-    "kind": "DEAD",
-    "start": 95.68,
-    "end": 95.88,
-    "why": "0.80s gap"
-   },
-   {
-    "kind": "DEAD",
-    "start": 98.36,
-    "end": 98.98,
-    "why": "1.22s gap"
-   },
-   {
-    "kind": "DEAD",
-    "start": 117.94,
-    "end": 118.54,
-    "why": "1.20s gap"
-   },
-   {
-    "kind": "DEAD",
-    "start": 121.66,
-    "end": 122.34,
-    "why": "1.28s gap"
-   },
-   {
-    "kind": "DEAD",
-    "start": 136.68,
-    "end": 136.76,
-    "why": "0.68s gap"
-   },
-   {
-    "kind": "DEAD",
-    "start": 139.16,
-    "end": 139.68,
-    "why": "1.12s gap"
-   },
-   {
-    "kind": "DEAD",
-    "start": 161.22,
-    "end": 161.26,
-    "why": "0.64s gap"
-   },
-   {
-    "kind": "DEAD",
-    "start": 163.7,
-    "end": 164.16,
-    "why": "1.06s gap"
-   },
-   {
-    "kind": "DEAD",
-    "start": 173.04,
-    "end": 173.14,
-    "why": "0.70s gap"
-   },
-   {
-    "kind": "DEAD",
-    "start": 180.66,
-    "end": 181.24,
-    "why": "1.18s gap"
-   },
-   {
-    "kind": "DEAD",
-    "start": 211.24,
-    "end": 212.04,
-    "why": "1.40s gap"
-   },
-   {
-    "kind": "FILLER",
-    "start": 212.34,
-    "end": 212.74,
-    "why": "So,"
-   },
-   {
-    "kind": "DEAD",
-    "start": 218.82,
-    "end": 218.86,
-    "why": "0.64s gap"
-   },
-   {
-    "kind": "DEAD",
-    "start": 226.72,
-    "end": 227.42,
+    "start": 172.86,
+    "end": 173.56,
     "why": "1.30s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 236.34,
+    "end": 236.36,
+    "why": "0.62s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 260.54,
+    "end": 260.56,
+    "why": "0.62s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 266.06,
+    "end": 266.74,
+    "why": "1.28s gap"
    }
   ],
-  "removed": 8.08,
-  "out": 228.52
+  "removed": 3.22,
+  "out": 296.9
  }
 }

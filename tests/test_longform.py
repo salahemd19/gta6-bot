@@ -218,6 +218,66 @@ class RenderPieces(Sandbox):
         from PIL import Image
         self.assertEqual(Image.open(png).size, (1920, 1080))
 
+    def test_graphic_beats_are_finished_cards_and_atmosphere_is_credited_as_such(self):
+        from longform import footage as FT
+        s = mini_script()
+        s["beats"][0]["graphic"] = True
+        s["beats"][1]["library"] = [{"id": "a"}, {"id": "b", "atmosphere": True}, {"id": "weak"}]
+        C.save(S.path("t1"), s)
+        self.assertTrue(R.is_graphic("t1", 1))
+        self.assertFalse(R.is_graphic("t1", 2))
+        clip = {"status": "kept", "attribution": "Rockstar Games", "review": {"window": [1, 3]}}
+        lib = {"clips": {"a": clip, "b": clip, "weak": {**clip, "status": "kept_weak"}}}
+        with mock.patch.object(FT, "load", return_value=lib), mock.patch.object(FT, "media_for", return_value="m.mp4"), \
+                mock.patch.object(FT, "crop_px", return_value=None):
+            used = R.footage_for("t1", 2)
+        self.assertEqual([u["id"] for u in used], ["a", "b"])  # kept_weak never renders
+        self.assertEqual(used[0]["credit"], "Rockstar Games")
+        self.assertIn("atmosphere, not the claim", used[1]["credit"])
+
+    def test_still_is_credited_and_counts_as_the_beats_visual(self):
+        from PIL import Image
+        src = self.tmp / "f.png"
+        Image.new("RGB", (3840, 2160), (40, 90, 40)).save(src)
+        s = mini_script()
+        s["beats"][2]["still"] = "st/s03.jpg"
+        C.save(S.path("t1"), s)
+        (C.folder("t1") / "st").mkdir()
+        R.still(src, C.folder("t1") / "st" / "s03.jpg", "Rockstar Games", "TRAILER 1 - 0:20", circles=[(100, 100, 300, 200)],
+                crop=(0, 0, 1920, 1080), rows=[("IGUANA", "IN FOOTAGE", "cyan")])
+        im = Image.open(C.folder("t1") / "st" / "s03.jpg")
+        self.assertEqual(im.size, (1920, 1080))
+        px = im.getpixel((45, 92))  # inside the credit box, below its text
+        self.assertGreater(abs(px[1] - 90), 40)  # the credit box is drawn over the frame
+        self.assertTrue(R.has_still("t1", 3))
+        self.assertFalse(R.has_still("t1", 4))
+
+    def test_captions_take_the_script_words_and_whisper_timings(self):
+        from longform import narrate as N
+        timed = [(0.0, 0.4, "Rock"), (0.4, 0.8, "stur"), (0.8, 1.0, "showed"), (1.0, 1.2, "a"), (1.2, 1.8, "recon,"),
+                 (2.0, 2.2, "not"), (2.2, 2.6, "a"), (2.6, 3.0, "panther.")]
+        out = N.align("Rockstar showed a raccoon, not a panther.", timed)
+        self.assertEqual([w for _, _, w in out], ["Rockstar", "showed", "a", "raccoon,", "not", "a", "panther."])
+        self.assertEqual(out[1][:2], (0.8, 1.0))  # matched word keeps whisper's timing
+        self.assertTrue(0.0 <= out[0][0] < out[0][1] <= 0.8)  # unmatched word sits between its neighbours
+        self.assertIsNone(N.align("Completely different words from the recording here.", timed))
+
+    def test_description_never_claims_our_own_capture_without_it(self):
+        s = mini_script()
+        meta = {"description_lead": ["a", "b"], "hashtags": ["#x"], "timestamps": ["Trailer 1: 0:19"]}
+        d = P.description(meta, S.chapters_estimate(s), s)
+        self.assertNotIn("captured by VICECITY INTEL", d)
+        self.assertIn("No footage in this video was captured by us", d)
+        self.assertIn("Trailer 1: 0:19", d)
+        self.assertIn("Method", d)
+        fd = C.folder("t1") / "footage"
+        fd.mkdir(parents=True)
+        (fd / "beat_1_a.mp4").write_bytes(b"x")
+        s["claims"][0].update(label="TESTED", result="filmed")
+        d = P.description(meta, S.chapters_estimate(s), s)
+        self.assertIn("captured by VICECITY INTEL", d)
+        self.assertIn("Test protocol", d)
+
 
 class Collect(Sandbox):
     """Weekly API research, against a fake YouTube Data API: levels, carry-over, quota, nothing written outside db."""
