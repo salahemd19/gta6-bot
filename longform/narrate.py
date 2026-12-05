@@ -45,11 +45,17 @@ def _sapi(text, wav, voice="Microsoft Zira Desktop", rate=0):
     return r.returncode == 0 and Path(wav).exists()
 
 
+SHARED_VOICES = C.ROOT.parent / "shared" / "voices"  # VICECITY-INTEL/shared/voices, outside git
+DEFAULT_VOICE = "en_US-ljspeech-medium"  # the voice the Shorts factory uses, so both formats sound the same
+
+
 def _piper(text, wav):
-    voice = os.environ.get("PIPER_VOICE")
+    voice, data = os.environ.get("PIPER_VOICE"), os.environ.get("PIPER_DIR", ".")
+    if not voice and (SHARED_VOICES / f"{DEFAULT_VOICE}.onnx").exists():
+        voice, data = DEFAULT_VOICE, str(SHARED_VOICES)
     if not voice:
         return False
-    r = subprocess.run([sys.executable, "-m", "piper", "-m", voice, "--data-dir", os.environ.get("PIPER_DIR", "."),
+    r = subprocess.run([sys.executable, "-m", "piper", "-m", voice, "--data-dir", data,
                         "-f", str(wav), "--", text], capture_output=True, text=True, timeout=300)
     return r.returncode == 0 and Path(wav).exists()
 

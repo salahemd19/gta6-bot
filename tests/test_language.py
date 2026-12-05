@@ -1,3 +1,4 @@
+import json
 import os
 import sys
 import unittest
@@ -31,7 +32,8 @@ class English(unittest.TestCase):
     def test_templates_show_english_badge_and_call_to_action(self):
         with mock.patch.dict(os.environ, EN):
             self.assertEqual(F.template("chaos")["badge"], "LEONIDA ALERT")
-            self.assertTrue(F.template("police-intel")["cta"].startswith("Could you"))
+            cfg = json.loads((Path(__file__).resolve().parent.parent / "config" / "templates.json").read_text(encoding="utf-8"))
+            self.assertEqual(F.template("police-intel")["cta"], cfg["templates"]["police-intel"]["cta_en"])  # English copy, whatever its wording
             self.assertEqual(lang.s("number", n=3), "Number 3.")
         with mock.patch.dict(os.environ, {"VCI_LANG": "fr"}):
             self.assertEqual(F.template("chaos")["badge"], "ALERTE LEONIDA")

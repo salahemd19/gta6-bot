@@ -1,6 +1,6 @@
 {
  "id": "lf001",
- "at": "2026-12-04T11:11:29+00:00",
+ "at": "2026-12-05T06:16:36+00:00",
  "frame": "1920x1080 30 fps",
  "beats": [
   {
@@ -646,8 +646,10 @@
    "music_under_voice_db": -22
   },
   "chart_reference": {
-   "available": false,
-   "note": "db/songs.json not present on this branch (it lives in the Short-Form dev checkout)"
+   "available": true,
+   "count": 3,
+   "use_in_long_form": "DO NOT USE - commercial chart music, Content ID claims",
+   "examples": []
   }
  },
  "audio_mix": {
