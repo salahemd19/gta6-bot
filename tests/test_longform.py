@@ -261,6 +261,37 @@ class Collect(Sandbox):
         self.assertTrue(any(s["topic"] == "old topic" and s.get("carried_over_from") == "2026-12-01" for s in land["saturation"]))
         self.assertTrue((RS_dir / "competitors_20261207_api.json").exists())
 
+    def test_rate_limit_retries_then_keeps_partial_results(self):
+        from longform import collect as CL
+        RS_dir = self.tmp / "db" / "research"
+        RS_dir.mkdir(parents=True)
+        calls = {"search": 0}
+
+        class Resp:
+            def __init__(self, code, j):
+                self.status_code, self._j = code, j
+
+            def json(self):
+                return self._j
+
+        class Fake:
+            def get(self, url, params, timeout, headers=None):
+                if url.endswith("search"):
+                    calls["search"] += 1
+                    if calls["search"] > 1:
+                        return Resp(429, {"error": {"errors": [{"reason": "rateLimitExceeded"}]}})
+                    return Resp(200, {"items": [{"id": {"videoId": "v1"}}]})
+                return Resp(200, {"items": []})
+
+        cfg = {"window_days": 14, "big_views": 100000, "saturated_at": 4, "crowded_at": 2, "channels": 0, "max_units": 1000,
+               "topics": [{"topic": "a", "query": "qa"}, {"topic": "b", "query": "qb"}]}
+        with mock.patch.object(RS, "RESEARCH", RS_dir), mock.patch.object(CL, "_cfg", return_value=cfg), mock.patch("time.sleep") as sl:
+            out = CL.collect(key="k", session=Fake())
+        self.assertTrue(out["collected"])
+        self.assertIn("429", out["stopped_early"])
+        self.assertEqual(calls["search"], 4)  # first topic, then 1 try + 2 retries on the second
+        self.assertEqual(sl.call_count, 2)
+
     def test_no_key_means_no_call(self):
         from longform import collect as CL
         with mock.patch.dict("os.environ", {"YT_API_KEY": "", "YT_REFRESH_TOKEN": ""}):
