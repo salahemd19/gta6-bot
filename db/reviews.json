@@ -6424,5 +6424,186 @@
    "fight_or_crime": true
   },
   "by": "Cloud Claude review 2026-12-05"
+ },
+ "VCI-d709c1657e": {
+  "verdict": "reject",
+  "reason": "facecam, nude-adjacent NPC scene",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-46912ef2b3": {
+  "verdict": "reject",
+  "reason": "strip club, facecam, sexual",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-3b81cc7469": {
+  "verdict": "reject",
+  "reason": "calm, weak beat",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-2ef69fdec5": {
+  "verdict": "reject",
+  "reason": "NPC brawl, violence",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-c8309457c4": {
+  "verdict": "reject",
+  "reason": "calm, nothing happens",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-5c53cdb72a": {
+  "verdict": "reject",
+  "reason": "cutscene, sexual content",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-f3d28e9a3d": {
+  "verdict": "reject",
+  "reason": "cutscene, calm",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-d5f768a324": {
+  "verdict": "reject",
+  "reason": "violence on NPCs",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-52482eff4c": {
+  "verdict": "reject",
+  "reason": "calm boat, facecam",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-0cd3803406": {
+  "verdict": "reject",
+  "reason": "calm walking, brawl",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-5b4cad64fc": {
+  "verdict": "reject",
+  "reason": "not GTA 6",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-ac6e0b52f3": {
+  "verdict": "reject",
+  "reason": "menu/map, calm riding, fight",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-e1219f62c0": {
+  "verdict": "reject",
+  "reason": "calm, nothing happens",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-2d0c853e30": {
+  "verdict": "keep",
+  "action_en": "A grey sports car races along a highway beside a delivery truck, which then tips over on its side under an overpass.",
+  "hooks_en": [
+   "WHAT HAPPENS TO THE BOX TRUCK?",
+   "PORSCHE OR TRUCK: WHO LOSES?",
+   "WHY DID THE TRUCK GO SIDEWAYS?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 6,
+  "window": [
+   12,
+   20
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-76042c368e": {
+  "verdict": "reject",
+  "reason": "calm, nothing happens",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-d5ddcc8fdf": {
+  "verdict": "reject",
+  "reason": "sexual content",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-57bcedfcdf": {
+  "verdict": "reject",
+  "reason": "night race, weak single beat",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-bef5fedbac": {
+  "verdict": "reject",
+  "reason": "nudity",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-8338579217": {
+  "verdict": "reject",
+  "reason": "cutscene",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-3a2edcbf04": {
+  "verdict": "reject",
+  "reason": "calm riding",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-5b2cd9de2a": {
+  "verdict": "reject",
+  "reason": "minor crash, weak beat",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-e0c1dd3bd0": {
+  "verdict": "reject",
+  "reason": "mission cutscene, fire, violence",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-325c2cc6d4": {
+  "verdict": "keep",
+  "action_en": "A pelican swoops down at the harbour wall as a woman jumps into the water, and the bird dives under beside her.",
+  "hooks_en": [
+   "WHAT IS THE PELICAN AFTER?",
+   "PELICAN OR SWIMMER: WHO WINS?",
+   "WHO IS UNDER THE WATER?"
+  ],
+  "category": "LEONIDA LIFE & DETAILS",
+  "strength": 5,
+  "window": [
+   3,
+   11
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-846eca3337": {
+  "verdict": "keep",
+  "action_en": "A blue sports car is launched and tumbles over a roadside barrier, then lands on its roof near pedestrians.",
+  "hooks_en": [
+   "CAN THE BLUE CAR STICK THE LANDING?",
+   "WHERE DOES THE BLUE COUPE END UP?",
+   "BARREL ROLL: ROOF OR WHEELS?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 7,
+  "window": [
+   13,
+   21
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-06"
  }
 }
