@@ -6605,5 +6605,186 @@
    "fight_or_crime": true
   },
   "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-66cb840787": {
+  "verdict": "reject",
+  "reason": "facecam, near-nude",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-27c83cced3": {
+  "verdict": "reject",
+  "reason": "NPC brawl, violence",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-395027a915": {
+  "verdict": "keep",
+  "action_en": "A scooter rider crashes on a road and a man in red tracksuit trousers ends up on the ground next to the wreck.",
+  "hooks_en": [
+   "WHO WON THE SCOOTER CRASH?",
+   "WHAT HAPPENED TO THE SCOOTER RIDER?",
+   "SCOOTER OR TRACKSUIT GUY: WHO FALLS?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 5,
+  "window": [
+   5.5,
+   12.0
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-54347cae50": {
+  "verdict": "reject",
+  "reason": "phone menus and facecam",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-13faaf5d14": {
+  "verdict": "reject",
+  "reason": "gore, blood",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-8f18dcaa31": {
+  "verdict": "reject",
+  "reason": "NPC violence, no clear beat",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-c8400b2d1f": {
+  "verdict": "reject",
+  "reason": "calm, weapon posing",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-f11abb46ff": {
+  "verdict": "reject",
+  "reason": "facecam, unclear action",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-3eb4d52f56": {
+  "verdict": "reject",
+  "reason": "calm driving",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-76155cf985": {
+  "verdict": "reject",
+  "reason": "facecam dominant, weak beat",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-a9cf54cf99": {
+  "verdict": "keep",
+  "action_en": "A silver sports car drives through a night street, bursts into flames and explodes, ending on a Wasted screen.",
+  "hooks_en": [
+   "WHY DID THE NIGHT CAR CATCH FIRE?",
+   "CAN THIS CAR SURVIVE THE FLAMES?",
+   "FIRE TRAIL OR WASTED SCREEN?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 6,
+  "window": [
+   6.5,
+   13.0
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": true,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-469c3d8f81": {
+  "verdict": "reject",
+  "reason": "not GTA 6",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-66e3e44df9": {
+  "verdict": "reject",
+  "reason": "cutscene dialogue, facecam",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-69e7a05827": {
+  "verdict": "reject",
+  "reason": "NPC with weapon hit, violence",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-2b9111a514": {
+  "verdict": "keep",
+  "action_en": "A black car crashes on a highway bridge and ends up wrecked beside other vehicles.",
+  "hooks_en": [
+   "WHAT HIT THE BLACK CAR?",
+   "CAN THE BLACK CAR MAKE THE BRIDGE?",
+   "TRUCK OR BLACK CAR: WHO CAUSED IT?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 6,
+  "window": [
+   2.0,
+   9.0
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-c19e40f5cf": {
+  "verdict": "reject",
+  "reason": "facecam, revealing outfit, unclear",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-375f010cb9": {
+  "verdict": "reject",
+  "reason": "aftermath only, calm",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-37e6ed921a": {
+  "verdict": "reject",
+  "reason": "police with weapons, cluttered overlay",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-f1b9998940": {
+  "verdict": "reject",
+  "reason": "static wreck, nothing happens",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-91a8becd9d": {
+  "verdict": "reject",
+  "reason": "sexual content",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-3fbd707f00": {
+  "verdict": "reject",
+  "reason": "menus, dark, calm",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-df9397d932": {
+  "verdict": "reject",
+  "reason": "calm boating",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-3401395b9b": {
+  "verdict": "reject",
+  "reason": "armed robbery",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-2ea338766a": {
+  "verdict": "reject",
+  "reason": "calm driving",
+  "by": "Cloud Claude review 2026-12-06"
  }
 }
