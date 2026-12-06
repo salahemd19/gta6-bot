@@ -8027,5 +8027,225 @@
   "verdict": "reject",
   "reason": "Not enough clear standalone action: talk/cutscene/calm, violence, nudity, or no visible proof.",
   "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-2cc53ec4e1": {
+  "verdict": "reject",
+  "reason": "Not clear standalone action: cutscene/calm/talk/menu, nudity, violence on people, or no visible proof.",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-01cf8c8f7a": {
+  "verdict": "reject",
+  "reason": "Not clear standalone action: cutscene/calm/talk/menu, nudity, violence on people, or no visible proof.",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-d69b18ff13": {
+  "verdict": "reject",
+  "reason": "Not clear standalone action: cutscene/calm/talk/menu, nudity, violence on people, or no visible proof.",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-dce8ef875a": {
+  "verdict": "reject",
+  "reason": "Not clear standalone action: cutscene/calm/talk/menu, nudity, violence on people, or no visible proof.",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-01b927ff07": {
+  "verdict": "reject",
+  "reason": "Not clear standalone action: cutscene/calm/talk/menu, nudity, violence on people, or no visible proof.",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-c2da48a306": {
+  "verdict": "reject",
+  "reason": "Not clear standalone action: cutscene/calm/talk/menu, nudity, violence on people, or no visible proof.",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-f98cbe6dae": {
+  "verdict": "reject",
+  "reason": "Not clear standalone action: cutscene/calm/talk/menu, nudity, violence on people, or no visible proof.",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-087f5200cf": {
+  "verdict": "reject",
+  "reason": "Not clear standalone action: cutscene/calm/talk/menu, nudity, violence on people, or no visible proof.",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-005083f17d": {
+  "verdict": "reject",
+  "reason": "Not clear standalone action: cutscene/calm/talk/menu, nudity, violence on people, or no visible proof.",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-0517c784db": {
+  "verdict": "keep",
+  "action_en": "A red sports car races along a highway ramp in a street race, then a rival car flips through the air and the race continues.",
+  "hooks_en": [
+   "WHAT FLIPPED OVER THE RACE CAR?",
+   "RED CAR OR THE FLYING WRECK?",
+   "WHO SURVIVES THIS RACE PILEUP?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 6,
+  "window": [
+   2.0,
+   9.0
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-1408b3a42c": {
+  "verdict": "keep",
+  "action_en": "A player walks along a train on a riverside bridge as the train heads toward a broken rail bridge and debris flies.",
+  "hooks_en": [
+   "WHAT HAPPENS TO THIS TRAIN?",
+   "TRAIN OR BRIDGE: WHO LOSES?",
+   "WHY IS HE WALKING ON THE TRAIN?"
+  ],
+  "category": "CHALLENGES & EXPERIMENTS",
+  "strength": 5,
+  "window": [
+   51.0,
+   59.0
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": true,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-f9103e27fa": {
+  "verdict": "reject",
+  "reason": "Not clear standalone action: cutscene/calm/talk/menu, nudity, violence on people, or no visible proof.",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-3f0604ed54": {
+  "verdict": "reject",
+  "reason": "Not clear standalone action: cutscene/calm/talk/menu, nudity, violence on people, or no visible proof.",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-e847ca6f09": {
+  "verdict": "reject",
+  "reason": "Not clear standalone action: cutscene/calm/talk/menu, nudity, violence on people, or no visible proof.",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-32201f5ccb": {
+  "verdict": "reject",
+  "reason": "Not clear standalone action: cutscene/calm/talk/menu, nudity, violence on people, or no visible proof.",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-131eee7590": {
+  "verdict": "keep",
+  "action_en": "A small red plane sits on a field, a train passes, then the plane tumbles down a wooded hillside.",
+  "hooks_en": [
+   "WHY IS THE PLANE ON THE HILL?",
+   "PLANE OR TRAIN: WHO WINS?",
+   "WHAT HAPPENED TO THIS PLANE?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 5,
+  "window": [
+   8.0,
+   15.0
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-dfd87ffda8": {
+  "verdict": "reject",
+  "reason": "Not clear standalone action: cutscene/calm/talk/menu, nudity, violence on people, or no visible proof.",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-7d24f0bffd": {
+  "verdict": "reject",
+  "reason": "Not clear standalone action: cutscene/calm/talk/menu, nudity, violence on people, or no visible proof.",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-c1bdfda1bc": {
+  "verdict": "reject",
+  "reason": "Not clear standalone action: cutscene/calm/talk/menu, nudity, violence on people, or no visible proof.",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-8d32491e55": {
+  "verdict": "reject",
+  "reason": "Not clear standalone action: cutscene/calm/talk/menu, nudity, violence on people, or no visible proof.",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-2090fbf0aa": {
+  "verdict": "keep",
+  "action_en": "A white classic sports car on a highway suddenly flips onto its side next to a Hatfield truck, then drives on.",
+  "hooks_en": [
+   "WHAT FLIPPED THE WHITE CORVETTE?",
+   "WHERE DID THAT TRUCK COME FROM?",
+   "CAN THE WHITE CAR STAY UPRIGHT?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 7,
+  "window": [
+   32.0,
+   40.0
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-0b60b0f780": {
+  "verdict": "reject",
+  "reason": "Not clear standalone action: cutscene/calm/talk/menu, nudity, violence on people, or no visible proof.",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-a226df70c2": {
+  "verdict": "keep",
+  "action_en": "A cattle truck sits on rail tracks as a long passenger train approaches and derails, with cars piling up on the hillside.",
+  "hooks_en": [
+   "WHY IS THE TRUCK ON THE TRACKS?",
+   "TRAIN OR TRUCK: WHO WINS?",
+   "WHAT IS THE TRAIN ABOUT TO HIT?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 7,
+  "window": [
+   30.0,
+   38.0
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": true,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-924cca5e5f": {
+  "verdict": "reject",
+  "reason": "Not clear standalone action: cutscene/calm/talk/menu, nudity, violence on people, or no visible proof.",
+  "by": "Cloud Claude review 2026-12-06"
  }
 }
