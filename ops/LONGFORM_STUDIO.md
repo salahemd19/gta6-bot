@@ -106,9 +106,14 @@ FOOTAGE_NEEDED; `studio approve` refuses it. The render is an ANIMATIC (cards + 
   QC_PASSED. Annotated stills (`st/`, rebuilt by `st/build_stills.py`) hold each animal beat after its clip: circles
   on the alligators in the grass, the pool post lifted above the caption band, both seagulls, the iguana checklist and
   a tally timeline. Captions now take the script's words with whisper's timings (0 words outside the script, was 51)
-- Still open before approval: the scoreboard, credit and Skunk Ape beats are plain title cards (their animated
-  on-screen directions are not built); music is the channel's own bed. The owner watches the final, then
-  `studio approve lf001`; the upload stays private and needs `--i-am-the-owner`
+- 2026-12-06: every beat has a finished visual. Boards for the method (a wall of 12 real trailer frames), the four
+  unverified claims with their sources, the Mesocosm credit, the Skunk Ape checklist, the scoreboard and the end screen
+  (left and right kept empty for YouTube's end-screen elements). No plain title card is left
+- Render speed: beat segments, Piper voices and the whisper transcript are cached on their inputs, so a re-render only
+  rebuilds what changed; the final encode uses preset "faster" (CRF 18, SSIM 0.997 against "medium"). A full studio
+  render with QC went from about 4-5 minutes to 53 s
+- Left for the owner: watch the final, then `studio approve lf001`; the upload stays private and needs
+  `--i-am-the-owner`. Music is the channel's own bed
 
 **AVAILABLE BUT NOT CONNECTED**
 - Weekly research job `.github/workflows/longform-research.yml` (Mondays 05:15 UTC, `longform/collect.py`, YouTube

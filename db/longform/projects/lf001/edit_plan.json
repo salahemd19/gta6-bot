@@ -1,6 +1,6 @@
 {
  "id": "lf001",
- "at": "2026-12-05T08:18:57+00:00",
+ "at": "2026-12-06T17:44:57+00:00",
  "frame": "1920x1080 30 fps",
  "beats": [
   {
@@ -128,7 +128,7 @@
    "chapter": "How we counted",
    "kind": "body",
    "final_cut_target_s": 28,
-   "capture": "Contact-sheet grid of trailer frames scrolling past; three label cards slide in: CONFIRMED (cyan), COMMUNITY DISCOVERY (magenta), UNVERIFIED (amber).",
+   "capture": "Wall of 12 real frames from the four official videos (credited), the counting rule, the three label chips.",
    "overlay_text": "2 FRAMES A SECOND",
    "claims": [],
    "transition_in": "chapter card 0.6 s + transition sfx",
@@ -364,7 +364,7 @@
    "chapter": "What no trailer shows",
    "kind": "body",
    "final_cut_target_s": 36,
-   "capture": "Swamp and Keys atmosphere from the trailers, each credited 'atmosphere, not the claim'. Four amber UNVERIFIED tags stack on the right, one per claim, with the source name under each.",
+   "capture": "Swamp atmosphere clips (credited 'atmosphere, not the claim'), then a board: the four claims, each with its source and an UNVERIFIED chip.",
    "overlay_text": "4 CLAIMS - UNVERIFIED",
    "claims": [
     "C1",
@@ -421,7 +421,7 @@
    "chapter": "What no trailer shows",
    "kind": "body",
    "final_cut_target_s": 20,
-   "capture": "Credit card: 'Original discovery: The Mesocosm - Raccoon Iguana Fight' with the channel name large. No frames from their video.",
+   "capture": "Credit board: 'Original discovery: THE MESOCOSM', what they filmed, link in the description, no footage reused.",
    "overlay_text": "COMMUNITY DISCOVERY",
    "claims": [
     "C3"
@@ -448,7 +448,7 @@
    "chapter": "What no trailer shows",
    "kind": "body",
    "final_cut_target_s": 26,
-   "capture": "Three-part checklist: DEER / VANISH / TREE, each stamped UNVERIFIED in amber. Source line: one guide; folklore reference.",
+   "capture": "Board over a dimmed marsh frame (atmosphere): EATS A DEER / VANISHES WHEN CHASED / TREES THAT KNOCK YOU OUT, each UNVERIFIED; source line.",
    "overlay_text": "SKUNK APE - UNVERIFIED",
    "claims": [
     "C7"
@@ -475,7 +475,7 @@
    "chapter": "The scoreboard",
    "kind": "payoff",
    "final_cut_target_s": 28,
-   "capture": "Scoreboard: three colour-coded columns (CONFIRMED / COMMUNITY DISCOVERY / UNVERIFIED), rows appear one by one.",
+   "capture": "Scoreboard: three colour-coded columns - CONFIRMED / COMMUNITY / UNVERIFIED - with every item.",
    "overlay_text": "THE SCOREBOARD",
    "claims": [
     "F1",
@@ -511,7 +511,7 @@
    "chapter": "The scoreboard",
    "kind": "close",
    "final_cut_target_s": 15,
-   "capture": "End screen: next video slot (left), subscribe (right). Blank tile labelled 'YOUR CLIP?'.",
+   "capture": "End screen: 'YOUR CLIP?', two empty frames for YouTube's end-screen elements (next video, subscribe).",
    "overlay_text": "YOUR CLIP?",
    "claims": [],
    "transition_in": "straight cut on action",

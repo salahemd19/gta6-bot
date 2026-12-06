@@ -262,6 +262,18 @@ class RenderPieces(Sandbox):
         self.assertTrue(0.0 <= out[0][0] < out[0][1] <= 0.8)  # unmatched word sits between its neighbours
         self.assertIsNone(N.align("Completely different words from the recording here.", timed))
 
+    def test_segment_cache_key_changes_with_any_input(self):
+        img = self.tmp / "s.jpg"
+        img.write_bytes(b"a")
+        b = {"id": 1, "chapter": "c", "narration": "x"}
+        k = R.seg_key(b, "10.000", [], "18", 1, 3, False, img)
+        self.assertEqual(k, R.seg_key(dict(b), "10.000", [], "18", 1, 3, False, img))  # same inputs -> reuse
+        self.assertNotEqual(k, R.seg_key({**b, "narration": "y"}, "10.000", [], "18", 1, 3, False, img))
+        self.assertNotEqual(k, R.seg_key(b, "10.500", [], "18", 1, 3, False, img))
+        self.assertNotEqual(k, R.seg_key(b, "10.000", [], "18", 1, 3, True, img))
+        img.write_bytes(b"a longer, changed still")
+        self.assertNotEqual(k, R.seg_key(b, "10.000", [], "18", 1, 3, False, img))
+
     def test_description_never_claims_our_own_capture_without_it(self):
         s = mini_script()
         meta = {"description_lead": ["a", "b"], "hashtags": ["#x"], "timestamps": ["Trailer 1: 0:19"]}

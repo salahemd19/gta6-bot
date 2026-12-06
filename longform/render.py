@@ -8,6 +8,7 @@ render(pid)     -> r/<id>_animatic.mp4 (or _final.mp4 when every beat has footag
 qc(pid)         -> r/qc.json: resolution, fps, duration, audio present, integrated loudness and true peak, black
                    segments, open results, frames extracted for a person to look at. Animatics never pass as finals.
 """
+import hashlib
 import json
 import re
 import subprocess
@@ -126,6 +127,22 @@ def still_for(pid, b):
     return p if p and p.exists() else None
 
 
+SEG_VERSION = 3  # bump when the segment-building code changes, so cached beats are rebuilt
+
+
+def _stat(p):
+    p = Path(p)
+    return [str(p), p.stat().st_size, int(p.stat().st_mtime)] if p.exists() else [str(p), None]
+
+
+def seg_key(b, dur, files, crf, chapter_no, total, animatic, still_png):
+    """Everything a beat's video segment is built from. Same key -> the segment on disk is still right."""
+    src = [dict(f, file=_stat(f["file"])) if isinstance(f, dict) else _stat(f) for f in files]
+    blob = json.dumps([SEG_VERSION, b, dur, crf, chapter_no, total, animatic, src, _stat(still_png) if still_png else None],
+                      sort_keys=True, default=str)
+    return hashlib.sha1(blob.encode()).hexdigest()
+
+
 def edit_plan(pid):
     s = S.load(pid)
     mp = M.plan(s)
@@ -242,6 +259,11 @@ def render(pid, quality="final"):
             files = footage_for(pid, b["id"])
             dur = f"{tl['dur']:.3f}"
             fit = "scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30,format=yuv420p"
+            key = seg_key(b, dur, files, crf, seen.index(b["chapter"]) + 1, len(seen), animatic, still_for(pid, b))
+            kf = seg.with_suffix(".key")
+            if seg.exists() and kf.exists() and kf.read_text() == key:  # unchanged beat: reuse its segment
+                sl.write(f"file '{seg.name}'\n")
+                continue
             if files and isinstance(files[0], dict):
                 # reviewed library clips, each its own window and credit, played in order (never looped: a repeated
                 # 2 s shot reads as filler); the beat's card holds the rest of the narration with a slow push-in
@@ -286,6 +308,7 @@ def render(pid, quality="final"):
                 N.ffmpeg("-i", png, "-vf", f"zoompan=z='1+0.05*on/{frames}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
                          f":d={frames}:s=1920x1080:fps=30,format=yuv420p", "-frames:v", frames,
                          "-c:v", "libx264", "-preset", "veryfast", "-crf", crf, seg)
+            kf.write_text(key)
             sl.write(f"file '{seg.name}'\n")
     N.ffmpeg("-f", "concat", "-safe", "0", "-i", seg_list.name, "-c", "copy", "video.mp4", cwd=out)
     # narration: each beat's voice padded to its slot, then joined

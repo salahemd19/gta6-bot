@@ -7,6 +7,8 @@ Voice sources, first available wins:
 Then the full narration is transcribed with faster-whisper (word timings) into an SRT, which is what yt-chapters and
 yt-edit read. If whisper is unavailable the SRT falls back to sentence timings estimated from word counts (labelled).
 """
+import hashlib
+import json
 import os
 import re
 import shutil
@@ -72,6 +74,13 @@ def voice_beats(pid, fill_results=True):
         final = out_dir / f"b{n:02d}.wav"
         raw = out_dir / f"b{n:02d}_raw.wav"
         rec = rec_dir / f"beat_{n}.wav"
+        key = _voice_key(text, rec)
+        kf = out_dir / f"b{n:02d}.key"
+        if final.exists() and kf.exists():  # same text, same recording, same voice: reuse (a draft voice is retried)
+            cached = json.loads(kf.read_text(encoding="utf-8"))
+            if cached.get("key") == key and cached.get("source") in ("piper", "recorded"):
+                rows.append({"beat": n, "file": str(final), "seconds": cached["seconds"], "source": cached["source"], "text": text})
+                continue
         if rec.exists():
             src, ok = "recorded", True
             shutil.copy(rec, raw)
@@ -89,7 +98,14 @@ def voice_beats(pid, fill_results=True):
             secs = S.words(text) / C.cfg()["words_per_minute"] * 60
             ffmpeg("-f", "lavfi", "-i", "anullsrc=r=48000:cl=mono", "-t", f"{secs:.2f}", final)
         rows.append({"beat": n, "file": str(final), "seconds": round(secs, 2), "source": src, "text": text})
+        kf.write_text(json.dumps({"key": key, "source": src, "seconds": round(secs, 2)}), encoding="utf-8")
     return rows
+
+
+def _voice_key(text, rec):
+    st = [rec.stat().st_size, int(rec.stat().st_mtime)] if rec.exists() else None
+    voice = os.environ.get("PIPER_VOICE") or DEFAULT_VOICE
+    return hashlib.sha1(json.dumps([text, st, voice]).encode()).hexdigest()
 
 
 def srt_time(t):
@@ -156,6 +172,13 @@ def align(script, timed):
 def transcribe(wav, srt, fallback_segments=None, terms=(), script=None):
     """Whisper word timings -> SRT cues of <= 7 words. With `script` (the exact text that was voiced) the cue text is
     the script's, timed by whisper (see align). Returns ('whisper'|'whisper+script'|'estimated', cues)."""
+    cache = Path(srt).with_suffix(".cues.json")
+    key = hashlib.sha1(Path(wav).read_bytes() + json.dumps([script, list(terms)]).encode()).hexdigest() \
+        if Path(wav).exists() else None
+    if key and cache.exists() and Path(srt).exists():  # same audio, same script: the transcript cannot change
+        c = json.loads(cache.read_text(encoding="utf-8"))
+        if c.get("key") == key:
+            return c["how"], [tuple(x) for x in c["cues"]]
     cues = []
     # use the cached model without contacting the hub (the hub check fails on this PC's SSL setup; CI may set 0)
     os.environ.setdefault("HF_HUB_OFFLINE", "1")
@@ -195,4 +218,6 @@ def transcribe(wav, srt, fallback_segments=None, terms=(), script=None):
     with open(srt, "w", encoding="utf-8") as f:
         for i, (a, b, t) in enumerate(cues, 1):
             f.write(f"{i}\n{srt_time(a)} --> {srt_time(b)}\n{t}\n\n")
+    if key and how.startswith("whisper"):
+        cache.write_text(json.dumps({"key": key, "how": how, "cues": cues}), encoding="utf-8")
     return how, cues

@@ -231,10 +231,11 @@
    "est_s": 28,
    "music": "tension-low",
    "narration": "Here's how we counted. Every video at two frames a second, plus every cut. An animal counts only when it's the subject of the shot. A dot in the sky doesn't count. Then every claim gets a label. Confirmed, when it's in Rockstar's own footage or Rockstar's own words. Community discovery, when a player found it and showed it. Unverified, when the only source is a guide.",
-   "on_screen": "Contact-sheet grid of trailer frames scrolling past; three label cards slide in: CONFIRMED (cyan), COMMUNITY DISCOVERY (magenta), UNVERIFIED (amber).",
+   "on_screen": "Wall of 12 real frames from the four official videos (credited), the counting rule, the three label chips.",
    "text": "2 FRAMES A SECOND",
    "claims": [],
-   "graphic": true
+   "graphic": true,
+   "still": "st/s03.jpg"
   },
   {
    "id": 4,
@@ -352,7 +353,7 @@
    "est_s": 36,
    "music": "tension-rise",
    "narration": "Which means every other animal claim you've read comes from somewhere else. Four of the most repeated: alligators attack you if you swim next to them. A black panther can be hunted. A unique alligator lives on the islands of Buckskin Swamp. And pristine pelts need a clean kill with the right weapon. None of the four is in Rockstar's videos. Each comes from guides, and one of those guides marks its own entry unconfirmed. Until someone shows it on video, all four stay unverified.",
-   "on_screen": "Swamp and Keys atmosphere from the trailers, each credited 'atmosphere, not the claim'. Four amber UNVERIFIED tags stack on the right, one per claim, with the source name under each.",
+   "on_screen": "Swamp atmosphere clips (credited 'atmosphere, not the claim'), then a board: the four claims, each with its source and an UNVERIFIED chip.",
    "text": "4 CLAIMS - UNVERIFIED",
    "claims": [
     "C1",
@@ -373,7 +374,8 @@
      "id": "rockstar_VQRLujxTm3c_01",
      "atmosphere": true
     }
-   ]
+   ],
+   "still": "st/s10.jpg"
   },
   {
    "id": 11,
@@ -382,12 +384,13 @@
    "est_s": 20,
    "music": "curious-pluck",
    "narration": "One claim does have video behind it. A player channel, The Mesocosm, filmed a raccoon fighting an iguana. That's a community discovery: real footage, from a player, not from Rockstar. We haven't reused it. The link is in the description.",
-   "on_screen": "Credit card: 'Original discovery: The Mesocosm - Raccoon Iguana Fight' with the channel name large. No frames from their video.",
+   "on_screen": "Credit board: 'Original discovery: THE MESOCOSM', what they filmed, link in the description, no footage reused.",
    "text": "COMMUNITY DISCOVERY",
    "claims": [
     "C3"
    ],
-   "graphic": true
+   "graphic": true,
+   "still": "st/s11.jpg"
   },
   {
    "id": 12,
@@ -396,12 +399,13 @@
    "est_s": 26,
    "music": "mystery-drone",
    "narration": "And the strangest one. In real Florida, the skunk ape is folklore, a swamp Bigfoot. One guide says Leonida has it near Cottonmouth Lake. It eats a deer, it vanishes when you chase it, and a structure of trees nearby knocks you out. One source, three claims, and no video we could check. Unverified, all three parts.",
-   "on_screen": "Three-part checklist: DEER / VANISH / TREE, each stamped UNVERIFIED in amber. Source line: one guide; folklore reference.",
+   "on_screen": "Board over a dimmed marsh frame (atmosphere): EATS A DEER / VANISHES WHEN CHASED / TREES THAT KNOCK YOU OUT, each UNVERIFIED; source line.",
    "text": "SKUNK APE - UNVERIFIED",
    "claims": [
     "C7"
    ],
-   "graphic": true
+   "graphic": true,
+   "still": "st/s12.jpg"
   },
   {
    "id": 13,
@@ -410,7 +414,7 @@
    "est_s": 28,
    "music": "resolve",
    "narration": "The scoreboard. Confirmed in Rockstar's own footage: flamingos, white wading birds, alligators in three shots, two seagulls and one iguana. Community discovery: the raccoon fight, and the cane toads and macaques. Unverified: the swimmer attacks, the black panther, the unique alligator, the pelts and the skunk ape. If we missed a frame, tell us.",
-   "on_screen": "Scoreboard: three colour-coded columns (CONFIRMED / COMMUNITY DISCOVERY / UNVERIFIED), rows appear one by one.",
+   "on_screen": "Scoreboard: three colour-coded columns - CONFIRMED / COMMUNITY / UNVERIFIED - with every item.",
    "text": "THE SCOREBOARD",
    "claims": [
     "F1",
@@ -422,7 +426,8 @@
     "C6",
     "C7"
    ],
-   "graphic": true
+   "graphic": true,
+   "still": "st/s13.jpg"
   },
   {
    "id": 14,
@@ -431,10 +436,11 @@
    "est_s": 15,
    "music": "resolve",
    "narration": "If you've filmed one of these animals, send us the clip and where you found it. The best ones get checked frame by frame in the next video, with your name on screen.",
-   "on_screen": "End screen: next video slot (left), subscribe (right). Blank tile labelled 'YOUR CLIP?'.",
+   "on_screen": "End screen: 'YOUR CLIP?', two empty frames for YouTube's end-screen elements (next video, subscribe).",
    "text": "YOUR CLIP?",
    "claims": [],
-   "graphic": true
+   "graphic": true,
+   "still": "st/s14.jpg"
   }
  ],
  "ending_cta": "One ask: send us a clip of an animal (with place and in-game time). Checked frame by frame in the next video, credited on screen."

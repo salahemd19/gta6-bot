@@ -2,7 +2,7 @@
   "_note": "Long-Form Studio settings. Independent of config/publishing.json, config/templates.json and the Shorts queue.",
   "language": "en",
   "channel_name": "VICECITY INTEL",
-  "render": {"width": 1920, "height": 1080, "fps": 30, "crf": 18, "preset": "medium", "maxrate": "16M", "bufsize": "32M",
+  "render": {"width": 1920, "height": 1080, "fps": 30, "crf": 18, "preset": "faster", "maxrate": "16M", "bufsize": "32M",
              "loudness_i": -14, "loudness_tp": -1.5, "music_db_under_voice": -22, "music_db_alone": -14},
   "words_per_minute": 150,
   "durations": {"short": [300, 480], "standard": [480, 720], "long": [720, 1200]},
