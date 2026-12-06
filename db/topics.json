@@ -1,9 +1,9 @@
 {
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 13,
-  "previous_24h": 17,
-  "news_24h": 15,
+  "last_24h": 16,
+  "previous_24h": 16,
+  "news_24h": 17,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
@@ -26,11 +26,11 @@
     "url": "https://www.twitch.tv/hanner/clip/PhilanthropicFunWolfDogFace-XQt8m5Hl6vPMEq9B"
    }
   ],
-  "trend": 0.78
+  "trend": 1.0
  },
  "races": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 7,
+  "last_24h": 8,
   "previous_24h": 6,
   "news_24h": 2,
   "examples": [
@@ -55,12 +55,12 @@
     "url": "https://kick.com/ilyjye/clips/clip_01M95ER494QSTP0ZKEMNR09PCV"
    }
   ],
-  "trend": 1.14
+  "trend": 1.29
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 13,
-  "previous_24h": 25,
+  "last_24h": 15,
+  "previous_24h": 24,
   "news_24h": 7,
   "examples": [
    {
@@ -84,21 +84,17 @@
     "url": "https://kick.com/slim/clips/clip_01M9599H3KSSA9CX8KNKTC5Z3P"
    }
   ],
-  "trend": 0.54
+  "trend": 0.64
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
-  "last_24h": 8,
+  "last_24h": 7,
   "previous_24h": 6,
   "news_24h": 3,
   "examples": [
    {
     "title": "Ghost or Tommy cause it definitely Power 🤷🏽‍♂️ ",
     "url": "https://kick.com/jackyburner/clips/clip_01M8C2KXQREE5ADG2SGXXKYZK1"
-   },
-   {
-    "title": "I'm Starting My 365-Day No Smoking Challenge",
-    "url": "https://kick.com/saturneighteen/clips/clip_01M942NJ63445TMB6MMHARQ172"
    },
    {
     "title": "First Day No Smoking Challenge",
@@ -111,14 +107,18 @@
    {
     "title": "Definition of minding your own business",
     "url": "https://kick.com/thebigmacdaddyshow/clips/clip_01M946DN8M31FYPN2SZ0WQEFJ2"
+   },
+   {
+    "title": "can i bust through the fence?",
+    "url": "https://www.twitch.tv/ssohpkc/clip/SuspiciousWildPrariedogWoofer-0fN93kHOrqUe-gS_"
    }
   ],
-  "trend": 1.29
+  "trend": 1.14
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 93,
-  "previous_24h": 97,
+  "last_24h": 97,
+  "previous_24h": 99,
   "news_24h": 1,
   "examples": [
    {
@@ -126,27 +126,27 @@
     "url": "https://kick.com/levelup-ruben/clips/clip_01M8C2Q4CWYQPMQJ4ZW2ZHPP2R"
    },
    {
-    "title": "breaking they neck wtf",
-    "url": "https://kick.com/quagmire-himself/clips/clip_01M943WSQ74Q750JSVQMV4D8JJ"
+    "title": "Funny timing",
+    "url": "https://kick.com/sobased/clips/clip_01M94828YYAFX7Q1QGSC4BRVSH"
    },
    {
-    "title": "Funny moment",
-    "url": "https://kick.com/saturneighteen/clips/clip_01M943T638YEJ9D07FRXG0K6ED"
+    "title": "kkkkkkk",
+    "url": "https://kick.com/sharkmacedo/clips/clip_01M947ZQB9P3Z0M4T7MX1P0DX8"
    },
    {
-    "title": "I'm Not Failing Myself",
-    "url": "https://kick.com/saturneighteen/clips/clip_01M942YQ69P9FAQDS2PJ72WZ41"
+    "title": "Fail 🫣",
+    "url": "https://kick.com/gattouz0/clips/clip_01M947QMSCFHRNDB3D551S20RE"
    },
    {
-    "title": "drake .?!? 😂😂 ",
-    "url": "https://kick.com/gtrill999/clips/clip_01M942N4T1F5VPTMF1JA0H5VEK"
+    "title": "jajaja ese buey",
+    "url": "https://kick.com/theaxelgamer/clips/clip_01M947PF1R9NEP1HJ33S33WTHV"
    }
   ],
-  "trend": 0.96
+  "trend": 0.98
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 28,
+  "last_24h": 30,
   "previous_24h": 41,
   "news_24h": 2,
   "examples": [
@@ -171,13 +171,13 @@
     "url": "https://kick.com/bigmamaash/clips/clip_01M94N7BWFF4PBE3TS3MA9FB6A"
    }
   ],
-  "trend": 0.69
+  "trend": 0.74
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 13,
-  "previous_24h": 12,
-  "news_24h": 3,
+  "last_24h": 14,
+  "previous_24h": 10,
+  "news_24h": 4,
   "examples": [
    {
     "title": "los NPC de GTA 6 te tienden trampas. ",
@@ -200,7 +200,7 @@
     "url": "https://kick.com/ilyjye/clips/clip_01M95A67YMSC74N6YBKAVRCM1K"
    }
   ],
-  "trend": 1.08
+  "trend": 1.36
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
@@ -233,8 +233,8 @@
  },
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 16,
-  "previous_24h": 20,
+  "last_24h": 18,
+  "previous_24h": 21,
   "news_24h": 0,
   "examples": [
    {
@@ -258,11 +258,11 @@
     "url": "https://kick.com/metroffonix/clips/clip_01M959RCWE9EBDK9MJ9R1QEPGG"
    }
   ],
-  "trend": 0.81
+  "trend": 0.86
  },
  "english_vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 2,
+  "last_24h": 3,
   "previous_24h": 4,
   "news_24h": 0,
   "examples": [
@@ -273,15 +273,19 @@
    {
     "title": "Found a hidden motorcycle at Gas station ",
     "url": "https://kick.com/diecastleaue/clips/clip_01M94K9Q5AQE8WVARNTQTXGQFE"
+   },
+   {
+    "title": "The crashing the helicopter to access this secret ",
+    "url": "https://kick.com/razzgo/clips/clip_01M96PAEJTNYHZRAYTBVBMM0QS"
    }
   ],
-  "trend": 0.6
+  "trend": 0.8
  },
  "english_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 16,
-  "previous_24h": 22,
-  "news_24h": 17,
+  "last_24h": 18,
+  "previous_24h": 21,
+  "news_24h": 19,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
@@ -304,11 +308,11 @@
     "url": "https://www.twitch.tv/hanner/clip/PhilanthropicFunWolfDogFace-XQt8m5Hl6vPMEq9B"
    }
   ],
-  "trend": 0.74
+  "trend": 0.86
  },
  "english_life": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 3,
+  "last_24h": 4,
   "previous_24h": 1,
   "news_24h": 1,
   "examples": [
@@ -323,8 +327,12 @@
    {
     "title": "alligator hunting",
     "url": "https://kick.com/gta6world-50/clips/clip_01M9602EJTK62V4A8JM4NNPSXX"
+   },
+   {
+    "title": "ERTO DETAILING İŞİ",
+    "url": "https://kick.com/irlandas/clips/clip_01M96NCFSD351752FMK7SXWNE5"
    }
   ],
-  "trend": 2.0
+  "trend": 2.5
  }
 }
