@@ -6786,5 +6786,245 @@
   "verdict": "reject",
   "reason": "calm driving",
   "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-a8490d86da": {
+  "verdict": "reject",
+  "reason": "not clear safe action: facecam/violence/calm/menu/nudity or unclear",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-60e6f7b705": {
+  "verdict": "reject",
+  "reason": "not clear safe action: facecam/violence/calm/menu/nudity or unclear",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-d411e4f440": {
+  "verdict": "keep",
+  "action_en": "A tiger lunges at a woman standing in shallow swamp water and she ends up on the ground beside it.",
+  "hooks_en": [
+   "WHY IS A TIGER IN THE SWAMP?",
+   "WHO DID THE TIGER GO FOR?",
+   "TIGER OR JASON: WHO RUNS?"
+  ],
+  "category": "LEONIDA LIFE & DETAILS",
+  "strength": 5,
+  "window": [
+   9,
+   17
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-7bc855057b": {
+  "verdict": "keep",
+  "action_en": "A pink-patterned car lies flipped on railroad tracks while a woman in a number 21 jersey walks around it.",
+  "hooks_en": [
+   "HOW DID THE PINK CAR END UP LIKE THAT?",
+   "WHAT HIT THE PINK CAR ON THE TRACKS?",
+   "PINK CAR OR TRAIN: WHO WON?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 6,
+  "window": [
+   0.5,
+   8
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-b2bbada2be": {
+  "verdict": "reject",
+  "reason": "not clear safe action: facecam/violence/calm/menu/nudity or unclear",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-3717e923e5": {
+  "verdict": "keep",
+  "action_en": "A scooter rider swerves into traffic, crashes, and a woman walks over to the fallen scooter.",
+  "hooks_en": [
+   "WHAT DID THE SCOOTER HIT?",
+   "DID THE SCOOTER RIDER SURVIVE?",
+   "SCOOTER OR WHITE CAR: WHO LOST?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 5,
+  "window": [
+   1.5,
+   9
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-8e20182e4a": {
+  "verdict": "reject",
+  "reason": "not clear safe action: facecam/violence/calm/menu/nudity or unclear",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-39568e3fa9": {
+  "verdict": "reject",
+  "reason": "not clear safe action: facecam/violence/calm/menu/nudity or unclear",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-6c06d936d1": {
+  "verdict": "reject",
+  "reason": "not clear safe action: facecam/violence/calm/menu/nudity or unclear",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-6a30d78128": {
+  "verdict": "reject",
+  "reason": "not clear safe action: facecam/violence/calm/menu/nudity or unclear",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-d3c5f04b39": {
+  "verdict": "reject",
+  "reason": "not clear safe action: facecam/violence/calm/menu/nudity or unclear",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-70b10e9b35": {
+  "verdict": "reject",
+  "reason": "not clear safe action: facecam/violence/calm/menu/nudity or unclear",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-fffadd5e8f": {
+  "verdict": "reject",
+  "reason": "not clear safe action: facecam/violence/calm/menu/nudity or unclear",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-89e6df43c7": {
+  "verdict": "reject",
+  "reason": "not clear safe action: facecam/violence/calm/menu/nudity or unclear",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-e6dae7cd3b": {
+  "verdict": "reject",
+  "reason": "not clear safe action: facecam/violence/calm/menu/nudity or unclear",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-fa7ac01b5c": {
+  "verdict": "keep",
+  "action_en": "A burning overturned car sits at dusk, then a vehicle nearby bursts into a large fireball.",
+  "hooks_en": [
+   "WHAT SET THE GREEN CAR ON FIRE?",
+   "WHY DID THE WRECK EXPLODE?",
+   "BURNING CAR: WILL IT BLOW?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 6,
+  "window": [
+   28.5,
+   36
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": true,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-b1505e4aee": {
+  "verdict": "keep",
+  "action_en": "A motorcyclist rides along a highway then goes off a dock and into the water.",
+  "hooks_en": [
+   "WHERE DID THE BIKER JUMP OFF?",
+   "BIKE OR DOCK: WHO WINS?",
+   "WHAT'S UNDER THE DOCK AFTER THE BIKE?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 6,
+  "window": [
+   14.5,
+   22
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-ff19f7c5da": {
+  "verdict": "keep",
+  "action_en": "A motorcycle collides with a pedestrian on a road crossing and the rider tumbles off while the woman is flung away.",
+  "hooks_en": [
+   "WHO CAUSED THE BIKE CRASH?",
+   "DID SHE SEE THE MOTORCYCLE COMING?",
+   "BIKER OR WALKER: WHO'S AT FAULT?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 5,
+  "window": [
+   0.5,
+   8.5
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-e2bb3f496e": {
+  "verdict": "reject",
+  "reason": "not clear safe action: facecam/violence/calm/menu/nudity or unclear",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-d7205b22b3": {
+  "verdict": "reject",
+  "reason": "not clear safe action: facecam/violence/calm/menu/nudity or unclear",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-4b321e185e": {
+  "verdict": "reject",
+  "reason": "not clear safe action: facecam/violence/calm/menu/nudity or unclear",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-d9b6f19ff0": {
+  "verdict": "reject",
+  "reason": "not clear safe action: facecam/violence/calm/menu/nudity or unclear",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-a276c0c694": {
+  "verdict": "reject",
+  "reason": "not clear safe action: facecam/violence/calm/menu/nudity or unclear",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-77e1dbb392": {
+  "verdict": "reject",
+  "reason": "not clear safe action: facecam/violence/calm/menu/nudity or unclear",
+  "by": "Cloud Claude review 2026-12-06"
  }
 }
