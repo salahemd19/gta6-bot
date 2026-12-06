@@ -1,4 +1,4 @@
-# VICECITY INTEL — Weekly report (2026-12-05)
+# VICECITY INTEL — Weekly report (2026-12-06)
 
 ## Youtube
 - Videos published in the last 7 days with data: 20

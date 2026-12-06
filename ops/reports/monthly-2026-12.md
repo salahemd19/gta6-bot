@@ -1,4 +1,4 @@
-# VICECITY INTEL — Monthly strategic review (2026-12-05)
+# VICECITY INTEL — Monthly strategic review (2026-12-06)
 
 ## Youtube
 - Videos published in the last 30 days with data: 102
