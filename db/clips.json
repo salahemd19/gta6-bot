@@ -475953,8 +475953,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-11-29T19:35:56+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-06T19:14:51+00:00",
   "views_per_hour_recent": 3.1
  },
  "clip_01M8MCX1K9YKPQCZN3HBCCY5MK": {
@@ -1023061,7 +1023061,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-04T21:30:26+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1023103,8 +1023103,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-04T23:42:47+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-06T19:14:50+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 30.4,
@@ -1023233,7 +1023233,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-04T23:26:16+00:00",
-  "viral_potential": 7.58
+  "viral_potential": 7.58,
+  "manual_state": true
  },
  "clip_01M91ESK33V14GXVEM4VBD2FQ5": {
   "id": "clip_01M91ESK33V14GXVEM4VBD2FQ5",
@@ -1052137,7 +1052138,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-04T23:35:28+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1052183,8 +1052184,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-05T02:16:52+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-06T19:14:50+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 19.7,
@@ -1052363,7 +1052364,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-05T01:29:29+00:00",
-  "viral_potential": 7.58
+  "viral_potential": 7.58,
+  "manual_state": true
  },
  "clip_01M91N5D14EK80E0JRBNQGMS1X": {
   "id": "clip_01M91N5D14EK80E0JRBNQGMS1X",
@@ -1156419,7 +1156421,7 @@
   "duration": 60,
   "created_at": "2026-12-03T18:16:20Z",
   "discovered_at": "2026-12-05T05:58:05+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1156449,8 +1156451,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-05T08:01:33+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-06T19:14:51+00:00",
   "seen_at": "2026-12-06T18:24:11+00:00",
   "radar": {
    "momentum": 3.5,
@@ -1156683,7 +1156685,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-05T07:58:21+00:00",
-  "viral_potential": 7.56
+  "viral_potential": 7.56,
+  "manual_state": true
  },
  "tw-DeadWealthyCiderDatSheffy-Aixa_h099hfiMQGk": {
   "id": "tw-DeadWealthyCiderDatSheffy-Aixa_h099hfiMQGk",
@@ -1209929,7 +1209932,7 @@
   "duration": 50.1,
   "created_at": "2026-12-02T20:48:00Z",
   "discovered_at": "2026-12-05T05:58:06+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1209959,8 +1209962,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-05T15:34:21+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-06T19:14:51+00:00",
   "seen_at": "2026-12-06T18:24:11+00:00",
   "radar": {
    "momentum": 2.7,
@@ -1210195,7 +1210198,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-05T15:19:23+00:00",
-  "viral_potential": 7.57
+  "viral_potential": 7.57,
+  "manual_state": true
  },
  "tw-BigBoxyMousePeoplesChamp-GZWPOcCMFF1F4Mr_": {
   "id": "tw-BigBoxyMousePeoplesChamp-GZWPOcCMFF1F4Mr_",
@@ -1211429,7 +1211433,7 @@
   "duration": 60,
   "created_at": "2026-12-02T13:03:07Z",
   "discovered_at": "2026-12-05T05:58:06+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1211459,8 +1211463,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-06T13:34:29+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-06T19:14:46+00:00",
   "seen_at": "2026-12-06T18:24:11+00:00",
   "radar": {
    "momentum": 3.4,
@@ -1211693,7 +1211697,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-06T13:02:48+00:00",
-  "viral_potential": 7.92
+  "viral_potential": 7.92,
+  "manual_state": true
  },
  "tw-PrettiestSarcasticEggnogPJSugar-apqRNquBbsMNtq6e": {
   "id": "tw-PrettiestSarcasticEggnogPJSugar-apqRNquBbsMNtq6e",
@@ -1216789,7 +1216794,7 @@
   "created_at": "2026-12-02T19:18:57Z",
   "discovered_at": "2026-12-05T05:58:06+00:00",
   "status": "analysed",
-  "authenticity": "unchecked",
+  "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -1216799,8 +1216804,10 @@
   "platform": "twitch",
   "account_url": "",
   "clip_url": "https://www.twitch.tv/revenant/clip/HappyBenevolentJalapenoOSfrog-1QB7UFzZ0fpzz7h8",
-  "authenticity_evidence": [],
-  "category": "VIRAL MOMENTS & CHAOS",
+  "authenticity_evidence": [
+   "Frame sheet reviewed 2026-12-06"
+  ],
+  "category": "LEONIDA LIFE & DETAILS",
   "subcategory": "",
   "description": "Head Shot",
   "editorial_notes": "",
@@ -1216819,7 +1216826,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-06T17:45:23+00:00",
+  "updated_at": "2026-12-06T19:14:51+00:00",
   "seen_at": "2026-12-06T18:24:11+00:00",
   "radar": {
    "momentum": 2.7,
@@ -1216851,11 +1216858,11 @@
    "share_potential": 7.0,
    "clarity": 10.0,
    "french_relevance": 6.5,
-   "category": 8.0,
+   "category": 6.0,
    "source_quality": 10.0,
    "originality": null,
    "storytelling": null,
-   "total": 7.74,
+   "total": 7.65,
    "method": {
     "first_second": "measured",
     "hook_potential": "heuristic",
@@ -1216867,12 +1216874,12 @@
     "french_relevance": "heuristic",
     "category": "heuristic",
     "source_quality": "measured",
-    "originality": "not_assessed",
-    "storytelling": "not_assessed"
+    "originality": "review",
+    "storytelling": "review"
    },
    "coverage": 0.86,
    "model": "v2.0",
-   "reviewed": false
+   "reviewed": true
   },
   "analysis": {
    "start": 5.5,
@@ -1216938,17 +1216945,17 @@
   },
   "brief": {
    "treatment": "ACTION_CUT",
-   "series": "ALERTE LEONIDA",
-   "category": "VIRAL MOMENTS & CHAOS",
+   "series": "LEONIDA VIVANTE",
+   "category": "LEONIDA LIFE & DETAILS",
    "hooks": [
-    "IT GOES WRONG IN SECONDS",
-    "WATCH UNTIL THE END",
-    "TOTAL CHAOS IN LEONIDA"
+    "WHAT JUST HAPPENED TO THIS CYCLIST?",
+    "WHY IS THE BIKE LYING IN THE STREET?",
+    "BIKE OR PEDESTRIAN: WHO LOST?"
    ],
-   "best_hook": "IT GOES WRONG IN SECONDS",
-   "title": "IT GOES WRONG IN SECONDS 😱 GTA 6",
-   "description": "A moment spotted live in GTA 6. Creator: @revenant (Twitch).",
-   "caption": "IT GOES WRONG IN SECONDS 😱 What would you have done? Tell us below 👇 🎥 @revenant #GTA6 #GTAVI #fyp",
+   "best_hook": "WHAT JUST HAPPENED TO THIS CYCLIST?",
+   "title": "WHAT JUST HAPPENED TO THIS CYCLIST? 😱 GTA 6",
+   "description": "A cyclist riding down a sunny street crashes and ends up standing beside the fallen bike. Creator: @revenant (Twitch).",
+   "caption": "WHAT JUST HAPPENED TO THIS CYCLIST? 😱 What would you have done? Tell us below 👇 🎥 @revenant #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "What would you have done? Tell us below",
    "editing": [
@@ -1216970,10 +1216977,11 @@
      "METAMORPHOSIS - INTERWORLD"
     ]
    },
-   "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
+   "needs_review": null
   },
   "analysed_at": "2026-12-06T17:21:42+00:00",
-  "viral_potential": 7.74
+  "viral_potential": 7.65,
+  "category_reviewed": true
  },
  "tw-PopularSteamyCatGrammarKing-FFB9tX1iFHUhHQ9n": {
   "id": "tw-PopularSteamyCatGrammarKing-FFB9tX1iFHUhHQ9n",
@@ -1250216,7 +1250224,7 @@
   "duration": 46.6,
   "created_at": "2026-12-01T15:29:03Z",
   "discovered_at": "2026-12-05T05:58:07+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1250246,8 +1250254,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:45:23+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-06T19:14:46+00:00",
   "seen_at": "2026-12-06T18:24:11+00:00",
   "radar": {
    "momentum": 2.7,
@@ -1250419,7 +1250427,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-06T17:24:35+00:00",
-  "viral_potential": 7.82
+  "viral_potential": 7.82,
+  "manual_state": true
  },
  "tw-EmpathicTallMonkeyHumbleLife-NY8v0GRFwAEnFWii": {
   "id": "tw-EmpathicTallMonkeyHumbleLife-NY8v0GRFwAEnFWii",
@@ -1309103,7 +1309112,7 @@
   "duration": 44.6,
   "created_at": "2026-11-29T15:07:56Z",
   "discovered_at": "2026-12-05T05:58:09+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1309133,8 +1309142,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-06T16:02:47+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-06T19:14:46+00:00",
   "seen_at": "2026-12-06T18:24:11+00:00",
   "radar": {
    "momentum": 2.8,
@@ -1309324,7 +1309333,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-06T15:17:28+00:00",
-  "viral_potential": 7.91
+  "viral_potential": 7.91,
+  "manual_state": true
  },
  "tw-AgileBovineQueleaBibleThump-aAb_rI8vwPmq8Qq0": {
   "id": "tw-AgileBovineQueleaBibleThump-aAb_rI8vwPmq8Qq0",
@@ -1312773,8 +1312783,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-05T05:58:09+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-06T19:14:51+00:00",
   "seen_at": "2026-12-06T18:24:11+00:00",
   "radar": {
    "momentum": 2.6,
@@ -1313999,8 +1314009,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-05T05:58:09+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-06T19:14:51+00:00",
   "seen_at": "2026-12-06T18:24:11+00:00",
   "radar": {
    "momentum": 2.5,
@@ -1316848,8 +1316858,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-05T05:58:09+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-06T19:14:51+00:00",
   "seen_at": "2026-12-06T18:24:11+00:00",
   "radar": {
    "momentum": 2.5,
@@ -1317296,8 +1317306,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-05T05:58:09+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-06T19:14:51+00:00",
   "seen_at": "2026-12-06T18:24:11+00:00",
   "radar": {
    "momentum": 2.3,
@@ -1317667,8 +1317677,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-05T05:58:09+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-06T19:14:51+00:00",
   "seen_at": "2026-12-06T18:24:11+00:00",
   "radar": {
    "momentum": 2.3,
@@ -1318687,8 +1318697,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-05T05:58:09+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-06T19:14:51+00:00",
   "seen_at": "2026-12-06T18:24:11+00:00",
   "radar": {
    "momentum": 2.4,
@@ -1319363,7 +1319373,7 @@
   "duration": 19.5,
   "created_at": "2026-11-29T23:14:19Z",
   "discovered_at": "2026-12-05T05:58:09+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1319393,8 +1319403,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-05T21:38:43+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-06T19:14:50+00:00",
   "seen_at": "2026-12-06T18:24:11+00:00",
   "radar": {
    "momentum": 2.2,
@@ -1319580,7 +1319590,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-05T21:24:11+00:00",
-  "viral_potential": 7.58
+  "viral_potential": 7.58,
+  "manual_state": true
  },
  "tw-CrunchyElegantBaguetteRickroll-vwe6DcDIkwoHNG-A": {
   "id": "tw-CrunchyElegantBaguetteRickroll-vwe6DcDIkwoHNG-A",
@@ -1320223,8 +1320234,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-05T05:58:09+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-06T19:14:51+00:00",
   "seen_at": "2026-12-06T18:24:11+00:00",
   "radar": {
    "momentum": 2.0,
@@ -1320397,8 +1320408,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-05T05:58:09+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-06T19:14:51+00:00",
   "seen_at": "2026-12-06T18:24:11+00:00",
   "radar": {
    "momentum": 2.2,
@@ -1322416,8 +1322427,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-05T05:58:09+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-06T19:14:51+00:00",
   "seen_at": "2026-12-06T18:24:11+00:00",
   "radar": {
    "momentum": 1.9,
@@ -1323453,8 +1323464,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-05T05:58:09+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-06T19:14:51+00:00",
   "seen_at": "2026-12-06T18:24:11+00:00",
   "radar": {
    "momentum": 2.0,
@@ -1323743,8 +1323754,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-05T05:58:09+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-06T19:14:51+00:00",
   "seen_at": "2026-12-06T18:24:11+00:00",
   "radar": {
    "momentum": 1.9,
@@ -1333188,7 +1333199,7 @@
   "duration": 43.4,
   "created_at": "2026-12-01T00:49:15Z",
   "discovered_at": "2026-12-05T06:55:05+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1333218,8 +1333229,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:45:23+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-06T19:14:46+00:00",
   "seen_at": "2026-12-06T18:24:11+00:00",
   "radar": {
    "momentum": 2.7,
@@ -1333504,7 +1333515,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-06T17:31:32+00:00",
-  "viral_potential": 8.26
+  "viral_potential": 8.26,
+  "manual_state": true
  },
  "tw-FaithfulImpartialRaisinCclamChamp-VRZ9JysUdOSAgmVr": {
   "id": "tw-FaithfulImpartialRaisinCclamChamp-VRZ9JysUdOSAgmVr",
@@ -1363253,8 +1363265,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-05T10:33:41+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-06T19:14:51+00:00",
   "seen_at": "2026-12-06T18:24:11+00:00",
   "radar": {
    "momentum": 2.2,
@@ -1388275,7 +1388287,7 @@
   "duration": 53,
   "created_at": "2026-12-04T03:51:16Z",
   "discovered_at": "2026-12-05T13:02:25+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1388305,8 +1388317,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:45:23+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-06T19:14:49+00:00",
   "seen_at": "2026-12-06T18:24:11+00:00",
   "radar": {
    "momentum": 2.2,
@@ -1388478,7 +1388490,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-06T17:39:54+00:00",
-  "viral_potential": 7.59
+  "viral_potential": 7.59,
+  "manual_state": true
  },
  "tw-ThankfulSourHedgehogOneHand-G7Wckwu7VwcqGwny": {
   "id": "tw-ThankfulSourHedgehogOneHand-G7Wckwu7VwcqGwny",
@@ -1389234,7 +1389247,7 @@
   "duration": 28.7,
   "created_at": "2026-12-02T21:27:48Z",
   "discovered_at": "2026-12-05T13:02:26+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1389264,8 +1389277,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:45:23+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-06T19:14:48+00:00",
   "seen_at": "2026-12-06T18:24:11+00:00",
   "radar": {
    "momentum": 2.7,
@@ -1389424,7 +1389437,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-06T17:33:11+00:00",
-  "viral_potential": 7.73
+  "viral_potential": 7.73,
+  "manual_state": true
  },
  "tw-OpenDeliciousWatercressDerp-PzianmD_tYYXvYb-": {
   "id": "tw-OpenDeliciousWatercressDerp-PzianmD_tYYXvYb-",
@@ -1446404,7 +1446418,7 @@
   "created_at": "2026-12-02T20:32:26Z",
   "discovered_at": "2026-12-05T18:54:51+00:00",
   "status": "analysed",
-  "authenticity": "unchecked",
+  "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -1446414,7 +1446428,9 @@
   "platform": "twitch",
   "account_url": "",
   "clip_url": "https://www.twitch.tv/vicens/clip/SilkyZealousKoalaStrawBeary--lfCVkEoYXE_bA7g",
-  "authenticity_evidence": [],
+  "authenticity_evidence": [
+   "Frame sheet reviewed 2026-12-06"
+  ],
   "category": "VIRAL MOMENTS & CHAOS",
   "subcategory": "",
   "description": "Poca aura",
@@ -1446434,7 +1446450,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-06T17:45:23+00:00",
+  "updated_at": "2026-12-06T19:14:48+00:00",
   "seen_at": "2026-12-06T18:24:11+00:00",
   "radar": {
    "momentum": 2.7,
@@ -1446482,12 +1446498,12 @@
     "french_relevance": "heuristic",
     "category": "heuristic",
     "source_quality": "measured",
-    "originality": "not_assessed",
-    "storytelling": "not_assessed"
+    "originality": "review",
+    "storytelling": "review"
    },
    "coverage": 0.86,
    "model": "v2.0",
-   "reviewed": false
+   "reviewed": true
   },
   "analysis": {
    "start": 27.5,
@@ -1446571,14 +1446587,14 @@
    "series": "ALERTE LEONIDA",
    "category": "VIRAL MOMENTS & CHAOS",
    "hooks": [
-    "WATCH UNTIL THE END",
-    "TOTAL CHAOS IN LEONIDA",
-    "HE SHOULD NEVER HAVE DONE THAT"
+    "CAN HE SWIM AWAY FROM THE POLICE CAR?",
+    "WHERE DOES THIS CANAL ESCAPE END?",
+    "BIKE OR WATER: WHICH SAVES HIM?"
    ],
-   "best_hook": "WATCH UNTIL THE END",
-   "title": "WATCH UNTIL THE END 😱 GTA 6",
-   "description": "A moment spotted live in GTA 6. Creator: @vicens (Twitch).",
-   "caption": "WATCH UNTIL THE END 😱 Rate this moment out of 10 👇 🎥 @vicens #GTA6 #GTAVI #fyp",
+   "best_hook": "CAN HE SWIM AWAY FROM THE POLICE CAR?",
+   "title": "CAN HE SWIM AWAY FROM THE POLICE CAR? 😱 GTA 6",
+   "description": "A rider on a green motorbike flees a police car, drops into a canal, swims along the wall and climbs out with a bag. Creator: @vicens (Twitch).",
+   "caption": "CAN HE SWIM AWAY FROM THE POLICE CAR? 😱 Rate this moment out of 10 👇 🎥 @vicens #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "Rate this moment out of 10",
    "editing": [
@@ -1446597,10 +1446613,11 @@
     ],
     "tiktok": []
    },
-   "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
+   "needs_review": null
   },
   "analysed_at": "2026-12-06T17:34:58+00:00",
-  "viral_potential": 7.69
+  "viral_potential": 7.69,
+  "category_reviewed": true
  },
  "tw-CheerfulGlutenFreeFishNerfRedBlaster-fL4_FtakuDgBB8eA": {
   "id": "tw-CheerfulGlutenFreeFishNerfRedBlaster-fL4_FtakuDgBB8eA",
@@ -1471755,7 +1471772,7 @@
   "created_at": "2026-12-05T14:10:54Z",
   "discovered_at": "2026-12-05T20:52:22+00:00",
   "status": "analysed",
-  "authenticity": "unchecked",
+  "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -1471765,7 +1471782,9 @@
   "platform": "twitch",
   "account_url": "",
   "clip_url": "https://www.twitch.tv/kwoli/clip/ToughCarefulScorpionThunBeast-vj8xGBykfuZ9CPlv",
-  "authenticity_evidence": [],
+  "authenticity_evidence": [
+   "Frame sheet reviewed 2026-12-06"
+  ],
   "category": "RACING & VEHICLES",
   "subcategory": "",
   "description": "Kwoli's Dirt Bike Jump Ends in a Crash | GTA VI",
@@ -1471785,7 +1471804,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-05T23:41:17+00:00",
+  "updated_at": "2026-12-06T19:14:52+00:00",
   "seen_at": "2026-12-06T18:24:11+00:00",
   "radar": {
    "momentum": 3.2,
@@ -1471817,14 +1471836,14 @@
    "entertainment": 6.2,
    "emotion": 9.0,
    "replayability": 8.5,
-   "share_potential": 5.8,
+   "share_potential": 6.0,
    "clarity": 10.0,
    "french_relevance": 4.0,
    "category": 7.0,
    "source_quality": 9.4,
    "originality": null,
    "storytelling": null,
-   "total": 7.59,
+   "total": 7.61,
    "method": {
     "first_second": "measured",
     "hook_potential": "heuristic",
@@ -1471836,12 +1471855,12 @@
     "french_relevance": "heuristic",
     "category": "heuristic",
     "source_quality": "measured",
-    "originality": "not_assessed",
-    "storytelling": "not_assessed"
+    "originality": "review",
+    "storytelling": "review"
    },
    "coverage": 0.86,
    "model": "v2.0",
-   "reviewed": false
+   "reviewed": true
   },
   "analysis": {
    "start": 26.5,
@@ -1471915,14 +1471934,14 @@
    "series": "LE BANC D'ESSAI",
    "category": "RACING & VEHICLES",
    "hooks": [
-    "THIS VEHICLE IS OUT OF CONTROL",
-    "HOLD ON TIGHT",
-    "COULD YOU HAVE AVOIDED THAT?"
+    "WHO WINS THIS DIRT BIKE JUMP?",
+    "WHAT HAPPENS TO THE QUAD AT THE TOP?",
+    "BIKE OR ATV: WHO LANDS FIRST?"
    ],
-   "best_hook": "THIS VEHICLE IS OUT OF CONTROL",
-   "title": "THIS VEHICLE IS OUT OF CONTROL 😱 GTA 6",
-   "description": "A moment spotted live in GTA 6. Creator: @kwoli (Twitch).",
-   "caption": "THIS VEHICLE IS OUT OF CONTROL 😱 What would you have done? Tell us below 👇 🎥 @kwoli #GTA6 #GTAVI #fyp",
+   "best_hook": "WHO WINS THIS DIRT BIKE JUMP?",
+   "title": "WHO WINS THIS DIRT BIKE JUMP? 😱 GTA 6",
+   "description": "A rider launches off a dirt jump among other bikes and quads and crashes into an ATV. Creator: @kwoli (Twitch).",
+   "caption": "WHO WINS THIS DIRT BIKE JUMP? 😱 What would you have done? Tell us below 👇 🎥 @kwoli #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "What would you have done? Tell us below",
    "editing": [
@@ -1471941,10 +1471960,11 @@
     ],
     "tiktok": []
    },
-   "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
+   "needs_review": null
   },
   "analysed_at": "2026-12-05T22:50:55+00:00",
-  "viral_potential": 7.59
+  "viral_potential": 7.61,
+  "category_reviewed": true
  },
  "tw-PoisedPoorKimchiBabyRage-cF6Kd1VqriVeNcYa": {
   "id": "tw-PoisedPoorKimchiBabyRage-cF6Kd1VqriVeNcYa",
@@ -1480569,7 +1480589,7 @@
   "created_at": "2026-12-03T04:02:08Z",
   "discovered_at": "2026-12-05T22:23:09+00:00",
   "status": "analysed",
-  "authenticity": "unchecked",
+  "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -1480579,7 +1480599,9 @@
   "platform": "twitch",
   "account_url": "",
   "clip_url": "https://www.twitch.tv/plug/clip/ThankfulNaiveKiwiDansGame-44FHgbgr4thNoGNj",
-  "authenticity_evidence": [],
+  "authenticity_evidence": [
+   "Frame sheet reviewed 2026-12-06"
+  ],
   "category": "VIRAL MOMENTS & CHAOS",
   "subcategory": "",
   "description": "🌴 GTA 6 ON 120 FPS 🎄 | ☃️ Chapter 4 72% ✨| 🎄PLUGMAS 🎁",
@@ -1480599,7 +1480621,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-06T13:34:29+00:00",
+  "updated_at": "2026-12-06T19:14:52+00:00",
   "seen_at": "2026-12-06T18:24:11+00:00",
   "radar": {
    "momentum": 3.2,
@@ -1480628,14 +1480650,14 @@
    "entertainment": 6.1,
    "emotion": 7.2,
    "replayability": 8.5,
-   "share_potential": 4.9,
+   "share_potential": 5.0,
    "clarity": 10.0,
    "french_relevance": 5.0,
    "category": 8.0,
    "source_quality": 9.0,
    "originality": null,
    "storytelling": null,
-   "total": 7.57,
+   "total": 7.58,
    "method": {
     "first_second": "measured",
     "hook_potential": "heuristic",
@@ -1480647,12 +1480669,12 @@
     "french_relevance": "heuristic",
     "category": "heuristic",
     "source_quality": "measured",
-    "originality": "not_assessed",
-    "storytelling": "not_assessed"
+    "originality": "review",
+    "storytelling": "review"
    },
    "coverage": 0.86,
    "model": "v2.0",
-   "reviewed": false
+   "reviewed": true
   },
   "analysis": {
    "start": 5.0,
@@ -1480756,14 +1480778,14 @@
    "series": "ALERTE LEONIDA",
    "category": "VIRAL MOMENTS & CHAOS",
    "hooks": [
-    "WATCH UNTIL THE END",
-    "TOTAL CHAOS IN LEONIDA",
-    "HE SHOULD NEVER HAVE DONE THAT"
+    "WHY IS HE ON TOP OF THIS TAXI?",
+    "HOW LONG CAN HE HOLD ON TO THE TAXI?",
+    "TAXI OR PEDESTRIAN: WHO GIVES UP?"
    ],
-   "best_hook": "WATCH UNTIL THE END",
-   "title": "WATCH UNTIL THE END 😱 GTA 6",
-   "description": "A moment spotted live in GTA 6. Creator: @plug (Twitch).",
-   "caption": "WATCH UNTIL THE END 😱 Subscribe for the next file 👇 🎥 @plug #GTA6 #GTAVI #fyp",
+   "best_hook": "WHY IS HE ON TOP OF THIS TAXI?",
+   "title": "WHY IS HE ON TOP OF THIS TAXI? 😱 GTA 6",
+   "description": "A man jumps onto a yellow taxi in traffic and rides on its hood down the street. Creator: @plug (Twitch).",
+   "caption": "WHY IS HE ON TOP OF THIS TAXI? 😱 Subscribe for the next file 👇 🎥 @plug #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "Subscribe for the next file",
    "editing": [
@@ -1480785,10 +1480807,11 @@
      "METAMORPHOSIS - INTERWORLD"
     ]
    },
-   "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
+   "needs_review": null
   },
   "analysed_at": "2026-12-06T13:22:40+00:00",
-  "viral_potential": 7.57
+  "viral_potential": 7.58,
+  "category_reviewed": true
  },
  "tw-EntertainingFaithfulQuailImGlitch-1exNaKq7ZvcIsMec": {
   "id": "tw-EntertainingFaithfulQuailImGlitch-1exNaKq7ZvcIsMec",
@@ -1504339,7 +1504362,7 @@
   "duration": 51.1,
   "created_at": "2026-12-05T15:59:25Z",
   "discovered_at": "2026-12-06T01:53:58+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1504369,8 +1504392,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-06T03:53:37+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-06T19:14:50+00:00",
   "seen_at": "2026-12-06T18:24:11+00:00",
   "radar": {
    "momentum": 6.3,
@@ -1504548,7 +1504571,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-06T03:05:37+00:00",
-  "viral_potential": 7.59
+  "viral_potential": 7.59,
+  "manual_state": true
  },
  "tw-FineMistyCheeseMau5-LVNbHos_FXKcVadm": {
   "id": "tw-FineMistyCheeseMau5-LVNbHos_FXKcVadm",
@@ -1533815,7 +1533839,7 @@
   "duration": 55,
   "created_at": "2026-12-01T00:36:30Z",
   "discovered_at": "2026-12-06T02:55:04+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1533845,8 +1533869,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-06T13:34:29+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-06T19:14:51+00:00",
   "seen_at": "2026-12-06T18:24:11+00:00",
   "radar": {
    "momentum": 3.1,
@@ -1534097,7 +1534121,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-06T13:23:10+00:00",
-  "viral_potential": 7.57
+  "viral_potential": 7.57,
+  "manual_state": true
  },
  "tw-ExpensiveBoringLyrebirdMVGame-2GFYRzTJVnrfaPhc": {
   "id": "tw-ExpensiveBoringLyrebirdMVGame-2GFYRzTJVnrfaPhc",
@@ -1562100,7 +1562125,7 @@
   "duration": 39.3,
   "created_at": "2026-12-06T00:31:07Z",
   "discovered_at": "2026-12-06T07:52:21+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1562130,8 +1562155,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-06T09:39:05+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-06T19:14:50+00:00",
   "seen_at": "2026-12-06T18:24:11+00:00",
   "radar": {
    "momentum": 2.8,
@@ -1562362,7 +1562387,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-06T09:04:33+00:00",
-  "viral_potential": 7.59
+  "viral_potential": 7.59,
+  "manual_state": true
  },
  "tw-AntsyPatientGiraffeFunRun-g8FvyOHc-LeY1fSB": {
   "id": "tw-AntsyPatientGiraffeFunRun-g8FvyOHc-LeY1fSB",
@@ -1582480,7 +1582506,7 @@
   "duration": 30,
   "created_at": "2026-12-01T16:00:24Z",
   "discovered_at": "2026-12-06T08:54:37+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1582510,8 +1582536,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:45:23+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-06T19:14:46+00:00",
   "seen_at": "2026-12-06T18:24:11+00:00",
   "radar": {
    "momentum": 2.7,
@@ -1582694,7 +1582720,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-06T17:37:16+00:00",
-  "viral_potential": 7.83
+  "viral_potential": 7.83,
+  "manual_state": true
  },
  "tw-PoliteGlamorousTardigradePeteZarollTie-Yh_sIDYO3mcF80J1": {
   "id": "tw-PoliteGlamorousTardigradePeteZarollTie-Yh_sIDYO3mcF80J1",
@@ -1599090,7 +1599117,7 @@
   "created_at": "2026-12-06T03:32:40Z",
   "discovered_at": "2026-12-06T10:55:08+00:00",
   "status": "analysed",
-  "authenticity": "unchecked",
+  "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -1599100,8 +1599127,10 @@
   "platform": "twitch",
   "account_url": "",
   "clip_url": "https://www.twitch.tv/koragi_ch/clip/MoldyCalmMoonCharlieBitMe-3V3FVZbJRyq5lqxd",
-  "authenticity_evidence": [],
-  "category": "VIRAL MOMENTS & CHAOS",
+  "authenticity_evidence": [
+   "Frame sheet reviewed 2026-12-06"
+  ],
+  "category": "RACING & VEHICLES",
   "subcategory": "",
   "description": "Victory is (un)secured. (She won)",
   "editorial_notes": "",
@@ -1599120,7 +1599149,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-06T13:34:29+00:00",
+  "updated_at": "2026-12-06T19:14:52+00:00",
   "seen_at": "2026-12-06T18:24:11+00:00",
   "radar": {
    "momentum": 2.7,
@@ -1599148,14 +1599177,14 @@
    "entertainment": 6.9,
    "emotion": 4.8,
    "replayability": 8.0,
-   "share_potential": 5.8,
+   "share_potential": 5.9,
    "clarity": 10.0,
    "french_relevance": 6.5,
-   "category": 8.0,
+   "category": 7.0,
    "source_quality": 10.0,
    "originality": null,
    "storytelling": null,
-   "total": 7.58,
+   "total": 7.54,
    "method": {
     "first_second": "measured",
     "hook_potential": "heuristic",
@@ -1599167,12 +1599196,12 @@
     "french_relevance": "heuristic",
     "category": "heuristic",
     "source_quality": "measured",
-    "originality": "not_assessed",
-    "storytelling": "not_assessed"
+    "originality": "review",
+    "storytelling": "review"
    },
    "coverage": 0.86,
    "model": "v2.0",
-   "reviewed": false
+   "reviewed": true
   },
   "analysis": {
    "start": 17.0,
@@ -1599225,17 +1599254,17 @@
   },
   "brief": {
    "treatment": "ACTION_CUT",
-   "series": "ALERTE LEONIDA",
-   "category": "VIRAL MOMENTS & CHAOS",
+   "series": "LE BANC D'ESSAI",
+   "category": "RACING & VEHICLES",
    "hooks": [
-    "WATCH UNTIL THE END",
-    "TOTAL CHAOS IN LEONIDA",
-    "HE SHOULD NEVER HAVE DONE THAT"
+    "WHICH TRUCK ROLLS FIRST ON THIS ROAD?",
+    "WHO SURVIVES THIS OFF-ROAD CONVOY?",
+    "BLUE TRUCK OR RED TRUCK: WHO WINS?"
    ],
-   "best_hook": "WATCH UNTIL THE END",
-   "title": "WATCH UNTIL THE END 😱 GTA 6",
-   "description": "A moment spotted live in GTA 6. Creator: @koragi_ch (Twitch).",
-   "caption": "WATCH UNTIL THE END 😱 Had you seen it already? Answer below 👇 🎥 @koragi_ch #GTA6 #GTAVI #fyp",
+   "best_hook": "WHICH TRUCK ROLLS FIRST ON THIS ROAD?",
+   "title": "WHICH TRUCK ROLLS FIRST ON THIS ROAD? 😱 GTA 6",
+   "description": "Off-road trucks race along a country road and one truck rolls over near the others. Creator: @koragi_ch (Twitch).",
+   "caption": "WHICH TRUCK ROLLS FIRST ON THIS ROAD? 😱 Had you seen it already? Answer below 👇 🎥 @koragi_ch #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "Had you seen it already? Answer below",
    "editing": [
@@ -1599257,11 +1599286,12 @@
      "METAMORPHOSIS - INTERWORLD"
     ]
    },
-   "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
+   "needs_review": null
   },
   "analysed_at": "2026-12-06T12:59:56+00:00",
-  "viral_potential": 7.58,
-  "views_per_hour_recent": 0.0
+  "viral_potential": 7.54,
+  "views_per_hour_recent": 0.0,
+  "category_reviewed": true
  },
  "tw-SmallRelatedSproutKevinTurtle-YBI-SAGAQWk4Sy8O": {
   "id": "tw-SmallRelatedSproutKevinTurtle-YBI-SAGAQWk4Sy8O",
@@ -1624054,7 +1624084,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-06T15:25:51+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1624100,8 +1624130,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:45:23+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-06T19:14:45+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 23.9,
@@ -1624354,7 +1624384,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-06T16:53:19+00:00",
-  "viral_potential": 7.3
+  "viral_potential": 7.3,
+  "manual_state": true
  },
  "clip_01M95X5QGXTVGTSBNC2GCERGP0": {
   "id": "clip_01M95X5QGXTVGTSBNC2GCERGP0",
@@ -1629270,7 +1629301,7 @@
   "duration": 39,
   "created_at": "2026-12-06T08:57:58Z",
   "discovered_at": "2026-12-06T16:26:07+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1629300,8 +1629331,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:45:23+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-06T19:14:48+00:00",
   "seen_at": "2026-12-06T18:24:11+00:00",
   "radar": {
    "momentum": 3.5,
@@ -1629472,7 +1629503,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-06T17:03:19+00:00",
-  "viral_potential": 7.71
+  "viral_potential": 7.71,
+  "manual_state": true
  },
  "tw-HilariousAstuteShieldBlargNaut-aJsJNf5JxK2t1o-K": {
   "id": "tw-HilariousAstuteShieldBlargNaut-aJsJNf5JxK2t1o-K",
@@ -1631398,7 +1631430,7 @@
   "duration": 30,
   "created_at": "2026-12-05T23:11:44Z",
   "discovered_at": "2026-12-06T16:26:07+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1631428,8 +1631460,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:45:23+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-06T19:14:49+00:00",
   "seen_at": "2026-12-06T18:24:11+00:00",
   "radar": {
    "momentum": 2.2,
@@ -1631646,7 +1631678,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-06T17:11:52+00:00",
-  "viral_potential": 7.66
+  "viral_potential": 7.66,
+  "manual_state": true
  },
  "tw-EnergeticTransparentWaffleThisIsSparta-GrBz67SOJiqonQ8T": {
   "id": "tw-EnergeticTransparentWaffleThisIsSparta-GrBz67SOJiqonQ8T",
@@ -1635848,7 +1635881,7 @@
   "is_mature": true,
   "discovered_at": "2026-12-06T16:27:38+00:00",
   "status": "analysed",
-  "authenticity": "category_only",
+  "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -1635874,7 +1635907,8 @@
   "account_url": "https://kick.com/oblaet",
   "clip_url": "https://clips.kick.com/clips/58/clip_01M962J3K1VPBWKPAF85RQC03Q/playlist.m3u8",
   "authenticity_evidence": [
-   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)"
+   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)",
+   "Frame sheet reviewed 2026-12-06"
   ],
   "category": "MAP & SECRET DISCOVERIES",
   "subcategory": "map_secrets, english_secrets",
@@ -1635895,7 +1635929,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-06T17:45:23+00:00",
+  "updated_at": "2026-12-06T19:14:45+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 13.1,
@@ -1635931,12 +1635965,12 @@
     "french_relevance": "heuristic",
     "category": "heuristic",
     "source_quality": "measured",
-    "originality": "not_assessed",
-    "storytelling": "not_assessed"
+    "originality": "review",
+    "storytelling": "review"
    },
    "coverage": 0.86,
    "model": "v2.0",
-   "reviewed": false
+   "reviewed": true
   },
   "analysis": {
    "start": 15.5,
@@ -1636011,14 +1636045,14 @@
    "series": "DOSSIER LEONIDA",
    "category": "MAP & SECRET DISCOVERIES",
    "hooks": [
-    "YOU MISSED THIS",
-    "LOOK CLOSELY AT THIS PLACE",
-    "WHAT IS THAT DOING THERE?"
+    "WHO LEFT DUCKS ON THIS ROOFTOP?",
+    "WHAT IS HIDDEN ON THIS AC UNIT?",
+    "DUCKS OR EASTER EGG: WHICH IS IT?"
    ],
-   "best_hook": "YOU MISSED THIS",
-   "title": "YOU MISSED THIS 😱 GTA 6",
-   "description": "A moment spotted live in GTA 6. Creator: @oblaet (Kick).",
-   "caption": "YOU MISSED THIS 😱 Had you seen it already? Answer below 👇 🎥 @oblaet #GTA6 #GTAVI #fyp",
+   "best_hook": "WHO LEFT DUCKS ON THIS ROOFTOP?",
+   "title": "WHO LEFT DUCKS ON THIS ROOFTOP? 😱 GTA 6",
+   "description": "A group of rubber ducks and a small toy figure sit on a rooftop air-conditioning unit while the player stands beside it. Creator: @oblaet (Kick).",
+   "caption": "WHO LEFT DUCKS ON THIS ROOFTOP? 😱 Had you seen it already? Answer below 👇 🎥 @oblaet #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "Had you seen it already? Answer below",
    "editing": [
@@ -1636037,10 +1636071,11 @@
     ],
     "tiktok": []
    },
-   "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
+   "needs_review": null
   },
   "analysed_at": "2026-12-06T16:54:11+00:00",
-  "viral_potential": 6.83
+  "viral_potential": 6.83,
+  "category_reviewed": true
  },
  "clip_01M962HPXPSA6YCBT7M9M7QCKY": {
   "id": "clip_01M962HPXPSA6YCBT7M9M7QCKY",
