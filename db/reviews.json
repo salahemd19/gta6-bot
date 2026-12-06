@@ -7226,5 +7226,286 @@
   "verdict": "reject",
   "reason": "nudity/sexual, facecam, menu, calm, violence or unclear",
   "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-608044e9c9": {
+  "verdict": "reject",
+  "reason": "cutscene and facecam",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-e230b0cffc": {
+  "verdict": "reject",
+  "reason": "calm, dark indoor, facecam",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-9f07424ab8": {
+  "verdict": "reject",
+  "reason": "calm riding, facecam",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-eb51ca3124": {
+  "verdict": "reject",
+  "reason": "calm sniper scope, nothing happens",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-f25725f0af": {
+  "verdict": "reject",
+  "reason": "dark, calm driving",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-f293f2b0dc": {
+  "verdict": "reject",
+  "reason": "calm walking indoors",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-56c122a4d9": {
+  "verdict": "reject",
+  "reason": "calm driving, avatar overlay",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-32563eb668": {
+  "verdict": "reject",
+  "reason": "calm driving",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-8ee434f8f5": {
+  "verdict": "reject",
+  "reason": "nudity/sexual",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-6a52848e25": {
+  "verdict": "reject",
+  "reason": "calm shop, weapons",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-add1793421": {
+  "verdict": "reject",
+  "reason": "calm race driving",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-b584d6467c": {
+  "verdict": "reject",
+  "reason": "nothing clear happens, facecam",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-b21f94d9ec": {
+  "verdict": "reject",
+  "reason": "gore, gunfire, weapons",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-45cfd288db": {
+  "verdict": "reject",
+  "reason": "calm walking, facecam",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-5ad3e30753": {
+  "verdict": "reject",
+  "reason": "calm driving",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-7d072c25c4": {
+  "verdict": "reject",
+  "reason": "not GTA 6, mobile shooter footage",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-265d1d5bc2": {
+  "verdict": "keep",
+  "action_en": "A red sports car drives on a freeway, hits a truck and bursts into flames, then the screen shows WASTED.",
+  "hooks_en": [
+   "WHAT HIT THE RED SPORTS CAR?",
+   "FREEWAY TRUCK OR FERRARI: WHO LOSES?",
+   "WHY IS THE CAR ON FIRE?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 7,
+  "window": [
+   9.0,
+   16.0
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": true,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-c569b4d5c9": {
+  "verdict": "keep",
+  "action_en": "A jet ski rider speeds across a harbor, falls into the water, and someone climbs onto a jet ski.",
+  "hooks_en": [
+   "WHO TOOK THE JET SKI?",
+   "JET SKI OR SWIM: WHO WINS?",
+   "WHAT HAPPENED IN THE HARBOR?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 5,
+  "window": [
+   20.0,
+   27.0
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-e420116698": {
+  "verdict": "keep",
+  "action_en": "A cyclist rides over a dirt road, hits a barrier and tumbles to the ground.",
+  "hooks_en": [
+   "WHAT STOPPED THE BIKE?",
+   "BIKE OR BARRIER: WHO WINS?",
+   "WHY DID THE RIDER FLY?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 6,
+  "window": [
+   7.5,
+   14.0
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-10c0da46e2": {
+  "verdict": "keep",
+  "action_en": "A burning green truck and parked cars explode near a gas station while a woman runs past an ATM.",
+  "hooks_en": [
+   "WHAT BLEW UP AT THE GAS STATION?",
+   "CAN SHE OUTRUN THE FIRE?",
+   "WHO SET THE TRUCK ON FIRE?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 6,
+  "window": [
+   16.0,
+   22.5
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": true,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-71aa7c159f": {
+  "verdict": "keep",
+  "action_en": "A rider on a motorbike goes down on a bridge road and ends up on the asphalt beside a pickup truck.",
+  "hooks_en": [
+   "WHAT HAPPENED TO THE BIKER?",
+   "BIKER OR PICKUP: WHO WINS?",
+   "WHY DID THE BIKE GO DOWN?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 6,
+  "window": [
+   13.0,
+   20.0
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-42834dc750": {
+  "verdict": "keep",
+  "action_en": "A silver sports car drifts along a coastal road, ends upside down in the water, and the driver runs away.",
+  "hooks_en": [
+   "WHERE DID THE CAR END UP?",
+   "DRIFT OR CRASH: WHAT WON?",
+   "WHO FLIPPED THE SPORTS CAR?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 6,
+  "window": [
+   17.0,
+   24.0
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-4a6740160a": {
+  "verdict": "keep",
+  "action_en": "A motorcyclist rides along a highway, crashes onto the grass and the screen shows the wasted message.",
+  "hooks_en": [
+   "WHY DID THE BIKER CRASH?",
+   "BIKE OR GRASS: WHO WINS?",
+   "WHAT WAS ON THE ROAD?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 5,
+  "window": [
+   1.0,
+   7.5
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-46a74a44bb": {
+  "verdict": "keep",
+  "action_en": "An elderly rider on a pink mobility scooter rolls down a residential street and a person ends up lying on the road.",
+  "hooks_en": [
+   "WHO IS ON THE PINK SCOOTER?",
+   "SCOOTER OR CAR: WHO WINS?",
+   "WHY IS SOMEONE ON THE ROAD?"
+  ],
+  "category": "LEONIDA LIFE & DETAILS",
+  "strength": 5,
+  "window": [
+   42.5,
+   49.0
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-06"
  }
 }
