@@ -89,12 +89,15 @@ def job_produce():
     made = []
     # the owner's pillar mix: every video comes from ONE pillar, and the pillar used least in the videos made so far
     # (posted, queued or just produced) goes first, so no pillar takes over the channel
-    seen = {}
+    seen, waiting = {}, {}
     for i in P.load(P.MANIFEST, []):  # only videos that went out or are waiting: rejected/retired ones do not count
-        if all(str(i.get(p, "")).startswith(("rejected", "retired", "deleted")) for p in P.PLATFORMS):
+        st = [str(i.get(p, "")) for p in P.PLATFORMS]
+        if all(x.startswith(("rejected", "retired", "deleted")) for x in st):
             continue
         cat = i.get("category") or i.get("type")
         seen[cat] = seen.get(cat, 0) + 1
+        if not any(x.startswith("posted") for x in st):  # made but not out yet (awaiting approval, scheduled, ...)
+            waiting[cat] = waiting.get(cat, 0) + 1
     # the owner's rule: all six pillars rotate. A pillar already ahead of the least-used one by more than max_pillar_lead
     # videos is paused (nothing is produced from it) until the others catch up, even when its footage is the only footage ready.
     six = ["RACING & VEHICLES", "MAP & SECRET DISCOVERIES", "VIRAL MOMENTS & CHAOS", "CHALLENGES & EXPERIMENTS",
@@ -102,6 +105,8 @@ def job_produce():
     floor = min(seen.get(k, 0) for k in six)
     lead = conf.get("max_pillar_lead", 2)
     paused = {k for k in six if seen.get(k, 0) - floor > lead}
+    # owner, 6 Dec: at most one unposted video per pillar, so one pillar never stacks up in the approval queue
+    paused |= {k for k in six if waiting.get(k, 0) >= conf.get("max_waiting_per_pillar", 1)}
     for _ in range(conf["max_videos_per_run"]):
         best = None
         for cat in sorted({c["category"] for c in ready if c["category"] not in paused}, key=lambda k: (seen.get(k, 0), k or "")):
@@ -118,6 +123,7 @@ def job_produce():
             break
         pick = best[1]
         seen[best[0]] = seen.get(best[0], 0) + 1
+        paused.add(best[0])  # never two from the same pillar in one run
         media = ROOT.parent / "kickclips"
         # owner, 5 Dec: no more "Top 3" rankings. One strong moment per video, from one pillar.
         ordered = pick if conf.get("format") == "single" else factory.countdown(pick)
@@ -132,8 +138,9 @@ def job_produce():
         ready = [c for c in ready if c not in pick]
     if made:
         return f"produced {', '.join(made)}"
-    return (f"waiting: {len(ready)} approved clips ready from {len({c['creator'] for c in ready})} creators; "
-            f"{conf['min_clips']} clips from different creators needed")
+    free = sorted({c["category"] for c in ready} - paused)
+    return (f"nothing to make: pillars with an unposted video or too far ahead are paused ({', '.join(sorted(paused))}); "
+            f"approved footage only for {', '.join(free) or 'paused pillars'}")
 
 
 def job_calendar():
