@@ -7026,5 +7026,205 @@
   "verdict": "reject",
   "reason": "not clear safe action: facecam/violence/calm/menu/nudity or unclear",
   "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-0cc49f3b3b": {
+  "verdict": "reject",
+  "reason": "nudity/sexual, facecam, menu, calm, violence or unclear",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-994531a144": {
+  "verdict": "reject",
+  "reason": "nudity/sexual, facecam, menu, calm, violence or unclear",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-8df1838e5b": {
+  "verdict": "keep",
+  "action_en": "A rider on a motorbike goes down on a road, a person is thrown through the air, and a woman nearby ends up beside a pile of leaves.",
+  "hooks_en": [
+   "WHAT HAPPENED TO THE BIKER?",
+   "WHY DID THE BIKE GO DOWN?",
+   "BIKER OR LEAVES: WHO WINS?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 6,
+  "window": [
+   5.0,
+   11.5
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-d2d37abe24": {
+  "verdict": "reject",
+  "reason": "nudity/sexual, facecam, menu, calm, violence or unclear",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-3f6b434540": {
+  "verdict": "reject",
+  "reason": "nudity/sexual, facecam, menu, calm, violence or unclear",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-3796712bfe": {
+  "verdict": "reject",
+  "reason": "nudity/sexual, facecam, menu, calm, violence or unclear",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-2875a9110b": {
+  "verdict": "reject",
+  "reason": "nudity/sexual, facecam, menu, calm, violence or unclear",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-70979d4aff": {
+  "verdict": "keep",
+  "action_en": "Jet skis cruise toward a yacht, then a speedboat bursts into flames on the water and someone is flung through the air.",
+  "hooks_en": [
+   "WHAT HIT THE ORANGE BOAT?",
+   "WHO SURVIVES THE JET SKI RIDE?",
+   "WAS THE YACHT THE TARGET?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 6,
+  "window": [
+   16.5,
+   23.0
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": true,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-bf160bf577": {
+  "verdict": "reject",
+  "reason": "nudity/sexual, facecam, menu, calm, violence or unclear",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-e5a79e99d3": {
+  "verdict": "reject",
+  "reason": "nudity/sexual, facecam, menu, calm, violence or unclear",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-7ceb47c93a": {
+  "verdict": "keep",
+  "action_en": "A pickup truck drops through a railway bridge and tumbles and flips inside the steel structure.",
+  "hooks_en": [
+   "THE TRUCK DID WHAT TO THE BRIDGE?",
+   "CAN A PICKUP SURVIVE THIS BRIDGE?",
+   "TRUCK OR BRIDGE: WHO BREAKS FIRST?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   0.0,
+   8.0
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-fa74f152b8": {
+  "verdict": "reject",
+  "reason": "nudity/sexual, facecam, menu, calm, violence or unclear",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-dbb1374ff2": {
+  "verdict": "reject",
+  "reason": "nudity/sexual, facecam, menu, calm, violence or unclear",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-43b3fe15b9": {
+  "verdict": "reject",
+  "reason": "nudity/sexual, facecam, menu, calm, violence or unclear",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-e7f87262df": {
+  "verdict": "reject",
+  "reason": "nudity/sexual, facecam, menu, calm, violence or unclear",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-ab6e60d49f": {
+  "verdict": "reject",
+  "reason": "nudity/sexual, facecam, menu, calm, violence or unclear",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-9e10588d6d": {
+  "verdict": "reject",
+  "reason": "nudity/sexual, facecam, menu, calm, violence or unclear",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-682f24e88d": {
+  "verdict": "reject",
+  "reason": "nudity/sexual, facecam, menu, calm, violence or unclear",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-63cfddf639": {
+  "verdict": "reject",
+  "reason": "nudity/sexual, facecam, menu, calm, violence or unclear",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-7bd4bfd175": {
+  "verdict": "keep",
+  "action_en": "A car flips and rolls across a highway, then a woman in a blue dress runs away down the road.",
+  "hooks_en": [
+   "HOW DID THIS CAR END UP FLIPPED?",
+   "WHO WAS DRIVING THIS CAR?",
+   "WHY IS SHE RUNNING FROM THE CAR?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 6,
+  "window": [
+   0.5,
+   8.0
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-37cb812872": {
+  "verdict": "reject",
+  "reason": "nudity/sexual, facecam, menu, calm, violence or unclear",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-131f1e64b9": {
+  "verdict": "reject",
+  "reason": "nudity/sexual, facecam, menu, calm, violence or unclear",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-86e56919af": {
+  "verdict": "reject",
+  "reason": "nudity/sexual, facecam, menu, calm, violence or unclear",
+  "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-4fd7abc5ca": {
+  "verdict": "reject",
+  "reason": "nudity/sexual, facecam, menu, calm, violence or unclear",
+  "by": "Cloud Claude review 2026-12-06"
  }
 }
