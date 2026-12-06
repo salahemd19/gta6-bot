@@ -2,25 +2,25 @@
  "jobs": {
   "approvals": {
    "failures": 0,
-   "last_ok": "2026-12-06T17:04:48+00:00",
+   "last_ok": "2026-12-06T18:00:09+00:00",
    "result": "no new decision",
    "error": null
   },
   "produce": {
    "failures": 0,
-   "last_ok": "2026-12-06T14:20:05+00:00",
-   "result": "waiting: 38 approved clips ready from 35 creators; 3 clips from different creators needed",
+   "last_ok": "2026-12-06T18:00:50+00:00",
+   "result": "nothing to make: pillars with an unposted video or too far ahead are paused (CHALLENGES & EXPERIMENTS, LEONIDA LIFE & DETAILS, MAP & SECRET DISCOVERIES, RACING & VEHICLES, VIRAL MOMENTS & CHAOS); approved footage only for paused pillars",
    "error": null
   },
   "calendar": {
    "failures": 0,
-   "last_ok": "2026-12-06T17:05:12+00:00",
+   "last_ok": "2026-12-06T18:00:46+00:00",
    "result": "youtube 0/2 today | tiktok 0/2 today",
    "error": null
   },
   "analytics_collect": {
    "failures": 0,
-   "last_ok": "2026-12-06T17:05:15+00:00",
+   "last_ok": "2026-12-06T18:00:49+00:00",
    "result": "98 YouTube readings; 1 new retention readings (TikTok needs a CSV import)",
    "error": null
   },
@@ -32,25 +32,25 @@
   },
   "reviews": {
    "failures": 0,
-   "last_ok": "2026-12-06T17:05:12+00:00",
+   "last_ok": "2026-12-06T18:00:46+00:00",
    "result": "no new verdict",
    "error": null
   },
   "post_buffer": {
    "failures": 0,
-   "last_ok": "2026-12-06T17:05:13+00:00",
+   "last_ok": "2026-12-06T18:00:47+00:00",
    "result": "scheduled nothing; confirmed nothing",
    "error": null
   },
   "verify_youtube": {
    "failures": 0,
-   "last_ok": "2026-12-06T17:05:13+00:00",
+   "last_ok": "2026-12-06T18:00:47+00:00",
    "result": "nothing to verify",
    "error": null
   },
   "monitor": {
    "failures": 0,
-   "last_ok": "2026-12-06T17:05:15+00:00",
+   "last_ok": "2026-12-06T18:00:49+00:00",
    "result": "0 checks; alerts: none; unexpected state changes: 0",
    "error": null
   },
@@ -66,31 +66,31 @@
    "name": "Discovery radar",
    "health": "ok",
    "age_h": 0.6,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47673114370"
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47679163734"
   },
   "engine.yml": {
    "name": "Ingest and analysis",
    "health": "ok",
-   "age_h": 0.2,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47663441363"
+   "age_h": 1.2,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47675453595"
   },
   "backup.yml": {
    "name": "Database backup",
    "health": "ok",
-   "age_h": 13.1,
+   "age_h": 14.0,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47606151473"
   },
   "post.yml": {
    "name": "Publisher",
    "health": "ok",
-   "age_h": 0.3,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47675323537"
+   "age_h": 0.2,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47681113676"
   },
   "telegram.yml": {
    "name": "Telegram approvals",
    "health": "ok",
-   "age_h": 0.8,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47671974710"
+   "age_h": 0.1,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47681839160"
   }
  },
  "alerts": [
