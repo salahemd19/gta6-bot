@@ -2,8 +2,8 @@
  "jobs": {
   "approvals": {
    "failures": 0,
-   "last_ok": "2026-12-07T21:14:30+00:00",
-   "result": "owner decisions applied",
+   "last_ok": "2026-12-07T21:19:51+00:00",
+   "result": "no new decision",
    "error": null
   },
   "produce": {
@@ -14,7 +14,7 @@
   },
   "calendar": {
    "failures": 0,
-   "last_ok": "2026-12-07T21:15:08+00:00",
+   "last_ok": "2026-12-07T21:20:25+00:00",
    "result": "youtube 0/2 today | tiktok 0/2 today",
    "error": null
   },
@@ -32,26 +32,26 @@
   },
   "reviews": {
    "failures": 0,
-   "last_ok": "2026-12-07T21:15:08+00:00",
+   "last_ok": "2026-12-07T21:20:25+00:00",
    "result": "no new verdict",
    "error": null
   },
   "post_buffer": {
    "failures": 0,
-   "last_ok": "2026-12-07T21:15:13+00:00",
-   "result": "scheduled ['vci-20261207-182321 tiktok', 'vci-20261207-182321 youtube', 'vci-20261207-182128 tiktok', 'vci-20261207-182128 youtube']; confirmed nothing",
+   "last_ok": "2026-12-07T21:20:25+00:00",
+   "result": "scheduled nothing; confirmed nothing",
    "error": null
   },
   "verify_youtube": {
    "failures": 0,
-   "last_ok": "2026-12-07T21:15:13+00:00",
+   "last_ok": "2026-12-07T21:20:25+00:00",
    "result": "nothing to verify",
    "error": null
   },
   "monitor": {
    "failures": 0,
-   "last_ok": "2026-12-07T21:15:16+00:00",
-   "result": "1 checks; alerts: none; unexpected state changes: 0",
+   "last_ok": "2026-12-07T21:20:25+00:00",
+   "result": "0 checks; alerts: none; unexpected state changes: 0",
    "error": null
   },
   "music_trends": {
@@ -71,7 +71,7 @@
   "engine.yml": {
    "name": "Ingest and analysis",
    "health": "ok",
-   "age_h": 0.3,
+   "age_h": 0.4,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47899278138"
   },
   "backup.yml": {
