@@ -515084,7 +515084,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-30T00:27:09+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -515131,8 +515131,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-30T11:26:40+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-07T19:50:25+00:00",
   "metrics": {
    "motion": 23.0,
    "still": 0.0,
@@ -515318,7 +515318,8 @@
   "analysed_at": "2026-11-30T01:16:51+00:00",
   "viral_potential": 7.95,
   "views_per_hour_recent": 0.0,
-  "category_reviewed": true
+  "category_reviewed": true,
+  "manual_state": true
  },
  "clip_01M8MWYWBB294TJSV10RR176F1": {
   "id": "clip_01M8MWYWBB294TJSV10RR176F1",
@@ -541666,7 +541667,8 @@
   "clip_url": "https://clips.kick.com/clips/09/clip_01M8NFKTNYEMT57KK5G5DPV199/playlist.m3u8",
   "authenticity_evidence": [
    "Listed in Kick's Grand Theft Auto VI category (not proof by itself)",
-   "Frame sheet reviewed 2026-12-01"
+   "Frame sheet reviewed 2026-12-01",
+   "Frame sheet reviewed 2026-12-07"
   ],
   "category": "VIRAL MOMENTS & CHAOS",
   "subcategory": "",
@@ -541687,7 +541689,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-01T20:30:40+00:00",
+  "updated_at": "2026-12-07T19:50:32+00:00",
   "metrics": {
    "motion": 16.6,
    "still": 0.01,
@@ -541797,16 +541799,16 @@
    "series": "ALERTE LEONIDA",
    "category": "VIRAL MOMENTS & CHAOS",
    "hooks": [
-    "IL NE L'A PAS VU VENIR",
-    "CHUTE EN MOTO ÉPIQUE",
-    "QUI A MIS CE PANNEAU ICI ?"
+    "WHO GOT HIT BY THE ARMORED TRUCK?",
+    "CAN THE BIKER GET UP?",
+    "WHY WAS THE TRUCK ON THIS ROAD?"
    ],
-   "best_hook": "IL NE L'A PAS VU VENIR",
-   "title": "IL NE L'A PAS VU VENIR 😱 GTA 6",
-   "description": "Un motard percute un obstacle près d'un camion blindé et chute sur le bord de la route. Créateur : @elexetube (Kick).",
-   "caption": "IL NE L'A PAS VU VENIR 😱 Envoie ça à ton pote qui joue à GTA 6 👇 🎥 @elexetube #GTA6 #GTA6FR #GTAVI #pourtoi",
+   "best_hook": "WHO GOT HIT BY THE ARMORED TRUCK?",
+   "title": "WHO GOT HIT BY THE ARMORED TRUCK? 😱 GTA 6",
+   "description": "An armored truck hits a motorcycle rider, who falls on the grass beside the road. Creator: @elexetube (Kick).",
+   "caption": "WHO GOT HIT BY THE ARMORED TRUCK? 😱 Send this to your GTA 6 friend 👇 🎥 @elexetube #GTA6 #GTAVI #fyp",
    "narration": null,
-   "cta": "Envoie ça à ton pote qui joue à GTA 6",
+   "cta": "Send this to your GTA 6 friend",
    "editing": [
     "Cut source 7.50s -> 14.00s (6.5s).",
     "Keep the original voice loud, one big French reaction caption on the peak, punch-in zoom on the burst.",
@@ -711688,7 +711690,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-02T06:48:09+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -711735,8 +711737,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-02T10:26:24+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-07T19:50:33+00:00",
   "metrics": {
    "motion": 23.1,
    "still": 0.0,
@@ -711880,7 +711882,8 @@
   "analysed_at": "2026-12-02T08:28:52+00:00",
   "viral_potential": 7.45,
   "views_per_hour_recent": 0.0,
-  "category_reviewed": true
+  "category_reviewed": true,
+  "manual_state": true
  },
  "clip_01M8TQGGMDTYA13JKCZQKAGQT3": {
   "id": "clip_01M8TQGGMDTYA13JKCZQKAGQT3",
@@ -876689,7 +876692,8 @@
   "clip_url": "https://clips.kick.com/clips/08/clip_01M8ZQJV4QGRJHJJCP81AKRDWV/master.m3u8",
   "authenticity_evidence": [
    "Listed in Kick's Grand Theft Auto VI category (not proof by itself)",
-   "Frame sheet reviewed 2026-12-04"
+   "Frame sheet reviewed 2026-12-04",
+   "Frame sheet reviewed 2026-12-07"
   ],
   "category": "RACING & VEHICLES",
   "subcategory": "funny",
@@ -876710,7 +876714,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-04T11:17:19+00:00",
+  "updated_at": "2026-12-07T19:50:33+00:00",
   "metrics": {
    "motion": 24.2,
    "still": 0.0,
@@ -876813,14 +876817,14 @@
    "series": "LE BANC D'ESSAI",
    "category": "RACING & VEHICLES",
    "hooks": [
-    "WHY DID THE BLUE CAR SPIN?",
-    "CAN THE BLUE CAR HOLD THE ROAD?",
-    "SPEED OR CONTROL ON THE HIGHWAY?"
+    "WHAT SENT THIS CAR SPINNING?",
+    "CAN HE SAVE THIS SKYLINE?",
+    "WHO IS HE RACING ON THE HIGHWAY?"
    ],
-   "best_hook": "WHY DID THE BLUE CAR SPIN?",
-   "title": "WHY DID THE BLUE CAR SPIN? 😱 GTA 6",
-   "description": "A blue sports car races along a highway and spins out into the barrier. Creator: @byn1co (Kick).",
-   "caption": "WHY DID THE BLUE CAR SPIN? 😱 Had you seen it already? Answer below 👇 🎥 @byn1co #GTA6 #GTAVI #fyp",
+   "best_hook": "WHAT SENT THIS CAR SPINNING?",
+   "title": "WHAT SENT THIS CAR SPINNING? 😱 GTA 6",
+   "description": "A blue sports car spins out on a busy highway after earlier damage. Creator: @byn1co (Kick).",
+   "caption": "WHAT SENT THIS CAR SPINNING? 😱 Had you seen it already? Answer below 👇 🎥 @byn1co #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "Had you seen it already? Answer below",
    "editing": [
@@ -912725,7 +912729,8 @@
   "clip_url": "https://clips.kick.com/clips/44/clip_01M90BA5ER50Z2QA9FXWR21ZKN/playlist.m3u8",
   "authenticity_evidence": [
    "Listed in Kick's Grand Theft Auto VI category (not proof by itself)",
-   "Frame sheet reviewed 2026-12-04"
+   "Frame sheet reviewed 2026-12-04",
+   "Frame sheet reviewed 2026-12-07"
   ],
   "category": "RACING & VEHICLES",
   "subcategory": "reactions",
@@ -912746,7 +912751,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-04T16:37:47+00:00",
+  "updated_at": "2026-12-07T19:50:25+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 25.4,
@@ -912864,14 +912869,14 @@
    "series": "LE BANC D'ESSAI",
    "category": "RACING & VEHICLES",
    "hooks": [
-    "WHY DID THE BLUE COUPE HIT THE TRUCK?",
-    "CANDYBOX TRUCK OR BLUE CAR: WHO WINS?",
-    "THAT CORNER WAS A TRAP, RIGHT?"
+    "WHAT DID THE BLUE CAR JUST HIT?",
+    "CAN THIS CAR SURVIVE THE CANDYBOX TRUCK?",
+    "WHY DIDN'T HE BRAKE?"
    ],
-   "best_hook": "WHY DID THE BLUE COUPE HIT THE TRUCK?",
-   "title": "WHY DID THE BLUE COUPE HIT THE TRUCK? 😱 GTA 6",
-   "description": "A blue sports car drives down a city street and slams into the side of a Candybox truck, flipping up on impact. Creator: @asukabae (Kick).",
-   "caption": "WHY DID THE BLUE COUPE HIT THE TRUCK? 😱 Had you seen it already? Answer below 👇 🎥 @asukabae #GTA6 #GTAVI #fyp",
+   "best_hook": "WHAT DID THE BLUE CAR JUST HIT?",
+   "title": "WHAT DID THE BLUE CAR JUST HIT? 😱 GTA 6",
+   "description": "A blue sports car slams into the back of a Candybox truck at an intersection and flips. Creator: @asukabae (Kick).",
+   "caption": "WHAT DID THE BLUE CAR JUST HIT? 😱 Had you seen it already? Answer below 👇 🎥 @asukabae #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "Had you seen it already? Answer below",
    "editing": [
@@ -1029530,9 +1029535,10 @@
   "clip_url": "https://clips.kick.com/clips/9f/clip_01M91E226N0KX2GSCA006TY840/playlist.m3u8",
   "authenticity_evidence": [
    "Listed in Kick's Grand Theft Auto VI category (not proof by itself)",
-   "Frame sheet reviewed 2026-12-05"
+   "Frame sheet reviewed 2026-12-05",
+   "Frame sheet reviewed 2026-12-07"
   ],
-  "category": "RACING & VEHICLES",
+  "category": "VIRAL MOMENTS & CHAOS",
   "subcategory": "",
   "description": "Lucia needs a bank account",
   "editorial_notes": "",
@@ -1029551,7 +1029557,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-05T07:02:43+00:00",
+  "updated_at": "2026-12-07T19:50:39+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 14.9,
@@ -1029573,11 +1029579,11 @@
    "share_potential": 5.1,
    "clarity": 10.0,
    "french_relevance": 5.0,
-   "category": 7.0,
+   "category": 8.0,
    "source_quality": 9.0,
    "originality": null,
    "storytelling": null,
-   "total": 6.63,
+   "total": 6.68,
    "method": {
     "first_second": "measured",
     "hook_potential": "heuristic",
@@ -1029652,17 +1029658,17 @@
   },
   "brief": {
    "treatment": "REACTION",
-   "series": "LE BANC D'ESSAI",
-   "category": "RACING & VEHICLES",
+   "series": "ALERTE LEONIDA",
+   "category": "VIRAL MOMENTS & CHAOS",
    "hooks": [
-    "WHAT LANDED ON THE SPORTS CAR?",
-    "MINIVAN OR SPORTS CAR: WHO WINS?",
-    "WHERE DID THAT VAN COME FROM?"
+    "WHERE DID THAT SUV COME FROM?",
+    "WHO WRECKS FIRST ON THIS ROAD?",
+    "WHAT JUST LANDED ON THE SPORTS CAR?"
    ],
-   "best_hook": "WHAT LANDED ON THE SPORTS CAR?",
-   "title": "WHAT LANDED ON THE SPORTS CAR? 😱 GTA 6",
-   "description": "A grey sports car drives a dusk highway and a white minivan ends up on top of it. Creator: @drunk3po (Kick).",
-   "caption": "WHAT LANDED ON THE SPORTS CAR? 😱 Send this to your GTA 6 friend 👇 🎥 @drunk3po #GTA6 #GTAVI #fyp",
+   "best_hook": "WHERE DID THAT SUV COME FROM?",
+   "title": "WHERE DID THAT SUV COME FROM? 😱 GTA 6",
+   "description": "A white SUV slams into a gray sports car on a coastal road. Creator: @drunk3po (Kick).",
+   "caption": "WHERE DID THAT SUV COME FROM? 😱 Send this to your GTA 6 friend 👇 🎥 @drunk3po #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "Send this to your GTA 6 friend",
    "editing": [
@@ -1029684,7 +1029690,7 @@
    "needs_review": null
   },
   "analysed_at": "2026-12-04T23:10:04+00:00",
-  "viral_potential": 6.63,
+  "viral_potential": 6.68,
   "category_reviewed": true
  },
  "clip_01M91E1MBCDJBBRZRHS6BFR63Z": {
@@ -1134790,8 +1134796,8 @@
   "duration": 17,
   "created_at": "2026-12-04T15:34:48Z",
   "discovered_at": "2026-12-05T05:58:05+00:00",
-  "status": "rejected_review",
-  "authenticity": "unchecked",
+  "status": "analysed",
+  "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -1134801,8 +1134807,10 @@
   "platform": "twitch",
   "account_url": "",
   "clip_url": "https://www.twitch.tv/deadlyslob/clip/FuriousFineFloofHumbleLife-zurApwxTEMWmmGh7",
-  "authenticity_evidence": [],
-  "category": "RACING & VEHICLES",
+  "authenticity_evidence": [
+   "Frame sheet reviewed 2026-12-07"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
   "subcategory": "",
   "description": "MUH CAR",
   "editorial_notes": "",
@@ -1134820,8 +1134828,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "rejected",
-  "updated_at": "2026-12-07T10:39:55+00:00",
+  "state": "active",
+  "updated_at": "2026-12-07T19:50:10+00:00",
   "seen_at": "2026-12-07T18:41:26+00:00",
   "radar": {
    "momentum": 1.0,
@@ -1134869,12 +1134877,12 @@
     "french_relevance": "heuristic",
     "category": "heuristic",
     "source_quality": "measured",
-    "originality": "not_assessed",
-    "storytelling": "not_assessed"
+    "originality": "review",
+    "storytelling": "review"
    },
    "coverage": 0.86,
    "model": "v2.0",
-   "reviewed": false
+   "reviewed": true
   },
   "analysis": {
    "start": 2.5,
@@ -1134935,14 +1134943,14 @@
    "series": "ALERTE LEONIDA",
    "category": "VIRAL MOMENTS & CHAOS",
    "hooks": [
-    "TOTAL CHAOS IN LEONIDA",
-    "HE SHOULD NEVER HAVE DONE THAT",
-    "IT GOES WRONG IN SECONDS"
+    "WHAT BLEW UP AT THE GAS STATION?",
+    "WHO LIT THAT CAR AT THE PUMPS?",
+    "DID HE JUST SET THIS UP?"
    ],
-   "best_hook": "TOTAL CHAOS IN LEONIDA",
-   "title": "TOTAL CHAOS IN LEONIDA 😱 GTA 6",
-   "description": "A moment spotted live in GTA 6. Creator: @deadlyslob (Twitch).",
-   "caption": "TOTAL CHAOS IN LEONIDA 😱 Send this to your GTA 6 friend 👇 🎥 @deadlyslob #GTA6 #GTAVI #fyp",
+   "best_hook": "WHAT BLEW UP AT THE GAS STATION?",
+   "title": "WHAT BLEW UP AT THE GAS STATION? 😱 GTA 6",
+   "description": "A character drinks at a gas station, then a flaming object blows up beside a parked car that burns. Creator: @deadlyslob (Twitch).",
+   "caption": "WHAT BLEW UP AT THE GAS STATION? 😱 Send this to your GTA 6 friend 👇 🎥 @deadlyslob #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "Send this to your GTA 6 friend",
    "editing": [
@@ -1134961,11 +1134969,12 @@
     ],
     "tiktok": []
    },
-   "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
+   "needs_review": null
   },
   "analysed_at": "2026-12-07T06:13:16+00:00",
   "viral_potential": 7.66,
-  "manual_state": true
+  "manual_state": false,
+  "category_reviewed": true
  },
  "tw-EnchantingPrettiestPassionfruitSuperVinlin-Bh56dCM0qiQk4Ajo": {
   "id": "tw-EnchantingPrettiestPassionfruitSuperVinlin-Bh56dCM0qiQk4Ajo",
@@ -1151563,7 +1151572,8 @@
   "account_url": "",
   "clip_url": "https://www.twitch.tv/djmariio/clip/PlumpCrispyToothDBstyle-SQSMWLE6KS5wIs5z",
   "authenticity_evidence": [
-   "Frame sheet reviewed 2026-12-05"
+   "Frame sheet reviewed 2026-12-05",
+   "Frame sheet reviewed 2026-12-07"
   ],
   "category": "RACING & VEHICLES",
   "subcategory": "",
@@ -1151584,7 +1151594,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-05T10:14:33+00:00",
+  "updated_at": "2026-12-07T19:50:39+00:00",
   "metrics": {
    "motion": 16.5,
    "still": 0.0,
@@ -1151600,14 +1151610,14 @@
    "entertainment": 4.9,
    "emotion": 2.8,
    "replayability": 8.0,
-   "share_potential": 4.8,
+   "share_potential": 5.1,
    "clarity": 10.0,
    "french_relevance": 5.0,
    "category": 7.0,
    "source_quality": 9.1,
    "originality": null,
    "storytelling": null,
-   "total": 6.07,
+   "total": 6.1,
    "method": {
     "first_second": "measured",
     "hook_potential": "heuristic",
@@ -1151685,15 +1151695,15 @@
    "series": "LE BANC D'ESSAI",
    "category": "RACING & VEHICLES",
    "hooks": [
-    "CAN THE BIPLANE FIT UNDER THE BRIDGE?",
-    "WHO IS STANDING ON THAT WING?",
-    "WING WALKER: STUNT OR SUICIDE?"
+    "WHO IS STANDING ON THAT PLANE?",
+    "CAN A BIPLANE FLY UNDER THIS BRIDGE?",
+    "HOW HIGH IS THIS WING WALK?"
    ],
-   "best_hook": "CAN THE BIPLANE FIT UNDER THE BRIDGE?",
-   "title": "CAN THE BIPLANE FIT UNDER THE BRIDGE? 😱 GTA 6",
-   "description": "A biplane with a wing walker flips over the bay and flies under a bridge. Creator: @djmariio (Twitch).",
-   "caption": "CAN THE BIPLANE FIT UNDER THE BRIDGE? 😱 What would you have done? Tell us below 👇 🎥 @djmariio #GTA6 #GTAVI #fyp",
-   "narration": "[0 s] Can the biplane fit under the bridge?. [3 s] A biplane with a wing walker flips over the bay and flies under a bridge. [end] What would you have done? Tell us below",
+   "best_hook": "WHO IS STANDING ON THAT PLANE?",
+   "title": "WHO IS STANDING ON THAT PLANE? 😱 GTA 6",
+   "description": "A biplane with a person on the wing flies past towers and under a bridge in Leonida. Creator: @djmariio (Twitch).",
+   "caption": "WHO IS STANDING ON THAT PLANE? 😱 What would you have done? Tell us below 👇 🎥 @djmariio #GTA6 #GTAVI #fyp",
+   "narration": "[0 s] Who is standing on that plane?. [3 s] A biplane with a person on the wing flies past towers and under a bridge in Leonida. [end] What would you have done? Tell us below",
    "cta": "What would you have done? Tell us below",
    "editing": [
     "Cut source 0.50s -> 7.00s (6.5s).",
@@ -1151712,7 +1151722,7 @@
    "needs_review": null
   },
   "analysed_at": "2026-12-05T06:05:19+00:00",
-  "viral_potential": 6.07,
+  "viral_potential": 6.1,
   "seen_at": "2026-12-07T18:41:26+00:00",
   "radar": {
    "momentum": 4.9,
@@ -1171917,7 +1171927,7 @@
   "duration": 60,
   "created_at": "2026-12-03T15:52:40Z",
   "discovered_at": "2026-12-05T05:58:05+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1171949,8 +1171959,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-05T07:02:43+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-07T19:50:13+00:00",
   "metrics": {
    "motion": 15.7,
    "still": 0.06,
@@ -1172183,7 +1172193,8 @@
   },
   "origin": "original",
   "category_reviewed": true,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "tw-AnimatedBoldBillResidentSleeper-tpmkPJo1CpBlHwoj": {
   "id": "tw-AnimatedBoldBillResidentSleeper-tpmkPJo1CpBlHwoj",
@@ -1176611,7 +1176622,7 @@
   "duration": 60,
   "created_at": "2026-12-03T09:59:23Z",
   "discovered_at": "2026-12-05T05:58:06+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1176643,8 +1176654,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-05T16:02:22+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-07T19:50:14+00:00",
   "metrics": {
    "motion": 22.8,
    "still": 0.04,
@@ -1176856,7 +1176867,8 @@
   },
   "origin": "original",
   "views_per_hour_recent": 0.0,
-  "category_reviewed": true
+  "category_reviewed": true,
+  "manual_state": true
  },
  "tw-DifficultAltruisticSwanHeyGuys-D-8kRYwGK2nkOWj6": {
   "id": "tw-DifficultAltruisticSwanHeyGuys-D-8kRYwGK2nkOWj6",
@@ -1254841,7 +1254853,7 @@
   "duration": 47,
   "created_at": "2026-12-01T23:54:01Z",
   "discovered_at": "2026-12-05T05:58:07+00:00",
-  "status": "rejected_review",
+  "status": "analysed",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1254853,7 +1254865,8 @@
   "account_url": "",
   "clip_url": "https://www.twitch.tv/ishowspeed/clip/SaltyNurturingLemurTheTarFu-3ej0bUCgdkgqGxkT",
   "authenticity_evidence": [
-   "Frame sheet reviewed 2026-12-05"
+   "Frame sheet reviewed 2026-12-05",
+   "Frame sheet reviewed 2026-12-07"
   ],
   "category": "LEONIDA LIFE & DETAILS",
   "subcategory": "",
@@ -1254873,8 +1254886,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "rejected",
-  "updated_at": "2026-12-07T14:38:13+00:00",
+  "state": "active",
+  "updated_at": "2026-12-07T19:50:39+00:00",
   "metrics": {
    "motion": 21.8,
    "still": 0.02,
@@ -1254890,14 +1254903,14 @@
    "entertainment": 5.8,
    "emotion": 8.0,
    "replayability": 8.0,
-   "share_potential": 5.6,
+   "share_potential": 6.2,
    "clarity": 10.0,
    "french_relevance": 4.0,
    "category": 6.0,
    "source_quality": 10.0,
    "originality": null,
    "storytelling": null,
-   "total": 7.45,
+   "total": 7.51,
    "method": {
     "first_second": "measured",
     "hook_potential": "heuristic",
@@ -1254995,14 +1255008,14 @@
    "series": "LEONIDA VIVANTE",
    "category": "LEONIDA LIFE & DETAILS",
    "hooks": [
-    "WHAT IS HIDING IN THE GRASS?",
-    "GATOR OR PLAYER: WHO WINS?",
-    "WHY DID HE FREEZE IN THE SWAMP?"
+    "WHO WINS: THE GATOR OR THE PLAYER?",
+    "CAN YOU OUTRUN AN ALLIGATOR?",
+    "WHAT IS HIDING IN THAT GRASS?"
    ],
-   "best_hook": "WHAT IS HIDING IN THE GRASS?",
-   "title": "WHAT IS HIDING IN THE GRASS? 😱 GTA 6",
-   "description": "A streamer in a white tank top stumbles through tall grass as an alligator closes in on him. Creator: @ishowspeed (Twitch).",
-   "caption": "WHAT IS HIDING IN THE GRASS? 😱 Rate this moment out of 10 👇 🎥 @ishowspeed #GTA6 #GTAVI #fyp",
+   "best_hook": "WHO WINS: THE GATOR OR THE PLAYER?",
+   "title": "WHO WINS: THE GATOR OR THE PLAYER? 😱 GTA 6",
+   "description": "A player in a swamp is chased by an alligator in tall grass and is attacked. Creator: @ishowspeed (Twitch).",
+   "caption": "WHO WINS: THE GATOR OR THE PLAYER? 😱 Rate this moment out of 10 👇 🎥 @ishowspeed #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "Rate this moment out of 10",
    "editing": [
@@ -1255024,7 +1255037,7 @@
    "needs_review": null
   },
   "analysed_at": "2026-12-05T06:17:41+00:00",
-  "viral_potential": 7.45,
+  "viral_potential": 7.51,
   "seen_at": "2026-12-07T18:41:26+00:00",
   "radar": {
    "momentum": 4.6,
@@ -1255042,7 +1255055,7 @@
   "origin": "original",
   "category_reviewed": true,
   "views_per_hour_recent": 0.0,
-  "manual_state": true
+  "manual_state": false
  },
  "tw-HealthyExquisiteStarlingDancingBaby-u-estZpoJ9PTwiWg": {
   "id": "tw-HealthyExquisiteStarlingDancingBaby-u-estZpoJ9PTwiWg",
@@ -1301507,9 +1301520,10 @@
   "account_url": "",
   "clip_url": "https://www.twitch.tv/ohnepixel/clip/BlueDrabVanillaPeteZarollTie-4tUdS8nBIN0c-eJ5",
   "authenticity_evidence": [
-   "Frame sheet reviewed 2026-12-06"
+   "Frame sheet reviewed 2026-12-06",
+   "Frame sheet reviewed 2026-12-07"
   ],
-  "category": "VIRAL MOMENTS & CHAOS",
+  "category": "RACING & VEHICLES",
   "subcategory": "",
   "description": "gta motor crash huss huss",
   "editorial_notes": "",
@@ -1301528,7 +1301542,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-06T13:20:33+00:00",
+  "updated_at": "2026-12-07T19:50:39+00:00",
   "seen_at": "2026-12-07T18:41:26+00:00",
   "radar": {
    "momentum": 2.3,
@@ -1301562,11 +1301576,11 @@
    "share_potential": 5.9,
    "clarity": 10.0,
    "french_relevance": 5.0,
-   "category": 8.0,
+   "category": 7.0,
    "source_quality": 9.4,
    "originality": null,
    "storytelling": null,
-   "total": 7.61,
+   "total": 7.56,
    "method": {
     "first_second": "measured",
     "hook_potential": "heuristic",
@@ -1301661,17 +1301675,17 @@
   },
   "brief": {
    "treatment": "REACTION",
-   "series": "ALERTE LEONIDA",
-   "category": "VIRAL MOMENTS & CHAOS",
+   "series": "LE BANC D'ESSAI",
+   "category": "RACING & VEHICLES",
    "hooks": [
-    "WHAT HAPPENED TO THE BIKER?",
-    "BIKER OR PICKUP: WHO WINS?",
+    "WHAT HAPPENED TO THIS BIKER?",
+    "CAN HE SURVIVE THIS HIGHWAY?",
     "WHY DID THE BIKE GO DOWN?"
    ],
-   "best_hook": "WHAT HAPPENED TO THE BIKER?",
-   "title": "WHAT HAPPENED TO THE BIKER? 😱 GTA 6",
-   "description": "A rider on a motorbike goes down on a bridge road and ends up on the asphalt beside a pickup truck. Creator: @ohnepixel (Twitch).",
-   "caption": "WHAT HAPPENED TO THE BIKER? 😱 Subscribe for the next file 👇 🎥 @ohnepixel #GTA6 #GTAVI #fyp",
+   "best_hook": "WHAT HAPPENED TO THIS BIKER?",
+   "title": "WHAT HAPPENED TO THIS BIKER? 😱 GTA 6",
+   "description": "A motorcycle rider crashes on a highway and is thrown across the road next to a truck. Creator: @ohnepixel (Twitch).",
+   "caption": "WHAT HAPPENED TO THIS BIKER? 😱 Subscribe for the next file 👇 🎥 @ohnepixel #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "Subscribe for the next file",
    "editing": [
@@ -1301693,7 +1301707,7 @@
    "needs_review": null
   },
   "analysed_at": "2026-12-05T17:36:34+00:00",
-  "viral_potential": 7.61,
+  "viral_potential": 7.56,
   "category_reviewed": true
  },
  "tw-YawningBlatantOwlKappaPride-xSgzcr8ZzYFYjudh": {
@@ -1319269,9 +1319283,10 @@
   "account_url": "",
   "clip_url": "https://www.twitch.tv/nickeh30/clip/EnticingSmoggyFlamingoDoggo-UHrRDMEc9ljYiQiE",
   "authenticity_evidence": [
-   "Frame sheet reviewed 2026-12-05"
+   "Frame sheet reviewed 2026-12-05",
+   "Frame sheet reviewed 2026-12-07"
   ],
-  "category": "RACING & VEHICLES",
+  "category": "CHALLENGES & EXPERIMENTS",
   "subcategory": "",
   "description": "nickeh30 new trick",
   "editorial_notes": "",
@@ -1319290,7 +1319305,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-05T07:02:43+00:00",
+  "updated_at": "2026-12-07T19:50:39+00:00",
   "metrics": {
    "motion": 21.7,
    "still": 0.0,
@@ -1319306,14 +1319321,14 @@
    "entertainment": 5.9,
    "emotion": 3.9,
    "replayability": 8.0,
-   "share_potential": 5.7,
+   "share_potential": 5.9,
    "clarity": 10.0,
    "french_relevance": 4.0,
    "category": 7.0,
    "source_quality": 10.0,
    "originality": null,
    "storytelling": null,
-   "total": 7.12,
+   "total": 7.14,
    "method": {
     "first_second": "measured",
     "hook_potential": "heuristic",
@@ -1319403,17 +1319418,17 @@
   },
   "brief": {
    "treatment": "ACTION_CUT",
-   "series": "LE BANC D'ESSAI",
-   "category": "RACING & VEHICLES",
+   "series": "MYTHE OU RÉALITÉ ?",
+   "category": "CHALLENGES & EXPERIMENTS",
    "hooks": [
-    "WHY IS THE BUGGY ON FIRE?",
-    "WHAT IS THAT FLAME TRAIL?",
-    "BUGGY OR FIRE: WHICH WINS?"
+    "WHAT IS THIS BUGGY SPITTING OUT?",
+    "CAN A BUGGY SET THE PARK ON FIRE?",
+    "WHO PUT A FLAMETHROWER ON THIS BUGGY?"
    ],
-   "best_hook": "WHY IS THE BUGGY ON FIRE?",
-   "title": "WHY IS THE BUGGY ON FIRE? 😱 GTA 6",
-   "description": "A red buggy drives across a park lawn leaving a line of fire, then ends up burning. Creator: @nickeh30 (Twitch).",
-   "caption": "WHY IS THE BUGGY ON FIRE? 😱 Subscribe for the next file 👇 🎥 @nickeh30 #GTA6 #GTAVI #fyp",
+   "best_hook": "WHAT IS THIS BUGGY SPITTING OUT?",
+   "title": "WHAT IS THIS BUGGY SPITTING OUT? 😱 GTA 6",
+   "description": "A buggy driver fires a flame jet while driving, leaving a trail of fire across a park lawn. Creator: @nickeh30 (Twitch).",
+   "caption": "WHAT IS THIS BUGGY SPITTING OUT? 😱 Subscribe for the next file 👇 🎥 @nickeh30 #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "Subscribe for the next file",
    "editing": [
@@ -1319438,7 +1319453,7 @@
    "needs_review": null
   },
   "analysed_at": "2026-12-05T06:20:24+00:00",
-  "viral_potential": 7.12,
+  "viral_potential": 7.14,
   "seen_at": "2026-12-07T18:41:26+00:00",
   "radar": {
    "momentum": 5.1,
@@ -1384433,7 +1384448,7 @@
   "created_at": "2026-12-05T09:12:29Z",
   "discovered_at": "2026-12-05T10:33:36+00:00",
   "status": "rejected_review",
-  "authenticity": "unchecked",
+  "authenticity": "not_gta6",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -1384463,7 +1384478,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "rejected",
-  "updated_at": "2026-12-07T14:38:13+00:00",
+  "updated_at": "2026-12-07T19:50:13+00:00",
   "seen_at": "2026-12-07T18:41:26+00:00",
   "radar": {
    "momentum": 7.3,
@@ -1386115,7 +1386130,8 @@
   "account_url": "",
   "clip_url": "https://www.twitch.tv/mertabimula/clip/DreamyFantasticUdonOpieOP-bcyATQ_csu60aMPK",
   "authenticity_evidence": [
-   "Frame sheet reviewed 2026-12-05"
+   "Frame sheet reviewed 2026-12-05",
+   "Frame sheet reviewed 2026-12-07"
   ],
   "category": "RACING & VEHICLES",
   "subcategory": "",
@@ -1386136,7 +1386152,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-05T13:26:28+00:00",
+  "updated_at": "2026-12-07T19:50:39+00:00",
   "seen_at": "2026-12-07T18:41:26+00:00",
   "radar": {
    "momentum": 3.7,
@@ -1386167,14 +1386183,14 @@
    "entertainment": 5.1,
    "emotion": 6.0,
    "replayability": 8.5,
-   "share_potential": 5.8,
+   "share_potential": 6.5,
    "clarity": 10.0,
    "french_relevance": 6.5,
    "category": 7.0,
    "source_quality": 9.6,
    "originality": null,
    "storytelling": null,
-   "total": 7.17,
+   "total": 7.24,
    "method": {
     "first_second": "measured",
     "hook_potential": "heuristic",
@@ -1386255,14 +1386271,14 @@
    "series": "LE BANC D'ESSAI",
    "category": "RACING & VEHICLES",
    "hooks": [
-    "WHERE DID THE RACE CAR GO?",
-    "CAN THE RACE CAR SURVIVE THE RIVER?",
-    "RACE OR RIVER: WHO WINS?"
+    "WHERE DID THE RACE CAR END UP?",
+    "CAN THIS CAR SWIM?",
+    "WHAT WAS AT THE END OF THIS ROAD?"
    ],
-   "best_hook": "WHERE DID THE RACE CAR GO?",
-   "title": "WHERE DID THE RACE CAR GO? 😱 GTA 6",
-   "description": "A race car loses control beside a riverbank and flips into the water. Creator: @mertabimula (Twitch).",
-   "caption": "WHERE DID THE RACE CAR GO? 😱 Subscribe for the next file 👇 🎥 @mertabimula #GTA6 #GTAVI #fyp",
+   "best_hook": "WHERE DID THE RACE CAR END UP?",
+   "title": "WHERE DID THE RACE CAR END UP? 😱 GTA 6",
+   "description": "A white race car leaves the road, flies off the bank and drops into a canal. Creator: @mertabimula (Twitch).",
+   "caption": "WHERE DID THE RACE CAR END UP? 😱 Subscribe for the next file 👇 🎥 @mertabimula #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "Subscribe for the next file",
    "editing": [
@@ -1386284,7 +1386300,7 @@
    "needs_review": null
   },
   "analysed_at": "2026-12-05T10:59:19+00:00",
-  "viral_potential": 7.17,
+  "viral_potential": 7.24,
   "category_reviewed": true
  },
  "tw-ProductiveYawningSharkPermaSmug-TRykU9OocNH74P0Y": {
@@ -1664129,7 +1664145,7 @@
   "duration": 37.5,
   "created_at": "2026-12-06T06:46:24Z",
   "discovered_at": "2026-12-06T13:41:47+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1664161,8 +1664177,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-06T16:02:47+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-07T19:50:17+00:00",
   "seen_at": "2026-12-07T18:41:26+00:00",
   "radar": {
    "momentum": 1.7,
@@ -1664311,7 +1664327,8 @@
   },
   "analysed_at": "2026-12-06T14:53:47+00:00",
   "viral_potential": 6.78,
-  "category_reviewed": true
+  "category_reviewed": true,
+  "manual_state": true
  },
  "tw-LongLaconicStingrayNotATK-S7h3LwNJ7MTnsB03": {
   "id": "tw-LongLaconicStingrayNotATK-S7h3LwNJ7MTnsB03",
@@ -1680907,7 +1680924,8 @@
   "account_url": "",
   "clip_url": "https://www.twitch.tv/igortjuh/clip/FurtiveNimbleBulgogiArgieB8-z7-9s0dnbL90Ks_l",
   "authenticity_evidence": [
-   "Frame sheet reviewed 2026-12-06"
+   "Frame sheet reviewed 2026-12-06",
+   "Frame sheet reviewed 2026-12-07"
   ],
   "category": "RACING & VEHICLES",
   "subcategory": "",
@@ -1680928,7 +1680946,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-06T16:02:47+00:00",
+  "updated_at": "2026-12-07T19:50:39+00:00",
   "metrics": {
    "motion": 26.5,
    "still": 0.0,
@@ -1680944,14 +1680962,14 @@
    "entertainment": 5.6,
    "emotion": 3.1,
    "replayability": 8.0,
-   "share_potential": 4.4,
+   "share_potential": 4.7,
    "clarity": 10.0,
    "french_relevance": 4.0,
    "category": 7.0,
    "source_quality": 9.6,
    "originality": null,
    "storytelling": null,
-   "total": 6.89,
+   "total": 6.92,
    "method": {
     "first_second": "measured",
     "hook_potential": "heuristic",
@@ -1681077,14 +1681095,14 @@
    "series": "LE BANC D'ESSAI",
    "category": "RACING & VEHICLES",
    "hooks": [
-    "WHY DID THE PICKUP HIT THE FIRE TRUCK?",
-    "WHO CAUSED THE PILE-UP UNDER THE BRIDGE?",
-    "PICKUP OR FIRE TRUCK: WHO WINS?"
+    "WHAT HAPPENED UNDER THE OVERPASS?",
+    "DID THE PICKUP MAKE THE JUMP?",
+    "WHO CAUSED THIS HIGHWAY CRASH?"
    ],
-   "best_hook": "WHY DID THE PICKUP HIT THE FIRE TRUCK?",
-   "title": "WHY DID THE PICKUP HIT THE FIRE TRUCK? 😱 GTA 6",
-   "description": "A pickup truck swerves on a highway and crashes into a fire truck under an overpass. Creator: @igortjuh (Twitch).",
-   "caption": "WHY DID THE PICKUP HIT THE FIRE TRUCK? 😱 Subscribe for the next file 👇 🎥 @igortjuh #GTA6 #GTAVI #fyp",
+   "best_hook": "WHAT HAPPENED UNDER THE OVERPASS?",
+   "title": "WHAT HAPPENED UNDER THE OVERPASS? 😱 GTA 6",
+   "description": "A green pickup truck crashes on a highway and tumbles off the road near an overpass. Creator: @igortjuh (Twitch).",
+   "caption": "WHAT HAPPENED UNDER THE OVERPASS? 😱 Subscribe for the next file 👇 🎥 @igortjuh #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "Subscribe for the next file",
    "editing": [
@@ -1681109,7 +1681127,7 @@
    "needs_review": null
   },
   "analysed_at": "2026-12-06T14:54:11+00:00",
-  "viral_potential": 6.89,
+  "viral_potential": 6.92,
   "category_reviewed": true,
   "seen_at": "2026-12-07T18:41:26+00:00",
   "radar": {
@@ -1689654,7 +1689672,8 @@
   "clip_url": "https://clips.kick.com/clips/58/clip_01M962J3K1VPBWKPAF85RQC03Q/playlist.m3u8",
   "authenticity_evidence": [
    "Listed in Kick's Grand Theft Auto VI category (not proof by itself)",
-   "Frame sheet reviewed 2026-12-06"
+   "Frame sheet reviewed 2026-12-06",
+   "Frame sheet reviewed 2026-12-07"
   ],
   "category": "MAP & SECRET DISCOVERIES",
   "subcategory": "map_secrets, english_secrets",
@@ -1689675,7 +1689694,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-06T19:14:45+00:00",
+  "updated_at": "2026-12-07T19:50:17+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 13.1,
@@ -1689791,14 +1689810,14 @@
    "series": "DOSSIER LEONIDA",
    "category": "MAP & SECRET DISCOVERIES",
    "hooks": [
-    "WHO LEFT DUCKS ON THIS ROOFTOP?",
-    "WHAT IS HIDDEN ON THIS AC UNIT?",
-    "DUCKS OR EASTER EGG: WHICH IS IT?"
+    "WHAT IS THIS GNOME DOING UP HERE?",
+    "WHO LEFT DUCKS ON THIS ROOF?",
+    "IS THIS GNOME A HIDDEN CLUE?"
    ],
-   "best_hook": "WHO LEFT DUCKS ON THIS ROOFTOP?",
-   "title": "WHO LEFT DUCKS ON THIS ROOFTOP? 😱 GTA 6",
-   "description": "A group of rubber ducks and a small toy figure sit on a rooftop air-conditioning unit while the player stands beside it. Creator: @oblaet (Kick).",
-   "caption": "WHO LEFT DUCKS ON THIS ROOFTOP? 😱 Had you seen it already? Answer below 👇 🎥 @oblaet #GTA6 #GTAVI #fyp",
+   "best_hook": "WHAT IS THIS GNOME DOING UP HERE?",
+   "title": "WHAT IS THIS GNOME DOING UP HERE? 😱 GTA 6",
+   "description": "A character examines a gnome statue with rubber ducks on a rooftop air-conditioning unit. Creator: @oblaet (Kick).",
+   "caption": "WHAT IS THIS GNOME DOING UP HERE? 😱 Had you seen it already? Answer below 👇 🎥 @oblaet #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "Had you seen it already? Answer below",
    "editing": [
@@ -1776573,8 +1776592,8 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-07T00:25:36+00:00",
-  "status": "rejected_review",
-  "authenticity": "category_only",
+  "status": "analysed",
+  "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -1776600,9 +1776619,10 @@
   "account_url": "https://kick.com/shifty891",
   "clip_url": "https://clips.kick.com/clips/dd/clip_01M96W3EH7CA4ANYBB8PZQX5RV/playlist.m3u8",
   "authenticity_evidence": [
-   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)"
+   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)",
+   "Frame sheet reviewed 2026-12-07"
   ],
-  "category": "MAP & SECRET DISCOVERIES",
+  "category": "VIRAL MOMENTS & CHAOS",
   "subcategory": "map_secrets, english_secrets",
   "description": "GTA VI - EASTER EGGS HUNT part9 ( | Clip",
   "editorial_notes": "",
@@ -1776620,8 +1776640,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "rejected",
-  "updated_at": "2026-12-07T10:39:55+00:00",
+  "state": "active",
+  "updated_at": "2026-12-07T19:50:39+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 26.5,
@@ -1776641,11 +1776661,11 @@
    "share_potential": 4.1,
    "clarity": 10.0,
    "french_relevance": 5.0,
-   "category": 9.0,
+   "category": 8.0,
    "source_quality": 10.0,
    "originality": null,
    "storytelling": null,
-   "total": 6.5,
+   "total": 6.46,
    "method": {
     "first_second": "measured",
     "hook_potential": "heuristic",
@@ -1776657,12 +1776677,12 @@
     "french_relevance": "heuristic",
     "category": "heuristic",
     "source_quality": "measured",
-    "originality": "not_assessed",
-    "storytelling": "not_assessed"
+    "originality": "review",
+    "storytelling": "review"
    },
    "coverage": 0.86,
    "model": "v2.0",
-   "reviewed": false
+   "reviewed": true
   },
   "analysis": {
    "start": 8.0,
@@ -1776725,17 +1776745,17 @@
   },
   "brief": {
    "treatment": "ACTION_CUT",
-   "series": "DOSSIER LEONIDA",
-   "category": "MAP & SECRET DISCOVERIES",
+   "series": "ALERTE LEONIDA",
+   "category": "VIRAL MOMENTS & CHAOS",
    "hooks": [
-    "WHAT IS THAT DOING THERE?",
-    "YOU MISSED THIS",
-    "LOOK CLOSELY AT THIS PLACE"
+    "WHY DID THE SEDAN HIT THE RAIL?",
+    "WHO IS THE MAN IN RED?",
+    "CAN HE REACH THE WRECK?"
    ],
-   "best_hook": "WHAT IS THAT DOING THERE?",
-   "title": "WHAT IS THAT DOING THERE? 😱 GTA 6",
-   "description": "A moment spotted live in GTA 6. Creator: @shifty891 (Kick).",
-   "caption": "WHAT IS THAT DOING THERE? 😱 Send this to your GTA 6 friend 👇 🎥 @shifty891 #GTA6 #GTAVI #fyp",
+   "best_hook": "WHY DID THE SEDAN HIT THE RAIL?",
+   "title": "WHY DID THE SEDAN HIT THE RAIL? 😱 GTA 6",
+   "description": "A dark sedan hits a guardrail and wrecks beside the road as a man in red runs over. Creator: @shifty891 (Kick).",
+   "caption": "WHY DID THE SEDAN HIT THE RAIL? 😱 Send this to your GTA 6 friend 👇 🎥 @shifty891 #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "Send this to your GTA 6 friend",
    "editing": [
@@ -1776757,11 +1776777,12 @@
      "METAMORPHOSIS - INTERWORLD"
     ]
    },
-   "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
+   "needs_review": null
   },
   "analysed_at": "2026-12-07T01:14:49+00:00",
-  "viral_potential": 6.5,
-  "manual_state": true
+  "viral_potential": 6.46,
+  "manual_state": false,
+  "category_reviewed": true
  },
  "clip_01M96W2PQ8MQG7TC4Q00VVKQKE": {
   "id": "clip_01M96W2PQ8MQG7TC4Q00VVKQKE",
@@ -1784244,7 +1784265,7 @@
   "created_at": "2026-12-06T03:09:16Z",
   "discovered_at": "2026-12-07T01:13:07+00:00",
   "status": "rejected_review",
-  "authenticity": "unchecked",
+  "authenticity": "not_gta6",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -1784274,7 +1784295,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "rejected",
-  "updated_at": "2026-12-07T14:38:13+00:00",
+  "updated_at": "2026-12-07T19:50:13+00:00",
   "seen_at": "2026-12-07T18:41:26+00:00",
   "radar": {
    "momentum": 1.4,

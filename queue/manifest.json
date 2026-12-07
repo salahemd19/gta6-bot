@@ -4083,13 +4083,15 @@
   "score": 0,
   "render_seconds": 106,
   "slot": "2026-12-07T18:21:39+00:00",
-  "youtube": "pending",
-  "tiktok": "pending",
+  "youtube": "scheduled 2026-12-08T12:45+00:00",
+  "tiktok": "scheduled 2026-12-08T12:45+00:00",
   "issue": 53,
   "tg": 62,
   "slot_youtube": "2026-12-08T12:45+00:00",
   "slot_tiktok": "2026-12-08T12:45+00:00",
-  "feedback_applied": "approved"
+  "feedback_applied": "approved",
+  "tiktok_buffer_id": "6b170e119349c7f92bdeb23f",
+  "youtube_buffer_id": "6b170e12ba6b7cd97f64bfae"
  },
  {
   "id": "vci-20261207-182321",
@@ -4169,12 +4171,14 @@
   "score": 0,
   "render_seconds": 106,
   "slot": "2026-12-07T18:23:33+00:00",
-  "youtube": "pending",
-  "tiktok": "pending",
+  "youtube": "scheduled 2026-12-08T20:15+00:00",
+  "tiktok": "scheduled 2026-12-08T20:15+00:00",
   "issue": 54,
   "tg": 63,
-  "slot_youtube": "2026-12-07T20:15+00:00",
-  "slot_tiktok": "2026-12-07T20:15+00:00",
-  "feedback_applied": "approved"
+  "slot_youtube": "2026-12-08T20:15+00:00",
+  "slot_tiktok": "2026-12-08T20:15+00:00",
+  "feedback_applied": "approved",
+  "tiktok_buffer_id": "6b170e13ba6b7cd97f64bfda",
+  "youtube_buffer_id": "6b170e149b6489a2147a4bb5"
  }
 ]
