@@ -38,7 +38,7 @@ approve, upload, label issues or change any file other than the one verdict file
    reject: {"verdict": "reject", "reason": "..."}
    keep: {"verdict": "keep", "action_en": "<one English sentence>", "hooks_en": ["<3 English hooks in capitals, 48
    characters max, true to the footage>"], "category": "<one of queue.json categories>", "strength": <1-10>, "window": [<start s>, <end s>],
-   "voice": "game|none|streamer", "focus_x": <0-1>, "title_en": "<plain title>"}
+   "clean": true|false, "voice": "game|none|streamer", "focus_x": <0-1>, "title_en": "<plain title>"}
    Hook rules (scored by the owner's yt-script tool): each hook names a concrete visible thing (a vehicle, a place, an
    object), opens a question the viewer wants answered, and never gives away the outcome ("THE TRUCK DID WHAT?" beats
    "TRUCK FLIES OFF BRIDGE"); no "insane/crazy/epic/wild"; the 3 hooks must differ in wording.
@@ -51,6 +51,8 @@ approve, upload, label issues or change any file other than the one verdict file
    "window" is 8 to 20 seconds of ONE unbroken moment: it starts just before the moment begins, ends when it resolves,
    has no cut or jump inside, no menu or dead time.
    Every keep also carries the raw-format fields:
+   "clean": true only when the window shows nothing but the game (no facecam, chat, alerts, bars or streamer captions),
+   false otherwise (overlays are allowed; this only tells the editor whether the game's subtitles can be redrawn),
    "voice": "game" when the window has game dialogue, "none" when nobody speaks, "streamer" when the streamer talks,
    "focus_x": the horizontal centre of the action from 0 (left edge) to 1 (right edge), so a vertical crop keeps the
    characters and the action in frame (0.5 when the action is centred),

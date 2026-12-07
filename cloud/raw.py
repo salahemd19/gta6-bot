@@ -299,7 +299,9 @@ def produce(cid, name=None, test=False):
     shutil.rmtree(work, ignore_errors=True)
     work.mkdir(parents=True)
     fonts(work)
-    on = intervals(subtitle_mask(f, s, e, w, h))
+    # game subtitles are hidden and redrawn only on a clip the reviewer called clean. With streamer captions or overlays
+    # on screen, OCR reads the streamer's own captions and the redraw showed the same words twice: leave the picture as is.
+    on = intervals(subtitle_mask(f, s, e, w, h)) if rv.get("clean") is True else []
     if on and sum(b - a for a, b in on) > 0.85 * (e - s):
         on = []  # bright all the time: road, sky or HUD, not dialogue
     total = round(e - s, 3)
