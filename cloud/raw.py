@@ -33,6 +33,7 @@ import lang  # noqa: E402
 import publisher  # noqa: E402
 
 MIN_S, MAX_S = 8.0, 20.0
+MIN_STRENGTH = 7  # reviewer's 1-10 scale: 7 and up is a moment people rewatch or share
 MUSIC_MAX_DB = -16.5          # 15% of full amplitude
 BAND = (0.29, 0.71, 0.82, 0.945)  # where GTA VI draws its subtitles: x0, x1, y0, y1 as parts of the frame
 HASHTAGS = "#GTA6 #GrandTheftAuto6 #Shorts #GTA6Gameplay"
@@ -82,6 +83,9 @@ def blockers(rv):
     Owner, 7 Dec: facecams, chat, goal bars, streamer captions and the streamer's voice are all fine."""
     rv = rv or {}
     why = []
+    # owner, 7 Dec: "one scene without any event" is rejected; only moments with a clear payoff are produced
+    if (rv.get("strength") or 0) < MIN_STRENGTH:
+        why.append(f"not enough of an event for a video (strength {rv.get('strength')} < {MIN_STRENGTH})")
     if not rv.get("voice") or not rv.get("title_en"):
         why.append("not reviewed for raw gameplay yet (voice, title_en)")
     return why

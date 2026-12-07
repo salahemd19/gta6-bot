@@ -16,12 +16,17 @@ approve, upload, label issues or change any file other than the one verdict file
    most of the moment, car or clothes showcase, nothing a viewer
    can name happens, any nudity or sexual content, extreme gore, too dark or unreadable, or the same scene as another clip.
    Be strict: when unsure, reject.
-   KEEP a moment a viewer can describe in one sentence. It does not need to be chaos: the reference is Lucia jogging past
-   a wreck and talking to two cops. A believable slice of life in Leonida (characters talking to NPCs or police, NPC
-   reactions, wildlife, weather, the city feeling alive) is a keep as much as a crash, chase or stunt. Pillars:
+   KEEP only a moment with a real EVENT: something happens that a viewer would rewatch or send to a friend, with a
+   setup and a payoff inside the window (a crash, a flip, an explosion, a chase, a stunt, a fail, an NPC or police
+   reaction that pays off, a physics surprise). Owner, 7 Dec: "one scene without any event" is rejected. REJECT walking,
+   jogging, swimming, flying or parachuting over scenery, driving without incident, looking around, exploring, a car or
+   place being shown, anything where nothing changes from the start to the end of the window.
+   "strength" (1-10) is how much of an event it is: 8-10 a moment people share (big crash, wild chain reaction, perfect
+   stunt, funny payoff), 7 a clear event worth watching, 6 or less a minor event. Only 7 and up are made into videos.
+   Pillars:
    - VIRAL MOMENTS & CHAOS, RACING & VEHICLES: clear action (crash, chase, stunt, explosion, race).
-   - LEONIDA LIFE & DETAILS: an NPC doing something odd or funny, an encounter with locals or police, wildlife (alligator,
-     birds, dogs), a visible environment or physics detail (water, crowds, weather, reflections).
+   - LEONIDA LIFE & DETAILS: an NPC doing something odd or funny that pays off, an encounter with locals or police that
+     escalates, wildlife that acts (an alligator attacks or chases, animals react). Scenery or weather alone is a reject.
    - MAP & SECRET DISCOVERIES: the streamer reaches or reveals a specific place, hidden object or easter-egg-like find that is
      visible in the frames. Say "community find"; never name a location unless its name is visible on screen.
    - CHEATS, TIPS & MONEY: only when the frames show the tip working on screen (money counter, result screen). With no

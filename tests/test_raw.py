@@ -34,8 +34,9 @@ class RawFormat(unittest.TestCase):
 
     def test_overlays_and_streamer_voice_are_allowed(self):
         self.assertTrue(raw.blockers({"verdict": "keep"}))  # not yet reviewed for the raw fields
-        self.assertEqual(raw.blockers({"verdict": "keep", "clean": False, "voice": "streamer", "title_en": "A"}), [])
-        self.assertEqual(raw.blockers({"verdict": "keep", "voice": "game", "title_en": "A"}), [])
+        self.assertEqual(raw.blockers({"verdict": "keep", "clean": False, "voice": "streamer", "title_en": "A", "strength": 7}), [])
+        self.assertEqual(raw.blockers({"verdict": "keep", "voice": "game", "title_en": "A", "strength": 9}), [])
+        self.assertTrue(raw.blockers({"verdict": "keep", "voice": "game", "title_en": "A", "strength": 6}))  # no real event
 
     def test_reviewer_fields_are_checked(self):
         with mock.patch.object(raw, "active", return_value=True):
