@@ -27,8 +27,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install yt-dlp requests numpy tzdata faster-whisper piper-tts librosa
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install yt-dlp requests numpy tzdata faster-whisper piper-tts librosa rapidocr-onnxruntime
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-liberation
       - run: mkdir -p cloud/fonts && curl -sL -o cloud/fonts/Anton-Regular.ttf https://github.com/google/fonts/raw/main/ofl/anton/Anton-Regular.ttf
       - name: English voice
         continue-on-error: true

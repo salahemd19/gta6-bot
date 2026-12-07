@@ -73,6 +73,7 @@
 {"at": "2026-12-06T17:47:20+00:00", "skill": "yt-package", "status": "executed", "project": "lf001", "stage": "seo", "detail": "514 bytes of json"}
 {"at": "2026-12-06T17:47:22+00:00", "skill": "yt-package", "status": "executed", "project": "lf001", "stage": "seo", "detail": "512 bytes of json"}
 {"at": "2026-12-06T17:47:23+00:00", "skill": "yt-package", "status": "executed", "project": "lf001", "stage": "seo", "detail": "438 bytes of json"}
+{"at": "2026-12-07T06:30:44+00:00", "skill": "yt-viral", "status": "skipped", "project": null, "stage": "research", "detail": "tool not found: /home/runner/.claude/skills/yt-viral/swipe.py"}
 {"at": "2026-12-07T08:37:41+00:00", "skill": "yt-chapters", "status": "executed", "project": "lf001", "stage": "seo", "detail": "917 bytes of json"}
 {"at": "2026-12-07T08:37:43+00:00", "skill": "yt-edit", "status": "executed", "project": "lf001", "stage": "production", "detail": "4635 bytes of json"}
 {"at": "2026-12-07T08:53:41+00:00", "skill": "yt-chapters", "status": "executed", "project": "lf001", "stage": "seo", "detail": "914 bytes of json"}

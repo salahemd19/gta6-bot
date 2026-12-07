@@ -2,62 +2,62 @@
  "jobs": {
   "approvals": {
    "failures": 0,
-   "last_ok": "2026-12-05T04:29:06+00:00",
+   "last_ok": "2026-12-07T10:39:20+00:00",
    "result": "no new decision",
    "error": null
   },
   "produce": {
    "failures": 0,
-   "last_ok": "2026-12-05T03:20:06+00:00",
-   "result": "waiting: 14 approved clips ready from 12 creators; 3 clips from different creators needed",
+   "last_ok": "2026-12-07T08:59:22+00:00",
+   "result": "nothing to make: pillars with an unposted video or too far ahead are paused (CHALLENGES & EXPERIMENTS, LEONIDA LIFE & DETAILS, MAP & SECRET DISCOVERIES, RACING & VEHICLES, VIRAL MOMENTS & CHAOS); approved footage only for paused pillars",
    "error": null
   },
   "calendar": {
    "failures": 0,
-   "last_ok": "2026-12-05T04:29:25+00:00",
+   "last_ok": "2026-12-07T10:39:59+00:00",
    "result": "youtube 0/2 today | tiktok 0/2 today",
    "error": null
   },
   "analytics_collect": {
    "failures": 0,
-   "last_ok": "2026-12-05T04:29:27+00:00",
+   "last_ok": "2026-12-07T10:40:00+00:00",
    "result": "98 YouTube readings; 1 new retention readings (TikTok needs a CSV import)",
    "error": null
   },
   "analytics_report": {
    "failures": 0,
-   "last_ok": "2026-12-05T01:48:00+00:00",
-   "result": "youtube: 149 videos, 30 with 24 h; tiktok: 20 videos, 0 with 24 h",
+   "last_ok": "2026-12-07T03:19:52+00:00",
+   "result": "youtube: 149 videos, 31 with 24 h; tiktok: 20 videos, 0 with 24 h",
    "error": null
   },
   "reviews": {
    "failures": 0,
-   "last_ok": "2026-12-05T04:29:25+00:00",
-   "result": "no new verdict",
+   "last_ok": "2026-12-07T10:39:59+00:00",
+   "result": "13 verdicts recorded, 0 refused",
    "error": null
   },
   "post_buffer": {
    "failures": 0,
-   "last_ok": "2026-12-05T04:29:25+00:00",
+   "last_ok": "2026-12-07T10:39:59+00:00",
    "result": "scheduled nothing; confirmed nothing",
    "error": null
   },
   "verify_youtube": {
    "failures": 0,
-   "last_ok": "2026-12-05T04:29:25+00:00",
+   "last_ok": "2026-12-07T10:39:59+00:00",
    "result": "nothing to verify",
    "error": null
   },
   "monitor": {
    "failures": 0,
-   "last_ok": "2026-12-05T04:29:27+00:00",
+   "last_ok": "2026-12-07T10:40:00+00:00",
    "result": "0 checks; alerts: none; unexpected state changes: 0",
    "error": null
   },
   "music_trends": {
    "failures": 0,
-   "last_ok": "2026-12-04T11:20:39+00:00",
-   "result": "2115 songs tracked",
+   "last_ok": "2026-12-06T11:12:30+00:00",
+   "result": "2562 songs tracked",
    "error": null
   }
  },
@@ -66,32 +66,34 @@
    "name": "Discovery radar",
    "health": "ok",
    "age_h": 0.8,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47474610636"
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47794791032"
   },
   "engine.yml": {
    "name": "Ingest and analysis",
    "health": "ok",
-   "age_h": 1.5,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47470709753"
+   "age_h": 1.1,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47790975333"
   },
   "backup.yml": {
    "name": "Database backup",
    "health": "ok",
-   "age_h": 0.3,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47477091769"
+   "age_h": 6.3,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47748450391"
   },
   "post.yml": {
    "name": "Publisher",
    "health": "ok",
-   "age_h": 0.5,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47476399579"
+   "age_h": 1.2,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47790697706"
   },
   "telegram.yml": {
    "name": "Telegram approvals",
    "health": "ok",
-   "age_h": 0.6,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47475618732"
+   "age_h": 0.8,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47794264046"
   }
  },
- "alerts": []
+ "alerts": [
+  "Public for over 24 h with 1 view(s): RoDWnckDKW8 (youtube)"
+ ]
 }

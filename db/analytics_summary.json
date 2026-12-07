@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T01:47+00:00",
+ "generated": "2026-12-07T03:19+00:00",
  "platforms": {
   "youtube": {
    "retention_by": {
@@ -11,11 +11,11 @@
     "source_type": []
    },
    "videos": 149,
-   "measured_24h": 30,
-   "median_24h": 129.0,
-   "median_latest_views": 366,
+   "measured_24h": 31,
+   "median_24h": 117,
+   "median_latest_views": 381.0,
    "median_like_rate_pct": 1.54,
-   "views_per_follower_median": 4.3,
+   "views_per_follower_median": 3.9,
    "top_share_of_views": 0.02,
    "not_collected": [
     "completion",
@@ -27,14 +27,14 @@
       "group": "RACING & VEHICLES",
       "n": 5,
       "median_24h": 169,
-      "vs_platform": 1.31,
+      "vs_platform": 1.44,
       "enough": true
      },
      {
       "group": "VIRAL MOMENTS & CHAOS",
-      "n": 17,
-      "median_24h": 117,
-      "vs_platform": 0.91,
+      "n": 18,
+      "median_24h": 113.0,
+      "vs_platform": 0.97,
       "enough": true
      }
     ],
@@ -43,28 +43,28 @@
       "group": "THE TEST DRIVE",
       "n": 1,
       "median_24h": 169,
-      "vs_platform": 1.31,
+      "vs_platform": 1.44,
       "enough": false
      },
      {
       "group": "ALERTE LEONIDA",
       "n": 15,
       "median_24h": 155,
-      "vs_platform": 1.2,
+      "vs_platform": 1.32,
       "enough": true
      },
      {
       "group": "LE BANC D'ESSAI",
       "n": 4,
       "median_24h": 121.0,
-      "vs_platform": 0.94,
+      "vs_platform": 1.03,
       "enough": false
      },
      {
       "group": "LEONIDA ALERT",
-      "n": 2,
-      "median_24h": 80.0,
-      "vs_platform": 0.62,
+      "n": 3,
+      "median_24h": 51,
+      "vs_platform": 0.44,
       "enough": false
      }
     ],
@@ -73,154 +73,161 @@
       "group": "LE BRAQUAGE DE LA BIJOUTERIE",
       "n": 1,
       "median_24h": 890,
-      "vs_platform": 6.9,
+      "vs_platform": 7.61,
       "enough": false
      },
      {
       "group": "FUSILLADE DANS UNE CASSE AUTO",
       "n": 1,
       "median_24h": 530,
-      "vs_platform": 4.11,
+      "vs_platform": 4.53,
       "enough": false
      },
      {
       "group": "UN CAMION ÉCRASE SA VOITURE",
       "n": 1,
       "median_24h": 469,
-      "vs_platform": 3.64,
+      "vs_platform": 4.01,
       "enough": false
      },
      {
       "group": "LA SUPERCAR EXPLOSE SON AVANT",
       "n": 1,
       "median_24h": 456,
-      "vs_platform": 3.53,
+      "vs_platform": 3.9,
       "enough": false
      },
      {
       "group": "LA VOITURE FAIT UN TONNEAU",
       "n": 1,
       "median_24h": 446,
-      "vs_platform": 3.46,
+      "vs_platform": 3.81,
       "enough": false
      },
      {
       "group": "BRAQUAGE DE SUPÉRETTE EN PLEIN JOUR",
       "n": 1,
       "median_24h": 288,
-      "vs_platform": 2.23,
+      "vs_platform": 2.46,
       "enough": false
      },
      {
       "group": "IL FONCE DROIT SUR LA POLICE",
       "n": 1,
       "median_24h": 284,
-      "vs_platform": 2.2,
+      "vs_platform": 2.43,
       "enough": false
      },
      {
       "group": "ELLE SE CRASHE SUR L'AUTOROUTE !",
       "n": 1,
       "median_24h": 198,
-      "vs_platform": 1.53,
+      "vs_platform": 1.69,
       "enough": false
      },
      {
       "group": "THIS RACE CRASH IS WILD",
       "n": 1,
       "median_24h": 169,
-      "vs_platform": 1.31,
+      "vs_platform": 1.44,
       "enough": false
      },
      {
       "group": "CARAMBOLAGE MONSTRE SUR L'AUTOROUTE",
       "n": 1,
       "median_24h": 163,
-      "vs_platform": 1.26,
+      "vs_platform": 1.39,
       "enough": false
      },
      {
       "group": "L'AVION S'ÉCRASE EN PLEIN CHAMP",
       "n": 1,
       "median_24h": 155,
-      "vs_platform": 1.2,
+      "vs_platform": 1.32,
       "enough": false
      },
      {
       "group": "LE PICK-UP DÉCOLLE SUR L'AUTOROUTE",
       "n": 1,
       "median_24h": 117,
-      "vs_platform": 0.91,
+      "vs_platform": 1.0,
       "enough": false
      },
      {
       "group": "HE FLEW OFF THE BIKE",
       "n": 1,
       "median_24h": 109,
-      "vs_platform": 0.84,
+      "vs_platform": 0.93,
       "enough": false
      },
      {
       "group": "UNE VOITURE PREND FEU EN PLEINE RUE",
       "n": 1,
       "median_24h": 90,
-      "vs_platform": 0.7,
+      "vs_platform": 0.77,
       "enough": false
      },
      {
       "group": "BRAQUAGE : ÇA EXPLOSE !",
       "n": 1,
       "median_24h": 79,
-      "vs_platform": 0.61,
+      "vs_platform": 0.68,
       "enough": false
      },
      {
       "group": "FUSILLADE DE NUIT AVEC LA POLICE",
       "n": 1,
       "median_24h": 77,
-      "vs_platform": 0.6,
+      "vs_platform": 0.66,
       "enough": false
      },
      {
       "group": "LA MOTO SLALOME ENTRE LES VOITURES",
       "n": 1,
       "median_24h": 73,
-      "vs_platform": 0.57,
+      "vs_platform": 0.62,
       "enough": false
      },
      {
       "group": "LA VOITURE ROSE PERCUTE UNE AUTRE",
       "n": 1,
       "median_24h": 57,
-      "vs_platform": 0.44,
+      "vs_platform": 0.49,
       "enough": false
      },
      {
       "group": "WHAT HAPPENED TO THIS FISHING BOAT?",
       "n": 1,
       "median_24h": 51,
-      "vs_platform": 0.4,
+      "vs_platform": 0.44,
       "enough": false
      },
      {
       "group": "IL TAMPONNE UN PICK-UP EN PLEIN CARREFOUR",
       "n": 1,
       "median_24h": 44,
-      "vs_platform": 0.34,
+      "vs_platform": 0.38,
       "enough": false
      },
      {
       "group": "LA VOITURE PREND FEU EN PLEINE COURSE",
       "n": 1,
       "median_24h": 39,
-      "vs_platform": 0.3,
+      "vs_platform": 0.33,
       "enough": false
      },
      {
       "group": "L'HÉLICO FINIT DANS LES ARBRES",
       "n": 1,
       "median_24h": 22,
-      "vs_platform": 0.17,
+      "vs_platform": 0.19,
+      "enough": false
+     },
+     {
+      "group": "WHAT BLOWS UP NEXT TO HIM?",
+      "n": 1,
+      "median_24h": 1,
+      "vs_platform": 0.01,
       "enough": false
      }
     ],
@@ -229,53 +236,53 @@
       "group": "top",
       "n": 4,
       "median_24h": 407.5,
-      "vs_platform": 3.16,
+      "vs_platform": 3.48,
       "enough": false
      },
      {
       "group": "top5",
       "n": 1,
       "median_24h": 141,
-      "vs_platform": 1.09,
+      "vs_platform": 1.21,
       "enough": false
      },
      {
       "group": "top3",
-      "n": 20,
-      "median_24h": 136.0,
-      "vs_platform": 1.05,
+      "n": 21,
+      "median_24h": 117,
+      "vs_platform": 1.0,
       "enough": true
      },
      {
       "group": "top2",
       "n": 2,
       "median_24h": 110.0,
-      "vs_platform": 0.85,
+      "vs_platform": 0.94,
       "enough": false
      }
     ],
     "length": [
      {
       "group": "under 20 s",
-      "n": 22,
-      "median_24h": 136.0,
-      "vs_platform": 1.05,
+      "n": 23,
+      "median_24h": 117,
+      "vs_platform": 1.0,
       "enough": true
      }
     ],
     "source_type": [
      {
       "group": "compilation of several creators",
-      "n": 23,
-      "median_24h": 141,
-      "vs_platform": 1.09,
+      "n": 24,
+      "median_24h": 129.0,
+      "vs_platform": 1.1,
       "enough": true
      },
      {
       "group": "single creator",
       "n": 7,
       "median_24h": 56,
-      "vs_platform": 0.43,
+      "vs_platform": 0.48,
       "enough": true
      }
     ],
@@ -284,35 +291,35 @@
       "group": "Wednesday",
       "n": 1,
       "median_24h": 530,
-      "vs_platform": 4.11,
+      "vs_platform": 4.53,
       "enough": false
      },
      {
       "group": "Tuesday",
       "n": 2,
       "median_24h": 316.0,
-      "vs_platform": 2.45,
+      "vs_platform": 2.7,
       "enough": false
      },
      {
       "group": "Friday",
-      "n": 5,
-      "median_24h": 284,
-      "vs_platform": 2.2,
+      "n": 6,
+      "median_24h": 170.0,
+      "vs_platform": 1.45,
       "enough": true
      },
      {
       "group": "Monday",
       "n": 6,
       "median_24h": 122.5,
-      "vs_platform": 0.95,
+      "vs_platform": 1.05,
       "enough": true
      },
      {
       "group": "Thursday",
       "n": 16,
       "median_24h": 93.0,
-      "vs_platform": 0.72,
+      "vs_platform": 0.79,
       "enough": true
      }
     ],
@@ -321,14 +328,14 @@
       "group": "evening",
       "n": 11,
       "median_24h": 284,
-      "vs_platform": 2.2,
+      "vs_platform": 2.43,
       "enough": true
      },
      {
       "group": "outside windows",
-      "n": 19,
-      "median_24h": 109,
-      "vs_platform": 0.84,
+      "n": 20,
+      "median_24h": 99.5,
+      "vs_platform": 0.85,
       "enough": true
      }
     ]
@@ -375,22 +382,22 @@
   {
    "platform": "youtube",
    "level": "test",
-   "text": "category: 'RACING & VEHICLES' (n=5, median 169) is ahead of 'VIRAL MOMENTS & CHAOS' (n=17, median 117). Give it more slots and keep measuring; this is a correlation."
+   "text": "category: 'RACING & VEHICLES' (n=5, median 169) is ahead of 'VIRAL MOMENTS & CHAOS' (n=18, median 113). Give it more slots and keep measuring; this is a correlation."
   },
   {
    "platform": "youtube",
    "level": "test",
-   "text": "source_type: 'compilation of several creators' (n=23, median 141) is ahead of 'single creator' (n=7, median 56). Give it more slots and keep measuring; this is a correlation."
+   "text": "source_type: 'compilation of several creators' (n=24, median 129) is ahead of 'single creator' (n=7, median 56). Give it more slots and keep measuring; this is a correlation."
   },
   {
    "platform": "youtube",
    "level": "test",
-   "text": "weekday: 'Friday' (n=5, median 284) is ahead of 'Thursday' (n=16, median 93). Give it more slots and keep measuring; this is a correlation."
+   "text": "weekday: 'Friday' (n=6, median 170) is ahead of 'Thursday' (n=16, median 93). Give it more slots and keep measuring; this is a correlation."
   },
   {
    "platform": "youtube",
    "level": "test",
-   "text": "window: 'evening' (n=11, median 284) is ahead of 'outside windows' (n=19, median 109). Give it more slots and keep measuring; this is a correlation."
+   "text": "window: 'evening' (n=11, median 284) is ahead of 'outside windows' (n=20, median 100). Give it more slots and keep measuring; this is a correlation."
   },
   {
    "platform": "youtube",
@@ -427,8 +434,8 @@
     },
     {
      "group": "outside windows",
-     "n": 19,
-     "median_24h": 109
+     "n": 20,
+     "median_24h": 99.5
     }
    ],
    "status": "readable"
@@ -452,8 +459,8 @@
     },
     {
      "group": "top3",
-     "n": 20,
-     "median_24h": 136.0
+     "n": 21,
+     "median_24h": 117
     },
     {
      "group": "top2",
@@ -472,8 +479,8 @@
    "arms": [
     {
      "group": "under 20 s",
-     "n": 22,
-     "median_24h": 136.0
+     "n": 23,
+     "median_24h": 117
     }
    ],
    "status": "collecting"
@@ -521,8 +528,8 @@
    "platform": "youtube",
    "title": "Which GTA 6 chaos moment wins? Ranking 3",
    "published_at": "2026-12-04T10:08:51Z",
-   "views": 0,
-   "views_24h": null,
+   "views": 1,
+   "views_24h": 1,
    "item": "vci-20261204-092832"
   },
   {
@@ -537,7 +544,7 @@
    "platform": "youtube",
    "title": "Which GTA 6 vehicle moment wins? Ranking 2",
    "published_at": "2026-12-03T19:03:34Z",
-   "views": 262,
+   "views": 411,
    "views_24h": 169,
    "item": "vci-20261203-185856"
   },
@@ -545,7 +552,7 @@
    "platform": "youtube",
    "title": "3 INSANE GTA 6 STUNTS RANKED 😱 #Shorts",
    "published_at": "2026-12-03T10:52:40Z",
-   "views": 101,
+   "views": 102,
    "views_24h": 109,
    "item": "vci-20261203-103343"
   },
@@ -553,7 +560,7 @@
    "platform": "youtube",
    "title": "LE PICK-UP DÉCOLLE SUR L'AUTOROUTE 😱 GTA 6 #Shorts",
    "published_at": "2026-12-03T09:38:36Z",
-   "views": 223,
+   "views": 263,
    "views_24h": 117,
    "item": "vci-20261202-095016"
   },
@@ -561,7 +568,7 @@
    "platform": "youtube",
    "title": "ELLE SE CRASHE SUR L'AUTOROUTE ! 😱 GTA 6 #Shorts",
    "published_at": "2026-12-03T09:37:51Z",
-   "views": 807,
+   "views": 898,
    "views_24h": 198,
    "item": "vci-20261201-162042"
   },
@@ -569,7 +576,7 @@
    "platform": "youtube",
    "title": "LA VOITURE PREND FEU EN PLEINE COURSE 😱 GTA 6 #Shorts",
    "published_at": "2026-12-03T09:37:04Z",
-   "views": 83,
+   "views": 111,
    "views_24h": 39,
    "item": "vci-20261130-172219"
   },
@@ -577,7 +584,7 @@
    "platform": "youtube",
    "title": "IL TAMPONNE UN PICK-UP EN PLEIN CARREFOUR 😱 GTA 6 #Shorts",
    "published_at": "2026-12-03T09:36:16Z",
-   "views": 92,
+   "views": 114,
    "views_24h": 44,
    "item": "vci-20261130-131850"
   },
@@ -585,7 +592,7 @@
    "platform": "youtube",
    "title": "FUSILLADE DE NUIT AVEC LA POLICE 😱 GTA 6 #Shorts",
    "published_at": "2026-12-03T09:35:28Z",
-   "views": 163,
+   "views": 193,
    "views_24h": 77,
    "item": "vci-20261129-041721"
   },
@@ -593,7 +600,7 @@
    "platform": "youtube",
    "title": "LA MOTO SLALOME ENTRE LES VOITURES 😱 GTA 6 #Shorts",
    "published_at": "2026-12-03T09:34:29Z",
-   "views": 222,
+   "views": 352,
    "views_24h": 73,
    "item": "vci-20261128-191407"
   },
@@ -601,7 +608,7 @@
    "platform": "youtube",
    "title": "LA VOITURE ROSE PERCUTE UNE AUTRE 😱 GTA 6 #Shorts",
    "published_at": "2026-12-03T09:33:25Z",
-   "views": 86,
+   "views": 92,
    "views_24h": 57,
    "item": "vci-20261128-160344"
   },
@@ -625,7 +632,7 @@
    "platform": "youtube",
    "title": "UN CAMION ÉCRASE SA VOITURE 😱 GTA 6 #Shorts",
    "published_at": "2026-12-01T11:31:13Z",
-   "views": 502,
+   "views": 503,
    "views_24h": 469,
    "item": "vci-20261130-084500"
   },
@@ -633,7 +640,7 @@
    "platform": "youtube",
    "title": "BRAQUAGE DE SUPÉRETTE EN PLEIN JOUR 😱 GTA 6 #Shorts",
    "published_at": "2026-11-30T20:55:29Z",
-   "views": 583,
+   "views": 584,
    "views_24h": 288,
    "item": "vci-20261130-084639"
   },
@@ -641,7 +648,7 @@
    "platform": "youtube",
    "title": "BRAQUAGE : ÇA EXPLOSE ! 😱 GTA 6 #Shorts",
    "published_at": "2026-11-30T19:45:39Z",
-   "views": 82,
+   "views": 84,
    "views_24h": 79,
    "item": "vci-20261128-013722"
   },
@@ -673,7 +680,7 @@
    "platform": "youtube",
    "title": "UNE VOITURE PREND FEU EN PLEINE RUE 😱 GTA 6 #Shorts",
    "published_at": "2026-11-30T11:30:21Z",
-   "views": 975,
+   "views": 977,
    "views_24h": 90,
    "item": "vci-20261128-082345"
   },
@@ -681,7 +688,7 @@
    "platform": "youtube",
    "title": "TOP 3 MOMENTS LES PLUS FOUS SUR GTA 6 🤯 le numéro 1 est irréel",
    "published_at": "2026-11-28T11:30:35Z",
-   "views": 1032,
+   "views": 1033,
    "views_24h": null,
    "item": "engine-20261126-2225-2"
   },

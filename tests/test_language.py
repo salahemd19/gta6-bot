@@ -5,6 +5,7 @@ import unittest
 from pathlib import Path
 from unittest import mock
 
+os.environ["VCI_FORMAT"] = "single"  # these tests check the countdown/single formats, not raw gameplay
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "cloud"))
 import factory as F  # noqa: E402
 import lang  # noqa: E402

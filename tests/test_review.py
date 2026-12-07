@@ -4,6 +4,7 @@ import unittest
 from pathlib import Path
 
 os.environ['VCI_LANG'] = 'fr'  # these tests use French review text
+os.environ["VCI_FORMAT"] = "single"  # these tests check the countdown/single formats, not raw gameplay
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "cloud"))
 import factory as F  # noqa: E402
 import review as R  # noqa: E402

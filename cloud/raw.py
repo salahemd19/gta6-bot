@@ -1,0 +1,352 @@
+"""Raw gameplay Shorts: the owner's reference style (7 Dec 2026, youtube.com/shorts/_Lz1x-c6uFA).
+
+One unbroken moment of 8-20 s, cropped to 9:16 around the action, game audio only, no hook text, no narration,
+no logo, a plain searchable title ("GTA 6 Gameplay - <what happens> [60FPS]"). Library music stays under the game
+at 15% at most (owner rule: never a video without music, never louder than 15%).
+
+Only clips the reviewer marked clean can be used: no facecam, webcam, chat, alerts, streamer overlay or burned-in
+streamer captions, and a window without the streamer talking. The game's own subtitles are usually wider than a
+9:16 crop: they are covered with a patch of the same spot taken from the nearest moment without subtitles, and the
+same line is drawn again in a plain white style (text read from the screen with OCR, never guessed).
+
+  python cloud/raw.py produce VCI-... [--test] [--submit]
+"""
+import argparse
+import datetime as dt
+import json
+import os
+import shutil
+import subprocess
+import sys
+from difflib import SequenceMatcher
+from pathlib import Path
+
+import numpy as np
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import contentdb  # noqa: E402
+import factory  # noqa: E402
+import intelligence  # noqa: E402
+import lang  # noqa: E402
+import publisher  # noqa: E402
+
+MIN_S, MAX_S = 8.0, 20.0
+MUSIC_MAX_DB = -16.5          # 15% of full amplitude
+BAND = (0.29, 0.71, 0.82, 0.945)  # where GTA VI draws its subtitles: x0, x1, y0, y1 as parts of the frame
+HASHTAGS = "#GTA6 #GrandTheftAuto6 #Shorts #GTA6Gameplay"
+PLATFORM_NAME = {"twitch": "Twitch", "kick": "Kick", "youtube": "YouTube"}
+
+
+VOICES = ("game", "none", "streamer")
+
+
+def active():
+    """True when production makes raw gameplay Shorts (config/publishing.json production.format)."""
+    fmt = os.environ.get("VCI_FORMAT") or (publisher.cfg().get("production") or {}).get("format")  # env: tests
+    return fmt == "raw"
+
+
+def needs_check(rv):
+    """A kept clip reviewed before the raw format existed: it must be looked at again for facecams and overlays."""
+    return active() and (rv or {}).get("verdict") == "keep" and "clean" not in rv
+
+
+def check_fields(v):
+    """Problems in the raw-format fields of a keep verdict (None when fine)."""
+    if active() and not isinstance(v.get("clean"), bool):
+        return "clean (true/false) is required: no facecam, webcam, chat, alerts, overlay or streamer captions anywhere in the window"
+    if "clean" in v and not isinstance(v["clean"], bool):
+        return "clean must be true or false"
+    if "voice" in v and v["voice"] not in VOICES:
+        return f"voice must be one of {', '.join(VOICES)}"
+    if "focus_x" in v and not (isinstance(v["focus_x"], (int, float)) and 0 <= v["focus_x"] <= 1):
+        return "focus_x must be a number from 0 (left edge) to 1 (right edge)"
+    if "title_en" in v and not (isinstance(v["title_en"], str) and 0 < len(v["title_en"].strip()) <= 60):
+        return "title_en must be a plain description of 60 characters at most"
+    if active() and v.get("clean") and not v.get("title_en"):
+        return "title_en is required for a clean clip (plain words, e.g. 'Jason Holds Up a Local')"
+    return None
+
+
+def blockers(rv):
+    """What keeps a reviewed clip out of the raw format (on top of factory.blockers)."""
+    rv = rv or {}
+    why = []
+    if rv.get("clean") is not True:
+        why.append("not checked clean for raw gameplay (facecam, overlay or streamer captions)" if "clean" not in rv
+                   else "not clean: facecam, overlay or streamer captions")
+    if rv.get("voice") == "streamer":
+        why.append("streamer talks over the chosen window")
+    return why
+
+
+def probe(f):
+    p = json.loads(factory.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
+                                "stream=width,height,r_frame_rate:format=duration", "-of", "json", f]).stdout)
+    s = p["streams"][0]
+    num, den = (s["r_frame_rate"].split("/") + ["1"])[:2]
+    return int(s["width"]), int(s["height"]), float(num) / float(den or 1), float(p["format"]["duration"])
+
+
+def window(rv, dur):
+    s, e = (rv.get("window") or [0, dur])
+    s = max(0.0, float(s))
+    e = min(float(e), dur, s + MAX_S)
+    if e - s < MIN_S:
+        e = min(dur, s + MIN_S)
+        s = max(0.0, e - MIN_S)
+    return round(s, 2), round(e, 2)
+
+
+def crop_box(w, h, focus):
+    cw = int(round(h * 9 / 16)) // 2 * 2
+    cw = min(cw, w // 2 * 2)
+    x = int(round(focus * w - cw / 2))
+    return cw, max(0, min(w - cw, x))
+
+
+def subtitle_mask(f, s, e, w, h, fps=10):
+    """True per 1/fps s where bright text sits in the game's subtitle band."""
+    x0, x1, y0, y1 = BAND
+    bw, bh = int(w * (x1 - x0)) // 2 * 2, int(h * (y1 - y0)) // 2 * 2
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(s), "-t", str(e - s), "-i", str(f), "-vf",
+                          f"fps={fps},crop={bw}:{bh}:{int(w * x0)}:{int(h * y0)},scale=320:-2,format=gray",
+                          "-f", "rawvideo", "-"], capture_output=True).stdout
+    sh = (int(320 * bh / bw) // 2 * 2) or 2
+    n = len(raw) // (320 * sh)
+    frames = np.frombuffer(raw[:n * 320 * sh], np.uint8).reshape(n, sh, 320)
+    frac = (frames > 225).mean(axis=(1, 2))
+    return [bool(0.003 < x < 0.15) for x in frac]
+
+
+def intervals(mask, step=0.1, gap=0.4, shortest=0.5):
+    out = []
+    for i, on in enumerate(mask):
+        if not on:
+            continue
+        t = i * step
+        if out and t - out[-1][1] <= gap:
+            out[-1][1] = t + step
+        else:
+            out.append([t, t + step])
+    return [(round(a, 2), round(b, 2)) for a, b in out if b - a >= shortest]
+
+
+_ocr = None
+OCR_BAND = (0.2, 0.8)  # wider than the detection band: names and question marks reach past it
+
+
+def read_band(f, at, w, h):
+    """The game's subtitle at one moment, read from the screen (RapidOCR). Lines joined with the ASS line break."""
+    global _ocr
+    if _ocr is None:
+        try:
+            from rapidocr_onnxruntime import RapidOCR
+        except ImportError:
+            raise RuntimeError("raw format needs OCR for the game subtitles: pip install rapidocr-onnxruntime") from None
+        _ocr = RapidOCR()
+    x0, x1 = OCR_BAND
+    _, _, y0, y1 = BAND
+    bw, bh = int(w * (x1 - x0)) // 2 * 2, int(h * (y1 - y0)) // 2 * 2
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{at:.3f}", "-i", str(f), "-frames:v", "1", "-vf",
+                          f"crop={bw}:{bh}:{int(w * x0)}:{int(h * y0)},format=gray,scale={bw * 2}:{bh * 2}:flags=bicubic",
+                          "-f", "rawvideo", "-"], capture_output=True).stdout
+    if len(raw) != bw * bh * 4:
+        return ""
+    g = np.frombuffer(raw, np.uint8).reshape(bh * 2, bw * 2)
+    ink = np.where(g > 150, 0, 255).astype(np.uint8)  # bright text becomes black on white
+    found, _ = _ocr(np.stack([ink] * 3, -1))
+    rows = []
+    for box, text, conf in sorted(found or [], key=lambda x: sum(p[1] for p in x[0]) / 4):
+        if conf < 0.6:
+            continue
+        y = sum(p[1] for p in box) / 4
+        if rows and abs(rows[-1][0] - y) < 20:
+            rows[-1][1].append((box[0][0], text))
+        else:
+            rows.append([y, [(box[0][0], text)]])
+    return "\\N".join(" ".join(t for _, t in sorted(r)).strip() for _, r in rows)
+
+
+def lines_for(f, subs, s, w, h, total):
+    """Text for each on-screen subtitle interval (times relative to the cut). A new line inside one interval splits it."""
+    out = []
+    for a, b in subs:
+        b = min(b, total)
+        times = [a + 0.3 + k for k in range(int(max(0, b - a - 0.5)) + 1)]
+        reads = [(t, x) for t in times if (x := read_band(f, s + t, w, h))]
+        runs = []  # OCR differs by a dot between frames: readings this close are the same line
+        for t, text in reads:
+            if runs and SequenceMatcher(None, runs[-1][1][-1], text).ratio() > 0.8:
+                runs[-1][1].append(text)
+            else:
+                runs.append([t, [text]])
+        for i, (t, texts) in enumerate(runs):
+            start = a if i == 0 else round((runs[i - 1][2] + t) / 2, 2)
+            end = b if i + 1 == len(runs) else None
+            best = max(set(texts), key=lambda x: (texts.count(x), len(x)))
+            runs[i].append(t + len(texts) - 1)
+            out.append([start, end, best])
+            if i:
+                out[-2][1] = start
+    return [(round(a, 2), round(b, 2), t) for a, b, t in out]
+
+
+def styled(text):
+    """Speaker name in the game's yellow, the rest white."""
+    head, sep, rest = text.partition(": ")
+    if sep and len(head) <= 24 and "\\N" not in head:
+        return f"{{\\c&H55D7F5&}}{head}:{{\\c&HFFFFFF&}} {rest}"
+    return text
+
+
+def ass(path, lines):
+    head = ("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 0\n\n[V4+ Styles]\n"
+            "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, "
+            "Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, "
+            "MarginV, Encoding\nStyle: Game,Arial,46,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,"
+            "2.2,1.2,2,70,70,230,1\n\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n")
+    ev = "".join(f"Dialogue: 0,{factory.ts(a)},{factory.ts(b)},Game,,0,0,0,,{styled(t)}\n" for a, b, t in lines if t)
+    path.write_text(head + ev, encoding="utf-8")
+
+
+def title_for(rv, h, fps):
+    what = (rv.get("title_en") or "").strip().rstrip(".!?")
+    tag = " • ".join(x for x in ("4K" if h >= 2160 else "", "60FPS" if fps >= 50 else "") if x)
+    base = f"GTA 6 Gameplay – {what}" if what else "Grand Theft Auto VI (GTA 6) Gameplay"
+    return f"{base} [{tag}]" if tag else base
+
+
+def render(f, work, s, e, w, h, fps, focus, lines, music, out):
+    cw, cx = crop_box(w, h, focus)
+    x0, _, y0, y1 = BAND
+    py, ph = int(h * y0) - 6, int(h * (y1 - y0)) + 12
+    px, pw = max(0, cx - 10), min(w - max(0, cx - 10), cw + 20)
+    total = e - s
+    ins, fc, k = ["-ss", f"{s:.3f}", "-t", f"{total:.3f}", "-i", str(f)], [], 1
+    v = "[0:v]"
+    off = [i / 10 for i in range(int(total * 10))]
+    for n, (a, b, _) in enumerate(lines):
+        # a clean copy of the band from the closest moment without subtitles (inside the source, before or after)
+        free = [t for t in off if not any(x - 0.6 <= t <= y + 0.6 for x, y, _ in lines)]
+        at = min(free, key=lambda t: abs(t - (a + b) / 2)) if free else max(0.0, a - 0.5)
+        plate = work / f"plate{n}.png"
+        factory.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{s + at:.3f}", "-i", f, "-frames:v", "1", "-vf",
+                     f"crop={pw}:{ph}:{px}:{py}", plate])
+        ins += ["-loop", "1", "-i", plate.name]
+        fc.append(f"[{k}:v]format=rgba,geq=r='r(X,Y)':g='g(X,Y)':b='b(X,Y)':a='255*min(1,min(Y,H-1-Y)/12)'[p{k}];"
+                  f"{v}[p{k}]overlay={px}:{py}:shortest=1:enable='between(t,{max(0, a - 0.4):.2f},{b + 0.15:.2f})'[v{k}]")
+        v, k = f"[v{k}]", k + 1
+    rate = 60 if fps >= 50 else 30
+    sub = ",subtitles=subs.ass:fontsdir=." if any(t for *_, t in lines) else ""
+    fc.append(f"{v}crop={cw}:{h}:{cx}:0,scale=1080:1920:flags=lanczos,unsharp=5:5:0.5{sub},fps={rate}[v]")
+    fc.append(f"[0:a]aresample=48000,aformat=channel_layouts=stereo,afade=t=in:d=0.15,"
+              f"afade=t=out:st={max(0, total - 0.4):.2f}:d=0.4[game]")
+    bed = ["[game]"]
+    if music:
+        mf, start, db = music
+        ins += ["-ss", str(start), "-i", str(mf)]
+        fc.append(f"[{k}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{total:.2f},asetpts=PTS-STARTPTS,"
+                  f"volume={min(db, MUSIC_MAX_DB)}dB,afade=out:st={max(0, total - 1.5):.2f}:d=1.5[mus]")
+        bed.append("[mus]")
+    fc.append(f"{''.join(bed)}amix=inputs={len(bed)}:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]")
+    factory.run(["ffmpeg", "-y", *ins, "-filter_complex", ";".join(fc), "-map", "[v]", "-map", "[a]", "-t", f"{total:.3f}",
+                 "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-maxrate", "12M", "-bufsize", "24M", "-pix_fmt",
+                 "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", out.resolve()], cwd=work)
+
+
+def fonts(work):
+    for name in ("arial.ttf", "arialbd.ttf"):
+        for d in (Path("C:/Windows/Fonts"), Path("/usr/share/fonts/truetype/msttcorefonts"), HERE / "fonts"):
+            if (d / name).exists():
+                shutil.copy(d / name, work / name)
+                break
+    # Linux runners: libass falls back to a system sans (DejaVu/Liberation) when Arial is missing
+
+
+def produce(cid, name=None, test=False):
+    started = dt.datetime.now()
+    db = contentdb.load()
+    by, revs, used = factory.index(db), intelligence.reviews(), factory.used_sources()
+    rec, rv = by.get(cid), revs.get(cid)
+    if not rec:
+        raise SystemExit(f"BLOCKED: unknown content id {cid}")
+    why = factory.blockers(rec, rv, used) + blockers(rv)
+    if test:
+        why = [x for x in why if x != "footage already used"]
+    if why:
+        raise SystemExit("BLOCKED, nothing exported:\n" + json.dumps({cid: why}, ensure_ascii=False, indent=1))
+    f = intelligence.media_for(rec, None)
+    if not f:
+        raise SystemExit(f"BLOCKED: source for {cid} cannot be retrieved")
+    w, h, fps, dur = probe(f)
+    s, e = window(rv, dur)
+    name = name or f"vci-{dt.datetime.now(dt.timezone.utc):%Y%m%d-%H%M%S}"
+    work = factory.OUT / name
+    shutil.rmtree(work, ignore_errors=True)
+    work.mkdir(parents=True)
+    fonts(work)
+    on = intervals(subtitle_mask(f, s, e, w, h))
+    if on and sum(b - a for a, b in on) > 0.85 * (e - s):
+        on = []  # bright all the time: road, sky or HUD, not dialogue
+    total = round(e - s, 3)
+    lines = lines_for(f, on, s, w, h, total)
+    ass(work / "subs.ass", lines)
+    title = title_for(rv, h, fps)
+    action = lang.action(rv) or ""
+    plat = PLATFORM_NAME.get(rec.get("source") or rec.get("platform"), str(rec.get("platform") or "").title())
+    credit = f"Gameplay: {rec['creator']} on {plat}" + (f" – {rec['url']}" if rec.get("url") else "")
+    copy = {"youtube": {"title": title[:100], "description": f"{action}\n\n{credit}\n\n{HASHTAGS}"},
+            "tiktok": {"caption": f"{title} 🎥 {rec['creator']} ({plat}) #GTA6 #GTA6Gameplay #GrandTheftAuto6"}}
+    seg = {"content_id": cid, "creator": rec["creator"], "platform": rec.get("platform"), "url": rec.get("url"),
+           "rights": rec["rights"], "start": s, "end": e, "at": 0.0, "len": total, "height": h,
+           "dhash": factory.frame_hash(f, (s + e) / 2), "rank": None}
+    meta = {"id": name, "created": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "template": "raw",
+            "badge": "", "format": "raw", "category": rec.get("category"), "duration_s": total, "sources": [seg],
+            "hook": rv.get("title_en") or action, "alternative_hooks": [], "language": lang.code(),
+            "narration": {"status": "none: raw gameplay format", "lines": [], "dropped": []},
+            "subtitles": [list(x) for x in lines if x[2]], "game_subtitles_redrawn": len([x for x in lines if x[2]]),
+            "crop": {"focus_x": rv.get("focus_x", 0.5), "source": f"{w}x{h}@{fps:.0f}"},
+            "duplicates": [] if test else factory.duplicates([seg["dhash"]], [cid]), "test": test, "exports": {}}
+    for platform in ("youtube", "tiktok"):
+        music, mmeta = factory.music_for(factory.template(factory.CFG["pillars"].get(rec.get("category"), "chaos")),
+                                         platform, total)
+        if music:
+            mmeta["volume_db"] = min(music[2], MUSIC_MAX_DB)
+        out = work / f"{name}_{platform}.mp4"
+        render(f, work, s, e, w, h, fps, float(rv.get("focus_x", 0.5)), lines, music, out)
+        checks = factory.qc(out, {**meta, "music": mmeta})
+        verdict = "fail" if any(c["result"] == "fail" for c in checks.values()) else \
+            "warn" if any(c["result"] == "warn" for c in checks.values()) else "pass"
+        meta["exports"][platform] = {"file": out.name, "music": mmeta, "copy": copy[platform], "qc": verdict, "checks": checks}
+        factory.run(["ffmpeg", "-v", "error", "-y", "-i", out, "-vf", "fps=1,scale=180:-2,tile=8x3", "-frames:v", "1",
+                     work / f"{name}_{platform}_sheet.jpg"])
+    ok = all(x["qc"] != "fail" for x in meta["exports"].values())
+    meta["status"] = "test_only" if test else "ready_for_approval" if ok else "failed_qc"
+    meta["publishable"] = ok and not test
+    meta["render_seconds"] = round((dt.datetime.now() - started).total_seconds())
+    contentdb.write_json(work / "meta.json", meta)
+    for p in [*work.glob("plate*.png"), *work.glob("*.ttf")]:
+        p.unlink(missing_ok=True)
+    return meta
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("cmd", choices=["produce"])
+    ap.add_argument("id")
+    ap.add_argument("--name")
+    ap.add_argument("--test", action="store_true")
+    ap.add_argument("--submit", action="store_true", help="upload and open the approval issue")
+    a = ap.parse_args()
+    meta = produce(a.id, a.name, a.test)
+    print(meta["id"], meta["status"], meta["duration_s"], "s", meta["exports"]["youtube"]["copy"]["title"])
+    for platform, x in meta["exports"].items():
+        print(platform, x["qc"], x["music"]["mode"], {k: c["detail"] for k, c in x["checks"].items() if c["result"] != "pass"})
+    if a.submit:
+        print("approval issue", factory.submit(meta)["issue"])
+
+
+if __name__ == "__main__":
+    main()

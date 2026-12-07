@@ -2544,5 +2544,501 @@
     "alternatives": []
    }
   }
+ },
+ {
+  "id": "vci-20261205-070410",
+  "created": "2026-12-05T07:04:58+00:00",
+  "template": "leonida",
+  "format": "top3",
+  "category": "LEONIDA LIFE & DETAILS",
+  "duration_s": 19.5,
+  "hook": "WHY IS THE CAR STANDING UP?",
+  "sources": [
+   {
+    "content_id": "VCI-467c9f1311",
+    "creator": "louu",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/louu/clip/SpotlessResourcefulSkirretRickroll-F2RBpH1jieitaGn0",
+    "rights": "credited_third_party",
+    "start": 6,
+    "end": 12.5,
+    "at": 0.0,
+    "len": 6.5,
+    "height": 1080,
+    "dhash": "4dc5451e1e1f1f3f",
+    "rank": 3
+   },
+   {
+    "content_id": "VCI-1f723c01f8",
+    "creator": "freyja",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/freyja/clip/CrowdedCuriousSandstormCoolStoryBro-QBAGo3xlfpCh4HPg",
+    "rights": "credited_third_party",
+    "start": 17,
+    "end": 23.5,
+    "at": 6.5,
+    "len": 6.5,
+    "height": 1080,
+    "dhash": "7fd729cdb7c6a0b8",
+    "rank": 2
+   },
+   {
+    "content_id": "VCI-8c98c7bc27",
+    "creator": "caniolo",
+    "platform": "kick",
+    "url": "https://kick.com/caniolo/clips/clip_01M90YD9M4HFF1SNGPZ35617X3",
+    "rights": "credited_third_party",
+    "start": 0.5,
+    "end": 7.0,
+    "at": 13.0,
+    "len": 6.5,
+    "height": 1080,
+    "dhash": "faf3f3327faca664",
+    "rank": 1
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 112,
+  "qc": {
+   "youtube": "pass",
+   "tiktok": "pass"
+  },
+  "copy": {
+   "youtube": {
+    "title": "Which GTA 6 Leonida moment wins? Ranking 3",
+    "description": "3 GTA 6 moments from Kick streams, ranked #3 to #1.\nSend it to who missed this 👇\n🎥 Creators (Kick): louu, freyja, caniolo\nVoice: Piper, voice en_US-ljspeech (LJ Speech dataset, public domain)\n#GTA6 #GTAVI #Shorts"
+   },
+   "tiktok": {
+    "caption": "Which GTA 6 Leonida moment wins? Ranking 3 Send it to who missed this 👇 🎥 louu, freyja, caniolo (Kick) #GTA6 #GTAVI #fyp"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-night-drive",
+    "title": "VCI Night Drive",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-night-drive.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-night-drive",
+    "title": "VCI Night Drive",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-night-drive.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   }
+  }
+ },
+ {
+  "id": "vci-20261205-101438",
+  "created": "2026-12-05T10:15:05+00:00",
+  "template": "challenges",
+  "format": "single",
+  "category": "CHALLENGES & EXPERIMENTS",
+  "duration_s": 8.0,
+  "hook": "WHAT WAITS BELOW THIS ROOFTOP JUMP?",
+  "sources": [
+   {
+    "content_id": "VCI-f33088e654",
+    "creator": "matito",
+    "platform": "kick",
+    "url": "https://kick.com/matito/clips/clip_01M8X19S5M7FS6RM6KKC5TWJAS",
+    "rights": "credited_third_party",
+    "start": 12.5,
+    "end": 20.5,
+    "at": 0.0,
+    "len": 8.0,
+    "height": 1080,
+    "dhash": "000030fb69f96c64",
+    "rank": null
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 54,
+  "qc": {
+   "youtube": "pass",
+   "tiktok": "pass"
+  },
+  "copy": {
+   "youtube": {
+    "title": "What waits below this rooftop jump?: GTA 6",
+    "description": "A motorbike rider launches off a parking garage roof at night and flies out over the city.\nSend it to who could do this 👇\n🎥 Creators (Kick): matito\nVoice: Piper, voice en_US-ljspeech (LJ Speech dataset, public domain)\n#GTA6 #GTAVI #Shorts"
+   },
+   "tiktok": {
+    "caption": "What waits below this rooftop jump?: GTA 6 Send it to who could do this 👇 🎥 matito (Kick) #GTA6 #GTAVI #fyp"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   }
+  }
+ },
+ {
+  "id": "vci-20261205-101537",
+  "created": "2026-12-05T10:15:52+00:00",
+  "template": "leonida",
+  "format": "single",
+  "category": "LEONIDA LIFE & DETAILS",
+  "duration_s": 6.0,
+  "hook": "WHY DID THE SKY CHANGE?",
+  "sources": [
+   {
+    "content_id": "VCI-6fdd8ebd45",
+    "creator": "ryvandal",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/ryvandal/clip/BlatantAntediluvianArtichokeTF2John-NfkemfGWyb0KKLsg",
+    "rights": "credited_third_party",
+    "start": 5,
+    "end": 11,
+    "at": 0.0,
+    "len": 6.0,
+    "height": 1080,
+    "dhash": "8c880b8393529991",
+    "rank": null
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 38,
+  "qc": {
+   "youtube": "warn",
+   "tiktok": "warn"
+  },
+  "copy": {
+   "youtube": {
+    "title": "Why did the sky change?: GTA 6",
+    "description": "A woman walks down a sunny street and the sky suddenly turns overcast.\nSend it to who missed this 👇\n🎥 Creators (Kick): ryvandal\n#GTA6 #GTAVI #Shorts"
+   },
+   "tiktok": {
+    "caption": "Why did the sky change?: GTA 6 Send it to who missed this 👇 🎥 ryvandal (Kick) #GTA6 #GTAVI #fyp"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-night-drive",
+    "title": "VCI Night Drive",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-night-drive.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-night-drive",
+    "title": "VCI Night Drive",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-night-drive.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   }
+  }
+ },
+ {
+  "id": "vci-20261205-132634",
+  "created": "2026-12-05T13:26:57+00:00",
+  "template": "map-secrets",
+  "format": "single",
+  "category": "MAP & SECRET DISCOVERIES",
+  "duration_s": 8.0,
+  "hook": "WHAT WAS HIDDEN IN THE NEST?",
+  "sources": [
+   {
+    "content_id": "VCI-b84b73ee34",
+    "creator": "missmikkaa",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/missmikkaa/clip/CarelessRichGerbilChocolateRain-T7ZayO3EIbg8mNhG",
+    "rights": "credited_third_party",
+    "start": 29,
+    "end": 37,
+    "at": 0.0,
+    "len": 8.0,
+    "height": 1080,
+    "dhash": "9b2a38189c9c9436",
+    "rank": null
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 53,
+  "qc": {
+   "youtube": "pass",
+   "tiktok": "pass"
+  },
+  "copy": {
+   "youtube": {
+    "title": "What was hidden in the nest?: GTA 6",
+    "description": "A player climbs a crane tower and finds a colourful egg in a nest at the top, a community find.\nSend this to a friend who missed it 👇\n🎥 Creators (Kick): missmikkaa\nVoice: Piper, voice en_US-ljspeech (LJ Speech dataset, public domain)\n#GTA6 #GTAVI #Shorts"
+   },
+   "tiktok": {
+    "caption": "What was hidden in the nest?: GTA 6 Send this to a friend who missed it 👇 🎥 missmikkaa (Kick) #GTA6 #GTAVI #fyp"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   }
+  }
+ },
+ {
+  "id": "vci-20261205-132734",
+  "created": "2026-12-05T13:27:52+00:00",
+  "template": "leonida",
+  "format": "single",
+  "category": "LEONIDA LIFE & DETAILS",
+  "duration_s": 8.0,
+  "hook": "WHAT IS THE ALLIGATOR DOING?",
+  "sources": [
+   {
+    "content_id": "VCI-87d20260ce",
+    "creator": "izzygreenxo",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/izzygreenxo/clip/ToughStupidReubenKevinTurtle-l__2OCk8lCHUm7OE",
+    "rights": "credited_third_party",
+    "start": 11.0,
+    "end": 19.0,
+    "at": 0.0,
+    "len": 8.0,
+    "height": 720,
+    "dhash": "1dc5d7371f5f4d05",
+    "rank": null
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 44,
+  "qc": {
+   "youtube": "pass",
+   "tiktok": "pass"
+  },
+  "copy": {
+   "youtube": {
+    "title": "What is the alligator doing?: GTA 6",
+    "description": "A player points a phone camera at an alligator lying on a dirt bank, then the alligator moves away.\nSend it to who missed this 👇\n🎥 Creators (Kick): izzygreenxo\nVoice: Piper, voice en_US-ljspeech (LJ Speech dataset, public domain)\n#GTA6 #GTAVI #Shorts"
+   },
+   "tiktok": {
+    "caption": "What is the alligator doing?: GTA 6 Send it to who missed this 👇 🎥 izzygreenxo (Kick) #GTA6 #GTAVI #fyp"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-night-drive",
+    "title": "VCI Night Drive",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-night-drive.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-night-drive",
+    "title": "VCI Night Drive",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-night-drive.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   }
+  }
+ },
+ {
+  "id": "vci-20261205-170756",
+  "created": "2026-12-05T17:08:14+00:00",
+  "template": "leonida",
+  "format": "single",
+  "category": "LEONIDA LIFE & DETAILS",
+  "duration_s": 8.0,
+  "hook": "WHO IS CHASING THE RACCOON?",
+  "sources": [
+   {
+    "content_id": "VCI-48ba4ecaf9",
+    "creator": "iaaras2",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/iaaras2/clip/BeautifulBlushingLorisVoteYea-ZEw-B_Nz0VFepVRc",
+    "rights": "credited_third_party",
+    "start": 3,
+    "end": 11,
+    "at": 0.0,
+    "len": 8.0,
+    "height": 1080,
+    "dhash": "1b7b13032fdf96de",
+    "rank": null
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 42,
+  "qc": {
+   "youtube": "pass",
+   "tiktok": "pass"
+  },
+  "copy": {
+   "youtube": {
+    "title": "Who is chasing the raccoon?: GTA 6",
+    "description": "A woman in a swimsuit runs through a park after a raccoon on the path.\nSend it to who missed this 👇\n🎥 Creators (Kick): iaaras2\nVoice: Piper, voice en_US-ljspeech (LJ Speech dataset, public domain)\n#GTA6 #GTAVI #Shorts"
+   },
+   "tiktok": {
+    "caption": "Who is chasing the raccoon?: GTA 6 Send it to who missed this 👇 🎥 iaaras2 (Kick) #GTA6 #GTAVI #fyp"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": []
+   }
+  }
  }
 ]
