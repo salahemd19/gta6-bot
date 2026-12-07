@@ -87,12 +87,13 @@ def candidates(db, revs, n):
     used: every GTA 6 stream carries it.)"""
     # also kept clips that need a second look (hooks in another language, or judged under the old clean rule)
     redo = again(revs)
-    pool = [r for r in db.values() if r.get("status") == "analysed" and r.get("media_url") and not r.get("used_in")
-            and (r["content_id"] not in revs or r["content_id"] in redo) and r.get("state") == "active"
-            and r.get("rights") in contentdb.PUBLISHABLE]
+    # owner, 7 Dec: clips rejected only for overlays or streamer talk are looked at again, so a rejected one may come back
+    pool = [r for r in db.values() if r.get("media_url") and not r.get("used_in") and r.get("rights") in contentdb.PUBLISHABLE
+            and ((r["content_id"] not in revs and r.get("status") == "analysed" and r.get("state") == "active")
+                 or (r["content_id"] in redo and r.get("status") in ("analysed", "rejected_review")))]
     recent = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=3)).isoformat()
     need = short_pillars(db, revs)
-    pool.sort(key=lambda r: ((r.get("pillar") or r.get("category")) in need and r.get("pillar_method") == "keyword",
+    pool.sort(key=lambda r: (r["content_id"] in redo, (r.get("pillar") or r.get("category")) in need and r.get("pillar_method") == "keyword",
                              str(r.get("discovered_at", "")) >= recent, (r.get("scores") or {}).get("total", 0)), reverse=True)
     out, creators = [], set()
     for r in pool:
@@ -205,7 +206,8 @@ def apply_remote():
     db, revs = contentdb.load(), intelligence.reviews()
     by = factory.index(db)
     redo = again(revs)
-    new = {k: v for k, v in data.items() if (k not in revs or k in redo) and (by.get(k) or {}).get("status") == "analysed"}
+    new = {k: v for k, v in data.items() if ((k not in revs and (by.get(k) or {}).get("status") == "analysed")
+                                                   or (k in redo and (by.get(k) or {}).get("status") in ("analysed", "rejected_review")))}
     if not new:
         return "no new verdict"
     done, bad = apply(new, "Cloud Claude review")
@@ -226,7 +228,7 @@ def problems(cid, v, rec):
         return "verdict must be keep or reject"
     if "risk" in v and not (isinstance(v["risk"], dict) and all(isinstance(x, bool) for x in v["risk"].values())):
         return "risk must be an object of true/false values"
-    if rec.get("state") != "active" or rec.get("used_in"):
+    if (rec.get("state") != "active" and rec.get("status") != "rejected_review") or rec.get("used_in"):
         return "clip is not available (rejected, expired or already used)"
     c = lang.code()
     action = v.get(f"action_{c}")
@@ -270,7 +272,8 @@ def apply(verdicts, by_whom="Claude frame-sheet review", db=None, revs=None):
                                  authenticity="not_gta6" if v.get("not_gta6") else rec.get("authenticity"))
         else:
             rec["category"], rec["category_reviewed"] = v["category"], True
-            contentdb.set_fields(rec, "review", "kept after frame review", authenticity="verified_by_review",
+            back = {"status": "analysed", "state": "active", "manual_state": False} if rec.get("status") == "rejected_review" else {}
+            contentdb.set_fields(rec, "review", "kept after frame review", authenticity="verified_by_review", **back,
                                  authenticity_evidence=rec.get("authenticity_evidence", []) + [f"Frame sheet reviewed {today}"])
             f = intelligence.media_for(rec, None) if own else None
             if f or rec.get("analysis"):
