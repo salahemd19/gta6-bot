@@ -108,6 +108,22 @@ def prepare(pid, meta, chs=None):
     return pkg
 
 
+def _local_credentials():
+    """On the owner's computer the channel authorisation sits in ../yt_token.json, not in environment variables
+    (those exist only on GitHub). Load it into this process only; nothing is printed or written."""
+    if os.environ.get("YT_CLIENT_ID"):
+        return
+    import json  # noqa: PLC0415
+    token = C.ROOT.parent / "yt_token.json"
+    if not token.exists():
+        return
+    d = json.loads(token.read_text(encoding="utf-8"))
+    for env, key in (("YT_CLIENT_ID", "client_id"), ("YT_CLIENT_SECRET", "client_secret"),
+                     ("YT_REFRESH_TOKEN", "refresh_token")):
+        if d.get(key):
+            os.environ.setdefault(env, d[key])
+
+
 def upload(pid, video, i_am_the_owner=False):
     """Gated upload. Never called by any scheduled job."""
     p = C.project(pid)
@@ -130,6 +146,7 @@ def upload(pid, video, i_am_the_owner=False):
     import sys
     sys.path.insert(0, str(C.ROOT / "bot"))
     import yt  # noqa: PLC0415  (token helper only; the Shorts upload function is not used)
+    _local_credentials()
     token = yt.access_token()
     meta = {"snippet": {"title": pkg["title"], "description": pkg["description"], "tags": pkg["tags"],
                         "categoryId": pkg["category_id"], "defaultLanguage": "en"},
@@ -142,13 +159,15 @@ def upload(pid, video, i_am_the_owner=False):
         up = requests.put(init.headers["Location"], data=f, headers={"Content-Type": "video/mp4"}, timeout=3600)
     up.raise_for_status()
     vid = up.json()["id"]
+    C.upsert({"id": pid, "youtube_id": vid})  # saved first: a later failure must not lead to a second upload
+    C.move(pid, "SCHEDULED", "uploaded PRIVATE; owner sets the public time in Studio")
+    thumb = None
     if pkg.get("thumbnail"):
         with open(C.ROOT / pkg["thumbnail"], "rb") as f:
-            requests.post(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}", data=f, timeout=120,
-                          headers={"Authorization": f"Bearer {token}", "Content-Type": "image/png"}).raise_for_status()
-    C.upsert({"id": pid, "youtube_id": vid})
-    C.move(pid, "SCHEDULED", "uploaded PRIVATE; owner sets the public time in Studio")
-    return {"uploaded": True, "video_id": vid}
+            r = requests.post(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}", data=f,
+                              timeout=120, headers={"Authorization": f"Bearer {token}", "Content-Type": "image/png"})
+        thumb = "set" if r.ok else f"not set ({r.status_code}): upload {pkg['thumbnail']} in Studio"
+    return {"uploaded": True, "video_id": vid, "privacy": "private", "thumbnail": thumb}
 
 
 def confirm(pid):
