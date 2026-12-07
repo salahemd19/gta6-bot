@@ -5514,8 +5514,31 @@
   "by": "Cloud Claude review 2026-12-05"
  },
  "VCI-e4a9fe506f": {
-  "verdict": "reject",
-  "reason": "not clean: facecam; German streamer talk",
+  "verdict": "keep",
+  "action_en": "An armored vehicle drives along a road past traffic and ends up flipped over.",
+  "hooks_en": [
+   "WHY DID THE ARMORED TRUCK FLIP?",
+   "CAN THIS ARMORED TRUCK BEAT TRAFFIC?",
+   "WHAT TIPPED THE ARMORED VEHICLE?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 5,
+  "window": [
+   41,
+   55
+  ],
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "title_en": "Armored Vehicle Flips on a City Road",
+  "risk": {
+   "weapons": true,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
   "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-b84b73ee34": {
@@ -5945,8 +5968,31 @@
   "by": "Cloud Claude review 2026-12-05"
  },
  "VCI-d878f51d19": {
-  "verdict": "reject",
-  "reason": "not clean: facecam and streamer captions",
+  "verdict": "keep",
+  "action_en": "A pink convertible tumbles off a highway after hitting a truck and ends as a wreck.",
+  "hooks_en": [
+   "WHAT HAPPENED TO THE PINK CONVERTIBLE?",
+   "CAN THIS PINK CAR SURVIVE THE TRUCK?",
+   "WHO WINS: THE TRUCK OR THE CONVERTIBLE?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 7,
+  "window": [
+   29,
+   41.5
+  ],
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "title_en": "Pink Convertible Wrecks on the Highway",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": true,
+   "fight_or_crime": false
+  },
   "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-9a231881e2": {
@@ -6000,8 +6046,31 @@
   "by": "Cloud Claude review 2026-12-05"
  },
  "VCI-092abc2ce1": {
-  "verdict": "reject",
-  "reason": "not clean: facecam and streamer overlay",
+  "verdict": "keep",
+  "action_en": "A motorcyclist rides down a coastal highway and slams into a truck, ending on the road.",
+  "hooks_en": [
+   "WHAT DID THE BIKER HIT?",
+   "CAN THIS BIKER STAY UPRIGHT?",
+   "WHO WINS: THE BIKE OR THE TRUCK?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 6,
+  "window": [
+   7.6,
+   17.6
+  ],
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "title_en": "Motorcyclist Hits a Truck on the Highway",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
   "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-0af33799e6": {
@@ -6296,13 +6365,36 @@
   "by": "Cloud Claude review 2026-12-05"
  },
  "VCI-b612208f9e": {
-  "verdict": "reject",
-  "reason": "not clean: avatar overlay and chat; streamer talk",
+  "verdict": "keep",
+  "action_en": "A seaplane skims over a swamp and ends up among trees on the shore.",
+  "hooks_en": [
+   "WHERE DID THE SEAPLANE END UP?",
+   "CAN A SEAPLANE LAND IN THIS SWAMP?",
+   "WHAT HAPPENS TO THIS SEAPLANE?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 6,
+  "window": [
+   15,
+   28
+  ],
+  "voice": "none",
+  "focus_x": 0.5,
+  "title_en": "Seaplane Lands in a Swamp Near the Trees",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
   "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-5dc5821119": {
   "verdict": "reject",
-  "reason": "not clean: facecam and streamer overlay; streamer talk",
+  "reason": "No clear nameable moment, or cutscene/gunplay/violence/car showcase/cut inside the window.",
   "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-d709c1657e": {
@@ -7545,12 +7637,35 @@
  },
  "VCI-0c87a106b0": {
   "verdict": "reject",
-  "reason": "not clean: facecam and streamer captions; streamer talk",
+  "reason": "No clear nameable moment, or cutscene/gunplay/violence/car showcase/cut inside the window.",
   "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-faf7359200": {
-  "verdict": "reject",
-  "reason": "not clean: burned-in coloured streamer captions; streamer talk",
+  "verdict": "keep",
+  "action_en": "A quad rider speeds through woods toward a fence and is thrown into the bushes.",
+  "hooks_en": [
+   "CAN THE QUAD BUST THROUGH THE FENCE?",
+   "WHAT WAITS BEHIND THIS FENCE?",
+   "WHERE DID THE QUAD RIDER GO?"
+  ],
+  "category": "CHALLENGES & EXPERIMENTS",
+  "strength": 6,
+  "window": [
+   14.4,
+   24.4
+  ],
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "title_en": "Quad Rider Tries to Get Through a Fence",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
   "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-ccd7f02343": {
@@ -7755,7 +7870,7 @@
  },
  "VCI-752a1746ce": {
   "verdict": "reject",
-  "reason": "not clean: facecam and streamer captions; streamer talk",
+  "reason": "No clear nameable moment, or cutscene/gunplay/violence/car showcase/cut inside the window.",
   "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-7cf5213bb1": {
@@ -8174,8 +8289,31 @@
   "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-18c7f869a7": {
-  "verdict": "reject",
-  "reason": "not clean: coloured streamer captions and streamer talk; menu/phone screens",
+  "verdict": "keep",
+  "action_en": "A player jumps off a bridge rail with a parachute and glides over a waterfront town.",
+  "hooks_en": [
+   "WHERE DOES THIS PARACHUTE LAND?",
+   "CAN YOU GLIDE OVER THIS TOWN?",
+   "WHAT IS BELOW THE BRIDGE?"
+  ],
+  "category": "MAP & SECRET DISCOVERIES",
+  "strength": 6,
+  "window": [
+   4.8,
+   19
+  ],
+  "voice": "none",
+  "focus_x": 0.5,
+  "title_en": "Parachute Jump Over a Waterfront Town",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
   "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-700fee837a": {
@@ -8200,7 +8338,7 @@
  },
  "VCI-05ea97ad90": {
   "verdict": "reject",
-  "reason": "not clean: facecam and chat; streamer talk",
+  "reason": "No clear nameable moment, or cutscene/gunplay/violence/car showcase/cut inside the window.",
   "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-10d6fbfa16": {
@@ -8284,8 +8422,31 @@
   "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-2c71701d1f": {
-  "verdict": "reject",
-  "reason": "not clean: streamer avatar overlay, chat and streamer talk",
+  "verdict": "keep",
+  "action_en": "Jason walks across a muddy swamp bank past alligators lying near the water.",
+  "hooks_en": [
+   "WHAT IS LURKING IN THIS SWAMP?",
+   "CAN JASON WALK PAST THE GATORS?",
+   "HOW CLOSE IS TOO CLOSE TO GATORS?"
+  ],
+  "category": "LEONIDA LIFE & DETAILS",
+  "strength": 6,
+  "window": [
+   4,
+   18
+  ],
+  "voice": "streamer",
+  "focus_x": 0.45,
+  "title_en": "Jason Walks Past Alligators in a Swamp",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
   "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-58382d9f28": {
@@ -8655,37 +8816,83 @@
  },
  "VCI-1935a71d5d": {
   "verdict": "reject",
-  "reason": "not clean: facecam, chat; streamer talk; wasted/phone screens",
+  "reason": "No clear nameable moment, or cutscene/gunplay/violence/car showcase/cut inside the window.",
   "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-8e69f1baa2": {
   "verdict": "reject",
-  "reason": "not clean: facecam and chat; streamer talk",
+  "reason": "No clear nameable moment, or cutscene/gunplay/violence/car showcase/cut inside the window.",
   "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-369248c6c0": {
-  "verdict": "reject",
-  "reason": "not clean: coloured streamer captions; streamer talk over whole clip",
+  "verdict": "keep",
+  "action_en": "A pickup rolls over beside a yellow building and the driver climbs out.",
+  "hooks_en": [
+   "DID ANYONE SURVIVE THIS PICKUP?",
+   "WHAT DID THE PICKUP HIT?",
+   "WHO WALKS AWAY FROM THIS?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 7,
+  "window": [
+   5.6,
+   17.5
+  ],
+  "voice": "game",
+  "focus_x": 0.5,
+  "title_en": "Pickup Flips Beside a Yellow Building",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
   "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-153a9d8a76": {
   "verdict": "reject",
-  "reason": "not clean: facecam overlay; car showcase",
+  "reason": "No clear nameable moment, or cutscene/gunplay/violence/car showcase/cut inside the window.",
   "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-db67c7564e": {
-  "verdict": "reject",
-  "reason": "not clean: facecam overlay",
+  "verdict": "keep",
+  "action_en": "A rider on a street bike hits a parked car and flies off the bike.",
+  "hooks_en": [
+   "WHAT STOPPED THIS BIKE?",
+   "WHO LOSES: THE RIDER OR THE CAR?",
+   "WHERE DID THE RIDER LAND?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 6,
+  "window": [
+   9.4,
+   18
+  ],
+  "voice": "streamer",
+  "focus_x": 0.3,
+  "title_en": "Street Bike Rider Hits a Car",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
   "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-d34264e6fa": {
   "verdict": "reject",
-  "reason": "not clean: facecam, goal bar and chat; streamer talk",
+  "reason": "No clear nameable moment, or cutscene/gunplay/violence/car showcase/cut inside the window.",
   "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-476b1ed6f1": {
   "verdict": "reject",
-  "reason": "not clean: facecam overlay; cutscene",
+  "reason": "No clear nameable moment, or cutscene/gunplay/violence/car showcase/cut inside the window.",
   "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-90cc54cf09": {
@@ -8711,6 +8918,36 @@
  "VCI-ae3635df6f": {
   "verdict": "reject",
   "reason": "not clean: facecam, sub goal bar and chat; menu/map screens",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-ee79d03f2b": {
+  "verdict": "reject",
+  "reason": "No clear nameable moment, or cutscene/gunplay/violence/car showcase/cut inside the window.",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-fd4fcfe0db": {
+  "verdict": "reject",
+  "reason": "No clear nameable moment, or cutscene/gunplay/violence/car showcase/cut inside the window.",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-5fffc0d168": {
+  "verdict": "reject",
+  "reason": "No clear nameable moment, or cutscene/gunplay/violence/car showcase/cut inside the window.",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-8529b34cc0": {
+  "verdict": "reject",
+  "reason": "No clear nameable moment, or cutscene/gunplay/violence/car showcase/cut inside the window.",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-7e271bbaa6": {
+  "verdict": "reject",
+  "reason": "No clear nameable moment, or cutscene/gunplay/violence/car showcase/cut inside the window.",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-bcf82b1bef": {
+  "verdict": "reject",
+  "reason": "No clear nameable moment, or cutscene/gunplay/violence/car showcase/cut inside the window.",
   "by": "Cloud Claude review 2026-12-07"
  }
 }

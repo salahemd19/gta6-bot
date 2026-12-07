@@ -1,10 +1,10 @@
 # VICECITY INTEL — Weekly report (2026-12-07)
 
 ## Youtube
-- Videos published in the last 7 days with data: 20
-- Median 24 h views: 100 (n=20)
-- Most viewed: UNE VOITURE PREND FEU EN PLEINE RUE 😱 GTA 6 #Shorts (977)
-- Not collected: completion, rewatches
+- Videos published in the last 7 days with data: 18
+- Median 24 h views: 94 (n=18)
+- Most viewed: LA VOITURE FAIT UN TONNEAU 😱 GTA 6 #Shorts (920)
+- Not collected: avg_watch_s, completion, rewatches
 
 ## Tiktok
 - Videos published in the last 7 days with data: 0

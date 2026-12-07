@@ -1047139,8 +1047139,8 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-04T23:35:26+00:00",
-  "status": "rejected_review",
-  "authenticity": "category_only",
+  "status": "analysed",
+  "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -1047161,9 +1047161,10 @@
   "account_url": "https://kick.com/mahmoojen",
   "clip_url": "https://clips.kick.com/clips/e4/clip_01M91NVTT571PHZ9KKXBCEQW69/playlist.m3u8",
   "authenticity_evidence": [
-   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)"
+   "Listed in Kick's Grand Theft Auto VI category (not proof by itself)",
+   "Frame sheet reviewed 2026-12-07"
   ],
-  "category": "RACING & VEHICLES",
+  "category": "VIRAL MOMENTS & CHAOS",
   "subcategory": "",
   "description": "carai",
   "editorial_notes": "",
@@ -1047181,8 +1047182,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "rejected",
-  "updated_at": "2026-12-07T14:38:13+00:00",
+  "state": "active",
+  "updated_at": "2026-12-07T16:28:12+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 24.2,
@@ -1047220,12 +1047221,12 @@
     "french_relevance": "heuristic",
     "category": "heuristic",
     "source_quality": "measured",
-    "originality": "not_assessed",
-    "storytelling": "not_assessed"
+    "originality": "review",
+    "storytelling": "review"
    },
    "coverage": 0.86,
    "model": "v2.0",
-   "reviewed": false
+   "reviewed": true
   },
   "analysis": {
    "start": 19.0,
@@ -1047278,14 +1047279,14 @@
    "series": "ALERTE LEONIDA",
    "category": "VIRAL MOMENTS & CHAOS",
    "hooks": [
-    "HE SHOULD NEVER HAVE DONE THAT",
-    "IT GOES WRONG IN SECONDS",
-    "WATCH UNTIL THE END"
+    "WHAT STOPPED THIS BIKE?",
+    "WHO LOSES: THE RIDER OR THE CAR?",
+    "WHERE DID THE RIDER LAND?"
    ],
-   "best_hook": "HE SHOULD NEVER HAVE DONE THAT",
-   "title": "HE SHOULD NEVER HAVE DONE THAT 😱 GTA 6",
-   "description": "A moment spotted live in GTA 6. Creator: @mahmoojen (Kick).",
-   "caption": "HE SHOULD NEVER HAVE DONE THAT 😱 Had you seen it already? Answer below 👇 🎥 @mahmoojen #GTA6 #GTAVI #fyp",
+   "best_hook": "WHAT STOPPED THIS BIKE?",
+   "title": "WHAT STOPPED THIS BIKE? 😱 GTA 6",
+   "description": "A rider on a street bike hits a parked car and flies off the bike. Creator: @mahmoojen (Kick).",
+   "caption": "WHAT STOPPED THIS BIKE? 😱 Had you seen it already? Answer below 👇 🎥 @mahmoojen #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "Had you seen it already? Answer below",
    "editing": [
@@ -1047307,11 +1047308,12 @@
      "METAMORPHOSIS - INTERWORLD"
     ]
    },
-   "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
+   "needs_review": null
   },
   "analysed_at": "2026-12-05T03:33:29+00:00",
   "viral_potential": 7.46,
-  "manual_state": true
+  "manual_state": false,
+  "category_reviewed": true
  },
  "clip_01M91NVNP668TG1KJ09RQAYA40": {
   "id": "clip_01M91NVNP668TG1KJ09RQAYA40",
@@ -1169894,7 +1169896,7 @@
   "duration": 60,
   "created_at": "2026-12-03T09:59:43Z",
   "discovered_at": "2026-12-05T05:58:05+00:00",
-  "status": "rejected_review",
+  "status": "analysed",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1169906,9 +1169908,10 @@
   "account_url": "",
   "clip_url": "https://www.twitch.tv/montanablack88/clip/FriendlyFancyTurnipMVGame-WuTFggMeQyxzFvOk",
   "authenticity_evidence": [
-   "Frame sheet reviewed 2026-12-05"
+   "Frame sheet reviewed 2026-12-05",
+   "Frame sheet reviewed 2026-12-07"
   ],
-  "category": "VIRAL MOMENTS & CHAOS",
+  "category": "RACING & VEHICLES",
   "subcategory": "",
   "description": "npc moment",
   "editorial_notes": "",
@@ -1169926,8 +1169929,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "rejected",
-  "updated_at": "2026-12-07T14:38:13+00:00",
+  "state": "active",
+  "updated_at": "2026-12-07T16:28:19+00:00",
   "metrics": {
    "motion": 22.1,
    "still": 0.01,
@@ -1169943,14 +1169946,14 @@
    "entertainment": 7.6,
    "emotion": 6.0,
    "replayability": 8.0,
-   "share_potential": 7.0,
+   "share_potential": 7.1,
    "clarity": 10.0,
    "french_relevance": 5.0,
-   "category": 8.0,
+   "category": 7.0,
    "source_quality": 10.0,
    "originality": null,
    "storytelling": null,
-   "total": 7.97,
+   "total": 7.93,
    "method": {
     "first_second": "measured",
     "hook_potential": "heuristic",
@@ -1170073,17 +1170076,17 @@
   },
   "brief": {
    "treatment": "REACTION",
-   "series": "ALERTE LEONIDA",
-   "category": "VIRAL MOMENTS & CHAOS",
+   "series": "LE BANC D'ESSAI",
+   "category": "RACING & VEHICLES",
    "hooks": [
-    "WHAT FLIPPED THE TANK?",
-    "TANK VS TRAFFIC: WHO WINS?",
-    "HOW DID THE TANK END UP LIKE THIS?"
+    "WHY DID THE ARMORED TRUCK FLIP?",
+    "CAN THIS ARMORED TRUCK BEAT TRAFFIC?",
+    "WHAT TIPPED THE ARMORED VEHICLE?"
    ],
-   "best_hook": "WHAT FLIPPED THE TANK?",
-   "title": "WHAT FLIPPED THE TANK? 😱 GTA 6",
-   "description": "A tank ploughs down a busy road and ends up flipped over on its side. Creator: @montanablack88 (Twitch).",
-   "caption": "WHAT FLIPPED THE TANK? 😱 Rate this moment out of 10 👇 🎥 @montanablack88 #GTA6 #GTAVI #fyp",
+   "best_hook": "WHY DID THE ARMORED TRUCK FLIP?",
+   "title": "WHY DID THE ARMORED TRUCK FLIP? 😱 GTA 6",
+   "description": "An armored vehicle drives along a road past traffic and ends up flipped over. Creator: @montanablack88 (Twitch).",
+   "caption": "WHY DID THE ARMORED TRUCK FLIP? 😱 Rate this moment out of 10 👇 🎥 @montanablack88 #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "Rate this moment out of 10",
    "editing": [
@@ -1170105,7 +1170108,7 @@
    "needs_review": null
   },
   "analysed_at": "2026-12-05T06:08:50+00:00",
-  "viral_potential": 7.97,
+  "viral_potential": 7.93,
   "seen_at": "2026-12-07T15:44:57+00:00",
   "radar": {
    "momentum": 2.8,
@@ -1170122,7 +1170125,7 @@
   "origin": "original",
   "views_per_hour_recent": 0.0,
   "category_reviewed": true,
-  "manual_state": true
+  "manual_state": false
  },
  "tw-AwkwardIncredulousFerretGOWSkull-_odx3ccBS31-w-SV": {
   "id": "tw-AwkwardIncredulousFerretGOWSkull-_odx3ccBS31-w-SV",
@@ -1193471,7 +1193474,7 @@
   "duration": 20.1,
   "created_at": "2026-12-02T17:34:24Z",
   "discovered_at": "2026-12-05T05:58:06+00:00",
-  "status": "rejected_review",
+  "status": "analysed",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1193483,9 +1193486,10 @@
   "account_url": "",
   "clip_url": "https://www.twitch.tv/ohnepixel/clip/PowerfulCoweringEggPoooound-Kj6TIlL9Kvrms20V",
   "authenticity_evidence": [
-   "Frame sheet reviewed 2026-12-05"
+   "Frame sheet reviewed 2026-12-05",
+   "Frame sheet reviewed 2026-12-07"
   ],
-  "category": "RACING & VEHICLES",
+  "category": "VIRAL MOMENTS & CHAOS",
   "subcategory": "",
   "description": "gta-6-motor-crash-20",
   "editorial_notes": "",
@@ -1193503,8 +1193507,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "rejected",
-  "updated_at": "2026-12-07T14:38:13+00:00",
+  "state": "active",
+  "updated_at": "2026-12-07T16:28:19+00:00",
   "seen_at": "2026-12-07T15:44:57+00:00",
   "radar": {
    "momentum": 4.6,
@@ -1193538,11 +1193542,11 @@
    "share_potential": 7.3,
    "clarity": 10.0,
    "french_relevance": 6.5,
-   "category": 7.0,
+   "category": 8.0,
    "source_quality": 9.6,
    "originality": null,
    "storytelling": null,
-   "total": 7.92,
+   "total": 7.97,
    "method": {
     "first_second": "measured",
     "hook_potential": "heuristic",
@@ -1193618,17 +1193622,17 @@
   },
   "brief": {
    "treatment": "ACTION_CUT",
-   "series": "LE BANC D'ESSAI",
-   "category": "RACING & VEHICLES",
+   "series": "ALERTE LEONIDA",
+   "category": "VIRAL MOMENTS & CHAOS",
    "hooks": [
-    "WHAT STOPPED THIS MOTORCYCLE?",
-    "CAN THE RIDER WALK AWAY FROM THIS?",
-    "BIKE OR BARRIER: WHO WON THIS ONE?"
+    "WHAT DID THE BIKER HIT?",
+    "CAN THIS BIKER STAY UPRIGHT?",
+    "WHO WINS: THE BIKE OR THE TRUCK?"
    ],
-   "best_hook": "WHAT STOPPED THIS MOTORCYCLE?",
-   "title": "WHAT STOPPED THIS MOTORCYCLE? 😱 GTA 6",
-   "description": "A motorcycle rider is thrown off the bike next to a concrete barrier on a highway. Creator: @ohnepixel (Twitch).",
-   "caption": "WHAT STOPPED THIS MOTORCYCLE? 😱 Send this to your GTA 6 friend 👇 🎥 @ohnepixel #GTA6 #GTAVI #fyp",
+   "best_hook": "WHAT DID THE BIKER HIT?",
+   "title": "WHAT DID THE BIKER HIT? 😱 GTA 6",
+   "description": "A motorcyclist rides down a coastal highway and slams into a truck, ending on the road. Creator: @ohnepixel (Twitch).",
+   "caption": "WHAT DID THE BIKER HIT? 😱 Send this to your GTA 6 friend 👇 🎥 @ohnepixel #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "Send this to your GTA 6 friend",
    "editing": [
@@ -1193653,9 +1193657,9 @@
    "needs_review": null
   },
   "analysed_at": "2026-12-05T07:47:46+00:00",
-  "viral_potential": 7.92,
+  "viral_potential": 7.97,
   "category_reviewed": true,
-  "manual_state": true
+  "manual_state": false
  },
  "tw-DoubtfulAlertHorseRalpherZ-PRJ8EsXnYZX388z_": {
   "id": "tw-DoubtfulAlertHorseRalpherZ-PRJ8EsXnYZX388z_",
@@ -1278458,7 +1278462,7 @@
   "duration": 60,
   "created_at": "2026-11-30T22:21:11Z",
   "discovered_at": "2026-12-05T05:58:07+00:00",
-  "status": "rejected_review",
+  "status": "analysed",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1278470,7 +1278474,8 @@
   "account_url": "",
   "clip_url": "https://www.twitch.tv/missmikkaa/clip/GrotesqueGenerousClamJebaited-Wzt7VpTnfA-v_Wjm",
   "authenticity_evidence": [
-   "Frame sheet reviewed 2026-12-05"
+   "Frame sheet reviewed 2026-12-05",
+   "Frame sheet reviewed 2026-12-07"
   ],
   "category": "VIRAL MOMENTS & CHAOS",
   "subcategory": "",
@@ -1278490,8 +1278495,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "rejected",
-  "updated_at": "2026-12-07T14:38:13+00:00",
+  "state": "active",
+  "updated_at": "2026-12-07T16:28:19+00:00",
   "seen_at": "2026-12-07T15:44:57+00:00",
   "radar": {
    "momentum": 5.7,
@@ -1278520,14 +1278525,14 @@
    "entertainment": 7.1,
    "emotion": 8.3,
    "replayability": 8.5,
-   "share_potential": 7.1,
+   "share_potential": 7.3,
    "clarity": 10.0,
    "french_relevance": 4.0,
    "category": 8.0,
    "source_quality": 9.5,
    "originality": null,
    "storytelling": null,
-   "total": 8.06,
+   "total": 8.08,
    "method": {
     "first_second": "measured",
     "hook_potential": "heuristic",
@@ -1278637,14 +1278642,14 @@
    "series": "ALERTE LEONIDA",
    "category": "VIRAL MOMENTS & CHAOS",
    "hooks": [
-    "WHERE DID THE PINK CONVERTIBLE LAND?",
-    "CAN A PINK CAR SURVIVE THIS HIGHWAY?",
-    "THE OVERPASS OR THE CAR: WHO WINS?"
+    "WHAT HAPPENED TO THE PINK CONVERTIBLE?",
+    "CAN THIS PINK CAR SURVIVE THE TRUCK?",
+    "WHO WINS: THE TRUCK OR THE CONVERTIBLE?"
    ],
-   "best_hook": "WHERE DID THE PINK CONVERTIBLE LAND?",
-   "title": "WHERE DID THE PINK CONVERTIBLE LAND? 😱 GTA 6",
-   "description": "A pink convertible tumbles off an elevated highway and ends as a wreck below. Creator: @missmikkaa (Twitch).",
-   "caption": "WHERE DID THE PINK CONVERTIBLE LAND? 😱 Rate this moment out of 10 👇 🎥 @missmikkaa #GTA6 #GTAVI #fyp",
+   "best_hook": "WHAT HAPPENED TO THE PINK CONVERTIBLE?",
+   "title": "WHAT HAPPENED TO THE PINK CONVERTIBLE? 😱 GTA 6",
+   "description": "A pink convertible tumbles off a highway after hitting a truck and ends as a wreck. Creator: @missmikkaa (Twitch).",
+   "caption": "WHAT HAPPENED TO THE PINK CONVERTIBLE? 😱 Rate this moment out of 10 👇 🎥 @missmikkaa #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "Rate this moment out of 10",
    "editing": [
@@ -1278666,9 +1278671,9 @@
    "needs_review": null
   },
   "analysed_at": "2026-12-05T13:23:12+00:00",
-  "viral_potential": 8.06,
+  "viral_potential": 8.08,
   "category_reviewed": true,
-  "manual_state": true
+  "manual_state": false
  },
  "tw-CrunchySpotlessMomOSkomodo-7W75SGDzkysZPrK-": {
   "id": "tw-CrunchySpotlessMomOSkomodo-7W75SGDzkysZPrK-",
@@ -1350949,7 +1350954,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-05T06:33:11+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1350996,8 +1351001,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-07T14:00:51+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-07T16:28:03+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 22.3,
@@ -1351182,7 +1351187,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-07T13:50:39+00:00",
-  "viral_potential": 8.15
+  "viral_potential": 8.15,
+  "manual_state": true
  },
  "clip_01M92E7A4SPQVPB5MZC1PHVGRR": {
   "id": "clip_01M92E7A4SPQVPB5MZC1PHVGRR",
@@ -1486037,7 +1486043,7 @@
   "duration": 34.9,
   "created_at": "2026-12-01T23:30:33Z",
   "discovered_at": "2026-12-05T19:34:31+00:00",
-  "status": "rejected_review",
+  "status": "analysed",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1486049,7 +1486055,8 @@
   "account_url": "",
   "clip_url": "https://www.twitch.tv/nyanners/clip/EmpathicTastySoybeanEagleEye-I46gZj8fCiwRlV_9",
   "authenticity_evidence": [
-   "Frame sheet reviewed 2026-12-05"
+   "Frame sheet reviewed 2026-12-05",
+   "Frame sheet reviewed 2026-12-07"
   ],
   "category": "RACING & VEHICLES",
   "subcategory": "",
@@ -1486069,8 +1486076,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "rejected",
-  "updated_at": "2026-12-07T14:38:13+00:00",
+  "state": "active",
+  "updated_at": "2026-12-07T16:28:19+00:00",
   "seen_at": "2026-12-07T15:44:57+00:00",
   "radar": {
    "momentum": 2.9,
@@ -1486101,14 +1486108,14 @@
    "entertainment": 7.5,
    "emotion": 6.5,
    "replayability": 8.0,
-   "share_potential": 6.9,
+   "share_potential": 7.1,
    "clarity": 10.0,
    "french_relevance": 4.0,
    "category": 7.0,
    "source_quality": 9.9,
    "originality": null,
    "storytelling": null,
-   "total": 7.99,
+   "total": 8.01,
    "method": {
     "first_second": "measured",
     "hook_potential": "heuristic",
@@ -1486207,14 +1486214,14 @@
    "series": "LE BANC D'ESSAI",
    "category": "RACING & VEHICLES",
    "hooks": [
-    "CAN THE SEAPLANE LAND IN THE SWAMP?",
     "WHERE DID THE SEAPLANE END UP?",
-    "SEAPLANE OR MANGROVES: WHO WINS?"
+    "CAN A SEAPLANE LAND IN THIS SWAMP?",
+    "WHAT HAPPENS TO THIS SEAPLANE?"
    ],
-   "best_hook": "CAN THE SEAPLANE LAND IN THE SWAMP?",
-   "title": "CAN THE SEAPLANE LAND IN THE SWAMP? 😱 GTA 6",
-   "description": "A seaplane descends over a swamp and ends up nose-down in the trees. Creator: @nyanners (Twitch).",
-   "caption": "CAN THE SEAPLANE LAND IN THE SWAMP? 😱 What would you have done? Tell us below 👇 🎥 @nyanners #GTA6 #GTAVI #fyp",
+   "best_hook": "WHERE DID THE SEAPLANE END UP?",
+   "title": "WHERE DID THE SEAPLANE END UP? 😱 GTA 6",
+   "description": "A seaplane skims over a swamp and ends up among trees on the shore. Creator: @nyanners (Twitch).",
+   "caption": "WHERE DID THE SEAPLANE END UP? 😱 What would you have done? Tell us below 👇 🎥 @nyanners #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "What would you have done? Tell us below",
    "editing": [
@@ -1486236,9 +1486243,9 @@
    "needs_review": null
   },
   "analysed_at": "2026-12-05T21:11:04+00:00",
-  "viral_potential": 7.99,
+  "viral_potential": 8.01,
   "category_reviewed": true,
-  "manual_state": true
+  "manual_state": false
  },
  "tw-SeductivePerfectElephantArgieB8-7_j-0r_JAk1JdUOD": {
   "id": "tw-SeductivePerfectElephantArgieB8-7_j-0r_JAk1JdUOD",
@@ -1656403,7 +1656410,7 @@
   "duration": 25.6,
   "created_at": "2026-12-06T05:48:27Z",
   "discovered_at": "2026-12-06T12:58:45+00:00",
-  "status": "rejected_review",
+  "status": "analysed",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1656415,7 +1656422,8 @@
   "account_url": "",
   "clip_url": "https://www.twitch.tv/ssohpkc/clip/SuspiciousWildPrariedogWoofer-0fN93kHOrqUe-gS_",
   "authenticity_evidence": [
-   "Frame sheet reviewed 2026-12-06"
+   "Frame sheet reviewed 2026-12-06",
+   "Frame sheet reviewed 2026-12-07"
   ],
   "category": "CHALLENGES & EXPERIMENTS",
   "subcategory": "",
@@ -1656435,8 +1656443,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "rejected",
-  "updated_at": "2026-12-07T14:38:13+00:00",
+  "state": "active",
+  "updated_at": "2026-12-07T16:28:19+00:00",
   "seen_at": "2026-12-07T15:44:57+00:00",
   "radar": {
    "momentum": 2.4,
@@ -1656467,14 +1656475,14 @@
    "entertainment": 7.1,
    "emotion": 7.2,
    "replayability": 8.5,
-   "share_potential": 5.7,
+   "share_potential": 5.8,
    "clarity": 10.0,
    "french_relevance": 5.0,
    "category": 7.0,
    "source_quality": 10.0,
    "originality": null,
    "storytelling": null,
-   "total": 7.99,
+   "total": 8.0,
    "method": {
     "first_second": "measured",
     "hook_potential": "heuristic",
@@ -1656561,14 +1656569,14 @@
    "series": "MYTHE OU RÉALITÉ ?",
    "category": "CHALLENGES & EXPERIMENTS",
    "hooks": [
-    "CAN THE QUAD BREAK THAT FENCE?",
-    "WHAT STOPPED THE QUAD BIKE?",
-    "QUAD OR FENCE: WHO WINS?"
+    "CAN THE QUAD BUST THROUGH THE FENCE?",
+    "WHAT WAITS BEHIND THIS FENCE?",
+    "WHERE DID THE QUAD RIDER GO?"
    ],
-   "best_hook": "CAN THE QUAD BREAK THAT FENCE?",
-   "title": "CAN THE QUAD BREAK THAT FENCE? 😱 GTA 6",
-   "description": "A rider on a quad bike tries to bust through a fence and gets stopped. Creator: @ssohpkc (Twitch).",
-   "caption": "CAN THE QUAD BREAK THAT FENCE? 😱 Had you seen it already? Answer below 👇 🎥 @ssohpkc #GTA6 #GTAVI #fyp",
+   "best_hook": "CAN THE QUAD BUST THROUGH THE FENCE?",
+   "title": "CAN THE QUAD BUST THROUGH THE FENCE? 😱 GTA 6",
+   "description": "A quad rider speeds through woods toward a fence and is thrown into the bushes. Creator: @ssohpkc (Twitch).",
+   "caption": "CAN THE QUAD BUST THROUGH THE FENCE? 😱 Had you seen it already? Answer below 👇 🎥 @ssohpkc #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "Had you seen it already? Answer below",
    "editing": [
@@ -1656590,9 +1656598,9 @@
    "needs_review": null
   },
   "analysed_at": "2026-12-06T14:55:34+00:00",
-  "viral_potential": 7.99,
+  "viral_potential": 8.0,
   "category_reviewed": true,
-  "manual_state": true
+  "manual_state": false
  },
  "tw-VictoriousIncredulousPterodactylPeteZarollTie-yzbvi_nM9UDQOiZ7": {
   "id": "tw-VictoriousIncredulousPterodactylPeteZarollTie-yzbvi_nM9UDQOiZ7",
@@ -1747668,7 +1747676,7 @@
   "duration": 38.2,
   "created_at": "2026-12-06T12:46:51Z",
   "discovered_at": "2026-12-06T22:25:42+00:00",
-  "status": "rejected_review",
+  "status": "analysed",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1747680,9 +1747688,10 @@
   "account_url": "",
   "clip_url": "https://www.twitch.tv/spamfish/clip/PuzzledAthleticFlyStinkyCheese-lWGbesG1TaVcKOZY",
   "authenticity_evidence": [
+   "Frame sheet reviewed 2026-12-07",
    "Frame sheet reviewed 2026-12-07"
   ],
-  "category": "VIRAL MOMENTS & CHAOS",
+  "category": "MAP & SECRET DISCOVERIES",
   "subcategory": "",
   "description": "Jump - Parachute - Wasted",
   "editorial_notes": "",
@@ -1747700,8 +1747709,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "rejected",
-  "updated_at": "2026-12-07T14:38:13+00:00",
+  "state": "active",
+  "updated_at": "2026-12-07T16:28:19+00:00",
   "seen_at": "2026-12-07T15:44:57+00:00",
   "radar": {
    "momentum": 1.9,
@@ -1747735,11 +1747744,11 @@
    "share_potential": 6.4,
    "clarity": 10.0,
    "french_relevance": 4.0,
-   "category": 8.0,
+   "category": 9.0,
    "source_quality": 9.1,
    "originality": null,
    "storytelling": null,
-   "total": 7.73,
+   "total": 7.78,
    "method": {
     "first_second": "measured",
     "hook_potential": "heuristic",
@@ -1747839,17 +1747848,17 @@
   },
   "brief": {
    "treatment": "REACTION",
-   "series": "ALERTE LEONIDA",
-   "category": "VIRAL MOMENTS & CHAOS",
+   "series": "DOSSIER LEONIDA",
+   "category": "MAP & SECRET DISCOVERIES",
    "hooks": [
-    "WILL THE PARACHUTE OPEN?",
-    "WHO JUMPS OFF THE BRIDGE?",
-    "WHAT IS IN THAT CAMP BELOW?"
+    "WHERE DOES THIS PARACHUTE LAND?",
+    "CAN YOU GLIDE OVER THIS TOWN?",
+    "WHAT IS BELOW THE BRIDGE?"
    ],
-   "best_hook": "WILL THE PARACHUTE OPEN?",
-   "title": "WILL THE PARACHUTE OPEN? 😱 GTA 6",
-   "description": "Two characters jump off a bridge and one opens an orange parachute over a camp. Creator: @spamfish (Twitch).",
-   "caption": "WILL THE PARACHUTE OPEN? 😱 Rate this moment out of 10 👇 🎥 @spamfish #GTA6 #GTAVI #fyp",
+   "best_hook": "WHERE DOES THIS PARACHUTE LAND?",
+   "title": "WHERE DOES THIS PARACHUTE LAND? 😱 GTA 6",
+   "description": "A player jumps off a bridge rail with a parachute and glides over a waterfront town. Creator: @spamfish (Twitch).",
+   "caption": "WHERE DOES THIS PARACHUTE LAND? 😱 Rate this moment out of 10 👇 🎥 @spamfish #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "Rate this moment out of 10",
    "editing": [
@@ -1747871,9 +1747880,9 @@
    "needs_review": null
   },
   "analysed_at": "2026-12-06T22:59:34+00:00",
-  "viral_potential": 7.73,
+  "viral_potential": 7.78,
   "category_reviewed": true,
-  "manual_state": true
+  "manual_state": false
  },
  "tw-ObliqueUgliestKoalaDatBoi-Aff_VEbDJBjB0EjJ": {
   "id": "tw-ObliqueUgliestKoalaDatBoi-Aff_VEbDJBjB0EjJ",
@@ -1781035,7 +1781044,7 @@
   "duration": 60,
   "created_at": "2026-12-06T12:30:18Z",
   "discovered_at": "2026-12-07T01:57:49+00:00",
-  "status": "rejected_review",
+  "status": "analysed",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1781047,6 +1781056,7 @@
   "account_url": "",
   "clip_url": "https://www.twitch.tv/rainhoe/clip/RespectfulDiligentWerewolfChocolateRain-FvLwmGuz0lVp9I1r",
   "authenticity_evidence": [
+   "Frame sheet reviewed 2026-12-07",
    "Frame sheet reviewed 2026-12-07"
   ],
   "category": "LEONIDA LIFE & DETAILS",
@@ -1781067,8 +1781077,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "rejected",
-  "updated_at": "2026-12-07T14:38:13+00:00",
+  "state": "active",
+  "updated_at": "2026-12-07T16:28:19+00:00",
   "seen_at": "2026-12-07T15:44:57+00:00",
   "radar": {
    "momentum": 3.1,
@@ -1781097,14 +1781107,14 @@
    "entertainment": 7.1,
    "emotion": 10.0,
    "replayability": 8.0,
-   "share_potential": 6.3,
+   "share_potential": 6.5,
    "clarity": 10.0,
    "french_relevance": 4.0,
    "category": 6.0,
    "source_quality": 10.0,
    "originality": null,
    "storytelling": null,
-   "total": 8.28,
+   "total": 8.3,
    "method": {
     "first_second": "measured",
     "hook_potential": "heuristic",
@@ -1781201,14 +1781211,14 @@
    "series": "LEONIDA VIVANTE",
    "category": "LEONIDA LIFE & DETAILS",
    "hooks": [
-    "WHY WALK PAST THESE GATORS?",
-    "HOW CLOSE CAN YOU GET TO THEM?",
-    "ARE THESE GATORS REALLY ASLEEP?"
+    "WHAT IS LURKING IN THIS SWAMP?",
+    "CAN JASON WALK PAST THE GATORS?",
+    "HOW CLOSE IS TOO CLOSE TO GATORS?"
    ],
-   "best_hook": "WHY WALK PAST THESE GATORS?",
-   "title": "WHY WALK PAST THESE GATORS? 😱 GTA 6",
-   "description": "A player character walks along a swamp bank past several alligators resting in the mud. Creator: @rainhoe (Twitch).",
-   "caption": "WHY WALK PAST THESE GATORS? 😱 Subscribe for the next file 👇 🎥 @rainhoe #GTA6 #GTAVI #fyp",
+   "best_hook": "WHAT IS LURKING IN THIS SWAMP?",
+   "title": "WHAT IS LURKING IN THIS SWAMP? 😱 GTA 6",
+   "description": "Jason walks across a muddy swamp bank past alligators lying near the water. Creator: @rainhoe (Twitch).",
+   "caption": "WHAT IS LURKING IN THIS SWAMP? 😱 Subscribe for the next file 👇 🎥 @rainhoe #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "Subscribe for the next file",
    "editing": [
@@ -1781230,9 +1781240,9 @@
    "needs_review": null
   },
   "analysed_at": "2026-12-07T03:18:06+00:00",
-  "viral_potential": 8.28,
+  "viral_potential": 8.3,
   "category_reviewed": true,
-  "manual_state": true
+  "manual_state": false
  },
  "tw-LovelyComfortableButterflyMVGame-5vrR2V9nXHnQSLdG": {
   "id": "tw-LovelyComfortableButterflyMVGame-5vrR2V9nXHnQSLdG",
@@ -1787135,7 +1787145,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-07T01:59:52+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1787181,8 +1787191,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-07T14:00:51+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-07T16:28:12+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 18.1,
@@ -1787330,7 +1787340,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-07T13:47:22+00:00",
-  "viral_potential": 7.49
+  "viral_potential": 7.49,
+  "manual_state": true
  },
  "clip_01M973FDZT6JXCQ8Z8C5TSYASS": {
   "id": "clip_01M973FDZT6JXCQ8Z8C5TSYASS",
@@ -1795159,7 +1795170,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-07T03:42:35+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1795205,8 +1795216,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-07T14:00:51+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-07T16:28:10+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 20.7,
@@ -1795377,7 +1795388,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-07T13:56:57+00:00",
-  "viral_potential": 7.69
+  "viral_potential": 7.69,
+  "manual_state": true
  },
  "clip_01M979AHMAA55ZG3WEB3SY40J9": {
   "id": "clip_01M979AHMAA55ZG3WEB3SY40J9",
@@ -1806197,8 +1806209,8 @@
   "duration": 30,
   "created_at": "2026-12-06T21:39:56Z",
   "discovered_at": "2026-12-07T03:00:23+00:00",
-  "status": "rejected_review",
-  "authenticity": "unchecked",
+  "status": "analysed",
+  "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -1806208,8 +1806220,10 @@
   "platform": "twitch",
   "account_url": "",
   "clip_url": "https://www.twitch.tv/vargskelethor/clip/ShortCharmingClamTwitchRPG-AhEeAl29zxJaJmGx",
-  "authenticity_evidence": [],
-  "category": "LEONIDA LIFE & DETAILS",
+  "authenticity_evidence": [
+   "Frame sheet reviewed 2026-12-07"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
   "subcategory": "",
   "description": "joel gets offended at npc surviving his shenanigans",
   "editorial_notes": "",
@@ -1806227,8 +1806241,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "rejected",
-  "updated_at": "2026-12-07T14:38:13+00:00",
+  "state": "active",
+  "updated_at": "2026-12-07T16:28:19+00:00",
   "metrics": {
    "motion": 24.9,
    "still": 0.0,
@@ -1806244,14 +1806258,14 @@
    "entertainment": 6.8,
    "emotion": 4.8,
    "replayability": 8.0,
-   "share_potential": 5.6,
+   "share_potential": 5.9,
    "clarity": 10.0,
    "french_relevance": 5.0,
-   "category": 6.0,
+   "category": 8.0,
    "source_quality": 9.4,
    "originality": null,
    "storytelling": null,
-   "total": 7.51,
+   "total": 7.63,
    "method": {
     "first_second": "measured",
     "hook_potential": "heuristic",
@@ -1806263,12 +1806277,12 @@
     "french_relevance": "heuristic",
     "category": "heuristic",
     "source_quality": "measured",
-    "originality": "not_assessed",
-    "storytelling": "not_assessed"
+    "originality": "review",
+    "storytelling": "review"
    },
    "coverage": 0.86,
    "model": "v2.0",
-   "reviewed": false
+   "reviewed": true
   },
   "analysis": {
    "start": 18.0,
@@ -1806331,17 +1806345,17 @@
   },
   "brief": {
    "treatment": "REACTION",
-   "series": "LEONIDA VIVANTE",
-   "category": "LEONIDA LIFE & DETAILS",
+   "series": "ALERTE LEONIDA",
+   "category": "VIRAL MOMENTS & CHAOS",
    "hooks": [
-    "LEONIDA IS TRULY ALIVE",
-    "STOP AND LOOK AT THIS SCENE",
-    "THE DETAIL NOBODY NOTICES"
+    "DID ANYONE SURVIVE THIS PICKUP?",
+    "WHAT DID THE PICKUP HIT?",
+    "WHO WALKS AWAY FROM THIS?"
    ],
-   "best_hook": "LEONIDA IS TRULY ALIVE",
-   "title": "LEONIDA IS TRULY ALIVE 😱 GTA 6",
-   "description": "A moment spotted live in GTA 6. Creator: @vargskelethor (Twitch).",
-   "caption": "LEONIDA IS TRULY ALIVE 😱 What would you have done? Tell us below 👇 🎥 @vargskelethor #GTA6 #GTAVI #fyp",
+   "best_hook": "DID ANYONE SURVIVE THIS PICKUP?",
+   "title": "DID ANYONE SURVIVE THIS PICKUP? 😱 GTA 6",
+   "description": "A pickup rolls over beside a yellow building and the driver climbs out. Creator: @vargskelethor (Twitch).",
+   "caption": "DID ANYONE SURVIVE THIS PICKUP? 😱 What would you have done? Tell us below 👇 🎥 @vargskelethor #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "What would you have done? Tell us below",
    "editing": [
@@ -1806360,10 +1806374,10 @@
     ],
     "tiktok": []
    },
-   "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
+   "needs_review": null
   },
   "analysed_at": "2026-12-07T03:01:00+00:00",
-  "viral_potential": 7.51,
+  "viral_potential": 7.63,
   "seen_at": "2026-12-07T15:44:57+00:00",
   "radar": {
    "momentum": 3.8,
@@ -1806379,7 +1806393,8 @@
   },
   "origin": "original",
   "views_per_hour_recent": 0.0,
-  "manual_state": true
+  "manual_state": false,
+  "category_reviewed": true
  },
  "tw-SmilingDifficultClintUnSane-P00H9kvARTJIko-_": {
   "id": "tw-SmilingDifficultClintUnSane-P00H9kvARTJIko-_",
@@ -1840207,7 +1840222,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-07T09:55:11+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1840253,8 +1840268,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-07T14:00:51+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-07T16:28:03+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 22.1,
@@ -1840416,7 +1840431,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-07T13:44:42+00:00",
-  "viral_potential": 8.19
+  "viral_potential": 8.19,
+  "manual_state": true
  },
  "clip_01M97TSS4AWC9SN1F5Y9CPQ2M9": {
   "id": "clip_01M97TSS4AWC9SN1F5Y9CPQ2M9",
@@ -1857563,7 +1857579,7 @@
   "duration": 24.7,
   "created_at": "2026-12-07T04:09:57Z",
   "discovered_at": "2026-12-07T13:22:53+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1857593,8 +1857609,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-07T14:00:51+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-07T16:28:03+00:00",
   "seen_at": "2026-12-07T15:44:57+00:00",
   "radar": {
    "momentum": 2.8,
@@ -1857801,7 +1857817,8 @@
   },
   "analysed_at": "2026-12-07T13:32:01+00:00",
   "viral_potential": 8.13,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "tw-CuriousGiantWolverineDeIlluminati-i153RF9Yj7wkHy8V": {
   "id": "tw-CuriousGiantWolverineDeIlluminati-i153RF9Yj7wkHy8V",
@@ -1857815,7 +1857832,7 @@
   "duration": 29.9,
   "created_at": "2026-12-07T03:08:42Z",
   "discovered_at": "2026-12-07T13:22:53+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1857845,8 +1857862,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-07T14:00:51+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-07T16:28:10+00:00",
   "seen_at": "2026-12-07T15:44:57+00:00",
   "radar": {
    "momentum": 2.9,
@@ -1858003,7 +1858020,8 @@
   },
   "analysed_at": "2026-12-07T13:23:29+00:00",
   "viral_potential": 7.53,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "tw-VivaciousCrepuscularDogCopyThis-46uO96HXi9KmtM1_": {
   "id": "tw-VivaciousCrepuscularDogCopyThis-46uO96HXi9KmtM1_",
