@@ -11,7 +11,7 @@ Verdict file: {"VCI-...": {"verdict": "reject", "reason": "...", "not_gta6": fal
                "VCI-...": {"verdict": "keep", "action_en": "...", "hooks_en": ["", "", ""], "category": "...",  # _fr if French
                            "strength": 1-10, "window": [start_s, end_s],
                            # raw gameplay format (config production.format = "raw"):
-                           "clean": true, "voice": "game|none|streamer", "focus_x": 0.0-1.0, "title_en": "Jason Holds Up a Local"}}
+                           "voice": "game|none|streamer", "focus_x": 0.0-1.0, "title_en": "Jason Holds Up a Local"}}
 
 A countdown shows only the first 6.5 s of the window: the key moment must fall inside them.
 """
@@ -49,15 +49,15 @@ QUIET_TARGET = 6     # approved clips each quiet pillar should have waiting (a v
 
 
 def usable(rec, rv, used):
-    """Kept, publishable and, in the raw format, clean."""
+    """Kept, publishable and, in the raw format, reviewed for its raw fields."""
     return (rv.get("verdict") == "keep" and not factory.blockers(rec, rv, used)
             and not (raw.active() and raw.blockers(rv)))
 
 
 def again(revs):
-    """Kept clips that must be reviewed again: hooks missing in the content language, or not yet checked clean."""
-    return {cid for cid, rv in revs.items() if rv.get("verdict") == "keep"
-            and (not (lang.action(rv) and lang.hooks(rv)) or raw.needs_check(rv))}
+    """Kept clips that must be reviewed again: hooks missing in the content language, or rejected under the old clean rule."""
+    return {cid for cid, rv in revs.items() if raw.needs_check(rv)
+            or (rv.get("verdict") == "keep" and not (lang.action(rv) and lang.hooks(rv)))}
 
 
 def ready_by_pillar(db, revs):
@@ -73,7 +73,7 @@ def ready_by_pillar(db, revs):
 def short_pillars(db, revs):
     """Quiet pillars with too little approved footage: the review queue must keep running for them even when the total is high."""
     have = ready_by_pillar(db, revs)
-    pillars = CATEGORIES if raw.active() else QUIET  # raw format: every pillar needs clean footage
+    pillars = CATEGORIES if raw.active() else QUIET  # raw format: every pillar needs freshly reviewed footage
     return {p for p in pillars if have.get(p, 0) < QUIET_TARGET}
 
 
@@ -85,7 +85,7 @@ def ready_count(db, revs):
 def candidates(db, revs, n):
     """Newest first, one clip per creator per batch, analysed clips with a usable source. (Kick's "mature" flag is not
     used: every GTA 6 stream carries it.)"""
-    # also kept clips that need a second look (hooks in another language, or not yet checked clean)
+    # also kept clips that need a second look (hooks in another language, or judged under the old clean rule)
     redo = again(revs)
     pool = [r for r in db.values() if r.get("status") == "analysed" and r.get("media_url") and not r.get("used_in")
             and (r["content_id"] not in revs or r["content_id"] in redo) and r.get("state") == "active"

@@ -32,21 +32,22 @@ class RawFormat(unittest.TestCase):
         self.assertTrue(raw.styled("Jason: Get out of here.").startswith("{\\c&H55D7F5&}Jason:"))
         self.assertEqual(raw.styled("No speaker here"), "No speaker here")
 
-    def test_only_clean_clips_without_streamer_voice(self):
-        self.assertTrue(raw.blockers({"verdict": "keep"}))
-        self.assertTrue(raw.blockers({"verdict": "keep", "clean": False}))
-        self.assertTrue(raw.blockers({"verdict": "keep", "clean": True, "voice": "streamer"}))
-        self.assertEqual(raw.blockers({"verdict": "keep", "clean": True, "voice": "game"}), [])
+    def test_overlays_and_streamer_voice_are_allowed(self):
+        self.assertTrue(raw.blockers({"verdict": "keep"}))  # not yet reviewed for the raw fields
+        self.assertEqual(raw.blockers({"verdict": "keep", "clean": False, "voice": "streamer", "title_en": "A"}), [])
+        self.assertEqual(raw.blockers({"verdict": "keep", "voice": "game", "title_en": "A"}), [])
 
     def test_reviewer_fields_are_checked(self):
         with mock.patch.object(raw, "active", return_value=True):
-            self.assertIn("clean", raw.check_fields({}))
-            self.assertIn("title_en", raw.check_fields({"clean": True}))
-            self.assertIn("focus_x", raw.check_fields({"clean": True, "title_en": "A", "focus_x": 2}))
-            self.assertIsNone(raw.check_fields({"clean": True, "title_en": "Jason Holds Up a Local", "focus_x": 0.4,
-                                                "voice": "game"}))
+            self.assertIn("voice", raw.check_fields({}))
+            self.assertIn("title_en", raw.check_fields({"voice": "streamer"}))
+            self.assertIn("focus_x", raw.check_fields({"voice": "game", "title_en": "A", "focus_x": 2}))
+            self.assertIsNone(raw.check_fields({"title_en": "Jason Holds Up a Local", "focus_x": 0.4, "voice": "streamer"}))
             self.assertTrue(raw.needs_check({"verdict": "keep"}))
-            self.assertFalse(raw.needs_check({"verdict": "keep", "clean": True}))
+            self.assertFalse(raw.needs_check({"verdict": "keep", "voice": "game", "title_en": "A"}))
+            self.assertTrue(raw.needs_check({"verdict": "reject", "reason": "not clean: facecam"}))
+            self.assertTrue(raw.needs_check({"verdict": "reject", "reason": "streamer talk over the window"}))
+            self.assertFalse(raw.needs_check({"verdict": "reject", "reason": "not GTA 6"}))
 
     def test_ocr_noise_is_not_dialogue(self):
         for junk in (">", "I", "> |", "ll", "OK"):

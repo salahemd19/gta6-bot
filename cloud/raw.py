@@ -49,36 +49,41 @@ def active():
 
 
 def needs_check(rv):
-    """A kept clip reviewed before the raw format existed: it must be looked at again for facecams and overlays."""
-    return active() and (rv or {}).get("verdict") == "keep" and "clean" not in rv
+    """A clip judged before the owner's 7 Dec rule (overlays are fine) must be looked at again: keeps without the raw
+    fields, and clips rejected only for facecam, chat or captions."""
+    rv = rv or {}
+    if not active():
+        return False
+    if rv.get("verdict") == "keep":
+        return not (rv.get("voice") and rv.get("title_en"))
+    reason = str(rv.get("reason") or "")
+    return reason.startswith("not clean") or "streamer talk" in reason
 
 
 def check_fields(v):
     """Problems in the raw-format fields of a keep verdict (None when fine)."""
-    if active() and not isinstance(v.get("clean"), bool):
-        return "clean (true/false) is required: no facecam, webcam, chat, alerts, overlay or streamer captions anywhere in the window"
     if "clean" in v and not isinstance(v["clean"], bool):
         return "clean must be true or false"
+    if active() and v.get("voice") not in VOICES:
+        return f"voice is required, one of {', '.join(VOICES)}"
     if "voice" in v and v["voice"] not in VOICES:
         return f"voice must be one of {', '.join(VOICES)}"
     if "focus_x" in v and not (isinstance(v["focus_x"], (int, float)) and 0 <= v["focus_x"] <= 1):
         return "focus_x must be a number from 0 (left edge) to 1 (right edge)"
     if "title_en" in v and not (isinstance(v["title_en"], str) and 0 < len(v["title_en"].strip()) <= 60):
         return "title_en must be a plain description of 60 characters at most"
-    if active() and v.get("clean") and not v.get("title_en"):
-        return "title_en is required for a clean clip (plain words, e.g. 'Jason Holds Up a Local')"
+    if active() and not v.get("title_en"):
+        return "title_en is required (plain words, e.g. 'Jason Holds Up a Local')"
     return None
 
 
 def blockers(rv):
-    """What keeps a reviewed clip out of the raw format (on top of factory.blockers)."""
+    """What keeps a reviewed clip out of the raw format (on top of factory.blockers).
+    Owner, 7 Dec: facecams, chat, goal bars, streamer captions and the streamer's voice are all fine."""
     rv = rv or {}
     why = []
-    if rv.get("clean") is not True:
-        why.append("not checked clean for raw gameplay (facecam, overlay or streamer captions)" if "clean" not in rv
-                   else "not clean: facecam, overlay or streamer captions")
-    if rv.get("voice") == "streamer":
-        why.append("streamer talks over the chosen window")
+    if not rv.get("voice") or not rv.get("title_en"):
+        why.append("not reviewed for raw gameplay yet (voice, title_en)")
     return why
 
 
