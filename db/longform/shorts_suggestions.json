@@ -1,5 +1,5 @@
 {
- "_note": "Suggestions only. Not part of queue/manifest.json. Spans are seconds in lf001_final.mp4 (yt-shorts, 2026-12-07). The previous suggestions came from the old 'tested' draft and promised tests that were never filmed; they were removed.",
+ "_note": "Suggestions only. Not part of queue/manifest.json. Spans are seconds in lf001_final.mp4 (yt-shorts, 2026-12-07). The previous suggestions came from the old 'tested' draft and promised tests that were never filmed; they were removed. Ranks 1, 2 and 4 are cut (9:16, outside git); 3 and 5 are not.",
  "suggestions": [
   {
    "rank": 1,
@@ -20,7 +20,9 @@
    "from_project": "lf001",
    "source": "db/longform/projects/lf001/r/lf001_final.mp4",
    "credit": "Rockstar Games footage, credited on screen as in the long video",
-   "release": "after lf001 goes public; each pins a comment linking the full video"
+   "release": "after lf001 goes public; each pins a comment linking the full video",
+   "cut": "long-form/exports/lf001_shorts/lf001_s2_hidden_alligators.mp4",
+   "cut_by": "db/longform/projects/lf001/sh/build_shorts.py"
   },
   {
    "rank": 2,
@@ -42,7 +44,9 @@
    "from_project": "lf001",
    "source": "db/longform/projects/lf001/r/lf001_final.mp4",
    "credit": "Rockstar Games footage, credited on screen as in the long video",
-   "release": "after lf001 goes public; each pins a comment linking the full video"
+   "release": "after lf001 goes public; each pins a comment linking the full video",
+   "cut": "long-form/exports/lf001_shorts/lf001_s1_eleven_seconds.mp4",
+   "cut_by": "db/longform/projects/lf001/sh/build_shorts.py"
   },
   {
    "rank": 3,
@@ -85,7 +89,9 @@
    "from_project": "lf001",
    "source": "db/longform/projects/lf001/r/lf001_final.mp4",
    "credit": "Rockstar Games footage, credited on screen as in the long video",
-   "release": "after lf001 goes public; each pins a comment linking the full video"
+   "release": "after lf001 goes public; each pins a comment linking the full video",
+   "cut": "long-form/exports/lf001_shorts/lf001_s3_one_of_three.mp4",
+   "cut_by": "db/longform/projects/lf001/sh/build_shorts.py"
   },
   {
    "rank": 5,
