@@ -2477,11 +2477,14 @@
     ],
     "window": [
      1.0,
-     3.6
+     3.3
     ],
     "strength": 9,
     "by": "frame-sheet review (CLI)",
-    "at": "2026-12-05T07:29:38+00:00"
+    "at": "2026-12-05T07:29:38+00:00",
+    "notes": [
+     "2026-12-07: window ended on 0.3 s of the next shot (beach); now airboat + flamingos only"
+    ]
    }
   },
   "rockstar_QdBZY2fkU-0_03": {
@@ -2632,12 +2635,15 @@
      "interior"
     ],
     "window": [
-     3.0,
-     4.6
+     3.6,
+     4.65
     ],
     "strength": 9,
     "by": "frame-sheet review (CLI)",
-    "at": "2026-12-05T07:29:38+00:00"
+    "at": "2026-12-05T07:29:38+00:00",
+    "notes": [
+     "2026-12-07: window started on the previous shot (dancers, 0.6 s); now the CCTV shot only"
+    ]
    }
   },
   "rockstar_QdBZY2fkU-0_06": {

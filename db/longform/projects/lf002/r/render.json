@@ -1,0 +1,378 @@
+{
+ "id": "lf002",
+ "at": "2026-12-07T20:55:50+00:00",
+ "file": "db\\longform\\projects\\lf002\\r\\lf002_final.mp4",
+ "animatic": false,
+ "duration_s": 253.8,
+ "voice_sources": [
+  "chatterbox"
+ ],
+ "captions": "whisper+script",
+ "music_bed": "vci-night-drive.mp3",
+ "timeline": [
+  {
+   "beat": 1,
+   "start": 0.0,
+   "dur": 11.44,
+   "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf002\\r\\vo\\b01.wav",
+   "source": "chatterbox"
+  },
+  {
+   "beat": 2,
+   "start": 11.44,
+   "dur": 28.08,
+   "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf002\\r\\vo\\b02.wav",
+   "source": "chatterbox"
+  },
+  {
+   "beat": 3,
+   "start": 39.52,
+   "dur": 32.36,
+   "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf002\\r\\vo\\b03.wav",
+   "source": "chatterbox"
+  },
+  {
+   "beat": 4,
+   "start": 71.88,
+   "dur": 29.72,
+   "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf002\\r\\vo\\b04.wav",
+   "source": "chatterbox"
+  },
+  {
+   "beat": 5,
+   "start": 101.6,
+   "dur": 36.92,
+   "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf002\\r\\vo\\b05.wav",
+   "source": "chatterbox"
+  },
+  {
+   "beat": 6,
+   "start": 138.52,
+   "dur": 24.6,
+   "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf002\\r\\vo\\b06.wav",
+   "source": "chatterbox"
+  },
+  {
+   "beat": 7,
+   "start": 163.12,
+   "dur": 44.24,
+   "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf002\\r\\vo\\b07.wav",
+   "source": "chatterbox"
+  },
+  {
+   "beat": 8,
+   "start": 207.36,
+   "dur": 30.68,
+   "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf002\\r\\vo\\b08.wav",
+   "source": "chatterbox"
+  },
+  {
+   "beat": 9,
+   "start": 238.04,
+   "dur": 15.76,
+   "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf002\\r\\vo\\b09.wav",
+   "source": "chatterbox"
+  }
+ ],
+ "chapters": [
+  {
+   "start_s": 0,
+   "title": "The real numbers"
+  },
+  {
+   "start_s": 40,
+   "title": "The pool alligator"
+  },
+  {
+   "start_s": 72,
+   "title": "The store alligator"
+  },
+  {
+   "start_s": 102,
+   "title": "The flamingos"
+  },
+  {
+   "start_s": 139,
+   "title": "The iguana"
+  },
+  {
+   "start_s": 163,
+   "title": "Not in any trailer"
+  },
+  {
+   "start_s": 207,
+   "title": "The scoreboard"
+  }
+ ],
+ "yt_chapters": {
+  "valid": true,
+  "chapters": [
+   {
+    "start": 0.0,
+    "label": "0:00",
+    "draft_title": "Florida Many Nuisance",
+    "seconds": 12.02
+   },
+   {
+    "start": 12.02,
+    "label": "0:12",
+    "draft_title": "Side Every Rockstar's",
+    "seconds": 28.68
+   },
+   {
+    "start": 40.7,
+    "label": "0:40",
+    "draft_title": "Alligator Life Real",
+    "seconds": 61.36
+   },
+   {
+    "start": 102.06,
+    "label": "1:42",
+    "draft_title": "Flamingos Trailer Feather",
+    "seconds": 36.46
+   },
+   {
+    "start": 138.52,
+    "label": "2:18",
+    "draft_title": "Green Iguana Five",
+    "seconds": 24.6
+   },
+   {
+    "start": 163.12,
+    "label": "2:43",
+    "draft_title": "Hundred Leonida Florida",
+    "seconds": 44.3
+   },
+   {
+    "start": 207.42,
+    "label": "3:27",
+    "draft_title": "Real Alligator Game",
+    "seconds": 44.88
+   }
+  ]
+ },
+ "yt_edit": {
+  "source": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf002\\r\\narration.srt",
+  "duration": 252.3,
+  "cuts": [
+   {
+    "kind": "DEAD",
+    "start": 8.54,
+    "end": 9.0,
+    "why": "1.06s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 10.72,
+    "end": 11.72,
+    "why": "1.60s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 17.82,
+    "end": 18.08,
+    "why": "0.86s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 25.32,
+    "end": 25.4,
+    "why": "0.68s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 29.42,
+    "end": 29.52,
+    "why": "0.70s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 38.48,
+    "end": 40.4,
+    "why": "2.52s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 43.1,
+    "end": 43.12,
+    "why": "0.62s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 52.08,
+    "end": 52.2,
+    "why": "0.72s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 70.96,
+    "end": 71.56,
+    "why": "1.20s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 78.9,
+    "end": 78.96,
+    "why": "0.66s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 83.02,
+    "end": 83.16,
+    "why": "0.74s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 94.12,
+    "end": 94.16,
+    "why": "0.64s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 97.96,
+    "end": 98.04,
+    "why": "0.68s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 100.8,
+    "end": 101.76,
+    "why": "1.56s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 103.7,
+    "end": 103.92,
+    "why": "0.82s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 109.44,
+    "end": 109.68,
+    "why": "0.84s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 115.7,
+    "end": 115.98,
+    "why": "0.88s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 122.84,
+    "end": 123.14,
+    "why": "0.90s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 126.12,
+    "end": 126.18,
+    "why": "0.66s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 129.42,
+    "end": 129.78,
+    "why": "0.96s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 137.56,
+    "end": 138.22,
+    "why": "1.26s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 144.16,
+    "end": 144.22,
+    "why": "0.66s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 148.6,
+    "end": 148.76,
+    "why": "0.76s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 154.16,
+    "end": 154.42,
+    "why": "0.86s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 162.24,
+    "end": 162.82,
+    "why": "1.18s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 170.1,
+    "end": 170.5,
+    "why": "1.00s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 175.58,
+    "end": 175.68,
+    "why": "0.70s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 198.48,
+    "end": 198.9,
+    "why": "1.02s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 202.14,
+    "end": 202.16,
+    "why": "0.62s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 206.48,
+    "end": 207.12,
+    "why": "1.24s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 209.76,
+    "end": 209.98,
+    "why": "0.82s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 219.16,
+    "end": 219.18,
+    "why": "0.62s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 222.54,
+    "end": 222.86,
+    "why": "0.92s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 227.46,
+    "end": 227.76,
+    "why": "0.90s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 233.06,
+    "end": 233.1,
+    "why": "0.64s gap"
+   },
+   {
+    "kind": "DEAD",
+    "start": 237.18,
+    "end": 237.78,
+    "why": "1.20s gap"
+   }
+  ],
+  "removed": 12.1,
+  "out": 240.2
+ }
+}

@@ -77,7 +77,7 @@
    "pillar": "D",
    "format": "comparison",
    "source_idea": "lf-004-leonida-real-florida",
-   "status": "PACKAGED",
+   "status": "QC_PASSED",
    "history": [
     {
      "at": "2026-12-07T20:33:26+00:00",
@@ -103,6 +103,21 @@
      "at": "2026-12-07T20:35:25+00:00",
      "status": "PACKAGED",
      "note": "package.json checks passed; title 100/100; thumbnail T1 contrast ok"
+    },
+    {
+     "at": "2026-12-07T20:52:23+00:00",
+     "status": "EDITING",
+     "note": "render requested"
+    },
+    {
+     "at": "2026-12-07T20:52:23+00:00",
+     "status": "RENDERED",
+     "note": "db\\longform\\projects\\lf002\\r\\lf002_final.mp4"
+    },
+    {
+     "at": "2026-12-07T20:52:23+00:00",
+     "status": "QC_PASSED",
+     "note": "{\"resolution_1920x1080\": true, \"fps_30\": true, \"audio_present\": true, \"duration_matches_timeline\": true, \"loudness_within_1.5_LU\": true, \"true_peak_ok\": true, \"no_black_over_1.5s\": true, \"chapters_valid\": true}"
     }
    ]
   }
