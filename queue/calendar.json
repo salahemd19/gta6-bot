@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T22:15+00:00",
+ "generated": "2026-12-07T22:26+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -17,68 +17,18 @@
       {
        "local": "12:45",
        "utc": "2026-12-08T12:45+00:00",
-       "window": "lunch",
+       "window": "fixed",
        "id": "vci-20261207-214726",
-       "status": "assigned",
-       "title": "GTA 6 Gameplay – Lucia Falls Off a Highway Overpass [60FPS]",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261207-214726_youtube.mp4",
-        "title": "GTA 6 Gameplay – Lucia Falls Off a Highway Overpass [60FPS]",
-        "description": "Lucia climbs out of her wrecked pink convertible on a highway and falls off the overpass.\n\nGameplay: missmikkaa on Twitch – https://www.twitch.tv/missmikkaa/clip/GrotesqueGenerousClamJebaited-Wzt7VpTnfA-v_Wjm\n\n#GTA6 #GrandTheftAuto6 #Shorts #GTA6Gameplay",
-        "tags": "GTA 6, GTA VI, GTA 6 gameplay, GTA 6 clips, Vice City, Leonida, Kick clips",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-heist",
-         "title": "VCI Heist",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [],
-         "volume_db": -16.5
-        }
-       }
+       "status": "scheduled",
+       "title": "GTA 6 Gameplay – Lucia Falls Off a Highway Overpass [60FPS]"
       },
       {
        "local": "20:15",
        "utc": "2026-12-08T20:15+00:00",
-       "window": "evening",
+       "window": "fixed",
        "id": "vci-20261207-211711",
-       "status": "assigned",
-       "title": "GTA 6 Gameplay – Blue Sports Car Crashes Into a Candybox Truck [60FPS]",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261207-211711_youtube.mp4",
-        "title": "GTA 6 Gameplay – Blue Sports Car Crashes Into a Candybox Truck [60FPS]",
-        "description": "A blue sports car slams into the back of a Candybox truck at an intersection and flips.\n\nGameplay: asukabae on Kick – https://kick.com/asukabae/clips/clip_01M90BA5ER50Z2QA9FXWR21ZKN\n\n#GTA6 #GrandTheftAuto6 #Shorts #GTA6Gameplay",
-        "tags": "GTA 6, GTA VI, GTA 6 gameplay, GTA 6 clips, Vice City, Leonida, Kick clips",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-heist",
-         "title": "VCI Heist",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [],
-         "volume_db": -16.5
-        }
-       }
+       "status": "scheduled",
+       "title": "GTA 6 Gameplay – Blue Sports Car Crashes Into a Candybox Truck [60FPS]"
       }
      ]
     },
@@ -89,68 +39,18 @@
       {
        "local": "12:45",
        "utc": "2026-12-09T12:45+00:00",
-       "window": "lunch",
+       "window": "fixed",
        "id": "vci-20261207-214637",
-       "status": "assigned",
-       "title": "GTA 6 Gameplay – Pickup Flips Beside a Yellow Building [60FPS]",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261207-214637_youtube.mp4",
-        "title": "GTA 6 Gameplay – Pickup Flips Beside a Yellow Building [60FPS]",
-        "description": "A pickup rolls over beside a yellow building and the driver climbs out.\n\nGameplay: vargskelethor on Twitch – https://www.twitch.tv/vargskelethor/clip/ShortCharmingClamTwitchRPG-AhEeAl29zxJaJmGx\n\n#GTA6 #GrandTheftAuto6 #Shorts #GTA6Gameplay",
-        "tags": "GTA 6, GTA VI, GTA 6 gameplay, GTA 6 clips, Vice City, Leonida, Kick clips",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-drift",
-         "title": "VCI Drift",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [],
-         "volume_db": -16.5
-        }
-       }
+       "status": "scheduled",
+       "title": "GTA 6 Gameplay – Pickup Flips Beside a Yellow Building [60FPS]"
       },
       {
        "local": "20:15",
        "utc": "2026-12-09T20:15+00:00",
-       "window": "evening",
+       "window": "fixed",
        "id": "vci-20261207-211519",
-       "status": "assigned",
-       "title": "GTA 6 Gameplay – Buggy Leaves a Fire Trail Across a Park [60FPS]",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261207-211519_youtube.mp4",
-        "title": "GTA 6 Gameplay – Buggy Leaves a Fire Trail Across a Park [60FPS]",
-        "description": "A buggy driver fires a flame jet while driving, leaving a trail of fire across a park lawn.\n\nGameplay: nickeh30 on Twitch – https://www.twitch.tv/nickeh30/clip/EnticingSmoggyFlamingoDoggo-UHrRDMEc9ljYiQiE\n\n#GTA6 #GrandTheftAuto6 #Shorts #GTA6Gameplay",
-        "tags": "GTA 6, GTA VI, GTA 6 gameplay, GTA 6 clips, Vice City, Leonida, Kick clips",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-drift",
-         "title": "VCI Drift",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [],
-         "volume_db": -16.5
-        }
-       }
+       "status": "scheduled",
+       "title": "GTA 6 Gameplay – Buggy Leaves a Fire Trail Across a Park [60FPS]"
       }
      ]
     }
@@ -174,64 +74,18 @@
       {
        "local": "12:45",
        "utc": "2026-12-08T12:45+00:00",
-       "window": "lunch",
+       "window": "fixed",
        "id": "vci-20261207-214726",
-       "status": "assigned",
-       "title": "GTA 6 Gameplay – Lucia Falls Off a Highway Overpass [60FPS]",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261207-214726_tiktok.mp4",
-        "caption": "GTA 6 Gameplay – Lucia Falls Off a Highway Overpass [60FPS] 🎥 missmikkaa (Twitch) #GTA6 #GTA6Gameplay #GrandTheftAuto6",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-heist",
-         "title": "VCI Heist",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [],
-         "volume_db": -16.5
-        }
-       }
+       "status": "scheduled",
+       "title": "GTA 6 Gameplay – Lucia Falls Off a Highway Overpass [60FPS]"
       },
       {
        "local": "20:15",
        "utc": "2026-12-08T20:15+00:00",
-       "window": "evening",
+       "window": "fixed",
        "id": "vci-20261207-211711",
-       "status": "assigned",
-       "title": "GTA 6 Gameplay – Blue Sports Car Crashes Into a Candybox Truck [60FPS]",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261207-211711_tiktok.mp4",
-        "caption": "GTA 6 Gameplay – Blue Sports Car Crashes Into a Candybox Truck [60FPS] 🎥 asukabae (Kick) #GTA6 #GTA6Gameplay #GrandTheftAuto6",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-heist",
-         "title": "VCI Heist",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [],
-         "volume_db": -16.5
-        }
-       }
+       "status": "scheduled",
+       "title": "GTA 6 Gameplay – Blue Sports Car Crashes Into a Candybox Truck [60FPS]"
       }
      ]
     },
@@ -242,64 +96,18 @@
       {
        "local": "12:45",
        "utc": "2026-12-09T12:45+00:00",
-       "window": "lunch",
+       "window": "fixed",
        "id": "vci-20261207-214637",
-       "status": "assigned",
-       "title": "GTA 6 Gameplay – Pickup Flips Beside a Yellow Building [60FPS]",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261207-214637_tiktok.mp4",
-        "caption": "GTA 6 Gameplay – Pickup Flips Beside a Yellow Building [60FPS] 🎥 vargskelethor (Twitch) #GTA6 #GTA6Gameplay #GrandTheftAuto6",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-drift",
-         "title": "VCI Drift",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [],
-         "volume_db": -16.5
-        }
-       }
+       "status": "scheduled",
+       "title": "GTA 6 Gameplay – Pickup Flips Beside a Yellow Building [60FPS]"
       },
       {
        "local": "20:15",
        "utc": "2026-12-09T20:15+00:00",
-       "window": "evening",
+       "window": "fixed",
        "id": "vci-20261207-211519",
-       "status": "assigned",
-       "title": "GTA 6 Gameplay – Buggy Leaves a Fire Trail Across a Park [60FPS]",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261207-211519_tiktok.mp4",
-        "caption": "GTA 6 Gameplay – Buggy Leaves a Fire Trail Across a Park [60FPS] 🎥 nickeh30 (Twitch) #GTA6 #GTA6Gameplay #GrandTheftAuto6",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-drift",
-         "title": "VCI Drift",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [],
-         "volume_db": -16.5
-        }
-       }
+       "status": "scheduled",
+       "title": "GTA 6 Gameplay – Buggy Leaves a Fire Trail Across a Park [60FPS]"
       }
      ]
     }
