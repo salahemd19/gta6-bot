@@ -1,8 +1,8 @@
 {
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 17,
-  "previous_24h": 16,
+  "last_24h": 21,
+  "previous_24h": 14,
   "news_24h": 37,
   "examples": [
    {
@@ -26,11 +26,11 @@
     "url": "https://www.twitch.tv/mastersnakou/clip/DeliciousTardyScorpionCmonBruh-szlkJRSSnpajzh8z"
    }
   ],
-  "trend": 1.06
+  "trend": 1.47
  },
  "races": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 3,
+  "last_24h": 5,
   "previous_24h": 9,
   "news_24h": 0,
   "examples": [
@@ -45,15 +45,23 @@
    {
     "title": "Drifting Donuts after money glitchin to 1 Mill",
     "url": "https://kick.com/stevenhernz/clips/clip_01M9930330EXMJBRR1DZV8PCGK"
+   },
+   {
+    "title": "Arrancando fuerte la carrera",
+    "url": "https://kick.com/vitox-stream/clips/clip_01M99C54TSFXFQJGQAMEAHAPFS"
+   },
+   {
+    "title": "dirty racing",
+    "url": "https://www.twitch.tv/bobbypoffgaming/clip/ClumsyAwkwardHerringBlargNaut-vdVCjYy_UZ76DKAL"
    }
   ],
-  "trend": 0.4
+  "trend": 0.6
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 9,
+  "last_24h": 17,
   "previous_24h": 19,
-  "news_24h": 7,
+  "news_24h": 8,
   "examples": [
    {
     "title": "Jason e sua bike nova ",
@@ -76,12 +84,12 @@
     "url": "https://kick.com/zumbizeirabr/clips/clip_01M98W2RSVVSZPYGP64XJGPGA9"
    }
   ],
-  "trend": 0.5
+  "trend": 0.9
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
-  "last_24h": 6,
-  "previous_24h": 6,
+  "last_24h": 8,
+  "previous_24h": 3,
   "news_24h": 1,
   "examples": [
    {
@@ -105,25 +113,17 @@
     "url": "https://kick.com/taylor_thatdancer/clips/clip_01M999ZZXK7R18SE5PSGFZ4DDR"
    }
   ],
-  "trend": 1.0
+  "trend": 2.25
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 65,
-  "previous_24h": 112,
+  "last_24h": 66,
+  "previous_24h": 108,
   "news_24h": 0,
   "examples": [
    {
     "title": "These crash cams are funny",
     "url": "https://kick.com/levelup-ruben/clips/clip_01M8C2Q4CWYQPMQJ4ZW2ZHPP2R"
-   },
-   {
-    "title": "lol",
-    "url": "https://kick.com/oumb/clips/clip_01M96RZFRZHYFCQK39MTEWSCA4"
-   },
-   {
-    "title": "fail2",
-    "url": "https://kick.com/srmanji/clips/clip_01M96RGKMAHVBE8YM5A1FNV677"
    },
    {
     "title": "que raiva e essa kkkkk",
@@ -132,24 +132,24 @@
    {
     "title": "GTA 6 Ice Cream Man Flipped His Truck 🍦💀",
     "url": "https://kick.com/matttothailand/clips/clip_01M96W1WC1Z4MH3XY9XJRTZE6A"
+   },
+   {
+    "title": "o cachorro matou ele dnv kkkkkkkkkkk",
+    "url": "https://kick.com/bahiaqz/clips/clip_01M973FEYWM53JFX13A4AFVRDQ"
+   },
+   {
+    "title": "with limited ammunition 😂",
+    "url": "https://kick.com/1cebergslim/clips/clip_01M979BXGQRW5XDJEJGYH59TS7"
    }
   ],
-  "trend": 0.58
+  "trend": 0.61
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 37,
-  "previous_24h": 38,
+  "last_24h": 35,
+  "previous_24h": 41,
   "news_24h": 1,
   "examples": [
-   {
-    "title": "Reactions and gta ? | Clip",
-    "url": "https://kick.com/bigmamaash/clips/clip_01M96TR4G3PX0V8AFS9FTK3752"
-   },
-   {
-    "title": "Reactions and gta ? | Clip",
-    "url": "https://kick.com/bigmamaash/clips/clip_01M96TH6GST3ZZK4N3M2PD09A2"
-   },
    {
     "title": "MY LUCK IS INSANE 😭",
     "url": "https://kick.com/thebigmacdaddyshow/clips/clip_01M9794G0YMRYY4A0D5BKQ6P11"
@@ -161,23 +161,27 @@
    {
     "title": "crazy ghosting",
     "url": "https://www.twitch.tv/darkviperau/clip/CoyLachrymoseAdminJebaited-LsU_Xd6kVxfrO8KO"
+   },
+   {
+    "title": "Reactions and gta ? | Clip",
+    "url": "https://kick.com/bigmamaash/clips/clip_01M97GHRCYGW8VJ17F01BYVRG9"
+   },
+   {
+    "title": "Reactions and gta ? | Clip",
+    "url": "https://kick.com/bigmamaash/clips/clip_01M97FREZCPBE31YE4W63ZH92G"
    }
   ],
-  "trend": 0.97
+  "trend": 0.86
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 8,
-  "previous_24h": 16,
+  "last_24h": 7,
+  "previous_24h": 15,
   "news_24h": 7,
   "examples": [
    {
     "title": "los NPC de GTA 6 te tienden trampas. ",
     "url": "https://kick.com/rdjohanx/clips/clip_01M8C2APVZW9E7ABRK4PD819X3"
-   },
-   {
-    "title": "npcs dont play",
-    "url": "https://kick.com/gta6-777/clips/clip_01M96SSQSSX20R57T6SGE7VFKA"
    },
    {
     "title": "damn npc they be everywhere ",
@@ -190,20 +194,20 @@
    {
     "title": "npc inmortal",
     "url": "https://kick.com/luismexican0/clips/clip_01M97TEP5J1CV4XWQB73H8QW8W"
+   },
+   {
+    "title": "Npc cabeceando o chao",
+    "url": "https://kick.com/tiopedrojoga/clips/clip_01M989MWB0XCW9PNB8PEM5ZHXT"
    }
   ],
-  "trend": 0.53
+  "trend": 0.5
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 17,
+  "last_24h": 18,
   "previous_24h": 19,
-  "news_24h": 6,
+  "news_24h": 7,
   "examples": [
-   {
-    "title": "MOST CHILLED ROBBERY EVER",
-    "url": "https://kick.com/jackknifefinnegan/clips/clip_01M96SE9PRMRQ7T4NQTB7AXJ4Q"
-   },
    {
     "title": "a idgaf robbery",
     "url": "https://kick.com/moneyman1122/clips/clip_01M9793SPGW38EFHTN354ZFCHN"
@@ -219,9 +223,13 @@
    {
     "title": "GTA6 heist bus ",
     "url": "https://kick.com/scorpiocartel/clips/clip_01M97QS3VFGVD4PNP6SXEBH8QB"
+   },
+   {
+    "title": "heist GTA6 ",
+    "url": "https://kick.com/scorpiocartel/clips/clip_01M97QMRQWTN13N0W9SPHYMQV3"
    }
   ],
-  "trend": 0.9
+  "trend": 0.95
  },
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
@@ -271,8 +279,8 @@
  },
  "english_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 14,
-  "previous_24h": 18,
+  "last_24h": 18,
+  "previous_24h": 16,
   "news_24h": 29,
   "examples": [
    {
@@ -296,7 +304,7 @@
     "url": "https://kick.com/viinon/clips/clip_01M971FS3YW10QXJETBSRRFAJM"
    }
   ],
-  "trend": 0.79
+  "trend": 1.12
  },
  "english_life": {
   "pillar": "LEONIDA LIFE & DETAILS",
