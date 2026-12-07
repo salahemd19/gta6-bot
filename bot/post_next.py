@@ -56,6 +56,9 @@ def sync_approvals(items):
             if str(it.get(p, "")).startswith("awaiting approval") and d:
                 it[p] = "pending" if d == "approved" else "rejected by owner"
                 changed = True
+            elif d == "rejected" and it.get(p) == "pending":  # owner, 7 Dec: a later rejection wins over an approval
+                it[p] = "rejected by owner"
+                changed = True
         if d == "approved" and it.get("slot", "") > now().isoformat():
             it["slot"] = now().isoformat(timespec="seconds")
     return changed
