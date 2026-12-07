@@ -1,6 +1,6 @@
 # lf001 launch kit (7 Dec 2026)
 
-Video: **GTA 6 Has 170 Animals. The Trailers Show 11 Seconds** (5:43, fixed cut)
+Video: **GTA 6 Has 170 Animals. The Trailers Show 11 Seconds** (5:43, fixed cut) - PUBLIC since 7 Dec 2026: https://youtu.be/gx-kdSre8fg
 - Upload: `gx-kdSre8fg`, PRIVATE, thumbnail T4 set, title / description / chapters / tags from `package.json`.
 - Old cut: `hWbWixBlzdM` (private, never seen) - delete it in Studio so the channel has one copy.
 - Why not public yet: the channel's API login only has upload + read scopes (403 "insufficient scopes"), and
