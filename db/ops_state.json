@@ -8,7 +8,7 @@
   },
   "produce": {
    "failures": 0,
-   "last_ok": "2026-12-07T08:59:22+00:00",
+   "last_ok": "2026-12-07T12:11:22+00:00",
    "result": "nothing to make: pillars with an unposted video or too far ahead are paused (CHALLENGES & EXPERIMENTS, LEONIDA LIFE & DETAILS, MAP & SECRET DISCOVERIES, RACING & VEHICLES, VIRAL MOMENTS & CHAOS); approved footage only for paused pillars",
    "error": null
   },
@@ -65,32 +65,32 @@
   "radar.yml": {
    "name": "Discovery radar",
    "health": "ok",
-   "age_h": 0.8,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47794791032"
+   "age_h": 0.5,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47812375526"
   },
   "engine.yml": {
    "name": "Ingest and analysis",
    "health": "ok",
-   "age_h": 1.1,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47790975333"
+   "age_h": 1.0,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47808048173"
   },
   "backup.yml": {
    "name": "Database backup",
    "health": "ok",
-   "age_h": 6.3,
+   "age_h": 7.9,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47748450391"
   },
   "post.yml": {
    "name": "Publisher",
    "health": "ok",
-   "age_h": 1.2,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47790697706"
+   "age_h": 0.2,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47815334582"
   },
   "telegram.yml": {
    "name": "Telegram approvals",
    "health": "ok",
-   "age_h": 0.8,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47794264046"
+   "age_h": 0.1,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47816301547"
   }
  },
  "alerts": [
