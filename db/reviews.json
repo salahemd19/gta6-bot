@@ -5942,7 +5942,7 @@
  },
  "VCI-d878f51d19": {
   "verdict": "keep",
-  "action_en": "A pink convertible tumbles off a highway after hitting a truck and ends as a wreck.",
+  "action_en": "Lucia climbs out of her wrecked pink convertible on a highway and falls off the overpass.",
   "hooks_en": [
    "WHAT HAPPENED TO THE PINK CONVERTIBLE?",
    "CAN THIS PINK CAR SURVIVE THE TRUCK?",
@@ -5956,7 +5956,7 @@
   ],
   "voice": "streamer",
   "focus_x": 0.5,
-  "title_en": "Pink Convertible Wrecks on the Highway",
+  "title_en": "Lucia Falls Off a Highway Overpass",
   "risk": {
    "weapons": false,
    "gunfire": false,
@@ -5966,7 +5966,7 @@
    "explosion": true,
    "fight_or_crime": false
   },
-  "by": "Cloud Claude review 2026-12-07"
+  "by": "Cloud Claude review 2026-12-07; title corrected by owner 2026-12-07"
  },
  "VCI-9a231881e2": {
   "verdict": "keep",

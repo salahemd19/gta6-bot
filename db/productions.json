@@ -3360,5 +3360,165 @@
     "volume_db": -16.5
    }
   }
+ },
+ {
+  "id": "vci-20261207-214637",
+  "created": "2026-12-07T21:46:38+00:00",
+  "template": "raw",
+  "format": "raw",
+  "category": "VIRAL MOMENTS & CHAOS",
+  "duration_s": 11.9,
+  "hook": "Pickup Flips Beside a Yellow Building",
+  "sources": [
+   {
+    "content_id": "VCI-369248c6c0",
+    "creator": "vargskelethor",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/vargskelethor/clip/ShortCharmingClamTwitchRPG-AhEeAl29zxJaJmGx",
+    "rights": "credited_third_party",
+    "start": 5.6,
+    "end": 17.5,
+    "at": 0.0,
+    "len": 11.9,
+    "height": 1080,
+    "dhash": "f0a8b0980cd0f070",
+    "rank": null
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 33,
+  "qc": {
+   "youtube": "warn",
+   "tiktok": "warn"
+  },
+  "copy": {
+   "youtube": {
+    "title": "GTA 6 Gameplay – Pickup Flips Beside a Yellow Building [60FPS]",
+    "description": "A pickup rolls over beside a yellow building and the driver climbs out.\n\nGameplay: vargskelethor on Twitch – https://www.twitch.tv/vargskelethor/clip/ShortCharmingClamTwitchRPG-AhEeAl29zxJaJmGx\n\n#GTA6 #GrandTheftAuto6 #Shorts #GTA6Gameplay"
+   },
+   "tiktok": {
+    "caption": "GTA 6 Gameplay – Pickup Flips Beside a Yellow Building [60FPS] 🎥 vargskelethor (Twitch) #GTA6 #GTA6Gameplay #GrandTheftAuto6"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -16.5
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -16.5
+   }
+  }
+ },
+ {
+  "id": "vci-20261207-214726",
+  "created": "2026-12-07T21:47:27+00:00",
+  "template": "raw",
+  "format": "raw",
+  "category": "VIRAL MOMENTS & CHAOS",
+  "duration_s": 12.5,
+  "hook": "Lucia Falls Off a Highway Overpass",
+  "sources": [
+   {
+    "content_id": "VCI-d878f51d19",
+    "creator": "missmikkaa",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/missmikkaa/clip/GrotesqueGenerousClamJebaited-Wzt7VpTnfA-v_Wjm",
+    "rights": "credited_third_party",
+    "start": 29.0,
+    "end": 41.5,
+    "at": 0.0,
+    "len": 12.5,
+    "height": 1080,
+    "dhash": "37f7efedededec8c",
+    "rank": null
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 39,
+  "qc": {
+   "youtube": "warn",
+   "tiktok": "warn"
+  },
+  "copy": {
+   "youtube": {
+    "title": "GTA 6 Gameplay – Lucia Falls Off a Highway Overpass [60FPS]",
+    "description": "Lucia climbs out of her wrecked pink convertible on a highway and falls off the overpass.\n\nGameplay: missmikkaa on Twitch – https://www.twitch.tv/missmikkaa/clip/GrotesqueGenerousClamJebaited-Wzt7VpTnfA-v_Wjm\n\n#GTA6 #GrandTheftAuto6 #Shorts #GTA6Gameplay"
+   },
+   "tiktok": {
+    "caption": "GTA 6 Gameplay – Lucia Falls Off a Highway Overpass [60FPS] 🎥 missmikkaa (Twitch) #GTA6 #GTA6Gameplay #GrandTheftAuto6"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -16.5
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -16.5
+   }
+  }
  }
 ]
