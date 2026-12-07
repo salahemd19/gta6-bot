@@ -97,6 +97,9 @@ def job_produce():
         st = [str(i.get(p, "")) for p in P.PLATFORMS]
         if all(x.startswith(("rejected", "retired", "deleted")) for x in st):
             continue
+        # owner, 7 Dec: the pillar count restarts with the raw style; older formats no longer pause or balance anything
+        if conf.get("format") == "raw" and i.get("type") != "raw":
+            continue
         cat = i.get("category") or i.get("type")
         seen[cat] = seen.get(cat, 0) + 1
         if not any(x.startswith("posted") for x in st):  # made but not out yet (awaiting approval, scheduled, ...)
