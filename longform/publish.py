@@ -170,6 +170,24 @@ def upload(pid, video, i_am_the_owner=False):
     return {"uploaded": True, "video_id": vid, "privacy": "private", "thumbnail": thumb}
 
 
+def set_thumbnail(pid):
+    """Replace the thumbnail of an already uploaded video with the package's current one (privacy unchanged)."""
+    import requests  # noqa: PLC0415
+    import sys
+    p = C.project(pid)
+    pkg = C.read(C.folder(pid) / "package.json")
+    if not p.get("youtube_id") or not pkg.get("thumbnail"):
+        return {"set": False, "why": "no youtube_id or no thumbnail"}
+    sys.path.insert(0, str(C.ROOT / "bot"))
+    import yt  # noqa: PLC0415
+    _local_credentials()
+    with open(C.ROOT / pkg["thumbnail"], "rb") as f:
+        r = requests.post(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={p['youtube_id']}",
+                          data=f, timeout=120,
+                          headers={"Authorization": f"Bearer {yt.access_token()}", "Content-Type": "image/png"})
+    return {"set": r.ok, "status": r.status_code, "thumbnail": pkg["thumbnail"]}
+
+
 def confirm(pid):
     """Publication confirmation: reads the video's status through the existing read helper (no write)."""
     p = C.project(pid)

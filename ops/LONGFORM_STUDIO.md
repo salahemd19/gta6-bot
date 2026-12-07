@@ -168,3 +168,17 @@ FOOTAGE_NEEDED; `studio approve` refuses it. The render is an ANIMATIC (cards + 
 - Hugging Face hub check fails on this PC's SSL; whisper runs offline from the cached model (HF_HUB_OFFLINE=1)
 - faster-whisper's own decoder breaks on the installed PyAV; audio is decoded with ffmpeg instead
 - The viral song database is commercial chart music: shown only as a reference, never recommended for long-form
+
+## lf001 launch pass with the 11 yt-* skills (7 Dec 2026)
+
+- Uploaded PRIVATE as hWbWixBlzdM. Thumbnail swapped to T4 (store alligator zoomed so it survives at feed size; T1's
+  alligator vanished at 246 px). `publish.set_thumbnail(pid)` replaces a thumbnail without touching privacy.
+- yt-script: five 11-seconds-first hooks scored 37-41 vs the current 73, so the video was not re-cut.
+- yt-package: title kept ("GTA 6 Has 170 Animals. The Trailers Show 11 Seconds"); "You've Seen 6 of Them" and
+  "Rockstar Hid 2 Alligators" were rejected as inaccurate.
+- yt-edit: narration pauses max 2.0 s, all at beat cuts over footage; nothing to cut.
+- yt-chapters / yt-seo: chapters match the final's pauses; package_ok, all three queries covered.
+- yt-shorts: five new suggestions from the final (db/longform/shorts_suggestions.json); the old ones promised
+  tests that were never filmed and were removed.
+- yt-plan: the Studio export has no views per weekday, so no "best day" is claimed.
+- yt-retention / yt-comment: run 48 h after the video is public (retention export, first comments).

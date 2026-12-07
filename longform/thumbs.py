@@ -44,14 +44,17 @@ def contrast(a, b):
     return (la + 0.05) / (lb + 0.05)
 
 
-def background(frame):
+def background(frame, crop=None, dim=0.35):
+    """crop = (x0, y0, x1, y1) in source pixels: zoom in so the subject survives at feed size."""
     brand = C.cfg()["brand"]
     if frame and Path(frame).exists():
         im = Image.open(frame).convert("RGB")
+        if crop:
+            im = im.crop(tuple(crop))
         r = max(W / im.width, H / im.height)
         im = im.resize((int(im.width * r) + 1, int(im.height * r) + 1)).crop((0, 0, W, H))
         dark = Image.new("RGB", (W, H), hexrgb(brand["bg"]))
-        return Image.blend(im, dark, 0.35), False
+        return Image.blend(im, dark, dim), False
     im = Image.new("RGB", (W, H), hexrgb(brand["bg"]))
     d = ImageDraw.Draw(im)
     for y in range(H):  # night-swamp gradient
@@ -63,7 +66,7 @@ def background(frame):
 def render(concept, out_dir):
     brand = C.cfg()["brand"]
     accent = hexrgb(brand[concept.get("accent", "cyan")])
-    im, mock = background(concept.get("frame"))
+    im, mock = background(concept.get("frame"), concept.get("crop"), concept.get("dim", 0.35))
     d = ImageDraw.Draw(im, "RGBA")
     # vignette
     v = Image.new("L", (W, H), 0)

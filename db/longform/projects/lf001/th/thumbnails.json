@@ -68,6 +68,30 @@
     60
    ],
    "brief": "Pool alligator; the in-game post caption at the bottom stays readable as proof it is not gameplay."
+  },
+  {
+   "id": "T4",
+   "pairs_with": "GTA 6 Has 170 Animals. The Trailers Show 11 Seconds",
+   "words": "WE COUNTED",
+   "lines": [
+    "WE",
+    "COUNTED"
+   ],
+   "accent": "cyan",
+   "frame": "db/longform/projects/lf001/th/frames/store_gator_t4.jpg",
+   "dim": 0.15,
+   "focal": "store alligator (Rockstar Trailer 1, 0:47), zoomed so it survives at feed size",
+   "focal_box": [
+    585,
+    262,
+    505,
+    260
+   ],
+   "text_xy": [
+    40,
+    150
+   ],
+   "brief": "T1 reframed: zoomed on the alligator, left side shaded for the words. Frame credited Rockstar Games."
   }
  ],
  "renders": [
@@ -104,6 +128,18 @@
    "text_contrast": [
     16.01,
     10.36
+   ],
+   "contrast_ok": true
+  },
+  {
+   "id": "T4",
+   "file": "db\\longform\\projects\\lf001\\th\\thumb_T4.png",
+   "feed_preview": "db\\longform\\projects\\lf001\\th\\thumb_T4_feed.png",
+   "mockup": false,
+   "words": 2,
+   "text_contrast": [
+    15.74,
+    5.65
    ],
    "contrast_ok": true
   }
