@@ -4256,10 +4256,14 @@
   "score": 0,
   "render_seconds": 101,
   "slot": "2026-12-07T21:15:19+00:00",
-  "youtube": "awaiting approval",
-  "tiktok": "awaiting approval",
+  "youtube": "scheduled 2026-12-09T20:15+00:00",
+  "tiktok": "scheduled 2026-12-09T20:15+00:00",
   "issue": 55,
-  "tg": 67
+  "tg": 67,
+  "slot_youtube": "2026-12-09T20:15+00:00",
+  "slot_tiktok": "2026-12-09T20:15+00:00",
+  "tiktok_buffer_id": "6b17300ff5e9608a665de491",
+  "youtube_buffer_id": "6b17300fdc4f52f308de348b"
  },
  {
   "id": "vci-20261207-211711",
@@ -4339,10 +4343,14 @@
   "score": 0,
   "render_seconds": 61,
   "slot": "2026-12-07T21:17:11+00:00",
-  "youtube": "awaiting approval",
-  "tiktok": "awaiting approval",
+  "youtube": "scheduled 2026-12-08T20:15+00:00",
+  "tiktok": "scheduled 2026-12-08T20:15+00:00",
   "issue": 56,
-  "tg": 68
+  "tg": 68,
+  "slot_youtube": "2026-12-08T20:15+00:00",
+  "slot_tiktok": "2026-12-08T20:15+00:00",
+  "tiktok_buffer_id": "6b17300b1e5c7f60b3f44f72",
+  "youtube_buffer_id": "6b17300cf5e9608a665de3c3"
  },
  {
   "id": "vci-20261207-214637",
@@ -4422,9 +4430,13 @@
   "score": 0,
   "render_seconds": 33,
   "slot": "2026-12-07T21:46:38+00:00",
-  "youtube": "awaiting approval",
-  "tiktok": "awaiting approval",
-  "issue": 57
+  "youtube": "scheduled 2026-12-09T12:45+00:00",
+  "tiktok": "scheduled 2026-12-09T12:45+00:00",
+  "issue": 57,
+  "slot_youtube": "2026-12-09T12:45+00:00",
+  "slot_tiktok": "2026-12-09T12:45+00:00",
+  "tiktok_buffer_id": "6b17300ddc4f52f308de2c11",
+  "youtube_buffer_id": "6b17300e1e5c7f60b3f4512e"
  },
  {
   "id": "vci-20261207-214726",
@@ -4504,8 +4516,12 @@
   "score": 0,
   "render_seconds": 39,
   "slot": "2026-12-07T21:47:27+00:00",
-  "youtube": "awaiting approval",
-  "tiktok": "awaiting approval",
-  "issue": 58
+  "youtube": "scheduled 2026-12-08T12:45+00:00",
+  "tiktok": "scheduled 2026-12-08T12:45+00:00",
+  "issue": 58,
+  "slot_youtube": "2026-12-08T12:45+00:00",
+  "slot_tiktok": "2026-12-08T12:45+00:00",
+  "tiktok_buffer_id": "6b173009f5e9608a665ddba3",
+  "youtube_buffer_id": "6b17300a1e5c7f60b3f44f30"
  }
 ]
