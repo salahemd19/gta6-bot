@@ -2,8 +2,8 @@
  "jobs": {
   "approvals": {
    "failures": 0,
-   "last_ok": "2026-12-07T22:14:50+00:00",
-   "result": "owner decisions applied",
+   "last_ok": "2026-12-07T22:16:47+00:00",
+   "result": "no new decision",
    "error": null
   },
   "produce": {
@@ -77,7 +77,7 @@
   "backup.yml": {
    "name": "Database backup",
    "health": "ok",
-   "age_h": 17.9,
+   "age_h": 18.0,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47748450391"
   },
   "post.yml": {
@@ -89,7 +89,7 @@
   "telegram.yml": {
    "name": "Telegram approvals",
    "health": "ok",
-   "age_h": 0.6,
+   "age_h": 0.7,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47924928054"
   }
  },
