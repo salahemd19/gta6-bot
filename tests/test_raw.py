@@ -48,6 +48,12 @@ class RawFormat(unittest.TestCase):
             self.assertTrue(raw.needs_check({"verdict": "keep"}))
             self.assertFalse(raw.needs_check({"verdict": "keep", "clean": True}))
 
+    def test_ocr_noise_is_not_dialogue(self):
+        for junk in (">", "I", "> |", "ll", "OK"):
+            self.assertFalse(raw.is_dialogue(junk), junk)
+        self.assertTrue(raw.is_dialogue("Lucia: Get in the car."))
+        self.assertTrue(raw.is_dialogue("Hey, what's up?"))
+
 
 if __name__ == "__main__":
     unittest.main()

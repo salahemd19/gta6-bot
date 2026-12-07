@@ -15,6 +15,7 @@ import argparse
 import datetime as dt
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -190,7 +191,13 @@ def lines_for(f, subs, s, w, h, total):
             out.append([start, end, best])
             if i:
                 out[-2][1] = start
-    return [(round(a, 2), round(b, 2), t) for a, b, t in out]
+    # bright shoes, shirts or road marks read as ">" or "I": only real dialogue (two words, letters) is hidden and redrawn
+    return [(round(a, 2), round(b, 2), t) for a, b, t in out if is_dialogue(t)]
+
+
+def is_dialogue(text):
+    words = re.findall(r"[A-Za-z']{2,}", text or "")
+    return len(words) >= 2 and sum(len(x) for x in words) >= 6
 
 
 def styled(text):
