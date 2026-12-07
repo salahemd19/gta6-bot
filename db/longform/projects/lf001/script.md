@@ -45,7 +45,7 @@ Rockstar's figure is more than one hundred and seventy species. More than sixty 
 
 ### 00:45 - beat 3 (body) - How we counted
 
-[ON SCREEN: Contact-sheet grid of trailer frames scrolling past; three label cards slide in: CONFIRMED (cyan), COMMUNITY DISCOVERY (magenta), UNVERIFIED (amber).]
+[ON SCREEN: Wall of 12 real frames from the four official videos (credited), the counting rule, the three label chips.]
 [TEXT: 2 FRAMES A SECOND]  [MUSIC: tension-low]
 
 Here's how we counted. Every video at two frames a second, plus every cut. An animal counts only when it's the subject of the shot. A dot in the sky doesn't count. Then every claim gets a label. Confirmed, when it's in Rockstar's own footage or Rockstar's own words. Community discovery, when a player found it and showed it. Unverified, when the only source is a guide.
@@ -62,21 +62,21 @@ Trailer one, nineteen seconds in. An airboat cuts through a golden marsh, with a
 [ON SCREEN: The pool alligator shot (credited Rockstar Games), then a tag 'IN-GAME SOCIAL POST, NOT GAMEPLAY - 0:42 - 1.5 s'.]
 [TEXT: 0:42 - 1.5 s - NOT GAMEPLAY]  [MUSIC: swamp-pulse]
 
-Forty-two seconds in, an alligator is pulled out of a backyard pool. Look at the frame. This isn't gameplay. It's a post on the game's own social feed, warning people to check the pool before a party. About a second and a half.
+Forty-two seconds in, an alligator is pulled out of a backyard pool. Look at the frame. This isn't gameplay. It's a post on the game's own social feed, warning people to check the pool before a party. It's on screen for about a second and a half.
 
 ### 02:03 - beat 6 (body) - Trailer 1: the marsh and the gators
 
 [ON SCREEN: The store alligator shot (credited Rockstar Games), then a tag 'TRAILER 1 - 0:47 - 1.1 s'.]
 [TEXT: 0:47 - 1.1 s]  [MUSIC: swamp-pulse]
 
-Five seconds later, the shot this video opened on. A security camera, a convenience store, and an alligator walking in. Just over one second. That's alligators in three of Trailer one's four animal shots.
+Five seconds later, the shot this video opened on. A security camera, a convenience store, and an alligator walking in, on screen for just over one second. That's alligators in three of Trailer one's four animal shots.
 
 ### 02:21 - beat 7 (body) - The iguana
 
 [ON SCREEN: The iguana shot (credited Rockstar Games), tag 'LAUNCH TRAILER - 0:20 - 1.2 s'. Then a three-row checklist: IGUANA (cyan, in official footage) / CANE TOAD (magenta, guide only) / MACAQUE (magenta, guide only). Source line: FWC non-native species list.]
 [TEXT: 1 OF 3 ON SCREEN]  [MUSIC: curious-pluck]
 
-The launch trailer adds one more. Twenty seconds in, a green iguana crosses the road. About a second. That one matters. Green iguanas are a real invasive species in Florida, along with cane toads and rhesus macaques. A community guide says Leonida has all three in the wild. The iguana is now in Rockstar's own footage. The cane toads and the macaques are not, in any of the four videos. So that claim stays a community discovery, with one of its three animals on Rockstar's screen.
+The launch trailer adds one more. Twenty seconds in, a green iguana crosses the road, on screen for about a second. That one matters. Green iguanas are a real invasive species in Florida, along with cane toads and macaque monkeys. A community guide says Leonida has all three in the wild. The iguana is now in Rockstar's own footage. The cane toads and the macaques are not, in any of the four videos. So that claim stays a community discovery, with one of its three animals on Rockstar's screen.
 
 ### 02:59 - beat 8 (body) - Trailer 2: the seagulls
 
@@ -94,41 +94,41 @@ So here's what the proof actually says. Four videos, six minutes and seventeen s
 
 ### 03:53 - beat 10 (body) - What no trailer shows
 
-[ON SCREEN: Swamp and Keys atmosphere from the trailers, each credited 'atmosphere, not the claim'. Four amber UNVERIFIED tags stack on the right, one per claim, with the source name under each.]
+[ON SCREEN: Swamp atmosphere clips (credited 'atmosphere, not the claim'), then a board: the four claims, each with its source and an UNVERIFIED chip.]
 [TEXT: 4 CLAIMS - UNVERIFIED]  [MUSIC: tension-rise]
 
 Which means every other animal claim you've read comes from somewhere else. Four of the most repeated: alligators attack you if you swim next to them. A black panther can be hunted. A unique alligator lives on the islands of Buckskin Swamp. And pristine pelts need a clean kill with the right weapon. None of the four is in Rockstar's videos. Each comes from guides, and one of those guides marks its own entry unconfirmed. Until someone shows it on video, all four stay unverified.
 
 ### 04:29 - beat 11 (body) - What no trailer shows
 
-[ON SCREEN: Credit card: 'Original discovery: The Mesocosm - Raccoon Iguana Fight' with the channel name large. No frames from their video.]
+[ON SCREEN: Credit board: 'Original discovery: THE MESOCOSM', what they filmed, link in the description, no footage reused.]
 [TEXT: COMMUNITY DISCOVERY]  [MUSIC: curious-pluck]
 
 One claim does have video behind it. A player channel, The Mesocosm, filmed a raccoon fighting an iguana. That's a community discovery: real footage, from a player, not from Rockstar. We haven't reused it. The link is in the description.
 
 ### 04:49 - beat 12 (body) - What no trailer shows
 
-[ON SCREEN: Three-part checklist: DEER / VANISH / TREE, each stamped UNVERIFIED in amber. Source line: one guide; folklore reference.]
+[ON SCREEN: Board over a dimmed marsh frame (atmosphere): EATS A DEER / VANISHES WHEN CHASED / TREES THAT KNOCK YOU OUT, each UNVERIFIED; source line.]
 [TEXT: SKUNK APE - UNVERIFIED]  [MUSIC: mystery-drone]
 
 And the strangest one. In real Florida, the skunk ape is folklore, a swamp Bigfoot. One guide says Leonida has it near Cottonmouth Lake. It eats a deer, it vanishes when you chase it, and a structure of trees nearby knocks you out. One source, three claims, and no video we could check. Unverified, all three parts.
 
 ### 05:15 - beat 13 (payoff) - The scoreboard
 
-[ON SCREEN: Scoreboard: three colour-coded columns (CONFIRMED / COMMUNITY DISCOVERY / UNVERIFIED), rows appear one by one.]
+[ON SCREEN: Scoreboard: three colour-coded columns - CONFIRMED / COMMUNITY / UNVERIFIED - with every item.]
 [TEXT: THE SCOREBOARD]  [MUSIC: resolve]
 
 The scoreboard. Confirmed in Rockstar's own footage: flamingos, white wading birds, alligators in three shots, two seagulls and one iguana. Community discovery: the raccoon fight, and the cane toads and macaques. Unverified: the swimmer attacks, the black panther, the unique alligator, the pelts and the skunk ape. If we missed a frame, tell us.
 
 ### 05:43 - beat 14 (close) - The scoreboard
 
-[ON SCREEN: End screen: next video slot (left), subscribe (right). Blank tile labelled 'YOUR CLIP?'.]
+[ON SCREEN: End screen: 'YOUR CLIP?', two empty frames for YouTube's end-screen elements (next video, subscribe).]
 [TEXT: YOUR CLIP?]  [MUSIC: resolve]
 
 If you've filmed one of these animals, send us the clip and where you found it. The best ones get checked frame by frame in the next video, with your name on screen.
 
 ## Checks
 
-- spoken words: 778 -> 05:11 of narration at 150 wpm; planned cut 05:58
+- spoken words: 788 -> 05:15 of narration at 150 wpm; planned cut 05:58
 - validation: OK
 - open [RESULT] slots: 0 (cannot be approved until filled from capture)
