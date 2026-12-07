@@ -44,3 +44,11 @@ video. These go through the Short-Form Studio's own upload; they are not in `que
   the first check is the 0:00-0:30 drop (hook scored 73).
 - Triage comments; clips people send are leads for the next frame-check video.
 - CTR under 4 % after 48 h: swap to thumbnail T2 ("SPOT THEM?", the flamingo frame) and compare.
+
+## Repackage, 7 Dec 2026 (~23:30 UTC)
+
+- Thumbnail T6 ("SPOT THEM?", flamingo marsh, two hidden alligators ringed) set on gx-kdSre8fg through
+  `thumbnails.set` (200), checked on i.ytimg.com. Built by `db/longform/projects/lf001/th/build_thumbs_v2.py`.
+- New title "GTA 6 Has 170 Animals. Rockstar Showed You 11 Seconds" is in package.json; the owner changes it in
+  Studio by hand (the API login has no `videos.update` scope).
+- Compare CTR in Studio after 24 h against the first day under T4.

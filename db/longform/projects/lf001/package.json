@@ -1,8 +1,25 @@
 {
  "id": "lf001",
- "at": "2026-12-07T21:16:40+00:00",
- "title": "GTA 6 Has 170 Animals. The Trailers Show 11 Seconds",
+ "at": "2026-12-07T22:33:03+00:00",
+ "title": "GTA 6 Has 170 Animals. Rockstar Showed You 11 Seconds",
  "title_options": [
+  {
+   "title": "GTA 6 Has 170 Animals. Rockstar Showed You 11 Seconds",
+   "chars": 53,
+   "score": 100,
+   "issues": [
+    [
+     "mobile",
+     "a mobile feed shows about \"GTA 6 Has 170 Animals. Rockstar Showed...\" - check the subject survives"
+    ]
+   ],
+   "good": [
+    "53 characters, inside the 60-character desktop cut",
+    "1 all-caps word for emphasis",
+    "carries a concrete figure (6, 170, 11)",
+    "thumbnail and title carry different words"
+   ]
+  },
   {
    "title": "GTA 6 Has 170 Animals. The Trailers Show 11 Seconds",
    "chars": 51,
@@ -38,6 +55,40 @@
    ]
   },
   {
+   "title": "We Counted Every Animal in GTA 6's Trailers",
+   "chars": 43,
+   "score": 100,
+   "issues": [
+    [
+     "mobile",
+     "a mobile feed shows about \"We Counted Every Animal in GTA 6's...\" - check the subject survives"
+    ]
+   ],
+   "good": [
+    "43 characters, inside the 60-character desktop cut",
+    "1 all-caps word for emphasis",
+    "carries a concrete figure (6)",
+    "thumbnail and title carry different words"
+   ]
+  },
+  {
+   "title": "GTA 6 Animals: We Checked Every Trailer Frame",
+   "chars": 45,
+   "score": 100,
+   "issues": [
+    [
+     "mobile",
+     "a mobile feed shows about \"GTA 6 Animals: We Checked Every Trailer...\" - check the subject survives"
+    ]
+   ],
+   "good": [
+    "45 characters, inside the 60-character desktop cut",
+    "1 all-caps word for emphasis",
+    "carries a concrete figure (6)",
+    "thumbnail and title carry different words"
+   ]
+  },
+  {
    "title": "The GTA 6 Black Panther Isn't in Any Trailer",
    "chars": 44,
    "score": 100,
@@ -52,46 +103,6 @@
     "1 all-caps word for emphasis",
     "carries a concrete figure (6)",
     "thumbnail and title carry different words"
-   ]
-  },
-  {
-   "title": "We Counted Every Animal in GTA 6's Trailers",
-   "chars": 43,
-   "score": 84,
-   "issues": [
-    [
-     "mobile",
-     "a mobile feed shows about \"We Counted Every Animal in GTA 6's...\" - check the subject survives"
-    ],
-    [
-     "duplicate",
-     "thumbnail repeats the title on counted, we - the thumbnail should say what the title does not"
-    ]
-   ],
-   "good": [
-    "43 characters, inside the 60-character desktop cut",
-    "1 all-caps word for emphasis",
-    "carries a concrete figure (6)"
-   ]
-  },
-  {
-   "title": "GTA 6 Animals: We Checked Every Trailer Frame",
-   "chars": 45,
-   "score": 84,
-   "issues": [
-    [
-     "mobile",
-     "a mobile feed shows about \"GTA 6 Animals: We Checked Every Trailer...\" - check the subject survives"
-    ],
-    [
-     "duplicate",
-     "thumbnail repeats the title on we - the thumbnail should say what the title does not"
-    ]
-   ],
-   "good": [
-    "45 characters, inside the 60-character desktop cut",
-    "1 all-caps word for emphasis",
-    "carries a concrete figure (6)"
    ]
   }
  ],
@@ -154,7 +165,7 @@
   "GTA 6 iguana"
  ],
  "playlist": "GTA 6 Experiments",
- "thumbnail": "db/longform/projects/lf001/th/thumb_T4.png",
+ "thumbnail": "db/longform/projects/lf001/th/thumb_T6.png",
  "category_id": "20",
  "privacy_on_upload": "private",
  "made_for_kids": false,
