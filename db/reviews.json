@@ -8802,5 +8802,95 @@
   "verdict": "reject",
   "reason": "Not a clear standalone moment: calm, menu, facecam, cutscene, violent, sexual, not GTA 6 or unreadable.",
   "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-30b6130bd6": {
+  "verdict": "reject",
+  "reason": "not clean: streamer facecam in corner",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-bcf31d3f21": {
+  "verdict": "reject",
+  "reason": "not clean: streamer facecam, chat and alerts",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-7b48e9ced9": {
+  "verdict": "reject",
+  "reason": "not clean: facecam avatar overlay",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-e6e4499e65": {
+  "verdict": "reject",
+  "reason": "not clean: facecam and streamer frame",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-c9868b7f97": {
+  "verdict": "reject",
+  "reason": "not clean: facecam, chat and menu screen",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-7b952396b2": {
+  "verdict": "reject",
+  "reason": "not clean: chat overlay, then menu/load screen",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-179a76f73c": {
+  "verdict": "reject",
+  "reason": "not clean: facecam, chat and objective bar",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-5b6e0e2350": {
+  "verdict": "reject",
+  "reason": "not clean: streamer avatar and sub banner; dark",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-16aabf4e88": {
+  "verdict": "reject",
+  "reason": "not clean: facecam; streamer talk",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-893af18476": {
+  "verdict": "reject",
+  "reason": "not GTA 6 footage (modded night city)",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-4cf7a0be2c": {
+  "verdict": "reject",
+  "reason": "not clean: facecam and chat",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-8de7c33eda": {
+  "verdict": "reject",
+  "reason": "streamer talk over whole clip (non-game language subtitles)",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-05685dc6b9": {
+  "verdict": "keep",
+  "action_en": "A man tumbles out of a truck bed at a gas station and crawls across the road.",
+  "hooks_en": [
+   "WHAT HAPPENED AT THE GAS PUMP?",
+   "WHY IS HE CRAWLING FROM THAT TRUCK?",
+   "CAN HE SURVIVE THIS GAS STATION?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 5,
+  "window": [
+   33.0,
+   44.0
+  ],
+  "clean": true,
+  "voice": "game",
+  "focus_x": 0.5,
+  "title_en": "Man Tumbles Out of a Truck at a Gas Station",
+  "risk": {
+   "weapons": true,
+   "gunfire": false,
+   "blood": true,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": true,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-07"
  }
 }

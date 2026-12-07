@@ -1128120,8 +1128120,8 @@
   "duration": 43.4,
   "created_at": "2026-12-04T10:51:37Z",
   "discovered_at": "2026-12-05T05:58:05+00:00",
-  "status": "analysed",
-  "authenticity": "unchecked",
+  "status": "rejected_review",
+  "authenticity": "not_gta6",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -1128150,8 +1128150,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-07T08:11:02+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-07T10:39:55+00:00",
   "seen_at": "2026-12-07T09:55:05+00:00",
   "radar": {
    "momentum": 1.2,
@@ -1128388,7 +1128388,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-07T08:04:23+00:00",
-  "viral_potential": 7.58
+  "viral_potential": 7.58,
+  "manual_state": true
  },
  "tw-CulturedPreciousPeanutNotLikeThis-ba6jjauJIcAbdGHe": {
   "id": "tw-CulturedPreciousPeanutNotLikeThis-ba6jjauJIcAbdGHe",
@@ -1134750,7 +1134751,7 @@
   "duration": 17,
   "created_at": "2026-12-04T15:34:48Z",
   "discovered_at": "2026-12-05T05:58:05+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1134780,8 +1134781,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-07T06:14:24+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-07T10:39:55+00:00",
   "seen_at": "2026-12-07T09:55:05+00:00",
   "radar": {
    "momentum": 1.1,
@@ -1134924,7 +1134925,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-07T06:13:16+00:00",
-  "viral_potential": 7.66
+  "viral_potential": 7.66,
+  "manual_state": true
  },
  "tw-EnchantingPrettiestPassionfruitSuperVinlin-Bh56dCM0qiQk4Ajo": {
   "id": "tw-EnchantingPrettiestPassionfruitSuperVinlin-Bh56dCM0qiQk4Ajo",
@@ -1386261,7 +1386263,7 @@
   "duration": 30,
   "created_at": "2026-12-04T18:14:44Z",
   "discovered_at": "2026-12-05T10:33:37+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1386291,8 +1386293,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-07T06:14:24+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-07T10:39:55+00:00",
   "seen_at": "2026-12-07T09:55:05+00:00",
   "radar": {
    "momentum": 1.1,
@@ -1386437,7 +1386439,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-07T06:13:55+00:00",
-  "viral_potential": 7.58
+  "viral_potential": 7.58,
+  "manual_state": true
  },
  "tw-SmokyMiniatureHawkNerfBlueBlaster-rh5iudEfuAVmgss4": {
   "id": "tw-SmokyMiniatureHawkNerfBlueBlaster-rh5iudEfuAVmgss4",
@@ -1483457,7 +1483460,7 @@
   "duration": 30,
   "created_at": "2026-12-03T19:18:02Z",
   "discovered_at": "2026-12-05T18:54:50+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1483487,8 +1483490,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-07T08:11:02+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-07T10:39:55+00:00",
   "seen_at": "2026-12-07T09:55:05+00:00",
   "radar": {
    "momentum": 1.4,
@@ -1483681,7 +1483684,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-07T08:05:51+00:00",
-  "viral_potential": 8.19
+  "viral_potential": 8.19,
+  "manual_state": true
  },
  "tw-GeniusBlindingDaikonKappaPride-tqTP0rJwNkip0AyO": {
   "id": "tw-GeniusBlindingDaikonKappaPride-tqTP0rJwNkip0AyO",
@@ -1699115,7 +1699119,7 @@
   "duration": 21.9,
   "created_at": "2026-12-05T22:04:09Z",
   "discovered_at": "2026-12-06T18:52:54+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1699145,8 +1699149,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-06T21:43:16+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-07T10:39:55+00:00",
   "seen_at": "2026-12-07T09:55:05+00:00",
   "radar": {
    "momentum": 1.7,
@@ -1699309,7 +1699313,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-06T21:09:14+00:00",
-  "viral_potential": 7.54
+  "viral_potential": 7.54,
+  "manual_state": true
  },
  "tw-TacitRelievedWatermelonSaltBae-Bj6rbtIyFLyHdk8d": {
   "id": "tw-TacitRelievedWatermelonSaltBae-Bj6rbtIyFLyHdk8d",
@@ -1760564,7 +1760569,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-07T00:25:36+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1760611,8 +1760616,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-07T02:02:55+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-07T10:39:55+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 26.5,
@@ -1760751,7 +1760756,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-07T01:14:49+00:00",
-  "viral_potential": 6.5
+  "viral_potential": 6.5,
+  "manual_state": true
  },
  "clip_01M96W2PQ8MQG7TC4Q00VVKQKE": {
   "id": "clip_01M96W2PQ8MQG7TC4Q00VVKQKE",
@@ -1787603,7 +1787609,7 @@
   "duration": 60,
   "created_at": "2026-12-06T22:41:55Z",
   "discovered_at": "2026-12-07T03:00:23+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1787633,8 +1787639,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-07T08:11:02+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-07T10:39:55+00:00",
   "seen_at": "2026-12-07T09:55:05+00:00",
   "radar": {
    "momentum": 4.3,
@@ -1787837,7 +1787843,8 @@
   },
   "analysed_at": "2026-12-07T07:44:00+00:00",
   "viral_potential": 7.69,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "tw-WiseSoftWallabyFUNgineer-6Zq66cvikAy4OII-": {
   "id": "tw-WiseSoftWallabyFUNgineer-6Zq66cvikAy4OII-",
@@ -1788333,7 +1788340,7 @@
   "duration": 60,
   "created_at": "2026-12-06T19:41:31Z",
   "discovered_at": "2026-12-07T03:00:23+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1788363,8 +1788370,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-07T08:11:02+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-07T10:39:55+00:00",
   "seen_at": "2026-12-07T09:55:05+00:00",
   "radar": {
    "momentum": 2.9,
@@ -1788553,7 +1788560,8 @@
   },
   "analysed_at": "2026-12-07T07:48:48+00:00",
   "viral_potential": 7.8,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "tw-FunnyRepleteLionNononoCat-IhXAtni8PZk1lN2Z": {
   "id": "tw-FunnyRepleteLionNononoCat-IhXAtni8PZk1lN2Z",
@@ -1790048,7 +1790056,7 @@
   "duration": 60,
   "created_at": "2026-12-06T03:51:19Z",
   "discovered_at": "2026-12-07T03:00:23+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1790078,8 +1790086,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-07T08:11:02+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-07T10:39:55+00:00",
   "seen_at": "2026-12-07T09:55:05+00:00",
   "radar": {
    "momentum": 1.5,
@@ -1790237,7 +1790245,8 @@
   },
   "analysed_at": "2026-12-07T07:57:56+00:00",
   "viral_potential": 7.73,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "tw-FuriousObservantLaptopMoreCowbell-GhYt4NEJF7n_vEUS": {
   "id": "tw-FuriousObservantLaptopMoreCowbell-GhYt4NEJF7n_vEUS",
@@ -1790442,7 +1790451,7 @@
   "duration": 55.4,
   "created_at": "2026-12-06T20:50:25Z",
   "discovered_at": "2026-12-07T03:00:23+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1790472,8 +1790481,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-07T08:11:02+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-07T10:39:55+00:00",
   "seen_at": "2026-12-07T09:55:05+00:00",
   "radar": {
    "momentum": 3.3,
@@ -1790760,7 +1790769,8 @@
   },
   "analysed_at": "2026-12-07T07:48:16+00:00",
   "viral_potential": 7.9,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "tw-TubularKindWalletWTRuck-CQXRDE9DeGWxXrw1": {
   "id": "tw-TubularKindWalletWTRuck-CQXRDE9DeGWxXrw1",
@@ -1793702,7 +1793712,7 @@
   "duration": 60,
   "created_at": "2026-12-06T23:57:14Z",
   "discovered_at": "2026-12-07T04:50:34+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1793732,8 +1793742,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-07T08:11:02+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-07T10:39:55+00:00",
   "seen_at": "2026-12-07T09:55:05+00:00",
   "radar": {
    "momentum": 3.6,
@@ -1793900,7 +1793910,8 @@
   },
   "analysed_at": "2026-12-07T07:40:13+00:00",
   "viral_potential": 7.05,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "tw-MagnificentTemperedLemurPicoMause-WOfZJZI7ZqkYLnZh": {
   "id": "tw-MagnificentTemperedLemurPicoMause-WOfZJZI7ZqkYLnZh",
@@ -1794189,7 +1794200,7 @@
   "duration": 60,
   "created_at": "2026-12-07T00:02:31Z",
   "discovered_at": "2026-12-07T04:50:34+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1794219,8 +1794230,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-07T08:11:02+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-07T10:39:55+00:00",
   "seen_at": "2026-12-07T09:55:05+00:00",
   "radar": {
    "momentum": 3.7,
@@ -1794428,7 +1794439,8 @@
   },
   "analysed_at": "2026-12-07T07:45:57+00:00",
   "viral_potential": 7.82,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "tw-HonorableLittleGaurPunchTrees-0vsRmSV-LiWySFk1": {
   "id": "tw-HonorableLittleGaurPunchTrees-0vsRmSV-LiWySFk1",
@@ -1795272,7 +1795284,7 @@
   "created_at": "2026-12-06T13:48:38Z",
   "discovered_at": "2026-12-07T04:50:34+00:00",
   "status": "analysed",
-  "authenticity": "unchecked",
+  "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -1795282,7 +1795294,9 @@
   "platform": "twitch",
   "account_url": "",
   "clip_url": "https://www.twitch.tv/vargskelethor/clip/HappyEntertainingYakinikuBlargNaut-DP7uRz5FPoXNJWg-",
-  "authenticity_evidence": [],
+  "authenticity_evidence": [
+   "Frame sheet reviewed 2026-12-07"
+  ],
   "category": "VIRAL MOMENTS & CHAOS",
   "subcategory": "",
   "description": "gas bathtub incident",
@@ -1795302,7 +1795316,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-07T08:11:02+00:00",
+  "updated_at": "2026-12-07T10:39:55+00:00",
   "seen_at": "2026-12-07T09:55:05+00:00",
   "radar": {
    "momentum": 2.4,
@@ -1795349,12 +1795363,12 @@
     "french_relevance": "heuristic",
     "category": "heuristic",
     "source_quality": "measured",
-    "originality": "not_assessed",
-    "storytelling": "not_assessed"
+    "originality": "review",
+    "storytelling": "review"
    },
    "coverage": 0.86,
    "model": "v2.0",
-   "reviewed": false
+   "reviewed": true
   },
   "analysis": {
    "start": 33.0,
@@ -1795492,14 +1795506,14 @@
    "series": "ALERTE LEONIDA",
    "category": "VIRAL MOMENTS & CHAOS",
    "hooks": [
-    "HE SHOULD NEVER HAVE DONE THAT",
-    "IT GOES WRONG IN SECONDS",
-    "WATCH UNTIL THE END"
+    "WHAT HAPPENED AT THE GAS PUMP?",
+    "WHY IS HE CRAWLING FROM THAT TRUCK?",
+    "CAN HE SURVIVE THIS GAS STATION?"
    ],
-   "best_hook": "HE SHOULD NEVER HAVE DONE THAT",
-   "title": "HE SHOULD NEVER HAVE DONE THAT 😱 GTA 6",
-   "description": "A moment spotted live in GTA 6. Creator: @vargskelethor (Twitch).",
-   "caption": "HE SHOULD NEVER HAVE DONE THAT 😱 Rate this moment out of 10 👇 🎥 @vargskelethor #GTA6 #GTAVI #fyp",
+   "best_hook": "WHAT HAPPENED AT THE GAS PUMP?",
+   "title": "WHAT HAPPENED AT THE GAS PUMP? 😱 GTA 6",
+   "description": "A man tumbles out of a truck bed at a gas station and crawls across the road. Creator: @vargskelethor (Twitch).",
+   "caption": "WHAT HAPPENED AT THE GAS PUMP? 😱 Rate this moment out of 10 👇 🎥 @vargskelethor #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "Rate this moment out of 10",
    "editing": [
@@ -1795518,11 +1795532,12 @@
     ],
     "tiktok": []
    },
-   "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
+   "needs_review": null
   },
   "analysed_at": "2026-12-07T07:52:58+00:00",
   "viral_potential": 7.56,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "category_reviewed": true
  },
  "tw-FunnyBigOtterRickroll-F8yMTNps-Qwv-Zwt": {
   "id": "tw-FunnyBigOtterRickroll-F8yMTNps-Qwv-Zwt",
