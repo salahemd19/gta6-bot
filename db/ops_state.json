@@ -2,7 +2,7 @@
  "jobs": {
   "approvals": {
    "failures": 0,
-   "last_ok": "2026-12-07T03:19:11+00:00",
+   "last_ok": "2026-12-07T04:41:57+00:00",
    "result": "no new decision",
    "error": null
   },
@@ -14,13 +14,13 @@
   },
   "calendar": {
    "failures": 0,
-   "last_ok": "2026-12-07T03:19:49+00:00",
+   "last_ok": "2026-12-07T04:42:06+00:00",
    "result": "youtube 0/2 today | tiktok 0/2 today",
    "error": null
   },
   "analytics_collect": {
    "failures": 0,
-   "last_ok": "2026-12-07T03:19:52+00:00",
+   "last_ok": "2026-12-07T04:42:08+00:00",
    "result": "98 YouTube readings; 1 new retention readings (TikTok needs a CSV import)",
    "error": null
   },
@@ -32,25 +32,25 @@
   },
   "reviews": {
    "failures": 0,
-   "last_ok": "2026-12-07T03:19:49+00:00",
-   "result": "no new verdict",
+   "last_ok": "2026-12-07T04:42:06+00:00",
+   "result": "24 verdicts recorded, 0 refused",
    "error": null
   },
   "post_buffer": {
    "failures": 0,
-   "last_ok": "2026-12-07T03:19:50+00:00",
+   "last_ok": "2026-12-07T04:42:07+00:00",
    "result": "scheduled nothing; confirmed nothing",
    "error": null
   },
   "verify_youtube": {
    "failures": 0,
-   "last_ok": "2026-12-07T03:19:50+00:00",
+   "last_ok": "2026-12-07T04:42:07+00:00",
    "result": "nothing to verify",
    "error": null
   },
   "monitor": {
    "failures": 0,
-   "last_ok": "2026-12-07T03:19:52+00:00",
+   "last_ok": "2026-12-07T04:42:08+00:00",
    "result": "0 checks; alerts: none; unexpected state changes: 0",
    "error": null
   },
@@ -65,32 +65,32 @@
   "radar.yml": {
    "name": "Discovery radar",
    "health": "ok",
-   "age_h": 1.3,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47732549887"
+   "age_h": 1.0,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47744197268"
   },
   "engine.yml": {
    "name": "Ingest and analysis",
    "health": "ok",
-   "age_h": 0.3,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47727479903"
+   "age_h": 1.7,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47739277159"
   },
   "backup.yml": {
    "name": "Database backup",
    "health": "ok",
-   "age_h": 23.3,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47606151473"
+   "age_h": 0.4,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47748450391"
   },
   "post.yml": {
    "name": "Publisher",
    "health": "ok",
-   "age_h": 0.7,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47737089925"
+   "age_h": 0.5,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47747478569"
   },
   "telegram.yml": {
    "name": "Telegram approvals",
    "health": "ok",
-   "age_h": 0.4,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47738994323"
+   "age_h": 0.7,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47746387477"
   }
  },
  "alerts": [

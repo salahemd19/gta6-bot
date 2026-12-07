@@ -8487,5 +8487,225 @@
   "verdict": "reject",
   "reason": "facecam/calm, menu, showcase, cutscene, suggestive or unclear action",
   "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-53be66b18b": {
+  "verdict": "reject",
+  "reason": "Not a clear standalone moment: cutscene, calm, dark, unclear, violent or nothing readable.",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-d33bf6129b": {
+  "verdict": "reject",
+  "reason": "Not a clear standalone moment: cutscene, calm, dark, unclear, violent or nothing readable.",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-59a34856b5": {
+  "verdict": "reject",
+  "reason": "Not a clear standalone moment: cutscene, calm, dark, unclear, violent or nothing readable.",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-2c71701d1f": {
+  "verdict": "keep",
+  "action_en": "A player character walks along a swamp bank past several alligators resting in the mud.",
+  "hooks_en": [
+   "WHY WALK PAST THESE GATORS?",
+   "HOW CLOSE CAN YOU GET TO THEM?",
+   "ARE THESE GATORS REALLY ASLEEP?"
+  ],
+  "category": "LEONIDA LIFE & DETAILS",
+  "strength": 6,
+  "window": [
+   6,
+   14
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-58382d9f28": {
+  "verdict": "reject",
+  "reason": "Not a clear standalone moment: cutscene, calm, dark, unclear, violent or nothing readable.",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-05a90d2472": {
+  "verdict": "reject",
+  "reason": "Not a clear standalone moment: cutscene, calm, dark, unclear, violent or nothing readable.",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-8678fdf734": {
+  "verdict": "keep",
+  "action_en": "A white sedan hits a concrete pillar next to a palm tree and its front end crumples.",
+  "hooks_en": [
+   "WHAT DID THIS SEDAN HIT?",
+   "CAN THIS CAR SURVIVE THE PILLAR?",
+   "WHO PARKED A PILLAR HERE?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 6,
+  "window": [
+   10,
+   18
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-c425b30e0d": {
+  "verdict": "reject",
+  "reason": "Not a clear standalone moment: cutscene, calm, dark, unclear, violent or nothing readable.",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-88f2f495cd": {
+  "verdict": "reject",
+  "reason": "Not a clear standalone moment: cutscene, calm, dark, unclear, violent or nothing readable.",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-0c26f8f2c9": {
+  "verdict": "reject",
+  "reason": "Not a clear standalone moment: cutscene, calm, dark, unclear, violent or nothing readable.",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-3485451262": {
+  "verdict": "reject",
+  "reason": "Not a clear standalone moment: cutscene, calm, dark, unclear, violent or nothing readable.",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-dbcd380a62": {
+  "verdict": "reject",
+  "reason": "Not a clear standalone moment: cutscene, calm, dark, unclear, violent or nothing readable.",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-2e62621cef": {
+  "verdict": "keep",
+  "action_en": "A woman carrying a duffel bag is thrown over the street next to a fallen light pole.",
+  "hooks_en": [
+   "WHAT SENT HER FLYING OVER THE STREET?",
+   "THE POLE OR THE CAR: WHICH WON?",
+   "WHY IS THE LIGHT POLE ON THE GROUND?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 5,
+  "window": [
+   3.5,
+   10
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-018f62eb6f": {
+  "verdict": "reject",
+  "reason": "Not a clear standalone moment: cutscene, calm, dark, unclear, violent or nothing readable.",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-3b1249b5e2": {
+  "verdict": "keep",
+  "action_en": "A red convertible drifts through a night street, throwing smoke from its tires.",
+  "hooks_en": [
+   "RED CONVERTIBLE OR THE ROAD: WHO WINS?",
+   "WHAT IS THIS DRIFT ABOUT TO HIT?",
+   "CAN THE CONVERTIBLE HOLD THIS SLIDE?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 6,
+  "window": [
+   3,
+   10
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-c720767043": {
+  "verdict": "reject",
+  "reason": "Not a clear standalone moment: cutscene, calm, dark, unclear, violent or nothing readable.",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-58ce0b687f": {
+  "verdict": "keep",
+  "action_en": "A red off-road buggy tears down a grassy hillside path with walkers on it.",
+  "hooks_en": [
+   "BUGGY OR HILL: WHO GIVES UP FIRST?",
+   "WHAT IS THIS BUGGY DOING ON THE PATH?",
+   "WHERE DOES THIS BUGGY LAND?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 5,
+  "window": [
+   8,
+   15
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-82fcbb6578": {
+  "verdict": "reject",
+  "reason": "Not a clear standalone moment: cutscene, calm, dark, unclear, violent or nothing readable.",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-86bab4c444": {
+  "verdict": "reject",
+  "reason": "Not a clear standalone moment: cutscene, calm, dark, unclear, violent or nothing readable.",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-a3820fafac": {
+  "verdict": "reject",
+  "reason": "Not a clear standalone moment: cutscene, calm, dark, unclear, violent or nothing readable.",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-035336f721": {
+  "verdict": "reject",
+  "reason": "Not a clear standalone moment: cutscene, calm, dark, unclear, violent or nothing readable.",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-ebf1b65709": {
+  "verdict": "reject",
+  "reason": "Not a clear standalone moment: cutscene, calm, dark, unclear, violent or nothing readable.",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-edf136b0e8": {
+  "verdict": "reject",
+  "reason": "Not a clear standalone moment: cutscene, calm, dark, unclear, violent or nothing readable.",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-931c6533c6": {
+  "verdict": "reject",
+  "reason": "Not a clear standalone moment: cutscene, calm, dark, unclear, violent or nothing readable.",
+  "by": "Cloud Claude review 2026-12-07"
  }
 }
