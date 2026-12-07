@@ -8247,5 +8247,245 @@
   "verdict": "reject",
   "reason": "Not clear standalone action: cutscene/calm/talk/menu, nudity, violence on people, or no visible proof.",
   "by": "Cloud Claude review 2026-12-06"
+ },
+ "VCI-30d0ea05cb": {
+  "verdict": "reject",
+  "reason": "facecam/calm, menu, showcase, cutscene, suggestive or unclear action",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-674a72f255": {
+  "verdict": "reject",
+  "reason": "facecam/calm, menu, showcase, cutscene, suggestive or unclear action",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-30b8cc2d02": {
+  "verdict": "keep",
+  "action_en": "A battered car on a highway swerves off the road and a vehicle flips near the palm trees.",
+  "hooks_en": [
+   "WHAT HIT THE CAR ON THE HIGHWAY?",
+   "CAN THIS WRECK STILL DRIVE?",
+   "WHO FLIPPED NEXT TO THE PALMS?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 5,
+  "window": [
+   4.5,
+   11
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-8ac20eda2e": {
+  "verdict": "reject",
+  "reason": "facecam/calm, menu, showcase, cutscene, suggestive or unclear action",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-a26a22e8b8": {
+  "verdict": "keep",
+  "action_en": "A character is swept down a rushing river, tumbling through white water.",
+  "hooks_en": [
+   "CAN HE SURVIVE THE RIVER?",
+   "WHERE DOES THIS CURRENT LEAD?",
+   "THE WATER DID WHAT TO JASON?"
+  ],
+  "category": "LEONIDA LIFE & DETAILS",
+  "strength": 6,
+  "window": [
+   1,
+   8
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-dcc996550d": {
+  "verdict": "reject",
+  "reason": "facecam/calm, menu, showcase, cutscene, suggestive or unclear action",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-156871ad5b": {
+  "verdict": "keep",
+  "action_en": "A silver supercar plunges into a canal and sinks in green water.",
+  "hooks_en": [
+   "WHERE DID THE SUPERCAR GO?",
+   "CAN A SUPERCAR SWIM?",
+   "WHAT IS UNDER THIS CANAL?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 5,
+  "window": [
+   29,
+   37
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-b5930f4e66": {
+  "verdict": "reject",
+  "reason": "facecam/calm, menu, showcase, cutscene, suggestive or unclear action",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-968cbcf6f7": {
+  "verdict": "reject",
+  "reason": "facecam/calm, menu, showcase, cutscene, suggestive or unclear action",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-18c7f869a7": {
+  "verdict": "keep",
+  "action_en": "Two characters jump off a bridge and one opens an orange parachute over a camp.",
+  "hooks_en": [
+   "WILL THE PARACHUTE OPEN?",
+   "WHO JUMPS OFF THE BRIDGE?",
+   "WHAT IS IN THAT CAMP BELOW?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 6,
+  "window": [
+   1,
+   8
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-700fee837a": {
+  "verdict": "reject",
+  "reason": "facecam/calm, menu, showcase, cutscene, suggestive or unclear action",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-55fa8fd256": {
+  "verdict": "reject",
+  "reason": "facecam/calm, menu, showcase, cutscene, suggestive or unclear action",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-5e6a89bbd2": {
+  "verdict": "reject",
+  "reason": "facecam/calm, menu, showcase, cutscene, suggestive or unclear action",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-d901b9479a": {
+  "verdict": "reject",
+  "reason": "facecam/calm, menu, showcase, cutscene, suggestive or unclear action",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-05ea97ad90": {
+  "verdict": "keep",
+  "action_en": "A rider is thrown from a motorbike in a field of grazing cows.",
+  "hooks_en": [
+   "WHY DID THE BIKE STOP IN THE COWS?",
+   "COWS OR BIKE: WHO WINS?",
+   "WHO KNOCKED HIM OFF THE BIKE?"
+  ],
+  "category": "LEONIDA LIFE & DETAILS",
+  "strength": 6,
+  "window": [
+   4,
+   11
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-10d6fbfa16": {
+  "verdict": "reject",
+  "reason": "facecam/calm, menu, showcase, cutscene, suggestive or unclear action",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-676a2ca92c": {
+  "verdict": "reject",
+  "reason": "facecam/calm, menu, showcase, cutscene, suggestive or unclear action",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-bc8331bb0f": {
+  "verdict": "keep",
+  "action_en": "A red plane flies over the coast, then the player skydives and opens an orange parachute above the town.",
+  "hooks_en": [
+   "WHO JUMPED FROM THE RED PLANE?",
+   "CAN HE LAND THIS PARACHUTE?",
+   "WHERE DOES THE PLANE DROP HIM?"
+  ],
+  "category": "MAP & SECRET DISCOVERIES",
+  "strength": 5,
+  "window": [
+   11,
+   17.5
+  ],
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-3eed180967": {
+  "verdict": "reject",
+  "reason": "facecam/calm, menu, showcase, cutscene, suggestive or unclear action",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-73d7cc071b": {
+  "verdict": "reject",
+  "reason": "facecam/calm, menu, showcase, cutscene, suggestive or unclear action",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-a47570e6e0": {
+  "verdict": "reject",
+  "reason": "facecam/calm, menu, showcase, cutscene, suggestive or unclear action",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-1d40741ceb": {
+  "verdict": "reject",
+  "reason": "facecam/calm, menu, showcase, cutscene, suggestive or unclear action",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-6772625570": {
+  "verdict": "reject",
+  "reason": "facecam/calm, menu, showcase, cutscene, suggestive or unclear action",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-f0599d012d": {
+  "verdict": "reject",
+  "reason": "facecam/calm, menu, showcase, cutscene, suggestive or unclear action",
+  "by": "Cloud Claude review 2026-12-07"
  }
 }
