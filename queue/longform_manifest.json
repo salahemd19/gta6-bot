@@ -70,6 +70,41 @@
     }
    ],
    "youtube_id": "hWbWixBlzdM"
+  },
+  {
+   "id": "lf002",
+   "title": "Every animal in GTA 6's trailers vs the real Florida",
+   "pillar": "D",
+   "format": "comparison",
+   "source_idea": "lf-004-leonida-real-florida",
+   "status": "PACKAGED",
+   "history": [
+    {
+     "at": "2026-12-07T20:33:26+00:00",
+     "status": "IDEA",
+     "note": "created"
+    },
+    {
+     "at": "2026-12-07T20:33:26+00:00",
+     "status": "RESEARCHED",
+     "note": "FWC/Audubon/CDC/FWS + dated news, 7 Dec 2026; competitor landscape_20261204"
+    },
+    {
+     "at": "2026-12-07T20:33:26+00:00",
+     "status": "SCORED",
+     "note": "backlog lf-004: 71.5/100 (top remaining idea that needs no gameplay)"
+    },
+    {
+     "at": "2026-12-07T20:35:25+00:00",
+     "status": "SCRIPTED",
+     "note": "script.json validated (603 words, ~4:30); hook A 73 STRONG via hookscore"
+    },
+    {
+     "at": "2026-12-07T20:35:25+00:00",
+     "status": "PACKAGED",
+     "note": "package.json checks passed; title 100/100; thumbnail T1 contrast ok"
+    }
+   ]
   }
  ]
 }

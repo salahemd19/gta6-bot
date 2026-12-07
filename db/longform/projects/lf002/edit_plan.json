@@ -1,0 +1,571 @@
+{
+ "id": "lf002",
+ "at": "2026-12-07T20:35:31+00:00",
+ "frame": "1920x1080 30 fps",
+ "beats": [
+  {
+   "beat": 1,
+   "chapter": "The real numbers",
+   "kind": "hook",
+   "final_cut_target_s": 12,
+   "capture": "Cold open on Rockstar's own animal shots, each credited: the store alligator, the pool alligator, the flamingos, the iguana.",
+   "overlay_text": "GUESS THE NUMBER",
+   "claims": [
+    "F1"
+   ],
+   "transition_in": "cold open, hard cut",
+   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
+   "map": null,
+   "music": {
+    "cue": "tension-low",
+    "track_options": [
+     "ytal-mirror-mirror",
+     "ytal-legend",
+     "ytal-digital-sunlight"
+    ],
+    "brief": "dark ambient, slow pulse, no drums for the first 20 s"
+   },
+   "sfx": [],
+   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
+   "footage_files": [
+    {
+     "file": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_QdBZY2fkU-0_05.mp4",
+     "start": 3.0,
+     "len": 1.5999999999999996,
+     "credit": "Rockstar Games (official video)",
+     "id": "rockstar_QdBZY2fkU-0_05",
+     "crop": null
+    },
+    {
+     "file": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_QdBZY2fkU-0_04.mp4",
+     "start": 6.7,
+     "len": 1.2999999999999998,
+     "credit": "Rockstar Games (official video)",
+     "id": "rockstar_QdBZY2fkU-0_04",
+     "crop": null
+    },
+    {
+     "file": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_QdBZY2fkU-0_02.mp4",
+     "start": 1.0,
+     "len": 2.6,
+     "credit": "Rockstar Games (official video)",
+     "id": "rockstar_QdBZY2fkU-0_02",
+     "crop": null
+    },
+    {
+     "file": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_rz1B4B2yBZY_02.mp4",
+     "start": 0.0,
+     "len": 1.2,
+     "credit": "Rockstar Games (official video)",
+     "id": "rockstar_rz1B4B2yBZY_02",
+     "crop": null
+    }
+   ],
+   "results_open": false
+  },
+  {
+   "beat": 2,
+   "chapter": "The real numbers",
+   "kind": "turn",
+   "final_cut_target_s": 26,
+   "capture": "Board: two columns, LEONIDA (Rockstar's footage) and FLORIDA (dated sources), with the six shot thumbnails on the left.",
+   "overlay_text": "LEONIDA VS FLORIDA",
+   "claims": [
+    "F1"
+   ],
+   "transition_in": "straight cut on action",
+   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
+   "map": null,
+   "music": {
+    "cue": "tension-low",
+    "track_options": [
+     "ytal-mirror-mirror",
+     "ytal-legend",
+     "ytal-digital-sunlight"
+    ],
+    "brief": "dark ambient, slow pulse, no drums for the first 20 s"
+   },
+   "sfx": [],
+   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
+   "footage_files": [],
+   "results_open": false
+  },
+  {
+   "beat": 3,
+   "chapter": "The pool alligator",
+   "kind": "body",
+   "final_cut_target_s": 34,
+   "capture": "Rockstar's pool shot (credited), then the split board: the in-game post on the left, '8,700+ CAPTURED IN 2024' on the right with the source line.",
+   "overlay_text": "8,700+ IN 2024",
+   "claims": [
+    "F1",
+    "R1"
+   ],
+   "transition_in": "chapter card 0.6 s + transition sfx",
+   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
+   "map": null,
+   "music": {
+    "cue": "swamp-pulse",
+    "track_options": [
+     "ytal-digital-sunlight",
+     "ytal-legend",
+     "vci-night-drive"
+    ],
+    "brief": "humid synth pulse, sparse percussion, 80-95 bpm"
+   },
+   "sfx": [
+    "vci-transition"
+   ],
+   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
+   "footage_files": [
+    {
+     "file": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_QdBZY2fkU-0_04.mp4",
+     "start": 6.7,
+     "len": 1.2999999999999998,
+     "credit": "Rockstar Games (official video)",
+     "id": "rockstar_QdBZY2fkU-0_04",
+     "crop": null
+    }
+   ],
+   "results_open": false
+  },
+  {
+   "beat": 4,
+   "chapter": "The store alligator",
+   "kind": "body",
+   "final_cut_target_s": 30,
+   "capture": "Rockstar's CCTV shot (credited), then the split board: the store frame on the left, 'JACKSONVILLE, 2018: A MAN CARRIED ONE IN' on the right with the source line. The 2018 video itself is not shown.",
+   "overlay_text": "JACKSONVILLE, 2018",
+   "claims": [
+    "F1",
+    "R2"
+   ],
+   "transition_in": "chapter card 0.6 s + transition sfx",
+   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
+   "map": null,
+   "music": {
+    "cue": "swamp-pulse",
+    "track_options": [
+     "ytal-digital-sunlight",
+     "ytal-legend",
+     "vci-night-drive"
+    ],
+    "brief": "humid synth pulse, sparse percussion, 80-95 bpm"
+   },
+   "sfx": [
+    "vci-transition"
+   ],
+   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
+   "footage_files": [
+    {
+     "file": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_QdBZY2fkU-0_05.mp4",
+     "start": 3.0,
+     "len": 1.5999999999999996,
+     "credit": "Rockstar Games (official video)",
+     "id": "rockstar_QdBZY2fkU-0_05",
+     "crop": null
+    }
+   ],
+   "results_open": false
+  },
+  {
+   "beat": 5,
+   "chapter": "The flamingos",
+   "kind": "body",
+   "final_cut_target_s": 40,
+   "capture": "Rockstar's flamingo shot (credited), then the split board: the wetland frame on the left, '101 WILD FLAMINGOS - FEB 2024' on the right with Audubon as the source.",
+   "overlay_text": "101 FLAMINGOS",
+   "claims": [
+    "F1",
+    "R3"
+   ],
+   "transition_in": "chapter card 0.6 s + transition sfx",
+   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
+   "map": null,
+   "music": {
+    "cue": "curious-pluck",
+    "track_options": [
+     "ytal-vibe-check",
+     "ytal-comin-wit-it",
+     "ytal-travelling-light"
+    ],
+    "brief": "light plucked synth or marimba, playful but not comic"
+   },
+   "sfx": [
+    "vci-transition"
+   ],
+   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
+   "footage_files": [
+    {
+     "file": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_QdBZY2fkU-0_02.mp4",
+     "start": 1.0,
+     "len": 2.6,
+     "credit": "Rockstar Games (official video)",
+     "id": "rockstar_QdBZY2fkU-0_02",
+     "crop": null
+    }
+   ],
+   "results_open": false
+  },
+  {
+   "beat": 6,
+   "chapter": "The iguana",
+   "kind": "body",
+   "final_cut_target_s": 34,
+   "capture": "Rockstar's iguana shot (credited), then the split board: the iguana frame on the left, '5,195 IN TWO DAYS - FEB 2026' on the right with the FWC release as the source.",
+   "overlay_text": "5,195 IN 2 DAYS",
+   "claims": [
+    "F1",
+    "R4"
+   ],
+   "transition_in": "chapter card 0.6 s + transition sfx",
+   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
+   "map": null,
+   "music": {
+    "cue": "curious-pluck",
+    "track_options": [
+     "ytal-vibe-check",
+     "ytal-comin-wit-it",
+     "ytal-travelling-light"
+    ],
+    "brief": "light plucked synth or marimba, playful but not comic"
+   },
+   "sfx": [
+    "vci-transition"
+   ],
+   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
+   "footage_files": [
+    {
+     "file": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\rockstar_rz1B4B2yBZY_02.mp4",
+     "start": 0.0,
+     "len": 1.2,
+     "credit": "Rockstar Games (official video)",
+     "id": "rockstar_rz1B4B2yBZY_02",
+     "crop": null
+    }
+   ],
+   "results_open": false
+  },
+  {
+   "beat": 7,
+   "chapter": "Not in any trailer",
+   "kind": "body",
+   "final_cut_target_s": 44,
+   "capture": "Board: two rows. MACAQUES (Silver Springs, 1930s, ~175 in 2015, 4-14% shedding herpes B; CDC journal, 2018) with a COMMUNITY DISCOVERY chip for the in-game claim. FLORIDA PANTHER (tan, 120-230 in 2017; US Fish and Wildlife Service) with an UNVERIFIED chip for the in-game black panther.",
+   "overlay_text": "NOT IN ANY TRAILER",
+   "claims": [
+    "R5",
+    "R6",
+    "C2",
+    "C4"
+   ],
+   "transition_in": "chapter card 0.6 s + transition sfx",
+   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
+   "map": null,
+   "music": {
+    "cue": "tension-rise",
+    "track_options": [
+     "ytal-cutscene-crush",
+     "ytal-taking-flight",
+     "vci-heist"
+    ],
+    "brief": "rising strings or synth swell, builds for 60-90 s"
+   },
+   "sfx": [
+    "vci-transition"
+   ],
+   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
+   "footage_files": [],
+   "results_open": false
+  },
+  {
+   "beat": 8,
+   "chapter": "The scoreboard",
+   "kind": "payoff",
+   "final_cut_target_s": 34,
+   "capture": "Scoreboard: four rows, each with the game shot thumbnail, a MATCHES REAL FLORIDA chip and the source date. Bottom line: 'IN-GAME BEHAVIOUR: NOT JUDGED - NO GAMEPLAY YET'.",
+   "overlay_text": "4 OF 4 MATCH",
+   "claims": [
+    "F1",
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+   ],
+   "transition_in": "chapter card 0.6 s + transition sfx",
+   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
+   "map": null,
+   "music": {
+    "cue": "resolve",
+    "track_options": [
+     "ytal-taking-flight",
+     "ytal-visions",
+     "vci-night-drive"
+    ],
+    "brief": "warm synthwave resolve, steady tempo for a scoreboard"
+   },
+   "sfx": [
+    "vci-transition"
+   ],
+   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
+   "footage_files": [],
+   "results_open": false
+  },
+  {
+   "beat": 9,
+   "chapter": "The scoreboard",
+   "kind": "close",
+   "final_cut_target_s": 16,
+   "capture": "End screen: 'YOUR CLIP?' with space for YouTube's end-screen elements.",
+   "overlay_text": "YOUR CLIP?",
+   "claims": [],
+   "transition_in": "straight cut on action",
+   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
+   "map": null,
+   "music": {
+    "cue": "resolve",
+    "track_options": [
+     "ytal-taking-flight",
+     "ytal-visions",
+     "vci-night-drive"
+    ],
+    "brief": "warm synthwave resolve, steady tempo for a scoreboard"
+   },
+   "sfx": [],
+   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
+   "footage_files": [],
+   "results_open": false
+  }
+ ],
+ "music": {
+  "sections": [
+   {
+    "cue": "tension-low",
+    "seconds": 38,
+    "energy": "low",
+    "audio_library_brief": "dark ambient, slow pulse, no drums for the first 20 s",
+    "tracks": [
+     {
+      "id": "ytal-mirror-mirror",
+      "title": "Mirror Mirror",
+      "artist": "Anno Domini Beats",
+      "mood": "Dramatic",
+      "energy": "medium",
+      "duration": 148,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "ytal-legend",
+      "title": "Legend",
+      "artist": "Anno Domini Beats",
+      "mood": "Calm",
+      "energy": "low",
+      "duration": 178,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "ytal-digital-sunlight",
+      "title": "Digital Sunlight (feat. Annie Elise)",
+      "artist": "half.cool",
+      "mood": "Romantic",
+      "energy": "medium",
+      "duration": 208,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     }
+    ],
+    "beats": [
+     1,
+     2
+    ]
+   },
+   {
+    "cue": "swamp-pulse",
+    "seconds": 64,
+    "energy": "medium",
+    "audio_library_brief": "humid synth pulse, sparse percussion, 80-95 bpm",
+    "tracks": [
+     {
+      "id": "ytal-digital-sunlight",
+      "title": "Digital Sunlight (feat. Annie Elise)",
+      "artist": "half.cool",
+      "mood": "Romantic",
+      "energy": "medium",
+      "duration": 208,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "ytal-legend",
+      "title": "Legend",
+      "artist": "Anno Domini Beats",
+      "mood": "Calm",
+      "energy": "low",
+      "duration": 178,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "vci-night-drive",
+      "title": "VCI Night Drive",
+      "artist": "VICECITY INTEL (original)",
+      "mood": "neon synthwave",
+      "energy": "medium",
+      "duration": 36.9,
+      "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+      "loop_needed": true
+     }
+    ],
+    "beats": [
+     3,
+     4
+    ]
+   },
+   {
+    "cue": "curious-pluck",
+    "seconds": 74,
+    "energy": "medium",
+    "audio_library_brief": "light plucked synth or marimba, playful but not comic",
+    "tracks": [
+     {
+      "id": "ytal-vibe-check",
+      "title": "Vibe Check",
+      "artist": "Blue Deer Studio",
+      "mood": "Inspiring",
+      "energy": "medium",
+      "duration": 249,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "ytal-comin-wit-it",
+      "title": "Comin Wit It",
+      "artist": "Anno Domini Beats",
+      "mood": "Funky",
+      "energy": "medium",
+      "duration": 134,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "ytal-travelling-light",
+      "title": "Travelling Light",
+      "artist": "Blue Deer Studio",
+      "mood": "Upbeat",
+      "energy": "medium",
+      "duration": 72,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": true
+     }
+    ],
+    "beats": [
+     5,
+     6
+    ]
+   },
+   {
+    "cue": "tension-rise",
+    "seconds": 44,
+    "energy": "high",
+    "audio_library_brief": "rising strings or synth swell, builds for 60-90 s",
+    "tracks": [
+     {
+      "id": "ytal-cutscene-crush",
+      "title": "Cutscene Crush",
+      "artist": "Blue Deer Studio",
+      "mood": "Inspiring",
+      "energy": "medium",
+      "duration": 108,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "ytal-taking-flight",
+      "title": "Taking Flight",
+      "artist": "Blue Deer Studio",
+      "mood": "Inspiring",
+      "energy": "medium",
+      "duration": 106,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "vci-heist",
+      "title": "VCI Heist",
+      "artist": "VICECITY INTEL (original)",
+      "mood": "tense dark trap",
+      "energy": "high",
+      "duration": 27.4,
+      "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+      "loop_needed": true
+     }
+    ],
+    "beats": [
+     7
+    ]
+   },
+   {
+    "cue": "resolve",
+    "seconds": 50,
+    "energy": "medium",
+    "audio_library_brief": "warm synthwave resolve, steady tempo for a scoreboard",
+    "tracks": [
+     {
+      "id": "ytal-taking-flight",
+      "title": "Taking Flight",
+      "artist": "Blue Deer Studio",
+      "mood": "Inspiring",
+      "energy": "medium",
+      "duration": 106,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "ytal-visions",
+      "title": "Visions",
+      "artist": "Patrick Jordan Patrikios",
+      "mood": "Inspiring",
+      "energy": "medium",
+      "duration": 148,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "vci-night-drive",
+      "title": "VCI Night Drive",
+      "artist": "VICECITY INTEL (original)",
+      "mood": "neon synthwave",
+      "energy": "medium",
+      "duration": 36.9,
+      "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+      "loop_needed": true
+     }
+    ],
+    "beats": [
+     8,
+     9
+    ]
+   }
+  ],
+  "mix": {
+   "voice_lufs_target": -14,
+   "music_under_voice_db": -22
+  },
+  "chart_reference": {
+   "available": true,
+   "count": 3,
+   "use_in_long_form": "DO NOT USE - commercial chart music, Content ID claims",
+   "examples": []
+  }
+ },
+ "audio_mix": {
+  "voice": "-14 LUFS integrated after mix",
+  "music_under_voice_db": -22,
+  "ducking": "sidechain on the voice, 250 ms release",
+  "true_peak": -1.5
+ },
+ "missing_footage": [],
+ "open_results": []
+}
