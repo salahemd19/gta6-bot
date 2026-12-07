@@ -394,7 +394,9 @@ def qc(pid):
     res = {"at": C.now(), "file": info["file"], "duration_s": round(dur, 2), "integrated_lufs": float(I[-1]) if I else None,
            "true_peak_dbfs": float(peak[-1]) if peak else None, "black_segments": blacks, "checks": checks,
            "pass": all(checks.values()), "animatic": info["animatic"], "frames_to_inspect": frames,
-           "uploadable": all(checks.values()) and not info["animatic"]}
+           "draft_voice": any("draft" in s or s == "none" for s in info.get("voice_sources", [])),
+           "uploadable": all(checks.values()) and not info["animatic"]
+           and not any("draft" in s or s == "none" for s in info.get("voice_sources", []))}
     C.save(out / "qc.json", res)
     return res
 

@@ -1,9 +1,12 @@
 """Narration: per-beat voice files and a real timed transcript.
 
 Voice sources, first available wins:
-  1. recorded  - the owner's own recording, db/longform/projects/<id>/vo/beat_<n>.wav (the publishable option)
-  2. piper     - the Short-Form TTS (env PIPER_VOICE, PIPER_DIR), same engine as cloud/factory.py speak()
-  3. sapi      - Windows built-in voice (draft only: good enough to time an animatic, not to publish)
+  1. recorded   - the owner's own recording, db/longform/projects/<id>/vo/beat_<n>.wav
+  2. chatterbox - Resemble AI Chatterbox (MIT), the most human voice; isolated venv in shared/voices (tts_chatterbox.py)
+  3. kokoro     - Kokoro-82M (Apache-2.0) via kokoro-onnx, natural and fast
+  4. piper      - the Short-Form TTS (draft only for long-form)
+  5. sapi       - Windows built-in voice (draft only)
+  Order and settings: config/longform.json "narration".
 Then the full narration is transcribed with faster-whisper (word timings) into an SRT, which is what yt-chapters and
 yt-edit read. If whisper is unavailable the SRT falls back to sentence timings estimated from word counts (labelled).
 """
@@ -62,50 +65,123 @@ def _piper(text, wav):
     return r.returncode == 0 and Path(wav).exists()
 
 
+CHATTERBOX_DIR = SHARED_VOICES / "chatterbox"
+CHATTERBOX_PY = SHARED_VOICES / ".venv-chatterbox" / ("Scripts/python.exe" if sys.platform == "win32" else "bin/python")
+KOKORO_MODEL, KOKORO_VOICES = SHARED_VOICES / "kokoro-v1.0.onnx", SHARED_VOICES / "voices-v1.0.bin"
+
+
+def _chatterbox(jobs, out_dir):
+    """jobs: [(text, raw_wav)] -> the raw wavs produced. One worker process for all of them (the model loads once)."""
+    if not (CHATTERBOX_PY.exists() and (CHATTERBOX_DIR / "t3_cfg.safetensors").exists()):
+        return set()
+    conf = dict(C.cfg()["narration"]["chatterbox"])
+    if conf.get("voice_ref"):  # a reference clip in shared/voices sets the timbre (a synthetic voice, never a real person's)
+        ref = SHARED_VOICES / conf["voice_ref"]
+        if not ref.exists():
+            return set()
+        conf["voice_ref"] = str(ref)
+    def tag(text):  # a finished wav carries this next to it: same text + same settings = reusable after an interruption
+        return hashlib.sha1(json.dumps([text, conf], sort_keys=True).encode()).hexdigest()
+
+    def done(text, w):
+        side = Path(str(w) + ".done")
+        return Path(w).exists() and Path(w).stat().st_size > 1000 and side.exists() and side.read_text() == tag(text)
+
+    todo = [(t, w) for t, w in jobs if not done(t, w)]
+    if todo:
+        spec = out_dir / "chatterbox_jobs.json"
+        spec.write_text(json.dumps({"model_dir": str(CHATTERBOX_DIR), **conf,
+                                    "jobs": [{"text": t, "out": str(w), "tag": tag(t)} for t, w in todo]}), encoding="utf-8")
+        subprocess.run([str(CHATTERBOX_PY), str(Path(__file__).with_name("tts_chatterbox.py")), str(spec)],
+                       capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=6 * 3600)
+    return {str(w) for t, w in jobs if done(t, w)}
+
+
+def _kokoro(jobs, out_dir):
+    if not (KOKORO_MODEL.exists() and KOKORO_VOICES.exists()):
+        return set()
+    try:
+        import soundfile as sf  # noqa: PLC0415
+        from kokoro_onnx import Kokoro  # noqa: PLC0415
+    except ImportError:
+        return set()
+    conf = C.cfg()["narration"]["kokoro"]
+    k = Kokoro(str(KOKORO_MODEL), str(KOKORO_VOICES))
+    done = set()
+    for text, w in jobs:
+        a, sr = k.create(text, voice=conf["voice"], speed=conf.get("speed", 1.0),
+                         lang="en-gb" if conf["voice"].startswith("b") else "en-us")
+        sf.write(str(w), a, sr)
+        done.add(str(w))
+    return done
+
+
+def _one_by_one(fn):
+    return lambda jobs, out_dir: {str(w) for t, w in jobs if fn(t, w)}
+
+
+ENGINES = {"chatterbox": _chatterbox, "kokoro": _kokoro, "piper": _one_by_one(_piper), "sapi": _one_by_one(_sapi)}
+
+
+def engine_settings(name):
+    n = C.cfg()["narration"]
+    return {"chatterbox": n.get("chatterbox"), "kokoro": n.get("kokoro"),
+            "piper": os.environ.get("PIPER_VOICE") or DEFAULT_VOICE}.get(name)
+
+
 def voice_beats(pid, fill_results=True):
-    """One 48 kHz mono wav per beat. Returns [{beat, file, seconds, source}]."""
+    """One 48 kHz mono wav per beat. Returns [{beat, file, seconds, source}].
+
+    Order: the owner's recording, then the engines in config narration.engines (most human first). Each engine gets
+    every beat still missing in one batch. A beat voiced by a draft engine (piper, sapi) is marked "(draft voice)"
+    and retried on the next render, so a finished video never keeps a robotic voice by accident."""
     s = S.load(pid)
+    narr = C.cfg()["narration"]
     out_dir = C.folder(pid) / "r" / "vo"
     out_dir.mkdir(parents=True, exist_ok=True)
     rec_dir = C.folder(pid) / "vo"
-    rows = []
+    rows, todo = {}, []
     for item in S.narration_text(s, fill_results=fill_results):
         n, text = item["beat"], item["text"]
-        final = out_dir / f"b{n:02d}.wav"
-        raw = out_dir / f"b{n:02d}_raw.wav"
-        rec = rec_dir / f"beat_{n}.wav"
-        key = _voice_key(text, rec)
+        final, raw, rec = out_dir / f"b{n:02d}.wav", out_dir / f"b{n:02d}_raw.wav", rec_dir / f"beat_{n}.wav"
         kf = out_dir / f"b{n:02d}.key"
-        if final.exists() and kf.exists():  # same text, same recording, same voice: reuse (a draft voice is retried)
-            cached = json.loads(kf.read_text(encoding="utf-8"))
-            if cached.get("key") == key and cached.get("source") in ("piper", "recorded"):
-                rows.append({"beat": n, "file": str(final), "seconds": cached["seconds"], "source": cached["source"], "text": text})
-                continue
         if rec.exists():
-            src, ok = "recorded", True
             shutil.copy(rec, raw)
-        elif _piper(text, raw):
-            src, ok = "piper", True
-        elif _sapi(text, raw):
-            src, ok = "sapi (draft voice)", True
-        else:
-            src, ok = "none", False
-        if ok:
+            todo.append((n, text, final, raw, kf, "recorded"))
+            continue
+        if final.exists() and kf.exists():  # same text, same engine and settings: reuse (a draft voice is retried)
+            c = json.loads(kf.read_text(encoding="utf-8"))
+            if c.get("source") in narr["engines"] and c["source"] not in narr["draft_engines"] \
+                    and c.get("key") == _voice_key(text, rec, c["source"]):
+                rows[n] = {"beat": n, "file": str(final), "seconds": c["seconds"], "source": c["source"], "text": text}
+                continue
+        todo.append((n, text, final, raw, kf, None))
+    pending = [t for t in todo if t[5] is None]
+    for name in narr["engines"]:
+        if not pending:
+            break
+        made = ENGINES[name]([(t[1], t[3]) for t in pending], out_dir)
+        todo = [(*t[:5], name) if t[5] is None and str(t[3]) in made else t for t in todo]
+        pending = [t for t in todo if t[5] is None]
+    for n, text, final, raw, kf, src in todo:
+        if src:
             ffmpeg("-i", raw, "-ar", "48000", "-ac", "1", final)
             raw.unlink(missing_ok=True)
+            Path(str(raw) + ".done").unlink(missing_ok=True)
             secs = _dur(final)
         else:
-            secs = S.words(text) / C.cfg()["words_per_minute"] * 60
+            src, secs = "none", S.words(text) / C.cfg()["words_per_minute"] * 60
             ffmpeg("-f", "lavfi", "-i", "anullsrc=r=48000:cl=mono", "-t", f"{secs:.2f}", final)
-        rows.append({"beat": n, "file": str(final), "seconds": round(secs, 2), "source": src, "text": text})
-        kf.write_text(json.dumps({"key": key, "source": src, "seconds": round(secs, 2)}), encoding="utf-8")
-    return rows
+        label = f"{src} (draft voice)" if src in narr["draft_engines"] else src
+        rows[n] = {"beat": n, "file": str(final), "seconds": round(secs, 2), "source": label, "text": text}
+        kf.write_text(json.dumps({"key": _voice_key(text, rec_dir / f"beat_{n}.wav", src), "source": src,
+                                  "seconds": round(secs, 2)}), encoding="utf-8")
+    return [rows[k] for k in sorted(rows)]
 
 
-def _voice_key(text, rec):
+def _voice_key(text, rec, engine="recorded"):
     st = [rec.stat().st_size, int(rec.stat().st_mtime)] if rec.exists() else None
-    voice = os.environ.get("PIPER_VOICE") or DEFAULT_VOICE
-    return hashlib.sha1(json.dumps([text, st, voice]).encode()).hexdigest()
+    return hashlib.sha1(json.dumps([text, st, engine, engine_settings(engine)], sort_keys=True).encode()).hexdigest()
 
 
 def srt_time(t):

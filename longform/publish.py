@@ -122,6 +122,8 @@ def upload(pid, video, i_am_the_owner=False):
         blockers.append("package not ready (open [RESULT] slots or failed checks)")
     if not qc.get("pass") or qc.get("animatic"):
         blockers.append("render has not passed QC as a final (animatics are never uploadable)")
+    if qc.get("draft_voice"):
+        blockers.append("narration uses a draft voice (piper/sapi): re-render with a human voice or your own recording")
     if blockers:
         return {"uploaded": False, "blockers": blockers}
     import requests  # noqa: PLC0415

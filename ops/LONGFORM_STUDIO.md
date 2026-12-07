@@ -112,6 +112,11 @@ FOOTAGE_NEEDED; `studio approve` refuses it. The render is an ANIMATIC (cards + 
 - Render speed: beat segments, Piper voices and the whisper transcript are cached on their inputs, so a re-render only
   rebuilds what changed; the final encode uses preset "faster" (CRF 18, SSIM 0.997 against "medium"). A full studio
   render with QC went from about 4-5 minutes to 53 s
+- 2026-12-07 narration voice: the owner wants a human voice on every video. Engines in order (config
+  `narration`): own recording > Chatterbox (Resemble AI, MIT; US-male timbre from a synthetic Kokoro reference clip, its
+  audio watermark kept) > Kokoro > Piper/Windows. Piper and Windows renders are marked draft and cannot be approved or
+  uploaded. Chatterbox runs in its own venv (`shared/voices/.venv-chatterbox`, outside git) so PyTorch never touches
+  the Shorts environment; about 5x slower than real time on this CPU, cached per beat
 - Left for the owner: watch the final, then `studio approve lf001`; the upload stays private and needs
   `--i-am-the-owner`. Music is the channel's own bed
 

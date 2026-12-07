@@ -262,6 +262,33 @@ class RenderPieces(Sandbox):
         self.assertTrue(0.0 <= out[0][0] < out[0][1] <= 0.8)  # unmatched word sits between its neighbours
         self.assertIsNone(N.align("Completely different words from the recording here.", timed))
 
+    def test_voice_engines_fall_back_in_order_and_drafts_are_retried(self):
+        from longform import narrate as N
+        s = mini_script()
+        s["beats"] = s["beats"][:3]
+        C.save(S.path("t1"), s)
+        calls = []
+
+        def make(name, ok_beats):
+            def eng(jobs, out_dir):
+                calls.append((name, len(jobs)))
+                done = set()
+                for _, w in jobs:
+                    if any(f"b{n:02d}_raw" in str(w) for n in ok_beats):
+                        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "sine=d=0.5", "-ac", "1", str(w)], check=True)
+                        done.add(str(w))
+                return done
+            return eng
+        fakes = {"chatterbox": make("chatterbox", [1]), "kokoro": make("kokoro", [2]), "piper": make("piper", [3]),
+                 "sapi": make("sapi", [])}
+        with mock.patch.dict(N.ENGINES, fakes):
+            rows = N.voice_beats("t1")
+            self.assertEqual([r["source"] for r in rows], ["chatterbox", "kokoro", "piper (draft voice)"])
+            self.assertEqual(calls[:3], [("chatterbox", 3), ("kokoro", 2), ("piper", 1)])
+            calls.clear()
+            N.voice_beats("t1")  # human voices are reused; only the draft beat is tried again from the top
+            self.assertEqual(calls[0], ("chatterbox", 1))
+
     def test_segment_cache_key_changes_with_any_input(self):
         img = self.tmp / "s.jpg"
         img.write_bytes(b"a")
