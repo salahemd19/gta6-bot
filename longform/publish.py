@@ -124,13 +124,13 @@ def _local_credentials():
             os.environ.setdefault(env, d[key])
 
 
-def upload(pid, video, i_am_the_owner=False):
+def upload(pid, video, i_am_the_owner=False, replace=False):
     """Gated upload. Never called by any scheduled job."""
     p = C.project(pid)
     pkg = C.read(C.folder(pid) / "package.json")
     qc = C.read(C.folder(pid) / "r" / "qc.json", {})
     blockers = []
-    if p["status"] != "APPROVED":
+    if p["status"] != "APPROVED" and not (replace and p["status"] == "SCHEDULED" and p.get("youtube_id")):
         blockers.append(f"status is {p['status']}, not APPROVED (run `studio approve {pid}` yourself after watching the render)")
     if not i_am_the_owner:
         blockers.append("pass --i-am-the-owner: uploads are never automatic")
@@ -159,6 +159,8 @@ def upload(pid, video, i_am_the_owner=False):
         up = requests.put(init.headers["Location"], data=f, headers={"Content-Type": "video/mp4"}, timeout=3600)
     up.raise_for_status()
     vid = up.json()["id"]
+    if replace and p.get("youtube_id"):  # a fixed re-render of an approved video; the owner deletes the old one in Studio
+        C.upsert({"id": pid, "replaced_youtube_ids": p.get("replaced_youtube_ids", []) + [p["youtube_id"]]})
     C.upsert({"id": pid, "youtube_id": vid})  # saved first: a later failure must not lead to a second upload
     C.move(pid, "SCHEDULED", "uploaded PRIVATE; owner sets the public time in Studio")
     thumb = None
@@ -168,6 +170,31 @@ def upload(pid, video, i_am_the_owner=False):
                               timeout=120, headers={"Authorization": f"Bearer {token}", "Content-Type": "image/png"})
         thumb = "set" if r.ok else f"not set ({r.status_code}): upload {pkg['thumbnail']} in Studio"
     return {"uploaded": True, "video_id": vid, "privacy": "private", "thumbnail": thumb}
+
+
+def make_public(pid, i_am_the_owner=False):
+    """Owner-only: switch the uploaded video to public and read the status back. Google keeps API uploads from an
+    unaudited project locked private; that refusal is reported, never worked around."""
+    import requests  # noqa: PLC0415
+    import sys
+    p = C.project(pid)
+    if not i_am_the_owner:
+        return {"public": False, "why": "pass --i-am-the-owner"}
+    if p["status"] not in ("SCHEDULED", "APPROVED") or not p.get("youtube_id"):
+        return {"public": False, "why": f"status {p['status']}, youtube_id {p.get('youtube_id')}"}
+    sys.path.insert(0, str(C.ROOT / "bot"))
+    import yt  # noqa: PLC0415
+    _local_credentials()
+    h = {"Authorization": f"Bearer {yt.access_token()}"}
+    vid = p["youtube_id"]
+    r = requests.put("https://www.googleapis.com/youtube/v3/videos?part=status", headers=h, timeout=60,
+                     json={"id": vid, "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False}})
+    back = requests.get(f"https://www.googleapis.com/youtube/v3/videos?part=status&id={vid}", headers=h, timeout=60).json()
+    st = (back.get("items") or [{}])[0].get("status", {})
+    ok = st.get("privacyStatus") == "public"
+    if ok:
+        C.move(pid, "PUBLISHED", f"made public by the owner's order ({vid})")
+    return {"public": ok, "update_http": r.status_code, "update_error": None if r.ok else r.text[:400], "status": st}
 
 
 def set_thumbnail(pid):
