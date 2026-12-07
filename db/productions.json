@@ -3200,5 +3200,165 @@
     "volume_db": -16.5
    }
   }
+ },
+ {
+  "id": "vci-20261207-211519",
+  "created": "2026-12-07T21:15:19+00:00",
+  "template": "raw",
+  "format": "raw",
+  "category": "CHALLENGES & EXPERIMENTS",
+  "duration_s": 16.0,
+  "hook": "Buggy Leaves a Fire Trail Across a Park",
+  "sources": [
+   {
+    "content_id": "VCI-2c887e5a9a",
+    "creator": "nickeh30",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/nickeh30/clip/EnticingSmoggyFlamingoDoggo-UHrRDMEc9ljYiQiE",
+    "rights": "credited_third_party",
+    "start": 20.0,
+    "end": 36.0,
+    "at": 0.0,
+    "len": 16.0,
+    "height": 1080,
+    "dhash": "0110988a4d598c34",
+    "rank": null
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 101,
+  "qc": {
+   "youtube": "warn",
+   "tiktok": "warn"
+  },
+  "copy": {
+   "youtube": {
+    "title": "GTA 6 Gameplay – Buggy Leaves a Fire Trail Across a Park [60FPS]",
+    "description": "A buggy driver fires a flame jet while driving, leaving a trail of fire across a park lawn.\n\nGameplay: nickeh30 on Twitch – https://www.twitch.tv/nickeh30/clip/EnticingSmoggyFlamingoDoggo-UHrRDMEc9ljYiQiE\n\n#GTA6 #GrandTheftAuto6 #Shorts #GTA6Gameplay"
+   },
+   "tiktok": {
+    "caption": "GTA 6 Gameplay – Buggy Leaves a Fire Trail Across a Park [60FPS] 🎥 nickeh30 (Twitch) #GTA6 #GTA6Gameplay #GrandTheftAuto6"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -16.5
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -16.5
+   }
+  }
+ },
+ {
+  "id": "vci-20261207-211711",
+  "created": "2026-12-07T21:17:11+00:00",
+  "template": "raw",
+  "format": "raw",
+  "category": "RACING & VEHICLES",
+  "duration_s": 8.5,
+  "hook": "Blue Sports Car Crashes Into a Candybox Truck",
+  "sources": [
+   {
+    "content_id": "VCI-7f4c71edb8",
+    "creator": "asukabae",
+    "platform": "kick",
+    "url": "https://kick.com/asukabae/clips/clip_01M90BA5ER50Z2QA9FXWR21ZKN",
+    "rights": "credited_third_party",
+    "start": 6.5,
+    "end": 15.0,
+    "at": 0.0,
+    "len": 8.5,
+    "height": 1080,
+    "dhash": "e0e8f8b0b8ecc428",
+    "rank": null
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 61,
+  "qc": {
+   "youtube": "warn",
+   "tiktok": "warn"
+  },
+  "copy": {
+   "youtube": {
+    "title": "GTA 6 Gameplay – Blue Sports Car Crashes Into a Candybox Truck [60FPS]",
+    "description": "A blue sports car slams into the back of a Candybox truck at an intersection and flips.\n\nGameplay: asukabae on Kick – https://kick.com/asukabae/clips/clip_01M90BA5ER50Z2QA9FXWR21ZKN\n\n#GTA6 #GrandTheftAuto6 #Shorts #GTA6Gameplay"
+   },
+   "tiktok": {
+    "caption": "GTA 6 Gameplay – Blue Sports Car Crashes Into a Candybox Truck [60FPS] 🎥 asukabae (Kick) #GTA6 #GTA6Gameplay #GrandTheftAuto6"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -16.5
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -16.5
+   }
+  }
  }
 ]

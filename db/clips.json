@@ -605517,8 +605517,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-11-30T21:32:58+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-07T21:18:14+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M8Q52JBA1J6ZD0B9MJDJK9XQ": {
@@ -605731,8 +605731,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-11-30T21:32:58+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-07T21:17:04+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M8Q4Z1DH84WDVMWVZ0W7DQM4": {
@@ -605797,8 +605797,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-11-30T21:32:58+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-07T21:17:04+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M8Q4YFQNVKJR8K5NRWCGPMEK": {
@@ -605859,8 +605859,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-11-30T21:32:58+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-07T21:18:14+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M8Q4Y79R57XX5X3FJ40RZA4M": {
@@ -606229,8 +606229,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-11-30T21:32:58+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-07T21:17:04+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M8Q4WVSW730ZFSF4REXZ7PSJ": {
@@ -912702,10 +912702,12 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-04T11:39:07+00:00",
-  "status": "analysed",
+  "status": "produced",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
-  "used_in": [],
+  "used_in": [
+   "vci-20261207-211711"
+  ],
   "duplicate_of": null,
   "seen_at": "2026-12-07T20:44:04+00:00",
   "radar": {
@@ -912741,7 +912743,7 @@
   "attribution": "@asukabae (Kick)",
   "suggested_hook": "ILS ONT FAIT ÇA SUR GTA 6",
   "suggested_title": "Ils ont fait ça sur gta 6 😱 (@asukabae)",
-  "production_status": "none",
+  "production_status": "produced",
   "approval": {
    "editorial": null,
    "production": null,
@@ -912749,9 +912751,9 @@
   },
   "publications": [],
   "analytics": {},
-  "stage": "RIGHTS_RECORDED",
+  "stage": "PRODUCED",
   "state": "active",
-  "updated_at": "2026-12-07T19:50:25+00:00",
+  "updated_at": "2026-12-07T21:18:14+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 25.4,
@@ -1319271,10 +1319273,12 @@
   "duration": 45.4,
   "created_at": "2026-11-29T17:48:24Z",
   "discovered_at": "2026-12-05T05:58:08+00:00",
-  "status": "analysed",
+  "status": "produced",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
-  "used_in": [],
+  "used_in": [
+   "vci-20261207-211519"
+  ],
   "duplicate_of": null,
   "pillar": "CHEATS, TIPS & MONEY",
   "pillar_method": "keyword",
@@ -1319295,7 +1319299,7 @@
   "attribution": "@nickeh30 (Twitch)",
   "suggested_hook": "REGARDE BIEN CETTE TECHNIQUE",
   "suggested_title": "Regarde bien cette technique 😱 (@nickeh30)",
-  "production_status": "none",
+  "production_status": "produced",
   "approval": {
    "editorial": null,
    "production": null,
@@ -1319303,9 +1319307,9 @@
   },
   "publications": [],
   "analytics": {},
-  "stage": "RIGHTS_RECORDED",
+  "stage": "PRODUCED",
   "state": "active",
-  "updated_at": "2026-12-07T19:50:39+00:00",
+  "updated_at": "2026-12-07T21:17:04+00:00",
   "metrics": {
    "motion": 21.7,
    "still": 0.0,

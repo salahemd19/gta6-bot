@@ -35233,3 +35233,12 @@
 {"at": "2026-12-07T20:44:30+00:00", "id": "VCI-abc2d1afd2", "by": "pipeline", "changes": {"created": [null, "https://kick.com/el-maick30/clips/clip_01M991VC4REH8Z3XFNZAH9PQQQ"]}, "note": ""}
 {"at": "2026-12-07T20:44:30+00:00", "id": "VCI-f83aa9b367", "by": "pipeline", "changes": {"created": [null, "https://kick.com/gamelegend100/clips/clip_01M991TW3RZ7X49B4GZYSG44NW"]}, "note": ""}
 {"at": "2026-12-07T20:44:30+00:00", "id": "VCI-d2945de9f8", "by": "pipeline", "changes": {"created": [null, "https://kick.com/zaiko7700/clips/clip_01M991T4XY83HQYYN075VJ2R85"]}, "note": ""}
+{"at": "2026-12-07T21:17:04+00:00", "id": "VCI-2c887e5a9a", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2026-12-07T21:17:04+00:00", "id": "VCI-d21b808831", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-07T21:17:04+00:00", "id": "VCI-223cc004c5", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-07T21:17:04+00:00", "id": "VCI-defc14e93b", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-07T21:17:04+00:00", "id": "VCI-2c887e5a9a", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}
+{"at": "2026-12-07T21:18:14+00:00", "id": "VCI-7f4c71edb8", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2026-12-07T21:18:14+00:00", "id": "VCI-57fd29da81", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-07T21:18:14+00:00", "id": "VCI-144af4864d", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-07T21:18:14+00:00", "id": "VCI-7f4c71edb8", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}
