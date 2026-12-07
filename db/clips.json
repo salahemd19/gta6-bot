@@ -1750303,10 +1750303,12 @@
   "duration": 38.2,
   "created_at": "2026-12-06T12:46:51Z",
   "discovered_at": "2026-12-06T22:25:42+00:00",
-  "status": "analysed",
+  "status": "produced",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
-  "used_in": [],
+  "used_in": [
+   "vci-20261207-182321"
+  ],
   "duplicate_of": null,
   "pillar": "VIRAL MOMENTS & CHAOS",
   "pillar_method": "keyword",
@@ -1750327,7 +1750329,7 @@
   "attribution": "@spamfish (Twitch)",
   "suggested_hook": "ILS ONT FAIT ÇA SUR GTA 6",
   "suggested_title": "Ils ont fait ça sur gta 6 😱 (@spamfish)",
-  "production_status": "none",
+  "production_status": "produced",
   "approval": {
    "editorial": null,
    "production": null,
@@ -1750335,9 +1750337,9 @@
   },
   "publications": [],
   "analytics": {},
-  "stage": "RIGHTS_RECORDED",
+  "stage": "PRODUCED",
   "state": "active",
-  "updated_at": "2026-12-07T16:28:19+00:00",
+  "updated_at": "2026-12-07T18:25:10+00:00",
   "seen_at": "2026-12-07T17:38:17+00:00",
   "radar": {
    "momentum": 1.8,
@@ -1783851,10 +1783853,12 @@
   "duration": 60,
   "created_at": "2026-12-06T12:30:18Z",
   "discovered_at": "2026-12-07T01:57:49+00:00",
-  "status": "analysed",
+  "status": "produced",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
-  "used_in": [],
+  "used_in": [
+   "vci-20261207-182128"
+  ],
   "duplicate_of": null,
   "pillar": "CHALLENGES & EXPERIMENTS",
   "pillar_method": "keyword",
@@ -1783875,7 +1783879,7 @@
   "attribution": "@rainhoe (Twitch)",
   "suggested_hook": "IL A TENTÉ L'IMPOSSIBLE SUR GTA 6",
   "suggested_title": "Il a tenté l'impossible sur gta 6 😱 (@rainhoe)",
-  "production_status": "none",
+  "production_status": "produced",
   "approval": {
    "editorial": null,
    "production": null,
@@ -1783883,9 +1783887,9 @@
   },
   "publications": [],
   "analytics": {},
-  "stage": "RIGHTS_RECORDED",
+  "stage": "PRODUCED",
   "state": "active",
-  "updated_at": "2026-12-07T16:28:19+00:00",
+  "updated_at": "2026-12-07T18:23:18+00:00",
   "seen_at": "2026-12-07T17:38:17+00:00",
   "radar": {
    "momentum": 3.2,

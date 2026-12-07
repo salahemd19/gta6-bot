@@ -34736,3 +34736,7 @@
 {"at": "2026-12-07T17:52:24+00:00", "id": "VCI-13bd270dcd", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 6.36], "suggested_hook": ["", "ILS ONT FAIT ÇA SUR GTA 6"], "suggested_title": ["", "Ils ont fait ça sur gta 6 😱 (@fibii)"]}, "note": "sync"}
 {"at": "2026-12-07T17:52:24+00:00", "id": "VCI-3d9c31735c", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
 {"at": "2026-12-07T17:52:24+00:00", "id": "VCI-d07a08a0d8", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 8.05], "suggested_hook": ["", "ILS ONT FAIT ÇA SUR GTA 6"], "suggested_title": ["", "Ils ont fait ça sur gta 6 😱 (@vicens)"]}, "note": "sync"}
+{"at": "2026-12-07T18:23:18+00:00", "id": "VCI-2c71701d1f", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2026-12-07T18:23:18+00:00", "id": "VCI-2c71701d1f", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}
+{"at": "2026-12-07T18:25:10+00:00", "id": "VCI-18c7f869a7", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2026-12-07T18:25:10+00:00", "id": "VCI-18c7f869a7", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}
