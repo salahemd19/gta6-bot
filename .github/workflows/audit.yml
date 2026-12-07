@@ -18,6 +18,9 @@ on:
       retire_youtube:
         description: "issue numbers already published on YouTube: delete their Buffer reminder"
         default: ""
+      post_now:
+        description: "issue numbers of approved videos to send to Buffer now, on both platforms (owner decision)"
+        default: ""
 permissions:
   contents: write
 jobs:
@@ -54,8 +57,14 @@ jobs:
         run: |
           if [ -n "$TT" ]; then python cloud/buffer_cancel.py tiktok --retire $TT; fi
           if [ -n "$YT" ]; then python cloud/buffer_cancel.py youtube --retire $YT; fi
+      - name: Post now (owner decision)
+        if: github.event.inputs.post_now != ''
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          IDS: ${{ github.event.inputs.post_now }}
+        run: python cloud/buffer_now.py $IDS
       - name: Save the queue
-        if: always() && (github.event.inputs.cancel_tiktok != '' || github.event.inputs.again_tiktok != '' || github.event.inputs.again_youtube != '' || github.event.inputs.retire_tiktok != '' || github.event.inputs.retire_youtube != '')
+        if: always() && (github.event.inputs.post_now != '' || github.event.inputs.cancel_tiktok != '' || github.event.inputs.again_tiktok != '' || github.event.inputs.again_youtube != '' || github.event.inputs.retire_tiktok != '' || github.event.inputs.retire_youtube != '')
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
