@@ -117,6 +117,9 @@ FOOTAGE_NEEDED; `studio approve` refuses it. The render is an ANIMATIC (cards + 
   audio watermark kept) > Kokoro > Piper/Windows. Piper and Windows renders are marked draft and cannot be approved or
   uploaded. Chatterbox runs in its own venv (`shared/voices/.venv-chatterbox`, outside git) so PyTorch never touches
   the Shorts environment; about 5x slower than real time on this CPU, cached per beat
+- 2026-12-07 shared Python: the Short-Form raw format added RapidOCR, which pulled `opencv-python` 5.1; OpenCV 5
+  dropped `CascadeClassifier`, which the footage library's facecam gate uses. `opencv-python` is now 4.14.0.94 (the same
+  version as the headless package); RapidOCR needs only >= 4.5 and was checked to still read text. Keep OpenCV below 5
 - Left for the owner: watch the final, then `studio approve lf001`; the upload stays private and needs
   `--i-am-the-owner`. Music is the channel's own bed
 
