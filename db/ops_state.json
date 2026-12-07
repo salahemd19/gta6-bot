@@ -2,8 +2,8 @@
  "jobs": {
   "approvals": {
    "failures": 0,
-   "last_ok": "2026-12-07T21:21:52+00:00",
-   "result": "no new decision",
+   "last_ok": "2026-12-07T21:24:59+00:00",
+   "result": "owner decisions applied",
    "error": null
   },
   "produce": {
@@ -65,7 +65,7 @@
   "radar.yml": {
    "name": "Discovery radar",
    "health": "ok",
-   "age_h": 0.6,
+   "age_h": 0.7,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47914751963"
   },
   "engine.yml": {
@@ -77,13 +77,13 @@
   "backup.yml": {
    "name": "Database backup",
    "health": "ok",
-   "age_h": 17.0,
+   "age_h": 17.1,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47748450391"
   },
   "post.yml": {
    "name": "Publisher",
    "health": "ok",
-   "age_h": 0.4,
+   "age_h": 0.5,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47917182227"
   },
   "telegram.yml": {
