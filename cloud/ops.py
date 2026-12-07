@@ -64,6 +64,7 @@ def candidates():
     """Reviewed footage and what stands between it and production."""
     import factory
     import intelligence
+    import raw
     db = contentdb.load()
     by, used, out = factory.index(db), factory.used_sources(), []
     for cid, rv in intelligence.reviews().items():
@@ -73,6 +74,8 @@ def candidates():
             level, risks = safety.clip(rv)
             if level == safety.HIGH:  # new videos are built from lower-risk footage only
                 why = why + [f"risque TikTok élevé: {', '.join(risks)}"]
+            if raw.active():  # owner's reference style: only clean clips (no facecam or overlay, no streamer voice)
+                why = why + raw.blockers(rv)
             if not why and not r.get("media_url") and not (ROOT.parent / "kickclips" / f"{r['id']}.mp4").exists():
                 why = ["source file not retrievable from here"]
             out.append({"id": cid, "creator": r["creator"], "category": r.get("category"), "what": rv.get("action_en") or rv.get("action_fr"),
@@ -111,7 +114,7 @@ def job_produce():
         best = None
         for cat in sorted({c["category"] for c in ready if c["category"] not in paused}, key=lambda k: (seen.get(k, 0), k or "")):
             pick, creators = [], set()
-            need = 1 if conf.get("format") == "single" else conf["min_clips"]
+            need = 1 if conf.get("format") in ("single", "raw") else conf["min_clips"]
             for c in sorted((c for c in ready if c["category"] == cat), key=lambda c: -c["strength"]):
                 if len(pick) < need and c["creator"] not in creators:
                     pick.append(c)
@@ -126,8 +129,12 @@ def job_produce():
         paused.add(best[0])  # never two from the same pillar in one run
         media = ROOT.parent / "kickclips"
         # owner, 5 Dec: no more "Top 3" rankings. One strong moment per video, from one pillar.
-        ordered = pick if conf.get("format") == "single" else factory.countdown(pick)
-        meta = factory.produce([c["id"] for c in ordered], media=str(media) if media.exists() else None)
+        if conf.get("format") == "raw":  # owner, 7 Dec: raw gameplay in the style of their reference Short
+            import raw
+            meta = raw.produce(pick[0]["id"])
+        else:
+            ordered = pick if conf.get("format") == "single" else factory.countdown(pick)
+            meta = factory.produce([c["id"] for c in ordered], media=str(media) if media.exists() else None)
         if not meta["publishable"]:
             raise RuntimeError(f"{meta['id']} failed quality control")
         missing = [p for p, e in meta["exports"].items() if not e["music"].get("id")]

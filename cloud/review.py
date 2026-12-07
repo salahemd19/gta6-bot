@@ -9,7 +9,9 @@ approves every video.
 
 Verdict file: {"VCI-...": {"verdict": "reject", "reason": "...", "not_gta6": false},
                "VCI-...": {"verdict": "keep", "action_en": "...", "hooks_en": ["", "", ""], "category": "...",  # _fr if French
-                           "strength": 1-10, "window": [start_s, end_s]}}
+                           "strength": 1-10, "window": [start_s, end_s],
+                           # raw gameplay format (config production.format = "raw"):
+                           "clean": true, "voice": "game|none|streamer", "focus_x": 0.0-1.0, "title_en": "Jason Holds Up a Local"}}
 
 A countdown shows only the first 6.5 s of the window: the key moment must fall inside them.
 """
@@ -28,6 +30,7 @@ import contentdb  # noqa: E402
 import factory  # noqa: E402
 import intelligence  # noqa: E402
 import lang  # noqa: E402
+import raw  # noqa: E402
 
 OUT = ROOT / "work" / "review"
 REVIEWS = ROOT / "db" / "reviews.json"
@@ -45,11 +48,23 @@ QUIET = ("MAP & SECRET DISCOVERIES", "CHEATS, TIPS & MONEY", "LEONIDA LIFE & DET
 QUIET_TARGET = 6     # approved clips each quiet pillar should have waiting (a video needs 3 from different creators)
 
 
+def usable(rec, rv, used):
+    """Kept, publishable and, in the raw format, clean."""
+    return (rv.get("verdict") == "keep" and not factory.blockers(rec, rv, used)
+            and not (raw.active() and raw.blockers(rv)))
+
+
+def again(revs):
+    """Kept clips that must be reviewed again: hooks missing in the content language, or not yet checked clean."""
+    return {cid for cid, rv in revs.items() if rv.get("verdict") == "keep"
+            and (not (lang.action(rv) and lang.hooks(rv)) or raw.needs_check(rv))}
+
+
 def ready_by_pillar(db, revs):
     by, used = factory.index(db), factory.used_sources()
     out = {}
     for cid, rv in revs.items():
-        if cid in by and rv.get("verdict") == "keep" and not factory.blockers(by[cid], rv, used):
+        if cid in by and usable(by[cid], rv, used):
             cat = rv.get("category") or by[cid].get("category") or by[cid].get("pillar")
             out[cat] = out.get(cat, 0) + 1
     return out
@@ -58,22 +73,22 @@ def ready_by_pillar(db, revs):
 def short_pillars(db, revs):
     """Quiet pillars with too little approved footage: the review queue must keep running for them even when the total is high."""
     have = ready_by_pillar(db, revs)
-    return {p for p in QUIET if have.get(p, 0) < QUIET_TARGET}
+    pillars = CATEGORIES if raw.active() else QUIET  # raw format: every pillar needs clean footage
+    return {p for p in pillars if have.get(p, 0) < QUIET_TARGET}
 
 
 def ready_count(db, revs):
     by, used = factory.index(db), factory.used_sources()
-    return sum(1 for cid, rv in revs.items() if cid in by and rv.get("verdict") == "keep"
-               and not factory.blockers(by[cid], rv, used))
+    return sum(1 for cid, rv in revs.items() if cid in by and usable(by[cid], rv, used))
 
 
 def candidates(db, revs, n):
     """Newest first, one clip per creator per batch, analysed clips with a usable source. (Kick's "mature" flag is not
     used: every GTA 6 stream carries it.)"""
-    # also the clips kept in another language: they must be reviewed again to get hooks in the content language
-    again = {cid for cid, rv in revs.items() if rv.get("verdict") == "keep" and not (lang.action(rv) and lang.hooks(rv))}
+    # also kept clips that need a second look (hooks in another language, or not yet checked clean)
+    redo = again(revs)
     pool = [r for r in db.values() if r.get("status") == "analysed" and r.get("media_url") and not r.get("used_in")
-            and (r["content_id"] not in revs or r["content_id"] in again) and r.get("state") == "active"
+            and (r["content_id"] not in revs or r["content_id"] in redo) and r.get("state") == "active"
             and r.get("rights") in contentdb.PUBLISHABLE]
     recent = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=3)).isoformat()
     need = short_pillars(db, revs)
@@ -122,7 +137,9 @@ def queue(n):
         blocks.append(path)
         clips.append({"id": r["content_id"], "creator": r["creator"], "title": r.get("title"), "seconds": round(length, 1),
                       "seconds_per_frame": round(max(0.4, length / (COLS * ROWS)), 2),
-                      "suggested_window": [a["start"], a["end"]] if a else None})
+                      "suggested_window": [a["start"], a["end"]] if a else None,
+                      # what is said, with times: game dialogue or the streamer talking (pick a window without the streamer)
+                      "speech": ((a or {}).get("speech") or {}).get("segments", [])[:20]})
     sheets = []
     for k in range(0, len(blocks), PER_SHEET):
         group = blocks[k:k + PER_SHEET]
@@ -187,7 +204,8 @@ def apply_remote():
         raise RuntimeError("verdict file is not an object")
     db, revs = contentdb.load(), intelligence.reviews()
     by = factory.index(db)
-    new = {k: v for k, v in data.items() if k not in revs and (by.get(k) or {}).get("status") == "analysed"}
+    redo = again(revs)
+    new = {k: v for k, v in data.items() if (k not in revs or k in redo) and (by.get(k) or {}).get("status") == "analysed"}
     if not new:
         return "no new verdict"
     done, bad = apply(new, "Cloud Claude review")
@@ -221,6 +239,9 @@ def problems(cid, v, rec):
         return "category must be one of the six pillars"
     if not isinstance(v.get("strength"), (int, float)) or not 1 <= v["strength"] <= 10:
         return "strength must be 1 to 10"
+    why = raw.check_fields(v)
+    if why:
+        return why
     w = v.get("window")
     length = min(float(rec.get("duration") or 0), 65)
     if not (isinstance(w, list) and len(w) == 2 and all(isinstance(x, (int, float)) for x in w)

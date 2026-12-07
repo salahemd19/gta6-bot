@@ -301,7 +301,8 @@ def qc(video, meta):
     dur = float(p["format"]["duration"])
     put("resolution", (v.get("width"), v.get("height")) == (W, H), f"{v.get('width')}x{v.get('height')}")
     put("aspect_ratio", bool(v.get("height")) and abs(v["width"] / v["height"] - 9 / 16) < 0.01, "9:16 expected")
-    put("codec", v.get("codec_name") == "h264" and v.get("r_frame_rate") == "30/1", f"{v.get('codec_name')} {v.get('r_frame_rate')}")
+    rates = ("30/1", "60/1") if meta.get("format") == "raw" else ("30/1",)  # raw gameplay keeps the source's 60 fps
+    put("codec", v.get("codec_name") == "h264" and v.get("r_frame_rate") in rates, f"{v.get('codec_name')} {v.get('r_frame_rate')}")
     put("duration", 6 <= dur <= 60 and abs(dur - meta["duration_s"]) < 0.6, f"{dur:.2f}s, planned {meta['duration_s']:.2f}s")
     put("audio_stream", bool(a), a and a.get("codec_name"))
     dec = run(["ffmpeg", "-v", "error", "-i", video, "-f", "null", "-"], check=False)
@@ -329,7 +330,10 @@ def qc(video, meta):
     if len(raw) == W * H * 3:
         top = np.frombuffer(raw, np.uint8).reshape(H, W, 3).astype(int)[30:260]
         cyan = int(((top[..., 0] < 90) & (top[..., 1] > 170) & (top[..., 2] > 190)).sum())
-    put("branding", cyan > 500, f"{cyan} brand-cyan pixels in the header")
+    if meta.get("format") == "raw":  # owner's reference style: no logo, no header, nothing added on the picture
+        put("branding", True, "raw gameplay format: no branding by design")
+    else:
+        put("branding", cyan > 500, f"{cyan} brand-cyan pixels in the header")
     put("source_resolution", all(s["height"] >= 720 for s in meta["sources"]), str([s["height"] for s in meta["sources"]]), "warn")
     put("duplicate_footage", not meta["duplicates"], meta["duplicates"] or "none")
     m = meta["music"]
