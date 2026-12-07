@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T21:20+00:00",
+ "generated": "2026-12-07T21:48+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -17,18 +17,18 @@
       {
        "local": "12:45",
        "utc": "2026-12-08T12:45+00:00",
-       "window": "fixed",
-       "id": "vci-20261207-182321",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay – Parachute Jump Over a Waterfront Town [60FPS]"
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
       },
       {
        "local": "20:15",
        "utc": "2026-12-08T20:15+00:00",
-       "window": "fixed",
-       "id": "vci-20261207-182128",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay – Jason Walks Past Alligators in a Swamp [60FPS]"
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
       }
      ]
     },
@@ -58,7 +58,7 @@
    "target": 8,
    "cap": 2,
    "filled_today": 0,
-   "empty_next_days": 2
+   "empty_next_days": 4
   },
   "tiktok": {
    "days": [
@@ -74,18 +74,18 @@
       {
        "local": "12:45",
        "utc": "2026-12-08T12:45+00:00",
-       "window": "fixed",
-       "id": "vci-20261207-182321",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay – Parachute Jump Over a Waterfront Town [60FPS]"
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
       },
       {
        "local": "20:15",
        "utc": "2026-12-08T20:15+00:00",
-       "window": "fixed",
-       "id": "vci-20261207-182128",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay – Jason Walks Past Alligators in a Swamp [60FPS]"
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
       }
      ]
     },
@@ -115,7 +115,7 @@
    "target": 12,
    "cap": 2,
    "filled_today": 0,
-   "empty_next_days": 2
+   "empty_next_days": 4
   }
  },
  "blocked": [],

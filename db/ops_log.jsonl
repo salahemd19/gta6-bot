@@ -1257,3 +1257,9 @@
 {"at": "2026-12-07T21:20:25+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
 {"at": "2026-12-07T21:21:52+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
 {"at": "2026-12-07T21:24:59+00:00", "job": "approvals", "result": "ok", "detail": "owner decisions applied"}
+{"at": "2026-12-07T21:48:13+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-12-07T21:48:42+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
+{"at": "2026-12-07T21:48:42+00:00", "job": "calendar", "result": "ok", "detail": "youtube 0/2 today | tiktok 0/2 today"}
+{"at": "2026-12-07T21:48:43+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled nothing; confirmed nothing"}
+{"at": "2026-12-07T21:48:43+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
+{"at": "2026-12-07T21:48:43+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
