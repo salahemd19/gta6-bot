@@ -5293,29 +5293,9 @@
   "by": "Cloud Claude review 2026-12-05"
  },
  "VCI-96cde1194e": {
-  "verdict": "keep",
-  "action_en": "A streamer in a white tank top stumbles through tall grass as an alligator closes in on him.",
-  "hooks_en": [
-   "WHAT IS HIDING IN THE GRASS?",
-   "GATOR OR PLAYER: WHO WINS?",
-   "WHY DID HE FREEZE IN THE SWAMP?"
-  ],
-  "category": "LEONIDA LIFE & DETAILS",
-  "strength": 7,
-  "window": [
-   4,
-   12
-  ],
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": true,
-   "violence_on_person": true,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": false
-  },
-  "by": "Cloud Claude review 2026-12-05"
+  "verdict": "reject",
+  "reason": "not clean: facecam and streamer captions; streamer talk",
+  "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-2c887e5a9a": {
   "verdict": "keep",
@@ -5534,29 +5514,9 @@
   "by": "Cloud Claude review 2026-12-05"
  },
  "VCI-e4a9fe506f": {
-  "verdict": "keep",
-  "action_en": "A tank ploughs down a busy road and ends up flipped over on its side.",
-  "hooks_en": [
-   "WHAT FLIPPED THE TANK?",
-   "TANK VS TRAFFIC: WHO WINS?",
-   "HOW DID THE TANK END UP LIKE THIS?"
-  ],
-  "category": "VIRAL MOMENTS & CHAOS",
-  "strength": 5,
-  "window": [
-   45,
-   55
-  ],
-  "risk": {
-   "weapons": true,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": false,
-   "sexual": false,
-   "explosion": true,
-   "fight_or_crime": true
-  },
-  "by": "Cloud Claude review 2026-12-05"
+  "verdict": "reject",
+  "reason": "not clean: facecam; German streamer talk",
+  "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-b84b73ee34": {
   "verdict": "keep",
@@ -5985,29 +5945,9 @@
   "by": "Cloud Claude review 2026-12-05"
  },
  "VCI-d878f51d19": {
-  "verdict": "keep",
-  "action_en": "A pink convertible tumbles off an elevated highway and ends as a wreck below.",
-  "hooks_en": [
-   "WHERE DID THE PINK CONVERTIBLE LAND?",
-   "CAN A PINK CAR SURVIVE THIS HIGHWAY?",
-   "THE OVERPASS OR THE CAR: WHO WINS?"
-  ],
-  "category": "VIRAL MOMENTS & CHAOS",
-  "strength": 7,
-  "window": [
-   31.0,
-   38.0
-  ],
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": false,
-   "sexual": false,
-   "explosion": true,
-   "fight_or_crime": false
-  },
-  "by": "Cloud Claude review 2026-12-05"
+  "verdict": "reject",
+  "reason": "not clean: facecam and streamer captions",
+  "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-9a231881e2": {
   "verdict": "keep",
@@ -6060,29 +6000,9 @@
   "by": "Cloud Claude review 2026-12-05"
  },
  "VCI-092abc2ce1": {
-  "verdict": "keep",
-  "action_en": "A motorcycle rider is thrown off the bike next to a concrete barrier on a highway.",
-  "hooks_en": [
-   "WHAT STOPPED THIS MOTORCYCLE?",
-   "CAN THE RIDER WALK AWAY FROM THIS?",
-   "BIKE OR BARRIER: WHO WON THIS ONE?"
-  ],
-  "category": "RACING & VEHICLES",
-  "strength": 6,
-  "window": [
-   7.0,
-   13.5
-  ],
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": false,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": false
-  },
-  "by": "Cloud Claude review 2026-12-05"
+  "verdict": "reject",
+  "reason": "not clean: facecam and streamer overlay",
+  "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-0af33799e6": {
   "verdict": "reject",
@@ -6376,54 +6296,14 @@
   "by": "Cloud Claude review 2026-12-05"
  },
  "VCI-b612208f9e": {
-  "verdict": "keep",
-  "action_en": "A seaplane descends over a swamp and ends up nose-down in the trees.",
-  "hooks_en": [
-   "CAN THE SEAPLANE LAND IN THE SWAMP?",
-   "WHERE DID THE SEAPLANE END UP?",
-   "SEAPLANE OR MANGROVES: WHO WINS?"
-  ],
-  "category": "RACING & VEHICLES",
-  "strength": 7,
-  "window": [
-   18.0,
-   26.0
-  ],
-  "risk": {
-   "violence_on_person": false,
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": false
-  },
-  "by": "Cloud Claude review 2026-12-05"
+  "verdict": "reject",
+  "reason": "not clean: avatar overlay and chat; streamer talk",
+  "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-5dc5821119": {
-  "verdict": "keep",
-  "action_en": "A blue sports car swerves into police cars on a city street and keeps driving.",
-  "hooks_en": [
-   "THE BLUE CAR VS THE POLICE: WHO WINS?",
-   "DID THE BLUE CAR REALLY DO THAT?",
-   "CAN THE BLUE CAR ESCAPE THE COPS?"
-  ],
-  "category": "VIRAL MOMENTS & CHAOS",
-  "strength": 6,
-  "window": [
-   2.5,
-   10.0
-  ],
-  "risk": {
-   "violence_on_person": false,
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": true
-  },
-  "by": "Cloud Claude review 2026-12-05"
+  "verdict": "reject",
+  "reason": "not clean: facecam and streamer overlay; streamer talk",
+  "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-d709c1657e": {
   "verdict": "reject",
@@ -7664,54 +7544,14 @@
   "by": "Cloud Claude review 2026-12-06"
  },
  "VCI-0c87a106b0": {
-  "verdict": "keep",
-  "action_en": "A parachuter glides over waterfront houses and lands on a rooftop.",
-  "hooks_en": [
-   "WHERE DOES THIS PARACHUTE LAND?",
-   "WHOSE ROOF IS THAT BELOW?",
-   "POOL OR ROOFTOP: WHICH ONE?"
-  ],
-  "category": "LEONIDA LIFE & DETAILS",
-  "strength": 5,
-  "window": [
-   16.0,
-   22.5
-  ],
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": false,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": false
-  },
-  "by": "Cloud Claude review 2026-12-06"
+  "verdict": "reject",
+  "reason": "not clean: facecam and streamer captions; streamer talk",
+  "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-faf7359200": {
-  "verdict": "keep",
-  "action_en": "A rider on a quad bike tries to bust through a fence and gets stopped.",
-  "hooks_en": [
-   "CAN THE QUAD BREAK THAT FENCE?",
-   "WHAT STOPPED THE QUAD BIKE?",
-   "QUAD OR FENCE: WHO WINS?"
-  ],
-  "category": "CHALLENGES & EXPERIMENTS",
-  "strength": 5,
-  "window": [
-   15.0,
-   21.5
-  ],
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": false,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": false
-  },
-  "by": "Cloud Claude review 2026-12-06"
+  "verdict": "reject",
+  "reason": "not clean: burned-in coloured streamer captions; streamer talk",
+  "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-ccd7f02343": {
   "verdict": "keep",
@@ -7914,29 +7754,9 @@
   "by": "Cloud Claude review 2026-12-06"
  },
  "VCI-752a1746ce": {
-  "verdict": "keep",
-  "action_en": "A rider launches off a dirt jump among other bikes and quads and crashes into an ATV.",
-  "hooks_en": [
-   "WHO WINS THIS DIRT BIKE JUMP?",
-   "WHAT HAPPENS TO THE QUAD AT THE TOP?",
-   "BIKE OR ATV: WHO LANDS FIRST?"
-  ],
-  "category": "RACING & VEHICLES",
-  "strength": 6,
-  "window": [
-   24,
-   32
-  ],
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": false,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": false
-  },
-  "by": "Cloud Claude review 2026-12-06"
+  "verdict": "reject",
+  "reason": "not clean: facecam and streamer captions; streamer talk",
+  "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-7cf5213bb1": {
   "verdict": "reject",
@@ -8354,28 +8174,8 @@
   "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-18c7f869a7": {
-  "verdict": "keep",
-  "action_en": "Two characters jump off a bridge and one opens an orange parachute over a camp.",
-  "hooks_en": [
-   "WILL THE PARACHUTE OPEN?",
-   "WHO JUMPS OFF THE BRIDGE?",
-   "WHAT IS IN THAT CAMP BELOW?"
-  ],
-  "category": "VIRAL MOMENTS & CHAOS",
-  "strength": 6,
-  "window": [
-   1,
-   8
-  ],
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": false,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": false
-  },
+  "verdict": "reject",
+  "reason": "not clean: coloured streamer captions and streamer talk; menu/phone screens",
   "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-700fee837a": {
@@ -8399,28 +8199,8 @@
   "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-05ea97ad90": {
-  "verdict": "keep",
-  "action_en": "A rider is thrown from a motorbike in a field of grazing cows.",
-  "hooks_en": [
-   "WHY DID THE BIKE STOP IN THE COWS?",
-   "COWS OR BIKE: WHO WINS?",
-   "WHO KNOCKED HIM OFF THE BIKE?"
-  ],
-  "category": "LEONIDA LIFE & DETAILS",
-  "strength": 6,
-  "window": [
-   4,
-   11
-  ],
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": false,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": false
-  },
+  "verdict": "reject",
+  "reason": "not clean: facecam and chat; streamer talk",
   "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-10d6fbfa16": {
@@ -8504,28 +8284,8 @@
   "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-2c71701d1f": {
-  "verdict": "keep",
-  "action_en": "A player character walks along a swamp bank past several alligators resting in the mud.",
-  "hooks_en": [
-   "WHY WALK PAST THESE GATORS?",
-   "HOW CLOSE CAN YOU GET TO THEM?",
-   "ARE THESE GATORS REALLY ASLEEP?"
-  ],
-  "category": "LEONIDA LIFE & DETAILS",
-  "strength": 6,
-  "window": [
-   6,
-   14
-  ],
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": false,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": false
-  },
+  "verdict": "reject",
+  "reason": "not clean: streamer avatar overlay, chat and streamer talk",
   "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-58382d9f28": {
@@ -8891,6 +8651,66 @@
    "explosion": true,
    "fight_or_crime": true
   },
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-1935a71d5d": {
+  "verdict": "reject",
+  "reason": "not clean: facecam, chat; streamer talk; wasted/phone screens",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-8e69f1baa2": {
+  "verdict": "reject",
+  "reason": "not clean: facecam and chat; streamer talk",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-369248c6c0": {
+  "verdict": "reject",
+  "reason": "not clean: coloured streamer captions; streamer talk over whole clip",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-153a9d8a76": {
+  "verdict": "reject",
+  "reason": "not clean: facecam overlay; car showcase",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-db67c7564e": {
+  "verdict": "reject",
+  "reason": "not clean: facecam overlay",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-d34264e6fa": {
+  "verdict": "reject",
+  "reason": "not clean: facecam, goal bar and chat; streamer talk",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-476b1ed6f1": {
+  "verdict": "reject",
+  "reason": "not clean: facecam overlay; cutscene",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-90cc54cf09": {
+  "verdict": "reject",
+  "reason": "not clean: facecam, stream banner and chat; streamer talk",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-d9d008f145": {
+  "verdict": "reject",
+  "reason": "not clean: chat, streamer banners and captions; streamer talk",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-e5b3e8415e": {
+  "verdict": "reject",
+  "reason": "not clean: facecam, streamer name tag and captions; streamer talk",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-66003e2f3b": {
+  "verdict": "reject",
+  "reason": "not clean: facecam overlay and streamer talk",
+  "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-ae3635df6f": {
+  "verdict": "reject",
+  "reason": "not clean: facecam, sub goal bar and chat; menu/map screens",
   "by": "Cloud Claude review 2026-12-07"
  }
 }
