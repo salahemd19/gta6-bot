@@ -42,17 +42,35 @@ def query_test(title, first_two, queries):
     return out
 
 
+LABELS = {
+    "en": {"labels": "Every claim in this video carries a label: CONFIRMED (Rockstar), TESTED (filmed by us), "
+                     "COMMUNITY DISCOVERY (credited), UNVERIFIED.",
+           "chapters": "Chapters", "protocol": "Test protocol", "method": "Method",
+           "timestamps": "Timestamps in the official videos", "sources": "Sources and credits",
+           "music": "Music: ", "music_todo": "[fill from the tracks used - YouTube Audio Library]",
+           "own": "Game footage captured by VICECITY INTEL on PS5. ",
+           "none": "No footage in this video was captured by us: every game shot is credited on screen. "},
+    "fr": {"labels": "Chaque affirmation de cette vidéo porte une étiquette : CONFIRMÉ (Rockstar), TESTÉ (filmé par nous), "
+                     "DÉCOUVERTE COMMUNAUTÉ (créditée), NON VÉRIFIÉ.",
+           "chapters": "Chapitres", "protocol": "Protocole de test", "method": "Méthode",
+           "timestamps": "Repères dans les vidéos officielles", "sources": "Sources et crédits",
+           "music": "Musique : ", "music_todo": "[à compléter avec les pistes utilisées - YouTube Audio Library]",
+           "own": "Images du jeu capturées par VICECITY INTEL sur PS5. ",
+           "none": "Aucune image de cette vidéo n'a été capturée par nous : chaque plan du jeu est crédité à l'écran. "},
+}
+
+
 def description(meta, chs, s):
+    L = LABELS.get(s.get("language", "en"), LABELS["en"])
     first_two = meta["description_lead"]
     lines = [*first_two, ""]
-    lines += ["Every claim in this video carries a label: CONFIRMED (Rockstar), TESTED (filmed by us), "
-              "COMMUNITY DISCOVERY (credited), UNVERIFIED.", ""]
-    lines += ["Chapters"] + [f"{S.mmss(c['start_s'])} {c['title']}" for c in chs] + [""]
+    lines += [L["labels"], ""]
+    lines += [L["chapters"]] + [f"{S.mmss(c['start_s'])} {c['title']}" for c in chs] + [""]
     tested = any(c["label"] == "TESTED" for c in s["claims"])
-    lines += ["Test protocol" if tested else "Method", s["protocol"], ""]
+    lines += [L["protocol"] if tested else L["method"], s["protocol"], ""]
     if meta.get("timestamps"):
-        lines += ["Timestamps in the official videos"] + [f"- {t}" for t in meta["timestamps"]] + [""]
-    lines += ["Sources and credits"]
+        lines += [L["timestamps"]] + [f"- {t}" for t in meta["timestamps"]] + [""]
+    lines += [L["sources"]]
     for c in s["claims"]:
         for src in c["sources"]:
             lines.append(f"- {c['id']}: {src}")
@@ -67,9 +85,8 @@ def description(meta, chs, s):
     for extra in meta.get("credits", []):
         lines.append(f"- {extra}")
     own = (C.folder(s["id"]) / "footage").exists() and any((C.folder(s["id"]) / "footage").glob("beat_*"))
-    lines += ["", "Music: " + (meta.get("music_credit") or "[fill from the tracks used - YouTube Audio Library]"),
-              ("Game footage captured by VICECITY INTEL on PS5. " if own else
-               "No footage in this video was captured by us: every game shot is credited on screen. ")
+    lines += ["", L["music"] + (meta.get("music_credit") or L["music_todo"]),
+              (L["own"] if own else L["none"])
               + "Grand Theft Auto VI (c) Rockstar Games.",
               "", " ".join(meta["hashtags"][:3])]
     return "\n".join(lines)

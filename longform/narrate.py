@@ -105,6 +105,54 @@ def _chatterbox(jobs, out_dir, lang="en"):
     return {str(w) for t, w in jobs if done(t, w)}
 
 
+def _azure_credentials():
+    """AZURE_SPEECH_KEY / AZURE_SPEECH_REGION from the environment, else from VICECITY-INTEL/.env (those two names
+    only). Never printed or logged."""
+    key, region = os.environ.get("AZURE_SPEECH_KEY"), os.environ.get("AZURE_SPEECH_REGION")
+    env = C.ROOT.parent / ".env"
+    if not (key and region) and env.exists():
+        for line in env.read_text(encoding="utf-8", errors="replace").splitlines():
+            name, _, value = line.partition("=")
+            value = value.strip().strip('"').strip("'")
+            if name.strip() == "AZURE_SPEECH_KEY" and not key:
+                key = value
+            elif name.strip() == "AZURE_SPEECH_REGION" and not region:
+                region = value
+    return key, region
+
+
+def azure_ssml(text, voice, lang, rate="0%", pitch="0%", say=None):
+    """SSML for one beat. `say` maps written forms to how they are spoken (e.g. "GTA 6" -> "GTA six")."""
+    from xml.sax.saxutils import escape  # noqa: PLC0415
+    for written, spoken in (say or {}).items():
+        text = text.replace(written, spoken)
+    locale = {"fr": "fr-FR", "en": "en-US"}.get(lang, lang)
+    return (f'<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="{locale}">'
+            f'<voice name="{voice}"><prosody rate="{rate}" pitch="{pitch}">{escape(text)}</prosody></voice></speak>')
+
+
+def _azure(jobs, out_dir, lang="en"):
+    """Microsoft Azure neural voices (REST, no SDK). Config narration.azure_<lang> (else narration.azure):
+    {"voice": "fr-FR-HenriNeural", "rate": "0%", "pitch": "0%", "say": {...}}. Needs the owner's Azure key."""
+    n = C.cfg()["narration"]
+    conf = n.get(f"azure_{lang}") or n.get("azure")
+    key, region = _azure_credentials()
+    if not (conf and key and region):
+        return set()
+    import requests  # noqa: PLC0415
+    url = f"https://{region}.tts.speech.microsoft.com/cognitiveservices/v1"
+    headers = {"Ocp-Apim-Subscription-Key": key, "Content-Type": "application/ssml+xml",
+               "X-Microsoft-OutputFormat": "riff-48khz-16bit-mono-pcm", "User-Agent": "vicecity-longform"}
+    done = set()
+    for text, w in jobs:
+        ssml = azure_ssml(text, conf["voice"], lang, conf.get("rate", "0%"), conf.get("pitch", "0%"), conf.get("say"))
+        r = requests.post(url, data=ssml.encode("utf-8"), headers=headers, timeout=120)
+        if r.ok and len(r.content) > 1000:
+            Path(w).write_bytes(r.content)
+            done.add(str(w))
+    return done
+
+
 def _kokoro(jobs, out_dir, lang="en"):
     if lang != "en" or not (KOKORO_MODEL.exists() and KOKORO_VOICES.exists()):
         return set()
@@ -128,12 +176,12 @@ def _one_by_one(fn):  # piper and sapi are English voices here: they never read 
     return lambda jobs, out_dir, lang="en": {str(w) for t, w in jobs if lang == "en" and fn(t, w)}
 
 
-ENGINES = {"chatterbox": _chatterbox, "kokoro": _kokoro, "piper": _one_by_one(_piper), "sapi": _one_by_one(_sapi)}
+ENGINES = {"azure": _azure, "chatterbox": _chatterbox, "kokoro": _kokoro, "piper": _one_by_one(_piper), "sapi": _one_by_one(_sapi)}
 
 
 def engine_settings(name):
     n = C.cfg()["narration"]
-    return {"chatterbox": n.get("chatterbox"), "kokoro": n.get("kokoro"),
+    return {"azure": n.get("azure_fr") or n.get("azure"), "chatterbox": n.get("chatterbox"), "kokoro": n.get("kokoro"),
             "piper": os.environ.get("PIPER_VOICE") or DEFAULT_VOICE}.get(name)
 
 
@@ -159,13 +207,13 @@ def voice_beats(pid, fill_results=True):
             continue
         if final.exists() and kf.exists():  # same text, same engine and settings: reuse (a draft voice is retried)
             c = json.loads(kf.read_text(encoding="utf-8"))
-            if c.get("source") in narr["engines"] and c["source"] not in narr["draft_engines"] \
+            if c.get("source") in narr.get(f"engines_{C.language(pid)}", narr["engines"]) and c["source"] not in narr["draft_engines"] \
                     and c.get("key") == _voice_key(text, rec, c["source"]):
                 rows[n] = {"beat": n, "file": str(final), "seconds": c["seconds"], "source": c["source"], "text": text}
                 continue
         todo.append((n, text, final, raw, kf, None))
     pending = [t for t in todo if t[5] is None]
-    for name in narr["engines"]:
+    for name in narr.get(f"engines_{C.language(pid)}", narr["engines"]):
         if not pending:
             break
         made = ENGINES[name]([(t[1], t[3]) for t in pending], out_dir, C.language(pid))

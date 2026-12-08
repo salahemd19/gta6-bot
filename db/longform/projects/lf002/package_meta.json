@@ -1,50 +1,52 @@
 {
  "titles": [
-  "GTA 6 vs Real Florida: 8,700 Alligators in One Year",
-  "GTA 6's Alligator in a Store Really Happened (Sort Of)",
-  "GTA 6's Flamingos Are More Accurate Than You Think",
-  "GTA 6 Wildlife vs Florida: 4 Shots, 4 Matches",
-  "Florida Removed 8,700 Alligators. GTA 6 Barely Shows 4"
+  "GTA 6 vs la vraie Floride : 8 700 alligators en un an",
+  "La Floride a capturé 8 700 alligators. GTA 6 a raison",
+  "L'alligator du magasin de GTA 6 a existé (presque)",
+  "Les flamants roses de GTA 6 sont plus vrais que prévu",
+  "GTA 6 a copié la Floride ? On a vérifié 4 plans",
+  "GTA 6 contre la vraie Floride : 4 plans, 4 vérités",
+  "Les animaux de GTA 6 existent vraiment en Floride",
+  "8 700 alligators en un an : GTA 6 n'exagère pas"
  ],
- "chosen": "GTA 6 vs Real Florida: 8,700 Alligators in One Year",
- "thumb_words": "IT HAPPENED",
+ "chosen": "GTA 6 a copié la Floride ? On a vérifié 4 plans",
+ "thumb_words": "C'EST ARRIVÉ",
  "description_lead": [
-  "GTA 6 animals vs real Florida: every animal shot in Rockstar's trailers checked against real wildlife records - 8,700+ nuisance alligators captured in 2024, a real alligator carried into a store, 101 flamingos after Hurricane Idalia, 5,195 iguanas in two days.",
-  "Every real-world fact is dated and sourced below. Game side: Rockstar's official footage only; in-game behaviour is not judged (no gameplay captured)."
+  "Les animaux de GTA 6 face à la vraie Floride : chaque plan d'animal des trailers de Rockstar comparé aux vrais chiffres - plus de 8 700 alligators nuisibles capturés en 2024, un vrai alligator apporté dans une supérette, 101 flamants roses après l'ouragan Idalia, 5 195 iguanes en deux jours.",
+  "Chaque fait réel est daté et sourcé ci-dessous. Côté jeu : uniquement les images officielles de Rockstar ; le comportement en jeu n'est pas jugé (aucun gameplay filmé)."
  ],
  "queries": [
-  "gta 6 animals",
-  "gta 6 real florida",
+  "gta 6 animaux",
+  "gta 6 floride",
   "gta 6 alligator"
  ],
  "tags": [
   "GTA 6",
   "GTA VI",
-  "GTA 6 animals",
-  "GTA 6 wildlife",
+  "GTA 6 animaux",
+  "GTA 6 faune",
   "GTA 6 alligator",
-  "GTA 6 real Florida",
-  "GTA 6 vs real life",
-  "GTA 6 flamingo",
-  "GTA 6 iguana",
+  "GTA 6 Floride",
+  "GTA 6 vs vraie vie",
+  "GTA 6 flamant rose",
+  "GTA 6 iguane",
   "Leonida",
   "Grand Theft Auto 6",
-  "Florida wildlife"
+  "GTA 6 français"
  ],
  "hashtags": [
   "#GTA6",
   "#GTAVI",
   "#Leonida"
  ],
- "thumbnail": "db/longform/projects/lf002/th/thumb_T1.png",
+ "thumbnail": "db/longform/projects/lf002/th/thumb_T2.png",
  "timestamps": [
-  "Trailer 1 (Rockstar Games): 0:20 flamingos with alligators in the grass, 0:42 pool alligator (in-game social post), 0:47 store alligator - https://www.youtube.com/watch?v=QdBZY2fkU-0",
-  "Launch Trailer (Rockstar Games): 0:20 green iguana - https://www.youtube.com/watch?v=rz1B4B2yBZY"
+  "Trailer 1 (Rockstar Games) : 0:20 flamants roses avec des alligators dans l'herbe, 0:42 alligator de piscine (post sur le réseau du jeu), 0:47 alligator du magasin - https://www.youtube.com/watch?v=QdBZY2fkU-0",
+  "Trailer de lancement (Rockstar Games) : 0:20 iguane vert - https://www.youtube.com/watch?v=rz1B4B2yBZY"
  ],
  "credits": [
-  "Rockstar Games - all game footage in this video is from Rockstar's official GTA VI trailers, credited on screen",
-  "Real-world sources (no real-world footage or photos are used): FWC records via WKMG News 6 (11 Jun 2026); Global News and WKMG (2018); Audubon Florida (2023, 6 May 2024); FWC news release and WUSF (4 Feb 2026); Emerging Infectious Diseases, CDC (Feb 2018); US Fish and Wildlife Service (22 Feb 2017)",
-  "Previous video (the frame count this one builds on): GTA 6 Has 170 Animals. The Trailers Show 11 Seconds"
+  "Rockstar Games - toutes les images du jeu viennent des trailers officiels de GTA VI de Rockstar, créditées à l'écran",
+  "Sources réelles (aucune image ou vidéo réelle n'est utilisée) : données FWC via WKMG News 6 (11 juin 2026) ; Global News et WKMG (2018) ; Audubon Florida (2023, 6 mai 2024) ; communiqué FWC et WUSF (4 févr. 2026) ; Emerging Infectious Diseases, CDC (févr. 2018) ; US Fish and Wildlife Service (22 févr. 2017)"
  ],
  "chapters_source": "render timeline (beat starts); recompute from the final cut's transcript with yt-chapters"
 }

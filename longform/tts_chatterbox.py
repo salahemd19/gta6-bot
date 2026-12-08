@@ -38,6 +38,9 @@ def main(path):
         model = ChatterboxTTS.from_local(cfg["model_dir"], "cpu")
     else:
         from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+        if lang != "zh":  # the Chinese word splitter downloads a model at start-up; no other language uses it
+            from chatterbox.models.tokenizers import tokenizer as tok
+            tok.ChineseCangjieConverter._init_segmenter = lambda self: setattr(self, "segmenter", None)
         model = ChatterboxMultilingualTTS.from_local(cfg["model_dir"], "cpu")
     pause = torch.zeros(1, int(model.sr * 0.28))
     for job in cfg["jobs"]:

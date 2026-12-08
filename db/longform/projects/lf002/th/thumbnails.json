@@ -23,6 +23,30 @@
     150
    ],
    "brief": "Rockstar's store alligator zoomed; the words say the real Florida version happened (Jacksonville, 2018). Frame credited Rockstar Games."
+  },
+  {
+   "id": "T2",
+   "pairs_with": "GTA 6 vs la vraie Floride : 8 700 alligators en un an",
+   "words": "C'EST ARRIVÉ",
+   "lines": [
+    "C'EST",
+    "ARRIVÉ"
+   ],
+   "accent": "cyan",
+   "frame": "db/longform/projects/lf001/th/frames/store_gator_t4.jpg",
+   "dim": 0.15,
+   "focal": "store alligator (Rockstar Trailer 1, 0:47), zoomed",
+   "focal_box": [
+    585,
+    262,
+    505,
+    260
+   ],
+   "text_xy": [
+    40,
+    150
+   ],
+   "brief": "French version of T1: Rockstar's store alligator zoomed; the words say the real Florida version happened (Jacksonville, 2018). Frame credited Rockstar Games."
   }
  ],
  "renders": [
@@ -35,6 +59,18 @@
    "text_contrast": [
     16.28,
     5.64
+   ],
+   "contrast_ok": true
+  },
+  {
+   "id": "T2",
+   "file": "db\\longform\\projects\\lf002\\th\\thumb_T2.png",
+   "feed_preview": "db\\longform\\projects\\lf002\\th\\thumb_T2_feed.png",
+   "mockup": false,
+   "words": 2,
+   "text_contrast": [
+    11.36,
+    6.03
    ],
    "contrast_ok": true
   }

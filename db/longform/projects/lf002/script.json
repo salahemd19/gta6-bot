@@ -53,7 +53,7 @@
    }
   }
  ],
- "protocol": "Game side: only the six animal shots in Rockstar's four main GTA 6 videos, as counted frame by frame in lf001 (5 Dec 2026). Real side: each fact carries its source and date on screen and in the description; where an agency page refused automated reading, the figure is taken from dated news coverage citing the agency and labelled that way. No gameplay was captured by us, so nothing about in-game behaviour is claimed.",
+ "protocol": "Côté jeu : uniquement les six plans d'animaux des quatre principales vidéos de GTA 6 de Rockstar, comptés image par image le 5 décembre 2026. Côté réel : chaque fait porte sa source et sa date, à l'écran et dans la description ; quand la page d'une agence refusait la lecture automatique, le chiffre vient d'articles de presse datés qui citent l'agence, et c'est indiqué. Aucun gameplay n'a été filmé par nous, donc rien n'est affirmé sur le comportement en jeu.",
  "claims": [
   {
    "id": "F1",
@@ -158,7 +158,7 @@
  "beats": [
   {
    "id": 1,
-   "chapter": "The real numbers",
+   "chapter": "Les vrais chiffres",
    "kind": "hook",
    "est_s": 12,
    "music": "tension-low",
@@ -183,11 +183,12 @@
     }
    ],
    "text_en": "GUESS THE NUMBER",
-   "narration_en": "Before you say GTA 6 got Florida wrong, ask how many nuisance alligators the real Florida removed in 2024. You will not guess it."
+   "narration_en": "Before you say GTA 6 got Florida wrong, ask how many nuisance alligators the real Florida removed in 2024. You will not guess it.",
+   "chapter_en": "The real numbers"
   },
   {
    "id": 2,
-   "chapter": "The real numbers",
+   "chapter": "Les vrais chiffres",
    "kind": "turn",
    "est_s": 26,
    "music": "tension-low",
@@ -200,11 +201,12 @@
    "graphic": true,
    "still": "st/s02.jpg",
    "text_en": "LEONIDA VS FLORIDA",
-   "narration_en": "In our last video, we counted every animal in Rockstar's four main GTA 6 videos. Six shots, about eleven seconds. This time, we hold each of those shots up against the real Florida. The game side comes only from Rockstar's own footage. The real side comes from wildlife agencies, scientists and news reports, and every one is dated, on screen and in the description."
+   "narration_en": "In our last video, we counted every animal in Rockstar's four main GTA 6 videos. Six shots, about eleven seconds. This time, we hold each of those shots up against the real Florida. The game side comes only from Rockstar's own footage. The real side comes from wildlife agencies, scientists and news reports, and every one is dated, on screen and in the description.",
+   "chapter_en": "The real numbers"
   },
   {
    "id": 3,
-   "chapter": "The pool alligator",
+   "chapter": "L'alligator de la piscine",
    "kind": "body",
    "est_s": 34,
    "music": "swamp-pulse",
@@ -222,11 +224,12 @@
    ],
    "still": "st/s03.jpg",
    "text_en": "8,700+ IN 2024",
-   "narration_en": "Trailer one, forty-two seconds in. An alligator is pulled out of a backyard pool, shown as a post on the game's own social feed. In real Florida, that's a routine call. The state wildlife commission runs a nuisance alligator program. An alligator usually counts as a nuisance when it's at least four feet long, and someone believes it threatens people, pets or property. In 2024, more than eight thousand seven hundred were captured across the state."
+   "narration_en": "Trailer one, forty-two seconds in. An alligator is pulled out of a backyard pool, shown as a post on the game's own social feed. In real Florida, that's a routine call. The state wildlife commission runs a nuisance alligator program. An alligator usually counts as a nuisance when it's at least four feet long, and someone believes it threatens people, pets or property. In 2024, more than eight thousand seven hundred were captured across the state.",
+   "chapter_en": "The pool alligator"
   },
   {
    "id": 4,
-   "chapter": "The store alligator",
+   "chapter": "L'alligator du magasin",
    "kind": "body",
    "est_s": 30,
    "music": "swamp-pulse",
@@ -244,11 +247,12 @@
    ],
    "still": "st/s04.jpg",
    "text_en": "JACKSONVILLE, 2018",
-   "narration_en": "Five seconds later in the same trailer, an alligator walks into a convenience store, filmed by a security camera. Real Florida has a version of that clip, and it's stranger. In 2018, a man in Jacksonville walked into a convenience store carrying a live alligator. The video went viral, and the wildlife commission investigated. In the game, the alligator walks in by itself. In real life, somebody brought it."
+   "narration_en": "Five seconds later in the same trailer, an alligator walks into a convenience store, filmed by a security camera. Real Florida has a version of that clip, and it's stranger. In 2018, a man in Jacksonville walked into a convenience store carrying a live alligator. The video went viral, and the wildlife commission investigated. In the game, the alligator walks in by itself. In real life, somebody brought it.",
+   "chapter_en": "The store alligator"
   },
   {
    "id": 5,
-   "chapter": "The flamingos",
+   "chapter": "Les flamants roses",
    "kind": "body",
    "est_s": 40,
    "music": "curious-pluck",
@@ -266,11 +270,12 @@
    ],
    "still": "st/s05.jpg",
    "text_en": "101 FLAMINGOS",
-   "narration_en": "Now the flamingos. Trailer one's wetland is full of them, with two alligators lying in the grass underneath. That looks like the least realistic shot in the trailer. It might be the most up to date. Flamingos used to live in Florida, and probably bred here, until the feather trade and the draining of the Everglades pushed them out. Then, in August 2023, Hurricane Idalia blew flamingos back in. In February 2024, an Audubon census counted one hundred and one wild American flamingos across the state."
+   "narration_en": "Now the flamingos. Trailer one's wetland is full of them, with two alligators lying in the grass underneath. That looks like the least realistic shot in the trailer. It might be the most up to date. Flamingos used to live in Florida, and probably bred here, until the feather trade and the draining of the Everglades pushed them out. Then, in August 2023, Hurricane Idalia blew flamingos back in. In February 2024, an Audubon census counted one hundred and one wild American flamingos across the state.",
+   "chapter_en": "The flamingos"
   },
   {
    "id": 6,
-   "chapter": "The iguana",
+   "chapter": "L'iguane",
    "kind": "body",
    "est_s": 34,
    "music": "curious-pluck",
@@ -288,11 +293,12 @@
    ],
    "still": "st/s06.jpg",
    "text_en": "5,195 IN 2 DAYS",
-   "narration_en": "The launch trailer, twenty seconds in. A green iguana crosses the road. In real Florida, green iguanas are an invasive species. This February, a cold snap stunned so many of them that they dropped out of trees. For two days, the state let people collect them without a permit. Five thousand, one hundred and ninety-five were brought in."
+   "narration_en": "The launch trailer, twenty seconds in. A green iguana crosses the road. In real Florida, green iguanas are an invasive species. This February, a cold snap stunned so many of them that they dropped out of trees. For two days, the state let people collect them without a permit. Five thousand, one hundred and ninety-five were brought in.",
+   "chapter_en": "The iguana"
   },
   {
    "id": 7,
-   "chapter": "Not in any trailer",
+   "chapter": "Dans aucun trailer",
    "kind": "body",
    "est_s": 44,
    "music": "tension-rise",
@@ -308,11 +314,12 @@
    "graphic": true,
    "still": "st/s07.jpg",
    "text_en": "NOT IN ANY TRAILER",
-   "narration_en": "Two animals people expect in Leonida aren't in any of Rockstar's videos, but they're very real in Florida. Rhesus macaques were released at Silver Springs in the 1930s to draw tourists. By 2015, about a hundred and seventy-five lived there, and a study in the CDC's own journal found four to fourteen percent of the ones sampled were shedding herpes B virus. And the Florida panther is real, and tan. In 2017, there were an estimated one hundred and twenty to two hundred and thirty adults and young. Guides talk about a black panther in Leonida. Nobody has shown it on video yet, so it stays unverified."
+   "narration_en": "Two animals people expect in Leonida aren't in any of Rockstar's videos, but they're very real in Florida. Rhesus macaques were released at Silver Springs in the 1930s to draw tourists. By 2015, about a hundred and seventy-five lived there, and a study in the CDC's own journal found four to fourteen percent of the ones sampled were shedding herpes B virus. And the Florida panther is real, and tan. In 2017, there were an estimated one hundred and twenty to two hundred and thirty adults and young. Guides talk about a black panther in Leonida. Nobody has shown it on video yet, so it stays unverified.",
+   "chapter_en": "Not in any trailer"
   },
   {
    "id": 8,
-   "chapter": "The scoreboard",
+   "chapter": "Le bilan",
    "kind": "payoff",
    "est_s": 34,
    "music": "resolve",
@@ -329,11 +336,12 @@
    "graphic": true,
    "still": "st/s08.jpg",
    "text_en": "4 OF 4 MATCH",
-   "narration_en": "So what did Rockstar get right? Alligators in pools: real, and thousands of calls a year. An alligator in a store: real, although in real life a person carried it in. Flamingos: real again, and only recently. Iguanas: real, and a problem the state actively removes. What we can't judge from trailers is how any of these animals behave in the game. That needs gameplay, and we'll only claim it when we've filmed it."
+   "narration_en": "So what did Rockstar get right? Alligators in pools: real, and thousands of calls a year. An alligator in a store: real, although in real life a person carried it in. Flamingos: real again, and only recently. Iguanas: real, and a problem the state actively removes. What we can't judge from trailers is how any of these animals behave in the game. That needs gameplay, and we'll only claim it when we've filmed it.",
+   "chapter_en": "The scoreboard"
   },
   {
    "id": 9,
-   "chapter": "The scoreboard",
+   "chapter": "Le bilan",
    "kind": "close",
    "est_s": 16,
    "music": "resolve",
@@ -344,10 +352,12 @@
    "graphic": true,
    "still": "st/s09.jpg",
    "text_en": "YOUR CLIP?",
-   "narration_en": "If you've filmed one of these animals in Leonida, an alligator in a pool, an iguana or a flamingo flock, send it to us with the place. The best clips get checked against the real thing in a future video, with your name on screen."
+   "narration_en": "If you've filmed one of these animals in Leonida, an alligator in a pool, an iguana or a flamingo flock, send it to us with the place. The best clips get checked against the real thing in a future video, with your name on screen.",
+   "chapter_en": "The scoreboard"
   }
  ],
  "ending_cta": "Une seule demande : envoyez un clip d'un de ces animaux à Leonida, avec l'endroit. Comparé à la réalité dans une prochaine vidéo, crédité à l'écran.",
  "working_title_en": "Every animal in GTA 6's trailers vs the real Florida",
- "ending_cta_en": "One ask: send a clip of one of these animals in Leonida, with the place. Checked against the real thing in a future video, credited on screen."
+ "ending_cta_en": "One ask: send a clip of one of these animals in Leonida, with the place. Checked against the real thing in a future video, credited on screen.",
+ "protocol_en": "Game side: only the six animal shots in Rockstar's four main GTA 6 videos, as counted frame by frame in lf001 (5 Dec 2026). Real side: each fact carries its source and date on screen and in the description; where an agency page refused automated reading, the figure is taken from dated news coverage citing the agency and labelled that way. No gameplay was captured by us, so nothing about in-game behaviour is claimed."
 }

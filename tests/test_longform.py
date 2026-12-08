@@ -266,6 +266,7 @@ class RenderPieces(Sandbox):
         from longform import narrate as N
         s = mini_script()
         s["beats"] = s["beats"][:3]
+        s["language"] = "en"  # the English engine chain
         C.save(S.path("t1"), s)
         calls = []
 
@@ -299,6 +300,18 @@ class RenderPieces(Sandbox):
         s["language"] = "fr"
         C.save(S.path("t1"), s)
         self.assertEqual(C.language("t1"), "fr")
+
+    def test_azure_ssml_escapes_text_and_applies_spoken_forms(self):
+        from longform import narrate as N
+        x = N.azure_ssml("GTA 6 & la Floride <vraie>", "fr-FR-HenriNeural", "fr", say={"GTA 6": "GTA six"})
+        self.assertIn('xml:lang="fr-FR"', x)
+        self.assertIn('name="fr-FR-HenriNeural"', x)
+        self.assertIn("GTA six &amp; la Floride &lt;vraie&gt;", x)
+
+    def test_azure_without_a_key_voices_nothing(self):
+        from longform import narrate as N
+        with mock.patch.object(N, "_azure_credentials", return_value=(None, None)):
+            self.assertEqual(N._azure([("Bonjour.", self.tmp / "b01_raw.wav")], self.tmp, "fr"), set())
 
     def test_segment_cache_key_changes_with_any_input(self):
         img = self.tmp / "s.jpg"
