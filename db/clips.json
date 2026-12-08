@@ -62518,9 +62518,10 @@
   "authenticity_evidence": [
    "Listed in Kick's Grand Theft Auto VI category (not proof by itself)",
    "Frame sheet reviewed 2026-12-05",
+   "Frame sheet reviewed 2026-12-08",
    "Frame sheet reviewed 2026-12-08"
   ],
-  "category": "CHALLENGES & EXPERIMENTS",
+  "category": "RACING & VEHICLES",
   "subcategory": "money_tips",
   "description": "Free Money",
   "editorial_notes": "",
@@ -62539,7 +62540,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-08T01:39:01+00:00",
+  "updated_at": "2026-12-08T21:54:14+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 16.7,
@@ -62664,19 +62665,19 @@
   },
   "brief": {
    "treatment": "REACTION",
-   "series": "MYTHE OU RÉALITÉ ?",
-   "category": "CHALLENGES & EXPERIMENTS",
+   "series": "LE BANC D'ESSAI",
+   "category": "RACING & VEHICLES",
    "hooks": [
-    "CAN THE BIKE BEAT THE TRAIN?",
-    "WHAT'S ON THE OTHER SIDE OF THE TRAIN?",
-    "DID HE MISJUDGE THE TRACKS?"
+    "LA MOTO DOUBLE LE TRAIN ?",
+    "CE TRAIN LAISSE-T-IL PASSER LA MOTO ?",
+    "LE MOTARD OU LE TRAIN : QUI GAGNE ?"
    ],
-   "best_hook": "CAN THE BIKE BEAT THE TRAIN?",
-   "title": "CAN THE BIKE BEAT THE TRAIN? 😱 GTA 6",
-   "description": "A rider on a dirt bike races alongside a long train, then veers toward the tracks. Creator: @iceposeidon (Kick).",
-   "caption": "CAN THE BIKE BEAT THE TRAIN? 😱 Had you seen it already? Answer below 👇 🎥 @iceposeidon #GTA6 #GTAVI #fyp",
+   "best_hook": "LA MOTO DOUBLE LE TRAIN ?",
+   "title": "LA MOTO DOUBLE LE TRAIN ? 😱 GTA 6",
+   "description": "Un motard roule le long d'un train sur un chemin de terre jusqu'à l'écran « wasted ». Créateur: @iceposeidon (Kick).",
+   "caption": "LA MOTO DOUBLE LE TRAIN ? 😱 Tu l'avais déjà vu ? Réponds en commentaire 👇 🎥 @iceposeidon #GTA6 #GTA6FR #GTAVI #pourtoi",
    "narration": null,
-   "cta": "Had you seen it already? Answer below",
+   "cta": "Tu l'avais déjà vu ? Réponds en commentaire",
    "editing": [
     "Cut source 3.00s -> 9.50s (6.5s).",
     "Keep the original voice loud, one big French reaction caption on the peak, punch-in zoom on the burst.",
@@ -272407,7 +272408,7 @@
   "vod_starts_at": 0,
   "is_mature": false,
   "discovered_at": "2026-11-28T08:54:55+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -272439,8 +272440,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-08T01:39:01+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-08T21:54:12+00:00",
   "metrics": {
    "motion": 19.4,
    "still": 0.0,
@@ -272595,7 +272596,8 @@
   },
   "origin": "original",
   "views_per_hour_recent": 0.0,
-  "category_reviewed": true
+  "category_reviewed": true,
+  "manual_state": true
  },
  "clip_01M8D523HTN3GQAFY3XWG6AC1A": {
   "id": "clip_01M8D523HTN3GQAFY3XWG6AC1A",
@@ -332995,7 +332997,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-28T19:33:45+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -333039,8 +333041,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-08T11:19:15+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-08T21:53:59+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 21.1,
@@ -333252,7 +333254,8 @@
   },
   "analysed_at": "2026-11-28T20:52:17+00:00",
   "viral_potential": 7.44,
-  "category_reviewed": true
+  "category_reviewed": true,
+  "manual_state": true
  },
  "clip_01M8HTA6N5MA34WAFS0MK3ZYC5": {
   "id": "clip_01M8HTA6N5MA34WAFS0MK3ZYC5",
@@ -541656,7 +541659,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-30T05:52:37+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -541700,8 +541703,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-07T19:50:32+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-08T21:54:08+00:00",
   "metrics": {
    "motion": 16.6,
    "still": 0.01,
@@ -541842,7 +541845,8 @@
   "analysed_at": "2026-11-30T07:43:30+00:00",
   "viral_potential": 7.47,
   "views_per_hour_recent": 0.0,
-  "category_reviewed": true
+  "category_reviewed": true,
+  "manual_state": true
  },
  "clip_01M8NFJZZJYDK2QJH7YPNY07CM": {
   "id": "clip_01M8NFJZZJYDK2QJH7YPNY07CM",
@@ -675849,7 +675853,7 @@
   "analytics": {},
   "stage": "DISCOVERED",
   "state": "expired",
-  "updated_at": "2026-12-08T21:52:57+00:00",
+  "updated_at": "2026-12-08T21:54:17+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M8SRRJXTMZ7S2ZJGXMFY52XE": {
@@ -676366,7 +676370,7 @@
   "analytics": {},
   "stage": "DISCOVERED",
   "state": "expired",
-  "updated_at": "2026-12-08T21:52:57+00:00",
+  "updated_at": "2026-12-08T21:54:17+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M8SRQANWPX534GZBQXGBKKPG": {
@@ -676428,7 +676432,7 @@
   "analytics": {},
   "stage": "DISCOVERED",
   "state": "expired",
-  "updated_at": "2026-12-08T21:52:57+00:00",
+  "updated_at": "2026-12-08T21:54:17+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M8SRPR7CDKAMPT4QC76FENYY": {
@@ -676490,7 +676494,7 @@
   "analytics": {},
   "stage": "DISCOVERED",
   "state": "expired",
-  "updated_at": "2026-12-08T21:52:57+00:00",
+  "updated_at": "2026-12-08T21:54:17+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M8SRPGFCVTKTSNSZG2PTF37K": {
@@ -676552,7 +676556,7 @@
   "analytics": {},
   "stage": "DISCOVERED",
   "state": "expired",
-  "updated_at": "2026-12-08T21:52:57+00:00",
+  "updated_at": "2026-12-08T21:54:17+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M8SRPCJM69EGGZ9XQYM27ZA0": {
@@ -676614,7 +676618,7 @@
   "analytics": {},
   "stage": "DISCOVERED",
   "state": "expired",
-  "updated_at": "2026-12-08T21:52:57+00:00",
+  "updated_at": "2026-12-08T21:54:17+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M8SRNZ1X6MYCN4YZRZWRT42N": {
@@ -676892,7 +676896,7 @@
   "analytics": {},
   "stage": "DISCOVERED",
   "state": "expired",
-  "updated_at": "2026-12-08T21:52:57+00:00",
+  "updated_at": "2026-12-08T21:54:17+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M8SRMKCV87EA14TV1GQ7SMTK": {
@@ -676954,7 +676958,7 @@
   "analytics": {},
   "stage": "DISCOVERED",
   "state": "expired",
-  "updated_at": "2026-12-08T21:52:57+00:00",
+  "updated_at": "2026-12-08T21:54:17+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M8SRM9VQYB2QCA541YNM92QW": {
@@ -677361,7 +677365,7 @@
   "analytics": {},
   "stage": "DISCOVERED",
   "state": "expired",
-  "updated_at": "2026-12-08T21:52:57+00:00",
+  "updated_at": "2026-12-08T21:54:17+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M8SRKK3QPPDNQTYSSY58BS0M": {
@@ -677423,7 +677427,7 @@
   "analytics": {},
   "stage": "DISCOVERED",
   "state": "expired",
-  "updated_at": "2026-12-08T21:52:57+00:00",
+  "updated_at": "2026-12-08T21:54:17+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M8SRHQ8MYAX295KTMDA6EMFG": {
@@ -677485,7 +677489,7 @@
   "analytics": {},
   "stage": "DISCOVERED",
   "state": "expired",
-  "updated_at": "2026-12-08T21:52:57+00:00",
+  "updated_at": "2026-12-08T21:54:17+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M8SRHFVWFJGA2FKQ268JP72Z": {
@@ -677547,7 +677551,7 @@
   "analytics": {},
   "stage": "DISCOVERED",
   "state": "expired",
-  "updated_at": "2026-12-08T21:52:57+00:00",
+  "updated_at": "2026-12-08T21:54:17+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M8SRHADVEE30M8E6HWDV740Z": {
@@ -677684,7 +677688,7 @@
   "analytics": {},
   "stage": "DISCOVERED",
   "state": "expired",
-  "updated_at": "2026-12-08T21:52:57+00:00",
+  "updated_at": "2026-12-08T21:54:17+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M8SRFVQ5A88CJ8569TABX8SE": {
@@ -677746,7 +677750,7 @@
   "analytics": {},
   "stage": "DISCOVERED",
   "state": "expired",
-  "updated_at": "2026-12-08T21:52:57+00:00",
+  "updated_at": "2026-12-08T21:54:17+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M8SRF3FMJ86DMSQVD2D1W4NC": {
@@ -678081,7 +678085,7 @@
   "analytics": {},
   "stage": "DISCOVERED",
   "state": "expired",
-  "updated_at": "2026-12-08T21:52:57+00:00",
+  "updated_at": "2026-12-08T21:54:17+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M8SRDFSDN130ARBD3QHKMZZV": {
@@ -678218,7 +678222,7 @@
   "analytics": {},
   "stage": "DISCOVERED",
   "state": "expired",
-  "updated_at": "2026-12-08T21:52:57+00:00",
+  "updated_at": "2026-12-08T21:54:17+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M8SRCXY35GD0D22507J5WWW8": {
@@ -876693,7 +876697,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-04T05:43:10+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -876741,8 +876745,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-07T19:50:33+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-08T21:54:12+00:00",
   "metrics": {
    "motion": 24.2,
    "still": 0.0,
@@ -876876,7 +876880,8 @@
   "analysed_at": "2026-12-04T07:23:44+00:00",
   "viral_potential": 7.45,
   "views_per_hour_recent": 0.0,
-  "category_reviewed": true
+  "category_reviewed": true,
+  "manual_state": true
  },
  "clip_01M8ZQJ9DBK7Y6B503HY7KBV0T": {
   "id": "clip_01M8ZQJ9DBK7Y6B503HY7KBV0T",
@@ -889737,6 +889742,7 @@
   "authenticity_evidence": [
    "Listed in Kick's Grand Theft Auto VI category (not proof by itself)",
    "Frame sheet reviewed 2026-12-04",
+   "Frame sheet reviewed 2026-12-08",
    "Frame sheet reviewed 2026-12-08"
   ],
   "category": "RACING & VEHICLES",
@@ -889758,7 +889764,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-08T01:39:01+00:00",
+  "updated_at": "2026-12-08T21:54:12+00:00",
   "metrics": {
    "motion": 29.3,
    "still": 0.0,
@@ -889868,16 +889874,16 @@
    "series": "LE BANC D'ESSAI",
    "category": "RACING & VEHICLES",
    "hooks": [
-    "WILL THE RED CAR BEAT THE TRAIN?",
-    "TRAIN OR SPORTS CAR: WHO WINS?",
-    "WHAT HAPPENS AT THE CROSSING?"
+    "LA PORSCHE ROUGE PASSE AVANT LE TRAIN ?",
+    "CE TRAIN ARRIVE : ELLE FAIT QUOI ?",
+    "LA PORSCHE OU LE TRAIN : QUI GAGNE ?"
    ],
-   "best_hook": "WILL THE RED CAR BEAT THE TRAIN?",
-   "title": "WILL THE RED CAR BEAT THE TRAIN? 😱 GTA 6",
-   "description": "A red sports car races down a road and drifts across train tracks as a train bears down. Creator: @saab (Kick).",
-   "caption": "WILL THE RED CAR BEAT THE TRAIN? 😱 Rate this moment out of 10 👇 🎥 @saab #GTA6 #GTAVI #fyp",
+   "best_hook": "LA PORSCHE ROUGE PASSE AVANT LE TRAIN ?",
+   "title": "LA PORSCHE ROUGE PASSE AVANT LE TRAIN ? 😱 GTA 6",
+   "description": "Une Porsche rouge dérape sur une voie ferrée juste devant un train qui arrive. Créateur: @saab (Kick).",
+   "caption": "LA PORSCHE ROUGE PASSE AVANT LE TRAIN ? 😱 Note ce moment sur 10 👇 🎥 @saab #GTA6 #GTA6FR #GTAVI #pourtoi",
    "narration": null,
-   "cta": "Rate this moment out of 10",
+   "cta": "Note ce moment sur 10",
    "editing": [
     "Cut source 15.50s -> 22.00s (6.5s).",
     "Keep the original voice loud, one big French reaction caption on the peak, punch-in zoom on the burst.",
@@ -1029553,7 +1029559,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-04T21:30:29+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1029597,8 +1029603,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-07T19:50:39+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-08T21:54:14+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 14.9,
@@ -1029732,7 +1029738,8 @@
   },
   "analysed_at": "2026-12-04T23:10:04+00:00",
   "viral_potential": 6.68,
-  "category_reviewed": true
+  "category_reviewed": true,
+  "manual_state": true
  },
  "clip_01M91E1MBCDJBBRZRHS6BFR63Z": {
   "id": "clip_01M91E1MBCDJBBRZRHS6BFR63Z",
@@ -1047210,7 +1047217,8 @@
   "clip_url": "https://clips.kick.com/clips/e4/clip_01M91NVTT571PHZ9KKXBCEQW69/playlist.m3u8",
   "authenticity_evidence": [
    "Listed in Kick's Grand Theft Auto VI category (not proof by itself)",
-   "Frame sheet reviewed 2026-12-07"
+   "Frame sheet reviewed 2026-12-07",
+   "Frame sheet reviewed 2026-12-08"
   ],
   "category": "VIRAL MOMENTS & CHAOS",
   "subcategory": "",
@@ -1047231,7 +1047239,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-07T16:28:12+00:00",
+  "updated_at": "2026-12-08T21:54:08+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 24.2,
@@ -1047327,16 +1047335,16 @@
    "series": "ALERTE LEONIDA",
    "category": "VIRAL MOMENTS & CHAOS",
    "hooks": [
-    "WHAT STOPPED THIS BIKE?",
-    "WHO LOSES: THE RIDER OR THE CAR?",
-    "WHERE DID THE RIDER LAND?"
+    "CETTE MOTARDE PASSE OÙ APRÈS LA BERLINE ?",
+    "LA MOTO CONTRE LA BERLINE : QUI GAGNE ?",
+    "ELLE ATTERRIT OÙ, LA MOTARDE ?"
    ],
-   "best_hook": "WHAT STOPPED THIS BIKE?",
-   "title": "WHAT STOPPED THIS BIKE? 😱 GTA 6",
-   "description": "A rider on a street bike hits a parked car and flies off the bike. Creator: @mahmoojen (Kick).",
-   "caption": "WHAT STOPPED THIS BIKE? 😱 Had you seen it already? Answer below 👇 🎥 @mahmoojen #GTA6 #GTAVI #fyp",
+   "best_hook": "CETTE MOTARDE PASSE OÙ APRÈS LA BERLINE ?",
+   "title": "CETTE MOTARDE PASSE OÙ APRÈS LA BERLINE ? 😱 GTA 6",
+   "description": "Une motarde enchaîne les voitures, percute une berline et est projetée par-dessus. Créateur: @mahmoojen (Kick).",
+   "caption": "CETTE MOTARDE PASSE OÙ APRÈS LA BERLINE ? 😱 Tu l'avais déjà vu ? Réponds en commentaire 👇 🎥 @mahmoojen #GTA6 #GTA6FR #GTAVI #pourtoi",
    "narration": null,
-   "cta": "Had you seen it already? Answer below",
+   "cta": "Tu l'avais déjà vu ? Réponds en commentaire",
    "editing": [
     "Cut source 19.00s -> 25.50s (6.5s).",
     "Cut on every impact, no intro, speed ramp into the first peak, rank or counter overlay.",
@@ -1135231,7 +1135239,7 @@
   "duration": 17,
   "created_at": "2026-12-04T15:34:48Z",
   "discovered_at": "2026-12-05T05:58:05+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1135263,8 +1135271,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-07T19:50:10+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-08T21:54:06+00:00",
   "seen_at": "2026-12-08T21:30:28+00:00",
   "radar": {
    "momentum": 1.7,
@@ -1135408,7 +1135416,7 @@
   },
   "analysed_at": "2026-12-07T06:13:16+00:00",
   "viral_potential": 7.66,
-  "manual_state": false,
+  "manual_state": true,
   "category_reviewed": true
  },
  "tw-EnchantingPrettiestPassionfruitSuperVinlin-Bh56dCM0qiQk4Ajo": {
@@ -1151997,7 +1152005,7 @@
   "duration": 30,
   "created_at": "2026-12-03T20:53:50Z",
   "discovered_at": "2026-12-05T05:58:05+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1152030,8 +1152038,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-07T19:50:39+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-08T21:54:17+00:00",
   "metrics": {
    "motion": 16.5,
    "still": 0.0,
@@ -1152176,7 +1152184,8 @@
   },
   "origin": "original",
   "views_per_hour_recent": 0.0,
-  "category_reviewed": true
+  "category_reviewed": true,
+  "manual_state": true
  },
  "tw-AmericanRelievedSalsifyTakeNRG-hOoP6C6nmdkd9Zhj": {
   "id": "tw-AmericanRelievedSalsifyTakeNRG-hOoP6C6nmdkd9Zhj",
@@ -1170345,7 +1170354,7 @@
   "duration": 60,
   "created_at": "2026-12-03T09:59:43Z",
   "discovered_at": "2026-12-05T05:58:05+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1170378,8 +1170387,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-07T16:28:19+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-08T21:54:06+00:00",
   "metrics": {
    "motion": 22.1,
    "still": 0.01,
@@ -1170574,7 +1170583,7 @@
   "origin": "original",
   "views_per_hour_recent": 0.0,
   "category_reviewed": true,
-  "manual_state": false
+  "manual_state": true
  },
  "tw-AwkwardIncredulousFerretGOWSkull-_odx3ccBS31-w-SV": {
   "id": "tw-AwkwardIncredulousFerretGOWSkull-_odx3ccBS31-w-SV",
@@ -1193943,7 +1193952,8 @@
   "clip_url": "https://www.twitch.tv/ohnepixel/clip/PowerfulCoweringEggPoooound-Kj6TIlL9Kvrms20V",
   "authenticity_evidence": [
    "Frame sheet reviewed 2026-12-05",
-   "Frame sheet reviewed 2026-12-07"
+   "Frame sheet reviewed 2026-12-07",
+   "Frame sheet reviewed 2026-12-08"
   ],
   "category": "VIRAL MOMENTS & CHAOS",
   "subcategory": "",
@@ -1193964,7 +1193974,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-07T16:28:19+00:00",
+  "updated_at": "2026-12-08T21:54:05+00:00",
   "seen_at": "2026-12-08T21:30:28+00:00",
   "radar": {
    "momentum": 4.2,
@@ -1194081,16 +1194091,16 @@
    "series": "ALERTE LEONIDA",
    "category": "VIRAL MOMENTS & CHAOS",
    "hooks": [
-    "WHAT DID THE BIKER HIT?",
-    "CAN THIS BIKER STAY UPRIGHT?",
-    "WHO WINS: THE BIKE OR THE TRUCK?"
+    "LA MOTO VA OÙ APRÈS CE CAMION ?",
+    "CE MOTARD PASSE-T-IL LE VIRAGE ?",
+    "LA MOTO CONTRE LE CAMION : QUI GAGNE ?"
    ],
-   "best_hook": "WHAT DID THE BIKER HIT?",
-   "title": "WHAT DID THE BIKER HIT? 😱 GTA 6",
-   "description": "A motorcyclist rides down a coastal highway and slams into a truck, ending on the road. Creator: @ohnepixel (Twitch).",
-   "caption": "WHAT DID THE BIKER HIT? 😱 Send this to your GTA 6 friend 👇 🎥 @ohnepixel #GTA6 #GTAVI #fyp",
+   "best_hook": "LA MOTO VA OÙ APRÈS CE CAMION ?",
+   "title": "LA MOTO VA OÙ APRÈS CE CAMION ? 😱 GTA 6",
+   "description": "Un motard file sur une autoroute en bord de mer, percute un obstacle et s'écrase au sol : écran « wasted ». Créateur: @ohnepixel (Twitch).",
+   "caption": "LA MOTO VA OÙ APRÈS CE CAMION ? 😱 Envoie ça à ton pote qui joue à GTA 6 👇 🎥 @ohnepixel #GTA6 #GTA6FR #GTAVI #pourtoi",
    "narration": null,
-   "cta": "Send this to your GTA 6 friend",
+   "cta": "Envoie ça à ton pote qui joue à GTA 6",
    "editing": [
     "Cut source 11.50s -> 18.00s (6.5s).",
     "Cut on every impact, no intro, speed ramp into the first peak, rank or counter overlay.",
@@ -1244278,7 +1244288,7 @@
   "duration": 30,
   "created_at": "2026-12-01T20:36:58Z",
   "discovered_at": "2026-12-05T05:58:07+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1244310,8 +1244320,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-08T14:34:54+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-08T21:54:12+00:00",
   "seen_at": "2026-12-08T21:30:28+00:00",
   "radar": {
    "momentum": 3.9,
@@ -1244462,7 +1244472,8 @@
   },
   "analysed_at": "2026-12-05T11:26:34+00:00",
   "viral_potential": 7.31,
-  "category_reviewed": true
+  "category_reviewed": true,
+  "manual_state": true
  },
  "tw-RockyArtsySkirretPeteZarollTie-HdDMGMUKX43uNkCS": {
   "id": "tw-RockyArtsySkirretPeteZarollTie-HdDMGMUKX43uNkCS",
@@ -1255327,7 +1255338,8 @@
   "clip_url": "https://www.twitch.tv/ishowspeed/clip/SaltyNurturingLemurTheTarFu-3ej0bUCgdkgqGxkT",
   "authenticity_evidence": [
    "Frame sheet reviewed 2026-12-05",
-   "Frame sheet reviewed 2026-12-07"
+   "Frame sheet reviewed 2026-12-07",
+   "Frame sheet reviewed 2026-12-08"
   ],
   "category": "LEONIDA LIFE & DETAILS",
   "subcategory": "",
@@ -1255348,7 +1255360,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-07T19:50:39+00:00",
+  "updated_at": "2026-12-08T21:54:06+00:00",
   "metrics": {
    "motion": 21.8,
    "still": 0.02,
@@ -1255469,16 +1255481,16 @@
    "series": "LEONIDA VIVANTE",
    "category": "LEONIDA LIFE & DETAILS",
    "hooks": [
-    "WHO WINS: THE GATOR OR THE PLAYER?",
-    "CAN YOU OUTRUN AN ALLIGATOR?",
-    "WHAT IS HIDING IN THAT GRASS?"
+    "L'ALLIGATOR LÂCHE-T-IL SA PROIE ?",
+    "CE TYPE EN DÉBARDEUR S'EN SORT ?",
+    "L'ALLIGATOR OU LE PROMENEUR : QUI GAGNE ?"
    ],
-   "best_hook": "WHO WINS: THE GATOR OR THE PLAYER?",
-   "title": "WHO WINS: THE GATOR OR THE PLAYER? 😱 GTA 6",
-   "description": "A player in a swamp is chased by an alligator in tall grass and is attacked. Creator: @ishowspeed (Twitch).",
-   "caption": "WHO WINS: THE GATOR OR THE PLAYER? 😱 Rate this moment out of 10 👇 🎥 @ishowspeed #GTA6 #GTAVI #fyp",
+   "best_hook": "L'ALLIGATOR LÂCHE-T-IL SA PROIE ?",
+   "title": "L'ALLIGATOR LÂCHE-T-IL SA PROIE ? 😱 GTA 6",
+   "description": "Un homme en débardeur est attaqué par un alligator dans les hautes herbes et tente de lui échapper. Créateur: @ishowspeed (Twitch).",
+   "caption": "L'ALLIGATOR LÂCHE-T-IL SA PROIE ? 😱 Note ce moment sur 10 👇 🎥 @ishowspeed #GTA6 #GTA6FR #GTAVI #pourtoi",
    "narration": null,
-   "cta": "Rate this moment out of 10",
+   "cta": "Note ce moment sur 10",
    "editing": [
     "Cut source 6.00s -> 12.50s (6.5s).",
     "Keep the original voice loud, one big French reaction caption on the peak, punch-in zoom on the burst.",
@@ -1281708,7 +1281720,7 @@
   "duration": 29.1,
   "created_at": "2026-12-01T00:51:18Z",
   "discovered_at": "2026-12-05T05:58:07+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1281740,8 +1281752,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-08T14:34:54+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-08T21:53:59+00:00",
   "seen_at": "2026-12-08T21:30:28+00:00",
   "radar": {
    "momentum": 6.0,
@@ -1281894,7 +1281906,8 @@
   },
   "analysed_at": "2026-12-05T09:13:11+00:00",
   "viral_potential": 7.12,
-  "category_reviewed": true
+  "category_reviewed": true,
+  "manual_state": true
  },
  "tw-LachrymoseStrongNoodleThunBeast-NM_bIM7eOklYkBFN": {
   "id": "tw-LachrymoseStrongNoodleThunBeast-NM_bIM7eOklYkBFN",
@@ -1388095,7 +1388108,7 @@
   "duration": 20.3,
   "created_at": "2026-12-05T01:29:47Z",
   "discovered_at": "2026-12-05T10:33:37+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1388128,8 +1388141,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-07T19:50:39+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-08T21:54:14+00:00",
   "seen_at": "2026-12-08T21:30:28+00:00",
   "radar": {
    "momentum": 3.6,
@@ -1388278,7 +1388291,8 @@
   },
   "analysed_at": "2026-12-05T10:59:19+00:00",
   "viral_potential": 7.24,
-  "category_reviewed": true
+  "category_reviewed": true,
+  "manual_state": true
  },
  "tw-ProductiveYawningSharkPermaSmug-TRykU9OocNH74P0Y": {
   "id": "tw-ProductiveYawningSharkPermaSmug-TRykU9OocNH74P0Y",
@@ -1488055,7 +1488069,7 @@
   "duration": 34.9,
   "created_at": "2026-12-01T23:30:33Z",
   "discovered_at": "2026-12-05T19:34:31+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1488088,8 +1488102,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-07T16:28:19+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-08T21:54:05+00:00",
   "seen_at": "2026-12-08T21:30:28+00:00",
   "radar": {
    "momentum": 2.9,
@@ -1488257,7 +1488271,7 @@
   "analysed_at": "2026-12-05T21:11:04+00:00",
   "viral_potential": 8.01,
   "category_reviewed": true,
-  "manual_state": false
+  "manual_state": true
  },
  "tw-SeductivePerfectElephantArgieB8-7_j-0r_JAk1JdUOD": {
   "id": "tw-SeductivePerfectElephantArgieB8-7_j-0r_JAk1JdUOD",
@@ -1552330,7 +1552344,7 @@
   "analytics": {},
   "stage": "DISCOVERED",
   "state": "expired",
-  "updated_at": "2026-12-08T21:52:57+00:00",
+  "updated_at": "2026-12-08T21:54:17+00:00",
   "views_per_hour_recent": 1.7
  },
  "clip_01M7C9QH6Y18S4Q326KBD498JG": {
@@ -1663045,7 +1663059,7 @@
   "duration": 25.6,
   "created_at": "2026-12-06T05:48:27Z",
   "discovered_at": "2026-12-06T12:58:45+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1663078,8 +1663092,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-07T16:28:19+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-08T21:53:59+00:00",
   "seen_at": "2026-12-08T21:30:28+00:00",
   "radar": {
    "momentum": 1.7,
@@ -1663235,7 +1663249,7 @@
   "analysed_at": "2026-12-06T14:55:34+00:00",
   "viral_potential": 8.0,
   "category_reviewed": true,
-  "manual_state": false
+  "manual_state": true
  },
  "tw-VictoriousIncredulousPterodactylPeteZarollTie-yzbvi_nM9UDQOiZ7": {
   "id": "tw-VictoriousIncredulousPterodactylPeteZarollTie-yzbvi_nM9UDQOiZ7",
@@ -1685083,7 +1685097,7 @@
   "duration": 26.6,
   "created_at": "2026-12-03T18:48:49Z",
   "discovered_at": "2026-12-06T14:53:05+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1685116,8 +1685130,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-07T19:50:39+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-08T21:53:59+00:00",
   "metrics": {
    "motion": 26.5,
    "still": 0.0,
@@ -1685314,7 +1685328,8 @@
    ]
   },
   "origin": "original",
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "tw-OptimisticDependableRadicchioHassaanChop-1f_YhcuL569Ussu7": {
   "id": "tw-OptimisticDependableRadicchioHassaanChop-1f_YhcuL569Ussu7",
@@ -1693815,7 +1693830,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-06T16:27:38+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1693864,8 +1693879,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-07T19:50:17+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-08T21:53:59+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 13.1,
@@ -1694011,7 +1694026,8 @@
   },
   "analysed_at": "2026-12-06T16:54:11+00:00",
   "viral_potential": 6.83,
-  "category_reviewed": true
+  "category_reviewed": true,
+  "manual_state": true
  },
  "clip_01M962HPXPSA6YCBT7M9M7QCKY": {
   "id": "clip_01M962HPXPSA6YCBT7M9M7QCKY",
@@ -1781011,7 +1781027,8 @@
   "clip_url": "https://clips.kick.com/clips/dd/clip_01M96W3EH7CA4ANYBB8PZQX5RV/playlist.m3u8",
   "authenticity_evidence": [
    "Listed in Kick's Grand Theft Auto VI category (not proof by itself)",
-   "Frame sheet reviewed 2026-12-07"
+   "Frame sheet reviewed 2026-12-07",
+   "Frame sheet reviewed 2026-12-08"
   ],
   "category": "VIRAL MOMENTS & CHAOS",
   "subcategory": "map_secrets, english_secrets",
@@ -1781032,7 +1781049,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-07T19:50:39+00:00",
+  "updated_at": "2026-12-08T21:53:59+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 26.5,
@@ -1781139,16 +1781156,16 @@
    "series": "ALERTE LEONIDA",
    "category": "VIRAL MOMENTS & CHAOS",
    "hooks": [
-    "WHY DID THE SEDAN HIT THE RAIL?",
-    "WHO IS THE MAN IN RED?",
-    "CAN HE REACH THE WRECK?"
+    "LA BERLINE PASSE-T-ELLE LA GLISSIÈRE ?",
+    "CETTE VOITURE FINIT OÙ ?",
+    "LA GLISSIÈRE OU LA BERLINE : QUI CÈDE ?"
    ],
-   "best_hook": "WHY DID THE SEDAN HIT THE RAIL?",
-   "title": "WHY DID THE SEDAN HIT THE RAIL? 😱 GTA 6",
-   "description": "A dark sedan hits a guardrail and wrecks beside the road as a man in red runs over. Creator: @shifty891 (Kick).",
-   "caption": "WHY DID THE SEDAN HIT THE RAIL? 😱 Send this to your GTA 6 friend 👇 🎥 @shifty891 #GTA6 #GTAVI #fyp",
+   "best_hook": "LA BERLINE PASSE-T-ELLE LA GLISSIÈRE ?",
+   "title": "LA BERLINE PASSE-T-ELLE LA GLISSIÈRE ? 😱 GTA 6",
+   "description": "Une voiture dérape sur la route, percute la glissière et part en tonneau dans un nuage de fumée. Créateur: @shifty891 (Kick).",
+   "caption": "LA BERLINE PASSE-T-ELLE LA GLISSIÈRE ? 😱 Envoie ça à ton pote qui joue à GTA 6 👇 🎥 @shifty891 #GTA6 #GTA6FR #GTAVI #pourtoi",
    "narration": null,
-   "cta": "Send this to your GTA 6 friend",
+   "cta": "Envoie ça à ton pote qui joue à GTA 6",
    "editing": [
     "Cut source 8.00s -> 14.50s (6.5s).",
     "Cut on every impact, no intro, speed ramp into the first peak, rank or counter overlay.",
@@ -1882768,7 +1882785,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-07T15:45:02+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1882811,8 +1882828,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-08T19:23:22+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-08T21:54:17+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 22.6,
@@ -1882950,7 +1882967,8 @@
   },
   "analysed_at": "2026-12-07T17:47:01+00:00",
   "viral_potential": 8.04,
-  "category_reviewed": true
+  "category_reviewed": true,
+  "manual_state": true
  },
  "clip_01M98J9H365VNN27MREECXPQ7H": {
   "id": "clip_01M98J9H365VNN27MREECXPQ7H",
@@ -1893440,7 +1893458,7 @@
   "duration": 30,
   "created_at": "2026-12-07T06:35:10Z",
   "discovered_at": "2026-12-07T16:04:55+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1893472,8 +1893490,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-08T11:19:15+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-08T21:53:59+00:00",
   "metrics": {
    "motion": 17.9,
    "still": 0.08,
@@ -1893656,7 +1893674,8 @@
   },
   "origin": "original",
   "views_per_hour_recent": 0.0,
-  "category_reviewed": true
+  "category_reviewed": true,
+  "manual_state": true
  },
  "tw-AmazingVainChickpeaFunRun-EGSBe2uf9GPuJdDo": {
   "id": "tw-AmazingVainChickpeaFunRun-EGSBe2uf9GPuJdDo",
@@ -1942383,7 +1942402,7 @@
   "duration": 60,
   "created_at": "2026-12-07T16:07:59Z",
   "discovered_at": "2026-12-07T20:59:03+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1942415,8 +1942434,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-08T14:34:49+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-08T21:53:59+00:00",
   "metrics": {
    "motion": 20.1,
    "still": 0.0,
@@ -1942610,7 +1942629,8 @@
   },
   "origin": "original",
   "views_per_hour_recent": 0.0,
-  "category_reviewed": true
+  "category_reviewed": true,
+  "manual_state": true
  },
  "tw-FitLachrymoseSangTBTacoLeft-ZGLgvkPh51jI4bf-": {
   "id": "tw-FitLachrymoseSangTBTacoLeft-ZGLgvkPh51jI4bf-",
