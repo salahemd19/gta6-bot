@@ -181518,7 +181518,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-27T19:39:25+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -181561,8 +181561,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-27T21:33:24+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-08T07:48:13+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 26.3,
@@ -181714,7 +181714,8 @@
   },
   "analysed_at": "2026-11-27T21:07:59+00:00",
   "viral_potential": 8.3,
-  "category_reviewed": true
+  "category_reviewed": true,
+  "manual_state": true
  },
  "clip_01M8F7X23727RS8QN1ENQPB4NP": {
   "id": "clip_01M8F7X23727RS8QN1ENQPB4NP",
@@ -451828,7 +451829,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-29T15:23:25+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -451871,8 +451872,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-29T19:14:35+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-08T07:48:13+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 18.6,
@@ -452026,7 +452027,8 @@
   },
   "analysed_at": "2026-11-29T16:54:38+00:00",
   "viral_potential": 8.02,
-  "category_reviewed": true
+  "category_reviewed": true,
+  "manual_state": true
  },
  "clip_01M8KY2VVWTB155GXQGPTXC9E6": {
   "id": "clip_01M8KY2VVWTB155GXQGPTXC9E6",
@@ -541927,7 +541929,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-11-30T05:52:38+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -541970,8 +541972,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-11-30T11:26:40+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-08T07:48:13+00:00",
   "metrics": {
    "motion": 23.5,
    "still": 0.02,
@@ -542120,7 +542122,8 @@
   "analysed_at": "2026-11-30T07:43:48+00:00",
   "viral_potential": 7.96,
   "views_per_hour_recent": 0.0,
-  "category_reviewed": true
+  "category_reviewed": true,
+  "manual_state": true
  },
  "clip_01M8NFHWQQ8T6TPTE5EWEW1TNR": {
   "id": "clip_01M8NFHWQQ8T6TPTE5EWEW1TNR",
@@ -578911,9 +578914,10 @@
   "clip_url": "https://clips.kick.com/clips/19/clip_01M8PRFXJKE73J7648E2Z9C05W/master.m3u8",
   "authenticity_evidence": [
    "Listed in Kick's Grand Theft Auto VI category (not proof by itself)",
-   "Frame sheet reviewed 2026-11-30"
+   "Frame sheet reviewed 2026-11-30",
+   "Frame sheet reviewed 2026-12-08"
   ],
-  "category": "VIRAL MOMENTS & CHAOS",
+  "category": "RACING & VEHICLES",
   "subcategory": "",
   "description": "....y voló 2...",
   "editorial_notes": "",
@@ -578932,7 +578936,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-11-30T22:20:54+00:00",
+  "updated_at": "2026-12-08T07:48:14+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 30.2,
@@ -578954,11 +578958,11 @@
    "share_potential": 6.1,
    "clarity": 10.0,
    "french_relevance": 5.0,
-   "category": 8.0,
+   "category": 7.0,
    "source_quality": 9.0,
    "originality": null,
    "storytelling": null,
-   "total": 7.76,
+   "total": 7.71,
    "method": {
     "first_second": "measured",
     "hook_potential": "heuristic",
@@ -579052,19 +579056,19 @@
   },
   "brief": {
    "treatment": "REACTION",
-   "series": "ALERTE LEONIDA",
-   "category": "VIRAL MOMENTS & CHAOS",
+   "series": "LE BANC D'ESSAI",
+   "category": "RACING & VEHICLES",
    "hooks": [
-    "IL PERCUTE LA CAMIONNETTE ET VOLE",
-    "LE VOL PLANÉ LE PLUS BRUTAL DE LEONIDA",
-    "UNE MOTO, UN CAMION, ZÉRO FREIN"
+    "WHAT HAPPENS WHEN BIKE MEETS VAN?",
+    "CAN THE RIDER GET PAST THE VAN?",
+    "BIKER OR VAN: WHO COMES OUT AHEAD?"
    ],
-   "best_hook": "IL PERCUTE LA CAMIONNETTE ET VOLE",
-   "title": "IL PERCUTE LA CAMIONNETTE ET VOLE 😱 GTA 6",
-   "description": "Un motard percute l'arrière d'une camionnette et est projeté par-dessus avant de retomber dans les buissons. Créateur : @wachinanii (Kick).",
-   "caption": "IL PERCUTE LA CAMIONNETTE ET VOLE 😱 Envoie ça à ton pote qui joue à GTA 6 👇 🎥 @wachinanii #GTA6 #GTA6FR #GTAVI #pourtoi",
+   "best_hook": "WHAT HAPPENS WHEN BIKE MEETS VAN?",
+   "title": "WHAT HAPPENS WHEN BIKE MEETS VAN? 😱 GTA 6",
+   "description": "A motorcyclist rides into a parked van and the rider is thrown through the air onto the pavement. Creator: @wachinanii (Kick).",
+   "caption": "WHAT HAPPENS WHEN BIKE MEETS VAN? 😱 Send this to your GTA 6 friend 👇 🎥 @wachinanii #GTA6 #GTAVI #fyp",
    "narration": null,
-   "cta": "Envoie ça à ton pote qui joue à GTA 6",
+   "cta": "Send this to your GTA 6 friend",
    "editing": [
     "Cut source 8.00s -> 14.50s (6.5s).",
     "Keep the original voice loud, one big French reaction caption on the peak, punch-in zoom on the burst.",
@@ -579084,7 +579088,7 @@
    "needs_review": null
   },
   "analysed_at": "2026-11-30T19:18:22+00:00",
-  "viral_potential": 7.76,
+  "viral_potential": 7.71,
   "category_reviewed": true
  },
  "clip_01M8PRFAZXVHYWH4MDKG46RPS3": {
@@ -688806,8 +688810,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-02T01:17:28+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-08T07:48:14+00:00",
   "views_per_hour_recent": 9.7
  },
  "clip_01M8QZ0QKY239EKA1PNMTQYD5T": {
@@ -690069,8 +690073,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-02T01:17:29+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-08T07:48:14+00:00",
   "views_per_hour_recent": 1.1
  },
  "clip_01M8R3EEEZKYRNFBTHCYN2CQZN": {
@@ -710941,9 +710945,10 @@
   "clip_url": "https://clips.kick.com/clips/de/clip_01M8TQNWX3HRJZWQBS2WR400W7/playlist.m3u8",
   "authenticity_evidence": [
    "Listed in Kick's Grand Theft Auto VI category (not proof by itself)",
-   "Frame sheet reviewed 2026-12-02"
+   "Frame sheet reviewed 2026-12-02",
+   "Frame sheet reviewed 2026-12-08"
   ],
-  "category": "VIRAL MOMENTS & CHAOS",
+  "category": "RACING & VEHICLES",
   "subcategory": "",
   "description": "F jason no te tocaba",
   "editorial_notes": "",
@@ -710962,7 +710967,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-02T10:26:10+00:00",
+  "updated_at": "2026-12-08T07:48:14+00:00",
   "metrics": {
    "motion": 15.8,
    "still": 0.11,
@@ -710983,11 +710988,11 @@
    "share_potential": 6.4,
    "clarity": 10.0,
    "french_relevance": 5.0,
-   "category": 8.0,
+   "category": 7.0,
    "source_quality": 10.0,
    "originality": null,
    "storytelling": null,
-   "total": 7.98,
+   "total": 7.94,
    "method": {
     "first_second": "measured",
     "hook_potential": "heuristic",
@@ -711071,19 +711076,19 @@
   },
   "brief": {
    "treatment": "REACTION",
-   "series": "ALERTE LEONIDA",
-   "category": "VIRAL MOMENTS & CHAOS",
+   "series": "LE BANC D'ESSAI",
+   "category": "RACING & VEHICLES",
    "hooks": [
-    "IL PERD LE CONTRÔLE ET PERCUTE UN POTEAU",
-    "LA MOTO FINIT CONTRE LE POTEAU",
-    "CRASH EN MOTO SUR LA ROUTE"
+    "WHAT IS THE BIKE HEADING FOR?",
+    "CAN THE RIDER AVOID THAT POLE?",
+    "BIKER OR POLE: WHO WINS?"
    ],
-   "best_hook": "IL PERD LE CONTRÔLE ET PERCUTE UN POTEAU",
-   "title": "IL PERD LE CONTRÔLE ET PERCUTE UN POTEAU 😱 GTA 6",
-   "description": "Une moto quitte la route et percute un poteau, le pilote tombe. Créateur : @say_guz (Kick).",
-   "caption": "IL PERD LE CONTRÔLE ET PERCUTE UN POTEAU 😱 Tu l'avais déjà vu ? Réponds en commentaire 👇 🎥 @say_guz #GTA6 #GTA6FR #GTAVI #pourtoi",
+   "best_hook": "WHAT IS THE BIKE HEADING FOR?",
+   "title": "WHAT IS THE BIKE HEADING FOR? 😱 GTA 6",
+   "description": "A motorcyclist leaves the road, hits a utility pole and is thrown off; the bike lands on its side. Creator: @say_guz (Kick).",
+   "caption": "WHAT IS THE BIKE HEADING FOR? 😱 Had you seen it already? Answer below 👇 🎥 @say_guz #GTA6 #GTAVI #fyp",
    "narration": null,
-   "cta": "Tu l'avais déjà vu ? Réponds en commentaire",
+   "cta": "Had you seen it already? Answer below",
    "editing": [
     "Cut source 21.00s -> 27.50s (6.5s).",
     "Keep the original voice loud, one big French reaction caption on the peak, punch-in zoom on the burst.",
@@ -711103,7 +711108,7 @@
    "needs_review": null
   },
   "analysed_at": "2026-12-02T08:31:53+00:00",
-  "viral_potential": 7.98,
+  "viral_potential": 7.94,
   "views_per_hour_recent": 0.0,
   "category_reviewed": true
  },
@@ -719157,9 +719162,10 @@
   "clip_url": "https://clips.kick.com/clips/88/clip_01M8V31YHDWYDQ5A1E5G4GFNB7/playlist.m3u8",
   "authenticity_evidence": [
    "Listed in Kick's Grand Theft Auto VI category (not proof by itself)",
-   "Frame sheet reviewed 2026-12-02"
+   "Frame sheet reviewed 2026-12-02",
+   "Frame sheet reviewed 2026-12-08"
   ],
-  "category": "VIRAL MOMENTS & CHAOS",
+  "category": "RACING & VEHICLES",
   "subcategory": "",
   "description": "Me la pelaron",
   "editorial_notes": "",
@@ -719178,7 +719184,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-02T15:35:49+00:00",
+  "updated_at": "2026-12-08T07:48:14+00:00",
   "metrics": {
    "motion": 27.8,
    "still": 0.0,
@@ -719199,11 +719205,11 @@
    "share_potential": 5.9,
    "clarity": 10.0,
    "french_relevance": 4.0,
-   "category": 8.0,
+   "category": 7.0,
    "source_quality": 10.0,
    "originality": null,
    "storytelling": null,
-   "total": 7.83,
+   "total": 7.78,
    "method": {
     "first_second": "measured",
     "hook_potential": "heuristic",
@@ -719286,19 +719292,19 @@
   },
   "brief": {
    "treatment": "REACTION",
-   "series": "ALERTE LEONIDA",
-   "category": "VIRAL MOMENTS & CHAOS",
+   "series": "LE BANC D'ESSAI",
+   "category": "RACING & VEHICLES",
    "hooks": [
-    "IL PERCUTE UN SUV EN PLEINE VITESSE",
-    "LA MOTO S'ENCASTRE DANS UN SUV",
-    "CRASH VIOLENT SUR LA ROUTE"
+    "CAN THE BIKE MAKE IT PAST THE SUV?",
+    "WHAT HAPPENS WHEN BIKE MEETS SUV?",
+    "BIKER OR SUV: WHO WINS?"
    ],
-   "best_hook": "IL PERCUTE UN SUV EN PLEINE VITESSE",
-   "title": "IL PERCUTE UN SUV EN PLEINE VITESSE 😱 GTA 6",
-   "description": "Un motard percute violemment un SUV puis la moto se cabre après le choc. Créateur : @biscoso (Kick).",
-   "caption": "IL PERCUTE UN SUV EN PLEINE VITESSE 😱 Tu l'avais déjà vu ? Réponds en commentaire 👇 🎥 @biscoso #GTA6 #GTA6FR #GTAVI #pourtoi",
+   "best_hook": "CAN THE BIKE MAKE IT PAST THE SUV?",
+   "title": "CAN THE BIKE MAKE IT PAST THE SUV? 😱 GTA 6",
+   "description": "A motorcyclist speeds into a white SUV, and the bike flips up on its front wheel. Creator: @biscoso (Kick).",
+   "caption": "CAN THE BIKE MAKE IT PAST THE SUV? 😱 Had you seen it already? Answer below 👇 🎥 @biscoso #GTA6 #GTAVI #fyp",
    "narration": null,
-   "cta": "Tu l'avais déjà vu ? Réponds en commentaire",
+   "cta": "Had you seen it already? Answer below",
    "editing": [
     "Cut source 15.00s -> 21.50s (6.5s).",
     "Keep the original voice loud, one big French reaction caption on the peak, punch-in zoom on the burst.",
@@ -719318,7 +719324,7 @@
    "needs_review": null
   },
   "analysed_at": "2026-12-02T12:16:29+00:00",
-  "viral_potential": 7.83,
+  "viral_potential": 7.78,
   "views_per_hour_recent": 0.0,
   "category_reviewed": true
  },
@@ -751382,7 +751388,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-02T20:42:59+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -751425,8 +751431,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-03T02:48:12+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-08T07:48:13+00:00",
   "metrics": {
    "motion": 20.8,
    "still": 0.14,
@@ -751608,7 +751614,8 @@
   "analysed_at": "2026-12-02T21:21:28+00:00",
   "viral_potential": 7.65,
   "views_per_hour_recent": 0.0,
-  "category_reviewed": true
+  "category_reviewed": true,
+  "manual_state": true
  },
  "clip_01M8W7FTBYWTK3Y48ZNNZ4H537": {
   "id": "clip_01M8W7FTBYWTK3Y48ZNNZ4H537",
@@ -891785,7 +891792,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-04T09:48:46+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -891828,8 +891835,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-04T16:37:37+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-08T07:48:13+00:00",
   "metrics": {
    "motion": 21.6,
    "still": 0.0,
@@ -892019,7 +892026,8 @@
   "analysed_at": "2026-12-04T11:04:58+00:00",
   "viral_potential": 8.1,
   "views_per_hour_recent": 0.0,
-  "category_reviewed": true
+  "category_reviewed": true,
+  "manual_state": true
  },
  "clip_01M906H1GBTW2ZATTX4RAP2Y3S": {
   "id": "clip_01M906H1GBTW2ZATTX4RAP2Y3S",
@@ -899352,7 +899360,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-04T09:48:48+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -899395,8 +899403,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-04T14:35:33+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-08T07:48:13+00:00",
   "metrics": {
    "motion": 21.1,
    "still": 0.0,
@@ -899542,7 +899550,8 @@
   "analysed_at": "2026-12-04T11:21:38+00:00",
   "viral_potential": 7.68,
   "views_per_hour_recent": 0.0,
-  "category_reviewed": true
+  "category_reviewed": true,
+  "manual_state": true
  },
  "clip_01M903RYCG3DKCJWX960MV7Y9P": {
   "id": "clip_01M903RYCG3DKCJWX960MV7Y9P",
@@ -1015539,7 +1015548,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-04T20:28:14+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1015582,8 +1015591,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-04T22:08:49+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-08T07:48:13+00:00",
   "metrics": {
    "motion": 21.5,
    "still": 0.0,
@@ -1015736,7 +1015745,8 @@
   "analysed_at": "2026-12-04T21:15:15+00:00",
   "viral_potential": 7.64,
   "views_per_hour_recent": 0.0,
-  "category_reviewed": true
+  "category_reviewed": true,
+  "manual_state": true
  },
  "clip_01M91AJBFP6V1Q0VAPVZ5QGBAH": {
   "id": "clip_01M91AJBFP6V1Q0VAPVZ5QGBAH",
@@ -1040265,7 +1040275,8 @@
   "clip_url": "https://clips.kick.com/clips/cd/clip_01M91HNZ135NMQTAK3JCZMM0GD/playlist.m3u8",
   "authenticity_evidence": [
    "Listed in Kick's Grand Theft Auto VI category (not proof by itself)",
-   "Frame sheet reviewed 2026-12-06"
+   "Frame sheet reviewed 2026-12-06",
+   "Frame sheet reviewed 2026-12-08"
   ],
   "category": "VIRAL MOMENTS & CHAOS",
   "subcategory": "",
@@ -1040286,7 +1040297,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-06T01:33:36+00:00",
+  "updated_at": "2026-12-08T07:48:00+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 18.9,
@@ -1040462,14 +1040473,14 @@
    "series": "ALERTE LEONIDA",
    "category": "VIRAL MOMENTS & CHAOS",
    "hooks": [
-    "WHAT HAPPENS TO THE BOX TRUCK?",
-    "PORSCHE OR TRUCK: WHO LOSES?",
-    "WHY DID THE TRUCK GO SIDEWAYS?"
+    "WHAT IS THE TRUCK ABOUT TO DO?",
+    "WHY DID THE BOX TRUCK STOP MOVING?",
+    "CAN THE PORSCHE DODGE THE TRUCK?"
    ],
-   "best_hook": "WHAT HAPPENS TO THE BOX TRUCK?",
-   "title": "WHAT HAPPENS TO THE BOX TRUCK? 😱 GTA 6",
-   "description": "A grey sports car races along a highway beside a delivery truck, which then tips over on its side under an overpass. Creator: @dankalq (Kick).",
-   "caption": "WHAT HAPPENS TO THE BOX TRUCK? 😱 Rate this moment out of 10 👇 🎥 @dankalq #GTA6 #GTAVI #fyp",
+   "best_hook": "WHAT IS THE TRUCK ABOUT TO DO?",
+   "title": "WHAT IS THE TRUCK ABOUT TO DO? 😱 GTA 6",
+   "description": "A sports car follows a box truck on a highway and the truck tips onto its side under an overpass. Creator: @dankalq (Kick).",
+   "caption": "WHAT IS THE TRUCK ABOUT TO DO? 😱 Rate this moment out of 10 👇 🎥 @dankalq #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "Rate this moment out of 10",
    "editing": [
@@ -1068920,9 +1068931,10 @@
   "clip_url": "https://clips.kick.com/clips/7f/clip_01M91RHYA0Z6N9AQCVYWA60SQX/playlist.m3u8",
   "authenticity_evidence": [
    "Listed in Kick's Grand Theft Auto VI category (not proof by itself)",
-   "Frame sheet reviewed 2026-12-06"
+   "Frame sheet reviewed 2026-12-06",
+   "Frame sheet reviewed 2026-12-08"
   ],
-  "category": "RACING & VEHICLES",
+  "category": "VIRAL MOMENTS & CHAOS",
   "subcategory": "",
   "description": "con pichon no",
   "editorial_notes": "",
@@ -1068941,7 +1068953,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-06T04:18:30+00:00",
+  "updated_at": "2026-12-08T07:48:14+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 18.6,
@@ -1068963,11 +1068975,11 @@
    "share_potential": 6.3,
    "clarity": 10.0,
    "french_relevance": 6.5,
-   "category": 7.0,
+   "category": 8.0,
    "source_quality": 10.0,
    "originality": null,
    "storytelling": null,
-   "total": 7.67,
+   "total": 7.72,
    "method": {
     "first_second": "measured",
     "hook_potential": "heuristic",
@@ -1069055,17 +1069067,17 @@
   },
   "brief": {
    "treatment": "ACTION_CUT",
-   "series": "LE BANC D'ESSAI",
-   "category": "RACING & VEHICLES",
+   "series": "ALERTE LEONIDA",
+   "category": "VIRAL MOMENTS & CHAOS",
    "hooks": [
-    "WHAT HIT THE BLACK CAR?",
-    "CAN THE BLACK CAR MAKE THE BRIDGE?",
-    "TRUCK OR BLACK CAR: WHO CAUSED IT?"
+    "WHO CAUSED THE BRIDGE PILEUP?",
+    "WHAT HAPPENS TO THE BLACK CAR?",
+    "CAR OR BRIDGE RAIL: WHICH WINS?"
    ],
-   "best_hook": "WHAT HIT THE BLACK CAR?",
-   "title": "WHAT HIT THE BLACK CAR? 😱 GTA 6",
-   "description": "A black car crashes on a highway bridge and ends up wrecked beside other vehicles. Creator: @pichon11 (Kick).",
-   "caption": "WHAT HIT THE BLACK CAR? 😱 What would you have done? Tell us below 👇 🎥 @pichon11 #GTA6 #GTAVI #fyp",
+   "best_hook": "WHO CAUSED THE BRIDGE PILEUP?",
+   "title": "WHO CAUSED THE BRIDGE PILEUP? 😱 GTA 6",
+   "description": "A dark car crashes into traffic on a bridge, causing a pileup between several vehicles. Creator: @pichon11 (Kick).",
+   "caption": "WHO CAUSED THE BRIDGE PILEUP? 😱 What would you have done? Tell us below 👇 🎥 @pichon11 #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "What would you have done? Tell us below",
    "editing": [
@@ -1069090,7 +1069102,7 @@
    "needs_review": null
   },
   "analysed_at": "2026-12-05T02:16:52+00:00",
-  "viral_potential": 7.67,
+  "viral_potential": 7.72,
   "category_reviewed": true
  },
  "clip_01M91RHKB1HFZ2RDBPTP2BNGQD": {
@@ -1136037,7 +1136049,7 @@
   "duration": 60,
   "created_at": "2026-12-04T17:26:36Z",
   "discovered_at": "2026-12-05T05:58:05+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1136069,8 +1136081,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-06T13:20:37+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-08T07:48:13+00:00",
   "seen_at": "2026-12-08T06:36:35+00:00",
   "radar": {
    "momentum": 4.2,
@@ -1136286,7 +1136298,8 @@
   },
   "analysed_at": "2026-12-05T15:07:30+00:00",
   "viral_potential": 7.57,
-  "category_reviewed": true
+  "category_reviewed": true,
+  "manual_state": true
  },
  "tw-NaiveDeadDragonfruitBrainSlug-5RVH2W0yw-DTOIqV": {
   "id": "tw-NaiveDeadDragonfruitBrainSlug-5RVH2W0yw-DTOIqV",
@@ -1165161,7 +1165174,7 @@
   "duration": 51.8,
   "created_at": "2026-12-03T14:19:09Z",
   "discovered_at": "2026-12-05T05:58:05+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1165193,8 +1165206,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-06T13:20:37+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-08T07:48:13+00:00",
   "seen_at": "2026-12-08T06:36:35+00:00",
   "radar": {
    "momentum": 2.3,
@@ -1165422,7 +1165435,8 @@
   },
   "analysed_at": "2026-12-06T07:29:41+00:00",
   "viral_potential": 7.5,
-  "category_reviewed": true
+  "category_reviewed": true,
+  "manual_state": true
  },
  "tw-ScrumptiousResoluteInternBibleThump-ejSK7N4U2Ws8ultW": {
   "id": "tw-ScrumptiousResoluteInternBibleThump-ejSK7N4U2Ws8ultW",
@@ -1191476,9 +1191490,10 @@
   "account_url": "",
   "clip_url": "https://www.twitch.tv/ohnepixel/clip/OnerousAssiduousVanillaDendiFace-4RzGMLSNSsQEzO_h",
   "authenticity_evidence": [
-   "Frame sheet reviewed 2026-12-06"
+   "Frame sheet reviewed 2026-12-06",
+   "Frame sheet reviewed 2026-12-08"
   ],
-  "category": "VIRAL MOMENTS & CHAOS",
+  "category": "RACING & VEHICLES",
   "subcategory": "",
   "description": "The Perfect Escape",
   "editorial_notes": "",
@@ -1191497,7 +1191512,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-06T16:02:47+00:00",
+  "updated_at": "2026-12-08T07:48:14+00:00",
   "seen_at": "2026-12-08T06:36:35+00:00",
   "radar": {
    "momentum": 5.1,
@@ -1191526,14 +1191541,14 @@
    "entertainment": 6.4,
    "emotion": 7.2,
    "replayability": 8.0,
-   "share_potential": 6.9,
+   "share_potential": 7.0,
    "clarity": 10.0,
    "french_relevance": 4.0,
-   "category": 8.0,
+   "category": 7.0,
    "source_quality": 9.0,
    "originality": null,
    "storytelling": null,
-   "total": 7.61,
+   "total": 7.57,
    "method": {
     "first_second": "measured",
     "hook_potential": "heuristic",
@@ -1191636,17 +1191651,17 @@
   },
   "brief": {
    "treatment": "REACTION",
-   "series": "ALERTE LEONIDA",
-   "category": "VIRAL MOMENTS & CHAOS",
+   "series": "LE BANC D'ESSAI",
+   "category": "RACING & VEHICLES",
    "hooks": [
-    "WHAT DID THE TRUCK DO TO THE BIKER?",
-    "CAN THE BIKER ESCAPE THE COPS?",
+    "CAN THIS BIKER LOSE THE COPS?",
+    "WHAT IS THE BIKE ABOUT TO HIT?",
     "BIKE OR TRUCK: WHO WINS?"
    ],
-   "best_hook": "WHAT DID THE TRUCK DO TO THE BIKER?",
-   "title": "WHAT DID THE TRUCK DO TO THE BIKER? 😱 GTA 6",
-   "description": "A rider on a motorbike weaves through traffic and is hit by a truck. Creator: @ohnepixel (Twitch).",
-   "caption": "WHAT DID THE TRUCK DO TO THE BIKER? 😱 Had you seen it already? Answer below 👇 🎥 @ohnepixel #GTA6 #GTAVI #fyp",
+   "best_hook": "CAN THIS BIKER LOSE THE COPS?",
+   "title": "CAN THIS BIKER LOSE THE COPS? 😱 GTA 6",
+   "description": "A motorcyclist rides down a city street with police nearby and slams into a truck. Creator: @ohnepixel (Twitch).",
+   "caption": "CAN THIS BIKER LOSE THE COPS? 😱 Had you seen it already? Answer below 👇 🎥 @ohnepixel #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "Had you seen it already? Answer below",
    "editing": [
@@ -1191668,7 +1191683,7 @@
    "needs_review": null
   },
   "analysed_at": "2026-12-05T11:25:18+00:00",
-  "viral_potential": 7.61,
+  "viral_potential": 7.57,
   "category_reviewed": true
  },
  "tw-InexpensiveBashfulPanDAESuppy-kdbZQ5zk8zfqNEnQ": {
@@ -1209867,7 +1209882,8 @@
   "account_url": "",
   "clip_url": "https://www.twitch.tv/repaz/clip/RelievedCrowdedOwlShazBotstix-EwPEjMq5UxIFh2US",
   "authenticity_evidence": [
-   "Frame sheet reviewed 2026-12-06"
+   "Frame sheet reviewed 2026-12-06",
+   "Frame sheet reviewed 2026-12-08"
   ],
   "category": "RACING & VEHICLES",
   "subcategory": "",
@@ -1209888,7 +1209904,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-06T07:33:28+00:00",
+  "updated_at": "2026-12-08T07:48:14+00:00",
   "seen_at": "2026-12-08T06:36:35+00:00",
   "radar": {
    "momentum": 4.3,
@@ -1209917,14 +1209933,14 @@
    "entertainment": 6.3,
    "emotion": 7.0,
    "replayability": 8.0,
-   "share_potential": 6.4,
+   "share_potential": 6.7,
    "clarity": 7.8,
    "french_relevance": 5.0,
    "category": 7.0,
    "source_quality": 9.3,
    "originality": null,
    "storytelling": null,
-   "total": 7.64,
+   "total": 7.66,
    "method": {
     "first_second": "measured",
     "hook_potential": "heuristic",
@@ -1210021,14 +1210037,14 @@
    "series": "LE BANC D'ESSAI",
    "category": "RACING & VEHICLES",
    "hooks": [
-    "WHERE DID THE BIKER JUMP OFF?",
-    "BIKE OR DOCK: WHO WINS?",
-    "WHAT'S UNDER THE DOCK AFTER THE BIKE?"
+    "WHY IS THE BIKER HEADING FOR THE PIER?",
+    "WHAT WAITS AT THE END OF THIS ROAD?",
+    "BIKE OR BOAT: WHICH ONE IS THIS?"
    ],
-   "best_hook": "WHERE DID THE BIKER JUMP OFF?",
-   "title": "WHERE DID THE BIKER JUMP OFF? 😱 GTA 6",
-   "description": "A motorcyclist rides along a highway then goes off a dock and into the water. Creator: @repaz (Twitch).",
-   "caption": "WHERE DID THE BIKER JUMP OFF? 😱 Send this to your GTA 6 friend 👇 🎥 @repaz #GTA6 #GTAVI #fyp",
+   "best_hook": "WHY IS THE BIKER HEADING FOR THE PIER?",
+   "title": "WHY IS THE BIKER HEADING FOR THE PIER? 😱 GTA 6",
+   "description": "A motorcyclist rides along a coastal road, launches off a pier edge and splashes into the water. Creator: @repaz (Twitch).",
+   "caption": "WHY IS THE BIKER HEADING FOR THE PIER? 😱 Send this to your GTA 6 friend 👇 🎥 @repaz #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "Send this to your GTA 6 friend",
    "editing": [
@@ -1210050,7 +1210066,7 @@
    "needs_review": null
   },
   "analysed_at": "2026-12-06T01:37:15+00:00",
-  "viral_potential": 7.64,
+  "viral_potential": 7.66,
   "category_reviewed": true
  },
  "tw-SullenApatheticLarkTF2John-sxpC0F4dptqlW3lG": {
@@ -1268138,7 +1268154,7 @@
   "duration": 60,
   "created_at": "2026-12-02T01:59:50Z",
   "discovered_at": "2026-12-05T05:58:07+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1268170,8 +1268186,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-06T22:04:28+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-08T07:48:13+00:00",
   "seen_at": "2026-12-08T06:36:35+00:00",
   "radar": {
    "momentum": 2.6,
@@ -1268388,7 +1268404,8 @@
   },
   "analysed_at": "2026-12-06T18:59:10+00:00",
   "viral_potential": 7.58,
-  "category_reviewed": true
+  "category_reviewed": true,
+  "manual_state": true
  },
  "tw-CogentFreezingJayRalpherZ-A8Y_4lOo1f8xEzbx": {
   "id": "tw-CogentFreezingJayRalpherZ-A8Y_4lOo1f8xEzbx",
@@ -1288540,7 +1288557,8 @@
   "account_url": "",
   "clip_url": "https://www.twitch.tv/nickeh30/clip/QuaintTalentedLobsterPRChase-JBqT6xck2Vp0xIlA",
   "authenticity_evidence": [
-   "Frame sheet reviewed 2026-12-07"
+   "Frame sheet reviewed 2026-12-07",
+   "Frame sheet reviewed 2026-12-08"
   ],
   "category": "VIRAL MOMENTS & CHAOS",
   "subcategory": "",
@@ -1288561,7 +1288579,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-07T04:42:05+00:00",
+  "updated_at": "2026-12-08T07:47:46+00:00",
   "seen_at": "2026-12-08T06:36:35+00:00",
   "radar": {
    "momentum": 3.2,
@@ -1288677,14 +1288695,14 @@
    "series": "ALERTE LEONIDA",
    "category": "VIRAL MOMENTS & CHAOS",
    "hooks": [
-    "BUGGY OR HILL: WHO GIVES UP FIRST?",
-    "WHAT IS THIS BUGGY DOING ON THE PATH?",
-    "WHERE DOES THIS BUGGY LAND?"
+    "WHY IS THE BUGGY ON THE WALKING TRAIL?",
+    "WHAT HAPPENS TO THE BUGGY ON THE HILL?",
+    "BUGGY OR HIKERS: WHO MOVES FIRST?"
    ],
-   "best_hook": "BUGGY OR HILL: WHO GIVES UP FIRST?",
-   "title": "BUGGY OR HILL: WHO GIVES UP FIRST? 😱 GTA 6",
-   "description": "A red off-road buggy tears down a grassy hillside path with walkers on it. Creator: @nickeh30 (Twitch).",
-   "caption": "BUGGY OR HILL: WHO GIVES UP FIRST? 😱 Subscribe for the next file 👇 🎥 @nickeh30 #GTA6 #GTAVI #fyp",
+   "best_hook": "WHY IS THE BUGGY ON THE WALKING TRAIL?",
+   "title": "WHY IS THE BUGGY ON THE WALKING TRAIL? 😱 GTA 6",
+   "description": "A red buggy drives onto a footpath beside pedestrians, goes airborne and rolls down the grass slope. Creator: @nickeh30 (Twitch).",
+   "caption": "WHY IS THE BUGGY ON THE WALKING TRAIL? 😱 Subscribe for the next file 👇 🎥 @nickeh30 #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "Subscribe for the next file",
    "editing": [
@@ -1383528,7 +1383546,7 @@
   "duration": 60,
   "created_at": "2026-11-30T08:55:57Z",
   "discovered_at": "2026-12-05T08:54:55+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1383560,8 +1383578,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-06T22:04:29+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-08T07:48:13+00:00",
   "seen_at": "2026-12-08T06:36:35+00:00",
   "radar": {
    "momentum": 2.1,
@@ -1383719,7 +1383737,8 @@
   },
   "analysed_at": "2026-12-06T21:29:34+00:00",
   "viral_potential": 7.57,
-  "category_reviewed": true
+  "category_reviewed": true,
+  "manual_state": true
  },
  "tw-DistinctAdventurousPuppyDBstyle-SnnByZUPXnnQBtZD": {
   "id": "tw-DistinctAdventurousPuppyDBstyle-SnnByZUPXnnQBtZD",
@@ -1389587,8 +1389606,8 @@
   "duration": 30,
   "created_at": "2026-12-04T18:14:44Z",
   "discovered_at": "2026-12-05T10:33:37+00:00",
-  "status": "rejected_review",
-  "authenticity": "unchecked",
+  "status": "analysed",
+  "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -1389598,8 +1389617,10 @@
   "platform": "twitch",
   "account_url": "",
   "clip_url": "https://www.twitch.tv/mikecakezlive/clip/RichSullenHornetTriHard-F8dI_ONvjQvziYvs",
-  "authenticity_evidence": [],
-  "category": "VIRAL MOMENTS & CHAOS",
+  "authenticity_evidence": [
+   "Frame sheet reviewed 2026-12-08"
+  ],
+  "category": "RACING & VEHICLES",
   "subcategory": "",
   "description": "GTA PLAYTHRU",
   "editorial_notes": "",
@@ -1389617,8 +1389638,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "rejected",
-  "updated_at": "2026-12-07T10:39:55+00:00",
+  "state": "active",
+  "updated_at": "2026-12-08T07:48:14+00:00",
   "seen_at": "2026-12-08T06:36:35+00:00",
   "radar": {
    "momentum": 0.8,
@@ -1389650,11 +1389671,11 @@
    "share_potential": 6.7,
    "clarity": 10.0,
    "french_relevance": 6.5,
-   "category": 8.0,
+   "category": 7.0,
    "source_quality": 10.0,
    "originality": null,
    "storytelling": null,
-   "total": 7.58,
+   "total": 7.53,
    "method": {
     "first_second": "measured",
     "hook_potential": "heuristic",
@@ -1389666,12 +1389687,12 @@
     "french_relevance": "heuristic",
     "category": "heuristic",
     "source_quality": "measured",
-    "originality": "not_assessed",
-    "storytelling": "not_assessed"
+    "originality": "review",
+    "storytelling": "review"
    },
    "coverage": 0.86,
    "model": "v2.0",
-   "reviewed": false
+   "reviewed": true
   },
   "analysis": {
    "start": 14.5,
@@ -1389728,17 +1389749,17 @@
   },
   "brief": {
    "treatment": "ACTION_CUT",
-   "series": "ALERTE LEONIDA",
-   "category": "VIRAL MOMENTS & CHAOS",
+   "series": "LE BANC D'ESSAI",
+   "category": "RACING & VEHICLES",
    "hooks": [
-    "WATCH UNTIL THE END",
-    "TOTAL CHAOS IN LEONIDA",
-    "HE SHOULD NEVER HAVE DONE THAT"
+    "WHAT HAPPENS TO THE SPORTS CAR?",
+    "CAN THE PORSCHE SURVIVE THIS CURVE?",
+    "CAR OR TREES: WHO WINS?"
    ],
-   "best_hook": "WATCH UNTIL THE END",
-   "title": "WATCH UNTIL THE END 😱 GTA 6",
-   "description": "A moment spotted live in GTA 6. Creator: @mikecakezlive (Twitch).",
-   "caption": "WATCH UNTIL THE END 😱 Subscribe for the next file 👇 🎥 @mikecakezlive #GTA6 #GTAVI #fyp",
+   "best_hook": "WHAT HAPPENS TO THE SPORTS CAR?",
+   "title": "WHAT HAPPENS TO THE SPORTS CAR? 😱 GTA 6",
+   "description": "A silver sports car swerves off a country road, tumbles through the grass and lands in the trees. Creator: @mikecakezlive (Twitch).",
+   "caption": "WHAT HAPPENS TO THE SPORTS CAR? 😱 Subscribe for the next file 👇 🎥 @mikecakezlive #GTA6 #GTAVI #fyp",
    "narration": null,
    "cta": "Subscribe for the next file",
    "editing": [
@@ -1389760,11 +1389781,12 @@
      "METAMORPHOSIS - INTERWORLD"
     ]
    },
-   "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
+   "needs_review": null
   },
   "analysed_at": "2026-12-07T06:13:55+00:00",
-  "viral_potential": 7.58,
-  "manual_state": true
+  "viral_potential": 7.53,
+  "manual_state": false,
+  "category_reviewed": true
  },
  "tw-SmokyMiniatureHawkNerfBlueBlaster-rh5iudEfuAVmgss4": {
   "id": "tw-SmokyMiniatureHawkNerfBlueBlaster-rh5iudEfuAVmgss4",
@@ -1524219,7 +1524241,7 @@
   "duration": 30,
   "created_at": "2026-12-03T04:02:08Z",
   "discovered_at": "2026-12-05T22:23:09+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1524251,8 +1524273,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-06T19:14:52+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-08T07:48:13+00:00",
   "seen_at": "2026-12-08T06:36:35+00:00",
   "radar": {
    "momentum": 4.5,
@@ -1524442,7 +1524464,8 @@
   },
   "analysed_at": "2026-12-06T13:22:40+00:00",
   "viral_potential": 7.58,
-  "category_reviewed": true
+  "category_reviewed": true,
+  "manual_state": true
  },
  "tw-EntertainingFaithfulQuailImGlitch-1exNaKq7ZvcIsMec": {
   "id": "tw-EntertainingFaithfulQuailImGlitch-1exNaKq7ZvcIsMec",
@@ -1650872,7 +1650895,7 @@
   "duration": 30,
   "created_at": "2026-12-06T03:32:40Z",
   "discovered_at": "2026-12-06T10:55:08+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1650904,8 +1650927,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-06T19:14:52+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-08T07:48:13+00:00",
   "seen_at": "2026-12-08T06:36:35+00:00",
   "radar": {
    "momentum": 1.9,
@@ -1651047,7 +1651070,8 @@
   "analysed_at": "2026-12-06T12:59:56+00:00",
   "viral_potential": 7.54,
   "views_per_hour_recent": 0.0,
-  "category_reviewed": true
+  "category_reviewed": true,
+  "manual_state": true
  },
  "tw-SmallRelatedSproutKevinTurtle-YBI-SAGAQWk4Sy8O": {
   "id": "tw-SmallRelatedSproutKevinTurtle-YBI-SAGAQWk4Sy8O",
@@ -1783209,7 +1783233,7 @@
   "duration": 30,
   "created_at": "2026-12-06T01:58:08Z",
   "discovered_at": "2026-12-07T01:13:07+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1783241,8 +1783265,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-07T04:42:05+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-08T07:48:13+00:00",
   "seen_at": "2026-12-08T06:36:35+00:00",
   "radar": {
    "momentum": 1.1,
@@ -1783388,7 +1783412,8 @@
   },
   "analysed_at": "2026-12-07T03:23:33+00:00",
   "viral_potential": 7.53,
-  "category_reviewed": true
+  "category_reviewed": true,
+  "manual_state": true
  },
  "tw-EsteemedWittyPastaChocolateRain-EWm0f8XA7uXgyp_a": {
   "id": "tw-EsteemedWittyPastaChocolateRain-EWm0f8XA7uXgyp_a",
