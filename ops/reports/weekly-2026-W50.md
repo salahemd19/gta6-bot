@@ -1,9 +1,9 @@
-# VICECITY INTEL — Weekly report (2026-12-07)
+# VICECITY INTEL — Weekly report (2026-12-08)
 
 ## Youtube
-- Videos published in the last 7 days with data: 18
-- Median 24 h views: 94 (n=18)
-- Most viewed: LA VOITURE FAIT UN TONNEAU 😱 GTA 6 #Shorts (920)
+- Videos published in the last 7 days with data: 15
+- Median 24 h views: 93 (n=14)
+- Most viewed: ELLE SE CRASHE SUR L'AUTOROUTE ! 😱 GTA 6 #Shorts (900)
 - Not collected: avg_watch_s, completion, rewatches
 
 ## Tiktok

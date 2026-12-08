@@ -6382,44 +6382,28 @@
   "by": "Cloud Claude review 2026-12-06"
  },
  "VCI-325c2cc6d4": {
-  "verdict": "keep",
-  "action_en": "A pelican swoops down at the harbour wall as a woman jumps into the water, and the bird dives under beside her.",
-  "hooks_en": [
-   "WHAT IS THE PELICAN AFTER?",
-   "PELICAN OR SWIMMER: WHO WINS?",
-   "WHO IS UNDER THE WATER?"
-  ],
-  "category": "LEONIDA LIFE & DETAILS",
-  "strength": 5,
-  "window": [
-   3,
-   11
-  ],
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": false,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": false
-  },
-  "by": "Cloud Claude review 2026-12-06"
+  "verdict": "reject",
+  "reason": "bird and swimmer interaction unclear, too short",
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-846eca3337": {
   "verdict": "keep",
-  "action_en": "A blue sports car is launched and tumbles over a roadside barrier, then lands on its roof near pedestrians.",
+  "action_en": "A blue sports car flips and rolls over a construction road and ends upside down beside the road.",
   "hooks_en": [
-   "CAN THE BLUE CAR STICK THE LANDING?",
-   "WHERE DOES THE BLUE COUPE END UP?",
-   "BARREL ROLL: ROOF OR WHEELS?"
+   "WHY IS THE BLUE CAR UPSIDE DOWN?",
+   "HOW MANY ROLLS DID THAT CAR TAKE?",
+   "CAN THE CAR LAND ON ITS WHEELS?"
   ],
   "category": "RACING & VEHICLES",
   "strength": 7,
   "window": [
    13,
-   21
+   26
   ],
+  "clean": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "title_en": "Blue Sports Car Flips on a Road",
   "risk": {
    "weapons": false,
    "gunfire": false,
@@ -6429,7 +6413,7 @@
    "explosion": false,
    "fight_or_crime": true
   },
-  "by": "Cloud Claude review 2026-12-06"
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-66cb840787": {
   "verdict": "reject",
@@ -6693,18 +6677,22 @@
  },
  "VCI-fa7ac01b5c": {
   "verdict": "keep",
-  "action_en": "A burning overturned car sits at dusk, then a vehicle nearby bursts into a large fireball.",
+  "action_en": "A burning upside-down car sits on a dark lot until a vehicle fire erupts in a large explosion.",
   "hooks_en": [
-   "WHAT SET THE GREEN CAR ON FIRE?",
-   "WHY DID THE WRECK EXPLODE?",
-   "BURNING CAR: WILL IT BLOW?"
+   "WHAT SET THIS CAR ON FIRE?",
+   "WHO IS STANDING NEXT TO THE FIRE?",
+   "THE FLAMING CAR DID WHAT NEXT?"
   ],
   "category": "VIRAL MOMENTS & CHAOS",
-  "strength": 6,
+  "strength": 7,
   "window": [
-   28.5,
-   36
+   28,
+   38.5
   ],
+  "clean": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "title_en": "Burning Car Ends in an Explosion",
   "risk": {
    "weapons": false,
    "gunfire": false,
@@ -6712,9 +6700,9 @@
    "violence_on_person": false,
    "sexual": false,
    "explosion": true,
-   "fight_or_crime": false
+   "fight_or_crime": true
   },
-  "by": "Cloud Claude review 2026-12-06"
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-b1505e4aee": {
   "verdict": "keep",
@@ -6743,20 +6731,24 @@
  },
  "VCI-ff19f7c5da": {
   "verdict": "keep",
-  "action_en": "A motorcycle collides with a pedestrian on a road crossing and the rider tumbles off while the woman is flung away.",
+  "action_en": "A woman is thrown off a motorbike at an intersection, then is hit and sent flying by a truck.",
   "hooks_en": [
-   "WHO CAUSED THE BIKE CRASH?",
-   "DID SHE SEE THE MOTORCYCLE COMING?",
-   "BIKER OR WALKER: WHO'S AT FAULT?"
+   "WHO GETS HIT AT THAT STOP SIGN?",
+   "WHAT HAPPENED TO THE BIKE THIEF?",
+   "TRUCK OR MOTORBIKE: WHO WINS?"
   ],
   "category": "VIRAL MOMENTS & CHAOS",
-  "strength": 5,
+  "strength": 7,
   "window": [
-   0.5,
-   8.5
+   5,
+   15
   ],
+  "clean": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "title_en": "Biker Gets Hit by a Truck at an Intersection",
   "risk": {
-   "weapons": false,
+   "weapons": true,
    "gunfire": false,
    "blood": false,
    "violence_on_person": true,
@@ -6764,7 +6756,7 @@
    "explosion": false,
    "fight_or_crime": true
   },
-  "by": "Cloud Claude review 2026-12-06"
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-e2bb3f496e": {
   "verdict": "reject",
@@ -6833,18 +6825,22 @@
  },
  "VCI-70979d4aff": {
   "verdict": "keep",
-  "action_en": "Jet skis cruise toward a yacht, then a speedboat bursts into flames on the water and someone is flung through the air.",
+  "action_en": "A speedboat races toward a jet ski and explodes, throwing a person into the air.",
   "hooks_en": [
-   "WHAT HIT THE ORANGE BOAT?",
-   "WHO SURVIVES THE JET SKI RIDE?",
-   "WAS THE YACHT THE TARGET?"
+   "WHAT HIT THAT SPEEDBOAT?",
+   "WHO SURVIVES THE JET SKI BOAT CRASH?",
+   "THE BOAT DID WHAT NEXT TO THE YACHT?"
   ],
   "category": "VIRAL MOMENTS & CHAOS",
-  "strength": 6,
+  "strength": 7,
   "window": [
-   16.5,
-   23.0
+   14.5,
+   23
   ],
+  "clean": false,
+  "voice": "streamer",
+  "focus_x": 0.6,
+  "title_en": "Speedboat Explodes Near a Jet Ski",
   "risk": {
    "weapons": false,
    "gunfire": false,
@@ -6852,9 +6848,9 @@
    "violence_on_person": true,
    "sexual": false,
    "explosion": true,
-   "fight_or_crime": false
+   "fight_or_crime": true
   },
-  "by": "Cloud Claude review 2026-12-06"
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-bf160bf577": {
   "verdict": "reject",
@@ -6868,18 +6864,22 @@
  },
  "VCI-7ceb47c93a": {
   "verdict": "keep",
-  "action_en": "A pickup truck drops through a railway bridge and tumbles and flips inside the steel structure.",
+  "action_en": "A white pickup on a rail bridge falls through the steel structure and spins in the girders.",
   "hooks_en": [
-   "THE TRUCK DID WHAT TO THE BRIDGE?",
-   "CAN A PICKUP SURVIVE THIS BRIDGE?",
-   "TRUCK OR BRIDGE: WHO BREAKS FIRST?"
+   "WHAT IS THAT TRUCK DOING ON THE BRIDGE?",
+   "CAN A PICKUP SURVIVE THAT BRIDGE?",
+   "HOW DID THE TRUCK END UP SIDEWAYS?"
   ],
-  "category": "RACING & VEHICLES",
+  "category": "VIRAL MOMENTS & CHAOS",
   "strength": 8,
   "window": [
-   0.0,
-   8.0
+   0.5,
+   13
   ],
+  "clean": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "title_en": "Pickup Tumbles Through a Rail Bridge",
   "risk": {
    "weapons": false,
    "gunfire": false,
@@ -6889,7 +6889,7 @@
    "explosion": false,
    "fight_or_crime": false
   },
-  "by": "Cloud Claude review 2026-12-06"
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-fa74f152b8": {
   "verdict": "reject",
@@ -6933,18 +6933,22 @@
  },
  "VCI-7bd4bfd175": {
   "verdict": "keep",
-  "action_en": "A car flips and rolls across a highway, then a woman in a blue dress runs away down the road.",
+  "action_en": "A black car stands on its nose on a highway, tips and rolls while the driver runs away.",
   "hooks_en": [
-   "HOW DID THIS CAR END UP FLIPPED?",
-   "WHO WAS DRIVING THIS CAR?",
-   "WHY IS SHE RUNNING FROM THE CAR?"
+   "WHY IS THE CAR STANDING ON ITS NOSE?",
+   "WHO RUNS FROM THE FLIPPED CAR?",
+   "CAN THE CAR STAY UP?"
   ],
-  "category": "RACING & VEHICLES",
-  "strength": 6,
+  "category": "CHALLENGES & EXPERIMENTS",
+  "strength": 7,
   "window": [
-   0.5,
-   8.0
+   0,
+   12.5
   ],
+  "clean": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "title_en": "Car Balances on Its Nose on a Highway",
   "risk": {
    "weapons": false,
    "gunfire": false,
@@ -6954,7 +6958,7 @@
    "explosion": false,
    "fight_or_crime": false
   },
-  "by": "Cloud Claude review 2026-12-06"
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-37cb812872": {
   "verdict": "reject",
@@ -7059,103 +7063,71 @@
  },
  "VCI-265d1d5bc2": {
   "verdict": "keep",
-  "action_en": "A red sports car drives on a freeway, hits a truck and bursts into flames, then the screen shows WASTED.",
+  "action_en": "A red sports car on a freeway crashes into a truck and cars, flying through the air with explosions.",
   "hooks_en": [
-   "WHAT HIT THE RED SPORTS CAR?",
-   "FREEWAY TRUCK OR FERRARI: WHO LOSES?",
-   "WHY IS THE CAR ON FIRE?"
+   "WHAT DID THE RED CAR HIT ON THE FREEWAY?",
+   "WHO ESCAPES THE FREEWAY CRASH?",
+   "THE TRUCK DID WHAT TO THE RED CAR?"
   ],
-  "category": "VIRAL MOMENTS & CHAOS",
+  "category": "RACING & VEHICLES",
   "strength": 7,
   "window": [
-   9.0,
-   16.0
+   8.5,
+   20
   ],
+  "clean": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "title_en": "Red Sports Car Crashes on a Freeway",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": true,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-c569b4d5c9": {
+  "verdict": "reject",
+  "reason": "jet ski scene unclear, nothing nameable",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-e420116698": {
+  "verdict": "keep",
+  "action_en": "A shirtless rider on a red motorbike crashes at a construction site, is thrown off, then remounts.",
+  "hooks_en": [
+   "WHAT STOPPED THAT MOTORBIKE?",
+   "DID THE RIDER SURVIVE THE ROAD WORKS?",
+   "BIKE OR BARRIER: WHO WINS?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 7,
+  "window": [
+   6,
+   16
+  ],
+  "clean": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "title_en": "Motorbike Rider Crashes at a Construction Site",
   "risk": {
    "weapons": false,
    "gunfire": false,
    "blood": false,
    "violence_on_person": false,
    "sexual": false,
-   "explosion": true,
-   "fight_or_crime": false
-  },
-  "by": "Cloud Claude review 2026-12-06"
- },
- "VCI-c569b4d5c9": {
-  "verdict": "keep",
-  "action_en": "A jet ski rider speeds across a harbor, falls into the water, and someone climbs onto a jet ski.",
-  "hooks_en": [
-   "WHO TOOK THE JET SKI?",
-   "JET SKI OR SWIM: WHO WINS?",
-   "WHAT HAPPENED IN THE HARBOR?"
-  ],
-  "category": "RACING & VEHICLES",
-  "strength": 5,
-  "window": [
-   20.0,
-   27.0
-  ],
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": true,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": true
-  },
-  "by": "Cloud Claude review 2026-12-06"
- },
- "VCI-e420116698": {
-  "verdict": "keep",
-  "action_en": "A cyclist rides over a dirt road, hits a barrier and tumbles to the ground.",
-  "hooks_en": [
-   "WHAT STOPPED THE BIKE?",
-   "BIKE OR BARRIER: WHO WINS?",
-   "WHY DID THE RIDER FLY?"
-  ],
-  "category": "VIRAL MOMENTS & CHAOS",
-  "strength": 6,
-  "window": [
-   7.5,
-   14.0
-  ],
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": true,
-   "sexual": false,
    "explosion": false,
    "fight_or_crime": false
   },
-  "by": "Cloud Claude review 2026-12-06"
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-10c0da46e2": {
-  "verdict": "keep",
-  "action_en": "A burning green truck and parked cars explode near a gas station while a woman runs past an ATM.",
-  "hooks_en": [
-   "WHAT BLEW UP AT THE GAS STATION?",
-   "CAN SHE OUTRUN THE FIRE?",
-   "WHO SET THE TRUCK ON FIRE?"
-  ],
-  "category": "VIRAL MOMENTS & CHAOS",
-  "strength": 6,
-  "window": [
-   16.0,
-   22.5
-  ],
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": true,
-   "sexual": false,
-   "explosion": true,
-   "fight_or_crime": true
-  },
-  "by": "Cloud Claude review 2026-12-06"
+  "verdict": "reject",
+  "reason": "scattered scenes, menu screen, unclear cause of events",
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-71aa7c159f": {
   "verdict": "keep",
@@ -7211,29 +7183,9 @@
   "by": "Cloud Claude review 2026-12-06"
  },
  "VCI-4a6740160a": {
-  "verdict": "keep",
-  "action_en": "A motorcyclist rides along a highway, crashes onto the grass and the screen shows the wasted message.",
-  "hooks_en": [
-   "WHY DID THE BIKER CRASH?",
-   "BIKE OR GRASS: WHO WINS?",
-   "WHAT WAS ON THE ROAD?"
-  ],
-  "category": "VIRAL MOMENTS & CHAOS",
-  "strength": 5,
-  "window": [
-   1.0,
-   7.5
-  ],
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": true,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": false
-  },
-  "by": "Cloud Claude review 2026-12-06"
+  "verdict": "reject",
+  "reason": "crash followed by death screen, no usable 8 s window",
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-46a74a44bb": {
   "verdict": "keep",
@@ -7412,54 +7364,14 @@
   "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-ccd7f02343": {
-  "verdict": "keep",
-  "action_en": "A small dog follows a woman through a shop and onto the street.",
-  "hooks_en": [
-   "WHY IS THE DOG FOLLOWING HER?",
-   "WHERE DID THE DOG RUN OFF TO?",
-   "SNACK OR DOG: WHO LEADS?"
-  ],
-  "category": "LEONIDA LIFE & DETAILS",
-  "strength": 6,
-  "window": [
-   16.0,
-   22.5
-  ],
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": false,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": false
-  },
-  "by": "Cloud Claude review 2026-12-06"
+  "verdict": "reject",
+  "reason": "minor dog walking away, weak event",
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-c5c9ee62b7": {
-  "verdict": "keep",
-  "action_en": "A seaplane taxis across a rainy lake and lifts off from the dock.",
-  "hooks_en": [
-   "CAN THIS SEAPLANE TAKE OFF?",
-   "WHERE IS THE SEAPLANE HEADED?",
-   "PLANE OR STORM: WHO WINS?"
-  ],
-  "category": "RACING & VEHICLES",
-  "strength": 6,
-  "window": [
-   19.0,
-   26.0
-  ],
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": false,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": false
-  },
-  "by": "Cloud Claude review 2026-12-06"
+  "verdict": "reject",
+  "reason": "seaplane takeoff, no event",
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-2b60166ea2": {
   "verdict": "keep",
@@ -7545,29 +7457,9 @@
   "by": "Cloud Claude review 2026-12-06"
  },
  "VCI-fa4600e8be": {
-  "verdict": "keep",
-  "action_en": "A cyclist riding down a sunny street crashes and ends up standing beside the fallen bike.",
-  "hooks_en": [
-   "WHAT JUST HAPPENED TO THIS CYCLIST?",
-   "WHY IS THE BIKE LYING IN THE STREET?",
-   "BIKE OR PEDESTRIAN: WHO LOST?"
-  ],
-  "category": "LEONIDA LIFE & DETAILS",
-  "strength": 5,
-  "window": [
-   5,
-   12
-  ],
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": true,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": false
-  },
-  "by": "Cloud Claude review 2026-12-06"
+  "verdict": "reject",
+  "reason": "minor cyclist fall, weak event",
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-e32f7fcd1f": {
   "verdict": "reject",
@@ -7580,29 +7472,9 @@
   "by": "Cloud Claude review 2026-12-06"
  },
  "VCI-bd77e2ab20": {
-  "verdict": "keep",
-  "action_en": "A rider on a green motorbike flees a police car, drops into a canal, swims along the wall and climbs out with a bag.",
-  "hooks_en": [
-   "CAN HE SWIM AWAY FROM THE POLICE CAR?",
-   "WHERE DOES THIS CANAL ESCAPE END?",
-   "BIKE OR WATER: WHICH SAVES HIM?"
-  ],
-  "category": "VIRAL MOMENTS & CHAOS",
-  "strength": 6,
-  "window": [
-   0,
-   8
-  ],
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": false,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": true
-  },
-  "by": "Cloud Claude review 2026-12-06"
+  "verdict": "reject",
+  "reason": "several scenes with map screen, not one unbroken moment",
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-893302893c": {
   "verdict": "reject",
@@ -7755,54 +7627,14 @@
   "by": "Cloud Claude review 2026-12-06"
  },
  "VCI-0517c784db": {
-  "verdict": "keep",
-  "action_en": "A red sports car races along a highway ramp in a street race, then a rival car flips through the air and the race continues.",
-  "hooks_en": [
-   "WHAT FLIPPED OVER THE RACE CAR?",
-   "RED CAR OR THE FLYING WRECK?",
-   "WHO SURVIVES THIS RACE PILEUP?"
-  ],
-  "category": "RACING & VEHICLES",
-  "strength": 6,
-  "window": [
-   2.0,
-   9.0
-  ],
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": false,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": false
-  },
-  "by": "Cloud Claude review 2026-12-06"
+  "verdict": "reject",
+  "reason": "race with only minor crash, weak event",
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-1408b3a42c": {
-  "verdict": "keep",
-  "action_en": "A player walks along a train on a riverside bridge as the train heads toward a broken rail bridge and debris flies.",
-  "hooks_en": [
-   "WHAT HAPPENS TO THIS TRAIN?",
-   "TRAIN OR BRIDGE: WHO LOSES?",
-   "WHY IS HE WALKING ON THE TRAIN?"
-  ],
-  "category": "CHALLENGES & EXPERIMENTS",
-  "strength": 5,
-  "window": [
-   51.0,
-   59.0
-  ],
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": false,
-   "sexual": false,
-   "explosion": true,
-   "fight_or_crime": false
-  },
-  "by": "Cloud Claude review 2026-12-06"
+  "verdict": "reject",
+  "reason": "walking on tracks, menu screen, payoff unclear",
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-f9103e27fa": {
   "verdict": "reject",
@@ -7825,29 +7657,9 @@
   "by": "Cloud Claude review 2026-12-06"
  },
  "VCI-131eee7590": {
-  "verdict": "keep",
-  "action_en": "A small red plane sits on a field, a train passes, then the plane tumbles down a wooded hillside.",
-  "hooks_en": [
-   "WHY IS THE PLANE ON THE HILL?",
-   "PLANE OR TRAIN: WHO WINS?",
-   "WHAT HAPPENED TO THIS PLANE?"
-  ],
-  "category": "VIRAL MOMENTS & CHAOS",
-  "strength": 5,
-  "window": [
-   8.0,
-   15.0
-  ],
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": false,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": false
-  },
-  "by": "Cloud Claude review 2026-12-06"
+  "verdict": "reject",
+  "reason": "plane on the ground, no crash visible",
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-dfd87ffda8": {
   "verdict": "reject",
@@ -7950,29 +7762,9 @@
   "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-a26a22e8b8": {
-  "verdict": "keep",
-  "action_en": "A character is swept down a rushing river, tumbling through white water.",
-  "hooks_en": [
-   "CAN HE SURVIVE THE RIVER?",
-   "WHERE DOES THIS CURRENT LEAD?",
-   "THE WATER DID WHAT TO JASON?"
-  ],
-  "category": "LEONIDA LIFE & DETAILS",
-  "strength": 6,
-  "window": [
-   1,
-   8
-  ],
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": false,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": false
-  },
-  "by": "Cloud Claude review 2026-12-07"
+  "verdict": "reject",
+  "reason": "character tumbles down rapids; the only payoff (death screen) is far outside any usable window",
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-dcc996550d": {
   "verdict": "reject",
@@ -7981,18 +7773,22 @@
  },
  "VCI-156871ad5b": {
   "verdict": "keep",
-  "action_en": "A silver supercar plunges into a canal and sinks in green water.",
+  "action_en": "A grey sports car drives off the road onto grass and into a canal, sinking underwater.",
   "hooks_en": [
-   "WHERE DID THE SUPERCAR GO?",
-   "CAN A SUPERCAR SWIM?",
-   "WHAT IS UNDER THIS CANAL?"
+   "WHERE IS THIS CAR GOING?",
+   "WILL THE SPORTS CAR MAKE THE CANAL?",
+   "CAR OR CANAL: WHO WINS?"
   ],
-  "category": "RACING & VEHICLES",
-  "strength": 5,
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 7,
   "window": [
-   29,
-   37
+   27.5,
+   39
   ],
+  "clean": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "title_en": "Sports Car Drives Into a Canal",
   "risk": {
    "weapons": false,
    "gunfire": false,
@@ -8002,7 +7798,7 @@
    "explosion": false,
    "fight_or_crime": false
   },
-  "by": "Cloud Claude review 2026-12-07"
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-b5930f4e66": {
   "verdict": "reject",
@@ -8216,29 +8012,9 @@
   "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-2e62621cef": {
-  "verdict": "keep",
-  "action_en": "A woman carrying a duffel bag is thrown over the street next to a fallen light pole.",
-  "hooks_en": [
-   "WHAT SENT HER FLYING OVER THE STREET?",
-   "THE POLE OR THE CAR: WHICH WON?",
-   "WHY IS THE LIGHT POLE ON THE GROUND?"
-  ],
-  "category": "VIRAL MOMENTS & CHAOS",
-  "strength": 5,
-  "window": [
-   3.5,
-   10
-  ],
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": true,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": true
-  },
-  "by": "Cloud Claude review 2026-12-07"
+  "verdict": "reject",
+  "reason": "cause of the pedestrian's fall not visible",
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-018f62eb6f": {
   "verdict": "reject",
@@ -8485,13 +8261,13 @@
  },
  "VCI-179a76f73c": {
   "verdict": "reject",
-  "reason": "not clean: facecam, chat and objective bar",
-  "by": "Cloud Claude review 2026-12-07"
+  "reason": "dog on jet ski, nothing happens that a viewer can name",
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-5b6e0e2350": {
   "verdict": "reject",
-  "reason": "not clean: streamer avatar and sub banner; dark",
-  "by": "Cloud Claude review 2026-12-07"
+  "reason": "hallway brawl with violence on people and death screen",
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-16aabf4e88": {
   "verdict": "keep",

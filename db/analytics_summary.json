@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T16:28+00:00",
+ "generated": "2026-12-08T04:31+00:00",
  "platforms": {
   "youtube": {
    "retention_by": {
@@ -10,10 +10,10 @@
     "length": [],
     "source_type": []
    },
-   "videos": 149,
+   "videos": 150,
    "measured_24h": 31,
    "median_24h": 117,
-   "median_latest_views": 381.0,
+   "median_latest_views": 374.0,
    "median_like_rate_pct": 1.54,
    "views_per_follower_median": 3.9,
    "top_share_of_views": 0.02,
@@ -527,6 +527,14 @@
  "recent": [
   {
    "platform": "youtube",
+   "title": "GTA 6 Has 170 Animals. The Trailers Show 11 Seconds",
+   "published_at": "2026-12-07T21:43:32Z",
+   "views": 2,
+   "views_24h": null,
+   "item": null
+  },
+  {
+   "platform": "youtube",
    "title": "Which GTA 6 chaos moment wins? Ranking 3",
    "published_at": "2026-12-04T10:08:51Z",
    "views": 1,
@@ -569,7 +577,7 @@
    "platform": "youtube",
    "title": "ELLE SE CRASHE SUR L'AUTOROUTE ! 😱 GTA 6 #Shorts",
    "published_at": "2026-12-03T09:37:51Z",
-   "views": 899,
+   "views": 900,
    "views_24h": 198,
    "item": "vci-20261201-162042"
   },
@@ -577,7 +585,7 @@
    "platform": "youtube",
    "title": "LA VOITURE PREND FEU EN PLEINE COURSE 😱 GTA 6 #Shorts",
    "published_at": "2026-12-03T09:37:04Z",
-   "views": 111,
+   "views": 112,
    "views_24h": 39,
    "item": "vci-20261130-172219"
   },
@@ -601,7 +609,7 @@
    "platform": "youtube",
    "title": "LA MOTO SLALOME ENTRE LES VOITURES 😱 GTA 6 #Shorts",
    "published_at": "2026-12-03T09:34:29Z",
-   "views": 352,
+   "views": 351,
    "views_24h": 73,
    "item": "vci-20261128-191407"
   },
@@ -716,14 +724,6 @@
    "views": 282,
    "views_24h": 284,
    "item": "vci-20261127-130516"
-  },
-  {
-   "platform": "youtube",
-   "title": "LE BRAQUAGE DE LA BIJOUTERIE 😱 GTA 6 #Shorts",
-   "published_at": "2026-11-27T18:40:01Z",
-   "views": 978,
-   "views_24h": 890,
-   "item": "vci-20261127-100525"
   }
  ]
 }
