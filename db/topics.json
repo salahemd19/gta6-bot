@@ -2,8 +2,8 @@
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 14,
-  "previous_24h": 18,
-  "news_24h": 33,
+  "previous_24h": 19,
+  "news_24h": 31,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
@@ -26,11 +26,11 @@
     "url": "https://kick.com/klava-67/clips/clip_01M99VE0RJQB1WVMD857J4E6T8"
    }
   ],
-  "trend": 0.79
+  "trend": 0.75
  },
  "races": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 10,
+  "last_24h": 12,
   "previous_24h": 4,
   "news_24h": 2,
   "examples": [
@@ -55,11 +55,11 @@
     "url": "https://kick.com/azuma013/clips/clip_01M99GNPEM9KB5MNVTBQ54E5KY"
    }
   ],
-  "trend": 2.2
+  "trend": 2.6
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 17,
+  "last_24h": 18,
   "previous_24h": 18,
   "news_24h": 6,
   "examples": [
@@ -84,7 +84,7 @@
     "url": "https://kick.com/vortexplay-19/clips/clip_01M98VM1WQ3TDAQXRQCPWX9M94"
    }
   ],
-  "trend": 0.95
+  "trend": 1.0
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
@@ -117,8 +117,8 @@
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 82,
-  "previous_24h": 92,
+  "last_24h": 87,
+  "previous_24h": 86,
   "news_24h": 0,
   "examples": [
    {
@@ -142,12 +142,12 @@
     "url": "https://kick.com/hawkyshun/clips/clip_01M98GHKSGQYC9X8HD4G8XXNQZ"
    }
   ],
-  "trend": 0.89
+  "trend": 1.01
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 29,
-  "previous_24h": 47,
+  "last_24h": 34,
+  "previous_24h": 45,
   "news_24h": 0,
   "examples": [
    {
@@ -171,13 +171,13 @@
     "url": "https://www.twitch.tv/peter/clip/ImpartialMotionlessLlamaWTRuck-BCIcgbGuweTEJKki"
    }
   ],
-  "trend": 0.62
+  "trend": 0.76
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 13,
+  "last_24h": 14,
   "previous_24h": 16,
-  "news_24h": 7,
+  "news_24h": 8,
   "examples": [
    {
     "title": "los NPC de GTA 6 te tienden trampas. ",
@@ -200,13 +200,13 @@
     "url": "https://kick.com/charleston3/clips/clip_01M99MVBRGMH3SJBRKG1G75FR4"
    }
   ],
-  "trend": 0.82
+  "trend": 0.88
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 18,
-  "previous_24h": 22,
-  "news_24h": 8,
+  "last_24h": 21,
+  "previous_24h": 23,
+  "news_24h": 7,
   "examples": [
    {
     "title": "Fastest Bank Heist",
@@ -229,7 +229,7 @@
     "url": "https://www.twitch.tv/vei/clip/ExuberantObservantHerringPMSTwin-oqn1xGhTG1T0DMEn"
    }
   ],
-  "trend": 0.83
+  "trend": 0.92
  },
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
@@ -276,7 +276,7 @@
  "english_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 14,
-  "previous_24h": 16,
+  "previous_24h": 17,
   "news_24h": 28,
   "examples": [
    {
@@ -300,11 +300,11 @@
     "url": "https://kick.com/klava-67/clips/clip_01M99VE0RJQB1WVMD857J4E6T8"
    }
   ],
-  "trend": 0.88
+  "trend": 0.83
  },
  "english_life": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 6,
+  "last_24h": 7,
   "previous_24h": 4,
   "news_24h": 1,
   "examples": [
@@ -329,6 +329,6 @@
     "url": "https://kick.com/xunknowngodsx/clips/clip_01M99XSR34PF2WYGSHJDCC8VZC"
    }
   ],
-  "trend": 1.4
+  "trend": 1.6
  }
 }
