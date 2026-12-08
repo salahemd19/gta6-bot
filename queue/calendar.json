@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T19:23+00:00",
+ "generated": "2026-12-08T21:10+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -7,29 +7,45 @@
    "days": [
     {
      "date": "2026-12-08",
-     "cap": 2,
+     "cap": 3,
      "slots": [
       {
-       "local": "12:45",
-       "utc": "2026-12-08T12:45+00:00",
+       "local": "20:43",
+       "utc": "2026-12-08T20:43+00:00",
        "window": "fixed",
        "id": "vci-20261207-211519",
-       "status": "scheduled",
+       "status": "posted",
        "title": "GTA 6 Gameplay – Buggy Leaves a Fire Trail Across a Park [60FPS]"
       },
       {
-       "local": "20:15",
-       "utc": "2026-12-08T20:15+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "local": "20:43",
+       "utc": "2026-12-08T20:43+00:00",
+       "window": "fixed",
+       "id": "vci-20261207-211711",
+       "status": "posted",
+       "title": "GTA 6 Gameplay – Blue Sports Car Crashes Into a Candybox Truck [60FPS]"
+      },
+      {
+       "local": "20:43",
+       "utc": "2026-12-08T20:43+00:00",
+       "window": "fixed",
+       "id": "vci-20261207-214637",
+       "status": "posted",
+       "title": "GTA 6 Gameplay – Pickup Flips Beside a Yellow Building [60FPS]"
+      },
+      {
+       "local": "20:43",
+       "utc": "2026-12-08T20:43+00:00",
+       "window": "fixed",
+       "id": "vci-20261207-214726",
+       "status": "posted",
+       "title": "GTA 6 Gameplay – Lucia Falls Off a Highway Overpass [60FPS]"
       }
      ]
     },
     {
      "date": "2026-12-09",
-     "cap": 2,
+     "cap": 3,
      "slots": [
       {
        "local": "12:45",
@@ -40,8 +56,16 @@
        "title": null
       },
       {
-       "local": "20:15",
-       "utc": "2026-12-09T20:15+00:00",
+       "local": "19:20",
+       "utc": "2026-12-09T19:20+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "21:05",
+       "utc": "2026-12-09T21:05+00:00",
        "window": "evening",
        "id": null,
        "status": "empty",
@@ -51,7 +75,7 @@
     },
     {
      "date": "2026-12-10",
-     "cap": 2,
+     "cap": 3,
      "slots": [
       {
        "local": "12:45",
@@ -62,8 +86,16 @@
        "title": null
       },
       {
-       "local": "20:15",
-       "utc": "2026-12-10T20:15+00:00",
+       "local": "19:20",
+       "utc": "2026-12-10T19:20+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "21:05",
+       "utc": "2026-12-10T21:05+00:00",
        "window": "evening",
        "id": null,
        "status": "empty",
@@ -72,30 +104,54 @@
      ]
     }
    ],
-   "target": 8,
-   "cap": 2,
-   "filled_today": 1,
-   "empty_next_days": 5
+   "target": 21,
+   "cap": 3,
+   "filled_today": 4,
+   "empty_next_days": 6
   },
   "tiktok": {
    "days": [
     {
      "date": "2026-12-08",
-     "cap": 2,
+     "cap": 3,
      "slots": [
       {
-       "local": "20:15",
-       "utc": "2026-12-08T20:15+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "local": "20:43",
+       "utc": "2026-12-08T20:43+00:00",
+       "window": "fixed",
+       "id": "vci-20261207-211519",
+       "status": "posted",
+       "title": "GTA 6 Gameplay – Buggy Leaves a Fire Trail Across a Park [60FPS]"
+      },
+      {
+       "local": "20:43",
+       "utc": "2026-12-08T20:43+00:00",
+       "window": "fixed",
+       "id": "vci-20261207-211711",
+       "status": "posted",
+       "title": "GTA 6 Gameplay – Blue Sports Car Crashes Into a Candybox Truck [60FPS]"
+      },
+      {
+       "local": "20:43",
+       "utc": "2026-12-08T20:43+00:00",
+       "window": "fixed",
+       "id": "vci-20261207-214637",
+       "status": "posted",
+       "title": "GTA 6 Gameplay – Pickup Flips Beside a Yellow Building [60FPS]"
+      },
+      {
+       "local": "20:43",
+       "utc": "2026-12-08T20:43+00:00",
+       "window": "fixed",
+       "id": "vci-20261207-214726",
+       "status": "posted",
+       "title": "GTA 6 Gameplay – Lucia Falls Off a Highway Overpass [60FPS]"
       }
      ]
     },
     {
      "date": "2026-12-09",
-     "cap": 2,
+     "cap": 3,
      "slots": [
       {
        "local": "12:45",
@@ -106,8 +162,16 @@
        "title": null
       },
       {
-       "local": "20:15",
-       "utc": "2026-12-09T20:15+00:00",
+       "local": "19:20",
+       "utc": "2026-12-09T19:20+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "21:50",
+       "utc": "2026-12-09T21:50+00:00",
        "window": "evening",
        "id": null,
        "status": "empty",
@@ -117,7 +181,7 @@
     },
     {
      "date": "2026-12-10",
-     "cap": 2,
+     "cap": 3,
      "slots": [
       {
        "local": "12:45",
@@ -128,8 +192,16 @@
        "title": null
       },
       {
-       "local": "20:15",
-       "utc": "2026-12-10T20:15+00:00",
+       "local": "19:20",
+       "utc": "2026-12-10T19:20+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "21:50",
+       "utc": "2026-12-10T21:50+00:00",
        "window": "evening",
        "id": null,
        "status": "empty",
@@ -138,10 +210,10 @@
      ]
     }
    ],
-   "target": 12,
-   "cap": 2,
-   "filled_today": 0,
-   "empty_next_days": 5
+   "target": 21,
+   "cap": 3,
+   "filled_today": 4,
+   "empty_next_days": 6
   }
  },
  "blocked": [],
