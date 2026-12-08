@@ -6,7 +6,10 @@ slot (cloud, works with the laptop off); the Telegram kit follows with video, ca
 For the due item (queue/manifest.json, `slot_<platform>` <= now, status not posted):
 1. Fresh Chrome tab. Open TikTok Studio / YouTube Studio (signed in as the owner). Never type passwords or codes.
 2. Upload the video (`video_url`), paste caption / title + description from `package()`.
-3. Add a platform sound if the editor offers it; otherwise keep the baked music. Publish.
+3. MANDATORY, never skip (owner, 8 Dec: "why you always forget"): add a platform sound on EVERY platform before
+   publishing. TikTok Studio: "Sons" button next to the preview -> pick a sound -> lower its volume. YouTube: add a
+   track the same way where the upload or Studio editor offers it. If a platform offers no way to add a sound, say so
+   to the owner BEFORE publishing and let the owner decide; never publish silently without it. Then publish.
    **VOLUME RULE (owner):** a platform sound is added at 15% volume at most, so the clips' own sound stays clearly
    audible (TikTok editor: Audio panel on the sound track, set Volume down before saving; 15% is about -16 dB).
    Only when the clips carry no sound of their own may the platform sound be louder (up to 100%).
