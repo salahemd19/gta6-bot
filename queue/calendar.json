@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T22:14+00:00",
+ "generated": "2026-12-08T22:22+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -51,9 +51,34 @@
        "local": "12:45",
        "utc": "2026-12-09T12:45+00:00",
        "window": "lunch",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261208-215133",
+       "status": "assigned",
+       "title": "GTA 6 Gameplay FR – Un pick-up tombe à travers un pont ferroviaire [60FPS]",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261208-215133_youtube.mp4",
+        "title": "GTA 6 Gameplay FR – Un pick-up tombe à travers un pont ferroviaire [60FPS]",
+        "description": "Un pick-up blanc sur un pont ferroviaire passe à travers la structure en acier et tourne dans les poutres.\n\nGameplay : baupenner sur Twitch – https://www.twitch.tv/baupenner/clip/MushyIntelligentRhinocerosDoubleRainbow-O4nC8GnXl_LxPOjV\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
+        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-drift",
+         "title": "VCI Drift",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -16.5
+        }
+       }
       },
       {
        "local": "19:20",
@@ -107,7 +132,7 @@
    "target": 21,
    "cap": 3,
    "filled_today": 4,
-   "empty_next_days": 6
+   "empty_next_days": 5
   },
   "tiktok": {
    "days": [
@@ -157,9 +182,32 @@
        "local": "12:45",
        "utc": "2026-12-09T12:45+00:00",
        "window": "lunch",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261208-215133",
+       "status": "assigned",
+       "title": "GTA 6 Gameplay FR – Un pick-up tombe à travers un pont ferroviaire [60FPS]",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261208-215133_tiktok.mp4",
+        "caption": "GTA 6 Gameplay FR – Un pick-up tombe à travers un pont ferroviaire [60FPS] 🎥 baupenner (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-drift",
+         "title": "VCI Drift",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -16.5
+        }
+       }
       },
       {
        "local": "19:20",
@@ -213,23 +261,10 @@
    "target": 21,
    "cap": 3,
    "filled_today": 4,
-   "empty_next_days": 6
+   "empty_next_days": 5
   }
  },
  "blocked": [],
- "waiting_approval": [
-  {
-   "id": "vci-20261208-215133",
-   "platform": "youtube",
-   "issue": 59,
-   "title": "GTA 6 Gameplay FR – Un pick-up tombe à travers un pont ferroviaire [60FPS]"
-  },
-  {
-   "id": "vci-20261208-215133",
-   "platform": "tiktok",
-   "issue": 59,
-   "title": "GTA 6 Gameplay FR – Un pick-up tombe à travers un pont ferroviaire [60FPS]"
-  }
- ],
+ "waiting_approval": [],
  "missed": []
 }

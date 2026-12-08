@@ -1404,3 +1404,9 @@
 {"at": "2026-12-08T22:14:55+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
 {"at": "2026-12-08T22:14:58+00:00", "job": "analytics_collect", "result": "ok", "detail": "100 YouTube readings; 4 new retention readings (TikTok needs a CSV import)"}
 {"at": "2026-12-08T22:14:58+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
+{"at": "2026-12-08T22:21:12+00:00", "job": "approvals", "result": "ok", "detail": "owner decisions applied"}
+{"at": "2026-12-08T22:22:03+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
+{"at": "2026-12-08T22:22:03+00:00", "job": "calendar", "result": "ok", "detail": "youtube 4/3 today | tiktok 4/3 today"}
+{"at": "2026-12-08T22:22:04+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled ['vci-20261208-215133 tiktok', 'vci-20261208-215133 youtube']; confirmed nothing"}
+{"at": "2026-12-08T22:22:04+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
+{"at": "2026-12-08T22:22:05+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 2"}
