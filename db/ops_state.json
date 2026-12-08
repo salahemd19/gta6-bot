@@ -2,25 +2,25 @@
  "jobs": {
   "approvals": {
    "failures": 0,
-   "last_ok": "2026-12-08T01:38:54+00:00",
+   "last_ok": "2026-12-08T03:19:35+00:00",
    "result": "no new decision",
    "error": null
   },
   "produce": {
    "failures": 0,
-   "last_ok": "2026-12-08T00:12:34+00:00",
+   "last_ok": "2026-12-08T03:20:14+00:00",
    "result": "nothing to make: pillars with an unposted video or too far ahead are paused (CHALLENGES & EXPERIMENTS, RACING & VEHICLES, VIRAL MOMENTS & CHAOS); approved footage only for paused pillars",
    "error": null
   },
   "calendar": {
    "failures": 0,
-   "last_ok": "2026-12-08T01:39:03+00:00",
+   "last_ok": "2026-12-08T03:20:09+00:00",
    "result": "youtube 1/2 today | tiktok 0/2 today",
    "error": null
   },
   "analytics_collect": {
    "failures": 0,
-   "last_ok": "2026-12-08T01:39:06+00:00",
+   "last_ok": "2026-12-08T03:20:13+00:00",
    "result": "100 YouTube readings; 0 new retention readings (TikTok needs a CSV import)",
    "error": null
   },
@@ -32,26 +32,26 @@
   },
   "reviews": {
    "failures": 0,
-   "last_ok": "2026-12-08T01:39:03+00:00",
-   "result": "24 verdicts recorded, 0 refused",
+   "last_ok": "2026-12-08T03:20:09+00:00",
+   "result": "no new verdict",
    "error": null
   },
   "post_buffer": {
    "failures": 0,
-   "last_ok": "2026-12-08T01:39:04+00:00",
+   "last_ok": "2026-12-08T03:20:11+00:00",
    "result": "scheduled nothing; confirmed ['vci-20261207-211519 tiktok reminder sent to the phone, waiting for the owner to publish', 'vci-20261207-211711 youtube reminder sent to the phone, waiting for the owner to publish', 'vci-20261207-211711 tiktok reminder sent to the phone, waiting for the owner to publish', 'vci-20261207-214637 youtube reminder sent to the phone, waiting for the owner to publish', 'vci-20261207-214637 tiktok reminder sent to the phone, waiting for the owner to publish', 'vci-20261207-214726 youtube reminder sent to the phone, waiting for the owner to publish', 'vci-20261207-214726 tiktok reminder sent to the phone, waiting for the owner to publish']",
    "error": null
   },
   "verify_youtube": {
    "failures": 0,
-   "last_ok": "2026-12-08T01:39:04+00:00",
+   "last_ok": "2026-12-08T03:20:11+00:00",
    "result": "nothing to verify",
    "error": null
   },
   "monitor": {
    "failures": 0,
-   "last_ok": "2026-12-08T01:39:06+00:00",
-   "result": "7 checks; alerts: ['vidéo 55 tiktok : non publiée à 3h', 'vidéo 56 youtube : non publiée à 3h', 'vidéo 56 tiktok : non publiée à 3h', 'vidéo 57 youtube : non publiée à 3h', 'vidéo 57 tiktok : non publiée à 3h', 'vidéo 58 youtube : non publiée à 3h', 'vidéo 58 tiktok : non publiée à 3h']; unexpected state changes: 0",
+   "last_ok": "2026-12-08T03:20:13+00:00",
+   "result": "0 checks; alerts: none; unexpected state changes: 0",
    "error": null
   },
   "music_trends": {
@@ -65,32 +65,32 @@
   "radar.yml": {
    "name": "Discovery radar",
    "health": "ok",
-   "age_h": 1.1,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47955056863"
+   "age_h": 1.3,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47967123091"
   },
   "engine.yml": {
    "name": "Ingest and analysis",
    "health": "ok",
    "age_h": 0.4,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47941091260"
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47961064597"
   },
   "backup.yml": {
    "name": "Database backup",
    "health": "ok",
-   "age_h": 21.3,
+   "age_h": 23.0,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47748450391"
   },
   "post.yml": {
    "name": "Publisher",
    "health": "ok",
-   "age_h": 0.4,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47960747631"
+   "age_h": 0.7,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47972680583"
   },
   "telegram.yml": {
    "name": "Telegram approvals",
    "health": "ok",
-   "age_h": 1.1,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47954630302"
+   "age_h": 0.4,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47974696921"
   }
  },
  "alerts": [
