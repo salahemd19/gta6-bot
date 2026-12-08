@@ -321,7 +321,7 @@ def render(pid, quality="final"):
     N.ffmpeg("-f", "concat", "-safe", "0", "-i", vlist.name, "-c", "pcm_s16le", "narration.wav", cwd=out)
     how, cues = N.transcribe(out / "narration.wav", out / "narration.srt",
                              [(tl["start"] + 0.3, tl["start"] + 0.3 + v["seconds"], v["text"]) for tl, v in zip(timeline, voices)],
-                             terms=N.glossary(v["text"] for v in voices), script=" ".join(v["text"] for v in voices))
+                             terms=N.glossary(v["text"] for v in voices), script=" ".join(v["text"] for v in voices), lang=C.language(pid))
     _ass(cues, out / "captions.ass")
     # mix: voice + ducked owned bed + transition sfx at each chapter start after the first
     r = C.cfg()["render"]

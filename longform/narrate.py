@@ -66,15 +66,23 @@ def _piper(text, wav):
 
 
 CHATTERBOX_DIR = SHARED_VOICES / "chatterbox"
+CHATTERBOX_MTL_DIR = SHARED_VOICES / "chatterbox_mtl"  # multilingual weights (French and 22 other languages)
 CHATTERBOX_PY = SHARED_VOICES / ".venv-chatterbox" / ("Scripts/python.exe" if sys.platform == "win32" else "bin/python")
 KOKORO_MODEL, KOKORO_VOICES = SHARED_VOICES / "kokoro-v1.0.onnx", SHARED_VOICES / "voices-v1.0.bin"
 
 
-def _chatterbox(jobs, out_dir):
-    """jobs: [(text, raw_wav)] -> the raw wavs produced. One worker process for all of them (the model loads once)."""
-    if not (CHATTERBOX_PY.exists() and (CHATTERBOX_DIR / "t3_cfg.safetensors").exists()):
+def _chatterbox(jobs, out_dir, lang="en"):
+    """jobs: [(text, raw_wav)] -> the raw wavs produced. One worker process for all of them (the model loads once).
+    English uses the English model; another language the multilingual one, with config narration.chatterbox_<lang>."""
+    n = C.cfg()["narration"]
+    if lang == "en":
+        model_dir, conf, weights = CHATTERBOX_DIR, dict(n["chatterbox"]), "t3_cfg.safetensors"
+    else:
+        model_dir, conf, weights = CHATTERBOX_MTL_DIR, dict(n.get(f"chatterbox_{lang}") or n["chatterbox"]), \
+            "t3_mtl23ls_v2.safetensors"
+        conf["language"] = lang
+    if not (CHATTERBOX_PY.exists() and (model_dir / weights).exists()):
         return set()
-    conf = dict(C.cfg()["narration"]["chatterbox"])
     if conf.get("voice_ref"):  # a reference clip in shared/voices sets the timbre (a synthetic voice, never a real person's)
         ref = SHARED_VOICES / conf["voice_ref"]
         if not ref.exists():
@@ -90,15 +98,15 @@ def _chatterbox(jobs, out_dir):
     todo = [(t, w) for t, w in jobs if not done(t, w)]
     if todo:
         spec = out_dir / "chatterbox_jobs.json"
-        spec.write_text(json.dumps({"model_dir": str(CHATTERBOX_DIR), **conf,
+        spec.write_text(json.dumps({"model_dir": str(model_dir), **conf,
                                     "jobs": [{"text": t, "out": str(w), "tag": tag(t)} for t, w in todo]}), encoding="utf-8")
         subprocess.run([str(CHATTERBOX_PY), str(Path(__file__).with_name("tts_chatterbox.py")), str(spec)],
                        capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=6 * 3600)
     return {str(w) for t, w in jobs if done(t, w)}
 
 
-def _kokoro(jobs, out_dir):
-    if not (KOKORO_MODEL.exists() and KOKORO_VOICES.exists()):
+def _kokoro(jobs, out_dir, lang="en"):
+    if lang != "en" or not (KOKORO_MODEL.exists() and KOKORO_VOICES.exists()):
         return set()
     try:
         import soundfile as sf  # noqa: PLC0415
@@ -116,8 +124,8 @@ def _kokoro(jobs, out_dir):
     return done
 
 
-def _one_by_one(fn):
-    return lambda jobs, out_dir: {str(w) for t, w in jobs if fn(t, w)}
+def _one_by_one(fn):  # piper and sapi are English voices here: they never read another language
+    return lambda jobs, out_dir, lang="en": {str(w) for t, w in jobs if lang == "en" and fn(t, w)}
 
 
 ENGINES = {"chatterbox": _chatterbox, "kokoro": _kokoro, "piper": _one_by_one(_piper), "sapi": _one_by_one(_sapi)}
@@ -160,7 +168,7 @@ def voice_beats(pid, fill_results=True):
     for name in narr["engines"]:
         if not pending:
             break
-        made = ENGINES[name]([(t[1], t[3]) for t in pending], out_dir)
+        made = ENGINES[name]([(t[1], t[3]) for t in pending], out_dir, C.language(pid))
         todo = [(*t[:5], name) if t[5] is None and str(t[3]) in made else t for t in todo]
         pending = [t for t in todo if t[5] is None]
     for n, text, final, raw, kf, src in todo:
@@ -245,11 +253,11 @@ def align(script, timed):
     return [(s, e, w) for (s, e), w in zip(at, toks)]
 
 
-def transcribe(wav, srt, fallback_segments=None, terms=(), script=None):
+def transcribe(wav, srt, fallback_segments=None, terms=(), script=None, lang="en"):
     """Whisper word timings -> SRT cues of <= 7 words. With `script` (the exact text that was voiced) the cue text is
     the script's, timed by whisper (see align). Returns ('whisper'|'whisper+script'|'estimated', cues)."""
     cache = Path(srt).with_suffix(".cues.json")
-    key = hashlib.sha1(Path(wav).read_bytes() + json.dumps([script, list(terms)]).encode()).hexdigest() \
+    key = hashlib.sha1(Path(wav).read_bytes() + json.dumps([script, list(terms), lang]).encode()).hexdigest() \
         if Path(wav).exists() else None
     if key and cache.exists() and Path(srt).exists():  # same audio, same script: the transcript cannot change
         c = json.loads(cache.read_text(encoding="utf-8"))
@@ -266,7 +274,7 @@ def transcribe(wav, srt, fallback_segments=None, terms=(), script=None):
         pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", str(wav), "-f", "s16le", "-ac", "1", "-ar", "16000", "-"],
                              capture_output=True, check=True).stdout
         audio = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768.0
-        segs, _ = model.transcribe(audio, language="en", word_timestamps=True, vad_filter=False,
+        segs, _ = model.transcribe(audio, language=lang, word_timestamps=True, vad_filter=False,
                                   initial_prompt=("GTA 6. " + ", ".join(terms))[:800] if terms else None)
         timed = [(w.start, w.end, w.word.strip()) for sg in segs for w in (sg.words or [])]
         aligned = align(script, timed) if script else None

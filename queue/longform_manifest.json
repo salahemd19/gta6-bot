@@ -90,7 +90,7 @@
    "pillar": "D",
    "format": "comparison",
    "source_idea": "lf-004-leonida-real-florida",
-   "status": "QC_PASSED",
+   "status": "EDITING",
    "history": [
     {
      "at": "2026-12-07T20:33:26+00:00",
@@ -131,6 +131,11 @@
      "at": "2026-12-07T20:52:23+00:00",
      "status": "QC_PASSED",
      "note": "{\"resolution_1920x1080\": true, \"fps_30\": true, \"audio_present\": true, \"duration_matches_timeline\": true, \"loudness_within_1.5_LU\": true, \"true_peak_ok\": true, \"no_black_over_1.5s\": true, \"chapters_valid\": true}"
+    },
+    {
+     "at": "2026-12-08T21:05:16+00:00",
+     "status": "EDITING",
+     "note": "switched to French: script and boards translated, English render is superseded; waiting for the French voice"
     }
    ]
   }

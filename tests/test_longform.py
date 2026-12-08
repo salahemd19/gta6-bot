@@ -270,7 +270,7 @@ class RenderPieces(Sandbox):
         calls = []
 
         def make(name, ok_beats):
-            def eng(jobs, out_dir):
+            def eng(jobs, out_dir, lang="en"):
                 calls.append((name, len(jobs)))
                 done = set()
                 for _, w in jobs:
@@ -288,6 +288,17 @@ class RenderPieces(Sandbox):
             calls.clear()
             N.voice_beats("t1")  # human voices are reused; only the draft beat is tried again from the top
             self.assertEqual(calls[0], ("chatterbox", 1))
+
+    def test_english_only_engines_never_read_another_language(self):
+        from longform import narrate as N
+        jobs = [("Bonjour.", self.tmp / "b01_raw.wav")]
+        self.assertEqual(N._kokoro(jobs, self.tmp, "fr"), set())
+        self.assertEqual(N.ENGINES["piper"](jobs, self.tmp, "fr"), set())
+        self.assertEqual(N.ENGINES["sapi"](jobs, self.tmp, "fr"), set())
+        s = mini_script()
+        s["language"] = "fr"
+        C.save(S.path("t1"), s)
+        self.assertEqual(C.language("t1"), "fr")
 
     def test_segment_cache_key_changes_with_any_input(self):
         img = self.tmp / "s.jpg"

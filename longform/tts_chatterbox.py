@@ -33,14 +33,20 @@ def sentences(text, limit=280):
 def main(path):
     cfg = json.load(open(path, encoding="utf-8"))
     torch.set_num_threads(max(1, torch.get_num_threads()))
-    model = ChatterboxTTS.from_local(cfg["model_dir"], "cpu")
+    lang = cfg.get("language", "en")
+    if lang == "en":
+        model = ChatterboxTTS.from_local(cfg["model_dir"], "cpu")
+    else:
+        from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+        model = ChatterboxMultilingualTTS.from_local(cfg["model_dir"], "cpu")
     pause = torch.zeros(1, int(model.sr * 0.28))
     for job in cfg["jobs"]:
         parts = []
         for k, s in enumerate(sentences(job["text"])):
             torch.manual_seed(1234 + k)  # the same text always gives the same read
-            wav = model.generate(s, audio_prompt_path=cfg.get("voice_ref"), exaggeration=cfg.get("exaggeration", 0.45),
-                                 cfg_weight=cfg.get("cfg_weight", 0.5))
+            kw = dict(audio_prompt_path=cfg.get("voice_ref"), exaggeration=cfg.get("exaggeration", 0.45),
+                      cfg_weight=cfg.get("cfg_weight", 0.5))
+            wav = model.generate(s, **kw) if lang == "en" else model.generate(s, language_id=lang, **kw)
             parts += [wav, pause]
         torchaudio.save(job["out"], torch.cat(parts[:-1], dim=1), model.sr)
         if job.get("tag"):  # marks the wav finished, so an interrupted batch resumes after it
