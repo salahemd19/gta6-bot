@@ -22,7 +22,9 @@ approve, upload, label issues or change any file other than the one verdict file
    jogging, swimming, flying or parachuting over scenery, driving without incident, looking around, exploring, a car or
    place being shown, anything where nothing changes from the start to the end of the window.
    "strength" (1-10) is how much of an event it is: 8-10 a moment people share (big crash, wild chain reaction, perfect
-   stunt, funny payoff), 7 a clear event worth watching, 6 or less a minor event. Only 7 and up are made into videos.
+   stunt, funny payoff), 7 a clear event worth watching, 6 or less a minor event. Owner, 8 Dec: "keep only the strongest
+   ones": only 8 and up are made into videos, so KEEP only clips you score 8 or more and reject the rest. Score
+   honestly; never raise a score to keep a clip.
    Pillars:
    - VIRAL MOMENTS & CHAOS, RACING & VEHICLES: clear action (crash, chase, stunt, explosion, race).
    - LEONIDA LIFE & DETAILS: an NPC doing something odd or funny that pays off, an encounter with locals or police that
