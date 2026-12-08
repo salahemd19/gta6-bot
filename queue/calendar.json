@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T11:19+00:00",
+ "generated": "2026-12-08T12:23+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -84,14 +84,6 @@
      "cap": 2,
      "slots": [
       {
-       "local": "12:45",
-       "utc": "2026-12-08T12:45+00:00",
-       "window": "lunch",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
        "local": "20:15",
        "utc": "2026-12-08T20:15+00:00",
        "window": "evening",
@@ -149,7 +141,7 @@
    "target": 12,
    "cap": 2,
    "filled_today": 0,
-   "empty_next_days": 6
+   "empty_next_days": 5
   }
  },
  "blocked": [],
