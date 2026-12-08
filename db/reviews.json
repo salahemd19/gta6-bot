@@ -8356,5 +8356,200 @@
   "verdict": "reject",
   "reason": "no clear event with setup and payoff inside the window, or unclear from the frames",
   "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-881a94f47a": {
+  "verdict": "reject",
+  "reason": "not GTA 6",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-738e6f6a77": {
+  "verdict": "reject",
+  "reason": "no clear event, cutscene, menu/walking/driving without incident, or unclear/risky",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-2e5cc902c8": {
+  "verdict": "reject",
+  "reason": "no clear event, cutscene, menu/walking/driving without incident, or unclear/risky",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-2657c07550": {
+  "verdict": "keep",
+  "action_en": "A rider on a dirt bike heads down a road toward a large truck and is thrown to the asphalt next to it.",
+  "hooks_en": [
+   "THE DIRT BIKE VS THE BIG TRUCK: WHO WINS?",
+   "WHAT HAPPENS WHEN A BIKE MEETS A SEMI?",
+   "WHERE DID THE RIDER LAND?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 7,
+  "window": [
+   16,
+   24
+  ],
+  "clean": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "title_en": "Dirt Bike Rider Thrown Beside a Truck",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-e3ed9546fb": {
+  "verdict": "reject",
+  "reason": "no clear event, cutscene, menu/walking/driving without incident, or unclear/risky",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-c4e73d8b87": {
+  "verdict": "reject",
+  "reason": "no clear event, cutscene, menu/walking/driving without incident, or unclear/risky",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-5b3bf0b9dd": {
+  "verdict": "reject",
+  "reason": "no clear event, cutscene, menu/walking/driving without incident, or unclear/risky",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-8bc699f2c6": {
+  "verdict": "reject",
+  "reason": "no clear event, cutscene, menu/walking/driving without incident, or unclear/risky",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-a8616f771f": {
+  "verdict": "reject",
+  "reason": "no clear event, cutscene, menu/walking/driving without incident, or unclear/risky",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-801f6b6f92": {
+  "verdict": "reject",
+  "reason": "no clear event, cutscene, menu/walking/driving without incident, or unclear/risky",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-8cb91afe45": {
+  "verdict": "reject",
+  "reason": "no clear event, cutscene, menu/walking/driving without incident, or unclear/risky",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-122746d79d": {
+  "verdict": "reject",
+  "reason": "no clear event, cutscene, menu/walking/driving without incident, or unclear/risky",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-278577328e": {
+  "verdict": "reject",
+  "reason": "no clear event, cutscene, menu/walking/driving without incident, or unclear/risky",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-b76ff5338b": {
+  "verdict": "reject",
+  "reason": "no clear event, cutscene, menu/walking/driving without incident, or unclear/risky",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-89fa061388": {
+  "verdict": "reject",
+  "reason": "no clear event, cutscene, menu/walking/driving without incident, or unclear/risky",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-adc39d8cd5": {
+  "verdict": "reject",
+  "reason": "no clear event, cutscene, menu/walking/driving without incident, or unclear/risky",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-3f67c2351e": {
+  "verdict": "reject",
+  "reason": "no clear event, cutscene, menu/walking/driving without incident, or unclear/risky",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-6f15dfeba8": {
+  "verdict": "reject",
+  "reason": "no clear event, cutscene, menu/walking/driving without incident, or unclear/risky",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-556dae04e4": {
+  "verdict": "keep",
+  "action_en": "A motorbike rider crosses a bridge and heads to a rail crossing, where a character ends up on the ground beside the tracks next to a black car.",
+  "hooks_en": [
+   "WHAT HAPPENED AT THE RAIL CROSSING?",
+   "WHO WAS ON THE TRACKS: RIDER OR DRIVER?",
+   "THE BLACK CAR VS THE BIKER: WHO'S AT FAULT?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 7,
+  "window": [
+   8.5,
+   17
+  ],
+  "clean": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "title_en": "Biker Ends Up on the Ground at a Rail Crossing",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-da554f2c1e": {
+  "verdict": "reject",
+  "reason": "no clear event, cutscene, menu/walking/driving without incident, or unclear/risky",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-8b00b30bf5": {
+  "verdict": "keep",
+  "action_en": "An alligator on a riverbank pins the player character to the ground, then the player gets up and walks away.",
+  "hooks_en": [
+   "ALLIGATOR OR PLAYER: WHO WALKS AWAY?",
+   "WHAT DID THE ALLIGATOR DO TO HIM?",
+   "CAN YOU OUTRUN A RIVERBANK GATOR?"
+  ],
+  "category": "LEONIDA LIFE & DETAILS",
+  "strength": 7,
+  "window": [
+   0.5,
+   9
+  ],
+  "clean": false,
+  "voice": "streamer",
+  "focus_x": 0.4,
+  "title_en": "Alligator Attacks a Player on a Riverbank",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": true,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-045c903a91": {
+  "verdict": "reject",
+  "reason": "no clear event, cutscene, menu/walking/driving without incident, or unclear/risky",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-0fc566c079": {
+  "verdict": "reject",
+  "reason": "not GTA 6",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-a74bc561c9": {
+  "verdict": "reject",
+  "reason": "not GTA 6 (real-life footage)",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-12-08"
  }
 }
