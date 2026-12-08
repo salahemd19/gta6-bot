@@ -8551,5 +8551,150 @@
   "reason": "not GTA 6 (real-life footage)",
   "not_gta6": true,
   "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-7242da98e8": {
+  "verdict": "reject",
+  "reason": "nudity / club",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-efb252720b": {
+  "verdict": "reject",
+  "reason": "clothes showcase, sexual content",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-3d8d1709a1": {
+  "verdict": "reject",
+  "reason": "weapons, no clear payoff",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-0a889003c3": {
+  "verdict": "reject",
+  "reason": "no clear event in window",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-78a28f9041": {
+  "verdict": "reject",
+  "reason": "dark street fight",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-5cccde9a65": {
+  "verdict": "reject",
+  "reason": "unclear event, possible cuts",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-9bc2d78c5d": {
+  "verdict": "reject",
+  "reason": "crash followed by cut/menu",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-d658771126": {
+  "verdict": "reject",
+  "reason": "driving without incident",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-722f2e5b6f": {
+  "verdict": "reject",
+  "reason": "credits screen",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-cf5ad4f38b": {
+  "verdict": "reject",
+  "reason": "too dark, gunfire",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-2cd0839b18": {
+  "verdict": "reject",
+  "reason": "driving without incident",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-c85e89fb44": {
+  "verdict": "reject",
+  "reason": "cutscene",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-250ce55887": {
+  "verdict": "reject",
+  "reason": "unclear event, death screen",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-ea3c7f7264": {
+  "verdict": "reject",
+  "reason": "walking / exploring",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-6f9e9921e8": {
+  "verdict": "reject",
+  "reason": "riding without incident",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-33ec91b69a": {
+  "verdict": "reject",
+  "reason": "flying over scenery",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-3410e0c65c": {
+  "verdict": "reject",
+  "reason": "unclear what happens",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-9c3485f363": {
+  "verdict": "reject",
+  "reason": "crash with cut inside window",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-63ff923a84": {
+  "verdict": "reject",
+  "reason": "scenery, nothing happens",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-7008513029": {
+  "verdict": "reject",
+  "reason": "not GTA 6",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-7e10302bf6": {
+  "verdict": "reject",
+  "reason": "no clear event",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-118391f4a8": {
+  "verdict": "reject",
+  "reason": "exploring",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-c4f6857018": {
+  "verdict": "reject",
+  "reason": "walking",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-9b07f96d77": {
+  "verdict": "keep",
+  "action_en": "A pickup truck takes a highway exit with a hard turn and ends up flipped onto its side on the road.",
+  "hooks_en": [
+   "THE PICKUP TOOK THE EXIT: THEN WHAT?",
+   "CAN THIS TRUCK HOLD THE CORNER?",
+   "WHY IS THE TRUCK ON ITS SIDE?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 7,
+  "window": [
+   19,
+   29
+  ],
+  "clean": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "title_en": "Pickup Truck Flips at a Highway Exit",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-08"
  }
 }
