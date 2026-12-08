@@ -1,9 +1,9 @@
 {
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 13,
-  "previous_24h": 20,
-  "news_24h": 36,
+  "last_24h": 16,
+  "previous_24h": 17,
+  "news_24h": 35,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
@@ -26,7 +26,7 @@
     "url": "https://www.twitch.tv/tvjhonson/clip/LightBetterCrocodileBCouch-UfCtJP_Db-LvEcnn"
    }
   ],
-  "trend": 0.67
+  "trend": 0.94
  },
  "races": {
   "pillar": "RACING & VEHICLES",
@@ -60,7 +60,7 @@
  "vehicles": {
   "pillar": "RACING & VEHICLES",
   "last_24h": 17,
-  "previous_24h": 18,
+  "previous_24h": 17,
   "news_24h": 8,
   "examples": [
    {
@@ -84,11 +84,11 @@
     "url": "https://kick.com/vortexplay-19/clips/clip_01M98VYAYB59CW03DX17Q7YWDJ"
    }
   ],
-  "trend": 0.95
+  "trend": 1.0
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
-  "last_24h": 7,
+  "last_24h": 8,
   "previous_24h": 3,
   "news_24h": 1,
   "examples": [
@@ -113,21 +113,17 @@
     "url": "https://kick.com/vitox-stream/clips/clip_01M99C25QH6YKZKRD3JCGVB9V8"
    }
   ],
-  "trend": 2.0
+  "trend": 2.25
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 72,
-  "previous_24h": 95,
+  "last_24h": 76,
+  "previous_24h": 86,
   "news_24h": 0,
   "examples": [
    {
     "title": "These crash cams are funny",
     "url": "https://kick.com/levelup-ruben/clips/clip_01M8C2Q4CWYQPMQJ4ZW2ZHPP2R"
-   },
-   {
-    "title": "with limited ammunition 😂",
-    "url": "https://kick.com/1cebergslim/clips/clip_01M979BXGQRW5XDJEJGYH59TS7"
    },
    {
     "title": "I Was Going SniperKing Mode Lol! (GTA 6)",
@@ -140,14 +136,18 @@
    {
     "title": "Huyendo del robo 😂🎥👌🏻🏎️🏎️",
     "url": "https://kick.com/junior-rels/clips/clip_01M97EKVY32X2MFMRNEPSZ34PE"
+   },
+   {
+    "title": "parte #2 🎮😂🎥",
+    "url": "https://kick.com/junior-rels/clips/clip_01M97EG0RWRJRV4JXXTEBM1N1H"
    }
   ],
-  "trend": 0.76
+  "trend": 0.89
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 31,
-  "previous_24h": 41,
+  "last_24h": 32,
+  "previous_24h": 43,
   "news_24h": 1,
   "examples": [
    {
@@ -171,11 +171,11 @@
     "url": "https://kick.com/kaashplays/clips/clip_01M97X7VG6EB59ZKK3TFGY3C16"
    }
   ],
-  "trend": 0.76
+  "trend": 0.75
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 10,
+  "last_24h": 11,
   "previous_24h": 15,
   "news_24h": 6,
   "examples": [
@@ -200,13 +200,13 @@
     "url": "https://kick.com/cebolinharp/clips/clip_01M98W88TFSYVD367DDYQW5WMM"
    }
   ],
-  "trend": 0.69
+  "trend": 0.75
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 21,
-  "previous_24h": 19,
-  "news_24h": 7,
+  "last_24h": 26,
+  "previous_24h": 17,
+  "news_24h": 6,
   "examples": [
    {
     "title": "GTA6 heist scence ",
@@ -229,12 +229,12 @@
     "url": "https://kick.com/bhaicharagaming/clips/clip_01M97QE7W0KRVSXJTYYNNB2Q23"
    }
   ],
-  "trend": 1.1
+  "trend": 1.5
  },
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 17,
-  "previous_24h": 27,
+  "last_24h": 18,
+  "previous_24h": 30,
   "news_24h": 0,
   "examples": [
    {
@@ -250,15 +250,15 @@
     "url": "https://kick.com/blaznnn/clips/clip_01M97E5FJWE1A46FBB1VTHHM2E"
    },
    {
-    "title": "she crashes xd",
-    "url": "https://www.twitch.tv/salomelons/clip/RoughWiseConsoleTF2John-dPyaju7nvZOaMpgg"
-   },
-   {
     "title": "Reggie crash out before tasting brisket",
     "url": "https://kick.com/reggie/clips/clip_01M9895T8PSJTC50PHH21BH8PC"
+   },
+   {
+    "title": "GTA 6 Ferrari Crash Into RV Caravan",
+    "url": "https://kick.com/mubashirgaming01/clips/clip_01M98JJDN7GS6VNF5W89MV0DXW"
    }
   ],
-  "trend": 0.64
+  "trend": 0.61
  },
  "english_vehicles": {
   "pillar": "RACING & VEHICLES",
@@ -279,9 +279,9 @@
  },
  "english_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 13,
-  "previous_24h": 20,
-  "news_24h": 28,
+  "last_24h": 16,
+  "previous_24h": 17,
+  "news_24h": 27,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
@@ -304,11 +304,11 @@
     "url": "https://www.twitch.tv/tvjhonson/clip/LightBetterCrocodileBCouch-UfCtJP_Db-LvEcnn"
    }
   ],
-  "trend": 0.67
+  "trend": 0.94
  },
  "english_life": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 3,
+  "last_24h": 5,
   "previous_24h": 4,
   "news_24h": 0,
   "examples": [
@@ -323,8 +323,16 @@
    {
     "title": "Alligator???",
     "url": "https://kick.com/lexintokyo/clips/clip_01M99VJR7AD1YMDSXK2YQ98DSZ"
+   },
+   {
+    "title": "Enviormentalist 0 Animals 2 ",
+    "url": "https://kick.com/xunknowngodsx/clips/clip_01M99Y64E4412KXNGA8422E6GE"
+   },
+   {
+    "title": "Enviormentalist Activist 0 Animal 1 ",
+    "url": "https://kick.com/xunknowngodsx/clips/clip_01M99XSR34PF2WYGSHJDCC8VZC"
    }
   ],
-  "trend": 0.8
+  "trend": 1.2
  }
 }
