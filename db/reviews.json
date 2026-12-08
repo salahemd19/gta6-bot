@@ -1760,19 +1760,32 @@
  },
  "VCI-6c8b6c60dd": {
   "verdict": "keep",
-  "action_fr": "Une femme braque un pistolet sur le vendeur d'une supérette derrière son comptoir.",
-  "hooks_fr": [
-   "ELLE BRAQUE LE VENDEUR",
-   "HOLD-UP DANS UNE SUPÉRETTE",
-   "LE CAISSIER SOUS LA MENACE"
+  "action_en": "A woman in a white dress aims a weapon at a store clerk and the clerk reacts at the counter.",
+  "hooks_en": [
+   "WILL THE CLERK HAND IT OVER?",
+   "WHO BLINKS FIRST AT THE COUNTER?",
+   "WHAT IS IN THE REGISTER?"
   ],
   "category": "VIRAL MOMENTS & CHAOS",
-  "strength": 5,
+  "strength": 7,
   "window": [
-   2.5,
-   10.0
+   2,
+   13
   ],
-  "by": "Cloud Claude review 2026-11-29"
+  "clean": false,
+  "voice": "streamer",
+  "focus_x": 0.45,
+  "title_en": "Woman Holds Up a Store Clerk",
+  "risk": {
+   "weapons": true,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-4ac3ce7cde": {
   "verdict": "reject",
@@ -1816,20 +1829,9 @@
   "by": "Cloud Claude review 2026-11-29"
  },
  "VCI-dac559e0ac": {
-  "verdict": "keep",
-  "action_fr": "Sous la pluie, une fusillade éclate près d'une voiture blanche puis la police arrive.",
-  "hooks_fr": [
-   "FUSILLADE SOUS LA PLUIE",
-   "LA POLICE ARRIVE EN FORCE",
-   "IL ÉCHAPPE À LA POLICE ?"
-  ],
-  "category": "VIRAL MOMENTS & CHAOS",
-  "strength": 5,
-  "window": [
-   28.5,
-   37.0
-  ],
-  "by": "Cloud Claude review 2026-11-29"
+  "verdict": "reject",
+  "reason": "no clear event with setup and payoff inside the window, or unclear from the frames",
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-bef56e4ad3": {
   "verdict": "reject",
@@ -2599,43 +2601,51 @@
  },
  "VCI-0c6a18fdcf": {
   "verdict": "keep",
-  "action_fr": "Une voiture jaune percute un véhicule blanc et une moto verte tombe au sol à l'intersection.",
-  "hooks_fr": [
-   "COLLISION VIOLENTE EN PLEIN CARREFOUR",
-   "LA MOTO VERTE EST PROJETÉE !",
-   "LE CHAUFFEUR JAUNE PERD LE CONTRÔLE"
+  "action_en": "A yellow sports car hits another car and a green motorcycle at an intersection under an elevated rail.",
+  "hooks_en": [
+   "WHO RAN THE INTERSECTION?",
+   "WHAT DID THE YELLOW CAR HIT?",
+   "MOTORCYCLE OR CAR: WHO IS TO BLAME?"
   ],
-  "category": "VIRAL MOMENTS & CHAOS",
-  "strength": 6,
+  "category": "RACING & VEHICLES",
+  "strength": 7,
   "window": [
-   6.0,
-   14.0
+   5,
+   14.5
   ],
+  "clean": false,
+  "voice": "streamer",
+  "focus_x": 0.45,
+  "title_en": "Yellow Car Collides at an Intersection",
   "risk": {
    "weapons": false,
    "gunfire": false,
    "blood": false,
-   "violence_on_person": true,
+   "violence_on_person": false,
    "sexual": false,
    "explosion": false,
    "fight_or_crime": false
   },
-  "by": "Cloud Claude review 2026-12-01"
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-f8ec7314ad": {
   "verdict": "keep",
-  "action_fr": "Un motard percute un obstacle sur l'autoroute et est projeté sur la chaussée.",
-  "hooks_fr": [
-   "LA MOTO SE CRASHE SUR L'AUTOROUTE",
-   "LE MOTARD EST PROJETÉ !",
-   "CHUTE VIOLENTE SOUS LE PONT"
+  "action_en": "A motorcycle rider on a highway under an overpass crashes next to a parked van and is thrown onto the barrier.",
+  "hooks_en": [
+   "WHAT DID THE RIDER SEE UNDER THE OVERPASS?",
+   "VAN OR BIKE: WHO MOVED FIRST?",
+   "CAN SHE GET UP AFTER THIS?"
   ],
-  "category": "VIRAL MOMENTS & CHAOS",
-  "strength": 5,
+  "category": "RACING & VEHICLES",
+  "strength": 7,
   "window": [
-   5.0,
-   13.0
+   5.5,
+   15
   ],
+  "clean": true,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "title_en": "Motorcycle Crashes Beside a Van",
   "risk": {
    "weapons": false,
    "gunfire": false,
@@ -2645,7 +2655,7 @@
    "explosion": false,
    "fight_or_crime": false
   },
-  "by": "Cloud Claude review 2026-12-01"
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-03ed6fe7ff": {
   "verdict": "reject",
@@ -2838,18 +2848,22 @@
  },
  "VCI-9eec649258": {
   "verdict": "keep",
-  "action_fr": "Un motard fonce dans un véhicule blanc en pleine rue après une course-poursuite avec la police.",
-  "hooks_fr": [
-   "LE MOTARD PERCUTE UN VAN EN PLEINE COURSE",
-   "POURSUITE POLICE : ÇA FINIT EN CRASH",
-   "LA POLICE SUR LES TALONS... CRASH !"
+  "action_en": "A motorcycle rider flees along a road, then collides with a white car and is thrown.",
+  "hooks_en": [
+   "DID THE BIKER REALLY LOSE THE POLICE?",
+   "WHAT WAS WAITING BY THE WHITE CAR?",
+   "BIKE OR CAR: WHO WAS FASTER?"
   ],
-  "category": "VIRAL MOMENTS & CHAOS",
+  "category": "RACING & VEHICLES",
   "strength": 6,
   "window": [
-   21.0,
-   28.5
+   17,
+   27
   ],
+  "clean": true,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "title_en": "Motorcycle Escape Ends Against a Car",
   "risk": {
    "weapons": false,
    "gunfire": false,
@@ -2859,7 +2873,7 @@
    "explosion": false,
    "fight_or_crime": true
   },
-  "by": "Cloud Claude review 2026-12-02"
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-7f120a30bc": {
   "verdict": "reject",
@@ -3180,18 +3194,22 @@
  },
  "VCI-074af0b162": {
   "verdict": "keep",
-  "action_fr": "Un motard est éjecté de sa moto sur l'autoroute et roule sur la chaussée.",
-  "hooks_fr": [
-   "IL EST ÉJECTÉ DE SA MOTO",
-   "CHUTE VIOLENTE SUR L'AUTOROUTE",
-   "LE CRASH QU'IL N'A PAS VU VENIR"
+  "action_en": "A motorcycle rider on a highway runs into a police bike and barrels, flies off and tumbles across the road.",
+  "hooks_en": [
+   "WHAT STOPPED THE BIKER AT THE BARRELS?",
+   "POLICE BIKE OR BARRELS: WHICH ONE WON?",
+   "CAN THE BIKER STILL ESCAPE?"
   ],
   "category": "VIRAL MOMENTS & CHAOS",
-  "strength": 6,
+  "strength": 7,
   "window": [
-   11.5,
-   18.0
+   9.5,
+   19.5
   ],
+  "clean": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "title_en": "Rider Flies Off a Bike During a Chase",
   "risk": {
    "weapons": false,
    "gunfire": false,
@@ -3201,7 +3219,7 @@
    "explosion": false,
    "fight_or_crime": true
   },
-  "by": "Cloud Claude review 2026-12-02"
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-6929c7e0c1": {
   "verdict": "reject",
@@ -3611,18 +3629,22 @@
  },
  "VCI-7fed77d044": {
   "verdict": "keep",
-  "action_en": "A dark sports car veers off the highway into a guardrail and its driver ends up on the road.",
+  "action_en": "A dark car leaves the highway into a guardrail, the driver is thrown out, lies down, then walks back to the wreck.",
   "hooks_en": [
-   "WHAT MADE THIS CAR LEAVE THE ROAD?",
-   "WHO WAS BEHIND THE WHEEL?",
-   "WHY DID THE GUARDRAIL STOP HER?"
+   "WHY DID THE CAR LEAVE THE HIGHWAY?",
+   "DRIVER OR GUARDRAIL: WHO LOST?",
+   "WHO CLIMBS OUT OF THE WRECK?"
   ],
   "category": "RACING & VEHICLES",
-  "strength": 6,
+  "strength": 7,
   "window": [
-   3,
-   10
+   4.5,
+   14.5
   ],
+  "clean": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "title_en": "Driver Crashes Into a Guardrail",
   "risk": {
    "weapons": false,
    "gunfire": false,
@@ -3632,7 +3654,7 @@
    "explosion": false,
    "fight_or_crime": false
   },
-  "by": "Cloud Claude review 2026-12-03"
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-a35b3178ac": {
   "verdict": "keep",
@@ -3982,18 +4004,22 @@
  },
  "VCI-457a85c85f": {
   "verdict": "keep",
-  "action_en": "A purple supercar speeds down a city road and crashes, throwing the driver onto the asphalt before the wasted screen.",
+  "action_en": "A purple sports car speeds down a bridge road, crashes and a pedestrian is thrown onto the asphalt before a wasted screen.",
   "hooks_en": [
-   "WHERE DID THE PURPLE SUPERCAR END UP?",
-   "CAN ANY DRIVER SURVIVE THIS ROAD?",
-   "WHAT STOPPED THE SUPERCAR SO FAST?"
+   "WHAT HIT THE PURPLE SPORTS CAR?",
+   "WILL THE BRIDGE ROAD FORGIVE THIS DRIVER?",
+   "WHO WALKS AWAY FROM THIS BRIDGE?"
   ],
-  "category": "RACING & VEHICLES",
-  "strength": 6,
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 7,
   "window": [
-   8,
-   14.5
+   7.5,
+   19
   ],
+  "clean": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "title_en": "Sports Car Crashes on a Bridge Road",
   "risk": {
    "weapons": false,
    "gunfire": false,
@@ -4003,7 +4029,7 @@
    "explosion": false,
    "fight_or_crime": false
   },
-  "by": "Cloud Claude review 2026-12-04"
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-2b3bbfb2fe": {
   "verdict": "keep",
@@ -4345,28 +4371,32 @@
  },
  "VCI-8e3f98a421": {
   "verdict": "keep",
-  "action_en": "A rider pops a wheelie on a red motorbike along a highway, then is thrown off.",
+  "action_en": "A rider does a wheelie on a highway, is thrown off the bike and lies on the road before getting up.",
   "hooks_en": [
-   "HOW LONG CAN THE WHEELIE LAST?",
-   "THE RED BIKE FLIPPED WHERE?",
-   "WHEELIE OR WIPEOUT ON THE HIGHWAY?"
+   "CAN THIS WHEELIE SURVIVE THE HIGHWAY?",
+   "WHAT HAPPENS AT THE END OF THE WHEELIE?",
+   "BIKE OR ASPHALT: WHO WINS?"
   ],
   "category": "RACING & VEHICLES",
-  "strength": 6,
+  "strength": 7,
   "window": [
    10,
-   18
+   20
   ],
+  "clean": true,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "title_en": "Wheelie on the Highway Ends in a Fall",
   "risk": {
    "weapons": false,
    "gunfire": false,
    "blood": false,
    "violence_on_person": false,
-   "sexual": false,
+   "sexual": true,
    "explosion": false,
    "fight_or_crime": false
   },
-  "by": "Cloud Claude review 2026-12-04"
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-ca48ff48d2": {
   "verdict": "keep",
@@ -4398,18 +4428,22 @@
  },
  "VCI-d2c3a37805": {
   "verdict": "keep",
-  "action_en": "A pickup truck on a country road collides with a car, then a tractor appears.",
+  "action_en": "A black pickup collides with a car and a farm tractor with a red trailer on a country highway and flips.",
   "hooks_en": [
-   "WHAT DID THE TRACTOR DO TO THE PICKUP?",
-   "WHO CAUSED THE COUNTRY ROAD CRASH?",
-   "PICKUP OR TRACTOR: WHO WINS?"
+   "WHO DROVE THE TRACTOR?",
+   "PICKUP OR TRACTOR: WHICH ONE WAS FASTER?",
+   "WHAT DID THE TRAILER DO TO THE PICKUP?"
   ],
   "category": "VIRAL MOMENTS & CHAOS",
-  "strength": 6,
+  "strength": 7,
   "window": [
-   7,
-   15
+   6.5,
+   16.5
   ],
+  "clean": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "title_en": "Pickup Hits a Tractor on a Country Road",
   "risk": {
    "weapons": false,
    "gunfire": false,
@@ -4419,7 +4453,7 @@
    "explosion": false,
    "fight_or_crime": false
   },
-  "by": "Cloud Claude review 2026-12-04"
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-c11b77a514": {
   "verdict": "reject",
@@ -4540,28 +4574,32 @@
  },
  "VCI-8803f3d8f7": {
   "verdict": "keep",
-  "action_en": "A red car drives through a rainy street, spins out and ends up wrecked.",
+  "action_en": "A red sports car drives through a rainy street, crashes and is left wrecked.",
   "hooks_en": [
-   "WHAT DID THE RED CAR HIT IN THE RAIN?",
-   "WHERE WAS THE RED CAR GOING?",
-   "RAIN OR SPEED: WHAT CAUSED THIS?"
+   "WHAT HIT THE RED SPORTS CAR?",
+   "WHO SAW THE RED CAR COMING?",
+   "CAN THIS RED CAR STILL DRIVE?"
   ],
-  "category": "VIRAL MOMENTS & CHAOS",
-  "strength": 6,
+  "category": "RACING & VEHICLES",
+  "strength": 7,
   "window": [
-   11.5,
-   18
+   7.5,
+   19.5
   ],
+  "clean": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "title_en": "Red Sports Car Wrecks in the Rain",
   "risk": {
    "weapons": false,
-   "gunfire": false,
+   "gunfire": true,
    "blood": false,
    "violence_on_person": false,
    "sexual": false,
    "explosion": false,
    "fight_or_crime": false
   },
-  "by": "Cloud Claude review 2026-12-04"
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-42905998b8": {
   "verdict": "reject",
@@ -4680,18 +4718,22 @@
  },
  "VCI-bd63fb8983": {
   "verdict": "keep",
-  "action_en": "A character runs across a rooftop, jumps off the edge and falls to the street before a Wasted screen.",
+  "action_en": "A runner crosses a rooftop, jumps off the edge and falls to the street before the wasted screen.",
   "hooks_en": [
-   "HOW FAR CAN HE JUMP OFF THE ROOF?",
-   "ROOFTOP JUMP: WILL HE MAKE IT?",
-   "WHAT WAS WAITING BELOW THAT ROOFTOP?"
+   "WHAT WAS ON THE OTHER SIDE OF THE ROOF?",
+   "CAN THIS JUMP BE MADE?",
+   "ROOFTOP OR STREET: WHICH ONE WINS?"
   ],
   "category": "VIRAL MOMENTS & CHAOS",
   "strength": 6,
   "window": [
-   12.5,
-   19.0
+   13,
+   23
   ],
+  "clean": true,
+  "voice": "none",
+  "focus_x": 0.5,
+  "title_en": "Rooftop Jump Ends in a Fall",
   "risk": {
    "weapons": false,
    "gunfire": false,
@@ -4701,7 +4743,7 @@
    "explosion": false,
    "fight_or_crime": false
   },
-  "by": "Cloud Claude review 2026-12-04"
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-c6b42a537c": {
   "verdict": "reject",
@@ -4774,29 +4816,9 @@
   "by": "Cloud Claude review 2026-12-04"
  },
  "VCI-0d3ae976ee": {
-  "verdict": "keep",
-  "action_en": "A red classic sports car speeds onto a bridge and launches over the railing.",
-  "hooks_en": [
-   "WHAT DID THE RED CAR JUST CLEAR?",
-   "RED CAR OR BRIDGE: WHO WINS?",
-   "CAN THIS CAR LAND IT?"
-  ],
-  "category": "RACING & VEHICLES",
-  "strength": 6,
-  "window": [
-   22,
-   29
-  ],
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": false,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": false
-  },
-  "by": "Cloud Claude review 2026-12-04"
+  "verdict": "reject",
+  "reason": "no clear event with setup and payoff inside the window, or unclear from the frames",
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-c575a83c02": {
   "verdict": "reject",
@@ -4924,29 +4946,9 @@
   "by": "Cloud Claude review 2026-12-04"
  },
  "VCI-1f7e82513e": {
-  "verdict": "keep",
-  "action_en": "A dark sports car sideswipes a white SUV in city traffic, then keeps going past a pedestrian on the ground.",
-  "hooks_en": [
-   "DID THE SUV SEE THE PORSCHE?",
-   "WHAT HAPPENED AT THIS INTERSECTION?",
-   "PORSCHE OR SUV: WHO WINS?"
-  ],
-  "category": "RACING & VEHICLES",
-  "strength": 5,
-  "window": [
-   4.5,
-   11
-  ],
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": true,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": false
-  },
-  "by": "Cloud Claude review 2026-12-04"
+  "verdict": "reject",
+  "reason": "no clear event with setup and payoff inside the window, or unclear from the frames",
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-a86336e04f": {
   "verdict": "reject",
@@ -4955,18 +4957,22 @@
  },
  "VCI-50bfb0c4d4": {
   "verdict": "keep",
-  "action_en": "A yellow classic taxi tips onto two wheels while turning on a city street.",
+  "action_en": "A yellow taxi tilts onto two wheels beside a sidewalk with pedestrians and keeps driving.",
   "hooks_en": [
-   "WHAT HAPPENS TO THE YELLOW TAXI?",
-   "CAN THE TAXI STAY ON TWO WHEELS?",
-   "DID THE TAXI MAKE THE TURN?"
+   "WHY IS THE TAXI ON TWO WHEELS?",
+   "CAN THE YELLOW TAXI LAND THIS?",
+   "WHO WAS ON THE SIDEWALK?"
   ],
   "category": "RACING & VEHICLES",
   "strength": 6,
   "window": [
    6.5,
-   13
+   15.5
   ],
+  "clean": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "title_en": "Yellow Taxi Tilts Onto Two Wheels",
   "risk": {
    "weapons": false,
    "gunfire": false,
@@ -4976,22 +4982,26 @@
    "explosion": false,
    "fight_or_crime": false
   },
-  "by": "Cloud Claude review 2026-12-04"
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-aa09161bca": {
   "verdict": "keep",
-  "action_en": "A blue SUV rears up over a motorcycle at a gas station with a rider next to it.",
+  "action_en": "A blue SUV rides up over a crouching pedestrian near a gas station and ends tilted on one side.",
   "hooks_en": [
-   "HOW DID THE SUV END UP ON THE BIKE?",
-   "SUV OR MOTORCYCLE: WHO WINS?",
-   "WHO PARKED THIS ON A MOTORCYCLE?"
+   "WHY IS THE BLUE SUV ON ITS SIDE?",
+   "WHAT DID THE SUV RIDE UP ON?",
+   "WHO IS UNDER THE BLUE SUV?"
   ],
   "category": "VIRAL MOMENTS & CHAOS",
-  "strength": 6,
+  "strength": 7,
   "window": [
-   5,
-   12
+   5.5,
+   15
   ],
+  "clean": false,
+  "voice": "streamer",
+  "focus_x": 0.4,
+  "title_en": "Blue SUV Rides Up Over a Pedestrian",
   "risk": {
    "weapons": false,
    "gunfire": false,
@@ -5001,7 +5011,7 @@
    "explosion": false,
    "fight_or_crime": false
   },
-  "by": "Cloud Claude review 2026-12-04"
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-bc727417c0": {
   "verdict": "reject",
@@ -8282,5 +8292,69 @@
   "verdict": "reject",
   "reason": "No clear nameable moment, or cutscene/gunplay/violence/car showcase/cut inside the window.",
   "by": "Cloud Claude review 2026-12-07"
+ },
+ "VCI-4dbd8341ae": {
+  "verdict": "keep",
+  "action_en": "A pickup truck drives along a road, veers into a house corner and rolls onto its roof under a bridge.",
+  "hooks_en": [
+   "WHAT DID THE TRUCK HIT NEAR THE HOUSE?",
+   "CAN THIS TRUCK STILL STAND UP?",
+   "TRUCK OR HOUSE: WHO WON?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 7,
+  "window": [
+   16.5,
+   26.5
+  ],
+  "clean": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "title_en": "Truck Rolls Over Next to a House",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-72e7870050": {
+  "verdict": "reject",
+  "reason": "no clear event with setup and payoff inside the window, or unclear from the frames",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-98cd16226e": {
+  "verdict": "reject",
+  "reason": "no clear event with setup and payoff inside the window, or unclear from the frames",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-575e7be869": {
+  "verdict": "reject",
+  "reason": "no clear event with setup and payoff inside the window, or unclear from the frames",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-e2c4f76528": {
+  "verdict": "reject",
+  "reason": "no clear event with setup and payoff inside the window, or unclear from the frames",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-6b78983353": {
+  "verdict": "reject",
+  "reason": "no clear event with setup and payoff inside the window, or unclear from the frames",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-71a7b82432": {
+  "verdict": "reject",
+  "reason": "no clear event with setup and payoff inside the window, or unclear from the frames",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-1ae55af4d4": {
+  "verdict": "reject",
+  "reason": "no clear event with setup and payoff inside the window, or unclear from the frames",
+  "by": "Cloud Claude review 2026-12-08"
  }
 }
