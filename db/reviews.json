@@ -6810,7 +6810,16 @@
    "explosion": false,
    "fight_or_crime": false
   },
-  "by": "Cloud Claude review 2026-12-08"
+  "by": "Cloud Claude review 2026-12-08; French fields by Claude from the frames, owner asked 8 Dec",
+  "title_fr": "Un pick-up tombe à travers un pont ferroviaire",
+  "action_fr": "Un pick-up blanc sur un pont ferroviaire passe à travers la structure en acier et tourne dans les poutres.",
+  "hooks_fr": [
+   "CE PICK-UP VA-T-IL TRAVERSER LE PONT ?",
+   "LE PONT OU LE PICK-UP : QUI CÈDE ?",
+   "QU'ARRIVE-T-IL À CE PICK-UP BLANC ?"
+  ],
+  "impact_s": 4.0,
+  "captions": true
  },
  "VCI-fa74f152b8": {
   "verdict": "reject",

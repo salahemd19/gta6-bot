@@ -3520,5 +3520,85 @@
     "volume_db": -16.5
    }
   }
+ },
+ {
+  "id": "vci-20261208-215133",
+  "created": "2026-12-08T21:51:34+00:00",
+  "template": "raw",
+  "format": "raw",
+  "category": "VIRAL MOMENTS & CHAOS",
+  "duration_s": 12.5,
+  "hook": "CE PICK-UP VA-T-IL TRAVERSER LE PONT ?",
+  "sources": [
+   {
+    "content_id": "VCI-7ceb47c93a",
+    "creator": "baupenner",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/baupenner/clip/MushyIntelligentRhinocerosDoubleRainbow-O4nC8GnXl_LxPOjV",
+    "rights": "credited_third_party",
+    "start": 0.5,
+    "end": 13.0,
+    "at": 0.0,
+    "len": 12.5,
+    "height": 1080,
+    "dhash": "3b2b0a0fbd9f9e22",
+    "rank": null
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 43,
+  "qc": {
+   "youtube": "warn",
+   "tiktok": "warn"
+  },
+  "copy": {
+   "youtube": {
+    "title": "GTA 6 Gameplay FR – Un pick-up tombe à travers un pont ferroviaire [60FPS]",
+    "description": "Un pick-up blanc sur un pont ferroviaire passe à travers la structure en acier et tourne dans les poutres.\n\nGameplay : baupenner sur Twitch – https://www.twitch.tv/baupenner/clip/MushyIntelligentRhinocerosDoubleRainbow-O4nC8GnXl_LxPOjV\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts"
+   },
+   "tiktok": {
+    "caption": "GTA 6 Gameplay FR – Un pick-up tombe à travers un pont ferroviaire [60FPS] 🎥 baupenner (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -16.5
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -16.5
+   }
+  }
  }
 ]

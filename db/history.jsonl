@@ -39884,3 +39884,22 @@
 {"at": "2026-12-08T21:34:28+00:00", "id": "VCI-af70dd7d43", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
 {"at": "2026-12-08T21:34:28+00:00", "id": "VCI-02d9c8c146", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 5.55], "suggested_hook": ["", "ILS ONT FAIT ÇA SUR GTA 6"], "suggested_title": ["", "Ils ont fait ça sur gta 6 😱 (@nickeh30)"]}, "note": "sync"}
 {"at": "2026-12-08T21:34:28+00:00", "id": "VCI-2c7761a655", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 6.62], "suggested_hook": ["", "ILS ONT FAIT ÇA SUR GTA 6"], "suggested_title": ["", "Ils ont fait ça sur gta 6 😱 (@hasanabi)"]}, "note": "sync"}
+{"at": "2026-12-08T21:52:57+00:00", "id": "VCI-7ceb47c93a", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2026-12-08T21:52:57+00:00", "id": "VCI-276e2dc8b3", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-08T21:52:57+00:00", "id": "VCI-a118e60219", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-08T21:52:57+00:00", "id": "VCI-39d4dee745", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-08T21:52:57+00:00", "id": "VCI-c7ec135c61", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-08T21:52:57+00:00", "id": "VCI-5257f6ea49", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-08T21:52:57+00:00", "id": "VCI-f359bd632a", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-08T21:52:57+00:00", "id": "VCI-f8b7cef964", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-08T21:52:57+00:00", "id": "VCI-8013573ece", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-08T21:52:57+00:00", "id": "VCI-4d6e794636", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-08T21:52:57+00:00", "id": "VCI-d97cf95cf8", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-08T21:52:57+00:00", "id": "VCI-b1b312f090", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-08T21:52:57+00:00", "id": "VCI-b1b94f5021", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-08T21:52:57+00:00", "id": "VCI-eb451cecbb", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-08T21:52:57+00:00", "id": "VCI-c83925313a", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-08T21:52:57+00:00", "id": "VCI-a62d2fd78b", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-08T21:52:57+00:00", "id": "VCI-b516340112", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-08T21:52:57+00:00", "id": "VCI-7ceb47c93a", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}
+{"at": "2026-12-08T21:52:57+00:00", "id": "VCI-655158543e", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
