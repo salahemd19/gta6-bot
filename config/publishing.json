@@ -1,19 +1,19 @@
 {
  "timezone": "Europe/London",
  "targets": {
-  "youtube": 8,
-  "tiktok": 12
+  "youtube": 21,
+  "tiktok": 21
  },
  "levels": {
   "youtube": [
-   2,
-   2,
-   2
+   3,
+   3,
+   3
   ],
   "tiktok": [
-   2,
-   2,
-   2
+   3,
+   4,
+   5
   ]
  },
  "level": 0,
@@ -63,7 +63,7 @@
  "production": {
   "enabled": true,
   "min_clips": 3,
-  "max_videos_per_run": 2,
+  "max_videos_per_run": 3,
   "max_pillar_lead": 2,
   "format": "raw"
  }

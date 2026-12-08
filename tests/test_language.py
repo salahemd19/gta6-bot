@@ -17,10 +17,10 @@ KEEP_EN = {"verdict": "keep", "action_en": "A car flips over on the highway.", "
 
 
 class English(unittest.TestCase):
-    def test_the_shipped_content_language_is_english(self):
+    def test_the_shipped_content_language_is_french(self):  # owner, 8 Dec: back to French
         with mock.patch.dict(os.environ):
             os.environ.pop("VCI_LANG", None)
-            self.assertEqual(lang.code(), "en")
+            self.assertEqual(lang.code(), "fr")
 
     def test_production_needs_hooks_in_the_content_language(self):
         rec = {"content_id": "c", "rights": "licensed", "state": "active", "authenticity": "verified_by_review"}

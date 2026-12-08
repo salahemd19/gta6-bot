@@ -1,10 +1,16 @@
+import os
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "cloud"))
 import raw  # noqa: E402
+
+
+EN = mock.patch.dict(os.environ, {"VCI_LANG": "en"})
+FR = mock.patch.dict(os.environ, {"VCI_LANG": "fr"})
 
 
 class RawFormat(unittest.TestCase):
@@ -22,6 +28,7 @@ class RawFormat(unittest.TestCase):
         mask = [True] * 10 + [False] * 2 + [True] * 5 + [False] * 10 + [True] * 3
         self.assertEqual(raw.intervals(mask), [(0.0, 1.7)])
 
+    @EN
     def test_title_claims_only_what_the_source_has(self):
         self.assertEqual(raw.title_for({"title_en": "Jason Holds Up a Local."}, 1080, 59.94),
                          "GTA 6 Gameplay – Jason Holds Up a Local [60FPS]")
@@ -32,12 +39,14 @@ class RawFormat(unittest.TestCase):
         self.assertTrue(raw.styled("Jason: Get out of here.").startswith("{\\c&H55D7F5&}Jason:"))
         self.assertEqual(raw.styled("No speaker here"), "No speaker here")
 
+    @EN
     def test_overlays_and_streamer_voice_are_allowed(self):
         self.assertTrue(raw.blockers({"verdict": "keep"}))  # not yet reviewed for the raw fields
         self.assertEqual(raw.blockers({"verdict": "keep", "clean": False, "voice": "streamer", "title_en": "A", "strength": 7}), [])
         self.assertEqual(raw.blockers({"verdict": "keep", "voice": "game", "title_en": "A", "strength": 9}), [])
         self.assertTrue(raw.blockers({"verdict": "keep", "voice": "game", "title_en": "A", "strength": 6}))  # no real event
 
+    @EN
     def test_reviewer_fields_are_checked(self):
         with mock.patch.object(raw, "active", return_value=True):
             self.assertIn("voice", raw.check_fields({}))
@@ -49,6 +58,35 @@ class RawFormat(unittest.TestCase):
             self.assertTrue(raw.needs_check({"verdict": "reject", "reason": "not clean: facecam"}))
             self.assertTrue(raw.needs_check({"verdict": "reject", "reason": "streamer talk over the window"}))
             self.assertFalse(raw.needs_check({"verdict": "reject", "reason": "not GTA 6"}))
+
+    @FR
+    def test_french_title_and_fields(self):
+        self.assertEqual(raw.title_for({"title_fr": "Lucia tombe d'un pont", "title_en": "X"}, 1080, 60),
+                         "GTA 6 Gameplay FR – Lucia tombe d'un pont [60FPS]")
+        self.assertEqual(raw.title_for({"title_en": "Only English"}, 1080, 30), "GTA 6 Gameplay FR")
+        self.assertTrue(raw.blockers({"verdict": "keep", "voice": "game", "title_en": "A", "strength": 8}))  # no French title
+        self.assertEqual(raw.blockers({"verdict": "keep", "voice": "game", "title_fr": "A", "strength": 8}), [])
+        with mock.patch.object(raw, "active", return_value=True):
+            self.assertIn("title_fr", raw.check_fields({"voice": "game", "title_en": "A"}))
+            self.assertIn("impact_s", raw.check_fields({"voice": "game", "title_fr": "A", "impact_s": "late"}))
+            self.assertIn("captions", raw.check_fields({"voice": "game", "title_fr": "A", "captions": "yes"}))
+            self.assertIsNone(raw.check_fields({"voice": "streamer", "title_fr": "A", "impact_s": 12.5, "captions": True}))
+            self.assertTrue(raw.needs_check({"verdict": "keep", "voice": "game", "title_en": "A"}))  # English-only keep
+
+    def test_impact_only_inside_the_cut(self):
+        self.assertEqual(raw.impact_at({"impact_s": 36}, 29, 41.5), 7.0)
+        self.assertIsNone(raw.impact_at({"impact_s": 50}, 29, 41.5))
+        self.assertIsNone(raw.impact_at({}, 29, 41.5))
+
+    def test_hook_and_speech_subtitles(self):
+        with tempfile.TemporaryDirectory() as d:
+            f = Path(d) / "s.ass"
+            n = raw.ass(f, [(2.0, 4.0, "Jason: Go.")], hook="QUI GAGNE ?", speech=[(1.0, 2.5, "non"), (5.0, 6.0, "oh là là")])
+            text = f.read_text(encoding="utf-8")
+        self.assertEqual(n, 3)  # the speech cue under the game line is dropped
+        self.assertIn("Hook,,0,0,0,,{\\fad(80,250)}QUI GAGNE ?", text)
+        self.assertIn("oh là là", text)
+        self.assertNotIn(",non", text)
 
     def test_ocr_noise_is_not_dialogue(self):
         for junk in (">", "I", "> |", "ll", "OK"):

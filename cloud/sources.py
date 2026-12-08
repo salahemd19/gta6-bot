@@ -26,6 +26,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
 MAX_S = 65
+FR_STREAMERS = 40  # French GTA 6 streamers asked for their own clips each run
 # what we hunt for on the quieter pillars (Kick's most-viewed list is mostly chaos and driving)
 QUERIES = {
     "MAP & SECRET DISCOVERIES": ["GTA 6 secret location", "GTA 6 hidden easter egg", "GTA 6 map secret"],
@@ -78,7 +79,7 @@ def discover_twitch(db, days=6, limit=600):  # engine expires clips after 7 days
     if not g:
         print("twitch: category 'Grand Theft Auto VI' not found")
         return 0
-    new, seen = 0, 0
+    new, seen, french = 0, 0, {}
     # Twitch returns a window's clips by views and stops after a few hundred, so ask day by day: otherwise the newest
     # (least viewed) clips never appear and everything we fetch is older than the engine's 7-day limit.
     for d in range(days):
@@ -97,12 +98,30 @@ def discover_twitch(db, days=6, limit=600):  # engine expires clips after 7 days
                     continue
                 new += _record(db, "tw-" + c["id"], "twitch", c["broadcaster_name"].lower(), c["title"], c["url"], c["thumbnail_url"],
                                c["view_count"], c["duration"], c["created_at"], "credited_third_party",
-                               pillar=_pillar(c["title"]), pillar_method="keyword" if _pillar(c["title"]) else None)
+                               pillar=_pillar(c["title"]), pillar_method="keyword" if _pillar(c["title"]) else None,
+                               language=c.get("language"))
+                if c.get("language") == "fr":
+                    french[c["broadcaster_id"]] = c["broadcaster_name"]
             cur = (r.get("pagination") or {}).get("cursor")
             if not cur or not r.get("data"):
                 break
-    print(f"twitch: {new} new clips ({seen} seen)")
-    return new
+    # owner, 8 Dec: French channel again. The game-wide list is led by English streams, so also ask each French GTA 6
+    # streamer (live now, or seen in the list above) for their own clips of the last days.
+    live = requests.get("https://api.twitch.tv/helix/streams", headers=h, timeout=20,
+                        params={"game_id": g[0]["id"], "language": "fr", "first": 50}).json().get("data", [])
+    french.update({x["user_id"]: x["user_name"] for x in live})
+    fr_new = 0
+    for bid in list(french)[:FR_STREAMERS]:
+        p = {"broadcaster_id": bid, "first": 50, "started_at": (now() - dt.timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%SZ")}
+        for c in requests.get("https://api.twitch.tv/helix/clips", headers=h, params=p, timeout=30).json().get("data", []):
+            if c["duration"] > MAX_S or c.get("game_id") != g[0]["id"]:
+                continue
+            fr_new += _record(db, "tw-" + c["id"], "twitch", c["broadcaster_name"].lower(), c["title"], c["url"], c["thumbnail_url"],
+                              c["view_count"], c["duration"], c["created_at"], "credited_third_party",
+                              pillar=_pillar(c["title"]), pillar_method="keyword" if _pillar(c["title"]) else None,
+                              language=c.get("language") or "fr")
+    print(f"twitch: {new} new clips ({seen} seen), {fr_new} more from {min(len(french), FR_STREAMERS)} French streamers")
+    return new + fr_new
 
 
 # ------------------------------------------------------------------------------------------------ YouTube Creative Commons

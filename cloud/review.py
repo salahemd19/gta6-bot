@@ -82,6 +82,11 @@ def ready_count(db, revs):
     return sum(1 for cid, rv in revs.items() if cid in by and usable(by[cid], rv, used))
 
 
+def french(r):
+    """A clip from a French stream or with French speech (owner, 8 Dec: the channel is French again)."""
+    return r.get("language") in ("fr", "French") or ((r.get("analysis") or {}).get("speech") or {}).get("language") == "fr"
+
+
 def candidates(db, revs, n):
     """Newest first, one clip per creator per batch, analysed clips with a usable source. (Kick's "mature" flag is not
     used: every GTA 6 stream carries it.)"""
@@ -93,7 +98,7 @@ def candidates(db, revs, n):
                  or (r["content_id"] in redo and r.get("status") in ("analysed", "rejected_review")))]
     recent = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=3)).isoformat()
     need = short_pillars(db, revs)
-    pool.sort(key=lambda r: (r["content_id"] in redo, (r.get("pillar") or r.get("category")) in need and r.get("pillar_method") == "keyword",
+    pool.sort(key=lambda r: (r["content_id"] in redo, french(r), (r.get("pillar") or r.get("category")) in need and r.get("pillar_method") == "keyword",
                              str(r.get("discovered_at", "")) >= recent, (r.get("scores") or {}).get("total", 0)), reverse=True)
     out, creators = [], set()
     for r in pool:

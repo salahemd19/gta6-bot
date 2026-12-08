@@ -329,7 +329,7 @@ def prioritise(clips):
         s = {"momentum": round(min(10, 4 * math.log10(1 + vel)), 1), "topic_match": min(10, 5 * len(tops)),
              "originality": 8 if original else 2, "french": 10 if french else 3,
              "freshness": round(max(0, 10 - age / 7), 1), "short_enough": 10 if 8 <= r.get("duration", 0) <= 65 else 2}
-        w = {"momentum": .4, "topic_match": .15, "originality": .15, "french": .1, "freshness": .1, "short_enough": .1}
+        w = {"momentum": .3, "topic_match": .15, "originality": .15, "french": .25, "freshness": .05, "short_enough": .1}  # owner, 8 Dec: French first
         r["radar"] = {**s, "priority": round(sum(s[k] * w[k] for k in w), 2), "topics": tops}
         r["origin"] = "original" if original else "likely_repost"
         if tops:

@@ -1,7 +1,9 @@
 """Raw gameplay Shorts: the owner's reference style (7 Dec 2026, youtube.com/shorts/_Lz1x-c6uFA).
 
-One unbroken moment of 8-20 s, cropped to 9:16 around the action, game audio only, no hook text, no narration,
-no logo, a plain searchable title ("GTA 6 Gameplay - <what happens> [60FPS]"). Library music stays under the game
+One unbroken moment of 8-20 s, cropped to 9:16 around the action, game audio, no narration, no logo, a plain
+searchable title in the content language ("GTA 6 Gameplay FR - <what happens> [60FPS]"). Owner, 8 Dec: French again,
+plus the reviewer's first hook on screen for HOOK_S seconds, a punch-in zoom on the impact second (reviewer's
+"impact_s"), the streamer's French words as subtitles, and a fade from the last frames into the first so it loops. Library music stays under the game
 at 15% at most (owner rule: never a video without music, never louder than 15%).
 
 Only clips the reviewer marked clean can be used: no facecam, webcam, chat, alerts, streamer overlay or burned-in
@@ -36,11 +38,21 @@ MIN_S, MAX_S = 8.0, 20.0
 MIN_STRENGTH = 7  # reviewer's 1-10 scale: 7 and up is a moment people rewatch or share
 MUSIC_MAX_DB = -16.5          # 15% of full amplitude
 BAND = (0.29, 0.71, 0.82, 0.945)  # where GTA VI draws its subtitles: x0, x1, y0, y1 as parts of the frame
-HASHTAGS = "#GTA6 #GrandTheftAuto6 #Shorts #GTA6Gameplay"
 PLATFORM_NAME = {"twitch": "Twitch", "kick": "Kick", "youtube": "YouTube"}
 
 
 VOICES = ("game", "none", "streamer")
+HOOK_S = 1.8      # the reviewer's first hook sits on screen this long at the start
+LOOP_S = 0.35     # the last frames fade into the first one, so the Short loops without a jump
+ZOOM = 0.12       # punch-in on the impact moment (12% closer, about 0.4 s each side)
+
+
+def title_key():
+    return f"title_{lang.code()}"
+
+
+def title_text(rv):
+    return str((rv or {}).get(title_key()) or "").strip()
 
 
 def active():
@@ -56,7 +68,7 @@ def needs_check(rv):
     if not active():
         return False
     if rv.get("verdict") == "keep":
-        return not (rv.get("voice") and rv.get("title_en"))
+        return not (rv.get("voice") and title_text(rv))
     reason = str(rv.get("reason") or "")
     return reason.startswith("not clean") or "streamer talk" in reason
 
@@ -71,10 +83,15 @@ def check_fields(v):
         return f"voice must be one of {', '.join(VOICES)}"
     if "focus_x" in v and not (isinstance(v["focus_x"], (int, float)) and 0 <= v["focus_x"] <= 1):
         return "focus_x must be a number from 0 (left edge) to 1 (right edge)"
-    if "title_en" in v and not (isinstance(v["title_en"], str) and 0 < len(v["title_en"].strip()) <= 60):
-        return "title_en must be a plain description of 60 characters at most"
-    if active() and not v.get("title_en"):
-        return "title_en is required (plain words, e.g. 'Jason Holds Up a Local')"
+    for key in ("title_en", "title_fr"):
+        if key in v and not (isinstance(v[key], str) and 0 < len(v[key].strip()) <= 60):
+            return f"{key} must be a plain description of 60 characters at most"
+    if active() and not v.get(title_key()):
+        return f"{title_key()} is required (plain words, e.g. 'Jason braque un passant')"
+    if "impact_s" in v and not (isinstance(v["impact_s"], (int, float)) and v["impact_s"] >= 0):
+        return "impact_s must be the second of the impact in the clip"
+    if "captions" in v and not isinstance(v["captions"], bool):
+        return "captions must be true or false"
     return None
 
 
@@ -86,8 +103,8 @@ def blockers(rv):
     # owner, 7 Dec: "one scene without any event" is rejected; only moments with a clear payoff are produced
     if (rv.get("strength") or 0) < MIN_STRENGTH:
         why.append(f"not enough of an event for a video (strength {rv.get('strength')} < {MIN_STRENGTH})")
-    if not rv.get("voice") or not rv.get("title_en"):
-        why.append("not reviewed for raw gameplay yet (voice, title_en)")
+    if not rv.get("voice") or not title_text(rv):
+        why.append(f"not reviewed for raw gameplay yet (voice, {title_key()})")
     return why
 
 
@@ -217,24 +234,39 @@ def styled(text):
     return text
 
 
-def ass(path, lines):
+def ass(path, lines, hook=None, speech=()):
     head = ("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 0\n\n[V4+ Styles]\n"
             "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, "
             "Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, "
             "MarginV, Encoding\nStyle: Game,Arial,46,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,"
-            "2.2,1.2,2,70,70,230,1\n\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n")
+            "2.2,1.2,2,70,70,230,1\nStyle: Hook,Arial,82,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,"
+            "6,2,8,90,90,300,1\n\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n")
     ev = "".join(f"Dialogue: 0,{factory.ts(a)},{factory.ts(b)},Game,,0,0,0,,{styled(t)}\n" for a, b, t in lines if t)
+    # the streamer's own words in the content language, only where no game line is on screen
+    ev += "".join(f"Dialogue: 0,{factory.ts(a)},{factory.ts(b)},Game,,0,0,0,,{t}\n" for a, b, t in speech
+                  if t and not any(x < b and a < y for x, y, _ in lines))
+    if hook:
+        ev += f"Dialogue: 1,{factory.ts(0)},{factory.ts(HOOK_S)},Hook,,0,0,0,,{{\\fad(80,250)}}{hook}\n"
     path.write_text(head + ev, encoding="utf-8")
+    return ev.count("Dialogue:")
 
 
 def title_for(rv, h, fps):
-    what = (rv.get("title_en") or "").strip().rstrip(".!?")
+    what = title_text(rv).rstrip(".!?")
     tag = " • ".join(x for x in ("4K" if h >= 2160 else "", "60FPS" if fps >= 50 else "") if x)
-    base = f"GTA 6 Gameplay – {what}" if what else "Grand Theft Auto VI (GTA 6) Gameplay"
+    base = lang.s("raw_title", what=what) if what else lang.s("raw_title_none")
     return f"{base} [{tag}]" if tag else base
 
 
-def render(f, work, s, e, w, h, fps, focus, lines, music, out):
+def impact_at(rv, s, e):
+    """The impact second inside the cut (None when the reviewer gave none or it falls outside)."""
+    t = rv.get("impact_s")
+    if not isinstance(t, (int, float)) or not s + 0.3 <= t <= e - 0.3:
+        return None
+    return round(t - s, 2)
+
+
+def render(f, work, s, e, w, h, fps, focus, lines, music, out, subs=False, impact=None):
     cw, cx = crop_box(w, h, focus)
     x0, _, y0, y1 = BAND
     py, ph = int(h * y0) - 6, int(h * (y1 - y0)) + 12
@@ -255,8 +287,18 @@ def render(f, work, s, e, w, h, fps, focus, lines, music, out):
                   f"{v}[p{k}]overlay={px}:{py}:shortest=1:enable='between(t,{max(0, a - 0.4):.2f},{b + 0.15:.2f})'[v{k}]")
         v, k = f"[v{k}]", k + 1
     rate = 60 if fps >= 50 else 30
-    sub = ",subtitles=subs.ass:fontsdir=." if any(t for *_, t in lines) else ""
-    fc.append(f"{v}crop={cw}:{h}:{cx}:0,scale=1080:1920:flags=lanczos,unsharp=5:5:0.5{sub},fps={rate}[v]")
+    sub = ",subtitles=subs.ass:fontsdir=." if subs else ""
+    zoom = ""
+    if impact is not None:  # punch-in: the picture grows ZOOM around the impact and settles back; text stays still
+        z = f"(1+{ZOOM}*exp(-pow((t-{impact:.2f})/0.4,2)))"  # quoted below, so the comma needs no escape
+        zoom = f",scale=w='2*trunc(540*{z})':h='2*trunc(960*{z})':eval=frame:flags=bicubic,crop=1080:1920"
+    look = f"crop={cw}:{h}:{cx}:0,scale=1080:1920:flags=lanczos,unsharp=5:5:0.5"
+    fc.append(f"{v}{look}{zoom}{sub},fps={rate},format=yuv420p,settb=AVTB[main]")
+    # loop: the opening frames fade in over the last LOOP_S seconds, so the end meets the start
+    ins += ["-ss", f"{s:.3f}", "-t", f"{LOOP_S + 0.2:.2f}", "-i", str(f)]
+    fc.append(f"[{k}:v]{look},fps={rate},format=yuv420p,settb=AVTB[head];"
+              f"[main][head]xfade=transition=fade:duration={LOOP_S}:offset={max(0.0, total - LOOP_S):.3f}[v]")
+    k += 1
     fc.append(f"[0:a]aresample=48000,aformat=channel_layouts=stereo,afade=t=in:d=0.15,"
               f"afade=t=out:st={max(0, total - 0.4):.2f}:d=0.4[game]")
     bed = ["[game]"]
@@ -310,19 +352,26 @@ def produce(cid, name=None, test=False):
         on = []  # bright all the time: road, sky or HUD, not dialogue
     total = round(e - s, 3)
     lines = lines_for(f, on, s, w, h, total)
-    ass(work / "subs.ass", lines)
+    speech = []
+    if rv.get("voice") == "streamer" and not rv.get("captions"):  # burned-in streamer captions already say it
+        speech, _ = factory.french_speech(f, s, e)
+    hooks = lang.hooks(rv)
+    n_subs = ass(work / "subs.ass", lines, hook=hooks[0] if hooks else None, speech=speech)
+    impact = impact_at(rv, s, e)
     title = title_for(rv, h, fps)
     action = lang.action(rv) or ""
     plat = PLATFORM_NAME.get(rec.get("source") or rec.get("platform"), str(rec.get("platform") or "").title())
-    credit = f"Gameplay: {rec['creator']} on {plat}" + (f" – {rec['url']}" if rec.get("url") else "")
-    copy = {"youtube": {"title": title[:100], "description": f"{action}\n\n{credit}\n\n{HASHTAGS}"},
-            "tiktok": {"caption": f"{title} 🎥 {rec['creator']} ({plat}) #GTA6 #GTA6Gameplay #GrandTheftAuto6"}}
+    credit = lang.s("raw_credit", creator=rec["creator"], platform=plat) + (f" – {rec['url']}" if rec.get("url") else "")
+    tags_yt, tags_tt = lang.s("raw_hashtags_youtube"), lang.s("raw_hashtags_tiktok")
+    copy = {"youtube": {"title": title[:100], "description": f"{action}\n\n{credit}\n\n{tags_yt}"},
+            "tiktok": {"caption": f"{title} 🎥 {rec['creator']} ({plat}) {tags_tt}"}}
     seg = {"content_id": cid, "creator": rec["creator"], "platform": rec.get("platform"), "url": rec.get("url"),
            "rights": rec["rights"], "start": s, "end": e, "at": 0.0, "len": total, "height": h,
            "dhash": factory.frame_hash(f, (s + e) / 2), "rank": None}
     meta = {"id": name, "created": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "template": "raw",
             "badge": "", "format": "raw", "category": rec.get("category"), "duration_s": total, "sources": [seg],
-            "hook": rv.get("title_en") or action, "alternative_hooks": [], "language": lang.code(),
+            "hook": hooks[0] if hooks else title_text(rv) or action, "alternative_hooks": hooks[1:], "language": lang.code(),
+            "impact_s": impact, "speech_subtitles": len(speech), "loop_s": LOOP_S,
             "narration": {"status": "none: raw gameplay format", "lines": [], "dropped": []},
             "subtitles": [list(x) for x in lines if x[2]], "game_subtitles_redrawn": len([x for x in lines if x[2]]),
             "crop": {"focus_x": rv.get("focus_x", 0.5), "source": f"{w}x{h}@{fps:.0f}"},
@@ -333,7 +382,7 @@ def produce(cid, name=None, test=False):
         if music:
             mmeta["volume_db"] = min(music[2], MUSIC_MAX_DB)
         out = work / f"{name}_{platform}.mp4"
-        render(f, work, s, e, w, h, fps, float(rv.get("focus_x", 0.5)), lines, music, out)
+        render(f, work, s, e, w, h, fps, float(rv.get("focus_x", 0.5)), lines, music, out, subs=n_subs > 0, impact=impact)
         checks = factory.qc(out, {**meta, "music": mmeta})
         verdict = "fail" if any(c["result"] == "fail" for c in checks.values()) else \
             "warn" if any(c["result"] == "warn" for c in checks.values()) else "pass"
