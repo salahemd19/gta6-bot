@@ -1,34 +1,54 @@
 {
- "generated": "2026-12-07T22:26+00:00",
+ "generated": "2026-12-08T00:12+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
   "youtube": {
    "days": [
     {
-     "date": "2026-12-07",
-     "cap": 2,
-     "slots": []
-    },
-    {
      "date": "2026-12-08",
      "cap": 2,
      "slots": [
       {
        "local": "12:45",
        "utc": "2026-12-08T12:45+00:00",
-       "window": "fixed",
-       "id": "vci-20261207-214726",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay – Lucia Falls Off a Highway Overpass [60FPS]"
+       "window": "lunch",
+       "id": "vci-20261207-211519",
+       "status": "assigned",
+       "title": "GTA 6 Gameplay – Buggy Leaves a Fire Trail Across a Park [60FPS]",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261207-211519_youtube.mp4",
+        "title": "GTA 6 Gameplay – Buggy Leaves a Fire Trail Across a Park [60FPS]",
+        "description": "A buggy driver fires a flame jet while driving, leaving a trail of fire across a park lawn.\n\nGameplay: nickeh30 on Twitch – https://www.twitch.tv/nickeh30/clip/EnticingSmoggyFlamingoDoggo-UHrRDMEc9ljYiQiE\n\n#GTA6 #GrandTheftAuto6 #Shorts #GTA6Gameplay",
+        "tags": "GTA 6, GTA VI, GTA 6 gameplay, GTA 6 clips, Vice City, Leonida, Kick clips",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-drift",
+         "title": "VCI Drift",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -16.5
+        }
+       }
       },
       {
        "local": "20:15",
        "utc": "2026-12-08T20:15+00:00",
-       "window": "fixed",
-       "id": "vci-20261207-211711",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay – Blue Sports Car Crashes Into a Candybox Truck [60FPS]"
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
       }
      ]
     },
@@ -39,34 +59,51 @@
       {
        "local": "12:45",
        "utc": "2026-12-09T12:45+00:00",
-       "window": "fixed",
-       "id": "vci-20261207-214637",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay – Pickup Flips Beside a Yellow Building [60FPS]"
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
       },
       {
        "local": "20:15",
        "utc": "2026-12-09T20:15+00:00",
-       "window": "fixed",
-       "id": "vci-20261207-211519",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay – Buggy Leaves a Fire Trail Across a Park [60FPS]"
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "cap": 2,
+     "slots": [
+      {
+       "local": "12:45",
+       "utc": "2026-12-10T12:45+00:00",
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "20:15",
+       "utc": "2026-12-10T20:15+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
       }
      ]
     }
    ],
    "target": 8,
    "cap": 2,
-   "filled_today": 0,
-   "empty_next_days": 0
+   "filled_today": 1,
+   "empty_next_days": 5
   },
   "tiktok": {
    "days": [
-    {
-     "date": "2026-12-07",
-     "cap": 2,
-     "slots": []
-    },
     {
      "date": "2026-12-08",
      "cap": 2,
@@ -74,18 +111,18 @@
       {
        "local": "12:45",
        "utc": "2026-12-08T12:45+00:00",
-       "window": "fixed",
-       "id": "vci-20261207-214726",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay – Lucia Falls Off a Highway Overpass [60FPS]"
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
       },
       {
        "local": "20:15",
        "utc": "2026-12-08T20:15+00:00",
-       "window": "fixed",
-       "id": "vci-20261207-211711",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay – Blue Sports Car Crashes Into a Candybox Truck [60FPS]"
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
       }
      ]
     },
@@ -96,18 +133,40 @@
       {
        "local": "12:45",
        "utc": "2026-12-09T12:45+00:00",
-       "window": "fixed",
-       "id": "vci-20261207-214637",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay – Pickup Flips Beside a Yellow Building [60FPS]"
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
       },
       {
        "local": "20:15",
        "utc": "2026-12-09T20:15+00:00",
-       "window": "fixed",
-       "id": "vci-20261207-211519",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay – Buggy Leaves a Fire Trail Across a Park [60FPS]"
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "cap": 2,
+     "slots": [
+      {
+       "local": "12:45",
+       "utc": "2026-12-10T12:45+00:00",
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "20:15",
+       "utc": "2026-12-10T20:15+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
       }
      ]
     }
@@ -115,10 +174,16 @@
    "target": 12,
    "cap": 2,
    "filled_today": 0,
-   "empty_next_days": 0
+   "empty_next_days": 6
   }
  },
  "blocked": [],
  "waiting_approval": [],
- "missed": []
+ "missed": [
+  {
+   "id": "vci-20261207-211519",
+   "platform": "youtube",
+   "slot": "2026-12-07T22:32:00+00:00"
+  }
+ ]
 }

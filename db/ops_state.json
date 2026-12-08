@@ -2,26 +2,26 @@
  "jobs": {
   "approvals": {
    "failures": 0,
-   "last_ok": "2026-12-07T22:25:19+00:00",
+   "last_ok": "2026-12-08T00:11:50+00:00",
    "result": "no new decision",
    "error": null
   },
   "produce": {
    "failures": 0,
-   "last_ok": "2026-12-07T21:18:15+00:00",
-   "result": "produced vci-20261207-211519, vci-20261207-211711",
+   "last_ok": "2026-12-08T00:12:34+00:00",
+   "result": "nothing to make: pillars with an unposted video or too far ahead are paused (CHALLENGES & EXPERIMENTS, RACING & VEHICLES, VIRAL MOMENTS & CHAOS); approved footage only for paused pillars",
    "error": null
   },
   "calendar": {
    "failures": 0,
-   "last_ok": "2026-12-07T22:26:06+00:00",
-   "result": "youtube 0/2 today | tiktok 0/2 today",
+   "last_ok": "2026-12-08T00:12:29+00:00",
+   "result": "youtube 1/2 today | tiktok 0/2 today",
    "error": null
   },
   "analytics_collect": {
    "failures": 0,
-   "last_ok": "2026-12-07T22:15:46+00:00",
-   "result": "99 YouTube readings; 1 new retention readings (TikTok needs a CSV import)",
+   "last_ok": "2026-12-08T00:12:33+00:00",
+   "result": "100 YouTube readings; 0 new retention readings (TikTok needs a CSV import)",
    "error": null
   },
   "analytics_report": {
@@ -32,26 +32,26 @@
   },
   "reviews": {
    "failures": 0,
-   "last_ok": "2026-12-07T22:26:06+00:00",
+   "last_ok": "2026-12-08T00:12:29+00:00",
    "result": "no new verdict",
    "error": null
   },
   "post_buffer": {
    "failures": 0,
-   "last_ok": "2026-12-07T22:26:07+00:00",
-   "result": "scheduled nothing; confirmed nothing",
+   "last_ok": "2026-12-08T00:12:31+00:00",
+   "result": "scheduled ['vci-20261207-211519 youtube']; confirmed ['vci-20261207-211519 tiktok reminder sent to the phone, waiting for the owner to publish', 'vci-20261207-211711 youtube reminder sent to the phone, waiting for the owner to publish', 'vci-20261207-211711 tiktok reminder sent to the phone, waiting for the owner to publish', 'vci-20261207-214637 youtube reminder sent to the phone, waiting for the owner to publish', 'vci-20261207-214637 tiktok reminder sent to the phone, waiting for the owner to publish', 'vci-20261207-214726 youtube reminder sent to the phone, waiting for the owner to publish', 'vci-20261207-214726 tiktok reminder sent to the phone, waiting for the owner to publish']",
    "error": null
   },
   "verify_youtube": {
    "failures": 0,
-   "last_ok": "2026-12-07T22:26:07+00:00",
+   "last_ok": "2026-12-08T00:12:31+00:00",
    "result": "nothing to verify",
    "error": null
   },
   "monitor": {
    "failures": 0,
-   "last_ok": "2026-12-07T22:26:07+00:00",
-   "result": "0 checks; alerts: none; unexpected state changes: 0",
+   "last_ok": "2026-12-08T00:12:33+00:00",
+   "result": "7 checks; alerts: none; unexpected state changes: 0",
    "error": null
   },
   "music_trends": {
@@ -65,32 +65,32 @@
   "radar.yml": {
    "name": "Discovery radar",
    "health": "ok",
-   "age_h": 1.7,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47914751963"
+   "age_h": 0.6,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47946339474"
   },
   "engine.yml": {
    "name": "Ingest and analysis",
    "health": "ok",
-   "age_h": 1.5,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47917488072"
+   "age_h": 1.1,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47941091260"
   },
   "backup.yml": {
    "name": "Database backup",
    "health": "ok",
-   "age_h": 18.1,
+   "age_h": 19.9,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47748450391"
   },
   "post.yml": {
    "name": "Publisher",
    "health": "ok",
-   "age_h": 0.4,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47929031709"
+   "age_h": 0.2,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47949499159"
   },
   "telegram.yml": {
    "name": "Telegram approvals",
    "health": "ok",
-   "age_h": 0.8,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47924928054"
+   "age_h": 0.6,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/47946220392"
   }
  },
  "alerts": [
