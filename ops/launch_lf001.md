@@ -53,3 +53,16 @@ video. These go through the Short-Form Studio's own upload; they are not in `que
   the question is answered by the T6 "SPOT THEM?" thumbnail); it is in package.json and the owner changes it in
   Studio by hand (the API login has no `videos.update` scope).
 - Compare CTR in Studio after 24 h against the first day under T4.
+
+## Why lf001 is at 8 views (check of 8 Dec 2026)
+
+Data API, Analytics API (lf001 rows not in yet, 48 h lag) and US search for the three target queries.
+
+1. Wrong seed audience: the channel's subscribers and Shorts are French ("LA VOITURE PREND FEU... #Shorts");
+   lf001 is an English long video. YouTube tests a new video on the channel's existing viewers first.
+2. The channel stopped: no upload 4-7 Dec, daily channel views 2,548 (1 Dec) -> 304 (5 Dec) -> 39 (6 Dec).
+   The three lf001 Shorts were never posted.
+3. Search: not in the top 50 (US) for "gta 6 animals", "gta 6 alligator" or "gta 6 wildlife". Those results are
+   in-game gameplay (animal locations, legendary animals, hunts) posted after the 19 Nov launch; a
+   trailer-only video answers a pre-launch question.
+4. Normal for day one at 31 subscribers; retention/CTR unknown until Analytics fills (about 10 Dec).
