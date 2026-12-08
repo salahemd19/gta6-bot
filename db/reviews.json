@@ -4118,29 +4118,9 @@
   "by": "Cloud Claude review 2026-12-04"
  },
  "VCI-9fdcd4d4ce": {
-  "verdict": "keep",
-  "action_en": "A character falls from a red plane and lands hard on a road beside a fence.",
-  "hooks_en": [
-   "WHO JUST FELL OUT OF THE RED PLANE?",
-   "WHAT HAPPENS WHEN THE PLANE PASSES THE FIELD?",
-   "CAN ANYONE LAND THIS FALL?"
-  ],
-  "category": "VIRAL MOMENTS & CHAOS",
-  "strength": 5,
-  "window": [
-   4,
-   11
-  ],
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": true,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": false
-  },
-  "by": "Cloud Claude review 2026-12-04"
+  "verdict": "reject",
+  "reason": "No clear single event with setup and payoff, or violence/cut/menu/unsure.",
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-03c9de6f89": {
   "verdict": "reject",
@@ -4592,18 +4572,22 @@
  },
  "VCI-173905f631": {
   "verdict": "keep",
-  "action_en": "A red sports car races through the city and swerves onto railroad tracks as a train arrives.",
+  "action_en": "A red sports car races down a road and drifts across train tracks as a train bears down.",
   "hooks_en": [
-   "WHAT IS THE RED CAR DOING ON THE TRACKS?",
-   "RED CAR OR TRAIN: WHO MOVES FIRST?",
-   "DID THE RED CAR SEE THE TRAIN?"
+   "WILL THE RED CAR BEAT THE TRAIN?",
+   "TRAIN OR SPORTS CAR: WHO WINS?",
+   "WHAT HAPPENS AT THE CROSSING?"
   ],
   "category": "RACING & VEHICLES",
   "strength": 7,
   "window": [
-   15.5,
-   22
+   14.5,
+   23
   ],
+  "clean": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "title_en": "Red Sports Car Drifts Across Train Tracks",
   "risk": {
    "weapons": false,
    "gunfire": false,
@@ -4613,7 +4597,7 @@
    "explosion": false,
    "fight_or_crime": false
   },
-  "by": "Cloud Claude review 2026-12-04"
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-8803f3d8f7": {
   "verdict": "keep",
@@ -4831,29 +4815,9 @@
   "by": "Cloud Claude review 2026-12-04"
  },
  "VCI-a538287d17": {
-  "verdict": "keep",
-  "action_en": "A blue sports car drifts through city traffic and slams into a red SUV.",
-  "hooks_en": [
-   "BLUE CAR OR RED SUV?",
-   "HOW FAR CAN THIS DRIFT GO?",
-   "WHO LOST THIS TRAFFIC DUEL?"
-  ],
-  "category": "RACING & VEHICLES",
-  "strength": 6,
-  "window": [
-   44,
-   51
-  ],
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": false,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": false
-  },
-  "by": "Cloud Claude review 2026-12-04"
+  "verdict": "reject",
+  "reason": "No clear single event with setup and payoff, or violence/cut/menu/unsure.",
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-ab2a6a6d51": {
   "verdict": "reject",
@@ -5583,78 +5547,42 @@
  },
  "VCI-fb5dea3f73": {
   "verdict": "keep",
-  "action_en": "A car slams into a Postal van at an intersection, sparks flying.",
+  "action_en": "A green sedan drives down a street, then smashes into a Postal truck and the wreck scatters debris.",
   "hooks_en": [
-   "WHAT HIT THE POSTAL VAN?",
-   "CAN A VAN STOP THIS SEDAN?",
-   "WHY DID THE DRIVER TURN HERE?"
-  ],
-  "category": "RACING & VEHICLES",
-  "strength": 6,
-  "window": [
-   7,
-   15
-  ],
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": false,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": false
-  },
-  "by": "Cloud Claude review 2026-12-05"
- },
- "VCI-7be1fb40c8": {
-  "verdict": "keep",
-  "action_en": "A player carrying a bag leaves a bank, steals a pink sports car and drives off with police nearby.",
-  "hooks_en": [
-   "WILL THE PINK PORSCHE OUTRUN THE COPS?",
-   "WHAT IS IN THE BAG?",
-   "FOUR STARS: ESCAPE OR BUSTED?"
+   "WHAT DID THE GREEN CAR HIT?",
+   "WHY DID THE POSTAL TRUCK STOP IT?",
+   "CAN THAT SEDAN STILL DRIVE?"
   ],
   "category": "VIRAL MOMENTS & CHAOS",
-  "strength": 5,
+  "strength": 7,
   "window": [
-   24,
-   34
+   6,
+   16
   ],
-  "risk": {
-   "weapons": true,
-   "gunfire": true,
-   "blood": false,
-   "violence_on_person": false,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": true
-  },
-  "by": "Cloud Claude review 2026-12-05"
- },
- "VCI-365927cf1e": {
-  "verdict": "keep",
-  "action_en": "A jet ski rider reaches a beach and runs to a beached whale carcass on the sand.",
-  "hooks_en": [
-   "WHY IS A WHALE ON THE BEACH?",
-   "WHAT DID THE JET SKI FIND?",
-   "A COMMUNITY FIND OR A GLITCH?"
-  ],
-  "category": "MAP & SECRET DISCOVERIES",
-  "strength": 5,
-  "window": [
-   20,
-   29
-  ],
+  "clean": false,
+  "voice": "streamer",
+  "focus_x": 0.45,
+  "title_en": "Sedan Slams Into a Postal Truck",
   "risk": {
    "weapons": false,
    "gunfire": false,
-   "blood": true,
+   "blood": false,
    "violence_on_person": false,
    "sexual": false,
    "explosion": false,
    "fight_or_crime": false
   },
-  "by": "Cloud Claude review 2026-12-05"
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-7be1fb40c8": {
+  "verdict": "reject",
+  "reason": "No clear single event with setup and payoff, or violence/cut/menu/unsure.",
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-365927cf1e": {
+  "verdict": "reject",
+  "reason": "No clear single event with setup and payoff, or violence/cut/menu/unsure.",
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-8d46d3b712": {
   "verdict": "reject",
@@ -5816,18 +5744,22 @@
  },
  "VCI-17b051d921": {
   "verdict": "keep",
-  "action_en": "A rider on a dirt bike races beside a train, then a Wasted screen appears.",
+  "action_en": "A rider on a dirt bike races alongside a long train, then veers toward the tracks.",
   "hooks_en": [
    "CAN THE BIKE BEAT THE TRAIN?",
-   "WHAT HAPPENED NEXT TO THE TRAIN?",
-   "BIKE OR TRAIN: WHO WINS?"
+   "WHAT'S ON THE OTHER SIDE OF THE TRAIN?",
+   "DID HE MISJUDGE THE TRACKS?"
   ],
-  "category": "VIRAL MOMENTS & CHAOS",
-  "strength": 6,
+  "category": "CHALLENGES & EXPERIMENTS",
+  "strength": 7,
   "window": [
-   9.0,
-   16.0
+   4.5,
+   15.5
   ],
+  "clean": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "title_en": "Biker Races Alongside a Train",
   "risk": {
    "weapons": false,
    "gunfire": false,
@@ -5837,7 +5769,7 @@
    "explosion": false,
    "fight_or_crime": false
   },
-  "by": "Cloud Claude review 2026-12-05"
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-dd3891ea34": {
   "verdict": "reject",
@@ -5969,54 +5901,38 @@
   "by": "Cloud Claude review 2026-12-07; title corrected by owner 2026-12-07"
  },
  "VCI-9a231881e2": {
-  "verdict": "keep",
-  "action_en": "Superbike riders crash into each other on a race circuit start.",
-  "hooks_en": [
-   "WHO GOES DOWN FIRST ON THE TRACK?",
-   "HOW MANY BIKES SURVIVE THIS START?",
-   "RIDER A OR RIDER B: WHO STAYS UP?"
-  ],
-  "category": "RACING & VEHICLES",
-  "strength": 6,
-  "window": [
-   5.0,
-   11.5
-  ],
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": false,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": false
-  },
-  "by": "Cloud Claude review 2026-12-05"
+  "verdict": "reject",
+  "reason": "No clear single event with setup and payoff, or violence/cut/menu/unsure.",
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-a1f2bc011b": {
   "verdict": "keep",
-  "action_en": "A dirt-bike rider flies into the side of a red pickup on a motocross course.",
+  "action_en": "A dirt bike racer rides a track, slams into a red truck and is thrown beside his bike.",
   "hooks_en": [
-   "WHAT DID THE DIRT BIKE JUST HIT?",
-   "BIKE OR PICKUP: WHO WINS THIS TRACK?",
-   "WHY IS A TRUCK ON THE MOTOCROSS TRACK?"
+   "WHAT DID THE DIRT BIKE HIT?",
+   "WHO PARKED A TRUCK ON THE TRACK?",
+   "CAN HE STILL FINISH THE RACE?"
   ],
   "category": "RACING & VEHICLES",
-  "strength": 6,
+  "strength": 7,
   "window": [
-   8.0,
-   14.5
+   6.5,
+   16
   ],
+  "clean": false,
+  "voice": "streamer",
+  "focus_x": 0.55,
+  "title_en": "Dirt Bike Racer Hits a Truck Mid-Race",
   "risk": {
    "weapons": false,
    "gunfire": false,
    "blood": false,
-   "violence_on_person": false,
+   "violence_on_person": true,
    "sexual": false,
    "explosion": false,
    "fight_or_crime": false
   },
-  "by": "Cloud Claude review 2026-12-05"
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-092abc2ce1": {
   "verdict": "keep",
@@ -6158,54 +6074,14 @@
   "by": "Cloud Claude review 2026-12-05"
  },
  "VCI-3d20bd602e": {
-  "verdict": "keep",
-  "action_en": "A pink supercar clips something on a city street and flips sideways before the driver recovers.",
-  "hooks_en": [
-   "WHY DID THIS PINK SUPERCAR FLIP?",
-   "CAN THE PINK SUPERCAR SURVIVE THIS STREET?",
-   "WHAT HIT THE PINK SUPERCAR?"
-  ],
-  "category": "RACING & VEHICLES",
-  "strength": 6,
-  "window": [
-   3.5,
-   10.5
-  ],
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": false,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": false
-  },
-  "by": "Cloud Claude review 2026-12-05"
+  "verdict": "reject",
+  "reason": "No clear single event with setup and payoff, or violence/cut/menu/unsure.",
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-bbc3517c48": {
-  "verdict": "keep",
-  "action_en": "Vehicles burn on a roadside and one explodes while the player stands nearby.",
-  "hooks_en": [
-   "WHAT BLEW UP BEHIND THE VAN?",
-   "WHO LIT THE TRUCK ON FIRE?",
-   "WILL THE BURNING PICKUP MAKE IT?"
-  ],
-  "category": "VIRAL MOMENTS & CHAOS",
-  "strength": 5,
-  "window": [
-   17.5,
-   24.5
-  ],
-  "risk": {
-   "weapons": true,
-   "gunfire": true,
-   "blood": false,
-   "violence_on_person": false,
-   "sexual": false,
-   "explosion": true,
-   "fight_or_crime": true
-  },
-  "by": "Cloud Claude review 2026-12-05"
+  "verdict": "reject",
+  "reason": "No clear single event with setup and payoff, or violence/cut/menu/unsure.",
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-d6e08944d7": {
   "verdict": "reject",
@@ -6314,28 +6190,32 @@
  },
  "VCI-1302e03096": {
   "verdict": "keep",
-  "action_en": "A motorbike rider crashes on a highway and is thrown off before the Wasted screen.",
+  "action_en": "A motorcycle rider speeds down a highway toward a truck and crashes, thrown to the road.",
   "hooks_en": [
-   "WHY DID THE BIKE STOP DEAD?",
-   "CAN THIS RIDER SURVIVE THE BRIDGE?",
-   "THE MOTORBIKE HIT WHAT ON THE HIGHWAY?"
+   "WHY DID THE BIKE GO DOWN?",
+   "CAN HE SURVIVE THIS HIGHWAY?",
+   "WHAT WAS IN HIS WAY?"
   ],
-  "category": "VIRAL MOMENTS & CHAOS",
-  "strength": 6,
+  "category": "RACING & VEHICLES",
+  "strength": 7,
   "window": [
-   6.0,
-   12.0
+   4.5,
+   13
   ],
+  "clean": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "title_en": "Biker Crashes on a Busy Highway",
   "risk": {
-   "violence_on_person": false,
    "weapons": false,
    "gunfire": false,
-   "blood": false,
+   "blood": true,
+   "violence_on_person": true,
    "sexual": false,
    "explosion": false,
    "fight_or_crime": false
   },
-  "by": "Cloud Claude review 2026-12-05"
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-b612208f9e": {
   "verdict": "keep",
@@ -6562,29 +6442,9 @@
   "by": "Cloud Claude review 2026-12-06"
  },
  "VCI-395027a915": {
-  "verdict": "keep",
-  "action_en": "A scooter rider crashes on a road and a man in red tracksuit trousers ends up on the ground next to the wreck.",
-  "hooks_en": [
-   "WHO WON THE SCOOTER CRASH?",
-   "WHAT HAPPENED TO THE SCOOTER RIDER?",
-   "SCOOTER OR TRACKSUIT GUY: WHO FALLS?"
-  ],
-  "category": "VIRAL MOMENTS & CHAOS",
-  "strength": 5,
-  "window": [
-   5.5,
-   12.0
-  ],
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": true,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": true
-  },
-  "by": "Cloud Claude review 2026-12-06"
+  "verdict": "reject",
+  "reason": "No clear single event with setup and payoff, or violence/cut/menu/unsure.",
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-54347cae50": {
   "verdict": "reject",
@@ -6744,53 +6604,37 @@
  },
  "VCI-d411e4f440": {
   "verdict": "keep",
-  "action_en": "A tiger lunges at a woman standing in shallow swamp water and she ends up on the ground beside it.",
+  "action_en": "A woman in a swamp is approached by a tiger, which attacks her in the water.",
   "hooks_en": [
-   "WHY IS A TIGER IN THE SWAMP?",
-   "WHO DID THE TIGER GO FOR?",
-   "TIGER OR JASON: WHO RUNS?"
+   "WHAT IS THAT TIGER DOING IN THE SWAMP?",
+   "WHO WINS: THE TIGER OR THE PLAYER?",
+   "CAN SHE ESCAPE THE SWAMP CAT?"
   ],
   "category": "LEONIDA LIFE & DETAILS",
-  "strength": 5,
+  "strength": 7,
   "window": [
-   9,
-   17
+   6.5,
+   19.5
   ],
+  "clean": false,
+  "voice": "streamer",
+  "focus_x": 0.4,
+  "title_en": "Tiger Attacks a Player in a Swamp",
   "risk": {
    "weapons": false,
    "gunfire": false,
-   "blood": false,
+   "blood": true,
    "violence_on_person": true,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": true
-  },
-  "by": "Cloud Claude review 2026-12-06"
- },
- "VCI-7bc855057b": {
-  "verdict": "keep",
-  "action_en": "A pink-patterned car lies flipped on railroad tracks while a woman in a number 21 jersey walks around it.",
-  "hooks_en": [
-   "HOW DID THE PINK CAR END UP LIKE THAT?",
-   "WHAT HIT THE PINK CAR ON THE TRACKS?",
-   "PINK CAR OR TRAIN: WHO WON?"
-  ],
-  "category": "VIRAL MOMENTS & CHAOS",
-  "strength": 6,
-  "window": [
-   0.5,
-   8
-  ],
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": false,
    "sexual": false,
    "explosion": false,
    "fight_or_crime": false
   },
-  "by": "Cloud Claude review 2026-12-06"
+  "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-7bc855057b": {
+  "verdict": "reject",
+  "reason": "No clear single event with setup and payoff, or violence/cut/menu/unsure.",
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-b2bbada2be": {
   "verdict": "reject",
@@ -6798,29 +6642,9 @@
   "by": "Cloud Claude review 2026-12-06"
  },
  "VCI-3717e923e5": {
-  "verdict": "keep",
-  "action_en": "A scooter rider swerves into traffic, crashes, and a woman walks over to the fallen scooter.",
-  "hooks_en": [
-   "WHAT DID THE SCOOTER HIT?",
-   "DID THE SCOOTER RIDER SURVIVE?",
-   "SCOOTER OR WHITE CAR: WHO LOST?"
-  ],
-  "category": "VIRAL MOMENTS & CHAOS",
-  "strength": 5,
-  "window": [
-   1.5,
-   9
-  ],
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": false,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": true
-  },
-  "by": "Cloud Claude review 2026-12-06"
+  "verdict": "reject",
+  "reason": "No clear single event with setup and payoff, or violence/cut/menu/unsure.",
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-8e20182e4a": {
   "verdict": "reject",
@@ -6983,29 +6807,9 @@
   "by": "Cloud Claude review 2026-12-06"
  },
  "VCI-8df1838e5b": {
-  "verdict": "keep",
-  "action_en": "A rider on a motorbike goes down on a road, a person is thrown through the air, and a woman nearby ends up beside a pile of leaves.",
-  "hooks_en": [
-   "WHAT HAPPENED TO THE BIKER?",
-   "WHY DID THE BIKE GO DOWN?",
-   "BIKER OR LEAVES: WHO WINS?"
-  ],
-  "category": "VIRAL MOMENTS & CHAOS",
-  "strength": 6,
-  "window": [
-   5.0,
-   11.5
-  ],
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": true,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": false
-  },
-  "by": "Cloud Claude review 2026-12-06"
+  "verdict": "reject",
+  "reason": "No clear single event with setup and payoff, or violence/cut/menu/unsure.",
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-d2d37abe24": {
   "verdict": "reject",
@@ -7570,29 +7374,9 @@
   "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-de1ebe98d1": {
-  "verdict": "keep",
-  "action_en": "A biker rides along a rooftop parking lot and goes off the edge.",
-  "hooks_en": [
-   "WHERE IS THIS BIKE GOING?",
-   "WHAT HAPPENS AT THE ROOFTOP EDGE?",
-   "BIKE OR ROOFTOP: WHO GIVES FIRST?"
-  ],
-  "category": "VIRAL MOMENTS & CHAOS",
-  "strength": 6,
-  "window": [
-   12.5,
-   19.0
-  ],
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": false,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": false
-  },
-  "by": "Cloud Claude review 2026-12-06"
+  "verdict": "reject",
+  "reason": "No clear single event with setup and payoff, or violence/cut/menu/unsure.",
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-0c87a106b0": {
   "verdict": "reject",
@@ -8156,29 +7940,9 @@
   "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-30b8cc2d02": {
-  "verdict": "keep",
-  "action_en": "A battered car on a highway swerves off the road and a vehicle flips near the palm trees.",
-  "hooks_en": [
-   "WHAT HIT THE CAR ON THE HIGHWAY?",
-   "CAN THIS WRECK STILL DRIVE?",
-   "WHO FLIPPED NEXT TO THE PALMS?"
-  ],
-  "category": "VIRAL MOMENTS & CHAOS",
-  "strength": 5,
-  "window": [
-   4.5,
-   11
-  ],
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": false,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": true
-  },
-  "by": "Cloud Claude review 2026-12-07"
+  "verdict": "reject",
+  "reason": "No clear single event with setup and payoff, or violence/cut/menu/unsure.",
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-8ac20eda2e": {
   "verdict": "reject",
@@ -8422,29 +8186,9 @@
   "by": "Cloud Claude review 2026-12-07"
  },
  "VCI-8678fdf734": {
-  "verdict": "keep",
-  "action_en": "A white sedan hits a concrete pillar next to a palm tree and its front end crumples.",
-  "hooks_en": [
-   "WHAT DID THIS SEDAN HIT?",
-   "CAN THIS CAR SURVIVE THE PILLAR?",
-   "WHO PARKED A PILLAR HERE?"
-  ],
-  "category": "RACING & VEHICLES",
-  "strength": 6,
-  "window": [
-   10,
-   18
-  ],
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": false,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": false
-  },
-  "by": "Cloud Claude review 2026-12-07"
+  "verdict": "reject",
+  "reason": "No clear single event with setup and payoff, or violence/cut/menu/unsure.",
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-c425b30e0d": {
   "verdict": "reject",
@@ -8721,23 +8465,23 @@
  },
  "VCI-7b48e9ced9": {
   "verdict": "reject",
-  "reason": "not clean: facecam avatar overlay",
-  "by": "Cloud Claude review 2026-12-07"
+  "reason": "No clear single event with setup and payoff, or violence/cut/menu/unsure.",
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-e6e4499e65": {
   "verdict": "reject",
-  "reason": "not clean: facecam and streamer frame",
-  "by": "Cloud Claude review 2026-12-07"
+  "reason": "No clear single event with setup and payoff, or violence/cut/menu/unsure.",
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-c9868b7f97": {
   "verdict": "reject",
-  "reason": "not clean: facecam, chat and menu screen",
-  "by": "Cloud Claude review 2026-12-07"
+  "reason": "No clear single event with setup and payoff, or violence/cut/menu/unsure.",
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-7b952396b2": {
   "verdict": "reject",
-  "reason": "not clean: chat overlay, then menu/load screen",
-  "by": "Cloud Claude review 2026-12-07"
+  "reason": "No clear single event with setup and payoff, or violence/cut/menu/unsure.",
+  "by": "Cloud Claude review 2026-12-08"
  },
  "VCI-179a76f73c": {
   "verdict": "reject",
