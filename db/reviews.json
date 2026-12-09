@@ -8555,5 +8555,203 @@
   "verdict": "reject",
   "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu, scène peu claire ou événement trop faible)",
   "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-6f031c083f": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (marche, conduite sans incident, menu, scène peu claire ou score inférieur à 8)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-aca1177083": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (marche, conduite sans incident, menu, scène peu claire ou score inférieur à 8)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-fcc54c838b": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (marche, conduite sans incident, menu, scène peu claire ou score inférieur à 8)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-98b965db64": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (marche, conduite sans incident, menu, scène peu claire ou score inférieur à 8)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-f16adb2758": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (marche, conduite sans incident, menu, scène peu claire ou score inférieur à 8)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-4547e56d15": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (marche, conduite sans incident, menu, scène peu claire ou score inférieur à 8)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-cbf617689c": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (marche, conduite sans incident, menu, scène peu claire ou score inférieur à 8)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-2fdda71d66": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (marche, conduite sans incident, menu, scène peu claire ou score inférieur à 8)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-9a2fa0b6c7": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (marche, conduite sans incident, menu, scène peu claire ou score inférieur à 8)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-9dccc94ca9": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (marche, conduite sans incident, menu, scène peu claire ou score inférieur à 8)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-84d11ad9d0": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (marche, conduite sans incident, menu, scène peu claire ou score inférieur à 8)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-9ff47f0bcd": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (marche, conduite sans incident, menu, scène peu claire ou score inférieur à 8)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-b58f81f8c3": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (marche, conduite sans incident, menu, scène peu claire ou score inférieur à 8)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-d81821f960": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (marche, conduite sans incident, menu, scène peu claire ou score inférieur à 8)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-cf4a52b6e8": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (marche, conduite sans incident, menu, scène peu claire ou score inférieur à 8)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-bda432d7c0": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (marche, conduite sans incident, menu, scène peu claire ou score inférieur à 8)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-ee855b8b2f": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (marche, conduite sans incident, menu, scène peu claire ou score inférieur à 8)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-edd61299e0": {
+  "verdict": "keep",
+  "action_fr": "Une voiture de sport drifte sur un chantier puis s'envole et retombe sous un pont.",
+  "hooks_fr": [
+   "CETTE CASCADE FINIT OÙ ?",
+   "LA VOITURE ATTERRIT COMMENT ?",
+   "LE CHANTIER, ELLE LE PASSE ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   29.0,
+   44.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 40.0,
+  "title_fr": "Une voiture s'envole après un drift sur un chantier",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": true,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-a4755c61aa": {
+  "verdict": "keep",
+  "action_fr": "Une décapotable rouge file sur l'autoroute pendant qu'un van se retourne et qu'un camion arrive à côté.",
+  "hooks_fr": [
+   "LA DÉCAPOTABLE ROUGE S'EN SORT ?",
+   "LE VAN RETOURNÉ, C'EST QUI ?",
+   "CE CAMION VA FAIRE QUOI ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   24.5,
+   36.5
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "none",
+  "focus_x": 0.5,
+  "impact_s": 28.0,
+  "title_fr": "Un van se retourne sur l'autoroute",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-92cdb34be8": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (marche, conduite sans incident, menu, scène peu claire ou score inférieur à 8)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-51e9dc5c47": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (marche, conduite sans incident, menu, scène peu claire ou score inférieur à 8)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-4e325cc186": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (marche, conduite sans incident, menu, scène peu claire ou score inférieur à 8)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-275444a267": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (marche, conduite sans incident, menu, scène peu claire ou score inférieur à 8)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-58a2c12132": {
+  "verdict": "keep",
+  "action_fr": "Un camion vert se renverse sur une voiture ancienne qui reste bien abîmée sur la route.",
+  "hooks_fr": [
+   "LE CAMION VERT FAIT QUOI ?",
+   "LA VIEILLE VOITURE SURVIT ?",
+   "CETTE VOITURE DÉMARRE ENCORE ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   3.0,
+   13.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 5.0,
+  "title_fr": "Un camion se renverse sur une voiture ancienne",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-09"
  }
 }
