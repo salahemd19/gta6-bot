@@ -8159,5 +8159,229 @@
    "fight_or_crime": true
   },
   "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-a6679fbef4": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu ou scène peu claire)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-f756c340ff": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu ou scène peu claire)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-dba4a90eec": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu ou scène peu claire)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-5a81091f6c": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu ou scène peu claire)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-8b72276cad": {
+  "verdict": "keep",
+  "action_fr": "Un SUV blanc enchaîne les collisions en ville et finit très abîmé.",
+  "hooks_fr": [
+   "LE SUV BLANC A FAIT QUOI ?",
+   "COMBIEN DE VOITURES POUR LE SUV ?",
+   "LE SUV SORT-IL ENTIER DE LÀ ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   13.5,
+   20.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 16.0,
+  "title_fr": "Un SUV blanc enchaîne les collisions en ville",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-831df424b6": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu ou scène peu claire)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-505d1ba430": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu ou scène peu claire)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-fbd35b9c52": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu ou scène peu claire)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-19f0edc654": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu ou scène peu claire)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-2bc9f498da": {
+  "verdict": "keep",
+  "action_fr": "Une voiture de sport verte percute un pilier sous le pont et finit en épave.",
+  "hooks_fr": [
+   "LA VERTE VS LE PILIER : QUI GAGNE ?",
+   "LA VOITURE VERTE A FAIT QUOI ?",
+   "LE PILIER OU LA VOITURE : QUI CÈDE ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   0.0,
+   10.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.55,
+  "impact_s": 2.5,
+  "title_fr": "Une voiture verte percute un pilier sous un pont",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-3ea57f3fd2": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu ou scène peu claire)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-f32557d8ef": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu ou scène peu claire)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-3910f36ac7": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu ou scène peu claire)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-b547e8ed6a": {
+  "verdict": "keep",
+  "action_fr": "Jason repousse un passant par-dessus le muret d'une autoroute.",
+  "hooks_fr": [
+   "JASON ET LE PASSANT : QUI TOMBE ?",
+   "LE MURET DE L'AUTOROUTE, ÇA FINIT COMMENT ?",
+   "JASON A FAIT QUOI AU PASSANT ?"
+  ],
+  "category": "LEONIDA LIFE & DETAILS",
+  "strength": 8,
+  "window": [
+   12.5,
+   26.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.4,
+  "impact_s": 19.0,
+  "title_fr": "Jason fait passer un passant par-dessus un muret d'autoroute",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-e807760cdd": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu ou scène peu claire)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-926a459c8a": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu ou scène peu claire)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-18bc1a0f8c": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu ou scène peu claire)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-5ae5039653": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu ou scène peu claire)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-7fb0464685": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu ou scène peu claire)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-6110174ef4": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu ou scène peu claire)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-dbc489e9a5": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu ou scène peu claire)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-fccfa0d22f": {
+  "verdict": "keep",
+  "action_fr": "Une moto fonce dans un groupe de passants devant un bar, qui se disperse.",
+  "hooks_fr": [
+   "LA MOTO CONTRE LE GROUPE : QUI GAGNE ?",
+   "LES PASSANTS DU BAR ONT FAIT QUOI ?",
+   "LA MOTO DEVANT LE BAR, ÇA FINIT COMMENT ?"
+  ],
+  "category": "LEONIDA LIFE & DETAILS",
+  "strength": 8,
+  "window": [
+   1.0,
+   14.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 3.5,
+  "title_fr": "Une moto percute des passants devant un bar",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-6ea037f612": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu ou scène peu claire)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-e5d0ecc22d": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu ou scène peu claire)",
+  "by": "Cloud Claude review 2026-12-09"
  }
 }

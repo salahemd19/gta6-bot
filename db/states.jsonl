@@ -206,3 +206,5 @@
 {"at": "2026-12-08T22:22:05+00:00", "item": "vci-20261208-215133", "issue": 59, "platform": "tiktok", "state": "SCHEDULED", "evidence": "scheduled 2026-12-09T12:45+00:00", "from": "READY_FOR_REVIEW", "anomaly": true}
 {"at": "2026-12-09T01:46:42+00:00", "item": "vci-20261209-002031", "issue": 60, "platform": "youtube", "state": "READY_FOR_REVIEW", "evidence": "waiting for the owner", "from": null}
 {"at": "2026-12-09T01:46:42+00:00", "item": "vci-20261209-002031", "issue": 60, "platform": "tiktok", "state": "READY_FOR_REVIEW", "evidence": "waiting for the owner", "from": null}
+{"at": "2026-12-09T14:07:54+00:00", "item": "vci-20261208-215133", "issue": 59, "platform": "youtube", "state": "PROCESSING", "evidence": "time passed, public page not confirmed", "from": "SCHEDULED"}
+{"at": "2026-12-09T14:07:54+00:00", "item": "vci-20261208-215133", "issue": 59, "platform": "tiktok", "state": "PROCESSING", "evidence": "time passed, public page not confirmed", "from": "SCHEDULED"}
