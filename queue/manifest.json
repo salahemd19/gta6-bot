@@ -4639,5 +4639,87 @@
   "tiktok_buffer_id": "6b18830cd03b47c2831a870f",
   "youtube_buffer_id": "6b18830c935b6cbd932fb27f",
   "feedback_applied": "approved"
+ },
+ {
+  "id": "vci-20261209-002031",
+  "type": "raw",
+  "created": "2026-12-09T00:20:31+00:00",
+  "title": "GTA 6 Gameplay FR – Une Porsche rouge dérape devant un train [60FPS]",
+  "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261209-002031_youtube.mp4",
+  "video_url_tiktok": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261209-002031_tiktok.mp4",
+  "sheet_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261209-002031_youtube_sheet.jpg",
+  "youtube_description": "Une Porsche rouge dérape sur une voie ferrée juste devant un train qui arrive.\n\nGameplay : saab sur Kick – https://kick.com/saab/clips/clip_01M8ZV0VZ1QB2CQJ12WR2RSYA4\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
+  "tiktok_caption": "GTA 6 Gameplay FR – Une Porsche rouge dérape devant un train [60FPS] 🎥 saab (Kick) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+  "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -16.5
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -16.5
+   }
+  },
+  "sources": [
+   {
+    "content_id": "VCI-173905f631",
+    "creator": "saab",
+    "platform": "kick",
+    "url": "https://kick.com/saab/clips/clip_01M8ZV0VZ1QB2CQJ12WR2RSYA4",
+    "rights": "credited_third_party",
+    "start": 12.0,
+    "end": 22.0,
+    "at": 0.0,
+    "len": 10.0,
+    "height": 1080,
+    "dhash": "33726cbcdd969b1e",
+    "rank": null
+   }
+  ],
+  "streamer": "saab",
+  "rights": "credited_third_party",
+  "authenticity": "verified_by_review",
+  "category": "RACING & VEHICLES",
+  "series": "",
+  "template": "raw",
+  "hook": "LA PORSCHE ROUGE PASSE AVANT LE TRAIN ?",
+  "duration_s": 10.0,
+  "score": 0,
+  "render_seconds": 57,
+  "slot": "2026-12-09T00:20:31+00:00",
+  "youtube": "awaiting approval",
+  "tiktok": "awaiting approval",
+  "issue": 60
  }
 ]

@@ -40980,3 +40980,12 @@
 {"at": "2026-12-08T23:50:56+00:00", "id": "VCI-794a76026b", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 7.77], "suggested_hook": ["", "ILS ONT FAIT ÇA SUR GTA 6"], "suggested_title": ["", "Ils ont fait ça sur gta 6 😱 (@ravusssss)"]}, "note": "sync"}
 {"at": "2026-12-08T23:50:56+00:00", "id": "VCI-0e89647bd6", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
 {"at": "2026-12-08T23:50:56+00:00", "id": "VCI-ceb70650df", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 6.88], "suggested_hook": ["", "CE DÉTAIL DE LEONIDA EST FOU"], "suggested_title": ["", "Ce détail de leonida est fou 😱 (@jeffersoncash)"]}, "note": "sync"}
+{"at": "2026-12-09T00:21:27+00:00", "id": "VCI-173905f631", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2026-12-09T00:21:27+00:00", "id": "VCI-04bc4ed201", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-09T00:21:27+00:00", "id": "VCI-8cf394bd53", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-09T00:21:27+00:00", "id": "VCI-a21e2a2488", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-09T00:21:27+00:00", "id": "VCI-57b930bc03", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-09T00:21:27+00:00", "id": "VCI-8dbe19e885", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-09T00:21:27+00:00", "id": "VCI-b538b0ee86", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-09T00:21:27+00:00", "id": "VCI-a916bef527", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-09T00:21:27+00:00", "id": "VCI-173905f631", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}

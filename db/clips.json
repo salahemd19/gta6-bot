@@ -765533,8 +765533,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-03T01:34:35+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-09T00:21:27+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M8T2J849408MD6DKTNDKVMJA": {
@@ -774500,8 +774500,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-03T02:20:37+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-09T00:21:27+00:00",
   "seen_at": "2026-12-08T23:37:49+00:00",
   "radar": {
    "momentum": 0.1,
@@ -775062,8 +775062,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-03T02:20:37+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-09T00:21:27+00:00",
   "seen_at": "2026-12-08T23:37:49+00:00",
   "radar": {
    "momentum": 0.1,
@@ -784069,8 +784069,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-03T06:23:00+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-09T00:21:27+00:00",
   "seen_at": "2026-12-08T23:37:49+00:00",
   "radar": {
    "momentum": 0.0,
@@ -784131,8 +784131,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-03T06:23:00+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-09T00:21:27+00:00",
   "seen_at": "2026-12-08T23:37:49+00:00",
   "radar": {
    "momentum": 0.0,
@@ -784267,8 +784267,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-03T06:23:00+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-09T00:21:27+00:00",
   "seen_at": "2026-12-08T23:37:49+00:00",
   "radar": {
    "momentum": 0.0,
@@ -784408,8 +784408,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-03T06:23:00+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-09T00:21:27+00:00",
   "seen_at": "2026-12-08T23:37:49+00:00",
   "radar": {
    "momentum": 0.0,
@@ -889718,10 +889718,12 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-04T09:48:42+00:00",
-  "status": "analysed",
+  "status": "produced",
   "authenticity": "verified_by_review",
   "rights": "credited_third_party",
-  "used_in": [],
+  "used_in": [
+   "vci-20261209-002031"
+  ],
   "duplicate_of": null,
   "seen_at": "2026-12-08T23:37:49+00:00",
   "radar": {
@@ -889754,7 +889756,7 @@
   "attribution": "@saab (Kick)",
   "suggested_hook": "CETTE VOITURE N'AURAIT JAMAIS DÛ FAIRE ÇA",
   "suggested_title": "Cette voiture n'aurait jamais dû faire ça 😱 (@saab)",
-  "production_status": "none",
+  "production_status": "produced",
   "approval": {
    "editorial": null,
    "production": null,
@@ -889762,9 +889764,9 @@
   },
   "publications": [],
   "analytics": {},
-  "stage": "RIGHTS_RECORDED",
+  "stage": "PRODUCED",
   "state": "active",
-  "updated_at": "2026-12-08T21:54:12+00:00",
+  "updated_at": "2026-12-09T00:21:27+00:00",
   "metrics": {
    "motion": 29.3,
    "still": 0.0,
