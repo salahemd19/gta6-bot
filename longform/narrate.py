@@ -153,6 +153,42 @@ def _azure(jobs, out_dir, lang="en"):
     return done
 
 
+POCKET_PY = SHARED_VOICES / ".venv-pocket" / ("Scripts/python.exe" if sys.platform == "win32" else "bin/python")
+
+
+def spoken(text, say):
+    """The text as the voice should read it (`say` maps written forms, e.g. "GTA 6" -> "GTA six"); captions keep the
+    written form."""
+    for written, sp in (say or {}).items():
+        text = text.replace(written, sp)
+    return text
+
+
+def _pocket(jobs, out_dir, lang="en"):
+    """Kyutai Pocket TTS (MIT code, CC BY 4.0 weights): a native-sounding voice on CPU, a few seconds per sentence.
+    Config narration.pocket_<lang>: {"language": "french", "voice": "charles", "say": {...}}. Catalog voices only."""
+    conf = C.cfg()["narration"].get(f"pocket_{lang}")
+    if not (conf and POCKET_PY.exists()):
+        return set()
+
+    def tag(text):
+        return hashlib.sha1(json.dumps([text, conf], sort_keys=True).encode()).hexdigest()
+
+    def done(text, w):
+        side = Path(str(w) + ".done")
+        return Path(w).exists() and Path(w).stat().st_size > 1000 and side.exists() and side.read_text() == tag(text)
+
+    todo = [(t, w) for t, w in jobs if not done(t, w)]
+    if todo:
+        spec = out_dir / "pocket_jobs.json"
+        spec.write_text(json.dumps({"language": conf.get("language", "french"), "voice": conf["voice"],
+                                    "jobs": [{"text": spoken(t, conf.get("say")), "out": str(w), "tag": tag(t)}
+                                             for t, w in todo]}, ensure_ascii=False), encoding="utf-8")
+        subprocess.run([str(POCKET_PY), str(Path(__file__).with_name("tts_pocket.py")), str(spec)],
+                       capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=3 * 3600)
+    return {str(w) for t, w in jobs if done(t, w)}
+
+
 def _kokoro(jobs, out_dir, lang="en"):
     if lang != "en" or not (KOKORO_MODEL.exists() and KOKORO_VOICES.exists()):
         return set()
@@ -176,12 +212,12 @@ def _one_by_one(fn):  # piper and sapi are English voices here: they never read 
     return lambda jobs, out_dir, lang="en": {str(w) for t, w in jobs if lang == "en" and fn(t, w)}
 
 
-ENGINES = {"azure": _azure, "chatterbox": _chatterbox, "kokoro": _kokoro, "piper": _one_by_one(_piper), "sapi": _one_by_one(_sapi)}
+ENGINES = {"pocket": _pocket, "azure": _azure, "chatterbox": _chatterbox, "kokoro": _kokoro, "piper": _one_by_one(_piper), "sapi": _one_by_one(_sapi)}
 
 
 def engine_settings(name):
     n = C.cfg()["narration"]
-    return {"azure": n.get("azure_fr") or n.get("azure"), "chatterbox": n.get("chatterbox"), "kokoro": n.get("kokoro"),
+    return {"pocket": n.get("pocket_fr"), "azure": n.get("azure_fr") or n.get("azure"), "chatterbox": n.get("chatterbox"), "kokoro": n.get("kokoro"),
             "piper": os.environ.get("PIPER_VOICE") or DEFAULT_VOICE}.get(name)
 
 

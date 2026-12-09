@@ -29,7 +29,7 @@ never uploadable. A claim is TESTED only with a filmed result; open `[RESULT]` s
 
 ## Commands
 
-- Tests: `PYTHONUTF8=1 python -m unittest discover -s tests` - 117 tests, all passing.
+- Tests: `PYTHONUTF8=1 python -m unittest discover -s tests` - 119 tests, all passing.
 - Dashboards: `python cloud/ops.py build` (Shorts, `ops/control_center.html`), `python -m longform.studio dashboard`
   (`ops/longform_studio.html` + hub `ops/studios.html`). Both rewrite a timestamp: revert the HTML if nothing else
   changed.

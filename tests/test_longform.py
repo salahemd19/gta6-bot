@@ -308,6 +308,16 @@ class RenderPieces(Sandbox):
         self.assertIn('name="fr-FR-HenriNeural"', x)
         self.assertIn("GTA six &amp; la Floride &lt;vraie&gt;", x)
 
+    def test_spoken_forms_change_the_voice_text_only(self):
+        from longform import narrate as N
+        self.assertEqual(N.spoken("GTA 6 et la Floride", {"GTA 6": "GTA six"}), "GTA six et la Floride")
+        self.assertEqual(N.spoken("GTA 6", None), "GTA 6")
+
+    def test_pocket_without_its_environment_voices_nothing(self):
+        from longform import narrate as N
+        with mock.patch.object(N, "POCKET_PY", self.tmp / "missing.exe"):
+            self.assertEqual(N._pocket([("Bonjour.", self.tmp / "b01_raw.wav")], self.tmp, "fr"), set())
+
     def test_azure_without_a_key_voices_nothing(self):
         from longform import narrate as N
         with mock.patch.object(N, "_azure_credentials", return_value=(None, None)):
