@@ -7,8 +7,10 @@ For the due item (queue/manifest.json, `slot_<platform>` <= now, status not post
 1. Fresh Chrome tab. Open TikTok Studio / YouTube Studio (signed in as the owner). Never type passwords or codes.
 2. Upload the video (`video_url`), paste caption / title + description from `package()`.
 3. MANDATORY, never skip (owner, 8 Dec: "why you always forget"): add a platform sound on EVERY platform before
-   publishing. TikTok Studio: "Sons" button next to the preview -> pick a sound -> lower its volume. YouTube: add a
-   track the same way where the upload or Studio editor offers it. If a platform offers no way to add a sound, say so
+   publishing. TikTok Studio: "Sons" button next to the preview -> pick a sound -> Volume field -17 dB -> Enregistrer.
+   YouTube: upload as Private, then Studio -> Montage -> Audio -> "+" on a library track -> the "⋮" at the right end of
+   the track on the timeline -> "Volume de la piste audio" slider (1-100) set to 15 -> Enregistrer -> confirm; wait
+   until "Montage de la vidéo en cours" is gone (about 2 min), then set visibility to Public. If a platform offers no way to add a sound, say so
    to the owner BEFORE publishing and let the owner decide; never publish silently without it. Then publish.
    **VOLUME RULE (owner):** a platform sound is added at 15% volume at most, so the clips' own sound stays clearly
    audible (TikTok editor: Audio panel on the sound track, set Volume down before saving; 15% is about -16 dB).
