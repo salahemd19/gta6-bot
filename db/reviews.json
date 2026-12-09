@@ -8383,5 +8383,177 @@
   "verdict": "reject",
   "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu ou scène peu claire)",
   "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-62cc0c1496": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu, scène peu claire ou événement trop faible)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-cab8766728": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu, scène peu claire ou événement trop faible)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-5ebbd3f75f": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu, scène peu claire ou événement trop faible)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-10d479cfcc": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu, scène peu claire ou événement trop faible)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-c1f8ba7d54": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu, scène peu claire ou événement trop faible)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-2d48558646": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu, scène peu claire ou événement trop faible)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-0e6fdfaa12": {
+  "verdict": "keep",
+  "action_fr": "Un cabriolet rouge qui roule sur l'autoroute se retourne et finit sur le toit.",
+  "hooks_fr": [
+   "LE CABRIOLET ROUGE A FAIT QUOI ?",
+   "CETTE ROUTE LUI A JOUÉ QUOI ?",
+   "TOIT OU ROUES : QUI GAGNE ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   17.0,
+   28.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 21.0,
+  "title_fr": "Un cabriolet rouge se retourne sur l'autoroute",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-c40b0eb403": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu, scène peu claire ou événement trop faible)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-dcbbb8f2da": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu, scène peu claire ou événement trop faible)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-68ad65dde6": {
+  "verdict": "keep",
+  "action_fr": "Un jet-ski file vers un yacht nommé Lady Leonida, le percute et le pilote finit à l'eau.",
+  "hooks_fr": [
+   "LE JET-SKI VA OÙ AVEC CE YACHT ?",
+   "LADY LEONIDA : QUI CÈDE LE PASSAGE ?",
+   "YACHT OU JET-SKI : QUI GAGNE ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   12.0,
+   26.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 19.0,
+  "title_fr": "Un jet-ski percute un yacht en pleine mer",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-b80fc3ebf0": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu, scène peu claire ou événement trop faible)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-69d12c19cc": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu, scène peu claire ou événement trop faible)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-9e894b8195": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu, scène peu claire ou événement trop faible)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-485216fbf5": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu, scène peu claire ou événement trop faible)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-c4137f4956": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu, scène peu claire ou événement trop faible)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-2b445dc9d2": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu, scène peu claire ou événement trop faible)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-67e0a25973": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu, scène peu claire ou événement trop faible)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-9e68049921": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu, scène peu claire ou événement trop faible)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-4ef939a5db": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu, scène peu claire ou événement trop faible)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-e259c31ec6": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu, scène peu claire ou événement trop faible)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-0868da0ce1": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu, scène peu claire ou événement trop faible)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-f2d42052bc": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu, scène peu claire ou événement trop faible)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-9de5ec418a": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu, scène peu claire ou événement trop faible)",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-4f5c10dfe7": {
+  "verdict": "reject",
+  "reason": "Pas d'événement fort (marche, conduite sans incident, cinématique, menu, scène peu claire ou événement trop faible)",
+  "by": "Cloud Claude review 2026-12-09"
  }
 }
