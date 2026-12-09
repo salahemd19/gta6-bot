@@ -6178,33 +6178,9 @@
   "by": "Cloud Claude review 2026-12-06"
  },
  "VCI-70979d4aff": {
-  "verdict": "keep",
-  "action_en": "A speedboat races toward a jet ski and explodes, throwing a person into the air.",
-  "hooks_en": [
-   "WHAT HIT THAT SPEEDBOAT?",
-   "WHO SURVIVES THE JET SKI BOAT CRASH?",
-   "THE BOAT DID WHAT NEXT TO THE YACHT?"
-  ],
-  "category": "VIRAL MOMENTS & CHAOS",
-  "strength": 7,
-  "window": [
-   14.5,
-   23
-  ],
-  "clean": false,
-  "voice": "streamer",
-  "focus_x": 0.6,
-  "title_en": "Speedboat Explodes Near a Jet Ski",
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": true,
-   "sexual": false,
-   "explosion": true,
-   "fight_or_crime": true
-  },
-  "by": "Cloud Claude review 2026-12-08"
+  "verdict": "reject",
+  "reason": "Coupure visible dans la séquence (explosion de bateau puis plongée sous l'eau), moment pas assez clair d'un seul tenant.",
+  "by": "Cloud Claude review 2026-12-09"
  },
  "VCI-bf160bf577": {
   "verdict": "reject",
@@ -7872,6 +7848,173 @@
  "VCI-e1c5e57014": {
   "verdict": "reject",
   "reason": "pas d'événement fort (moins de 8), coupe ou séquence non adaptée",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-ad1462febb": {
+  "verdict": "reject",
+  "reason": "Poursuite policière sans payoff net, événement mineur.",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-6706a25f29": {
+  "verdict": "reject",
+  "reason": "Incendie de maison avec sang et violence sur personne.",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-a3b3c06691": {
+  "verdict": "reject",
+  "reason": "Trop sombre, rien de précis ne se passe.",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-aff48ef9d5": {
+  "verdict": "reject",
+  "reason": "Accident puis marche, événement mineur et séquence coupée.",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-c1d0a98554": {
+  "verdict": "reject",
+  "reason": "Conduite sans incident notable.",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-880aa30515": {
+  "verdict": "reject",
+  "reason": "Chute de moto déjà commencée au début, pas de setup clair.",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-dfa73246c3": {
+  "verdict": "reject",
+  "reason": "Voiture qui tombe du ferry : événement correct mais score 7, sous le seuil de 8.",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-dd4b68822a": {
+  "verdict": "reject",
+  "reason": "Exploration à pied, aucun événement.",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-825c151616": {
+  "verdict": "reject",
+  "reason": "Conduite sans incident.",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-117c52cda4": {
+  "verdict": "reject",
+  "reason": "Intérieur sombre, rien de lisible, armes probables.",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-1237dd197b": {
+  "verdict": "reject",
+  "reason": "Chute entre les images non visible, écran de mort, score sous 8.",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-ce1adf331e": {
+  "verdict": "reject",
+  "reason": "Conduite de nuit, dérapage mineur.",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-0ebdc89549": {
+  "verdict": "reject",
+  "reason": "Cause du vol plané non visible dans les images, incertain.",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-66558c2791": {
+  "verdict": "reject",
+  "reason": "Course sans événement marquant.",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-43ccbf9714": {
+  "verdict": "reject",
+  "reason": "Léger accrochage sur autoroute, événement mineur.",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-dca8a94b7a": {
+  "verdict": "reject",
+  "reason": "Rien de lisible ne se passe dans les images.",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-d509d8d8c9": {
+  "verdict": "reject",
+  "reason": "Moto sur des tuyaux, enchaînement pas clair, coupure probable.",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-6a663ccb4d": {
+  "verdict": "reject",
+  "reason": "Club avec armes et tirs, rien de partageable.",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-ad30541c5c": {
+  "verdict": "reject",
+  "reason": "Course à pied avec sac puis écran de mort, pas d'événement net.",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-481b0d9c87": {
+  "verdict": "reject",
+  "reason": "Marche en magasin, rien de marquant.",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-e67ce6036d": {
+  "verdict": "reject",
+  "reason": "Cambriolage à pied, rien de partageable.",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-e1801b6119": {
+  "verdict": "keep",
+  "action_fr": "Une voiture violette percute un véhicule, se retourne puis finit écrasée sur le parking.",
+  "hooks_fr": [
+   "LA VOITURE VIOLETTE S'EN SORT ?",
+   "ELLE TIENT LE COUP OU PAS ?",
+   "LE PARKING FAIT QUOI À LA VOITURE ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   1.0,
+   12.0
+  ],
+  "clean": false,
+  "captions": true,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 4.8,
+  "title_fr": "Une voiture violette se retourne après un choc",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-74f3b60e35": {
+  "verdict": "keep",
+  "action_fr": "Un monster truck bascule sur un pont d'autoroute, une passante est près de l'épave.",
+  "hooks_fr": [
+   "LE MONSTER TRUCK FAIT QUOI ?",
+   "LE PONT TIENT-IL LE COUP ?",
+   "MONSTER TRUCK OU PONT : QUI CÈDE ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   8.0,
+   18.0
+  ],
+  "clean": false,
+  "captions": true,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 15.0,
+  "title_fr": "Un monster truck se renverse sur un pont",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": true
+  },
   "by": "Cloud Claude review 2026-12-09"
  }
 }
