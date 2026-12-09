@@ -3055,32 +3055,34 @@
  },
  "VCI-074af0b162": {
   "verdict": "keep",
-  "action_en": "A motorcycle rider on a highway runs into a police bike and barrels, flies off and tumbles across the road.",
-  "hooks_en": [
-   "WHAT STOPPED THE BIKER AT THE BARRELS?",
-   "POLICE BIKE OR BARRELS: WHICH ONE WON?",
-   "CAN THE BIKER STILL ESCAPE?"
+  "action_fr": "Un motard percute une moto de police sur l'autoroute et est projeté dans les airs.",
+  "hooks_fr": [
+   "LA MOTO DE POLICE A FAIT QUOI ?",
+   "CE MOTARD ATTERRIT OÙ ?",
+   "LA FUITE DE L'AUTOROUTE : RÉUSSIE ?"
   ],
   "category": "VIRAL MOMENTS & CHAOS",
-  "strength": 7,
+  "strength": 8,
   "window": [
-   9.5,
-   19.5
+   11,
+   20
   ],
   "clean": false,
+  "captions": false,
   "voice": "streamer",
   "focus_x": 0.5,
-  "title_en": "Rider Flies Off a Bike During a Chase",
+  "impact_s": 14.5,
+  "title_fr": "Un motard est projeté après un choc avec une moto de police",
   "risk": {
    "weapons": false,
    "gunfire": false,
    "blood": false,
-   "violence_on_person": true,
+   "violence_on_person": false,
    "sexual": false,
    "explosion": false,
    "fight_or_crime": true
   },
-  "by": "Cloud Claude review 2026-12-08"
+  "by": "Cloud Claude review 2026-12-09"
  },
  "VCI-6929c7e0c1": {
   "verdict": "reject",
@@ -3489,33 +3491,9 @@
   "by": "Cloud Claude review 2026-12-03"
  },
  "VCI-7fed77d044": {
-  "verdict": "keep",
-  "action_en": "A dark car leaves the highway into a guardrail, the driver is thrown out, lies down, then walks back to the wreck.",
-  "hooks_en": [
-   "WHY DID THE CAR LEAVE THE HIGHWAY?",
-   "DRIVER OR GUARDRAIL: WHO LOST?",
-   "WHO CLIMBS OUT OF THE WRECK?"
-  ],
-  "category": "RACING & VEHICLES",
-  "strength": 7,
-  "window": [
-   4.5,
-   14.5
-  ],
-  "clean": false,
-  "voice": "streamer",
-  "focus_x": 0.5,
-  "title_en": "Driver Crashes Into a Guardrail",
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": true,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": false
-  },
-  "by": "Cloud Claude review 2026-12-08"
+  "verdict": "reject",
+  "reason": "pas d'événement fort (moins de 8), coupe ou séquence non adaptée",
+  "by": "Cloud Claude review 2026-12-09"
  },
  "VCI-a35b3178ac": {
   "verdict": "keep",
@@ -4218,22 +4196,24 @@
  },
  "VCI-d2c3a37805": {
   "verdict": "keep",
-  "action_en": "A black pickup collides with a car and a farm tractor with a red trailer on a country highway and flips.",
-  "hooks_en": [
-   "WHO DROVE THE TRACTOR?",
-   "PICKUP OR TRACTOR: WHICH ONE WAS FASTER?",
-   "WHAT DID THE TRAILER DO TO THE PICKUP?"
+  "action_fr": "Un pick-up percute des voitures sur une route de campagne, un tracteur arrive ensuite.",
+  "hooks_fr": [
+   "CE PICK-UP VISAIT QUI ?",
+   "LE TRACTEUR ARRIVE POUR QUOI ?",
+   "LA ROUTE DE CAMPAGNE : QUI GAGNE ?"
   ],
   "category": "VIRAL MOMENTS & CHAOS",
-  "strength": 7,
+  "strength": 8,
   "window": [
    6.5,
-   16.5
+   19
   ],
   "clean": false,
+  "captions": false,
   "voice": "streamer",
   "focus_x": 0.5,
-  "title_en": "Pickup Hits a Tractor on a Country Road",
+  "impact_s": 9,
+  "title_fr": "Un pick-up percute des voitures sur une route de campagne",
   "risk": {
    "weapons": false,
    "gunfire": false,
@@ -4243,7 +4223,7 @@
    "explosion": false,
    "fight_or_crime": false
   },
-  "by": "Cloud Claude review 2026-12-08"
+  "by": "Cloud Claude review 2026-12-09"
  },
  "VCI-c11b77a514": {
   "verdict": "reject",
@@ -4366,32 +4346,34 @@
  },
  "VCI-8803f3d8f7": {
   "verdict": "keep",
-  "action_en": "A red sports car drives through a rainy street, crashes and is left wrecked.",
-  "hooks_en": [
-   "WHAT HIT THE RED SPORTS CAR?",
-   "WHO SAW THE RED CAR COMING?",
-   "CAN THIS RED CAR STILL DRIVE?"
+  "action_fr": "Une voiture rouge se fracasse sous la pluie et finit en épave.",
+  "hooks_fr": [
+   "CETTE VOITURE ROUGE : ÇA PASSE ?",
+   "LE VIRAGE SOUS LA PLUIE FAIT QUOI ?",
+   "LE VIADUC : QUI GAGNE ?"
   ],
   "category": "RACING & VEHICLES",
-  "strength": 7,
+  "strength": 8,
   "window": [
-   7.5,
-   19.5
+   12,
+   21
   ],
   "clean": false,
+  "captions": false,
   "voice": "streamer",
   "focus_x": 0.5,
-  "title_en": "Red Sports Car Wrecks in the Rain",
+  "impact_s": 16.5,
+  "title_fr": "Une voiture rouge se fracasse sous la pluie",
   "risk": {
    "weapons": false,
-   "gunfire": true,
+   "gunfire": false,
    "blood": false,
    "violence_on_person": false,
    "sexual": false,
    "explosion": false,
    "fight_or_crime": false
   },
-  "by": "Cloud Claude review 2026-12-08"
+  "by": "Cloud Claude review 2026-12-09"
  },
  "VCI-42905998b8": {
   "verdict": "reject",
@@ -4509,33 +4491,9 @@
   "by": "Cloud Claude review 2026-12-04"
  },
  "VCI-bd63fb8983": {
-  "verdict": "keep",
-  "action_en": "A runner crosses a rooftop, jumps off the edge and falls to the street before the wasted screen.",
-  "hooks_en": [
-   "WHAT WAS ON THE OTHER SIDE OF THE ROOF?",
-   "CAN THIS JUMP BE MADE?",
-   "ROOFTOP OR STREET: WHICH ONE WINS?"
-  ],
-  "category": "VIRAL MOMENTS & CHAOS",
-  "strength": 6,
-  "window": [
-   13,
-   23
-  ],
-  "clean": true,
-  "voice": "none",
-  "focus_x": 0.5,
-  "title_en": "Rooftop Jump Ends in a Fall",
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": false,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": false
-  },
-  "by": "Cloud Claude review 2026-12-08"
+  "verdict": "reject",
+  "reason": "pas d'événement fort (moins de 8), coupe ou séquence non adaptée",
+  "by": "Cloud Claude review 2026-12-09"
  },
  "VCI-c6b42a537c": {
   "verdict": "reject",
@@ -4754,22 +4712,24 @@
  },
  "VCI-aa09161bca": {
   "verdict": "keep",
-  "action_en": "A blue SUV rides up over a crouching pedestrian near a gas station and ends tilted on one side.",
-  "hooks_en": [
-   "WHY IS THE BLUE SUV ON ITS SIDE?",
-   "WHAT DID THE SUV RIDE UP ON?",
-   "WHO IS UNDER THE BLUE SUV?"
+  "action_fr": "Un 4x4 bleu se retrouve en équilibre sur un motard près d'une station-service.",
+  "hooks_fr": [
+   "CE 4X4 BLEU FAIT QUOI ?",
+   "LA MOTO DE LA STATION : QUI GAGNE ?",
+   "LE 4X4 RETOMBE OÙ ?"
   ],
-  "category": "VIRAL MOMENTS & CHAOS",
-  "strength": 7,
+  "category": "CHALLENGES & EXPERIMENTS",
+  "strength": 8,
   "window": [
-   5.5,
-   15
+   6.5,
+   17.5
   ],
   "clean": false,
+  "captions": false,
   "voice": "streamer",
-  "focus_x": 0.4,
-  "title_en": "Blue SUV Rides Up Over a Pedestrian",
+  "focus_x": 0.5,
+  "impact_s": 9,
+  "title_fr": "Un 4x4 se soulève sur un motard à une station-service",
   "risk": {
    "weapons": false,
    "gunfire": false,
@@ -4779,7 +4739,7 @@
    "explosion": false,
    "fight_or_crime": false
   },
-  "by": "Cloud Claude review 2026-12-08"
+  "by": "Cloud Claude review 2026-12-09"
  },
  "VCI-bc727417c0": {
   "verdict": "reject",
@@ -5734,33 +5694,9 @@
   "by": "Cloud Claude review 2026-12-05"
  },
  "VCI-1302e03096": {
-  "verdict": "keep",
-  "action_en": "A motorcycle rider speeds down a highway toward a truck and crashes, thrown to the road.",
-  "hooks_en": [
-   "WHY DID THE BIKE GO DOWN?",
-   "CAN HE SURVIVE THIS HIGHWAY?",
-   "WHAT WAS IN HIS WAY?"
-  ],
-  "category": "RACING & VEHICLES",
-  "strength": 7,
-  "window": [
-   4.5,
-   13
-  ],
-  "clean": false,
-  "voice": "streamer",
-  "focus_x": 0.5,
-  "title_en": "Biker Crashes on a Busy Highway",
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": true,
-   "violence_on_person": true,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": false
-  },
-  "by": "Cloud Claude review 2026-12-08"
+  "verdict": "reject",
+  "reason": "pas d'événement fort (moins de 8), coupe ou séquence non adaptée",
+  "by": "Cloud Claude review 2026-12-09"
  },
  "VCI-b612208f9e": {
   "verdict": "reject",
@@ -6167,33 +6103,9 @@
   "by": "Cloud Claude review 2026-12-09"
  },
  "VCI-b1505e4aee": {
-  "verdict": "keep",
-  "action_en": "A motorcyclist rides along a coastal road, launches off a pier edge and splashes into the water.",
-  "hooks_en": [
-   "WHY IS THE BIKER HEADING FOR THE PIER?",
-   "WHAT WAITS AT THE END OF THIS ROAD?",
-   "BIKE OR BOAT: WHICH ONE IS THIS?"
-  ],
-  "category": "RACING & VEHICLES",
-  "strength": 7,
-  "window": [
-   14.5,
-   23
-  ],
-  "clean": false,
-  "voice": "streamer",
-  "focus_x": 0.45,
-  "title_en": "Motorcycle Rider Goes Off a Pier",
-  "risk": {
-   "weapons": false,
-   "gunfire": false,
-   "blood": false,
-   "violence_on_person": true,
-   "sexual": false,
-   "explosion": false,
-   "fight_or_crime": false
-  },
-  "by": "Cloud Claude review 2026-12-08"
+  "verdict": "reject",
+  "reason": "pas d'événement fort (moins de 8), coupe ou séquence non adaptée",
+  "by": "Cloud Claude review 2026-12-09"
  },
  "VCI-ff19f7c5da": {
   "verdict": "reject",
@@ -7855,5 +7767,111 @@
   "verdict": "reject",
   "reason": "Événement mineur ou absent (force < 8) : stricte sélection du jour.",
   "by": "Cloud Claude review 2026-12-08"
+ },
+ "VCI-ed9b50c24a": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (moins de 8), coupe ou séquence non adaptée",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-ca73ebfe9c": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (moins de 8), coupe ou séquence non adaptée",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-66c0b3c31b": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (moins de 8), coupe ou séquence non adaptée",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-2ee7841f7d": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (moins de 8), coupe ou séquence non adaptée",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-d11b567c1c": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (moins de 8), coupe ou séquence non adaptée",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-2ea7ace8df": {
+  "verdict": "keep",
+  "action_fr": "Un pick-up doré saute un pont levant, se retourne et atterrit près d'un train.",
+  "hooks_fr": [
+   "CE PONT LEVANT FAIT QUOI ?",
+   "LE PICK-UP DORÉ ATTERRIT OÙ ?",
+   "LE TRAIN ARRIVE À TEMPS ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   4,
+   15.5
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "game",
+  "focus_x": 0.5,
+  "impact_s": 8.8,
+  "title_fr": "Un pick-up doré saute un pont levant",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-02ce0d8e7f": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (moins de 8), coupe ou séquence non adaptée",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-794a76026b": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (moins de 8), coupe ou séquence non adaptée",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-b13a54ced6": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (moins de 8), coupe ou séquence non adaptée",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-7417eeba55": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (moins de 8), coupe ou séquence non adaptée",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-ce2ff6912d": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (moins de 8), coupe ou séquence non adaptée",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-ef6a8eef6d": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (moins de 8), coupe ou séquence non adaptée",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-5b5e84f6b9": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (moins de 8), coupe ou séquence non adaptée",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-61a3a1bb05": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (moins de 8), coupe ou séquence non adaptée",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-e5de448302": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (moins de 8), coupe ou séquence non adaptée",
+  "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-e1c5e57014": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (moins de 8), coupe ou séquence non adaptée",
+  "by": "Cloud Claude review 2026-12-09"
  }
 }

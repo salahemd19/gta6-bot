@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T17:04+00:00",
+ "generated": "2026-12-09T05:56+00:00",
  "platforms": {
   "youtube": {
    "retention_by": {
@@ -10,15 +10,14 @@
     "length": [],
     "source_type": []
    },
-   "videos": 150,
+   "videos": 154,
    "measured_24h": 32,
    "median_24h": 113.0,
-   "median_latest_views": 374.0,
-   "median_like_rate_pct": 1.54,
+   "median_latest_views": 384.0,
+   "median_like_rate_pct": 1.51,
    "views_per_follower_median": 3.77,
    "top_share_of_views": 0.02,
    "not_collected": [
-    "avg_watch_s",
     "completion",
     "rewatches"
    ],
@@ -527,10 +526,42 @@
  "recent": [
   {
    "platform": "youtube",
+   "title": "GTA 6 Gameplay – Buggy Leaves a Fire Trail Across a Park [60FPS]",
+   "published_at": "2026-12-08T20:38:26Z",
+   "views": 119,
+   "views_24h": null,
+   "item": "vci-20261207-211519"
+  },
+  {
+   "platform": "youtube",
+   "title": "GTA 6 Gameplay – Pickup Flips Beside a Yellow Building [60FPS]",
+   "published_at": "2026-12-08T20:36:38Z",
+   "views": 1008,
+   "views_24h": null,
+   "item": "vci-20261207-214637"
+  },
+  {
+   "platform": "youtube",
+   "title": "GTA 6 Gameplay – Blue Sports Car Crashes Into a Candybox Truck [60FPS]",
+   "published_at": "2026-12-08T20:35:24Z",
+   "views": 689,
+   "views_24h": null,
+   "item": "vci-20261207-211711"
+  },
+  {
+   "platform": "youtube",
+   "title": "GTA 6 Gameplay – Lucia Falls Off a Highway Overpass [60FPS]",
+   "published_at": "2026-12-08T20:33:55Z",
+   "views": 1239,
+   "views_24h": null,
+   "item": "vci-20261207-214726"
+  },
+  {
+   "platform": "youtube",
    "title": "GTA 6 Has 170 Animals. The Trailers Show 11 Seconds",
    "published_at": "2026-12-07T21:43:32Z",
-   "views": 5,
-   "views_24h": 5,
+   "views": 14,
+   "views_24h": 7,
    "item": null
   },
   {
@@ -569,7 +600,7 @@
    "platform": "youtube",
    "title": "LE PICK-UP DÉCOLLE SUR L'AUTOROUTE 😱 GTA 6 #Shorts",
    "published_at": "2026-12-03T09:38:36Z",
-   "views": 262,
+   "views": 263,
    "views_24h": 117,
    "item": "vci-20261202-095016"
   },
@@ -593,7 +624,7 @@
    "platform": "youtube",
    "title": "IL TAMPONNE UN PICK-UP EN PLEIN CARREFOUR 😱 GTA 6 #Shorts",
    "published_at": "2026-12-03T09:36:16Z",
-   "views": 114,
+   "views": 115,
    "views_24h": 44,
    "item": "vci-20261130-131850"
   },
@@ -692,38 +723,6 @@
    "views": 977,
    "views_24h": 90,
    "item": "vci-20261128-082345"
-  },
-  {
-   "platform": "youtube",
-   "title": "TOP 3 MOMENTS LES PLUS FOUS SUR GTA 6 🤯 le numéro 1 est irréel",
-   "published_at": "2026-11-28T11:30:35Z",
-   "views": 1033,
-   "views_24h": null,
-   "item": "engine-20261126-2225-2"
-  },
-  {
-   "platform": "youtube",
-   "title": "TOP 3 MOMENTS LES PLUS FOUS SUR GTA 6 🤯 le numéro 1 est irréel",
-   "published_at": "2026-11-28T11:30:00+00:00",
-   "views": 1.0,
-   "views_24h": null,
-   "item": "engine-20261126-2225-2"
-  },
-  {
-   "platform": "youtube",
-   "title": "ILS ONT FAIT ÇA SUR GTA 6 (TOP 3) 🤯 le numéro 1 est irréel",
-   "published_at": "2026-11-27T20:55:24Z",
-   "views": 328,
-   "views_24h": null,
-   "item": "engine-20261126-2224-1"
-  },
-  {
-   "platform": "youtube",
-   "title": "IL FONCE DROIT SUR LA POLICE 😱 GTA 6 #Shorts",
-   "published_at": "2026-11-27T19:45:18Z",
-   "views": 282,
-   "views_24h": 284,
-   "item": "vci-20261127-130516"
   }
  ]
 }

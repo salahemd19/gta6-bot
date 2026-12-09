@@ -1,10 +1,10 @@
-# VICECITY INTEL — Weekly report (2026-12-08)
+# VICECITY INTEL — Weekly report (2026-12-09)
 
 ## Youtube
-- Videos published in the last 7 days with data: 13
+- Videos published in the last 7 days with data: 17
 - Median 24 h views: 73 (n=13)
-- Most viewed: ELLE SE CRASHE SUR L'AUTOROUTE ! 😱 GTA 6 #Shorts (900)
-- Not collected: avg_watch_s, completion, rewatches
+- Most viewed: GTA 6 Gameplay – Lucia Falls Off a Highway Overpass [60FPS] (1239)
+- Not collected: completion, rewatches
 
 ## Tiktok
 - Videos published in the last 7 days with data: 0
