@@ -1,15 +1,15 @@
 {
  "id": "lf002",
- "at": "2026-12-07T20:55:07+00:00",
+ "at": "2026-12-09T22:04:32+00:00",
  "frame": "1920x1080 30 fps",
  "beats": [
   {
    "beat": 1,
-   "chapter": "The real numbers",
+   "chapter": "Les vrais chiffres",
    "kind": "hook",
    "final_cut_target_s": 12,
    "capture": "Cold open on Rockstar's own animal shots, each credited: the store alligator, the pool alligator, the flamingos, the iguana.",
-   "overlay_text": "GUESS THE NUMBER",
+   "overlay_text": "DEVINEZ LE CHIFFRE",
    "claims": [
     "F1"
    ],
@@ -65,11 +65,11 @@
   },
   {
    "beat": 2,
-   "chapter": "The real numbers",
+   "chapter": "Les vrais chiffres",
    "kind": "turn",
    "final_cut_target_s": 26,
    "capture": "Board: two columns, LEONIDA (Rockstar's footage) and FLORIDA (dated sources), with the six shot thumbnails on the left.",
-   "overlay_text": "LEONIDA VS FLORIDA",
+   "overlay_text": "LEONIDA VS FLORIDE",
    "claims": [
     "F1"
    ],
@@ -92,11 +92,11 @@
   },
   {
    "beat": 3,
-   "chapter": "The pool alligator",
+   "chapter": "L'alligator de la piscine",
    "kind": "body",
    "final_cut_target_s": 34,
    "capture": "Rockstar's pool shot (credited), then the split board: the in-game post on the left, '8,700+ CAPTURED IN 2024' on the right with the source line.",
-   "overlay_text": "8,700+ IN 2024",
+   "overlay_text": "8 700+ EN 2024",
    "claims": [
     "F1",
     "R1"
@@ -131,7 +131,7 @@
   },
   {
    "beat": 4,
-   "chapter": "The store alligator",
+   "chapter": "L'alligator du magasin",
    "kind": "body",
    "final_cut_target_s": 30,
    "capture": "Rockstar's CCTV shot (credited), then the split board: the store frame on the left, 'JACKSONVILLE, 2018: A MAN CARRIED ONE IN' on the right with the source line. The 2018 video itself is not shown.",
@@ -170,11 +170,11 @@
   },
   {
    "beat": 5,
-   "chapter": "The flamingos",
+   "chapter": "Les flamants roses",
    "kind": "body",
    "final_cut_target_s": 40,
    "capture": "Rockstar's flamingo shot (credited), then the split board: the wetland frame on the left, '101 WILD FLAMINGOS - FEB 2024' on the right with Audubon as the source.",
-   "overlay_text": "101 FLAMINGOS",
+   "overlay_text": "101 FLAMANTS",
    "claims": [
     "F1",
     "R3"
@@ -209,11 +209,11 @@
   },
   {
    "beat": 6,
-   "chapter": "The iguana",
+   "chapter": "L'iguane",
    "kind": "body",
    "final_cut_target_s": 34,
    "capture": "Rockstar's iguana shot (credited), then the split board: the iguana frame on the left, '5,195 IN TWO DAYS - FEB 2026' on the right with the FWC release as the source.",
-   "overlay_text": "5,195 IN 2 DAYS",
+   "overlay_text": "5 195 EN 2 JOURS",
    "claims": [
     "F1",
     "R4"
@@ -248,11 +248,11 @@
   },
   {
    "beat": 7,
-   "chapter": "Not in any trailer",
+   "chapter": "Dans aucun trailer",
    "kind": "body",
    "final_cut_target_s": 44,
    "capture": "Board: two rows. MACAQUES (Silver Springs, 1930s, ~175 in 2015, 4-14% shedding herpes B; CDC journal, 2018) with a COMMUNITY DISCOVERY chip for the in-game claim. FLORIDA PANTHER (tan, 120-230 in 2017; US Fish and Wildlife Service) with an UNVERIFIED chip for the in-game black panther.",
-   "overlay_text": "NOT IN ANY TRAILER",
+   "overlay_text": "DANS AUCUN TRAILER",
    "claims": [
     "R5",
     "R6",
@@ -280,11 +280,11 @@
   },
   {
    "beat": 8,
-   "chapter": "The scoreboard",
+   "chapter": "Le bilan",
    "kind": "payoff",
    "final_cut_target_s": 34,
    "capture": "Scoreboard: four rows, each with the game shot thumbnail, a MATCHES REAL FLORIDA chip and the source date. Bottom line: 'IN-GAME BEHAVIOUR: NOT JUDGED - NO GAMEPLAY YET'.",
-   "overlay_text": "4 OF 4 MATCH",
+   "overlay_text": "4 SUR 4 CONFORMES",
    "claims": [
     "F1",
     "R1",
@@ -313,11 +313,11 @@
   },
   {
    "beat": 9,
-   "chapter": "The scoreboard",
+   "chapter": "Le bilan",
    "kind": "close",
    "final_cut_target_s": 16,
    "capture": "End screen: 'YOUR CLIP?' with space for YouTube's end-screen elements.",
-   "overlay_text": "YOUR CLIP?",
+   "overlay_text": "VOTRE CLIP ?",
    "claims": [],
    "transition_in": "straight cut on action",
    "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
