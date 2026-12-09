@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T19:41+00:00",
+ "generated": "2026-12-09T21:26+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -10,20 +10,12 @@
      "cap": 3,
      "slots": [
       {
-       "local": "12:45",
-       "utc": "2026-12-09T12:45+00:00",
+       "local": "19:46",
+       "utc": "2026-12-09T19:46+00:00",
        "window": "fixed",
        "id": "vci-20261208-215133",
-       "status": "scheduled",
+       "status": "posted",
        "title": "GTA 6 Gameplay FR – Un pick-up tombe à travers un pont ferroviaire [60FPS]"
-      },
-      {
-       "local": "21:05",
-       "utc": "2026-12-09T21:05+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
       }
      ]
     },
@@ -91,7 +83,7 @@
    "target": 21,
    "cap": 3,
    "filled_today": 1,
-   "empty_next_days": 7
+   "empty_next_days": 6
   },
   "tiktok": {
    "days": [
@@ -100,20 +92,12 @@
      "cap": 3,
      "slots": [
       {
-       "local": "12:45",
-       "utc": "2026-12-09T12:45+00:00",
+       "local": "19:32",
+       "utc": "2026-12-09T19:32+00:00",
        "window": "fixed",
        "id": "vci-20261208-215133",
-       "status": "scheduled",
+       "status": "posted",
        "title": "GTA 6 Gameplay FR – Un pick-up tombe à travers un pont ferroviaire [60FPS]"
-      },
-      {
-       "local": "21:50",
-       "utc": "2026-12-09T21:50+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
       }
      ]
     },
@@ -181,7 +165,7 @@
    "target": 21,
    "cap": 3,
    "filled_today": 1,
-   "empty_next_days": 7
+   "empty_next_days": 6
   }
  },
  "blocked": [],
