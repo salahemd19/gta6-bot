@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T00:20+00:00",
+ "generated": "2026-12-09T01:46+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -201,6 +201,19 @@
   }
  },
  "blocked": [],
- "waiting_approval": [],
+ "waiting_approval": [
+  {
+   "id": "vci-20261209-002031",
+   "platform": "youtube",
+   "issue": 60,
+   "title": "GTA 6 Gameplay FR – Une Porsche rouge dérape devant un train [60FPS]"
+  },
+  {
+   "id": "vci-20261209-002031",
+   "platform": "tiktok",
+   "issue": 60,
+   "title": "GTA 6 Gameplay FR – Une Porsche rouge dérape devant un train [60FPS]"
+  }
+ ],
  "missed": []
 }
