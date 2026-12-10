@@ -44,14 +44,52 @@ def footage_for(pid, beat):
     lib = FT.load()["clips"]
     b = next((x for x in S.load(pid)["beats"] if x["id"] == beat), {}) if (C.folder(pid) / "script.json").exists() else {}
     used = []
+    f = FT.cfg()
     for ref in b.get("library", []):
         e = lib.get(ref["id"])
+        if e and f.get("gameplay_only") and e.get("source") in f.get("trailer_sources", []):
+            continue  # owner rule: real gameplay only, never trailer footage
         if e and e["status"] == "kept" and FT.media_for(ref["id"]):
             w = e["review"]["window"]
             credit = e["attribution"] + (" - atmosphere, not the claim" if ref.get("atmosphere") else "")
             used.append({"file": FT.media_for(ref["id"]), "start": w[0], "len": min(w[1] - w[0], FT.cfg()["max_use_seconds"]),
                          "credit": credit, "id": ref["id"], "crop": FT.crop_px(e)})
     return own + used
+
+
+def used_elsewhere(pid):
+    """{clip id: [other projects]} for every library clip this project shares with another project."""
+    me = {r["id"] for b in S.load(pid)["beats"] for r in b.get("library", [])}
+    out = {}
+    for sp in sorted((C.ROOT / "db" / "longform" / "projects").glob("*/script.json")):
+        other = sp.parent.name
+        if other == pid:
+            continue
+        for b in json.loads(sp.read_text(encoding="utf-8-sig")).get("beats", []):
+            for r in b.get("library", []):
+                if r["id"] in me:
+                    out.setdefault(r["id"], []).append(other)
+    return {k: sorted(set(v)) for k, v in out.items()}
+
+
+def footage_policy(pid):
+    """Problems with the owner's footage rule (empty list = fine): trailer clips, clips reused from another video,
+    and footage beats with no real gameplay (own capture or a kept, non-trailer library clip)."""
+    from . import footage as FT  # noqa: PLC0415
+    f, lib = FT.cfg(), FT.load()["clips"]
+    if not f.get("gameplay_only"):
+        return []
+    problems = []
+    for b in S.load(pid)["beats"]:
+        trailer = [r["id"] for r in b.get("library", []) if (lib.get(r["id"]) or {}).get("source") in f.get("trailer_sources", [])]
+        if trailer:
+            problems.append(f"beat {b['id']}: Rockstar trailer footage {trailer}")
+        if not is_graphic(pid, b["id"]) and not footage_for(pid, b["id"]):
+            problems.append(f"beat {b['id']}: no real gameplay clip")
+    if f.get("no_reuse_across_projects"):
+        for cid, others in used_elsewhere(pid).items():
+            problems.append(f"clip {cid} already used in {', '.join(others)}")
+    return problems
 
 
 def is_graphic(pid, beat):
@@ -391,8 +429,11 @@ def qc(pid):
         "true_peak_ok": bool(peak) and float(peak[-1]) <= target["loudness_tp"] + 0.5,
         "no_black_over_1.5s": not blacks,
         "chapters_valid": (info.get("yt_chapters") or {}).get("valid", False) or len(info["chapters"]) >= 3}
+    policy = footage_policy(pid)
+    checks["real_gameplay_only"] = not policy
     res = {"at": C.now(), "file": info["file"], "duration_s": round(dur, 2), "integrated_lufs": float(I[-1]) if I else None,
            "true_peak_dbfs": float(peak[-1]) if peak else None, "black_segments": blacks, "checks": checks,
+           "footage_problems": policy,
            "pass": all(checks.values()), "animatic": info["animatic"], "frames_to_inspect": frames,
            "draft_voice": any("draft" in s or s == "none" for s in info.get("voice_sources", [])),
            "uploadable": all(checks.values()) and not info["animatic"]

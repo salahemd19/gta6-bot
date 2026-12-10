@@ -52,6 +52,8 @@
   "brand": {"bg": "#07060d", "cyan": "#00f0ff", "magenta": "#ff2bd6", "white": "#f4f6ff", "amber": "#ffb020"},
   "footage": {
     "_note": "Footage library (longform/footage.py): third-party clips under the owner's 26 Nov 2026 policy (credit on screen and in the description, removed on request). A clip is usable only if it passes EVERY measured gate AND a frame-sheet review keeps it at strength >= min_strength.",
+    "_policy": "Owner rule, 10 Dec 2026: every video uses ONLY real GTA 6 gameplay clips (own capture or credited gameplay from creators), never Rockstar trailer footage, and never a clip already used in another video.",
+    "gameplay_only": true, "trailer_sources": ["rockstar"], "no_reuse_across_projects": true,
     "allowed_rights": ["credited_third_party", "licensed", "official_media"],
     "sources": ["kick", "twitch", "youtube"],
     "min_height": 720, "min_fps": 29, "min_kbps_720": 2500, "min_kbps_1080": 4000, "min_seconds": 8, "require_audio": false,

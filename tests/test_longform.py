@@ -493,5 +493,26 @@ class FootageLogic(unittest.TestCase):
         self.assertEqual(FT.creator_bonus(None), 0.0)
 
 
+
+class GameplayRule(unittest.TestCase):
+    """Owner rule (10 Dec 2026): real GTA 6 gameplay only, no trailer footage, no clip reused across videos."""
+
+    def test_trailer_footage_and_reuse_fail_qc(self):
+        from longform import footage as FT
+        from longform import render as R
+        beats = {"beats": [{"id": 1, "library": [{"id": "rockstar_x"}]}, {"id": 2, "library": [{"id": "kick_y"}]}]}
+        lib = {"clips": {"rockstar_x": {"source": "rockstar", "status": "kept"},
+                         "kick_y": {"source": "kick", "status": "kept"}}}
+        rule = {"gameplay_only": True, "trailer_sources": ["rockstar"], "no_reuse_across_projects": True}
+        with mock.patch.object(R.S, "load", return_value=beats), mock.patch.object(FT, "load", return_value=lib), \
+                mock.patch.object(FT, "cfg", return_value=rule), mock.patch.object(R, "is_graphic", return_value=False), \
+                mock.patch.object(R, "footage_for", side_effect=lambda pid, b: ["clip.mp4"] if b == 2 else []), \
+                mock.patch.object(R, "used_elsewhere", return_value={"kick_y": ["lf001"]}):
+            problems = R.footage_policy("lfX")
+        self.assertIn("beat 1: Rockstar trailer footage ['rockstar_x']", problems)
+        self.assertIn("beat 1: no real gameplay clip", problems)
+        self.assertIn("clip kick_y already used in lf001", problems)
+        self.assertEqual(len(problems), 3)
+
 if __name__ == "__main__":
     unittest.main()
