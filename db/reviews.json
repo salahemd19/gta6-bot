@@ -9690,5 +9690,151 @@
   "verdict": "reject",
   "reason": "écran de stream sans jeu",
   "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-8a4d77ca12": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8) ou séquence sans payoff clair.",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-8d3bfb9021": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8) ou séquence sans payoff clair.",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-06cdab7785": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8) ou séquence sans payoff clair.",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-938c395a78": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8) ou séquence sans payoff clair.",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-bdd0cadbce": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8) ou séquence sans payoff clair.",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-bea284eb87": {
+  "verdict": "keep",
+  "action_fr": "Un parachutiste fonce vers une tour de Vice City, la percute puis tombe jusqu'à l'écran de mort.",
+  "hooks_fr": [
+   "LE PARACHUTE VA OÙ, LÀ ?",
+   "LA TOUR OU LE PARACHUTE : QUI GAGNE ?",
+   "ELLE ATTERRIT OÙ, LA PARACHUTISTE ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   11.0,
+   21.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 17.0,
+  "title_fr": "Un parachute rate sa cible contre une tour",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-d9c2b5db22": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8) ou séquence sans payoff clair.",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-48768eaa6c": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8) ou séquence sans payoff clair.",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-06463ed99e": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8) ou séquence sans payoff clair.",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-783c118030": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8) ou séquence sans payoff clair.",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-b882dc5251": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8) ou séquence sans payoff clair.",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-a58445f513": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8) ou séquence sans payoff clair.",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-fc92d5246c": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8) ou séquence sans payoff clair.",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-8af6f69dc2": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8) ou séquence sans payoff clair.",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-351c063f19": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8) ou séquence sans payoff clair.",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-1b0d172539": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8) ou séquence sans payoff clair.",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-1916a7d8ab": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8) ou séquence sans payoff clair.",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-dba4715699": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8) ou séquence sans payoff clair.",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-50b7a468d1": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8) ou séquence sans payoff clair.",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-cdc969c14e": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8) ou séquence sans payoff clair.",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-85517ba809": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8) ou séquence sans payoff clair.",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-155af9e2f2": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8) ou séquence sans payoff clair.",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-5f077c970e": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8) ou séquence sans payoff clair.",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-390b56d1ec": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8) ou séquence sans payoff clair.",
+  "by": "Cloud Claude review 2026-12-10"
  }
 }
