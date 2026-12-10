@@ -9483,5 +9483,177 @@
    "fight_or_crime": false
   },
   "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-2279aed1b7": {
+  "verdict": "reject",
+  "reason": "Pas d'événement clair (conduite, déplacement, menu, cinématique ou contenu non retenu).",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-743ab89b39": {
+  "verdict": "reject",
+  "reason": "Pas d'événement clair (conduite, déplacement, menu, cinématique ou contenu non retenu).",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-ea70675927": {
+  "verdict": "reject",
+  "reason": "Pas d'événement clair (conduite, déplacement, menu, cinématique ou contenu non retenu).",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-95f764b357": {
+  "verdict": "reject",
+  "reason": "Pas d'événement clair (conduite, déplacement, menu, cinématique ou contenu non retenu).",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-5df6e47f97": {
+  "verdict": "reject",
+  "reason": "Pas d'événement clair (conduite, déplacement, menu, cinématique ou contenu non retenu).",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-aa89507a48": {
+  "verdict": "reject",
+  "reason": "Pas d'événement clair (conduite, déplacement, menu, cinématique ou contenu non retenu).",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-0d25101db6": {
+  "verdict": "reject",
+  "reason": "Pas d'événement clair (conduite, déplacement, menu, cinématique ou contenu non retenu).",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-52a828c0b4": {
+  "verdict": "reject",
+  "reason": "Pas d'événement clair (conduite, déplacement, menu, cinématique ou contenu non retenu).",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-d7653eb42e": {
+  "verdict": "keep",
+  "action_fr": "Une voiture rose se fracasse contre un grillage et finit retournée contre une camionnette.",
+  "hooks_fr": [
+   "LA VOITURE ROSE FINIT OÙ ?",
+   "ELLE VA SORTIR DE LÀ COMMENT ?",
+   "LE GRILLAGE OU LA CAMIONNETTE ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   16.0,
+   26.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.45,
+  "impact_s": 22.0,
+  "title_fr": "Une voiture rose se retourne contre une camionnette",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-a975cdc00d": {
+  "verdict": "reject",
+  "reason": "Pas d'événement clair (conduite, déplacement, menu, cinématique ou contenu non retenu).",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-b74571db0a": {
+  "verdict": "reject",
+  "reason": "Pas d'événement clair (conduite, déplacement, menu, cinématique ou contenu non retenu).",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-cb88add28b": {
+  "verdict": "keep",
+  "action_fr": "Une voiture jaune roule sur une route, part dans un tonneau et finit sur le toit devant des passants.",
+  "hooks_fr": [
+   "LA VOITURE JAUNE VA FAIRE QUOI ?",
+   "ELLE ROULAIT TRANQUILLE, ET ENSUITE ?",
+   "LES PASSANTS ONT VU QUOI ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   9.0,
+   19.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.4,
+  "impact_s": 14.0,
+  "title_fr": "Une voiture se retourne sur une route de campagne",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-a0e980ccea": {
+  "verdict": "reject",
+  "reason": "Pas d'événement clair (conduite, déplacement, menu, cinématique ou contenu non retenu).",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-ec84cad3fe": {
+  "verdict": "reject",
+  "reason": "Pas d'événement clair (conduite, déplacement, menu, cinématique ou contenu non retenu).",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-e06f6133ab": {
+  "verdict": "reject",
+  "reason": "Pas d'événement clair (conduite, déplacement, menu, cinématique ou contenu non retenu).",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-ddca7e8bb8": {
+  "verdict": "reject",
+  "reason": "Pas d'événement clair (conduite, déplacement, menu, cinématique ou contenu non retenu).",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-a7baab8e72": {
+  "verdict": "reject",
+  "reason": "Pas d'événement clair (conduite, déplacement, menu, cinématique ou contenu non retenu).",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-4872f90ad5": {
+  "verdict": "reject",
+  "reason": "Pas d'événement clair (conduite, déplacement, menu, cinématique ou contenu non retenu).",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-050838ca1f": {
+  "verdict": "reject",
+  "reason": "Pas d'événement clair (conduite, déplacement, menu, cinématique ou contenu non retenu).",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-8176e1fca2": {
+  "verdict": "reject",
+  "reason": "Pas d'événement clair (conduite, déplacement, menu, cinématique ou contenu non retenu).",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-77eb5a91f8": {
+  "verdict": "reject",
+  "reason": "Pas d'événement clair (conduite, déplacement, menu, cinématique ou contenu non retenu).",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-3d1cf3f8df": {
+  "verdict": "reject",
+  "reason": "Pas d'événement clair (conduite, déplacement, menu, cinématique ou contenu non retenu).",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-fa9862716e": {
+  "verdict": "reject",
+  "reason": "Pas d'événement clair (conduite, déplacement, menu, cinématique ou contenu non retenu).",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-7c38cd66bf": {
+  "verdict": "reject",
+  "reason": "Pas d'événement clair (conduite, déplacement, menu, cinématique ou contenu non retenu).",
+  "by": "Cloud Claude review 2026-12-10"
  }
 }
