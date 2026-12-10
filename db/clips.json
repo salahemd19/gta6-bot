@@ -2307170,8 +2307170,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-08T23:01:16+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-10T22:35:14+00:00",
   "seen_at": "2026-12-10T21:56:50+00:00",
   "radar": {
    "momentum": 0.1,
@@ -2597304,8 +2597304,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-10T05:23:50+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-10T22:35:14+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M8WV1F5Q5W6ZHD4NE6XP34G6": {
@@ -2718672,7 +2718672,7 @@
   "duration": 30,
   "created_at": "2026-12-10T17:08:03Z",
   "discovered_at": "2026-12-10T19:29:46+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -2718703,8 +2718703,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-10T20:07:33+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-10T22:35:14+00:00",
   "metrics": {
    "motion": 19.4,
    "still": 0.0,
@@ -2718899,7 +2718899,8 @@
    "topics": []
   },
   "origin": "original",
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "tw-SuaveDeliciousEndiveTriHard-V1BZqaqj40rGEi8s": {
   "id": "tw-SuaveDeliciousEndiveTriHard-V1BZqaqj40rGEi8s",

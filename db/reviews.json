@@ -9836,5 +9836,10 @@
   "verdict": "reject",
   "reason": "Pas d'événement assez fort (score < 8) ou séquence sans payoff clair.",
   "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-0b59692665": {
+  "verdict": "reject",
+  "reason": "Scène de piscine sans événement ; contenu à connotation sexuelle, rejeté.",
+  "by": "Cloud Claude review 2026-12-10"
  }
 }
