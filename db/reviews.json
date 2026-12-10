@@ -9191,5 +9191,151 @@
   "verdict": "reject",
   "reason": "pas d'événement fort (>=8) ou contenu non adapté",
   "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-2210b8f9f2": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou contenu violent / menu / simple trajet",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-f1107d3ce5": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou contenu violent / menu / simple trajet",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-fd4bea3564": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou contenu violent / menu / simple trajet",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-6fa05f9eaa": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou contenu violent / menu / simple trajet",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-56e10b5edc": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou contenu violent / menu / simple trajet",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-eaf3143d26": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou contenu violent / menu / simple trajet",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-27d5c9e3dc": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou contenu violent / menu / simple trajet",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-1eb7a53cf7": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou contenu violent / menu / simple trajet",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-cf321e58e9": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou contenu violent / menu / simple trajet",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-b3d1c9df9c": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou contenu violent / menu / simple trajet",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-a973e4c647": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou contenu violent / menu / simple trajet",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-1ff3bd6386": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou contenu violent / menu / simple trajet",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-a0e0129d38": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou contenu violent / menu / simple trajet",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-8412495cf5": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou contenu violent / menu / simple trajet",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-2a097c030f": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou contenu violent / menu / simple trajet",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-f5c633f233": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou contenu violent / menu / simple trajet",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-d714efe46a": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou contenu violent / menu / simple trajet",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-368d5b524e": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou contenu violent / menu / simple trajet",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-2fb40a0a19": {
+  "verdict": "keep",
+  "action_fr": "Une décapotable rouge se retourne en pleine rue au milieu de cônes de chantier, puis les passants s'approchent.",
+  "hooks_fr": [
+   "LA DÉCAPOTABLE ROUGE A FAIT QUOI ?",
+   "QUI SORT DE CETTE VOITURE ?",
+   "LES CÔNES ONT SERVI À QUOI ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   1.5,
+   13.5
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 4.8,
+  "title_fr": "Une décapotable rouge se retourne en pleine rue",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-d6f7cb8415": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou contenu violent / menu / simple trajet",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-55e1989fcb": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou contenu violent / menu / simple trajet",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-586994c898": {
+  "verdict": "reject",
+  "reason": "événement correct mais score 7 (ou violence sur personnes), sous le seuil de 8",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-849a836c11": {
+  "verdict": "reject",
+  "reason": "événement correct mais score 7 (ou violence sur personnes), sous le seuil de 8",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-2be2f98ed9": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou contenu violent / menu / simple trajet",
+  "by": "Cloud Claude review 2026-12-10"
  }
 }
