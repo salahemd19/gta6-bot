@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T21:07+00:00",
+ "generated": "2026-12-10T21:17+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -8,7 +8,16 @@
     {
      "date": "2026-12-10",
      "cap": 3,
-     "slots": []
+     "slots": [
+      {
+       "local": "21:12",
+       "utc": "2026-12-10T21:12+00:00",
+       "window": "fixed",
+       "id": "vci-20261209-002031",
+       "status": "posted",
+       "title": "GTA 6 Gameplay FR – Une Porsche rouge dérape devant un train [60FPS]"
+      }
+     ]
     },
     {
      "date": "2026-12-11",
@@ -18,34 +27,9 @@
        "local": "12:45",
        "utc": "2026-12-11T12:45+00:00",
        "window": "lunch",
-       "id": "vci-20261209-002031",
-       "status": "assigned",
-       "title": "GTA 6 Gameplay FR – Une Porsche rouge dérape devant un train [60FPS]",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261209-002031_youtube.mp4",
-        "title": "GTA 6 Gameplay FR – Une Porsche rouge dérape devant un train [60FPS]",
-        "description": "Une Porsche rouge dérape sur une voie ferrée juste devant un train qui arrive.\n\nGameplay : saab sur Kick – https://kick.com/saab/clips/clip_01M8ZV0VZ1QB2CQJ12WR2RSYA4\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
-        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-heist",
-         "title": "VCI Heist",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [],
-         "volume_db": -16.5
-        }
-       }
+       "id": null,
+       "status": "empty",
+       "title": null
       },
       {
        "local": "19:20",
@@ -98,8 +82,8 @@
    ],
    "target": 21,
    "cap": 3,
-   "filled_today": 0,
-   "empty_next_days": 5
+   "filled_today": 1,
+   "empty_next_days": 6
   },
   "tiktok": {
    "days": [
@@ -108,35 +92,12 @@
      "cap": 3,
      "slots": [
       {
-       "local": "21:50",
-       "utc": "2026-12-10T21:50+00:00",
-       "window": "evening",
+       "local": "21:12",
+       "utc": "2026-12-10T21:12+00:00",
+       "window": "fixed",
        "id": "vci-20261209-002031",
-       "status": "assigned",
-       "title": "GTA 6 Gameplay FR – Une Porsche rouge dérape devant un train [60FPS]",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261209-002031_tiktok.mp4",
-        "caption": "GTA 6 Gameplay FR – Une Porsche rouge dérape devant un train [60FPS] 🎥 saab (Kick) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-heist",
-         "title": "VCI Heist",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [],
-         "volume_db": -16.5
-        }
-       }
+       "status": "posted",
+       "title": "GTA 6 Gameplay FR – Une Porsche rouge dérape devant un train [60FPS]"
       }
      ]
     },
