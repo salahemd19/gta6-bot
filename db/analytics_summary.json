@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T17:49+00:00",
+ "generated": "2026-12-10T06:02+00:00",
  "platforms": {
   "youtube": {
    "retention_by": {
@@ -10,10 +10,10 @@
     "length": [],
     "source_type": []
    },
-   "videos": 154,
+   "videos": 155,
    "measured_24h": 36,
-   "median_24h": 130.5,
-   "median_latest_views": 384.0,
+   "median_24h": 129.5,
+   "median_latest_views": 387.0,
    "median_like_rate_pct": 1.51,
    "views_per_follower_median": 4.3,
    "top_share_of_views": 0.02,
@@ -27,21 +27,21 @@
       "group": "RACING & VEHICLES",
       "n": 6,
       "median_24h": 183.5,
-      "vs_platform": 1.41,
+      "vs_platform": 1.42,
       "enough": true
      },
      {
       "group": "VIRAL MOMENTS & CHAOS",
       "n": 20,
       "median_24h": 136.0,
-      "vs_platform": 1.04,
+      "vs_platform": 1.05,
       "enough": true
      },
      {
       "group": "CHALLENGES & EXPERIMENTS",
       "n": 1,
-      "median_24h": 120,
-      "vs_platform": 0.92,
+      "median_24h": 118,
+      "vs_platform": 0.91,
       "enough": false
      }
     ],
@@ -50,14 +50,14 @@
       "group": "THE TEST DRIVE",
       "n": 1,
       "median_24h": 169,
-      "vs_platform": 1.3,
+      "vs_platform": 1.31,
       "enough": false
      },
      {
       "group": "ALERTE LEONIDA",
       "n": 15,
       "median_24h": 155,
-      "vs_platform": 1.19,
+      "vs_platform": 1.2,
       "enough": true
      },
      {
@@ -79,106 +79,106 @@
      {
       "group": "Lucia Falls Off a Highway Overpass",
       "n": 1,
-      "median_24h": 1548,
-      "vs_platform": 11.86,
+      "median_24h": 1614,
+      "vs_platform": 12.46,
       "enough": false
      },
      {
       "group": "Pickup Flips Beside a Yellow Building",
       "n": 1,
-      "median_24h": 1145,
-      "vs_platform": 8.77,
+      "median_24h": 1148,
+      "vs_platform": 8.86,
       "enough": false
      },
      {
       "group": "LE BRAQUAGE DE LA BIJOUTERIE",
       "n": 1,
       "median_24h": 890,
-      "vs_platform": 6.82,
+      "vs_platform": 6.87,
       "enough": false
      },
      {
       "group": "Blue Sports Car Crashes Into a Candybox Truck",
       "n": 1,
       "median_24h": 835,
-      "vs_platform": 6.4,
+      "vs_platform": 6.45,
       "enough": false
      },
      {
       "group": "FUSILLADE DANS UNE CASSE AUTO",
       "n": 1,
       "median_24h": 530,
-      "vs_platform": 4.06,
+      "vs_platform": 4.09,
       "enough": false
      },
      {
       "group": "UN CAMION ÉCRASE SA VOITURE",
       "n": 1,
       "median_24h": 469,
-      "vs_platform": 3.59,
+      "vs_platform": 3.62,
       "enough": false
      },
      {
       "group": "LA SUPERCAR EXPLOSE SON AVANT",
       "n": 1,
       "median_24h": 456,
-      "vs_platform": 3.49,
+      "vs_platform": 3.52,
       "enough": false
      },
      {
       "group": "LA VOITURE FAIT UN TONNEAU",
       "n": 1,
       "median_24h": 446,
-      "vs_platform": 3.42,
+      "vs_platform": 3.44,
       "enough": false
      },
      {
       "group": "BRAQUAGE DE SUPÉRETTE EN PLEIN JOUR",
       "n": 1,
       "median_24h": 288,
-      "vs_platform": 2.21,
+      "vs_platform": 2.22,
       "enough": false
      },
      {
       "group": "IL FONCE DROIT SUR LA POLICE",
       "n": 1,
       "median_24h": 284,
-      "vs_platform": 2.18,
+      "vs_platform": 2.19,
       "enough": false
      },
      {
       "group": "ELLE SE CRASHE SUR L'AUTOROUTE !",
       "n": 1,
       "median_24h": 198,
-      "vs_platform": 1.52,
+      "vs_platform": 1.53,
       "enough": false
      },
      {
       "group": "THIS RACE CRASH IS WILD",
       "n": 1,
       "median_24h": 169,
-      "vs_platform": 1.3,
+      "vs_platform": 1.31,
       "enough": false
      },
      {
       "group": "CARAMBOLAGE MONSTRE SUR L'AUTOROUTE",
       "n": 1,
       "median_24h": 163,
-      "vs_platform": 1.25,
+      "vs_platform": 1.26,
       "enough": false
      },
      {
       "group": "L'AVION S'ÉCRASE EN PLEIN CHAMP",
       "n": 1,
       "median_24h": 155,
-      "vs_platform": 1.19,
+      "vs_platform": 1.2,
       "enough": false
      },
      {
       "group": "Buggy Leaves a Fire Trail Across a Park",
       "n": 1,
-      "median_24h": 120,
-      "vs_platform": 0.92,
+      "median_24h": 118,
+      "vs_platform": 0.91,
       "enough": false
      },
      {
@@ -270,22 +270,22 @@
      {
       "group": "raw",
       "n": 4,
-      "median_24h": 990.0,
-      "vs_platform": 7.59,
+      "median_24h": 991.5,
+      "vs_platform": 7.66,
       "enough": false
      },
      {
       "group": "top",
       "n": 4,
       "median_24h": 407.5,
-      "vs_platform": 3.12,
+      "vs_platform": 3.15,
       "enough": false
      },
      {
       "group": "top5",
       "n": 1,
       "median_24h": 141,
-      "vs_platform": 1.08,
+      "vs_platform": 1.09,
       "enough": false
      },
      {
@@ -299,7 +299,7 @@
       "group": "top2",
       "n": 2,
       "median_24h": 110.0,
-      "vs_platform": 0.84,
+      "vs_platform": 0.85,
       "enough": false
      }
     ],
@@ -308,7 +308,7 @@
       "group": "under 20 s",
       "n": 27,
       "median_24h": 155,
-      "vs_platform": 1.19,
+      "vs_platform": 1.2,
       "enough": true
      }
     ],
@@ -317,14 +317,14 @@
       "group": "single creator",
       "n": 11,
       "median_24h": 207,
-      "vs_platform": 1.59,
+      "vs_platform": 1.6,
       "enough": true
      },
      {
       "group": "compilation of several creators",
       "n": 24,
       "median_24h": 129.0,
-      "vs_platform": 0.99,
+      "vs_platform": 1.0,
       "enough": true
      }
     ],
@@ -333,28 +333,28 @@
       "group": "Tuesday",
       "n": 6,
       "median_24h": 652.0,
-      "vs_platform": 5.0,
+      "vs_platform": 5.03,
       "enough": true
      },
      {
       "group": "Wednesday",
       "n": 1,
       "median_24h": 530,
-      "vs_platform": 4.06,
+      "vs_platform": 4.09,
       "enough": false
      },
      {
       "group": "Friday",
       "n": 6,
       "median_24h": 170.0,
-      "vs_platform": 1.3,
+      "vs_platform": 1.31,
       "enough": true
      },
      {
       "group": "Thursday",
       "n": 16,
       "median_24h": 93.0,
-      "vs_platform": 0.71,
+      "vs_platform": 0.72,
       "enough": true
      },
      {
@@ -370,14 +370,14 @@
       "group": "evening",
       "n": 16,
       "median_24h": 286.0,
-      "vs_platform": 2.19,
+      "vs_platform": 2.21,
       "enough": true
      },
      {
       "group": "outside windows",
       "n": 20,
       "median_24h": 99.5,
-      "vs_platform": 0.76,
+      "vs_platform": 0.77,
       "enough": true
      }
     ]
@@ -492,7 +492,7 @@
     {
      "group": "raw",
      "n": 4,
-     "median_24h": 990.0
+     "median_24h": 991.5
     },
     {
      "group": "top",
@@ -573,25 +573,33 @@
  "recent": [
   {
    "platform": "youtube",
+   "title": "GTA 6 Gameplay FR – Un pick-up tombe à travers un pont ferroviaire [60FPS]",
+   "published_at": "2026-12-09T19:46:36Z",
+   "views": 970,
+   "views_24h": null,
+   "item": "vci-20261208-215133"
+  },
+  {
+   "platform": "youtube",
    "title": "GTA 6 Gameplay – Buggy Leaves a Fire Trail Across a Park [60FPS]",
    "published_at": "2026-12-08T20:38:26Z",
-   "views": 120,
-   "views_24h": 120,
+   "views": 119,
+   "views_24h": 118,
    "item": "vci-20261207-211519"
   },
   {
    "platform": "youtube",
    "title": "GTA 6 Gameplay – Pickup Flips Beside a Yellow Building [60FPS]",
    "published_at": "2026-12-08T20:36:38Z",
-   "views": 1145,
-   "views_24h": 1145,
+   "views": 1157,
+   "views_24h": 1148,
    "item": "vci-20261207-214637"
   },
   {
    "platform": "youtube",
    "title": "GTA 6 Gameplay – Blue Sports Car Crashes Into a Candybox Truck [60FPS]",
    "published_at": "2026-12-08T20:35:24Z",
-   "views": 835,
+   "views": 836,
    "views_24h": 835,
    "item": "vci-20261207-211711"
   },
@@ -599,15 +607,15 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay – Lucia Falls Off a Highway Overpass [60FPS]",
    "published_at": "2026-12-08T20:33:55Z",
-   "views": 1548,
-   "views_24h": 1548,
+   "views": 1764,
+   "views_24h": 1614,
    "item": "vci-20261207-214726"
   },
   {
    "platform": "youtube",
    "title": "GTA 6 Has 170 Animals. The Trailers Show 11 Seconds",
    "published_at": "2026-12-07T21:43:32Z",
-   "views": 15,
+   "views": 20,
    "views_24h": 7,
    "item": null
   },
@@ -679,7 +687,7 @@
    "platform": "youtube",
    "title": "FUSILLADE DE NUIT AVEC LA POLICE 😱 GTA 6 #Shorts",
    "published_at": "2026-12-03T09:35:28Z",
-   "views": 193,
+   "views": 195,
    "views_24h": 77,
    "item": "vci-20261129-041721"
   },
@@ -762,14 +770,6 @@
    "views": 272,
    "views_24h": 155,
    "item": "vci-20261127-221225"
-  },
-  {
-   "platform": "youtube",
-   "title": "UNE VOITURE PREND FEU EN PLEINE RUE 😱 GTA 6 #Shorts",
-   "published_at": "2026-11-30T11:30:21Z",
-   "views": 977,
-   "views_24h": 90,
-   "item": "vci-20261128-082345"
   }
  ]
 }

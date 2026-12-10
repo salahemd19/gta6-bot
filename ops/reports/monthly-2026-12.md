@@ -1,9 +1,9 @@
-# VICECITY INTEL — Monthly strategic review (2026-12-09)
+# VICECITY INTEL — Monthly strategic review (2026-12-10)
 
 ## Youtube
-- Videos published in the last 30 days with data: 107
+- Videos published in the last 30 days with data: 108
 - Median 24 h views: 130 (n=36)
-- Most viewed: GTA 6 story explained: the dark side of Leonida (1711)
+- Most viewed: GTA 6 Gameplay – Lucia Falls Off a Highway Overpass [60FPS] (1764)
 - Not collected: completion, rewatches
 
 ## Tiktok
