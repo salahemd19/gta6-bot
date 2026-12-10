@@ -9337,5 +9337,151 @@
   "verdict": "reject",
   "reason": "pas d'événement assez fort (score < 8), ou contenu violent / menu / simple trajet",
   "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-7892c07eb5": {
+  "verdict": "reject",
+  "reason": "Marche et déambulation, pas d'événement clair",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-813932209a": {
+  "verdict": "reject",
+  "reason": "Voiture contre un mur : événement mineur (7), sous le seuil de 8",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-24b1a555f6": {
+  "verdict": "reject",
+  "reason": "Marche le long d'une autoroute, rien de marquant",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-bd70cc6360": {
+  "verdict": "reject",
+  "reason": "Chute mineure d'une échelle puis carte, pas d'événement fort",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-7ebc67279d": {
+  "verdict": "reject",
+  "reason": "Scène de ponton sans événement net",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-67e4978626": {
+  "verdict": "reject",
+  "reason": "Cinématique d'histoire (yoga)",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-278a8fa8d8": {
+  "verdict": "reject",
+  "reason": "Cinématique d'histoire (yoga)",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-17b175121c": {
+  "verdict": "reject",
+  "reason": "Car-jacking d'un chariot de golf, violence sur personne, événement mineur",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-24ab3964ad": {
+  "verdict": "reject",
+  "reason": "Bagarre de rue, violence sur personne, pas de payoff net",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-218fbdad6e": {
+  "verdict": "reject",
+  "reason": "Course à pied en ville, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-20c83b5cb0": {
+  "verdict": "reject",
+  "reason": "Bateau sur l'eau, aucun événement",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-e98a67bbe6": {
+  "verdict": "reject",
+  "reason": "Remorque et jet-ski qui se plantent : événement mineur, sous le seuil",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-f62cbc3677": {
+  "verdict": "reject",
+  "reason": "Marche dans le marais, aucun événement visible",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-ac034b012d": {
+  "verdict": "reject",
+  "reason": "Sortie de route dans un chantier : événement mineur (7), sous le seuil",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-e2b3a569f7": {
+  "verdict": "reject",
+  "reason": "Chute de moto confuse, pas de moment clair",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-fbe0cc9120": {
+  "verdict": "reject",
+  "reason": "Trajet en moto sans incident",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-f2625b76e2": {
+  "verdict": "reject",
+  "reason": "Personnage quasi nu à l'écran, vol de voiture sans payoff clair",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-1b3430fa2e": {
+  "verdict": "reject",
+  "reason": "Marche en ville, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-82b734cf2a": {
+  "verdict": "reject",
+  "reason": "Facecam et intro de course, pas de moment de gameplay",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-50d4092b0b": {
+  "verdict": "reject",
+  "reason": "Visite de garage, voitures montrées",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-b6a7ad6906": {
+  "verdict": "reject",
+  "reason": "Crash dans des barils de chantier : événement correct (7), sous le seuil de 8",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-937eb102c4": {
+  "verdict": "reject",
+  "reason": "Conduite sur autoroute avec accrochage mineur, sous le seuil",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-b665954733": {
+  "verdict": "reject",
+  "reason": "Parking, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-98e4bd36f1": {
+  "verdict": "keep",
+  "action_fr": "Une moto de cross s'envole d'une rampe au-dessus d'un panneau puis le pilote s'écrase et meurt.",
+  "hooks_fr": [
+   "LA MOTO ATTERRIT OÙ APRÈS CE SAUT ?",
+   "IL PASSE LE PANNEAU OU PAS ?",
+   "CE SAUT EN MOTO, ÇA FINIT COMMENT ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   0.5,
+   8.5
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 7.0,
+  "title_fr": "Un pilote de moto rate un gros saut",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-10"
  }
 }
