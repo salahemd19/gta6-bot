@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T10:58+00:00",
+ "generated": "2026-12-10T12:52+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -9,14 +9,6 @@
      "date": "2026-12-10",
      "cap": 3,
      "slots": [
-      {
-       "local": "12:45",
-       "utc": "2026-12-10T12:45+00:00",
-       "window": "lunch",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
       {
        "local": "19:20",
        "utc": "2026-12-10T19:20+00:00",
@@ -99,7 +91,7 @@
    "target": 21,
    "cap": 3,
    "filled_today": 0,
-   "empty_next_days": 9
+   "empty_next_days": 8
   },
   "tiktok": {
    "days": [
@@ -107,14 +99,6 @@
      "date": "2026-12-10",
      "cap": 3,
      "slots": [
-      {
-       "local": "12:45",
-       "utc": "2026-12-10T12:45+00:00",
-       "window": "lunch",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
       {
        "local": "19:20",
        "utc": "2026-12-10T19:20+00:00",
@@ -197,7 +181,7 @@
    "target": 21,
    "cap": 3,
    "filled_today": 0,
-   "empty_next_days": 9
+   "empty_next_days": 8
   }
  },
  "blocked": [],
