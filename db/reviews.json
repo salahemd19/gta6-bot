@@ -9045,5 +9045,151 @@
   "verdict": "reject",
   "reason": "pas d'événement fort (>=8) ou contenu non adapté",
   "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-0d0fe1f5da": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-5df901d3f4": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-b2b71d8f50": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-617fbffcd7": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-e60eea4d3a": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-aa2c5794b2": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-b3eb6c5543": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-4ec907d460": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-5764a01cab": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-712e35cc51": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-0767c2b6b9": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-d755c20b10": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-1917b6a98b": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-fa0b941913": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-a524c48911": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-58392b2377": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-846a45ba36": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-c9a1b4f14f": {
+  "verdict": "keep",
+  "action_fr": "Une Corvette jaune file sur une bretelle de chantier, défonce les barils orange puis finit dans une autre voiture jaune.",
+  "hooks_fr": [
+   "LA CORVETTE JAUNE PASSE ? OU PAS ?",
+   "LES BARILS OU LA CORVETTE : QUI GAGNE ?",
+   "CETTE BRETELLE EN TRAVAUX, ÇA FINIT COMMENT ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   1.0,
+   15.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 13.2,
+  "title_fr": "Une Corvette jaune défonce des barils de chantier",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-ba5d2d144e": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-2d2f0fdfe4": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-3be14b9aa1": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-b6089511ec": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-e9f7a16e56": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-cf15af3c9f": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
  }
 }
