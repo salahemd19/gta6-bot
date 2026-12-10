@@ -166,7 +166,8 @@ def upload(pid, video, i_am_the_owner=False, replace=False):
     _local_credentials()
     token = yt.access_token()
     meta = {"snippet": {"title": pkg["title"], "description": pkg["description"], "tags": pkg["tags"],
-                        "categoryId": pkg["category_id"], "defaultLanguage": "en"},
+                        "categoryId": pkg["category_id"], "defaultLanguage": C.language(pid),
+                        "defaultAudioLanguage": C.language(pid)},
             "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False}}
     size = os.path.getsize(video)
     init = requests.post(yt.UPLOAD_URL + "?uploadType=resumable&part=snippet,status", json=meta, timeout=60, headers={
