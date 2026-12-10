@@ -1,9 +1,9 @@
 # VICECITY INTEL — Weekly report (2026-12-10)
 
 ## Youtube
-- Videos published in the last 7 days with data: 17
-- Median 24 h views: 93 (n=16)
-- Most viewed: GTA 6 Gameplay – Lucia Falls Off a Highway Overpass [60FPS] (1764)
+- Videos published in the last 7 days with data: 9
+- Median 24 h views: 169 (n=9)
+- Most viewed: GTA 6 Gameplay – Lucia Falls Off a Highway Overpass [60FPS] (1836)
 - Not collected: completion, rewatches
 
 ## Tiktok
@@ -13,18 +13,18 @@
 - Not collected: impressions, avg_watch_s, retention, completion, rewatches, followers_gained, followers
 
 ## Recommendations
-- [youtube] category: 'RACING & VEHICLES' (n=6, median 184) is ahead of 'VIRAL MOMENTS & CHAOS' (n=20, median 136). Give it more slots and keep measuring; this is a correlation.
-- [youtube] source_type: 'single creator' (n=11, median 207) is ahead of 'compilation of several creators' (n=24, median 129). Give it more slots and keep measuring; this is a correlation.
+- [youtube] format: 'raw' (n=5, median 979) is ahead of 'top3' (n=21, median 117). Give it more slots and keep measuring; this is a correlation.
+- [youtube] source_type: 'single creator' (n=12, median 408) is ahead of 'compilation of several creators' (n=24, median 129). Give it more slots and keep measuring; this is a correlation.
 - [youtube] weekday: 'Tuesday' (n=6, median 652) is ahead of 'Monday' (n=7, median 90). Give it more slots and keep measuring; this is a correlation.
-- [youtube] window: 'evening' (n=16, median 286) is ahead of 'outside windows' (n=20, median 100). Give it more slots and keep measuring; this is a correlation.
+- [youtube] window: 'evening' (n=17, median 288) is ahead of 'outside windows' (n=20, median 100). Give it more slots and keep measuring; this is a correlation.
 - [youtube] Possible audience fatigue on ALERTE LEONIDA: median of the last 5 is more than 30% below the 5 before.
 - [tiktok] 0 videos have a 24 h reading; 20 are needed before recommending changes.
 
 ## Experiments
 - tiktok-window: collecting (no data)
-- youtube-window: readable (evening n=16, outside windows n=20)
-- youtube-format: collecting (raw n=4, top n=4, top5 n=1, top3 n=21, top2 n=2)
-- youtube-length: collecting (under 20 s n=27)
+- youtube-window: readable (evening n=17, outside windows n=20)
+- youtube-format: readable (raw n=5, top n=4, top5 n=1, top3 n=21, top2 n=2)
+- youtube-length: collecting (under 20 s n=28)
 - hook-style: collecting (no data)
 - english-audio: collecting (no data)
 - ending-cta: collecting (no data)
