@@ -190,6 +190,26 @@ def upload(pid, video, i_am_the_owner=False, replace=False):
     return {"uploaded": True, "video_id": vid, "privacy": "private", "thumbnail": thumb}
 
 
+MAX_SOUND_PCT = 15
+
+
+def record_sound(pid, track, volume_pct, platform="youtube"):
+    """Owner rule: every post gets a sound from the platform's own library at <= 15% volume before it goes public.
+    Records which track was added (in Studio / the TikTok app); make_public refuses without it."""
+    if not track or volume_pct is None or not 0 < float(volume_pct) <= MAX_SOUND_PCT:
+        return {"recorded": False, "why": f"need a track name and a volume between 1 and {MAX_SOUND_PCT}%"}
+    f = C.folder(pid) / "platform_sound.json"
+    d = C.read(f, {}) or {}
+    d[platform] = {"track": track, "volume_pct": float(volume_pct), "at": C.now()}
+    C.save(f, d)
+    return {"recorded": True, **d[platform]}
+
+
+def sound_ok(pid, platform="youtube"):
+    s = (C.read(C.folder(pid) / "platform_sound.json", {}) or {}).get(platform)
+    return bool(s and s.get("track") and 0 < s.get("volume_pct", 0) <= MAX_SOUND_PCT)
+
+
 def make_public(pid, i_am_the_owner=False):
     """Owner-only: switch the uploaded video to public and read the status back. Google keeps API uploads from an
     unaudited project locked private; that refusal is reported, never worked around."""
@@ -200,6 +220,9 @@ def make_public(pid, i_am_the_owner=False):
         return {"public": False, "why": "pass --i-am-the-owner"}
     if p["status"] not in ("SCHEDULED", "APPROVED") or not p.get("youtube_id"):
         return {"public": False, "why": f"status {p['status']}, youtube_id {p.get('youtube_id')}"}
+    if not sound_ok(pid):
+        return {"public": False, "why": "no platform sound recorded: add a YouTube library track at <= 15% in Studio, "
+                                        "then `studio sound <id> --track NAME --volume N`"}
     sys.path.insert(0, str(C.ROOT / "bot"))
     import yt  # noqa: PLC0415
     _local_credentials()
@@ -246,7 +269,8 @@ def confirm(pid):
     public = bool(items) and items[0]["status"]["privacyStatus"] == "public"
     if public and p["status"] == "SCHEDULED":
         C.move(pid, "PUBLISHED", "confirmed public through the Data API")
-    return {"confirmed": public, "status": items[0]["status"] if items else None}
+    return {"confirmed": public, "status": items[0]["status"] if items else None,
+            "platform_sound": "ok" if sound_ok(pid) else "MISSING - owner rule broken, add it in Studio now"}
 
 
 def slug(text):

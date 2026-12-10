@@ -15,6 +15,7 @@
   python -m longform.studio package <id>                 rebuild package.json from package_meta.json (yt-package/yt-seo checks)
   python -m longform.studio approve <id>                 HUMAN step: mark a QC-passed final as approved for upload
   python -m longform.studio upload <id> --i-am-the-owner gated private upload (never scheduled)
+  python -m longform.studio sound <id> --track NAME --volume N   record the platform library sound (<= 15%); going public is refused without it
   python -m longform.studio import-analytics FILE.csv    Studio export -> long-form readings (Shorts skipped)
   python -m longform.studio dashboard                    ops/longform_studio.html + ops/studios.html
 
@@ -47,6 +48,9 @@ def main(argv=None):
     ap.add_argument("cmd")
     ap.add_argument("arg", nargs="?")
     ap.add_argument("--i-am-the-owner", action="store_true")
+    ap.add_argument("--track")
+    ap.add_argument("--volume", type=float)
+    ap.add_argument("--platform", default="youtube")
     a = ap.parse_args(argv)
     if a.cmd == "status":
         show([{k: p.get(k) for k in ("id", "title", "status", "pillar", "format")} | {"last": p["history"][-1]} for p in C.manifest()["projects"]])
@@ -113,6 +117,8 @@ def main(argv=None):
     elif a.cmd == "upload":
         ri = C.read(C.folder(a.arg) / "r" / "render.json", {})
         show(P.upload(a.arg, C.ROOT / ri.get("file", "missing.mp4"), a.i_am_the_owner))
+    elif a.cmd == "sound":
+        show(P.record_sound(a.arg, a.track, a.volume, a.platform))
     elif a.cmd == "import-analytics":
         show(A.import_studio(a.arg))
     elif a.cmd == "dashboard":

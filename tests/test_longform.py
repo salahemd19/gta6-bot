@@ -514,5 +514,20 @@ class GameplayRule(unittest.TestCase):
         self.assertIn("clip kick_y already used in lf001", problems)
         self.assertEqual(len(problems), 3)
 
+
+class PlatformSoundRule(unittest.TestCase):
+    """Owner rule: a platform library sound at <= 15% before any video goes public."""
+
+    def test_sound_is_required_and_capped(self):
+        import tempfile
+        from longform import publish as P
+        tmp = Path(tempfile.mkdtemp())
+        with mock.patch.object(C, "folder", return_value=tmp):
+            self.assertFalse(P.sound_ok("lfX"))
+            self.assertFalse(P.record_sound("lfX", "Track", 40)["recorded"])
+            self.assertFalse(P.sound_ok("lfX"))
+            self.assertTrue(P.record_sound("lfX", "Track", 12)["recorded"])
+            self.assertTrue(P.sound_ok("lfX"))
+
 if __name__ == "__main__":
     unittest.main()
