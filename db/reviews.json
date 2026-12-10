@@ -9655,5 +9655,40 @@
   "verdict": "reject",
   "reason": "Pas d'événement clair (conduite, déplacement, menu, cinématique ou contenu non retenu).",
   "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-10ed316a27": {
+  "verdict": "reject",
+  "reason": "conduite sans incident dans le port",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-c2c2bed79b": {
+  "verdict": "reject",
+  "reason": "événement mineur (personnage heurté par l'hélico), score <8, fenêtre peu claire",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-06f3cdd4b6": {
+  "verdict": "reject",
+  "reason": "personnage près d'une voiture, aucun événement",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-bc509a390f": {
+  "verdict": "reject",
+  "reason": "personnage quasi nu (nudité), pas de moment net",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-b8e2800f81": {
+  "verdict": "reject",
+  "reason": "PNJ qui marchent, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-4042fb90a6": {
+  "verdict": "reject",
+  "reason": "pas GTA 6 (avatar VTuber)",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-183f885911": {
+  "verdict": "reject",
+  "reason": "écran de stream sans jeu",
+  "by": "Cloud Claude review 2026-12-10"
  }
 }

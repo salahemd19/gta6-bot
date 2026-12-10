@@ -2531832,7 +2531832,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-10T00:45:14+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -2531878,8 +2531878,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-10T14:44:01+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-10T16:55:58+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 29.4,
@@ -2532014,7 +2532014,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-10T14:42:49+00:00",
-  "viral_potential": 7.81
+  "viral_potential": 7.81,
+  "manual_state": true
  },
  "clip_01M9EMXRRERM55A2SJWJDMA0XV": {
   "id": "clip_01M9EMXRRERM55A2SJWJDMA0XV",
@@ -2633237,7 +2633238,7 @@
   "duration": 51.3,
   "created_at": "2026-12-10T10:37:04Z",
   "discovered_at": "2026-12-10T11:14:28+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -2633268,8 +2633269,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-10T14:44:01+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-10T16:55:58+00:00",
   "seen_at": "2026-12-10T16:18:23+00:00",
   "radar": {
    "momentum": 1.5,
@@ -2633471,7 +2633472,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-10T13:51:40+00:00",
-  "viral_potential": 7.83
+  "viral_potential": 7.83,
+  "manual_state": true
  },
  "tw-FantasticHumbleClintMingLee-ydoGMjlMF1XE_5p9": {
   "id": "tw-FantasticHumbleClintMingLee-ydoGMjlMF1XE_5p9",
@@ -2633625,7 +2633627,7 @@
   "duration": 30,
   "created_at": "2026-12-07T12:22:00Z",
   "discovered_at": "2026-12-10T11:14:28+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -2633656,8 +2633658,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-10T14:44:01+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-10T16:55:58+00:00",
   "seen_at": "2026-12-10T16:18:23+00:00",
   "radar": {
    "momentum": 0.1,
@@ -2633806,7 +2633808,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-10T14:07:28+00:00",
-  "viral_potential": 7.75
+  "viral_potential": 7.75,
+  "manual_state": true
  },
  "tw-SplendidPopularHyenaRedCoat-7bGepb9utmv4CrPg": {
   "id": "tw-SplendidPopularHyenaRedCoat-7bGepb9utmv4CrPg",
@@ -2633820,7 +2633823,7 @@
   "duration": 30,
   "created_at": "2026-12-10T10:08:06Z",
   "discovered_at": "2026-12-10T11:14:29+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -2633851,8 +2633854,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-10T14:44:01+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-10T16:55:58+00:00",
   "seen_at": "2026-12-10T16:18:23+00:00",
   "radar": {
    "momentum": 2.4,
@@ -2634025,7 +2634028,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-10T13:50:51+00:00",
-  "viral_potential": 7.75
+  "viral_potential": 7.75,
+  "manual_state": true
  },
  "tw-YawningHyperRhinocerosPMSTwin-2DFf5SMfSmJSRxZa": {
   "id": "tw-YawningHyperRhinocerosPMSTwin-2DFf5SMfSmJSRxZa",
@@ -2636537,7 +2636541,7 @@
   "duration": 30,
   "created_at": "2026-12-05T14:42:57Z",
   "discovered_at": "2026-12-10T11:14:32+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -2636568,8 +2636572,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-10T14:44:01+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-10T16:55:58+00:00",
   "seen_at": "2026-12-10T16:18:23+00:00",
   "radar": {
    "momentum": 0.0,
@@ -2636708,7 +2636712,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-10T13:54:51+00:00",
-  "viral_potential": 7.52
+  "viral_potential": 7.52,
+  "manual_state": true
  },
  "tw-PeacefulExcitedTruffleMikeHogu-njauZlbFeO-eo6iL": {
   "id": "tw-PeacefulExcitedTruffleMikeHogu-njauZlbFeO-eo6iL",
@@ -2651430,7 +2651435,7 @@
   "duration": 26.4,
   "created_at": "2026-12-04T23:24:08Z",
   "discovered_at": "2026-12-10T13:49:21+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -2651461,8 +2651466,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-10T14:44:01+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-10T16:55:58+00:00",
   "seen_at": "2026-12-10T16:18:23+00:00",
   "radar": {
    "momentum": 0.1,
@@ -2651631,7 +2651636,8 @@
   },
   "analysed_at": "2026-12-10T14:34:47+00:00",
   "viral_potential": 8.34,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "tw-BlueFilthyParrot4Head-z6P9ZBK26GX4kiXq": {
   "id": "tw-BlueFilthyParrot4Head-z6P9ZBK26GX4kiXq",
@@ -2657418,7 +2657424,7 @@
   "duration": 30,
   "created_at": "2026-12-10T12:01:45Z",
   "discovered_at": "2026-12-10T13:49:23+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -2657449,8 +2657455,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-10T14:44:01+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-10T16:55:58+00:00",
   "seen_at": "2026-12-10T16:18:23+00:00",
   "radar": {
    "momentum": 0.4,
@@ -2657639,7 +2657645,8 @@
   },
   "analysed_at": "2026-12-10T14:39:27+00:00",
   "viral_potential": 7.56,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "tw-RichGleamingPoultryFeelsBadMan-KWMlmpspcHkkkkdO": {
   "id": "tw-RichGleamingPoultryFeelsBadMan-KWMlmpspcHkkkkdO",

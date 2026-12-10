@@ -1574,3 +1574,12 @@
 {"at": "2026-12-10T15:08:27+00:00", "job": "analytics_collect", "result": "ok", "detail": "100 YouTube readings; 5 new retention readings (TikTok needs a CSV import)"}
 {"at": "2026-12-10T15:09:44+00:00", "job": "music_trends", "result": "ok", "detail": "2868 songs tracked"}
 {"at": "2026-12-10T15:09:44+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
+{"at": "2026-12-10T16:54:38+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-12-10T16:56:01+00:00", "job": "reviews", "result": "ok", "detail": "7 verdicts recorded, 0 refused"}
+{"at": "2026-12-10T16:56:01+00:00", "job": "calendar", "result": "ok", "detail": "youtube 0/3 today | tiktok 0/3 today"}
+{"at": "2026-12-10T16:56:01+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled nothing; confirmed nothing"}
+{"at": "2026-12-10T16:56:01+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
+{"at": "2026-12-10T16:56:03+00:00", "job": "analytics_collect", "result": "ok", "detail": "100 YouTube readings; 5 new retention readings (TikTok needs a CSV import)"}
+{"at": "2026-12-10T16:56:03+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
+{"at": "2026-12-10T16:56:05+00:00", "job": "produce", "result": "ok", "detail": "nothing to make: pillars with an unposted video or too far ahead are paused (RACING & VEHICLES, VIRAL MOMENTS & CHAOS); approved footage only for paused pillars"}
+{"at": "2026-12-10T16:56:10+00:00", "job": "recovery", "result": "ok", "detail": "telegram.yml was failed; started again"}
