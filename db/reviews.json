@@ -8873,5 +8873,177 @@
   "verdict": "reject",
   "reason": "Pas d'événement assez fort (marche, conduite sans incident, menu, scène peu claire ou score inférieur à 8)",
   "by": "Cloud Claude review 2026-12-09"
+ },
+ "VCI-f0975900d4": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-f6d2c92cb0": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-fd84fab655": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-ac857d6399": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-ba5f6c9bee": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-3dbd0a7b43": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-e29f475792": {
+  "verdict": "keep",
+  "action_fr": "Une moto percute un camion sur l'autoroute et le pilote est projeté sur la chaussée.",
+  "hooks_fr": [
+   "LA MOTO FACE AU CAMION : QUI GAGNE ?",
+   "LE PILOTE ATTERRIT OÙ ?",
+   "CE CAMION, LA MOTO L'A VU ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   11.0,
+   20.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 14.0,
+  "title_fr": "Une moto percute un camion sur l'autoroute",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-4d8cafdc3d": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-96413db54e": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-b76ba51b1a": {
+  "verdict": "keep",
+  "action_fr": "Pris par des flics sur un balcon, le personnage saute dans un cabriolet rose garé en dessous et démarre.",
+  "hooks_fr": [
+   "LE CABRIOLET ROSE, IL ATTERRIT DEDANS ?",
+   "LES FLICS FACE AU BALCON : QUI GAGNE ?",
+   "CE SAUT DU BALCON, ÇA PASSE ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   0.4,
+   9.1
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "game",
+  "focus_x": 0.5,
+  "impact_s": 5.5,
+  "title_fr": "Il saute d'un balcon dans un cabriolet pour fuir les flics",
+  "risk": {
+   "weapons": true,
+   "gunfire": true,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-000928fe86": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-31496cab5a": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-17d5617af4": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-4eed7e038f": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-101c35b13f": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-0679ce1b85": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-f609539872": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-96c1e877bf": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-6c8ae43605": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-7d56a4d3e0": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-bc417605d3": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-de10c218aa": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-305c3cf1c1": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
+ },
+ "VCI-bbba86173c": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (>=8) ou contenu non adapté",
+  "by": "Cloud Claude review 2026-12-10"
  }
 }
