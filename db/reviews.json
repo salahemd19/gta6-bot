@@ -10205,5 +10205,177 @@
   "verdict": "reject",
   "reason": "course avec voitures, événement pas assez net (<8)",
   "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-c5ce6e6adb": {
+  "verdict": "reject",
+  "reason": "course à pied sous un pont, aucun événement",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-684c9e9c3d": {
+  "verdict": "reject",
+  "reason": "braquage avec violence sur personnes et sang",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-03e957e75f": {
+  "verdict": "reject",
+  "reason": "voiture jaune à la fourrière, pas d'événement clair",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-02cad85d66": {
+  "verdict": "reject",
+  "reason": "course de nuit sombre, illisible, nudité possible",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-3e12b6e87a": {
+  "verdict": "reject",
+  "reason": "exploration d'un appartement, aucun événement",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-e5726a7251": {
+  "verdict": "reject",
+  "reason": "toit et exploration, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-05d265d1f8": {
+  "verdict": "reject",
+  "reason": "contenu sexuel",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-d02bda3627": {
+  "verdict": "reject",
+  "reason": "accident avec sang et violence sur personnes",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-c330924c49": {
+  "verdict": "reject",
+  "reason": "fusillade dans un appartement, armes à feu",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-065c26891a": {
+  "verdict": "reject",
+  "reason": "bagarre et vol de voiture, événement faible, violence",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-c7c5327cc5": {
+  "verdict": "reject",
+  "reason": "scène de nuit sombre avec arme, peu lisible",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-fc5401d599": {
+  "verdict": "reject",
+  "reason": "scène sombre de violence sur personne, noir dans la fenêtre",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-bebc1456bd": {
+  "verdict": "reject",
+  "reason": "conduite en ville, collisions peu lisibles ; incertain",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-86028a6173": {
+  "verdict": "reject",
+  "reason": "course à pied, aucun événement",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-004f319aab": {
+  "verdict": "reject",
+  "reason": "cycliste renversé puis bagarre, violence sur personnes ; événement moyen",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-7fb08c6b48": {
+  "verdict": "reject",
+  "reason": "conduite en voiture jaune, menu téléphone, pas d'événement",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-fd0492ad12": {
+  "verdict": "reject",
+  "reason": "moto sur parking puis rooftop, pas d'événement clair",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-ab26f545f2": {
+  "verdict": "reject",
+  "reason": "chute de moto et PNJ porté, peu lisible ; incertain",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-e9105b0121": {
+  "verdict": "reject",
+  "reason": "conduite tranquille, aucun événement",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-8fab325412": {
+  "verdict": "reject",
+  "reason": "promenade dans un club, aucun événement",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-0232ad4473": {
+  "verdict": "reject",
+  "reason": "marche en extérieur, aucun événement clair",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-af7b4b9155": {
+  "verdict": "reject",
+  "reason": "course en pick-up, saut mineur, événement faible",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-4216372076": {
+  "verdict": "keep",
+  "action_fr": "Une voiture rose quitte la route, percute un camion et finit retournée sur l'herbe.",
+  "hooks_fr": [
+   "CE CAMION A FAIT QUOI À LA VOITURE ROSE ?",
+   "VOITURE ROSE OU CAMION : QUI GAGNE ?",
+   "LA ROSE FINIT OÙ APRÈS LE VIRAGE ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   2.0,
+   14.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 9.0,
+  "title_fr": "Une voiture rose se retourne près d'un camion",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-59f71fdd38": {
+  "verdict": "keep",
+  "action_fr": "Une moto rose passe devant une voiture rouge qui la percute et fait voler la motarde.",
+  "hooks_fr": [
+   "LA MOTO ROSE PASSE OÙ DEVANT LA ROUGE ?",
+   "MOTO ROSE OU VOITURE ROUGE : QUI PASSE ?",
+   "LE CONDUCTEUR ROUGE A VU QUOI ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   21.0,
+   33.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.6,
+  "impact_s": 27.5,
+  "title_fr": "Une moto percutée par une voiture rouge",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-11"
  }
 }
