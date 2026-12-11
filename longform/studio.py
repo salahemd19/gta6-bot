@@ -15,7 +15,7 @@
   python -m longform.studio package <id>                 rebuild package.json from package_meta.json (yt-package/yt-seo checks)
   python -m longform.studio approve <id>                 HUMAN step: mark a QC-passed final as approved for upload
   python -m longform.studio upload <id> --i-am-the-owner gated private upload (never scheduled)
-  python -m longform.studio sound <id> --track NAME --volume N   record the platform library sound (<= 15%); going public is refused without it
+  python -m longform.studio sound <id> --track NAME --volume N   record the platform library sound (<= 25%); going public is refused without it
   python -m longform.studio import-analytics FILE.csv    Studio export -> long-form readings (Shorts skipped)
   python -m longform.studio dashboard                    ops/longform_studio.html + ops/studios.html
 

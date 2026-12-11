@@ -524,7 +524,7 @@ class PlatformSoundRule(unittest.TestCase):
         tmp = Path(tempfile.mkdtemp())
         with mock.patch.object(C, "folder", return_value=tmp):
             self.assertFalse(P.sound_ok("lfX"))
-            self.assertFalse(P.record_sound("lfX", "Track", 40)["recorded"])
+            self.assertFalse(P.record_sound("lfX", "Track", 40)["recorded"])  # cap 25%
             self.assertFalse(P.sound_ok("lfX"))
             self.assertTrue(P.record_sound("lfX", "Track", 12)["recorded"])
             self.assertTrue(P.sound_ok("lfX"))

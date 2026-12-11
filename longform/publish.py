@@ -190,7 +190,7 @@ def upload(pid, video, i_am_the_owner=False, replace=False):
     return {"uploaded": True, "video_id": vid, "privacy": "private", "thumbnail": thumb}
 
 
-MAX_SOUND_PCT = 15
+MAX_SOUND_PCT = 25  # owner raised it from 15% on 10 Dec 2026
 
 
 def record_sound(pid, track, volume_pct, platform="youtube"):

@@ -92,6 +92,18 @@ def footage_policy(pid):
     return problems
 
 
+def platform_sound(pid):
+    """script.json "platform_sound": {"file", "track", "volume_pct"}: a YouTube Audio Library track mixed under the
+    whole video at a fixed volume. Refused (None) above the owner's cap or when the file is missing."""
+    from . import publish as P  # noqa: PLC0415
+    if not (C.folder(pid) / "script.json").exists():
+        return None
+    ps = S.load(pid).get("platform_sound")
+    if not ps or not (C.ROOT / ps.get("file", "")).exists() or not 0 < float(ps.get("volume_pct", 0)) <= P.MAX_SOUND_PCT:
+        return None
+    return ps
+
+
 def is_graphic(pid, beat):
     """A beat marked "graphic": true in script.json is meant to be a card (rules, scoreboard, end screen): its card is
     the finished visual, not a placeholder for missing footage."""
@@ -365,7 +377,13 @@ def render(pid, quality="final"):
     r = C.cfg()["render"]
     inputs = ["-i", "narration.wav"]
     fc = []
-    if BED.exists():
+    ps = platform_sound(pid)
+    if ps:  # owner rule: a platform library track at a fixed volume (<= the cap) replaces the owned bed
+        inputs += ["-stream_loop", "-1", "-i", str(C.ROOT / ps["file"])]
+        fc.append(f"[1:a]atrim=0:{total:.3f},volume={ps['volume_pct'] / 100:.3f},aformat=channel_layouts=stereo[duck]")
+        fc.append("[0:a]aformat=channel_layouts=stereo[vo]")
+        mix = ["[vo]", "[duck]"]
+    elif BED.exists():
         inputs += ["-stream_loop", "-1", "-i", str(BED)]
         fc.append(f"[1:a]atrim=0:{total:.3f},volume={r['music_db_alone']}dB,aformat=channel_layouts=stereo[bed]")
         fc.append("[0:a]aformat=channel_layouts=stereo,asplit=2[vo][key]")
@@ -375,7 +393,7 @@ def render(pid, quality="final"):
         fc.append("[0:a]aformat=channel_layouts=stereo[vo]")
         mix = ["[vo]"]
     if SFX.exists():
-        k = 1 if not BED.exists() else 2   # next input index: 0 = narration, 1 = bed (when present)
+        k = 2 if (ps or BED.exists()) else 1   # next input index: 0 = narration, 1 = bed (when present)
         for i, ch in enumerate(chapters[1:]):
             inputs += ["-i", str(SFX)]
             k += 1 if i else 0
@@ -394,7 +412,7 @@ def render(pid, quality="final"):
     edl = skills.deadair(out / "narration.srt", floor=0.6, project=pid)  # 0.6 s: long-form keeps sentence breaths
     info = {"id": pid, "at": C.now(), "file": str((out / name).relative_to(C.ROOT)), "animatic": animatic,
             "duration_s": round(total, 2), "voice_sources": sorted({tl["source"] for tl in timeline}),
-            "captions": how, "music_bed": BED.name if BED.exists() else None, "timeline": timeline,
+            "captions": how, "music_bed": (ps["track"] if ps else (BED.name if BED.exists() else None)), "platform_sound": ps, "timeline": timeline,
             "chapters": chapters, "yt_chapters": ych, "yt_edit": edl}
     C.save(out / "render.json", info)
     return info
