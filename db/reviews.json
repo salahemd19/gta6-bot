@@ -10039,5 +10039,25 @@
    "fight_or_crime": true
   },
   "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-19e393e0b5": {
+  "verdict": "reject",
+  "reason": "arrestation par des policiers, carte et écran d'arrestation ; pas de moment net",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-bc34220fe6": {
+  "verdict": "reject",
+  "reason": "moto percutée près d'un train, mais coupes et armes/flics probables, fenêtre pas nette ; dans le doute, rejet",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-88372237f0": {
+  "verdict": "reject",
+  "reason": "scène sombre et confuse, personnages au sol ; rien de lisible",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-ac2b30a660": {
+  "verdict": "reject",
+  "reason": "balade en trottinette sans incident ; rien ne se passe",
+  "by": "Cloud Claude review 2026-12-11"
  }
 }
