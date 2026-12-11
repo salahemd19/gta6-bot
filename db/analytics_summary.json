@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T18:44+00:00",
+ "generated": "2026-12-11T06:54+00:00",
  "platforms": {
   "youtube": {
    "retention_by": {
@@ -10,10 +10,10 @@
     "length": [],
     "source_type": []
    },
-   "videos": 155,
+   "videos": 156,
    "measured_24h": 37,
    "median_24h": 141,
-   "median_latest_views": 387.0,
+   "median_latest_views": 384.0,
    "median_like_rate_pct": 1.51,
    "views_per_follower_median": 4.7,
    "top_share_of_views": 0.02,
@@ -580,9 +580,17 @@
  "recent": [
   {
    "platform": "youtube",
+   "title": "GTA 6 Gameplay FR – Une Porsche rouge dérape devant un train [60FPS]",
+   "published_at": "2026-12-10T21:11:57Z",
+   "views": 195,
+   "views_24h": null,
+   "item": "vci-20261209-002031"
+  },
+  {
+   "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Un pick-up tombe à travers un pont ferroviaire [60FPS]",
    "published_at": "2026-12-09T19:46:36Z",
-   "views": 979,
+   "views": 988,
    "views_24h": 979,
    "item": "vci-20261208-215133"
   },
@@ -598,7 +606,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay – Pickup Flips Beside a Yellow Building [60FPS]",
    "published_at": "2026-12-08T20:36:38Z",
-   "views": 1165,
+   "views": 1174,
    "views_24h": 1148,
    "item": "vci-20261207-214637"
   },
@@ -606,7 +614,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay – Blue Sports Car Crashes Into a Candybox Truck [60FPS]",
    "published_at": "2026-12-08T20:35:24Z",
-   "views": 907,
+   "views": 927,
    "views_24h": 835,
    "item": "vci-20261207-211711"
   },
@@ -614,7 +622,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay – Lucia Falls Off a Highway Overpass [60FPS]",
    "published_at": "2026-12-08T20:33:55Z",
-   "views": 1836,
+   "views": 1905,
    "views_24h": 1614,
    "item": "vci-20261207-214726"
   },
@@ -622,7 +630,7 @@
    "platform": "youtube",
    "title": "GTA 6 Has 170 Animals. The Trailers Show 11 Seconds",
    "published_at": "2026-12-07T21:43:32Z",
-   "views": 22,
+   "views": 31,
    "views_24h": 7,
    "item": null
   },
@@ -702,7 +710,7 @@
    "platform": "youtube",
    "title": "LA MOTO SLALOME ENTRE LES VOITURES 😱 GTA 6 #Shorts",
    "published_at": "2026-12-03T09:34:29Z",
-   "views": 350,
+   "views": 366,
    "views_24h": 73,
    "item": "vci-20261128-191407"
   },
@@ -769,14 +777,6 @@
    "views": 131,
    "views_24h": 22,
    "item": "vci-20261127-221449"
-  },
-  {
-   "platform": "youtube",
-   "title": "L'AVION S'ÉCRASE EN PLEIN CHAMP 😱 GTA 6 #Shorts",
-   "published_at": "2026-11-30T14:05:34Z",
-   "views": 272,
-   "views_24h": 155,
-   "item": "vci-20261127-221225"
   }
  ]
 }

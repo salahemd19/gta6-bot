@@ -10059,5 +10059,151 @@
   "verdict": "reject",
   "reason": "balade en trottinette sans incident ; rien ne se passe",
   "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-01e9b91ef7": {
+  "verdict": "reject",
+  "reason": "marche et discussion, aucun événement",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-f01af8d44a": {
+  "verdict": "reject",
+  "reason": "bagarre à coups de poing sur des passants, violence sur personnes",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-3ccf60d739": {
+  "verdict": "reject",
+  "reason": "fourrière, événement faible et fenêtre sans payoff clair",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-725f9d8fb0": {
+  "verdict": "reject",
+  "reason": "enchaînement de collisions sur autoroute, fenêtre pas assez nette ; incertain",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-7529eddea6": {
+  "verdict": "reject",
+  "reason": "conversation et promenade, aucun événement",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-111434237e": {
+  "verdict": "reject",
+  "reason": "course à pied près d'un chantier, pas d'événement net",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-1c2dc2853f": {
+  "verdict": "reject",
+  "reason": "conduite et vol de véhicule sans payoff net",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-c0e0020733": {
+  "verdict": "keep",
+  "action_fr": "Une femme en robe blanche glisse du rocher et tombe dans les rapides d'une cascade.",
+  "hooks_fr": [
+   "ELLE SAUTE OU ELLE TOMBE ?",
+   "LA CASCADE : QUI VA PLONGER ?",
+   "LE ROCHER LÂCHE QUI EN PREMIER ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   1.0,
+   10.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.4,
+  "impact_s": 6.0,
+  "title_fr": "Une femme tombe d'un rocher dans une cascade",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-9c62e24cf8": {
+  "verdict": "reject",
+  "reason": "conduite sans incident",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-92cd1fcfe7": {
+  "verdict": "reject",
+  "reason": "scène de piscine, rien de nommable ; contenu suggestif",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-3fd5c55913": {
+  "verdict": "reject",
+  "reason": "bagarre sur passants autour d'une moto, violence sur personnes",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-f64ca56746": {
+  "verdict": "reject",
+  "reason": "scène sexuelle",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-adbcc5a5c8": {
+  "verdict": "reject",
+  "reason": "contenu sexuel/fétichiste",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-5a95678858": {
+  "verdict": "reject",
+  "reason": "moto percutée et piétons renversés, violence sur personnes",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-a46cb0d836": {
+  "verdict": "reject",
+  "reason": "course sur un toit de train sans payoff clair",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-42377fff13": {
+  "verdict": "reject",
+  "reason": "menu de garde-robe et marche, aucun événement",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-bccb89a1b4": {
+  "verdict": "reject",
+  "reason": "armes et passants à terre sur la plage, violence",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-f5c6afbc7b": {
+  "verdict": "reject",
+  "reason": "conduite lente, aucun événement net",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-699c387c21": {
+  "verdict": "reject",
+  "reason": "course de contre-la-montre sans incident, menus/HUD",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-2f0cbb62eb": {
+  "verdict": "reject",
+  "reason": "course sans incident",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-bc25f4494b": {
+  "verdict": "reject",
+  "reason": "boutique et voiture à l'arrêt, aucun événement",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-cd767d8dc5": {
+  "verdict": "reject",
+  "reason": "vol/chute en parachute sur la ville, écran de mort ; pas d'événement net",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-93ae266abd": {
+  "verdict": "reject",
+  "reason": "conduite de nuit à moto sans incident",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-d50520471c": {
+  "verdict": "reject",
+  "reason": "course avec voitures, événement pas assez net (<8)",
+  "by": "Cloud Claude review 2026-12-11"
  }
 }
