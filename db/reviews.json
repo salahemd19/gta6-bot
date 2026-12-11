@@ -10627,5 +10627,177 @@
   "verdict": "reject",
   "reason": "exploration d'un bâtiment, rien ne se passe",
   "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-b505f79ce8": {
+  "verdict": "reject",
+  "reason": "menu de personnalisation puis marche de nuit, aucun événement",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-6cb98f7275": {
+  "verdict": "reject",
+  "reason": "marche et visée en pleine route, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-7f182c5e44": {
+  "verdict": "reject",
+  "reason": "bagarre de rue entre PNJ, violence sur personne et payoff flou",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-0c5d4db883": {
+  "verdict": "reject",
+  "reason": "scène d'histoire (cinématique) autour d'une piscine",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-d2575f2107": {
+  "verdict": "reject",
+  "reason": "conduite sans incident visible",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-cdfc87fd33": {
+  "verdict": "reject",
+  "reason": "course sur circuit, vrille peu lisible sur les images, doute",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-46c026a109": {
+  "verdict": "reject",
+  "reason": "scène d'histoire / cinématique avec dialogues",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-b8b6593a2f": {
+  "verdict": "reject",
+  "reason": "scène d'histoire dans une bijouterie, sang visible",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-5476388e36": {
+  "verdict": "reject",
+  "reason": "conduite de nuit sans événement",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-b913c08ce1": {
+  "verdict": "reject",
+  "reason": "conduite de nuit sans événement net",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-7570875f70": {
+  "verdict": "reject",
+  "reason": "marche et feu mineur, fin de vidéo avec écran de fin",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-7870e8c505": {
+  "verdict": "reject",
+  "reason": "cinématique de dialogue puis menu",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-338d96d559": {
+  "verdict": "reject",
+  "reason": "moto de nuit puis marche, rien de net",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-ba4f4641d9": {
+  "verdict": "reject",
+  "reason": "interaction avec PNJ sans payoff clair",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-e9e905fe51": {
+  "verdict": "keep",
+  "action_fr": "Un motard est projeté par-dessus des voitures sur un carrefour et atterrit dans l'herbe.",
+  "hooks_fr": [
+   "LA MOTO PASSE OÙ APRÈS LE CARREFOUR ?",
+   "LE MOTARD VA FINIR OÙ ?",
+   "CETTE MOTO EN ROUTE : PASSE OU CASSE ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   7.0,
+   17.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 10.0,
+  "title_fr": "Un motard est projeté par-dessus des voitures",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-9c39d70f06": {
+  "verdict": "reject",
+  "reason": "violence sur un animal dans un appartement",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-f66171c3a7": {
+  "verdict": "reject",
+  "reason": "carambolage déjà en cours, début et fin flous, doute",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-690367a261": {
+  "verdict": "reject",
+  "reason": "marche et PNJ renversés, pas d'événement net",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-154d8f985b": {
+  "verdict": "reject",
+  "reason": "chute de toit puis écran de mort, événement de force 7 max",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-cbf355f311": {
+  "verdict": "reject",
+  "reason": "vélo en ville, rien de marquant",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-201ada7c83": {
+  "verdict": "reject",
+  "reason": "conduite sur autoroute, collision peu lisible",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-3f0fb567d6": {
+  "verdict": "keep",
+  "action_fr": "Un quad dégringole le flanc d'une montagne dans la brume en faisant des tonneaux.",
+  "hooks_fr": [
+   "LE QUAD VA ATTERRIR OÙ ?",
+   "QUI GAGNE : LE QUAD OU LA MONTAGNE ?",
+   "CETTE DESCENTE DE QUAD FINIT COMMENT ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   8.5,
+   24.0
+  ],
+  "clean": false,
+  "captions": true,
+  "voice": "streamer",
+  "focus_x": 0.55,
+  "impact_s": 12.5,
+  "title_fr": "Un quad dégringole une montagne dans la brume",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-a1e3497249": {
+  "verdict": "reject",
+  "reason": "parachute puis marche, rien de net",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-51bbd37a35": {
+  "verdict": "reject",
+  "reason": "marche sur un chantier portuaire, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-11"
  }
 }
