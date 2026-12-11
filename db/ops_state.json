@@ -2,25 +2,25 @@
  "jobs": {
   "approvals": {
    "failures": 0,
-   "last_ok": "2026-12-11T00:24:02+00:00",
+   "last_ok": "2026-12-11T03:00:30+00:00",
    "result": "no new decision",
    "error": null
   },
   "produce": {
-   "failures": 1,
+   "failures": 2,
    "last_ok": "2026-12-10T20:43:36+00:00",
    "result": "failed",
-   "error": "vci-20261211-002527 failed quality control"
+   "error": "vci-20261211-030203 failed quality control"
   },
   "calendar": {
    "failures": 0,
-   "last_ok": "2026-12-11T00:25:16+00:00",
+   "last_ok": "2026-12-11T03:01:53+00:00",
    "result": "youtube 0/3 today | tiktok 0/3 today",
    "error": null
   },
   "analytics_collect": {
    "failures": 0,
-   "last_ok": "2026-12-11T00:25:18+00:00",
+   "last_ok": "2026-12-11T03:01:55+00:00",
    "result": "99 YouTube readings; 7 new retention readings (TikTok needs a CSV import)",
    "error": null
   },
@@ -32,26 +32,26 @@
   },
   "reviews": {
    "failures": 0,
-   "last_ok": "2026-12-11T00:25:16+00:00",
-   "result": "no new verdict",
+   "last_ok": "2026-12-11T03:01:53+00:00",
+   "result": "24 verdicts recorded, 0 refused",
    "error": null
   },
   "post_buffer": {
    "failures": 0,
-   "last_ok": "2026-12-11T00:25:16+00:00",
+   "last_ok": "2026-12-11T03:01:53+00:00",
    "result": "scheduled nothing; confirmed nothing",
    "error": null
   },
   "verify_youtube": {
    "failures": 0,
-   "last_ok": "2026-12-11T00:25:16+00:00",
+   "last_ok": "2026-12-11T03:01:53+00:00",
    "result": "nothing to verify",
    "error": null
   },
   "monitor": {
    "failures": 0,
-   "last_ok": "2026-12-11T00:25:19+00:00",
-   "result": "2 checks; alerts: none; unexpected state changes: 0",
+   "last_ok": "2026-12-11T03:01:55+00:00",
+   "result": "0 checks; alerts: none; unexpected state changes: 0",
    "error": null
   },
   "music_trends": {
@@ -66,32 +66,34 @@
    "name": "Discovery radar",
    "health": "ok",
    "age_h": 0.6,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/48676173333"
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/48697991139"
   },
   "engine.yml": {
    "name": "Ingest and analysis",
    "health": "ok",
-   "age_h": 1.0,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/48672112560"
+   "age_h": 1.4,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/48691646085"
   },
   "backup.yml": {
    "name": "Database backup",
    "health": "ok",
-   "age_h": 19.5,
+   "age_h": 22.1,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/48475493034"
   },
   "post.yml": {
    "name": "Publisher",
    "health": "ok",
-   "age_h": 1.1,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/48671445396"
+   "age_h": 0.2,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/48701472756"
   },
   "telegram.yml": {
    "name": "Telegram approvals",
    "health": "ok",
-   "age_h": 0.2,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/48680125314"
+   "age_h": 1.0,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/48695276731"
   }
  },
- "alerts": []
+ "alerts": [
+  "Job produce: vci-20261211-030203 failed quality control"
+ ]
 }
