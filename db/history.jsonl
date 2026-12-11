@@ -53533,3 +53533,25 @@
 {"at": "2026-12-11T16:27:21+00:00", "id": "VCI-3d8496d0be", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 6.67], "suggested_hook": ["", "ILS ONT FAIT ÇA SUR GTA 6"], "suggested_title": ["", "Ils ont fait ça sur gta 6 😱 (@yann)"]}, "note": "sync"}
 {"at": "2026-12-11T16:27:21+00:00", "id": "VCI-dd153ea3de", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
 {"at": "2026-12-11T16:27:21+00:00", "id": "VCI-1da99b8a90", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
+{"at": "2026-12-11T16:52:03+00:00", "id": "VCI-33f351be3d", "by": "review", "changes": {"status": ["analysed", "rejected_review"], "state": ["active", "rejected"], "manual_state": [null, true]}, "note": "Scène d'appartement en sous-vêtements, sans événement (contenu suggestif) ; puis conduite sans incident."}
+{"at": "2026-12-11T16:52:03+00:00", "id": "VCI-8a455d4114", "by": "review", "changes": {"status": ["analysed", "rejected_review"], "state": ["active", "rejected"], "manual_state": [null, true]}, "note": "Séance de sport puis voiture qui roule et quitte la route sur l'herbe sans événement clair ni impact."}
+{"at": "2026-12-11T16:52:03+00:00", "id": "VCI-8c83fe9e17", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-11T16:52:03+00:00", "id": "VCI-2cee5d6993", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-11T16:52:03+00:00", "id": "VCI-c67cc93d70", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-11T16:52:03+00:00", "id": "VCI-6a1a724e85", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-11T16:52:03+00:00", "id": "VCI-49480b9f6e", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-11T16:52:03+00:00", "id": "VCI-a80e8056fe", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-11T16:52:03+00:00", "id": "VCI-ab75aeea28", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-11T16:52:03+00:00", "id": "VCI-8ad4f26c95", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-11T16:52:03+00:00", "id": "VCI-95e121ba7f", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-11T16:52:03+00:00", "id": "VCI-59ed0cd0c4", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-11T16:52:03+00:00", "id": "VCI-e35ab870a3", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-11T16:52:03+00:00", "id": "VCI-977c4a6bde", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-11T16:52:03+00:00", "id": "VCI-dac6fe7be0", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-11T16:52:03+00:00", "id": "VCI-5e465b4a71", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-11T16:52:03+00:00", "id": "VCI-09f185b928", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-11T16:52:03+00:00", "id": "VCI-aa280117ea", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-11T16:52:03+00:00", "id": "VCI-1ae208bd67", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-11T16:52:03+00:00", "id": "VCI-9a02d6ee91", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-11T16:52:03+00:00", "id": "VCI-00f1f034d5", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-11T16:52:03+00:00", "id": "VCI-609901cdc7", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}

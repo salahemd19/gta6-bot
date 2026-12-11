@@ -10497,5 +10497,15 @@
   "verdict": "reject",
   "reason": "Exploration d'une grotte et nage, aucun événement net.",
   "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-33f351be3d": {
+  "verdict": "reject",
+  "reason": "Scène d'appartement en sous-vêtements, sans événement (contenu suggestif) ; puis conduite sans incident.",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-8a455d4114": {
+  "verdict": "reject",
+  "reason": "Séance de sport puis voiture qui roule et quitte la route sur l'herbe sans événement clair ni impact.",
+  "by": "Cloud Claude review 2026-12-11"
  }
 }
