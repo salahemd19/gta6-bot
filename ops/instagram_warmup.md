@@ -1,0 +1,76 @@
+# Instagram warm-up - @vicecity_intel1
+
+Account created 11 Dec 2026. Profile is done (logo, name "VICECITY INTEL | GTA 6 FR", French bio, Creator account,
+category "Création de vidéos de gaming"). The owner still has to add the website link (YouTube channel) and turn on
+two-factor authentication from the phone app; Instagram only allows the link from mobile.
+
+Warming a new account is COMMUNITY ADVICE (UNVERIFIED): Instagram has never confirmed a "warm-up" rule. What Instagram
+does confirm is that it limits accounts whose activity looks automated or spammy. So the plan below is about behaving
+like a real fan of the niche, slowly, not about tricks.
+
+**First Reel: not before Day 8 (18 Dec 2026).** Then one Reel a day for the first week, two a day after that.
+
+---
+
+## Prompt to give Claude in Chrome (one session per day, Day 1 to Day 7)
+
+Copy everything between the lines into Claude in Chrome. Change only the day number.
+
+---
+
+You are warming up the brand-new Instagram account @vicecity_intel1 (VICECITY INTEL, French GTA 6 gameplay Reels).
+Today is **Day N** of 7. Work in Chrome on instagram.com, already signed in as vicecity_intel1.
+
+Before anything else: check the account shown at the bottom left is vicecity_intel1. If it is the owner's personal
+account (salahmd19) or anything else, STOP and tell me. Never switch, log in or log out yourself.
+
+**Goal:** make Instagram understand this account is about GTA 6 / GTA / gaming in French, by behaving like a real fan.
+Slow and human. One session of 20 to 30 minutes.
+
+**Today's limits (never go above them, it is fine to do less):**
+
+| Day | Follows | Likes | Comments | Saves | Reels watched | Stories viewed |
+|---|---|---|---|---|---|---|
+| 1-2 | 5 | 20 | 0 | 5 | 20 | 10 |
+| 3-4 | 10 | 35 | 3 | 8 | 30 | 15 |
+| 5-7 | 15 | 50 | 5 | 10 | 40 | 20 |
+
+**What to do, in this order:**
+1. Open Reels and search: `GTA 6`, `GTA 6 FR`, `GTA VI gameplay`, `Vice City`, `Rockstar Games`, `GTA 6 Leonida`.
+   Watch Reels to the end (at least 10 to 20 seconds each, never skip after 1 second). Like the good ones, save a few.
+   Skip anything off-topic quickly; that teaches the feed too.
+2. Follow only real accounts in the niche: French GTA / gaming creators, GTA news pages, Rockstar Games official.
+   Prefer active accounts with real comments. Never follow big unrelated accounts, giveaway pages or "follow back"
+   pages.
+3. Comments (from Day 3): short, specific, in French, about the actual video, like a fan would write
+   ("La physique de la voiture sur le pont, c'est fou", "Ça me rappelle Vice City 2002"). Never generic ("nice",
+   "🔥🔥"), never a link, never "check my page", never the same comment twice.
+4. View a few Stories of the accounts you followed. React to one or two with an emoji at most.
+5. Explore tab: scroll it once at the end and note how much of it is now GTA / gaming.
+
+**Pace:** wait 5 to 20 seconds between actions, vary it, never do a burst of likes or follows in a row. Mix watching,
+liking and scrolling.
+
+**Never do:**
+- post anything (Reel, photo, Story) before Day 8, even if asked by a page or a popup;
+- send DMs, accept message requests, click links in DMs or comments;
+- use follow/unfollow tricks, mass-like hashtags, or any "growth" service or app;
+- change the profile, the bio, the password or any setting;
+- enter a password or a verification code. If Instagram asks for one, shows a CAPTCHA, a "We restrict certain
+  activity" or "Action blocked" message, STOP at once, do nothing else, and tell me.
+
+**At the end, report to me in five lines:** accounts followed (names), counts of likes / comments / saves, the
+comments you wrote, what the Explore tab shows now, and any warning Instagram showed.
+
+---
+
+## From Day 8: posting
+
+- Day 8: first Reel. Use the strongest approved Short not yet on Instagram, French caption from the manifest, credit
+  the creator, 3 to 5 hashtags (`#GTA6 #GTA6FR #GTA6Gameplay #GrandTheftAuto6 #ViceCity`).
+- Add an Instagram library sound at 25% volume or lower before publishing, every time (same rule as TikTok/YouTube).
+- Only real gameplay clips, never reused across videos.
+- Days 8-14: one Reel a day, plus 10 minutes of the warm-up routine above (Day 5-7 limits) before posting, and reply to
+  every comment in the first hour.
+- From Day 15: two Reels a day, at the slots that Instagram Insights shows as best.
+- Nothing is posted without the owner's approval in chat, as on the other platforms.
