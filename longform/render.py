@@ -418,6 +418,29 @@ def render(pid, quality="final"):
     return info
 
 
+def finish_capclip(pid, export):
+    """Owner rule (11 Dec 2026): no long video is published without a pro montage edit in CapClip. CapClip exports by
+    recording its canvas in real time (MediaRecorder, variable frame rate, webm or mp4), so the export is conformed here
+    to 1920x1080, constant 30 fps, H.264 + AAC 48 kHz at -14 LUFS, recorded as the project's final, then QC runs."""
+    out = rdir(pid)
+    src = Path(export)
+    if not src.exists():
+        return {"finished": False, "why": f"no such export: {src}"}
+    info = C.read(out / "render.json")
+    r = C.cfg()["render"]
+    dst = out / f"{pid}_final_capclip.mp4"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(src),
+                    "-vf", "scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2,fps=30,format=yuv420p",
+                    "-af", f"loudnorm=I={r['loudness_i']}:TP={r['loudness_tp']}:LRA=11,aresample=48000",
+                    "-c:v", "libx264", "-preset", "slow", "-crf", "18", "-r", "30", "-c:a", "aac", "-b:a", "320k",
+                    "-movflags", "+faststart", str(dst)], check=True)
+    dur = float(_probe(dst).get("format", {}).get("duration", 0))
+    info.update(file=str(dst.relative_to(C.ROOT)), duration_s=round(dur, 2), animatic=False,
+                edited_in="capclip", capclip_export=str(src), capclip_at=C.now())
+    C.save(out / "render.json", info)
+    return {"finished": True, "file": info["file"], "qc": qc(pid)}
+
+
 def qc(pid):
     out = rdir(pid)
     info = C.read(out / "render.json")
@@ -449,6 +472,7 @@ def qc(pid):
         "chapters_valid": (info.get("yt_chapters") or {}).get("valid", False) or len(info["chapters"]) >= 3}
     policy = footage_policy(pid)
     checks["real_gameplay_only"] = not policy
+    checks["edited_in_capclip"] = info.get("edited_in") == "capclip"
     res = {"at": C.now(), "file": info["file"], "duration_s": round(dur, 2), "integrated_lufs": float(I[-1]) if I else None,
            "true_peak_dbfs": float(peak[-1]) if peak else None, "black_segments": blacks, "checks": checks,
            "footage_problems": policy,

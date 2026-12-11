@@ -16,6 +16,7 @@
   python -m longform.studio approve <id>                 HUMAN step: mark a QC-passed final as approved for upload
   python -m longform.studio upload <id> --i-am-the-owner gated private upload (never scheduled)
   python -m longform.studio sound <id> --track NAME --volume N   record the platform library sound (<= 25%); going public is refused without it
+  python -m longform.studio finish <id> --export FILE   conform the CapClip montage export into the final and run QC (required before upload)
   python -m longform.studio import-analytics FILE.csv    Studio export -> long-form readings (Shorts skipped)
   python -m longform.studio dashboard                    ops/longform_studio.html + ops/studios.html
 
@@ -49,6 +50,7 @@ def main(argv=None):
     ap.add_argument("arg", nargs="?")
     ap.add_argument("--i-am-the-owner", action="store_true")
     ap.add_argument("--track")
+    ap.add_argument("--export", help="CapClip export file for `finish`")
     ap.add_argument("--volume", type=float)
     ap.add_argument("--platform", default="youtube")
     a = ap.parse_args(argv)
@@ -117,6 +119,8 @@ def main(argv=None):
     elif a.cmd == "upload":
         ri = C.read(C.folder(a.arg) / "r" / "render.json", {})
         show(P.upload(a.arg, C.ROOT / ri.get("file", "missing.mp4"), a.i_am_the_owner))
+    elif a.cmd == "finish":
+        show(R.finish_capclip(a.arg, a.export))
     elif a.cmd == "sound":
         show(P.record_sound(a.arg, a.track, a.volume, a.platform))
     elif a.cmd == "import-analytics":

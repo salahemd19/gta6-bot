@@ -19,6 +19,7 @@ re-reviewed. Media and sheets live under db/longform/library/ (gitignored); libr
 """
 import json
 import math
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -68,7 +69,7 @@ def creator_bonus(r):
     return round(-3 + 6 * rate, 2) if r["judged"] >= 3 else round(3 * rate - 0.5, 2)
 
 
-def candidates(n=20):
+def candidates(n=20, pattern=None):
     """Unseen clips ranked by value: Short-Form keeps first, then views, radar priority and the creator's track record
     here. Read-only on Short-Form data."""
     f, lib = cfg(), load()["clips"]
@@ -81,6 +82,8 @@ def candidates(n=20):
             continue
         if rec.get("authenticity") == "not_gta6" or rec.get("duplicate_of") or rec.get("state") == "duplicated":
             continue
+        if pattern and not re.search(pattern, rec.get("title") or "", re.I):
+            continue  # topic harvest: only clips whose title names the subject
         rv = revs.get(rec.get("content_id"), {})
         if rv.get("verdict") == "reject":
             continue
@@ -298,10 +301,10 @@ def sheet(path, cid, rec, metrics, cols=4, rows=3):
 
 
 # ---------------------------------------------------------------- harvest / review / supply
-def harvest(n=20, fetch_remote=True):
+def harvest(n=20, fetch_remote=True, pattern=None):
     lib = load()
     done = {"kept_for_review": 0, "rejected_quality": 0, "fetch_failed": 0}
-    for value, rec, rv, local in candidates(n):
+    for value, rec, rv, local in candidates(n, pattern):
         if not local and not fetch_remote:
             continue
         cid = rec["id"]
