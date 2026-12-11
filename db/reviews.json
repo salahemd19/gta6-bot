@@ -10377,5 +10377,125 @@
    "fight_or_crime": false
   },
   "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-6ddfba6009": {
+  "verdict": "reject",
+  "reason": "Marche sur la plage avec une trottinette, aucun événement visible.",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-7b40f0d25a": {
+  "verdict": "reject",
+  "reason": "Scène de club / cinématique, contenu suggestif, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-d4205d5422": {
+  "verdict": "reject",
+  "reason": "Incendie et écran de mort, suite d'événements peu lisible, pas de moment net sur une fenêtre ininterrompue.",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-b50adb4ec6": {
+  "verdict": "reject",
+  "reason": "Discussion et marche avec PNJ en bikini, aucun événement.",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-515ef31b84": {
+  "verdict": "reject",
+  "reason": "Trottinette en ville, carte ouverte, aucun événement.",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-f793d14d3e": {
+  "verdict": "reject",
+  "reason": "Conduite normale d'une voiture rouge, pas d'événement net.",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-0745755721": {
+  "verdict": "reject",
+  "reason": "Conduite de nuit puis mission, pas d'événement clair dans la fenêtre.",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-05efb07b41": {
+  "verdict": "reject",
+  "reason": "Conduite, flash blanc, entrée dans un bâtiment, rien de net.",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-6cc015b41f": {
+  "verdict": "reject",
+  "reason": "Moto puis course à pied, rien qui paie dans la fenêtre.",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-da8ab5f0bc": {
+  "verdict": "reject",
+  "reason": "Marche avec un chien, motos au loin, aucun événement fort.",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-76cdbc117b": {
+  "verdict": "reject",
+  "reason": "Fuite à pied dans un quartier, pas d'événement clair.",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-181575df8a": {
+  "verdict": "reject",
+  "reason": "Cinématique sur un yacht, pas du gameplay.",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-568b8a685c": {
+  "verdict": "reject",
+  "reason": "Conduite dans la campagne puis eau, menu carte, pas d'événement fort.",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-a6177eb0e2": {
+  "verdict": "reject",
+  "reason": "Jet-ski puis cinématique, pas un moment continu.",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-19be122854": {
+  "verdict": "reject",
+  "reason": "Trop sombre, personnage accroupi, pas d'événement lisible.",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-69b95beeaa": {
+  "verdict": "reject",
+  "reason": "Chute de moto possible mais coupures entre les images, moment non vérifiable, score moins de 8.",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-4637ed9fda": {
+  "verdict": "reject",
+  "reason": "Salle de sport et dialogues, aucun événement.",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-2b0df4b885": {
+  "verdict": "reject",
+  "reason": "Conduite sans incident.",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-b49ddcf16f": {
+  "verdict": "reject",
+  "reason": "Poursuite à pied, aucun moment net, escalade de murs sans payoff clair.",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-1afbee5f62": {
+  "verdict": "reject",
+  "reason": "Scène de bagarre avec arme et sang, risque élevé et moment peu clair.",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-27510a5f7d": {
+  "verdict": "reject",
+  "reason": "Oeuf de Pâques au sommet d'une tour, mais payoff espacé et score moins de 8 par prudence.",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-47f4151141": {
+  "verdict": "reject",
+  "reason": "Cambriolage dans une bijouterie, aucun événement net, plus de menu.",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-d9a4060b82": {
+  "verdict": "reject",
+  "reason": "Conduite en 4x4 dans un marais, aucun événement net.",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-498518417d": {
+  "verdict": "reject",
+  "reason": "Exploration d'une grotte et nage, aucun événement net.",
+  "by": "Cloud Claude review 2026-12-11"
  }
 }
