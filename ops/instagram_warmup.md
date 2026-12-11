@@ -82,3 +82,7 @@ comments you wrote, what the Explore tab shows now, and any warning Instagram sh
 | Day | Date | Follows | Likes | Saves | Comments | Reels watched | Stories | Explore | Warnings |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | 11 Dec 2026 | 5: ryansaiib, looky_x, elysia.vi, phyzikk, rockstargames | 13 | 4 | 0 | ~19 | ~8 | about 1 tile in 4 is GTA, rest generic French | none |
+| 1b (extra, owner asked "deeper") | 11 Dec 2026 | +4: fauxfilou, rimkuus13_, somallaury, gta6france1 (total 9) | +11 (total ~24) | +3 (total 7) | 3, in French, on fauxfilou, rimkuus13_, gta6france1 | ~15 more, Reels feed now mostly GTA | ~6 | about half the tiles now GTA / gaming | none |
+
+Day 1 + extra reached the Day 3-4 level. Do not raise it again tomorrow: Day 2 stays at most 10 follows / 35 likes /
+3 comments.
