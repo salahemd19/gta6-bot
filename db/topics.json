@@ -1,17 +1,13 @@
 {
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 10,
-  "previous_24h": 13,
-  "news_24h": 16,
+  "last_24h": 9,
+  "previous_24h": 14,
+  "news_24h": 18,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
     "url": "https://kick.com/f8taljay/clips/clip_01M8C286HFJG889Z9208RYTVDF"
-   },
-   {
-    "title": "salut // DECOUVERTE GTA6 JE SUIS AU TOUT DEBUT ET CEST TRES COOL ET JAI JAMAIS JOUE A GTA QUASIMENT DE MA VIE",
-    "url": "https://www.twitch.tv/etoiles/clip/DifficultCoweringBisonKlappa-Boml2kuUJCPkqGfw"
    },
    {
     "title": "🌴 GTA 6 Easter eggs!🌴 |!youtube |🌙Afternoon Gaming🌙|",
@@ -24,27 +20,23 @@
    {
     "title": "secreto en el striming ",
     "url": "https://kick.com/elgordobarreiro/clips/clip_01M9JQPTQ3XR2224GMRSN63G9N"
+   },
+   {
+    "title": "secret sofa",
+    "url": "https://kick.com/denofwarrior/clips/clip_01M9JVQ4127BMTDG7JNXRK9GYG"
    }
   ],
-  "trend": 0.79
+  "trend": 0.67
  },
  "races": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 6,
-  "previous_24h": 4,
+  "last_24h": 5,
+  "previous_24h": 6,
   "news_24h": 0,
   "examples": [
    {
-    "title": "UNA CARRERA??? adiós a mi camioneta",
-    "url": "https://kick.com/xaventos/clips/clip_01M9GVZ1QVVKFE64STTFFVBSJY"
-   },
-   {
     "title": "course de voiture",
     "url": "https://www.twitch.tv/cissouryne/clip/SarcasticBumblingAsparagusMingLee-E2xc1hXhNV5G5MV6"
-   },
-   {
-    "title": "course de steski",
-    "url": "https://www.twitch.tv/cissouryne/clip/GentleEnergeticWatercressBrokeBack-FN_RVmy9hA4-_kf8"
    },
    {
     "title": "La journée des courses",
@@ -53,28 +45,24 @@
    {
     "title": "race me!",
     "url": "https://kick.com/dlit-entertainment/clips/clip_01M9J3Q3TPEWJ7ZTRQ5J6TQDNB"
+   },
+   {
+    "title": "race",
+    "url": "https://kick.com/demonhunter98/clips/clip_01M9JBFG6GJ8V7ARPMMB8HPB4M"
+   },
+   {
+    "title": "BACK 2 BACK RACE DUBS (GTA VI)",
+    "url": "https://kick.com/ilyjye/clips/clip_01M9KE7EFZWW9XX7VA2CQFNDYJ"
    }
   ],
-  "trend": 1.4
+  "trend": 0.86
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 23,
-  "previous_24h": 19,
-  "news_24h": 3,
+  "last_24h": 21,
+  "previous_24h": 22,
+  "news_24h": 4,
   "examples": [
-   {
-    "title": "bike",
-    "url": "https://kick.com/tnickelss1/clips/clip_01M9GX9RZNTJN2M6PF3HKBDHWC"
-   },
-   {
-    "title": "faut que je garde la voiture en bonne sante",
-    "url": "https://www.twitch.tv/kandicabri/clip/SpookyDullEagleDuDudu-C7jo5ZC4HR9Jk-LV"
-   },
-   {
-    "title": "On récupère la voiture à la fourrière.... ou pas !",
-    "url": "https://www.twitch.tv/cissouryne/clip/MuddyLitigiousSaladJKanStyle-j6H6h3NMiSFDnEBI"
-   },
    {
     "title": "course de voiture",
     "url": "https://www.twitch.tv/cissouryne/clip/SarcasticBumblingAsparagusMingLee-E2xc1hXhNV5G5MV6"
@@ -82,13 +70,25 @@
    {
     "title": "cllr moto",
     "url": "https://kick.com/luanz7/clips/clip_01M9H4KSTQACC73T1CWR5KJET7"
+   },
+   {
+    "title": "plane ",
+    "url": "https://kick.com/javiiriivera/clips/clip_01M9H403Z7X48C8E2FX49A33E8"
+   },
+   {
+    "title": "Ma voiture a vrillé 3 fois en l'air",
+    "url": "https://www.twitch.tv/mrs_sweetness/clip/EagerTransparentCaribouBudStar-5WzhdZQ1bTUhMmA9"
+   },
+   {
+    "title": "La moto",
+    "url": "https://kick.com/babyrandyrd/clips/clip_01M9HCCNWYM3V8B33B1DA9BB7A"
    }
   ],
-  "trend": 1.2
+  "trend": 0.96
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
-  "last_24h": 7,
+  "last_24h": 9,
   "previous_24h": 8,
   "news_24h": 3,
   "examples": [
@@ -113,12 +113,12 @@
     "url": "https://kick.com/mrmadlive/clips/clip_01M9K4A5CN1ZAT41TH84G5M1JS"
    }
   ],
-  "trend": 0.89
+  "trend": 1.11
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 59,
-  "previous_24h": 105,
+  "last_24h": 67,
+  "previous_24h": 102,
   "news_24h": 0,
   "examples": [
    {
@@ -138,22 +138,18 @@
     "url": "https://kick.com/rovyii/clips/clip_01M9GYM1FB71T2JWHQX9KX44FH"
    },
    {
-    "title": "PRIMER JOYERÍA ATRACADA 😂",
-    "url": "https://kick.com/rodriaok/clips/clip_01M9GWBCTA826RKRAX02HBKS9W"
+    "title": "mdrrr",
+    "url": "https://kick.com/jolavanille/clips/clip_01M9H5F7A8BREJN7Z5KMAREY2W"
    }
   ],
-  "trend": 0.57
+  "trend": 0.66
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 22,
-  "previous_24h": 34,
-  "news_24h": 1,
+  "last_24h": 21,
+  "previous_24h": 37,
+  "news_24h": 2,
   "examples": [
-   {
-    "title": "insane views",
-    "url": "https://www.twitch.tv/shroud/clip/FurtiveDignifiedQuailNerfBlueBlaster-0XDDrel_6T68viSW"
-   },
    {
     "title": "a road rage pt 2",
     "url": "https://kick.com/saudijaetv/clips/clip_01M9HDXG1R9P709K856NFW4SE5"
@@ -169,57 +165,49 @@
    {
     "title": "😱🚔 ATAQUE A LA POLICÍA | GTA IV EN DIRECTO",
     "url": "https://kick.com/a7zelz/clips/clip_01M9HMX7B1E20VDMNDXQ9HR9F1"
+   },
+   {
+    "title": "omg how and why did that happen what the helly what a surprise wow",
+    "url": "https://www.twitch.tv/peraltas_place/clip/ArtisticSweetPancakeTheTarFu-16PloYmoxVDlrtH6"
    }
   ],
-  "trend": 0.66
+  "trend": 0.58
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 9,
-  "previous_24h": 17,
-  "news_24h": 2,
+  "last_24h": 8,
+  "previous_24h": 19,
+  "news_24h": 5,
   "examples": [
    {
     "title": "los NPC de GTA 6 te tienden trampas. ",
     "url": "https://kick.com/rdjohanx/clips/clip_01M8C2APVZW9E7ABRK4PD819X3"
    },
    {
-    "title": "sinirlenen npc",
-    "url": "https://kick.com/trinkles/clips/clip_01M9GYGK43ZBXREHHP0AHYPMDE"
-   },
-   {
     "title": "npc vengativo ",
     "url": "https://kick.com/mrfrancis1/clips/clip_01M9J2JRGVRVWYPP2195XS3GJN"
    },
    {
-    "title": "Ragebait-Köpper vom NPC",
-    "url": "https://www.twitch.tv/hannahxlea/clip/BreakableFantasticNeanderthalCclamChamp-KBTXYkrxCAe6c_TD"
-   },
-   {
     "title": "Ogabaddest says GTA npcs are wild",
     "url": "https://kick.com/ogabaddest/clips/clip_01M9JJR7BBNRTYJ3F5YC05V3Z5"
+   },
+   {
+    "title": "alligator attack",
+    "url": "https://www.twitch.tv/emilycc/clip/CleanFriendlyChipmunkPlanking-iiPlSavjANLVWNZp"
+   },
+   {
+    "title": "FatihMic Npc ye kürekle saldırıyor",
+    "url": "https://kick.com/fatihmic/clips/clip_01M9K9BAR4HATYRF6FK6BPST1E"
    }
   ],
-  "trend": 0.56
+  "trend": 0.45
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 17,
-  "previous_24h": 29,
+  "last_24h": 13,
+  "previous_24h": 33,
   "news_24h": 5,
   "examples": [
-   {
-    "title": "GTA VI: Cartel Bank Heist ",
-    "url": "https://kick.com/twitchpleaze/clips/clip_01M9GRTYY65Q7K5GWR7CB09N2W"
-   },
-   {
-    "title": "cheat",
-    "url": "https://kick.com/gattouz0/clips/clip_01M9GXYNC73MGC6PFM49BVS3ED"
-   },
-   {
-    "title": "De l'argent facile",
-    "url": "https://www.twitch.tv/juliettearz/clip/GlamorousUninterestedAppleThunBeast-yFIe90Dv70bQpZvQ"
-   },
    {
     "title": "NERDS+FAME+ HOES=MONEY",
     "url": "https://kick.com/treyunlimitedtv/clips/clip_01M9HE29X0BS01WNJ90F46F5TP"
@@ -227,15 +215,27 @@
    {
     "title": "GTA 6 [FIRST BANK HEIST]",
     "url": "https://kick.com/kelechiflaunt/clips/clip_01M9HC1FVAC717WGCETDETQ9NP"
+   },
+   {
+    "title": "GTA 6 [FIRST BANK HEIST]",
+    "url": "https://kick.com/kelechiflaunt/clips/clip_01M9HB4TR7BSD77R10XV2H53PC"
+   },
+   {
+    "title": "GTA 6 W MJ [FIRST BANK HEIST]",
+    "url": "https://kick.com/kelechiflaunt/clips/clip_01M9HAZ47XS6MH8HNPWG0TCPYX"
+   },
+   {
+    "title": "GTA 6 W MJ [FIRST BANK HEIST]",
+    "url": "https://kick.com/kelechiflaunt/clips/clip_01M9HAEQBWKGS9Q8RJNKNJ0Z8S"
    }
   ],
-  "trend": 0.6
+  "trend": 0.41
  },
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 15,
+  "last_24h": 17,
   "previous_24h": 31,
-  "news_24h": 0,
+  "news_24h": 1,
   "examples": [
    {
     "title": "DeenTheGreat crash out 3 stars",
@@ -258,7 +258,7 @@
     "url": "https://www.twitch.tv/pieface23/clip/FriendlyPowerfulSandstormCeilingCat-9rfuUXafWpM35iyL"
    }
   ],
-  "trend": 0.5
+  "trend": 0.56
  },
  "english_vehicles": {
   "pillar": "RACING & VEHICLES",
@@ -277,7 +277,7 @@
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 10,
   "previous_24h": 10,
-  "news_24h": 15,
+  "news_24h": 17,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
