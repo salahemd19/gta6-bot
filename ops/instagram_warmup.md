@@ -74,3 +74,11 @@ comments you wrote, what the Explore tab shows now, and any warning Instagram sh
   every comment in the first hour.
 - From Day 15: two Reels a day, at the slots that Instagram Insights shows as best.
 - Nothing is posted without the owner's approval in chat, as on the other platforms.
+
+---
+
+## Log
+
+| Day | Date | Follows | Likes | Saves | Comments | Reels watched | Stories | Explore | Warnings |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 11 Dec 2026 | 5: ryansaiib, looky_x, elysia.vi, phyzikk, rockstargames | 13 | 4 | 0 | ~19 | ~8 | about 1 tile in 4 is GTA, rest generic French | none |
