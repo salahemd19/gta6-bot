@@ -10507,5 +10507,125 @@
   "verdict": "reject",
   "reason": "Séance de sport puis voiture qui roule et quitte la route sur l'herbe sans événement clair ni impact.",
   "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-248e6f460c": {
+  "verdict": "reject",
+  "reason": "quasi-nus et bagarre à la batte, pas d'évènement clair pour la fenêtre",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-90cfb14723": {
+  "verdict": "reject",
+  "reason": "crocodile gonflable poussé sur la plage, évènement mineur (6 max), pas de payoff net visible",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-563d55c5b2": {
+  "verdict": "reject",
+  "reason": "chute de moto sur route, évènement mineur et suite avec blessé au sol, pas assez fort",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-0245ffefb6": {
+  "verdict": "reject",
+  "reason": "cambriolage/coffre, rien de nommable ne se passe dans les images",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-50675e031c": {
+  "verdict": "reject",
+  "reason": "personnage immobile sur un toit, aucun évènement",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-a7bfd80582": {
+  "verdict": "reject",
+  "reason": "course de motos: carambolage possible mais coupure/flash blanc dans la fenêtre, incertain",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-c3fd2f04c0": {
+  "verdict": "reject",
+  "reason": "vol de moto puis de voiture, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-24bd694ac5": {
+  "verdict": "reject",
+  "reason": "marche et conduite sans incident, carte à la fin",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-0117a7195e": {
+  "verdict": "reject",
+  "reason": "mission en intérieur / cinématique, pas d'évènement",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-5abbe5bac9": {
+  "verdict": "reject",
+  "reason": "conduite de nuit vers une boîte, aucun évènement",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-80f4a2b97c": {
+  "verdict": "reject",
+  "reason": "écran de carte pour l'essentiel puis marche",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-822df810bc": {
+  "verdict": "reject",
+  "reason": "vol de pick-up banal, pas d'évènement fort",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-ddd508a3f4": {
+  "verdict": "reject",
+  "reason": "conduite de nuit sans incident",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-5a57bd35d5": {
+  "verdict": "reject",
+  "reason": "chute de moto puis écran de mort, violence sur personne, pas net",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-b240d68c24": {
+  "verdict": "reject",
+  "reason": "menu téléphone et trottinette sur chemin, pas d'évènement",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-871b105f7c": {
+  "verdict": "reject",
+  "reason": "collisions sur pont mais coupure/changement de cadrage dans la fenêtre et durée utile trop courte",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-024e4d6ac8": {
+  "verdict": "reject",
+  "reason": "personnage debout face à un PNJ, rien ne change",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-f79ca0d1de": {
+  "verdict": "reject",
+  "reason": "conduite de nuit et carte, aucun évènement",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-0bfe1c6d76": {
+  "verdict": "reject",
+  "reason": "hélicoptère qui s'abîme/fume mais l'évènement n'est pas assez lisible, incertain",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-cb16f9ddd2": {
+  "verdict": "reject",
+  "reason": "agression à la batte dans une boutique, violence sur personne, pas de payoff clair",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-ed1e33be54": {
+  "verdict": "reject",
+  "reason": "sortie de route en voiture, évènement mineur (6-7), échantillonnage trop espacé",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-dfe85d1281": {
+  "verdict": "reject",
+  "reason": "marche puis boutique de vêtements, aucun évènement",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-2fefa719e5": {
+  "verdict": "reject",
+  "reason": "montée d'escalier / exploration, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-6bce5e3703": {
+  "verdict": "reject",
+  "reason": "exploration d'un bâtiment, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-11"
  }
 }
