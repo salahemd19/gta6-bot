@@ -47,6 +47,36 @@
     150
    ],
    "brief": "French version of T1: Rockstar's store alligator zoomed; the words say the real Florida version happened (Jacksonville, 2018). Frame credited Rockstar Games."
+  },
+  {
+   "id": "T3",
+   "pairs_with": "GTA 6 vs vraie Floride : 8 700 alligators en un an",
+   "words": "TROP RÉEL ?",
+   "lines": [
+    "TROP",
+    "RÉEL ?"
+   ],
+   "accent": "cyan",
+   "frame": "db/longform/projects/lf002/th/frames/speed_gator_lunge.jpg",
+   "crop": [
+    300,
+    120,
+    1432,
+    757
+   ],
+   "dim": 0.42,
+   "focal": "alligator lunging jaws open at the player (gameplay @ishowspeed, Twitch)",
+   "focal_box": [
+    440,
+    285,
+    410,
+    285
+   ],
+   "text_xy": [
+    40,
+    50
+   ],
+   "brief": "Real gameplay frame: the alligator lunges with open jaws. Words ask whether it is too real; the title gives the Florida number. Gameplay credited to @ishowspeed (Twitch) in the description."
   }
  ],
  "renders": [

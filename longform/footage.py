@@ -107,6 +107,8 @@ def fetch(rec, local):
     if out.exists():
         return out
     out.parent.mkdir(parents=True, exist_ok=True)
+    if _grab_best(rec, out):
+        return out
     sys.path.insert(0, str(C.ROOT / "cloud"))
     import sources  # noqa: PLC0415  Short-Form grab helper, called read-only
     try:
@@ -330,6 +332,46 @@ def harvest(n=20, fetch_remote=True, pattern=None):
     _save(lib)
     return done
 
+
+
+def _grab_best(rec, out):
+    """Twitch and Kick serve clips up to 1440p (about 10 Mbit/s); the Short-Form helper stops at 1080p, which Twitch
+    serves at 1-4 Mbit/s and our bitrate gate rejects. Long-form takes the best rendition up to 1440p itself."""
+    url = rec.get("url") or ""
+    if not any(h in url for h in ("twitch.tv", "kick.com")):
+        return False
+    try:
+        r = _run("yt-dlp", "--no-playlist", "-q", "-f", "b[height<=1440]/bv*[height<=1440]+ba/b", "--merge-output-format", "mp4",
+                 "-o", out, url, timeout=300)
+    except Exception:  # noqa: BLE001  network, timeout
+        return False
+    return r.returncode == 0 and out.exists() and out.stat().st_size > 0
+
+
+def refetch(ids):
+    """Download again, at the best rendition, clips rejected for low bitrate; measure and sheet them like harvest."""
+    lib = load()
+    done = {"kept_for_review": 0, "rejected_quality": 0, "fetch_failed": 0}
+    for cid in ids:
+        e = lib["clips"][cid]
+        out = LIB / "media" / f"{cid}.mp4"
+        if out.exists():
+            out.unlink()
+        out.parent.mkdir(parents=True, exist_ok=True)
+        if not _grab_best(e, out):
+            done["fetch_failed"] += 1
+            continue
+        m = measure(out)
+        e.update(media=str(out), metrics=m, at=C.now())
+        if not m["pass"]:
+            e["status"] = "rejected_quality"
+            done["rejected_quality"] += 1
+        else:
+            e["sheet"] = str(sheet(out, cid, e, m))
+            e["status"] = "awaiting_review"
+            done["kept_for_review"] += 1
+        _save(lib)
+    return done
 
 OFFICIAL = C.ROOT.parent / "short-form" / "archive" / "official"
 

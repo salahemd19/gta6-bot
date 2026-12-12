@@ -5053,25 +5053,45 @@
    "attribution": "@tminnzy (Twitch)",
    "value": 9.04,
    "short_form_review": null,
-   "at": "2026-12-10T22:08:37+00:00",
+   "at": "2026-12-12T09:13:00+00:00",
    "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-AntsyPolishedKoupreyBibleThump-NHTlUqUqyb4BUNY3.mp4",
    "metrics": {
-    "width": 1920,
-    "height": 1080,
+    "width": 2560,
+    "height": 1440,
     "fps": 60.0,
-    "seconds": 39.81,
-    "kbps": 1215,
+    "seconds": 39.8,
+    "kbps": 9312,
     "audio": true,
     "black_share": 0.0,
     "frozen_share": 0.0,
     "mean_db": -28.6,
-    "static_share": 0.002,
-    "pass": false,
-    "reasons": [
-     "1215 kbps < 4000"
-    ]
+    "static_share": 0.004,
+    "facecam": {
+     "box": [
+      1801,
+      237,
+      759,
+      718
+     ],
+     "crop": [
+      0,
+      213,
+      1800,
+      1011
+     ],
+     "crop_share": 0.703
+    },
+    "pass": true,
+    "reasons": []
    },
-   "status": "rejected_quality"
+   "status": "rejected_review",
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-AntsyPolishedKoupreyBibleThump-NHTlUqUqyb4BUNY3.jpg",
+   "review": {
+    "verdict": "reject",
+    "reason": "streamer live captions burned over the game area; sexualised bikini scene, wrong for ad suitability",
+    "by": "claude",
+    "at": "2026-12-12T09:22:33+00:00"
+   }
   },
   "tw-ThankfulNaiveKiwiDansGame-44FHgbgr4thNoGNj": {
    "source": "twitch",
@@ -12914,6 +12934,5158 @@
     "pass": false,
     "reasons": [
      "facecam [0, 0, 790, 688]: the clean crop keeps only 59% of the width"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-CooperativeCrispyKathyHotPokket-BIkoMDKFRzPFZIre": {
+   "source": "twitch",
+   "creator": "stableronaldo",
+   "title": "bad ending",
+   "url": "https://www.twitch.tv/stableronaldo/clip/CooperativeCrispyKathyHotPokket-BIkoMDKFRzPFZIre",
+   "content_id": "VCI-201c23a9ff",
+   "views": 14451,
+   "rights": "credited_third_party",
+   "attribution": "@stableronaldo (Twitch)",
+   "value": 6.69,
+   "short_form_review": null,
+   "at": "2026-12-12T09:13:21+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-CooperativeCrispyKathyHotPokket-BIkoMDKFRzPFZIre.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.02,
+    "kbps": 3789,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -28.4,
+    "static_share": 0.106,
+    "pass": false,
+    "reasons": [
+     "3789 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-AlluringAmusedManateeM4xHeh-SM3cLd-YkZMOyxxL": {
+   "source": "twitch",
+   "creator": "kaicenat",
+   "title": "Kai GTA VI Final Scene",
+   "url": "https://www.twitch.tv/kaicenat/clip/AlluringAmusedManateeM4xHeh-SM3cLd-YkZMOyxxL",
+   "content_id": "VCI-4f8bdc7022",
+   "views": 14185,
+   "rights": "credited_third_party",
+   "attribution": "@kaicenat (Twitch)",
+   "value": 6.66,
+   "short_form_review": null,
+   "at": "2026-12-12T09:13:35+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-AlluringAmusedManateeM4xHeh-SM3cLd-YkZMOyxxL.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.02,
+    "kbps": 3284,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -14.3,
+    "static_share": 0.114,
+    "pass": false,
+    "reasons": [
+     "3284 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-CooperativeSpotlessRutabagaKappa-tGnGZBosmm8Mm87i": {
+   "source": "twitch",
+   "creator": "braeden",
+   "title": "🌴GTA 6 FINALE🌴MIAMI DAY 6🌴LOCKED IN🌴 !com !pobox !youngla !gld",
+   "url": "https://www.twitch.tv/braeden/clip/CooperativeSpotlessRutabagaKappa-tGnGZBosmm8Mm87i",
+   "content_id": "VCI-dc200388d2",
+   "views": 10790,
+   "rights": "credited_third_party",
+   "attribution": "@braeden (Twitch)",
+   "value": 6.52,
+   "short_form_review": null,
+   "at": "2026-12-12T09:13:46+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-CooperativeSpotlessRutabagaKappa-tGnGZBosmm8Mm87i.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.02,
+    "kbps": 1989,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.064,
+    "mean_db": -22.5,
+    "static_share": 0.057,
+    "pass": false,
+    "reasons": [
+     "1989 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-PleasantBoldSaladStinkyCheese-D57r3w2DQ0ba9KmI": {
+   "source": "twitch",
+   "creator": "elquaria",
+   "title": "💫[40% Story] DIE GESÜNDESTE BEZIEHUNG IN GANZ GTA 6 💫 !insta !yt",
+   "url": "https://www.twitch.tv/elquaria/clip/PleasantBoldSaladStinkyCheese-D57r3w2DQ0ba9KmI",
+   "content_id": "VCI-c1ae0c848f",
+   "views": 9022,
+   "rights": "credited_third_party",
+   "attribution": "@elquaria (Twitch)",
+   "value": 6.33,
+   "short_form_review": null,
+   "at": "2026-12-12T09:13:59+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-PleasantBoldSaladStinkyCheese-D57r3w2DQ0ba9KmI.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.0,
+    "kbps": 2661,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -27.0,
+    "static_share": 0.018,
+    "pass": false,
+    "reasons": [
+     "2661 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-MuddyMagnificentCrowNerfBlueBlaster-131ywfTee4YhKzIy": {
+   "source": "twitch",
+   "creator": "kaicenat",
+   "title": "gta 6 final",
+   "url": "https://www.twitch.tv/kaicenat/clip/MuddyMagnificentCrowNerfBlueBlaster-131ywfTee4YhKzIy",
+   "content_id": "VCI-cef619b2ad",
+   "views": 8742,
+   "rights": "credited_third_party",
+   "attribution": "@kaicenat (Twitch)",
+   "value": 6.29,
+   "short_form_review": null,
+   "at": "2026-12-12T09:14:13+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-MuddyMagnificentCrowNerfBlueBlaster-131ywfTee4YhKzIy.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.02,
+    "kbps": 3206,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -16.1,
+    "static_share": 0.119,
+    "pass": false,
+    "reasons": [
+     "3206 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-SmoothMotionlessTriangleAMPEnergy-AbNn610rDM2_oJTh": {
+   "source": "twitch",
+   "creator": "lacy",
+   "title": "lacy gets good ending",
+   "url": "https://www.twitch.tv/lacy/clip/SmoothMotionlessTriangleAMPEnergy-AbNn610rDM2_oJTh",
+   "content_id": "VCI-cec19fed7a",
+   "views": 7100,
+   "rights": "credited_third_party",
+   "attribution": "@lacy (Twitch)",
+   "value": 6.16,
+   "short_form_review": null,
+   "at": "2026-12-12T09:14:32+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-SmoothMotionlessTriangleAMPEnergy-AbNn610rDM2_oJTh.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 60.01,
+    "kbps": 2516,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -17.5,
+    "static_share": 0.113,
+    "pass": false,
+    "reasons": [
+     "2516 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-InexpensiveAlluringWebChefFrank-LdC22UryYV712Jic": {
+   "source": "twitch",
+   "creator": "nickeh30",
+   "title": "NickEh30 got the Breakup + Failed Penthouse Ending",
+   "url": "https://www.twitch.tv/nickeh30/clip/InexpensiveAlluringWebChefFrank-LdC22UryYV712Jic",
+   "content_id": "VCI-06da658559",
+   "views": 5243,
+   "rights": "credited_third_party",
+   "attribution": "@nickeh30 (Twitch)",
+   "value": 6.02,
+   "short_form_review": null,
+   "at": "2026-12-12T09:14:51+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-InexpensiveAlluringWebChefFrank-LdC22UryYV712Jic.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 60.01,
+    "kbps": 1930,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -17.8,
+    "static_share": 0.017,
+    "pass": false,
+    "reasons": [
+     "1930 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-SmellyThankfulOxSmoocherZ-2646iEQ-_IH8Htko": {
+   "source": "twitch",
+   "creator": "loya",
+   "title": "☀️🌴[60FPS] GTA VI playthrough part 6 of ♾️? 🌴 ☀️ No main story rush! PROFESSIONAL RUN",
+   "url": "https://www.twitch.tv/loya/clip/SmellyThankfulOxSmoocherZ-2646iEQ-_IH8Htko",
+   "content_id": "VCI-152998125b",
+   "views": 4710,
+   "rights": "credited_third_party",
+   "attribution": "@loya (Twitch)",
+   "value": 5.88,
+   "short_form_review": null,
+   "at": "2026-12-12T09:15:24+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-SmellyThankfulOxSmoocherZ-2646iEQ-_IH8Htko.mp4",
+   "metrics": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60.0,
+    "seconds": 60.0,
+    "kbps": 9512,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -31.9,
+    "static_share": 0.152,
+    "facecam": {
+     "box": [
+      1805,
+      348,
+      755,
+      782
+     ],
+     "crop": [
+      0,
+      211,
+      1803,
+      1013
+     ],
+     "crop_share": 0.704
+    },
+    "pass": true,
+    "reasons": []
+   },
+   "status": "kept",
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-SmellyThankfulOxSmoocherZ-2646iEQ-_IH8Htko.jpg",
+   "review": {
+    "verdict": "keep",
+    "tags": [
+     "mission",
+     "story",
+     "character",
+     "night"
+    ],
+    "shows": "Night mission: a chimpanzee in a bucket hat is let out of a cage at a yard; a bearded man in a denim vest tells him you do not have to do that anymore, Clive, then the chimp runs off.",
+    "window": [
+     0,
+     40
+    ],
+    "strength": 7,
+    "by": "claude",
+    "at": "2026-12-12T09:22:33+00:00"
+   }
+  },
+  "tw-RefinedRespectfulQuailEagleEye-yEreK5hRUXBxDD5S": {
+   "source": "twitch",
+   "creator": "elquaria",
+   "title": "💫 50% Story / DIE NACHTWACHE 💫 LATENIGHT STREAM !insta !yt",
+   "url": "https://www.twitch.tv/elquaria/clip/RefinedRespectfulQuailEagleEye-yEreK5hRUXBxDD5S",
+   "content_id": "VCI-317b864da6",
+   "views": 3685,
+   "rights": "credited_third_party",
+   "attribution": "@elquaria (Twitch)",
+   "value": 5.8,
+   "short_form_review": null,
+   "at": "2026-12-12T09:04:20+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-RefinedRespectfulQuailEagleEye-yEreK5hRUXBxDD5S.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.0,
+    "kbps": 6547,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -32.1,
+    "static_share": 0.064,
+    "facecam": {
+     "box": [
+      1151,
+      549,
+      769,
+      531
+     ],
+     "crop": [
+      0,
+      216,
+      1150,
+      646
+     ],
+     "crop_share": 0.599
+    },
+    "pass": false,
+    "reasons": [
+     "facecam [1151, 549, 769, 531]: the clean crop keeps only 60% of the width"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-DoubtfulStupidPassionfruitFunRun-G-Ivao99a8IEgWZy": {
+   "source": "twitch",
+   "creator": "lacy",
+   "title": "Lacy finishes the game with the best ending",
+   "url": "https://www.twitch.tv/lacy/clip/DoubtfulStupidPassionfruitFunRun-G-Ivao99a8IEgWZy",
+   "content_id": "VCI-26dbd7cee5",
+   "views": 4202,
+   "rights": "credited_third_party",
+   "attribution": "@lacy (Twitch)",
+   "value": 5.77,
+   "short_form_review": null,
+   "at": "2026-12-12T09:15:44+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-DoubtfulStupidPassionfruitFunRun-G-Ivao99a8IEgWZy.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.02,
+    "kbps": 2431,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -18.6,
+    "static_share": 0.119,
+    "pass": false,
+    "reasons": [
+     "2431 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-NimbleCourteousSandpiperOneHand-EXP8_buG5XpeBQxJ": {
+   "source": "twitch",
+   "creator": "marlon",
+   "title": "finale",
+   "url": "https://www.twitch.tv/marlon/clip/NimbleCourteousSandpiperOneHand-EXP8_buG5XpeBQxJ",
+   "content_id": "VCI-ee128dc430",
+   "views": 4085,
+   "rights": "credited_third_party",
+   "attribution": "@marlon (Twitch)",
+   "value": 5.74,
+   "short_form_review": null,
+   "at": "2026-12-12T09:16:02+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-NimbleCourteousSandpiperOneHand-EXP8_buG5XpeBQxJ.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 60.01,
+    "kbps": 1909,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -29.4,
+    "static_share": 0.104,
+    "pass": false,
+    "reasons": [
+     "1909 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-RockyEnticingPoxSwiftRage-GeEad92jmaXi-4rF": {
+   "source": "twitch",
+   "creator": "bonjwa",
+   "title": "Das it die beste Mission!",
+   "url": "https://www.twitch.tv/bonjwa/clip/RockyEnticingPoxSwiftRage-GeEad92jmaXi-4rF",
+   "content_id": "VCI-f59c470d48",
+   "views": 1013,
+   "rights": "credited_third_party",
+   "attribution": "@bonjwa (Twitch)",
+   "value": 5.61,
+   "short_form_review": null,
+   "at": "2026-12-12T09:16:19+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-RockyEnticingPoxSwiftRage-GeEad92jmaXi-4rF.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "seconds": 60.01,
+    "kbps": 1643,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -24.5,
+    "static_share": 0.043,
+    "pass": false,
+    "reasons": [
+     "1643 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-AffluentFamousPuppyVoHiYo-PXDrib_LcagVmLnx": {
+   "source": "twitch",
+   "creator": "parkenharbor",
+   "title": "mission went well",
+   "url": "https://www.twitch.tv/parkenharbor/clip/AffluentFamousPuppyVoHiYo-PXDrib_LcagVmLnx",
+   "content_id": "VCI-7cd6cb3849",
+   "views": 2312,
+   "rights": "credited_third_party",
+   "attribution": "@parkenharbor (Twitch)",
+   "value": 5.53,
+   "short_form_review": null,
+   "at": "2026-12-12T09:16:37+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-AffluentFamousPuppyVoHiYo-PXDrib_LcagVmLnx.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 46.42,
+    "kbps": 3825,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -21.3,
+    "static_share": 0.005,
+    "pass": false,
+    "reasons": [
+     "3825 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-WonderfulInexpensiveSpindleKappa-34Kwxzl2ShCTVbFH": {
+   "source": "twitch",
+   "creator": "goddesstota",
+   "title": "bossy latina",
+   "url": "https://www.twitch.tv/goddesstota/clip/WonderfulInexpensiveSpindleKappa-34Kwxzl2ShCTVbFH",
+   "content_id": "VCI-f4ad715276",
+   "views": 2365,
+   "rights": "credited_third_party",
+   "attribution": "@goddesstota (Twitch)",
+   "value": 5.28,
+   "short_form_review": null,
+   "at": "2026-12-12T09:16:49+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-WonderfulInexpensiveSpindleKappa-34Kwxzl2ShCTVbFH.mp4",
+   "metrics": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 30.0,
+    "seconds": 30.02,
+    "kbps": 3660,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -23.0,
+    "static_share": 0.076,
+    "pass": false,
+    "reasons": [
+     "3660 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-CrunchySpotlessMomOSkomodo-7W75SGDzkysZPrK-": {
+   "source": "twitch",
+   "creator": "aryssa614",
+   "title": "cute cutscene",
+   "url": "https://www.twitch.tv/aryssa614/clip/CrunchySpotlessMomOSkomodo-7W75SGDzkysZPrK-",
+   "content_id": "VCI-87a126088f",
+   "views": 3062,
+   "rights": "credited_third_party",
+   "attribution": "@aryssa614 (Twitch)",
+   "value": 5.28,
+   "short_form_review": null,
+   "at": "2026-12-12T09:17:07+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-CrunchySpotlessMomOSkomodo-7W75SGDzkysZPrK-.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 60.01,
+    "kbps": 1746,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -31.9,
+    "static_share": 0.092,
+    "pass": false,
+    "reasons": [
+     "1746 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-QuaintPowerfulEggplantBlargNaut-ddq8GXZrllgTIdo2": {
+   "source": "twitch",
+   "creator": "luckychamu",
+   "title": "🔴120 FPS🔴BANK VAULT HEIST NOW🔴 - Clip 2",
+   "url": "https://www.twitch.tv/luckychamu/clip/QuaintPowerfulEggplantBlargNaut-ddq8GXZrllgTIdo2",
+   "content_id": "VCI-3d98bf75d3",
+   "views": 591,
+   "rights": "credited_third_party",
+   "attribution": "@luckychamu (Twitch)",
+   "value": 5.16,
+   "short_form_review": null,
+   "at": "2026-12-12T09:17:17+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-QuaintPowerfulEggplantBlargNaut-ddq8GXZrllgTIdo2.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 32.32,
+    "kbps": 1862,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -30.1,
+    "static_share": 0.03,
+    "pass": false,
+    "reasons": [
+     "1862 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-LaconicSarcasticHamAsianGlow-KdJLKVY84tVPBA1y": {
+   "source": "twitch",
+   "creator": "elquaria",
+   "title": "💫[54% Story] GRAND THEFT KLEIDERLADEN UND BEZIEHUNGSRP 💫 LATENIGHT STREAM !insta !yt",
+   "url": "https://www.twitch.tv/elquaria/clip/LaconicSarcasticHamAsianGlow-KdJLKVY84tVPBA1y",
+   "content_id": "VCI-83528b7672",
+   "views": 1139,
+   "rights": "credited_third_party",
+   "attribution": "@elquaria (Twitch)",
+   "value": 5.09,
+   "short_form_review": null,
+   "at": "2026-12-12T09:17:29+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-LaconicSarcasticHamAsianGlow-KdJLKVY84tVPBA1y.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.0,
+    "kbps": 2700,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -25.7,
+    "static_share": 0.026,
+    "pass": false,
+    "reasons": [
+     "2700 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-ResoluteTallFriesKippa-M5FaxUFF_ZsPi0yS": {
+   "source": "twitch",
+   "creator": "michelleyroo",
+   "title": "GTA 6❗️RANKED #1 BEST DRIVER IN GTA HISTORY❗️VEIN!❣️YAPPING&GAMING&REACTS ◕3◕❣️ !socials !PRIME !tip",
+   "url": "https://www.twitch.tv/michelleyroo/clip/ResoluteTallFriesKippa-M5FaxUFF_ZsPi0yS",
+   "content_id": "VCI-839eb6cf64",
+   "views": 388,
+   "rights": "credited_third_party",
+   "attribution": "@michelleyroo (Twitch)",
+   "value": 5.01,
+   "short_form_review": null,
+   "at": "2026-12-12T09:05:29+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-ResoluteTallFriesKippa-M5FaxUFF_ZsPi0yS.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 30.02,
+    "kbps": 1142,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -28.1,
+    "static_share": 0.586,
+    "pass": false,
+    "reasons": [
+     "1142 kbps < 4000",
+     "static overlay 59% of frame (facecam, alerts or bars)"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "clip_01M96CZWZQA5SC2B7S4H11EEJY": {
+   "source": "kick",
+   "creator": "rowdzie",
+   "title": "AAJ HOGA ONLY MISSION GAMEPLAY ! | Clip",
+   "url": "https://kick.com/rowdzie/clips/clip_01M96CZWZQA5SC2B7S4H11EEJY",
+   "content_id": "VCI-65b893ba29",
+   "views": 81,
+   "rights": "credited_third_party",
+   "attribution": "@rowdzie (Kick)",
+   "value": 4.85,
+   "short_form_review": null,
+   "at": "2026-12-12T09:05:37+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\clip_01M96CZWZQA5SC2B7S4H11EEJY.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 31.58,
+    "kbps": 7988,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -29.0,
+    "static_share": 0.045,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M96CZWZQA5SC2B7S4H11EEJY.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "facecam over the game throughout; sexualised lotion scene, wrong for the channel and ad suitability",
+    "by": "claude",
+    "at": "2026-12-12T09:22:09+00:00"
+   }
+  },
+  "tw-TrappedVastCarabeefJebaited-Nl7O0YprAE8q0zmj": {
+   "source": "twitch",
+   "creator": "deusamir",
+   "title": "GRAN FINAL GTA 6 - GRACIAS POR TODO - OGRO EMOCIONAL",
+   "url": "https://www.twitch.tv/deusamir/clip/TrappedVastCarabeefJebaited-Nl7O0YprAE8q0zmj",
+   "content_id": "VCI-a831b3a471",
+   "views": 613,
+   "rights": "credited_third_party",
+   "attribution": "@deusamir (Twitch)",
+   "value": 4.76,
+   "short_form_review": null,
+   "at": "2026-12-12T09:05:57+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-TrappedVastCarabeefJebaited-Nl7O0YprAE8q0zmj.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.0,
+    "kbps": 977,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.039,
+    "mean_db": -20.2,
+    "static_share": 0.933,
+    "pass": false,
+    "reasons": [
+     "977 kbps < 4000",
+     "static overlay 93% of frame (facecam, alerts or bars)"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-CloudyDreamyOrangeTwitchRPG-M9dTcSAUh2fS5hp0": {
+   "source": "twitch",
+   "creator": "lemed",
+   "title": "(98% ) ON TERMINE L'HISTOIRE + FEAT AVEC STUNDZOW 1H POUR BRAQUER LE PLUS !! GTA 6 TOUTE LA SOIREE ✨",
+   "url": "https://www.twitch.tv/lemed/clip/CloudyDreamyOrangeTwitchRPG-M9dTcSAUh2fS5hp0",
+   "content_id": "VCI-00e64b97b9",
+   "views": 336,
+   "rights": "credited_third_party",
+   "attribution": "@lemed (Twitch)",
+   "value": 4.69,
+   "short_form_review": null,
+   "at": "2026-12-12T09:17:52+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-CloudyDreamyOrangeTwitchRPG-M9dTcSAUh2fS5hp0.mp4",
+   "metrics": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60.0,
+    "seconds": 30.0,
+    "kbps": 9332,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -23.3,
+    "static_share": 0.052,
+    "facecam": {
+     "box": [
+      1834,
+      289,
+      726,
+      655
+     ],
+     "crop": [
+      0,
+      203,
+      1832,
+      1029
+     ],
+     "crop_share": 0.716
+    },
+    "pass": true,
+    "reasons": []
+   },
+   "status": "kept",
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-CloudyDreamyOrangeTwitchRPG-M9dTcSAUh2fS5hp0.jpg",
+   "review": {
+    "verdict": "keep",
+    "tags": [
+     "mission",
+     "story",
+     "shootout",
+     "interior",
+     "wanted"
+    ],
+    "shows": "Late story mission gunfight in a dark luxury apartment, 5-star wanted level, French subtitles (Garde : Chopez la fille !), a man in a white suit is shot, blood on the floor.",
+    "window": [
+     0,
+     22
+    ],
+    "strength": 7,
+    "by": "claude",
+    "at": "2026-12-12T09:22:33+00:00"
+   }
+  },
+  "tw-PleasantLitigiousDonkeyKippa-4EkyWQQ1Xj77sHnO": {
+   "source": "twitch",
+   "creator": "onlyjson",
+   "title": "🟣 GTA VI Story 🟣 | 6,3k=12er| !prozis !harmonics #SponsoredbyRazer",
+   "url": "https://www.twitch.tv/onlyjson/clip/PleasantLitigiousDonkeyKippa-4EkyWQQ1Xj77sHnO",
+   "content_id": "VCI-96f51e95bc",
+   "views": 526,
+   "rights": "credited_third_party",
+   "attribution": "@onlyjson (Twitch)",
+   "value": 4.67,
+   "short_form_review": null,
+   "at": "2026-12-12T09:18:14+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-PleasantLitigiousDonkeyKippa-4EkyWQQ1Xj77sHnO.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.0,
+    "kbps": 3961,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -26.8,
+    "static_share": 0.085,
+    "pass": false,
+    "reasons": [
+     "3961 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-ToughFantasticHawkFrankerZ-K8YWX8cPLFHept75": {
+   "source": "twitch",
+   "creator": "waterlynn",
+   "title": "LA - GTA 6 FINALLY 💫 !socials !helix",
+   "url": "https://www.twitch.tv/waterlynn/clip/ToughFantasticHawkFrankerZ-K8YWX8cPLFHept75",
+   "content_id": "VCI-6ca706c8f8",
+   "views": 311,
+   "rights": "credited_third_party",
+   "attribution": "@waterlynn (Twitch)",
+   "value": 4.63,
+   "short_form_review": null,
+   "at": "2026-12-12T09:18:24+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-ToughFantasticHawkFrankerZ-K8YWX8cPLFHept75.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.02,
+    "kbps": 1041,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -26.2,
+    "static_share": 0.138,
+    "pass": false,
+    "reasons": [
+     "1041 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "clip_01M93DZWSS0742J4WSHFKJSBAY": {
+   "source": "kick",
+   "creator": "lolgamertamil",
+   "title": "gta6 ending ",
+   "url": "https://kick.com/lolgamertamil/clips/clip_01M93DZWSS0742J4WSHFKJSBAY",
+   "content_id": "VCI-99390b0d82",
+   "views": 297,
+   "rights": "credited_third_party",
+   "attribution": "@lolgamertamil (Kick)",
+   "value": 4.63,
+   "short_form_review": null,
+   "at": "2026-12-12T09:06:44+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\clip_01M93DZWSS0742J4WSHFKJSBAY.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 25.22,
+    "kbps": 7996,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -18.5,
+    "static_share": 0.087,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M93DZWSS0742J4WSHFKJSBAY.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "streamer facecam over the game for the whole clip (not caught by the gate); half the clip is end credits; heavy ending spoiler",
+    "by": "claude",
+    "at": "2026-12-12T09:22:09+00:00"
+   }
+  },
+  "tw-DeterminedOptimisticPenguinThisIsSparta-yiSon6NJ8vVA8_NA": {
+   "source": "twitch",
+   "creator": "jaybroski",
+   "title": "GTA 6 GETTING THE GOOD ENDING W/ UNC!-—> !YT",
+   "url": "https://www.twitch.tv/jaybroski/clip/DeterminedOptimisticPenguinThisIsSparta-yiSon6NJ8vVA8_NA",
+   "content_id": "VCI-493144a1fe",
+   "views": 563,
+   "rights": "credited_third_party",
+   "attribution": "@jaybroski (Twitch)",
+   "value": 4.62,
+   "short_form_review": null,
+   "at": "2026-12-12T09:18:38+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-DeterminedOptimisticPenguinThisIsSparta-yiSon6NJ8vVA8_NA.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.0,
+    "kbps": 3423,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -27.7,
+    "static_share": 0.008,
+    "pass": false,
+    "reasons": [
+     "3423 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-PhilanthropicLitigiousLyrebirdCeilingCat-vJpBq4y_kcTN1UDv": {
+   "source": "twitch",
+   "creator": "sheriffeli",
+   "title": "GTA V:  GTA VI -  EARLY START! Eat, Sleep, HEIST - REPEAT! [Day 15] |  !Merch | https://sheriffeli-shop.fourthwall.com/",
+   "url": "https://www.twitch.tv/sheriffeli/clip/PhilanthropicLitigiousLyrebirdCeilingCat-vJpBq4y_kcTN1UDv",
+   "content_id": "VCI-47f228a014",
+   "views": 161,
+   "rights": "credited_third_party",
+   "attribution": "@sheriffeli (Twitch)",
+   "value": 4.57,
+   "short_form_review": null,
+   "at": "2026-12-12T09:18:51+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-PhilanthropicLitigiousLyrebirdCeilingCat-vJpBq4y_kcTN1UDv.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.0,
+    "kbps": 2927,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -25.1,
+    "static_share": 0.0,
+    "pass": false,
+    "reasons": [
+     "2927 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-FineHomelySageJKanStyle-oqiTbubLcc5Sa932": {
+   "source": "twitch",
+   "creator": "ryaah",
+   "title": "FINALLY PLAYING GTA 6 🌴 BEST GAMEPLAY OF ALL TIME 🌴 NO SPOILERS!!!🌴",
+   "url": "https://www.twitch.tv/ryaah/clip/FineHomelySageJKanStyle-oqiTbubLcc5Sa932",
+   "content_id": "VCI-aa0509dc97",
+   "views": 355,
+   "rights": "credited_third_party",
+   "attribution": "@ryaah (Twitch)",
+   "value": 4.57,
+   "short_form_review": null,
+   "at": "2026-12-12T09:07:29+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-FineHomelySageJKanStyle-oqiTbubLcc5Sa932.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.02,
+    "kbps": 1312,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -20.1,
+    "static_share": 0.625,
+    "pass": false,
+    "reasons": [
+     "1312 kbps < 4000",
+     "static overlay 62% of frame (facecam, alerts or bars)"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-ImpossibleSecretiveAniseCmonBruh-2KfLO35485DvyDFy": {
+   "source": "twitch",
+   "creator": "onlyjson",
+   "title": "🟣 GTA VI Story 🟣 | 6,3k=12er| !prozis !harmonics #SponsoredbyRazer",
+   "url": "https://www.twitch.tv/onlyjson/clip/ImpossibleSecretiveAniseCmonBruh-2KfLO35485DvyDFy",
+   "content_id": "VCI-2a50f67d12",
+   "views": 411,
+   "rights": "credited_third_party",
+   "attribution": "@onlyjson (Twitch)",
+   "value": 4.5,
+   "short_form_review": null,
+   "at": "2026-12-12T09:19:01+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-ImpossibleSecretiveAniseCmonBruh-2KfLO35485DvyDFy.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.0,
+    "kbps": 1306,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -20.5,
+    "static_share": 0.19,
+    "pass": false,
+    "reasons": [
+     "1306 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-PreciousPoisedWebPJSugar-xQk8Rnij5u2GZ16G": {
+   "source": "twitch",
+   "creator": "loya",
+   "title": "☀️🌴[60FPS] GTA VI playthrough part 11 of ♾️? 🌴 ☀️ No main story rush! PROFESSIONAL RUN",
+   "url": "https://www.twitch.tv/loya/clip/PreciousPoisedWebPJSugar-xQk8Rnij5u2GZ16G",
+   "content_id": "VCI-fa79f47465",
+   "views": 575,
+   "rights": "credited_third_party",
+   "attribution": "@loya (Twitch)",
+   "value": 4.49,
+   "short_form_review": null,
+   "at": "2026-12-12T09:19:36+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-PreciousPoisedWebPJSugar-xQk8Rnij5u2GZ16G.mp4",
+   "metrics": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60.0,
+    "seconds": 60.0,
+    "kbps": 9380,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -34.9,
+    "static_share": 0.043,
+    "facecam": {
+     "box": [
+      1790,
+      313,
+      770,
+      737
+     ],
+     "crop": [
+      0,
+      216,
+      1789,
+      1005
+     ],
+     "crop_share": 0.699
+    },
+    "pass": true,
+    "reasons": []
+   },
+   "status": "rejected_review",
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-PreciousPoisedWebPJSugar-xQk8Rnij5u2GZ16G.jpg",
+   "review": {
+    "verdict": "reject",
+    "reason": "sneaking mission through rooms with erotic murals and sex toys; adult content",
+    "by": "claude",
+    "at": "2026-12-12T09:22:33+00:00"
+   }
+  },
+  "tw-AgitatedVenomousBibimbapTinyFace-F34-mYvaGX-ksY13": {
+   "source": "twitch",
+   "creator": "gernaderjake",
+   "title": "100% Story Today // Marathon !48 HOUR STREAM Tuesday // NEW OVERLAY/ALERTS SO SOON // !Hangout",
+   "url": "https://www.twitch.tv/gernaderjake/clip/AgitatedVenomousBibimbapTinyFace-F34-mYvaGX-ksY13",
+   "content_id": "VCI-f5d99a32a0",
+   "views": 231,
+   "rights": "credited_third_party",
+   "attribution": "@gernaderjake (Twitch)",
+   "value": 4.46,
+   "short_form_review": null,
+   "at": "2026-12-12T09:19:52+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-AgitatedVenomousBibimbapTinyFace-F34-mYvaGX-ksY13.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 15.55,
+    "kbps": 2551,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.109,
+    "mean_db": -25.1,
+    "static_share": 0.021,
+    "pass": false,
+    "reasons": [
+     "2551 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "clip_01M8SS333KPJJ6G9D8SDS1DQ8P": {
+   "source": "kick",
+   "creator": "itbejohann",
+   "title": "he finally beat gta 6",
+   "url": "https://kick.com/itbejohann/clips/clip_01M8SS333KPJJ6G9D8SDS1DQ8P",
+   "content_id": "VCI-655158543e",
+   "views": 833,
+   "rights": "credited_third_party",
+   "attribution": "@itbejohann (Kick)",
+   "value": 4.45,
+   "short_form_review": null,
+   "at": "2026-12-12T09:08:32+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\clip_01M8SS333KPJJ6G9D8SDS1DQ8P.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 65.03,
+    "kbps": 5950,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.033,
+    "mean_db": -38.8,
+    "static_share": 0.096,
+    "facecam": {
+     "box": [
+      0,
+      572,
+      862,
+      508
+     ],
+     "crop": [
+      862,
+      242,
+      1056,
+      594
+     ],
+     "crop_share": 0.55
+    },
+    "pass": false,
+    "reasons": [
+     "facecam [0, 572, 862, 508]: the clean crop keeps only 55% of the width"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-BlazingThirstyOryxKappaWealth-Wbf29N_BWqYDvF1W": {
+   "source": "twitch",
+   "creator": "nikkoortizzz",
+   "title": "GTA 6 ENDING SPEEDRUN!! LIVE NOW JOIN! |!socials",
+   "url": "https://www.twitch.tv/nikkoortizzz/clip/BlazingThirstyOryxKappaWealth-Wbf29N_BWqYDvF1W",
+   "content_id": "VCI-bb78dd4a53",
+   "views": 523,
+   "rights": "credited_third_party",
+   "attribution": "@nikkoortizzz (Twitch)",
+   "value": 4.43,
+   "short_form_review": null,
+   "at": "2026-12-12T09:08:51+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-BlazingThirstyOryxKappaWealth-Wbf29N_BWqYDvF1W.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.02,
+    "kbps": 940,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.036,
+    "mean_db": -24.9,
+    "static_share": 0.65,
+    "pass": false,
+    "reasons": [
+     "940 kbps < 4000",
+     "static overlay 65% of frame (facecam, alerts or bars)"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-QuaintEnthusiasticHamburgerGrammarKing-ApCa-jBWmyJ6ly30": {
+   "source": "twitch",
+   "creator": "elajjaz",
+   "title": "GTA 6 FINALE - The long journey ENDS today | Horror unc back after❓❓",
+   "url": "https://www.twitch.tv/elajjaz/clip/QuaintEnthusiasticHamburgerGrammarKing-ApCa-jBWmyJ6ly30",
+   "content_id": "VCI-805a5a01ac",
+   "views": 427,
+   "rights": "credited_third_party",
+   "attribution": "@elajjaz (Twitch)",
+   "value": 4.42,
+   "short_form_review": null,
+   "at": "2026-12-12T09:20:02+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-QuaintEnthusiasticHamburgerGrammarKing-ApCa-jBWmyJ6ly30.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.02,
+    "kbps": 1066,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -32.6,
+    "static_share": 0.135,
+    "pass": false,
+    "reasons": [
+     "1066 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-SpunkyPeppyMosquitoBlargNaut-v5kV1h-4nVhSVSAb": {
+   "source": "twitch",
+   "creator": "nixstah",
+   "title": "🟩 DROPS ON 🟩 60 FPS 🟩 GTA 6 IS FINALLY HERE 🟩 EXPLORING LEONIDA 🟩 GTA 6... - Clip 2",
+   "url": "https://www.twitch.tv/nixstah/clip/SpunkyPeppyMosquitoBlargNaut-v5kV1h-4nVhSVSAb",
+   "content_id": "VCI-b48e50011e",
+   "views": 235,
+   "rights": "credited_third_party",
+   "attribution": "@nixstah (Twitch)",
+   "value": 4.41,
+   "short_form_review": null,
+   "at": "2026-12-12T09:20:27+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-SpunkyPeppyMosquitoBlargNaut-v5kV1h-4nVhSVSAb.mp4",
+   "metrics": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60.0,
+    "seconds": 36.97,
+    "kbps": 9277,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.04,
+    "mean_db": -27.2,
+    "static_share": 0.086,
+    "facecam": {
+     "box": [
+      1739,
+      384,
+      821,
+      755
+     ],
+     "crop": [
+      0,
+      229,
+      1739,
+      976
+     ],
+     "crop_share": 0.679
+    },
+    "pass": true,
+    "reasons": []
+   },
+   "status": "rejected_review",
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-SpunkyPeppyMosquitoBlargNaut-v5kV1h-4nVhSVSAb.jpg",
+   "review": {
+    "verdict": "reject",
+    "reason": "streamer live captions over the game, half the clip is the pause menu (it does show Chapter 5 - Protective Custody)",
+    "by": "claude",
+    "at": "2026-12-12T09:22:33+00:00"
+   }
+  },
+  "tw-KnottyTameRhinocerosHeyGirl-OgpyqkXK-_K-KA15": {
+   "source": "twitch",
+   "creator": "xqc",
+   "title": "xQc got the Bonnie and Clyde Ending in GTA 6",
+   "url": "https://www.twitch.tv/xqc/clip/KnottyTameRhinocerosHeyGirl-OgpyqkXK-_K-KA15",
+   "content_id": "VCI-ddc5f8b16d",
+   "views": 12643,
+   "rights": "credited_third_party",
+   "attribution": "@xqc (Twitch)",
+   "value": 4.41,
+   "short_form_review": null,
+   "at": "2026-12-12T09:20:54+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-KnottyTameRhinocerosHeyGirl-OgpyqkXK-_K-KA15.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 60.01,
+    "kbps": 2224,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -28.9,
+    "static_share": 0.101,
+    "pass": false,
+    "reasons": [
+     "2224 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "clip_01M86M0N3VCZJ2AB9A8Q1V0G38": {
+   "source": "kick",
+   "creator": "affiwillcarry",
+   "title": "affo 2nd ending POV ",
+   "url": "https://kick.com/affiwillcarry/clips/clip_01M86M0N3VCZJ2AB9A8Q1V0G38",
+   "content_id": "VCI-778f0e55d7",
+   "views": 586,
+   "rights": "credited_third_party",
+   "attribution": "@affiwillcarry (Kick)",
+   "value": 4.38,
+   "short_form_review": null,
+   "at": "2026-12-12T09:09:46+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\clip_01M86M0N3VCZJ2AB9A8Q1V0G38.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 39.21,
+    "kbps": 7981,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -25.2,
+    "static_share": 0.01,
+    "facecam": {
+     "box": [
+      0,
+      362,
+      466,
+      369
+     ],
+     "crop": [
+      466,
+      130,
+      1452,
+      816
+     ],
+     "crop_share": 0.756
+    },
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M86M0N3VCZJ2AB9A8Q1V0G38.jpg",
+   "status": "kept",
+   "review": {
+    "verdict": "keep",
+    "tags": [
+     "story",
+     "mission",
+     "police",
+     "character",
+     "vehicle"
+    ],
+    "shows": "Ending cutscene: Jason and Lucia in a convertible stopped on a coastal road by a police roadblock, helicopter overhead; a cop orders them out of the car, Lucia says it is for the better, close-up of the two faces. Heavy spoiler (ending).",
+    "window": [
+     0,
+     39
+    ],
+    "strength": 8,
+    "by": "claude",
+    "at": "2026-12-12T09:22:09+00:00"
+   }
+  },
+  "tw-ImpartialTenaciousKeyboardGivePLZ-VySeMRr4fMB6Uqp3": {
+   "source": "twitch",
+   "creator": "bigiraq",
+   "title": "FINISHING GTA 6 FINAL MISSION [CHAPTER 5 97%] NEW ERA ENHANCED OTW🔥 GTA VI 🦃NEW ERA OWNER❤️|!Nerp !discord",
+   "url": "https://www.twitch.tv/bigiraq/clip/ImpartialTenaciousKeyboardGivePLZ-VySeMRr4fMB6Uqp3",
+   "content_id": "VCI-062545e2c6",
+   "views": 248,
+   "rights": "credited_third_party",
+   "attribution": "@bigiraq (Twitch)",
+   "value": 4.36,
+   "short_form_review": null,
+   "at": "2026-12-12T09:21:04+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-ImpartialTenaciousKeyboardGivePLZ-VySeMRr4fMB6Uqp3.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.02,
+    "kbps": 1713,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -24.0,
+    "static_share": 0.052,
+    "pass": false,
+    "reasons": [
+     "1713 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-HeadstrongTiredBaguetteGrammarKing-ne7jQxRIHvrmJgHd": {
+   "source": "twitch",
+   "creator": "elquaria",
+   "title": "💫 [54% Story] GRAND THEFT KLEIDERLADEN UND BEZIEHUNGSRP 💫 LATENIGHT STREAM !insta !yt",
+   "url": "https://www.twitch.tv/elquaria/clip/HeadstrongTiredBaguetteGrammarKing-ne7jQxRIHvrmJgHd",
+   "content_id": "VCI-73b0846ceb",
+   "views": 370,
+   "rights": "credited_third_party",
+   "attribution": "@elquaria (Twitch)",
+   "value": 4.3,
+   "short_form_review": null,
+   "at": "2026-12-12T09:10:20+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-HeadstrongTiredBaguetteGrammarKing-ne7jQxRIHvrmJgHd.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.0,
+    "kbps": 5773,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -32.3,
+    "static_share": 0.069,
+    "facecam": {
+     "box": [
+      1207,
+      555,
+      713,
+      525
+     ],
+     "crop": [
+      0,
+      200,
+      1206,
+      678
+     ],
+     "crop_share": 0.628
+    },
+    "pass": false,
+    "reasons": [
+     "facecam [1207, 555, 713, 525]: the clean crop keeps only 63% of the width"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-UgliestBusyPineapplePJSugar-8CbRwDm5z1skZbB7": {
+   "source": "twitch",
+   "creator": "missmikkaa",
+   "title": "DROPS ✅ [PS5 PRO] GOTY? GTA 6 FINALLY!! | Best reviewed game of ALL TIME?? Insane | @MissMikkaa on Socials",
+   "url": "https://www.twitch.tv/missmikkaa/clip/UgliestBusyPineapplePJSugar-8CbRwDm5z1skZbB7",
+   "content_id": "VCI-08be979536",
+   "views": 18119,
+   "rights": "credited_third_party",
+   "attribution": "@missmikkaa (Twitch)",
+   "value": 4.26,
+   "short_form_review": null,
+   "at": "2026-12-12T09:21:15+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-UgliestBusyPineapplePJSugar-8CbRwDm5z1skZbB7.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.0,
+    "kbps": 2216,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -24.6,
+    "static_share": 0.015,
+    "pass": false,
+    "reasons": [
+     "2216 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-ObedientFamousLemurLeeroyJenkins-oz_aWprIoBZOeTS6": {
+   "source": "twitch",
+   "creator": "jaybroski",
+   "title": "GTA VI PLAYTHROUGH WE GOING FOR THE NICE ENDING!!! !!-—> !YT",
+   "url": "https://www.twitch.tv/jaybroski/clip/ObedientFamousLemurLeeroyJenkins-oz_aWprIoBZOeTS6",
+   "content_id": "VCI-b393be0628",
+   "views": 404,
+   "rights": "credited_third_party",
+   "attribution": "@jaybroski (Twitch)",
+   "value": 4.26,
+   "short_form_review": null,
+   "at": "2026-12-12T09:21:27+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-ObedientFamousLemurLeeroyJenkins-oz_aWprIoBZOeTS6.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.0,
+    "kbps": 3581,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -25.8,
+    "static_share": 0.006,
+    "pass": false,
+    "reasons": [
+     "3581 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-RamshacklePoisedPuppyDatSheffy-BQbILYme4zZKejar": {
+   "source": "twitch",
+   "creator": "curly",
+   "title": "🎄Coffee and Bank Heists ✨ GTA VI - Day 7 | Chapter 3 ✨ !curlmas !charity",
+   "url": "https://www.twitch.tv/curly/clip/RamshacklePoisedPuppyDatSheffy-BQbILYme4zZKejar",
+   "content_id": "VCI-55a9827ca8",
+   "views": 100,
+   "rights": "credited_third_party",
+   "attribution": "@curly (Twitch)",
+   "value": 4.25,
+   "short_form_review": null,
+   "at": "2026-12-12T09:21:44+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-RamshacklePoisedPuppyDatSheffy-BQbILYme4zZKejar.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 59.99,
+    "kbps": 1543,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.084,
+    "mean_db": -27.1,
+    "static_share": 0.029,
+    "pass": false,
+    "reasons": [
+     "1543 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-SmoothBoldCougarCoolStoryBro-dh157vHzhKoCaOnQ": {
+   "source": "twitch",
+   "creator": "deusamir",
+   "title": "[DROPS ✅] FINAL GOLPE AL BANCO 💰 - OGRO MAFIOSO",
+   "url": "https://www.twitch.tv/deusamir/clip/SmoothBoldCougarCoolStoryBro-dh157vHzhKoCaOnQ",
+   "content_id": "VCI-fcbb863e24",
+   "views": 331,
+   "rights": "credited_third_party",
+   "attribution": "@deusamir (Twitch)",
+   "value": 4.25,
+   "short_form_review": null,
+   "at": "2026-12-12T09:11:26+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-SmoothBoldCougarCoolStoryBro-dh157vHzhKoCaOnQ.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.0,
+    "kbps": 840,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.277,
+    "mean_db": -25.7,
+    "static_share": 0.88,
+    "pass": false,
+    "reasons": [
+     "840 kbps < 4000",
+     "frozen 28%",
+     "static overlay 88% of frame (facecam, alerts or bars)"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "clip_01M8WMKB8H7928E7FJ5FPA5MYY": {
+   "source": "kick",
+   "creator": "paulinholokobr",
+   "title": "missão bizarra ",
+   "url": "https://kick.com/paulinholokobr/clips/clip_01M8WMKB8H7928E7FJ5FPA5MYY",
+   "content_id": "VCI-6fec8c7b7a",
+   "views": 203,
+   "rights": "credited_third_party",
+   "attribution": "@paulinholokobr (Kick)",
+   "value": 4.22,
+   "short_form_review": null,
+   "at": "2026-12-12T09:11:47+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\clip_01M8WMKB8H7928E7FJ5FPA5MYY.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 65.03,
+    "kbps": 8006,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.022,
+    "mean_db": -29.7,
+    "static_share": 0.053,
+    "facecam": {
+     "box": [
+      0,
+      0,
+      533,
+      364
+     ],
+     "crop": [
+      532,
+      150,
+      1386,
+      778
+     ],
+     "crop_share": 0.722
+    },
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M8WMKB8H7928E7FJ5FPA5MYY.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "sex-toy minigame; adult content, not for this channel",
+    "by": "claude",
+    "at": "2026-12-12T09:22:09+00:00"
+   }
+  },
+  "tw-SullenAmusedSheepKappaPride-6knsntvny8bDUyVl": {
+   "source": "twitch",
+   "creator": "swol",
+   "title": "GTA 6 STORY + Easter Eggs | Chapter 3 | !youtube",
+   "url": "https://www.twitch.tv/swol/clip/SullenAmusedSheepKappaPride-6knsntvny8bDUyVl",
+   "content_id": "VCI-4e63c70aa9",
+   "views": 48,
+   "rights": "credited_third_party",
+   "attribution": "@swol (Twitch)",
+   "value": 4.2,
+   "short_form_review": null,
+   "at": "2026-12-12T09:12:10+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-SullenAmusedSheepKappaPride-6knsntvny8bDUyVl.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.0,
+    "kbps": 1234,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -22.4,
+    "static_share": 0.647,
+    "pass": false,
+    "reasons": [
+     "1234 kbps < 4000",
+     "static overlay 65% of frame (facecam, alerts or bars)"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "clip_01M881H77DZJ535N9RT3APMRP3": {
+   "source": "kick",
+   "creator": "cheetohead",
+   "title": "Cheetos GTA VI final review ",
+   "url": "https://kick.com/cheetohead/clips/clip_01M881H77DZJ535N9RT3APMRP3",
+   "content_id": "VCI-6e870c4f18",
+   "views": 67,
+   "rights": "credited_third_party",
+   "attribution": "@cheetohead (Kick)",
+   "value": 4.16,
+   "short_form_review": null,
+   "at": "2026-12-12T09:12:16+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\kickclips\\clip_01M881H77DZJ535N9RT3APMRP3.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "seconds": 35.74,
+    "kbps": 5994,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -29.1,
+    "static_share": 0.0,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M881H77DZJ535N9RT3APMRP3.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "character walks through a hotel corridor and lift; nothing happens in 36 s",
+    "by": "claude",
+    "at": "2026-12-12T09:22:09+00:00"
+   }
+  },
+  "tw-ResoluteProudVanillaMVGame--KBwh7P1PDd86Jch": {
+   "source": "twitch",
+   "creator": "maximilian_dood",
+   "title": "Lucia vs. AI",
+   "url": "https://www.twitch.tv/maximilian_dood/clip/ResoluteProudVanillaMVGame--KBwh7P1PDd86Jch",
+   "content_id": "VCI-6d9b6c317c",
+   "views": 5260,
+   "rights": "credited_third_party",
+   "attribution": "@maximilian_dood (Twitch)",
+   "value": 8.53,
+   "short_form_review": null,
+   "at": "2026-12-12T09:22:46+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-ResoluteProudVanillaMVGame--KBwh7P1PDd86Jch.mp4",
+   "metrics": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60.0,
+    "seconds": 60.0,
+    "kbps": 9237,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -30.0,
+    "static_share": 0.044,
+    "facecam": {
+     "box": [
+      0,
+      881,
+      813,
+      559
+     ],
+     "crop": [
+      811,
+      227,
+      1747,
+      981
+     ],
+     "crop_share": 0.682
+    },
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-ResoluteProudVanillaMVGame--KBwh7P1PDd86Jch.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "one minute of highway driving with phone dialogue; nothing happens",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-CalmEnchantingPeafowlRaccAttack-cAmEjg70wM8QyPpg": {
+   "source": "twitch",
+   "creator": "banthony",
+   "title": "omg lucia? are you okay?",
+   "url": "https://www.twitch.tv/banthony/clip/CalmEnchantingPeafowlRaccAttack-cAmEjg70wM8QyPpg",
+   "content_id": "VCI-0c87a106b0",
+   "views": 66,
+   "rights": "credited_third_party",
+   "attribution": "@banthony (Twitch)",
+   "value": 8.02,
+   "short_form_review": "keep",
+   "at": "2026-12-12T09:23:24+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-CalmEnchantingPeafowlRaccAttack-cAmEjg70wM8QyPpg.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 46.17,
+    "kbps": 4591,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -28.4,
+    "static_share": 0.039,
+    "facecam": {
+     "box": [
+      1253,
+      190,
+      667,
+      607
+     ],
+     "crop": [
+      0,
+      186,
+      1252,
+      704
+     ],
+     "crop_share": 0.652
+    },
+    "pass": false,
+    "reasons": [
+     "facecam [1253, 190, 667, 607]: the clean crop keeps only 65% of the width"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "clip_01M861X8E772XP0A1AD6ZAF1CD": {
+   "source": "kick",
+   "creator": "affiwillcarry",
+   "title": "Local ragebait XD ",
+   "url": "https://kick.com/affiwillcarry/clips/clip_01M861X8E772XP0A1AD6ZAF1CD",
+   "content_id": "VCI-d97ac92c8c",
+   "views": 1062,
+   "rights": "credited_third_party",
+   "attribution": "@affiwillcarry (Kick)",
+   "value": 7.67,
+   "short_form_review": null,
+   "at": "2026-12-12T09:24:21+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\clip_01M861X8E772XP0A1AD6ZAF1CD.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 42.02,
+    "kbps": 7997,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -24.4,
+    "static_share": 0.024,
+    "facecam": {
+     "box": [
+      0,
+      352,
+      489,
+      389
+     ],
+     "crop": [
+      488,
+      136,
+      1430,
+      804
+     ],
+     "crop_share": 0.745
+    },
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M861X8E772XP0A1AD6ZAF1CD.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "dark free-roam crash and street shooting; mediocre, not a mission",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-DeadSpikyDonkeyRuleFive-e0GrGpXt9WjyBYQD": {
+   "source": "twitch",
+   "creator": "jynxzi",
+   "title": "boobies",
+   "url": "https://www.twitch.tv/jynxzi/clip/DeadSpikyDonkeyRuleFive-e0GrGpXt9WjyBYQD",
+   "content_id": "VCI-b8806a539b",
+   "views": 37704,
+   "rights": "credited_third_party",
+   "attribution": "@jynxzi (Twitch)",
+   "value": 7.61,
+   "short_form_review": null,
+   "at": "2026-12-12T09:24:42+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-DeadSpikyDonkeyRuleFive-e0GrGpXt9WjyBYQD.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.02,
+    "kbps": 1501,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -26.4,
+    "static_share": 0.01,
+    "pass": false,
+    "reasons": [
+     "1501 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-WonderfulApatheticCourgetteDxCat-7X7l-a2dNzODPNEW": {
+   "source": "twitch",
+   "creator": "maximilian_dood",
+   "title": "Jason's Impeccable Timing",
+   "url": "https://www.twitch.tv/maximilian_dood/clip/WonderfulApatheticCourgetteDxCat-7X7l-a2dNzODPNEW",
+   "content_id": "VCI-a53ba586e5",
+   "views": 1050,
+   "rights": "credited_third_party",
+   "attribution": "@maximilian_dood (Twitch)",
+   "value": 7.41,
+   "short_form_review": null,
+   "at": "2026-12-12T09:24:55+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-WonderfulApatheticCourgetteDxCat-7X7l-a2dNzODPNEW.mp4",
+   "metrics": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60.0,
+    "seconds": 42.35,
+    "kbps": 8180,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.167,
+    "mean_db": -25.8,
+    "static_share": 0.02,
+    "facecam": {
+     "box": [
+      0,
+      895,
+      838,
+      545
+     ],
+     "crop": [
+      837,
+      235,
+      1720,
+      968
+     ],
+     "crop_share": 0.672
+    },
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-WonderfulApatheticCourgetteDxCat-7X7l-a2dNzODPNEW.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "boat under a bridge then half the clip is the map screen",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-PleasantHardSnakeEagleEye-4WJIULH4u70Ewt0r": {
+   "source": "twitch",
+   "creator": "sashagrey",
+   "title": "Chat typical complains",
+   "url": "https://www.twitch.tv/sashagrey/clip/PleasantHardSnakeEagleEye-4WJIULH4u70Ewt0r",
+   "content_id": "VCI-c8f023bacb",
+   "views": 22344,
+   "rights": "credited_third_party",
+   "attribution": "@sashagrey (Twitch)",
+   "value": 7.28,
+   "short_form_review": null,
+   "at": "2026-12-12T09:25:27+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-PleasantHardSnakeEagleEye-4WJIULH4u70Ewt0r.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 25.52,
+    "kbps": 875,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -25.1,
+    "static_share": 0.752,
+    "pass": false,
+    "reasons": [
+     "875 kbps < 4000",
+     "static overlay 75% of frame (facecam, alerts or bars)"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-FineFastPotatoOptimizePrime-inV4L6UqTN4eWTV2": {
+   "source": "twitch",
+   "creator": "auronplay",
+   "title": "ESTAS BIEN LUCIA?",
+   "url": "https://www.twitch.tv/auronplay/clip/FineFastPotatoOptimizePrime-inV4L6UqTN4eWTV2",
+   "content_id": "VCI-3ae95485a4",
+   "views": 27678,
+   "rights": "credited_third_party",
+   "attribution": "@auronplay (Twitch)",
+   "value": 7.21,
+   "short_form_review": null,
+   "at": "2026-12-12T09:25:38+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-FineFastPotatoOptimizePrime-inV4L6UqTN4eWTV2.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.0,
+    "kbps": 5193,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -24.2,
+    "static_share": 0.032,
+    "facecam": {
+     "box": [
+      0,
+      303,
+      446,
+      416
+     ],
+     "crop": [
+      446,
+      124,
+      1472,
+      828
+     ],
+     "crop_share": 0.767
+    },
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-FineFastPotatoOptimizePrime-inV4L6UqTN4eWTV2.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "inventory menus and trunk prompts over the game; nothing happens",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-YawningSpunkyJackalAllenHuhu-Pl7GE85_wGxpq3I7": {
+   "source": "twitch",
+   "creator": "maximilian_dood",
+   "title": "Jason's Personality",
+   "url": "https://www.twitch.tv/maximilian_dood/clip/YawningSpunkyJackalAllenHuhu-Pl7GE85_wGxpq3I7",
+   "content_id": "VCI-d59a80874b",
+   "views": 536,
+   "rights": "credited_third_party",
+   "attribution": "@maximilian_dood (Twitch)",
+   "value": 7.06,
+   "short_form_review": null,
+   "at": "2026-12-12T09:26:12+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-YawningSpunkyJackalAllenHuhu-Pl7GE85_wGxpq3I7.mp4",
+   "metrics": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60.0,
+    "seconds": 60.0,
+    "kbps": 9399,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -23.2,
+    "static_share": 0.044,
+    "facecam": {
+     "box": [
+      0,
+      858,
+      821,
+      582
+     ],
+     "crop": [
+      819,
+      229,
+      1739,
+      976
+     ],
+     "crop_share": 0.679
+    },
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-YawningSpunkyJackalAllenHuhu-Pl7GE85_wGxpq3I7.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "night driving only",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-SmoothHotSalmonWholeWheat-PQfQ2Eo7Hr5np2rD": {
+   "source": "twitch",
+   "creator": "jeanobean0",
+   "title": "lucia..",
+   "url": "https://www.twitch.tv/jeanobean0/clip/SmoothHotSalmonWholeWheat-PQfQ2Eo7Hr5np2rD",
+   "content_id": "VCI-d057f141bc",
+   "views": 19273,
+   "rights": "credited_third_party",
+   "attribution": "@jeanobean0 (Twitch)",
+   "value": 6.91,
+   "short_form_review": null,
+   "at": "2026-12-12T09:26:49+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-SmoothHotSalmonWholeWheat-PQfQ2Eo7Hr5np2rD.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 24.47,
+    "kbps": 1485,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -34.2,
+    "static_share": 0.002,
+    "pass": false,
+    "reasons": [
+     "1485 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-MildRelievedCamelItsBoshyTime-TvpaKLCfEXqT0OZR": {
+   "source": "twitch",
+   "creator": "koragi_ch",
+   "title": "JASON WITH TWO APPLES 🌴🌅 (no !spoilers or !backseating)",
+   "url": "https://www.twitch.tv/koragi_ch/clip/MildRelievedCamelItsBoshyTime-TvpaKLCfEXqT0OZR",
+   "content_id": "VCI-14652b34e0",
+   "views": 17103,
+   "rights": "credited_third_party",
+   "attribution": "@koragi_ch (Twitch)",
+   "value": 6.9,
+   "short_form_review": null,
+   "at": "2026-12-12T09:26:59+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-MildRelievedCamelItsBoshyTime-TvpaKLCfEXqT0OZR.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.0,
+    "kbps": 2497,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -20.2,
+    "static_share": 0.002,
+    "pass": false,
+    "reasons": [
+     "2497 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-AgitatedStupidKleeFutureMan-PNIi0RUPNLiC179R": {
+   "source": "twitch",
+   "creator": "rubius",
+   "title": "JASON SE SPAMEA A TIEMPO",
+   "url": "https://www.twitch.tv/rubius/clip/AgitatedStupidKleeFutureMan-PNIi0RUPNLiC179R",
+   "content_id": "VCI-ca3708341f",
+   "views": 27907,
+   "rights": "credited_third_party",
+   "attribution": "@rubius (Twitch)",
+   "value": 6.84,
+   "short_form_review": null,
+   "at": "2026-12-12T09:27:11+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-AgitatedStupidKleeFutureMan-PNIi0RUPNLiC179R.mp4",
+   "metrics": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60.0,
+    "seconds": 11.68,
+    "kbps": 9560,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -23.4,
+    "static_share": 0.036,
+    "facecam": {
+     "box": [
+      0,
+      330,
+      709,
+      628
+     ],
+     "crop": [
+      707,
+      197,
+      1851,
+      1040
+     ],
+     "crop_share": 0.723
+    },
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-AgitatedStupidKleeFutureMan-PNIi0RUPNLiC179R.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "12 s walking through a dark apartment",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-SpunkyFamousSharkLitFam-GWjLleM47IHidm22": {
+   "source": "twitch",
+   "creator": "rubius",
+   "title": "🥵Lucia GTA6🔥",
+   "url": "https://www.twitch.tv/rubius/clip/SpunkyFamousSharkLitFam-GWjLleM47IHidm22",
+   "content_id": "VCI-46e0b189bc",
+   "views": 28085,
+   "rights": "credited_third_party",
+   "attribution": "@rubius (Twitch)",
+   "value": 6.76,
+   "short_form_review": null,
+   "at": "2026-12-12T09:27:36+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-SpunkyFamousSharkLitFam-GWjLleM47IHidm22.mp4",
+   "metrics": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60.0,
+    "seconds": 27.18,
+    "kbps": 9352,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -21.0,
+    "static_share": 0.013,
+    "facecam": {
+     "box": [
+      0,
+      111,
+      763,
+      582
+     ],
+     "crop": [
+      763,
+      213,
+      1795,
+      1011
+     ],
+     "crop_share": 0.701
+    },
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-SpunkyFamousSharkLitFam-GWjLleM47IHidm22.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "sexualised framing of a character in a swimsuit",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-ExuberantAgileLadiesSoBayed-hpLCAOhuqCbYE8dl": {
+   "source": "twitch",
+   "creator": "sypherpk",
+   "title": "lucia hand",
+   "url": "https://www.twitch.tv/sypherpk/clip/ExuberantAgileLadiesSoBayed-hpLCAOhuqCbYE8dl",
+   "content_id": "VCI-6ac82fa207",
+   "views": 15999,
+   "rights": "credited_third_party",
+   "attribution": "@sypherpk (Twitch)",
+   "value": 6.73,
+   "short_form_review": null,
+   "at": "2026-12-12T09:28:08+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-ExuberantAgileLadiesSoBayed-hpLCAOhuqCbYE8dl.mp4",
+   "metrics": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60.0,
+    "seconds": 39.22,
+    "kbps": 9123,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -23.7,
+    "static_share": 0.07,
+    "facecam": {
+     "box": [
+      0,
+      344,
+      817,
+      709
+     ],
+     "crop": [
+      816,
+      229,
+      1741,
+      979
+     ],
+     "crop_share": 0.68
+    },
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-ExuberantAgileLadiesSoBayed-hpLCAOhuqCbYE8dl.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "top-down shop aftermath with heavy HUD; nothing worth showing",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-SoftEndearingMartenOSsloth-Uv3ogADdBXDeXxlB": {
+   "source": "twitch",
+   "creator": "dewrld",
+   "title": "bro just cracked lucia",
+   "url": "https://www.twitch.tv/dewrld/clip/SoftEndearingMartenOSsloth-Uv3ogADdBXDeXxlB",
+   "content_id": "VCI-3e86e0a8a8",
+   "views": 13521,
+   "rights": "credited_third_party",
+   "attribution": "@dewrld (Twitch)",
+   "value": 6.7,
+   "short_form_review": null,
+   "at": "2026-12-12T09:28:41+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-SoftEndearingMartenOSsloth-Uv3ogADdBXDeXxlB.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 47.45,
+    "kbps": 1415,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -21.6,
+    "static_share": 0.051,
+    "pass": false,
+    "reasons": [
+     "1415 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-LightHungryStinkbugRitzMitz--9h2hfQUsrxODcRm": {
+   "source": "twitch",
+   "creator": "typicalgamer",
+   "title": "Typical gamer finds unknown island with a lost phone on it",
+   "url": "https://www.twitch.tv/typicalgamer/clip/LightHungryStinkbugRitzMitz--9h2hfQUsrxODcRm",
+   "content_id": "VCI-779cb4c589",
+   "views": 13448,
+   "rights": "credited_third_party",
+   "attribution": "@typicalgamer (Twitch)",
+   "value": 6.62,
+   "short_form_review": null,
+   "at": "2026-12-12T09:28:56+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-LightHungryStinkbugRitzMitz--9h2hfQUsrxODcRm.mp4",
+   "metrics": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60.0,
+    "seconds": 30.02,
+    "kbps": 5394,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -28.6,
+    "static_share": 0.044,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-LightHungryStinkbugRitzMitz--9h2hfQUsrxODcRm.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "facecam over the game area; not a mission",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-ManlyArborealStingrayTooSpicy-Ojt_NLWDLDA_9Rnm": {
+   "source": "twitch",
+   "creator": "lemed",
+   "title": "(98% ) ON TERMINE L'HISTOIRE + FEAT AVEC STUNDZOW 1H POUR BRAQUER LE PLUS !! GTA 6 TOUTE LA SOIREE ✨",
+   "url": "https://www.twitch.tv/lemed/clip/ManlyArborealStingrayTooSpicy-Ojt_NLWDLDA_9Rnm",
+   "content_id": "VCI-0959f0945b",
+   "views": 141,
+   "rights": "credited_third_party",
+   "attribution": "@lemed (Twitch)",
+   "value": 6.59,
+   "short_form_review": null,
+   "at": "2026-12-12T09:29:32+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-ManlyArborealStingrayTooSpicy-Ojt_NLWDLDA_9Rnm.mp4",
+   "metrics": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60.0,
+    "seconds": 30.0,
+    "kbps": 9359,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -25.4,
+    "static_share": 0.052,
+    "facecam": {
+     "box": [
+      1865,
+      265,
+      695,
+      610
+     ],
+     "crop": [
+      0,
+      195,
+      1864,
+      1048
+     ],
+     "crop_share": 0.728
+    },
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-ManlyArborealStingrayTooSpicy-Ojt_NLWDLDA_9Rnm.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "too dark and red to read; murky action",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-PiercingRepleteOpossumM4xHeh-BQaAC_D4qWHodHCB": {
+   "source": "twitch",
+   "creator": "jeanobean0",
+   "title": "lucia",
+   "url": "https://www.twitch.tv/jeanobean0/clip/PiercingRepleteOpossumM4xHeh-BQaAC_D4qWHodHCB",
+   "content_id": "VCI-a5f23a7d78",
+   "views": 12218,
+   "rights": "credited_third_party",
+   "attribution": "@jeanobean0 (Twitch)",
+   "value": 6.56,
+   "short_form_review": null,
+   "at": "2026-12-12T09:30:02+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-PiercingRepleteOpossumM4xHeh-BQaAC_D4qWHodHCB.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.01,
+    "kbps": 1392,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -35.3,
+    "static_share": 0.003,
+    "pass": false,
+    "reasons": [
+     "1392 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-ObliqueSourSharkHassaanChop-zjHyiaQbzB6EqdBb": {
+   "source": "twitch",
+   "creator": "chloeyummyyy",
+   "title": "lucia",
+   "url": "https://www.twitch.tv/chloeyummyyy/clip/ObliqueSourSharkHassaanChop-zjHyiaQbzB6EqdBb",
+   "content_id": "VCI-f13463b70f",
+   "views": 18859,
+   "rights": "credited_third_party",
+   "attribution": "@chloeyummyyy (Twitch)",
+   "value": 6.49,
+   "short_form_review": null,
+   "at": "2026-12-12T09:30:13+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-ObliqueSourSharkHassaanChop-zjHyiaQbzB6EqdBb.mp4",
+   "metrics": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "seconds": 19.97,
+    "kbps": 2560,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -27.3,
+    "static_share": 0.145,
+    "facecam": {
+     "box": [
+      780,
+      0,
+      500,
+      327
+     ],
+     "crop": [
+      0,
+      140,
+      780,
+      439
+     ],
+     "crop_share": 0.609
+    },
+    "pass": false,
+    "reasons": [
+     "facecam [780, 0, 500, 327]: the clean crop keeps only 61% of the width"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-LovelyDoubtfulApeShazBotstix-V8emROS9xMEPS_Zx": {
+   "source": "twitch",
+   "creator": "dizzykitten",
+   "title": "JASON?",
+   "url": "https://www.twitch.tv/dizzykitten/clip/LovelyDoubtfulApeShazBotstix-V8emROS9xMEPS_Zx",
+   "content_id": "VCI-84bfd158d9",
+   "views": 9614,
+   "rights": "credited_third_party",
+   "attribution": "@dizzykitten (Twitch)",
+   "value": 6.47,
+   "short_form_review": null,
+   "at": "2026-12-12T09:30:33+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-LovelyDoubtfulApeShazBotstix-V8emROS9xMEPS_Zx.mp4",
+   "metrics": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60.0,
+    "seconds": 60.0,
+    "kbps": 9271,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -18.8,
+    "static_share": 0.024,
+    "facecam": {
+     "box": [
+      0,
+      193,
+      979,
+      882
+     ],
+     "crop": [
+      979,
+      275,
+      1579,
+      888
+     ],
+     "crop_share": 0.617
+    },
+    "pass": false,
+    "reasons": [
+     "facecam [0, 193, 979, 882]: the clean crop keeps only 62% of the width"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-HelplessFurryKumquatPlanking-tkBnktF-jHFmkA_B": {
+   "source": "twitch",
+   "creator": "squeezie",
+   "title": "Lucia en pls",
+   "url": "https://www.twitch.tv/squeezie/clip/HelplessFurryKumquatPlanking-tkBnktF-jHFmkA_B",
+   "content_id": "VCI-3e680fdb8d",
+   "views": 9968,
+   "rights": "credited_third_party",
+   "attribution": "@squeezie (Twitch)",
+   "value": 6.47,
+   "short_form_review": null,
+   "at": "2026-12-12T09:31:07+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-HelplessFurryKumquatPlanking-tkBnktF-jHFmkA_B.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 60.0,
+    "kbps": 4715,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -23.8,
+    "static_share": 0.034,
+    "facecam": {
+     "box": [
+      1443,
+      169,
+      477,
+      376
+     ],
+     "crop": [
+      0,
+      134,
+      1442,
+      810
+     ],
+     "crop_share": 0.751
+    },
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-HelplessFurryKumquatPlanking-tkBnktF-jHFmkA_B.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "adult film shoot scene with near nudity",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-AggressiveAmorphousLemurDxAbomb-95VV9mGbxFxEX33_": {
+   "source": "twitch",
+   "creator": "chiblee",
+   "title": "jason thang",
+   "url": "https://www.twitch.tv/chiblee/clip/AggressiveAmorphousLemurDxAbomb-95VV9mGbxFxEX33_",
+   "content_id": "VCI-478d16145d",
+   "views": 9983,
+   "rights": "credited_third_party",
+   "attribution": "@chiblee (Twitch)",
+   "value": 6.43,
+   "short_form_review": null,
+   "at": "2026-12-12T09:31:44+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-AggressiveAmorphousLemurDxAbomb-95VV9mGbxFxEX33_.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 25.25,
+    "kbps": 1235,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -30.7,
+    "static_share": 0.0,
+    "pass": false,
+    "reasons": [
+     "1235 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-EndearingOnerousRaisinFutureMan-RtR1TqzIbSyR65mP": {
+   "source": "twitch",
+   "creator": "jynxzi",
+   "title": "jynxzi reacts to Lucia booty",
+   "url": "https://www.twitch.tv/jynxzi/clip/EndearingOnerousRaisinFutureMan-RtR1TqzIbSyR65mP",
+   "content_id": "VCI-7f3414c7a0",
+   "views": 5725,
+   "rights": "credited_third_party",
+   "attribution": "@jynxzi (Twitch)",
+   "value": 6.34,
+   "short_form_review": null,
+   "at": "2026-12-12T09:31:53+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-EndearingOnerousRaisinFutureMan-RtR1TqzIbSyR65mP.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.0,
+    "kbps": 1510,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -32.1,
+    "static_share": 0.001,
+    "pass": false,
+    "reasons": [
+     "1510 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-TastyPhilanthropicFerretVoteNay-d70WvBwJAtEbxbwY": {
+   "source": "twitch",
+   "creator": "peereira7",
+   "title": "Jason escena",
+   "url": "https://www.twitch.tv/peereira7/clip/TastyPhilanthropicFerretVoteNay-d70WvBwJAtEbxbwY",
+   "content_id": "VCI-508df97ec7",
+   "views": 8942,
+   "rights": "credited_third_party",
+   "attribution": "@peereira7 (Twitch)",
+   "value": 6.32,
+   "short_form_review": null,
+   "at": "2026-12-12T09:32:06+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-TastyPhilanthropicFerretVoteNay-d70WvBwJAtEbxbwY.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 33.58,
+    "kbps": 2542,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -23.0,
+    "static_share": 0.027,
+    "pass": false,
+    "reasons": [
+     "2542 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "clip_01M906HC21C3DXEG76YB4YF968": {
+   "source": "kick",
+   "creator": "kinqdarlin",
+   "title": "¡JASON CON LA GASOLINA! ⛽",
+   "url": "https://kick.com/kinqdarlin/clips/clip_01M906HC21C3DXEG76YB4YF968",
+   "content_id": "VCI-42905998b8",
+   "views": 4,
+   "rights": "credited_third_party",
+   "attribution": "@kinqdarlin (Kick)",
+   "value": 6.32,
+   "short_form_review": "keep",
+   "at": "2026-12-12T09:33:02+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\clip_01M906HC21C3DXEG76YB4YF968.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 62.02,
+    "kbps": 7963,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -28.0,
+    "static_share": 0.037,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M906HC21C3DXEG76YB4YF968.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "facecam and emote overlays inside the game area, weapon menu",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-BloodyBusyLegKreygasm--FAn5rr7J3T2vnvF": {
+   "source": "twitch",
+   "creator": "maximilian_dood",
+   "title": "Jason was DANGER CLOSE!",
+   "url": "https://www.twitch.tv/maximilian_dood/clip/BloodyBusyLegKreygasm--FAn5rr7J3T2vnvF",
+   "content_id": "VCI-315caaf559",
+   "views": 138,
+   "rights": "credited_third_party",
+   "attribution": "@maximilian_dood (Twitch)",
+   "value": 6.25,
+   "short_form_review": null,
+   "at": "2026-12-12T09:33:25+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-BloodyBusyLegKreygasm--FAn5rr7J3T2vnvF.mp4",
+   "metrics": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60.0,
+    "seconds": 32.18,
+    "kbps": 7425,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.111,
+    "mean_db": -24.7,
+    "static_share": 0.037,
+    "facecam": {
+     "box": [
+      0,
+      874,
+      813,
+      566
+     ],
+     "crop": [
+      811,
+      227,
+      1747,
+      981
+     ],
+     "crop_share": 0.682
+    },
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-BloodyBusyLegKreygasm--FAn5rr7J3T2vnvF.jpg",
+   "status": "kept",
+   "review": {
+    "verdict": "keep",
+    "tags": [
+     "mission",
+     "shootout",
+     "police",
+     "explosion",
+     "character"
+    ],
+    "shows": "Mission shootout in a sunny alley: masked Jason and Lucia fire at police SUVs, objective Drive to Rialto Islands, a police car bursts into flames as Lucia runs.",
+    "window": [
+     0,
+     17
+    ],
+    "strength": 7,
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-BlushingAltruisticSalamanderRickroll-fHc0i9TEGcdHBWUf": {
+   "source": "twitch",
+   "creator": "loserfruit",
+   "title": "lucia is a baddie",
+   "url": "https://www.twitch.tv/loserfruit/clip/BlushingAltruisticSalamanderRickroll-fHc0i9TEGcdHBWUf",
+   "content_id": "VCI-7d7bd47a62",
+   "views": 12423,
+   "rights": "credited_third_party",
+   "attribution": "@loserfruit (Twitch)",
+   "value": 6.18,
+   "short_form_review": null,
+   "at": "2026-12-12T09:33:55+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-BlushingAltruisticSalamanderRickroll-fHc0i9TEGcdHBWUf.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 60.01,
+    "kbps": 2831,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -27.8,
+    "static_share": 0.072,
+    "pass": false,
+    "reasons": [
+     "2831 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-AliveNastySkunkJKanStyle-hejXz2Fr-1lB6US5": {
+   "source": "twitch",
+   "creator": "shroud",
+   "title": "Jason jumping on the bed",
+   "url": "https://www.twitch.tv/shroud/clip/AliveNastySkunkJKanStyle-hejXz2Fr-1lB6US5",
+   "content_id": "VCI-e3c992800b",
+   "views": 3909,
+   "rights": "credited_third_party",
+   "attribution": "@shroud (Twitch)",
+   "value": 6.14,
+   "short_form_review": null,
+   "at": "2026-12-12T09:34:15+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-AliveNastySkunkJKanStyle-hejXz2Fr-1lB6US5.mp4",
+   "metrics": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60.0,
+    "seconds": 30.0,
+    "kbps": 9198,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -26.1,
+    "static_share": 0.006,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-AliveNastySkunkJKanStyle-hejXz2Fr-1lB6US5.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "dark motel scene, facecam and live captions over the game",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-InquisitiveKindSheepMingLee-9gW-W9HK3nHZb_Lx": {
+   "source": "twitch",
+   "creator": "loya",
+   "title": "\"Jason and Lucia saving water in the shower\" - Looking",
+   "url": "https://www.twitch.tv/loya/clip/InquisitiveKindSheepMingLee-9gW-W9HK3nHZb_Lx",
+   "content_id": "VCI-5ea2ad956a",
+   "views": 1311,
+   "rights": "credited_third_party",
+   "attribution": "@loya (Twitch)",
+   "value": 6.13,
+   "short_form_review": null,
+   "at": "2026-12-12T09:34:47+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-InquisitiveKindSheepMingLee-9gW-W9HK3nHZb_Lx.mp4",
+   "metrics": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60.0,
+    "seconds": 44.92,
+    "kbps": 9458,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -22.9,
+    "static_share": 0.024,
+    "facecam": {
+     "box": [
+      1770,
+      318,
+      790,
+      746
+     ],
+     "crop": [
+      0,
+      221,
+      1768,
+      995
+     ],
+     "crop_share": 0.691
+    },
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-InquisitiveKindSheepMingLee-9gW-W9HK3nHZb_Lx.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "shower scene, sexual content",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-ElegantEasyDuckPhilosoraptor-AyssY6UlE1coOBHv": {
+   "source": "twitch",
+   "creator": "laeppa",
+   "title": "Lucia the potkukelkka tulee",
+   "url": "https://www.twitch.tv/laeppa/clip/ElegantEasyDuckPhilosoraptor-AyssY6UlE1coOBHv",
+   "content_id": "VCI-10ab93607f",
+   "views": 4431,
+   "rights": "credited_third_party",
+   "attribution": "@laeppa (Twitch)",
+   "value": 6.12,
+   "short_form_review": null,
+   "at": "2026-12-12T09:35:22+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-ElegantEasyDuckPhilosoraptor-AyssY6UlE1coOBHv.mp4",
+   "metrics": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 30.0,
+    "seconds": 30.0,
+    "kbps": 8430,
+    "audio": true,
+    "black_share": 0.106,
+    "frozen_share": 0.096,
+    "mean_db": -28.8,
+    "static_share": 0.092,
+    "pass": false,
+    "reasons": [
+     "black 11%"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-SmoggyEnergeticMangetoutNerfBlueBlaster-s3da3ov9qHt0JHsV": {
+   "source": "twitch",
+   "creator": "samueletienne",
+   "title": "RIP Lucia...",
+   "url": "https://www.twitch.tv/samueletienne/clip/SmoggyEnergeticMangetoutNerfBlueBlaster-s3da3ov9qHt0JHsV",
+   "content_id": "VCI-b36a31acdc",
+   "views": 6698,
+   "rights": "credited_third_party",
+   "attribution": "@samueletienne (Twitch)",
+   "value": 6.12,
+   "short_form_review": null,
+   "at": "2026-12-12T09:35:34+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-SmoggyEnergeticMangetoutNerfBlueBlaster-s3da3ov9qHt0JHsV.mp4",
+   "metrics": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60.0,
+    "seconds": 30.08,
+    "kbps": 9373,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -19.6,
+    "static_share": 0.034,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-SmoggyEnergeticMangetoutNerfBlueBlaster-s3da3ov9qHt0JHsV.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "facecam and stream counters over the game",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-GoodIcyBunnyThunBeast-9GF5lwkXRf-81dax": {
+   "source": "twitch",
+   "creator": "fibii",
+   "title": "Jason crush",
+   "url": "https://www.twitch.tv/fibii/clip/GoodIcyBunnyThunBeast-9GF5lwkXRf-81dax",
+   "content_id": "VCI-1381d3bdbe",
+   "views": 4373,
+   "rights": "credited_third_party",
+   "attribution": "@fibii (Twitch)",
+   "value": 6.11,
+   "short_form_review": null,
+   "at": "2026-12-12T09:36:05+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-GoodIcyBunnyThunBeast-9GF5lwkXRf-81dax.mp4",
+   "metrics": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60.0,
+    "seconds": 30.0,
+    "kbps": 9821,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -25.2,
+    "static_share": 0.02,
+    "facecam": {
+     "box": [
+      1569,
+      164,
+      991,
+      954
+     ],
+     "crop": [
+      0,
+      277,
+      1568,
+      880
+     ],
+     "crop_share": 0.613
+    },
+    "pass": false,
+    "reasons": [
+     "facecam [1569, 164, 991, 954]: the clean crop keeps only 61% of the width"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-ShySweetArugulaRitzMitz-r0u_Fk-H5GzCl__u": {
+   "source": "twitch",
+   "creator": "alanzoka",
+   "title": "LUCIA TA BOLADA",
+   "url": "https://www.twitch.tv/alanzoka/clip/ShySweetArugulaRitzMitz-r0u_Fk-H5GzCl__u",
+   "content_id": "VCI-f4776fb443",
+   "views": 6298,
+   "rights": "credited_third_party",
+   "attribution": "@alanzoka (Twitch)",
+   "value": 6.09,
+   "short_form_review": null,
+   "at": "2026-12-12T09:36:32+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-ShySweetArugulaRitzMitz-r0u_Fk-H5GzCl__u.mp4",
+   "metrics": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60.0,
+    "seconds": 60.0,
+    "kbps": 9726,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -24.9,
+    "static_share": 0.037,
+    "facecam": {
+     "box": [
+      1666,
+      403,
+      894,
+      836
+     ],
+     "crop": [
+      0,
+      251,
+      1664,
+      936
+     ],
+     "crop_share": 0.65
+    },
+    "pass": false,
+    "reasons": [
+     "facecam [1666, 403, 894, 836]: the clean crop keeps only 65% of the width"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-FrailEsteemedSwallowVoteNay-fp64qW0Vj55qEZ-B": {
+   "source": "twitch",
+   "creator": "beamom",
+   "title": "Taporra LUCIA",
+   "url": "https://www.twitch.tv/beamom/clip/FrailEsteemedSwallowVoteNay-fp64qW0Vj55qEZ-B",
+   "content_id": "VCI-5fd7465d26",
+   "views": 4831,
+   "rights": "credited_third_party",
+   "attribution": "@beamom (Twitch)",
+   "value": 6.01,
+   "short_form_review": null,
+   "at": "2026-12-12T09:37:04+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-FrailEsteemedSwallowVoteNay-fp64qW0Vj55qEZ-B.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 19.57,
+    "kbps": 1893,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -29.0,
+    "static_share": 0.066,
+    "pass": false,
+    "reasons": [
+     "1893 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-GloriousShortRamenANELE-1Bn-506RuvLm-UJb": {
+   "source": "twitch",
+   "creator": "theburntpeanut",
+   "title": "Did Lucia Get In?",
+   "url": "https://www.twitch.tv/theburntpeanut/clip/GloriousShortRamenANELE-1Bn-506RuvLm-UJb",
+   "content_id": "VCI-4966002c4e",
+   "views": 5084,
+   "rights": "credited_third_party",
+   "attribution": "@theburntpeanut (Twitch)",
+   "value": 5.98,
+   "short_form_review": null,
+   "at": "2026-12-12T09:37:14+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-GloriousShortRamenANELE-1Bn-506RuvLm-UJb.mp4",
+   "metrics": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60.0,
+    "seconds": 22.88,
+    "kbps": 9555,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -19.4,
+    "static_share": 0.002,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-GloriousShortRamenANELE-1Bn-506RuvLm-UJb.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "dark runway at night, mascot overlay over the game",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-FuriousYawningOcelotDancingBanana-ToZV_oZcldH9-WMU": {
+   "source": "twitch",
+   "creator": "cellbit",
+   "title": "JASON REI DO INFERNO",
+   "url": "https://www.twitch.tv/cellbit/clip/FuriousYawningOcelotDancingBanana-ToZV_oZcldH9-WMU",
+   "content_id": "VCI-25f3c51d34",
+   "views": 4922,
+   "rights": "credited_third_party",
+   "attribution": "@cellbit (Twitch)",
+   "value": 5.96,
+   "short_form_review": null,
+   "at": "2026-12-12T09:37:44+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-FuriousYawningOcelotDancingBanana-ToZV_oZcldH9-WMU.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 32.23,
+    "kbps": 3697,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.05,
+    "mean_db": -19.1,
+    "static_share": 0.019,
+    "pass": false,
+    "reasons": [
+     "3697 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "clip_01M91E226N0KX2GSCA006TY840": {
+   "source": "kick",
+   "creator": "drunk3po",
+   "title": "Lucia needs a bank account",
+   "url": "https://kick.com/drunk3po/clips/clip_01M91E226N0KX2GSCA006TY840",
+   "content_id": "VCI-f743f2fd6a",
+   "views": 3,
+   "rights": "credited_third_party",
+   "attribution": "@drunk3po (Kick)",
+   "value": 5.93,
+   "short_form_review": "keep",
+   "at": "2026-12-12T09:38:02+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\clip_01M91E226N0KX2GSCA006TY840.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 34.02,
+    "kbps": 8075,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -26.2,
+    "static_share": 0.0,
+    "facecam": {
+     "box": [
+      1486,
+      740,
+      434,
+      340
+     ],
+     "crop": [
+      0,
+      122,
+      1484,
+      834
+     ],
+     "crop_share": 0.773
+    },
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M91E226N0KX2GSCA006TY840.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "ordinary driving",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-CorrectRealMallardMoreCowbell-1pzGluvk-BuA2QW6": {
+   "source": "twitch",
+   "creator": "emiru",
+   "title": "where's Lucia?",
+   "url": "https://www.twitch.tv/emiru/clip/CorrectRealMallardMoreCowbell-1pzGluvk-BuA2QW6",
+   "content_id": "VCI-5d3e73e7e8",
+   "views": 4624,
+   "rights": "credited_third_party",
+   "attribution": "@emiru (Twitch)",
+   "value": 5.92,
+   "short_form_review": null,
+   "at": "2026-12-12T09:38:23+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-CorrectRealMallardMoreCowbell-1pzGluvk-BuA2QW6.mp4",
+   "metrics": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60.0,
+    "seconds": 60.0,
+    "kbps": 9266,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -17.4,
+    "static_share": 0.036,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-CorrectRealMallardMoreCowbell-1pzGluvk-BuA2QW6.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "strip club, chat overlay over the game",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-FrigidRenownedRhinocerosTinyFace-L24gKBsfYxbnesyy": {
+   "source": "twitch",
+   "creator": "badgalshay",
+   "title": "JASON COMIN FOR HIS GIRL",
+   "url": "https://www.twitch.tv/badgalshay/clip/FrigidRenownedRhinocerosTinyFace-L24gKBsfYxbnesyy",
+   "content_id": "VCI-bb3ad569d0",
+   "views": 3034,
+   "rights": "credited_third_party",
+   "attribution": "@badgalshay (Twitch)",
+   "value": 5.85,
+   "short_form_review": null,
+   "at": "2026-12-12T09:38:59+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-FrigidRenownedRhinocerosTinyFace-L24gKBsfYxbnesyy.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 46.95,
+    "kbps": 1418,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.022,
+    "mean_db": -30.7,
+    "static_share": 0.046,
+    "pass": false,
+    "reasons": [
+     "1418 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-MuddyAlluringAardvarkTBTacoRight-vsA4rzpgh_WD7ArG": {
+   "source": "twitch",
+   "creator": "bilzo",
+   "title": "nah jason lmfao",
+   "url": "https://www.twitch.tv/bilzo/clip/MuddyAlluringAardvarkTBTacoRight-vsA4rzpgh_WD7ArG",
+   "content_id": "VCI-7f8e4e1b30",
+   "views": 4909,
+   "rights": "credited_third_party",
+   "attribution": "@bilzo (Twitch)",
+   "value": 5.84,
+   "short_form_review": null,
+   "at": "2026-12-12T09:39:13+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-MuddyAlluringAardvarkTBTacoRight-vsA4rzpgh_WD7ArG.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 23.68,
+    "kbps": 1109,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -27.9,
+    "static_share": 0.003,
+    "pass": false,
+    "reasons": [
+     "1109 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-HonorableCrowdedStingrayBrokeBack-bxPSCvnsF6HYSV6s": {
+   "source": "twitch",
+   "creator": "carmen",
+   "title": "Lucia boutta drop Jason.",
+   "url": "https://www.twitch.tv/carmen/clip/HonorableCrowdedStingrayBrokeBack-bxPSCvnsF6HYSV6s",
+   "content_id": "VCI-bf242a81e5",
+   "views": 8951,
+   "rights": "credited_third_party",
+   "attribution": "@carmen (Twitch)",
+   "value": 5.82,
+   "short_form_review": null,
+   "at": "2026-12-12T09:39:24+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-HonorableCrowdedStingrayBrokeBack-bxPSCvnsF6HYSV6s.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.0,
+    "kbps": 5123,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -27.1,
+    "static_share": 0.04,
+    "facecam": {
+     "box": [
+      0,
+      0,
+      630,
+      514
+     ],
+     "crop": [
+      630,
+      176,
+      1288,
+      724
+     ],
+     "crop_share": 0.671
+    },
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-HonorableCrowdedStingrayBrokeBack-bxPSCvnsF6HYSV6s.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "chat overlay over the game, ends on busted screen",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-ManlySlickCockroachCmonBruh-kyy084fn5dC-peNY": {
+   "source": "twitch",
+   "creator": "shroud",
+   "title": "lucia haircut ref",
+   "url": "https://www.twitch.tv/shroud/clip/ManlySlickCockroachCmonBruh-kyy084fn5dC-peNY",
+   "content_id": "VCI-9a3c22c697",
+   "views": 2891,
+   "rights": "credited_third_party",
+   "attribution": "@shroud (Twitch)",
+   "value": 5.79,
+   "short_form_review": null,
+   "at": "2026-12-12T09:39:57+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-ManlySlickCockroachCmonBruh-kyy084fn5dC-peNY.mp4",
+   "metrics": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60.0,
+    "seconds": 22.35,
+    "kbps": 9615,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -32.4,
+    "static_share": 0.77,
+    "pass": false,
+    "reasons": [
+     "static overlay 77% of frame (facecam, alerts or bars)"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-ObservantNastyCaterpillarSMOrc-movPWrISLI_rmrhq": {
+   "source": "twitch",
+   "creator": "vegetta777",
+   "title": "brian",
+   "url": "https://www.twitch.tv/vegetta777/clip/ObservantNastyCaterpillarSMOrc-movPWrISLI_rmrhq",
+   "content_id": "VCI-2f60d0a8da",
+   "views": 4422,
+   "rights": "credited_third_party",
+   "attribution": "@vegetta777 (Twitch)",
+   "value": 5.78,
+   "short_form_review": null,
+   "at": "2026-12-12T09:40:09+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-ObservantNastyCaterpillarSMOrc-movPWrISLI_rmrhq.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 14.78,
+    "kbps": 4876,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -24.9,
+    "static_share": 0.085,
+    "facecam": {
+     "box": [
+      1358,
+      427,
+      562,
+      478
+     ],
+     "crop": [
+      0,
+      158,
+      1356,
+      762
+     ],
+     "crop_share": 0.706
+    },
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-ObservantNastyCaterpillarSMOrc-movPWrISLI_rmrhq.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "driving with streamer live captions",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-GlutenFreeOutstandingLadiesStrawBeary-TRUODw1LFNeL1INN": {
+   "source": "twitch",
+   "creator": "stormfall33",
+   "title": "jason???",
+   "url": "https://www.twitch.tv/stormfall33/clip/GlutenFreeOutstandingLadiesStrawBeary-TRUODw1LFNeL1INN",
+   "content_id": "VCI-bf317c1e08",
+   "views": 4390,
+   "rights": "credited_third_party",
+   "attribution": "@stormfall33 (Twitch)",
+   "value": 5.77,
+   "short_form_review": null,
+   "at": "2026-12-12T09:40:35+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-GlutenFreeOutstandingLadiesStrawBeary-TRUODw1LFNeL1INN.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 33.6,
+    "kbps": 3302,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -31.6,
+    "static_share": 0.002,
+    "pass": false,
+    "reasons": [
+     "3302 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "clip_01M8TQNWX3HRJZWQBS2WR400W7": {
+   "source": "kick",
+   "creator": "say_guz",
+   "title": "F jason no te tocaba",
+   "url": "https://kick.com/say_guz/clips/clip_01M8TQNWX3HRJZWQBS2WR400W7",
+   "content_id": "VCI-055bf488ac",
+   "views": 2,
+   "rights": "credited_third_party",
+   "attribution": "@say_guz (Kick)",
+   "value": 5.73,
+   "short_form_review": "keep",
+   "at": "2026-12-12T09:41:29+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\clip_01M8TQNWX3HRJZWQBS2WR400W7.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 57.99,
+    "kbps": 5977,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -32.8,
+    "static_share": 0.029,
+    "facecam": {
+     "box": [
+      0,
+      0,
+      590,
+      463
+     ],
+     "crop": [
+      590,
+      166,
+      1328,
+      746
+     ],
+     "crop_share": 0.692
+    },
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M8TQNWX3HRJZWQBS2WR400W7.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "ordinary motorbike crash into a pole, not a mission",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-AggressiveDirtyJuiceMau5-JUtlF1yJnsd75LSF": {
+   "source": "twitch",
+   "creator": "michou",
+   "title": "Lucia pète un plomb p1",
+   "url": "https://www.twitch.tv/michou/clip/AggressiveDirtyJuiceMau5-JUtlF1yJnsd75LSF",
+   "content_id": "VCI-f1726a48ba",
+   "views": 7326,
+   "rights": "credited_third_party",
+   "attribution": "@michou (Twitch)",
+   "value": 5.65,
+   "short_form_review": null,
+   "at": "2026-12-12T09:41:53+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-AggressiveDirtyJuiceMau5-JUtlF1yJnsd75LSF.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "seconds": 59.16,
+    "kbps": 5026,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -22.8,
+    "static_share": 0.032,
+    "facecam": {
+     "box": [
+      0,
+      328,
+      547,
+      403
+     ],
+     "crop": [
+      546,
+      152,
+      1372,
+      772
+     ],
+     "crop_share": 0.715
+    },
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-AggressiveDirtyJuiceMau5-JUtlF1yJnsd75LSF.jpg",
+   "status": "kept",
+   "review": {
+    "verdict": "keep",
+    "tags": [
+     "crowd",
+     "npc",
+     "beach",
+     "funny",
+     "character"
+    ],
+    "shows": "Lucia starts a fight at the Muscle Beach outdoor gym and a dozen beachgoers join a huge brawl on the sand, French subtitles from passers-by.",
+    "window": [
+     0,
+     59
+    ],
+    "strength": 7,
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "clip_01M8FSG8724JD5PAZ1VPQ91MMK": {
+   "source": "kick",
+   "creator": "litkillah",
+   "title": "No, Jason, así se hace!",
+   "url": "https://kick.com/litkillah/clips/clip_01M8FSG8724JD5PAZ1VPQ91MMK",
+   "content_id": "VCI-fe7679a0c5",
+   "views": 5031,
+   "rights": "credited_third_party",
+   "attribution": "@litkillah (Kick)",
+   "value": 5.65,
+   "short_form_review": null,
+   "at": "2026-12-12T09:42:40+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\clip_01M8FSG8724JD5PAZ1VPQ91MMK.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 92.0,
+    "kbps": 7493,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -18.1,
+    "static_share": 0.06,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M8FSG8724JD5PAZ1VPQ91MMK.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "strip club lap dance with nudity",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-SarcasticAltruisticShrimpBIRB-F5wTHHEy638n9nYo": {
+   "source": "twitch",
+   "creator": "patstaresat",
+   "title": "Jason accidentally the whole waterfall",
+   "url": "https://www.twitch.tv/patstaresat/clip/SarcasticAltruisticShrimpBIRB-F5wTHHEy638n9nYo",
+   "content_id": "VCI-1a4b584b07",
+   "views": 1843,
+   "rights": "credited_third_party",
+   "attribution": "@patstaresat (Twitch)",
+   "value": 5.62,
+   "short_form_review": null,
+   "at": "2026-12-12T09:43:13+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-SarcasticAltruisticShrimpBIRB-F5wTHHEy638n9nYo.mp4",
+   "metrics": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60.0,
+    "seconds": 60.0,
+    "kbps": 9366,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.066,
+    "mean_db": -28.9,
+    "static_share": 0.271,
+    "pass": false,
+    "reasons": [
+     "static overlay 27% of frame (facecam, alerts or bars)"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "clip_01M960R4S9543FSG799WBK590N": {
+   "source": "kick",
+   "creator": "duske1",
+   "title": "LUCIA IN ACTION!",
+   "url": "https://kick.com/duske1/clips/clip_01M960R4S9543FSG799WBK590N",
+   "content_id": "VCI-41cefb5fe6",
+   "views": 600,
+   "rights": "credited_third_party",
+   "attribution": "@duske1 (Kick)",
+   "value": 5.59,
+   "short_form_review": null,
+   "at": "2026-12-12T09:43:37+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\clip_01M960R4S9543FSG799WBK590N.mp4",
+   "metrics": {
+    "width": 1536,
+    "height": 864,
+    "fps": 30.0,
+    "seconds": 26.02,
+    "kbps": 4506,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -24.0,
+    "static_share": 0.016,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M960R4S9543FSG799WBK590N.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "chat panel and logo over the game",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-AnimatedTardyEagleDoggo-EmbpL0ezKrPJiNG8": {
+   "source": "twitch",
+   "creator": "vei",
+   "title": "o7 Jason",
+   "url": "https://www.twitch.tv/vei/clip/AnimatedTardyEagleDoggo-EmbpL0ezKrPJiNG8",
+   "content_id": "VCI-abad887499",
+   "views": 976,
+   "rights": "credited_third_party",
+   "attribution": "@vei (Twitch)",
+   "value": 5.57,
+   "short_form_review": null,
+   "at": "2026-12-12T09:43:50+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-AnimatedTardyEagleDoggo-EmbpL0ezKrPJiNG8.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.0,
+    "kbps": 1791,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -19.6,
+    "static_share": 0.004,
+    "pass": false,
+    "reasons": [
+     "1791 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-TameMoistSowPraiseIt-20_OA8e4r3k2zB63": {
+   "source": "twitch",
+   "creator": "michou",
+   "title": "Lucia obèse",
+   "url": "https://www.twitch.tv/michou/clip/TameMoistSowPraiseIt-20_OA8e4r3k2zB63",
+   "content_id": "VCI-2900b25e16",
+   "views": 6073,
+   "rights": "credited_third_party",
+   "attribution": "@michou (Twitch)",
+   "value": 5.49,
+   "short_form_review": null,
+   "at": "2026-12-12T09:44:00+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-TameMoistSowPraiseIt-20_OA8e4r3k2zB63.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "seconds": 59.99,
+    "kbps": 2151,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -24.8,
+    "static_share": 0.0,
+    "pass": false,
+    "reasons": [
+     "2151 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-UnsightlyFaithfulVelociraptorPrimeMe-auLnHfuEp1sjGoKN": {
+   "source": "twitch",
+   "creator": "rubius",
+   "title": "GTA6 Lucia🔥",
+   "url": "https://www.twitch.tv/rubius/clip/UnsightlyFaithfulVelociraptorPrimeMe-auLnHfuEp1sjGoKN",
+   "content_id": "VCI-091dfded59",
+   "views": 5733,
+   "rights": "credited_third_party",
+   "attribution": "@rubius (Twitch)",
+   "value": 5.47,
+   "short_form_review": null,
+   "at": "2026-12-12T09:44:20+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-UnsightlyFaithfulVelociraptorPrimeMe-auLnHfuEp1sjGoKN.mp4",
+   "metrics": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60.0,
+    "seconds": 35.32,
+    "kbps": 9171,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -27.8,
+    "static_share": 0.121,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-UnsightlyFaithfulVelociraptorPrimeMe-auLnHfuEp1sjGoKN.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "sex scene; mascot overlay",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-LightBelovedWasabiDancingBanana-TYdBy_Lcx6R0API2": {
+   "source": "twitch",
+   "creator": "fanum",
+   "title": "🌴 CHAPTER 4 🌴 77% 🌴 OMG",
+   "url": "https://www.twitch.tv/fanum/clip/LightBelovedWasabiDancingBanana-TYdBy_Lcx6R0API2",
+   "content_id": "VCI-d3308fabfa",
+   "views": 1059,
+   "rights": "credited_third_party",
+   "attribution": "@fanum (Twitch)",
+   "value": 5.43,
+   "short_form_review": null,
+   "at": "2026-12-12T09:44:51+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-LightBelovedWasabiDancingBanana-TYdBy_Lcx6R0API2.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.02,
+    "kbps": 893,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -29.0,
+    "static_share": 0.182,
+    "pass": false,
+    "reasons": [
+     "893 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-PhilanthropicStylishWaffleDBstyle-S4BTUT5oNcMs2FWZ": {
+   "source": "twitch",
+   "creator": "colinzuka",
+   "title": "Jason est trop nul à la bagarre",
+   "url": "https://www.twitch.tv/colinzuka/clip/PhilanthropicStylishWaffleDBstyle-S4BTUT5oNcMs2FWZ",
+   "content_id": "VCI-ff01bea946",
+   "views": 1211,
+   "rights": "credited_third_party",
+   "attribution": "@colinzuka (Twitch)",
+   "value": 5.42,
+   "short_form_review": null,
+   "at": "2026-12-12T09:45:02+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-PhilanthropicStylishWaffleDBstyle-S4BTUT5oNcMs2FWZ.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 43.33,
+    "kbps": 3488,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -24.0,
+    "static_share": 0.055,
+    "pass": false,
+    "reasons": [
+     "3488 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-CreativeObservantNightingaleTebowing-9Ord4mIySwq5GgHS": {
+   "source": "twitch",
+   "creator": "snapscube",
+   "title": "Why is it ALWAYS JASON",
+   "url": "https://www.twitch.tv/snapscube/clip/CreativeObservantNightingaleTebowing-9Ord4mIySwq5GgHS",
+   "content_id": "VCI-c7b9a6caa4",
+   "views": 1832,
+   "rights": "credited_third_party",
+   "attribution": "@snapscube (Twitch)",
+   "value": 5.41,
+   "short_form_review": null,
+   "at": "2026-12-12T09:45:20+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-CreativeObservantNightingaleTebowing-9Ord4mIySwq5GgHS.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.0,
+    "kbps": 2517,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.097,
+    "mean_db": -31.6,
+    "static_share": 0.033,
+    "pass": false,
+    "reasons": [
+     "2517 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-HedonisticExcitedDuckStinkyCheese-cSzG1bZFy2JA89i2": {
+   "source": "twitch",
+   "creator": "elina",
+   "title": "jason personality",
+   "url": "https://www.twitch.tv/elina/clip/HedonisticExcitedDuckStinkyCheese-cSzG1bZFy2JA89i2",
+   "content_id": "VCI-211db0b02d",
+   "views": 4236,
+   "rights": "credited_third_party",
+   "attribution": "@elina (Twitch)",
+   "value": 5.38,
+   "short_form_review": null,
+   "at": "2026-12-12T09:45:37+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-HedonisticExcitedDuckStinkyCheese-cSzG1bZFy2JA89i2.mp4",
+   "metrics": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60.0,
+    "seconds": 60.0,
+    "kbps": 9437,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -26.4,
+    "static_share": 0.036,
+    "facecam": {
+     "box": [
+      1422,
+      231,
+      1138,
+      1209
+     ],
+     "crop": [
+      0,
+      320,
+      1421,
+      797
+     ],
+     "crop_share": 0.555
+    },
+    "pass": false,
+    "reasons": [
+     "facecam [1422, 231, 1138, 1209]: the clean crop keeps only 56% of the width"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-CovertAffluentChickpeaDoritosChip-vbnFFoxcS5zHQzog": {
+   "source": "twitch",
+   "creator": "michou",
+   "title": "Lucia dans les backroom",
+   "url": "https://www.twitch.tv/michou/clip/CovertAffluentChickpeaDoritosChip-vbnFFoxcS5zHQzog",
+   "content_id": "VCI-a4e4a77bc1",
+   "views": 2036,
+   "rights": "credited_third_party",
+   "attribution": "@michou (Twitch)",
+   "value": 5.33,
+   "short_form_review": null,
+   "at": "2026-12-12T09:46:06+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-CovertAffluentChickpeaDoritosChip-vbnFFoxcS5zHQzog.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "seconds": 30.02,
+    "kbps": 4291,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -25.8,
+    "static_share": 0.033,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-CovertAffluentChickpeaDoritosChip-vbnFFoxcS5zHQzog.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "facecam over the game, live captions, menu",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-EnergeticAnnoyingBeaverRalpherZ-jaWukEoIrPv9bmOg": {
+   "source": "twitch",
+   "creator": "michou",
+   "title": "jason accident",
+   "url": "https://www.twitch.tv/michou/clip/EnergeticAnnoyingBeaverRalpherZ-jaWukEoIrPv9bmOg",
+   "content_id": "VCI-e95f133fb5",
+   "views": 4744,
+   "rights": "credited_third_party",
+   "attribution": "@michou (Twitch)",
+   "value": 5.33,
+   "short_form_review": null,
+   "at": "2026-12-12T09:46:28+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-EnergeticAnnoyingBeaverRalpherZ-jaWukEoIrPv9bmOg.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "seconds": 42.35,
+    "kbps": 3963,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -23.5,
+    "static_share": 0.023,
+    "pass": false,
+    "reasons": [
+     "3963 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-SwissBlushingJellyfishPunchTrees-CLrCcD--jmXV5Gjn": {
+   "source": "twitch",
+   "creator": "bigpuffer",
+   "title": "jason hit that tho",
+   "url": "https://www.twitch.tv/bigpuffer/clip/SwissBlushingJellyfishPunchTrees-CLrCcD--jmXV5Gjn",
+   "content_id": "VCI-05d2737b56",
+   "views": 1602,
+   "rights": "credited_third_party",
+   "attribution": "@bigpuffer (Twitch)",
+   "value": 5.25,
+   "short_form_review": null,
+   "at": "2026-12-12T09:46:38+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-SwissBlushingJellyfishPunchTrees-CLrCcD--jmXV5Gjn.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.02,
+    "kbps": 3082,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -22.2,
+    "static_share": 0.008,
+    "pass": false,
+    "reasons": [
+     "3082 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-ProtectiveAggressiveChickenThisIsSparta-EdQtAflfj6Q-1aTc": {
+   "source": "twitch",
+   "creator": "paigethewitch",
+   "title": "Lucia Stop Shooting People D:",
+   "url": "https://www.twitch.tv/paigethewitch/clip/ProtectiveAggressiveChickenThisIsSparta-EdQtAflfj6Q-1aTc",
+   "content_id": "VCI-3118a05b82",
+   "views": 1382,
+   "rights": "credited_third_party",
+   "attribution": "@paigethewitch (Twitch)",
+   "value": 5.25,
+   "short_form_review": null,
+   "at": "2026-12-12T09:46:48+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-ProtectiveAggressiveChickenThisIsSparta-EdQtAflfj6Q-1aTc.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.0,
+    "kbps": 4764,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -24.3,
+    "static_share": 0.025,
+    "facecam": {
+     "box": [
+      1175,
+      208,
+      745,
+      872
+     ],
+     "crop": [
+      0,
+      208,
+      1174,
+      660
+     ],
+     "crop_share": 0.611
+    },
+    "pass": false,
+    "reasons": [
+     "facecam [1175, 208, 745, 872]: the clean crop keeps only 61% of the width"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "clip_01M8EMMWW8R0XCT41HY248FSP1": {
+   "source": "kick",
+   "creator": "jrocktvv",
+   "title": "What Jason Do?",
+   "url": "https://kick.com/jrocktvv/clips/clip_01M8EMMWW8R0XCT41HY248FSP1",
+   "content_id": "VCI-cff903db5c",
+   "views": 0,
+   "rights": "credited_third_party",
+   "attribution": "@jrocktvv (Kick)",
+   "value": 5.25,
+   "short_form_review": "keep",
+   "at": "2026-12-12T09:47:24+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\clip_01M8EMMWW8R0XCT41HY248FSP1.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "seconds": 32.0,
+    "kbps": 5045,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -33.2,
+    "static_share": 0.013,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M8EMMWW8R0XCT41HY248FSP1.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "facecam overlay, ordinary brawl",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-SassyPricklyInternSuperVinlin-rh0-cJ_coL8z_R1O": {
+   "source": "twitch",
+   "creator": "royalistiq",
+   "title": "Jason laat er geen gras over groeien!",
+   "url": "https://www.twitch.tv/royalistiq/clip/SassyPricklyInternSuperVinlin-rh0-cJ_coL8z_R1O",
+   "content_id": "VCI-ac0eea0c6d",
+   "views": 1477,
+   "rights": "credited_third_party",
+   "attribution": "@royalistiq (Twitch)",
+   "value": 5.24,
+   "short_form_review": null,
+   "at": "2026-12-12T09:47:46+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-SassyPricklyInternSuperVinlin-rh0-cJ_coL8z_R1O.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 60.01,
+    "kbps": 3370,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -24.0,
+    "static_share": 0.045,
+    "pass": false,
+    "reasons": [
+     "3370 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-ReliableAverageWebFUNgineer-m8rTD--hodMm-JVH": {
+   "source": "twitch",
+   "creator": "caseoh_",
+   "title": "jason ok?",
+   "url": "https://www.twitch.tv/caseoh_/clip/ReliableAverageWebFUNgineer-m8rTD--hodMm-JVH",
+   "content_id": "VCI-5e26929c51",
+   "views": 4097,
+   "rights": "credited_third_party",
+   "attribution": "@caseoh_ (Twitch)",
+   "value": 5.2,
+   "short_form_review": null,
+   "at": "2026-12-12T09:48:10+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-ReliableAverageWebFUNgineer-m8rTD--hodMm-JVH.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 60.02,
+    "kbps": 5028,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -32.5,
+    "static_share": 0.026,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-ReliableAverageWebFUNgineer-m8rTD--hodMm-JVH.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "facecam over the game, wandering on a bike",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-ExuberantWittyCrabKeepo-QLx6VEusFl_pnN1V": {
+   "source": "twitch",
+   "creator": "behzinga",
+   "title": "Lucia getting eaten",
+   "url": "https://www.twitch.tv/behzinga/clip/ExuberantWittyCrabKeepo-QLx6VEusFl_pnN1V",
+   "content_id": "VCI-e6e0de8e17",
+   "views": 3690,
+   "rights": "credited_third_party",
+   "attribution": "@behzinga (Twitch)",
+   "value": 5.2,
+   "short_form_review": null,
+   "at": "2026-12-12T09:48:57+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-ExuberantWittyCrabKeepo-QLx6VEusFl_pnN1V.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 29.03,
+    "kbps": 5720,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -30.8,
+    "static_share": 0.0,
+    "facecam": {
+     "box": [
+      0,
+      393,
+      958,
+      687
+     ],
+     "crop": [
+      958,
+      268,
+      960,
+      540
+     ],
+     "crop_share": 0.5
+    },
+    "pass": false,
+    "reasons": [
+     "facecam [0, 393, 958, 687]: the clean crop keeps only 50% of the width"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-StrangeCrazyChinchillaShadyLulu-O-wtmH6Bz3jFGCzR": {
+   "source": "twitch",
+   "creator": "fibii",
+   "title": "🔴ditte is mein jason😩🔴!gameon !juuz !dominos !jbl ᵂᴱᴿᴮᵁᴺᴳ",
+   "url": "https://www.twitch.tv/fibii/clip/StrangeCrazyChinchillaShadyLulu-O-wtmH6Bz3jFGCzR",
+   "content_id": "VCI-52632fc484",
+   "views": 1316,
+   "rights": "credited_third_party",
+   "attribution": "@fibii (Twitch)",
+   "value": 5.19,
+   "short_form_review": null,
+   "at": "2026-12-12T09:49:24+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-StrangeCrazyChinchillaShadyLulu-O-wtmH6Bz3jFGCzR.mp4",
+   "metrics": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60.0,
+    "seconds": 30.0,
+    "kbps": 9736,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -29.6,
+    "static_share": 0.078,
+    "facecam": {
+     "box": [
+      1721,
+      315,
+      839,
+      791
+     ],
+     "crop": [
+      0,
+      235,
+      1720,
+      965
+     ],
+     "crop_share": 0.672
+    },
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-StrangeCrazyChinchillaShadyLulu-O-wtmH6Bz3jFGCzR.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "chat overlay, too dark, nightclub",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-NastyMiniatureChamoisRalpherZ-iTDv2jOHJkKORHlP": {
+   "source": "twitch",
+   "creator": "peter",
+   "title": "LUCIAAA",
+   "url": "https://www.twitch.tv/peter/clip/NastyMiniatureChamoisRalpherZ-iTDv2jOHJkKORHlP",
+   "content_id": "VCI-0d12d671f2",
+   "views": 1115,
+   "rights": "credited_third_party",
+   "attribution": "@peter (Twitch)",
+   "value": 5.18,
+   "short_form_review": null,
+   "at": "2026-12-12T09:50:03+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-NastyMiniatureChamoisRalpherZ-iTDv2jOHJkKORHlP.mp4",
+   "metrics": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60.0,
+    "seconds": 15.05,
+    "kbps": 9661,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -18.6,
+    "static_share": 0.045,
+    "facecam": {
+     "box": [
+      1811,
+      743,
+      749,
+      697
+     ],
+     "crop": [
+      0,
+      208,
+      1811,
+      1019
+     ],
+     "crop_share": 0.707
+    },
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-NastyMiniatureChamoisRalpherZ-iTDv2jOHJkKORHlP.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "chat overlay and live captions over the game",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-SingleAliveRavenDansGame-IKtzPpsiXaZQyzgd": {
+   "source": "twitch",
+   "creator": "areliann",
+   "title": "🦩🌴 ON RETOURNE AUX KEYS - CHAPITRE 3 🌴 | !Liquid !Link !pmm",
+   "url": "https://www.twitch.tv/areliann/clip/SingleAliveRavenDansGame-IKtzPpsiXaZQyzgd",
+   "content_id": "VCI-2c360e5bd6",
+   "views": 743,
+   "rights": "credited_third_party",
+   "attribution": "@areliann (Twitch)",
+   "value": 5.1,
+   "short_form_review": null,
+   "at": "2026-12-12T09:50:32+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-SingleAliveRavenDansGame-IKtzPpsiXaZQyzgd.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.0,
+    "kbps": 1436,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -28.4,
+    "static_share": 0.014,
+    "pass": false,
+    "reasons": [
+     "1436 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-TrustworthyScarySpaghettiCopyThis-DBmgspVAV0VEKhj7": {
+   "source": "twitch",
+   "creator": "rubius",
+   "title": "JASON AUTISTA",
+   "url": "https://www.twitch.tv/rubius/clip/TrustworthyScarySpaghettiCopyThis-DBmgspVAV0VEKhj7",
+   "content_id": "VCI-bc4e562ba0",
+   "views": 2357,
+   "rights": "credited_third_party",
+   "attribution": "@rubius (Twitch)",
+   "value": 5.04,
+   "short_form_review": null,
+   "at": "2026-12-12T09:50:45+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-TrustworthyScarySpaghettiCopyThis-DBmgspVAV0VEKhj7.mp4",
+   "metrics": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60.0,
+    "seconds": 30.0,
+    "kbps": 9273,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.058,
+    "mean_db": -20.2,
+    "static_share": 0.011,
+    "facecam": {
+     "box": [
+      0,
+      202,
+      799,
+      718
+     ],
+     "crop": [
+      797,
+      224,
+      1760,
+      989
+     ],
+     "crop_share": 0.688
+    },
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-TrustworthyScarySpaghettiCopyThis-DBmgspVAV0VEKhj7.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "pause menu and blurred menus for a third of the clip",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-LovelyShakingPuffin4Head-uuew5rc3ob7g0EnA": {
+   "source": "twitch",
+   "creator": "broxh_",
+   "title": "J A Y L U I Chapter 3",
+   "url": "https://www.twitch.tv/broxh_/clip/LovelyShakingPuffin4Head-uuew5rc3ob7g0EnA",
+   "content_id": "VCI-d5d833b10c",
+   "views": 328,
+   "rights": "credited_third_party",
+   "attribution": "@broxh_ (Twitch)",
+   "value": 5.01,
+   "short_form_review": null,
+   "at": "2026-12-12T09:51:20+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-LovelyShakingPuffin4Head-uuew5rc3ob7g0EnA.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.0,
+    "kbps": 896,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.033,
+    "mean_db": -46.0,
+    "static_share": 0.149,
+    "pass": false,
+    "reasons": [
+     "896 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-ColdDoubtfulWebPMSTwin-dlxWZBRjFM2k0kfq": {
+   "source": "twitch",
+   "creator": "kyr_sp33dy",
+   "title": "Lucia goes for a swim",
+   "url": "https://www.twitch.tv/kyr_sp33dy/clip/ColdDoubtfulWebPMSTwin-dlxWZBRjFM2k0kfq",
+   "content_id": "VCI-2b26d65e5f",
+   "views": 957,
+   "rights": "credited_third_party",
+   "attribution": "@kyr_sp33dy (Twitch)",
+   "value": 4.97,
+   "short_form_review": null,
+   "at": "2026-12-12T09:51:33+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-ColdDoubtfulWebPMSTwin-dlxWZBRjFM2k0kfq.mp4",
+   "metrics": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60.0,
+    "seconds": 60.0,
+    "kbps": 9520,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -23.6,
+    "static_share": 0.062,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-ColdDoubtfulWebPMSTwin-dlxWZBRjFM2k0kfq.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "facecam inside the game area, weapon menu",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "clip_01M96RDGWQP96BTNPANCJ8BS82": {
+   "source": "kick",
+   "creator": "rossihd",
+   "title": "Jasons Hole",
+   "url": "https://kick.com/rossihd/clips/clip_01M96RDGWQP96BTNPANCJ8BS82",
+   "content_id": "VCI-4339f01a8d",
+   "views": 4,
+   "rights": "credited_third_party",
+   "attribution": "@rossihd (Kick)",
+   "value": 4.96,
+   "short_form_review": null,
+   "at": "2026-12-12T09:52:35+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\clip_01M96RDGWQP96BTNPANCJ8BS82.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 50.0,
+    "kbps": 6959,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -33.1,
+    "static_share": 0.037,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\clip_01M96RDGWQP96BTNPANCJ8BS82.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "facecam and chat over the game, dark well",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-BusyPlacidBeefHassanChop-mEwh1NbVPtAFlS9z": {
+   "source": "twitch",
+   "creator": "0072gaming",
+   "title": "Jason Selling It🤣",
+   "url": "https://www.twitch.tv/0072gaming/clip/BusyPlacidBeefHassanChop-mEwh1NbVPtAFlS9z",
+   "content_id": "VCI-2c95d7f1e8",
+   "views": 1050,
+   "rights": "credited_third_party",
+   "attribution": "@0072gaming (Twitch)",
+   "value": 4.95,
+   "short_form_review": null,
+   "at": "2026-12-12T09:53:07+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-BusyPlacidBeefHassanChop-mEwh1NbVPtAFlS9z.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "seconds": 54.42,
+    "kbps": 2659,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -26.2,
+    "static_share": 0.006,
+    "pass": false,
+    "reasons": [
+     "2659 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-LivelyStupidCiderDAESuppy-xIGobrccX_KhPyJs": {
+   "source": "twitch",
+   "creator": "fiestafps",
+   "title": "glitch jason Nada/Lucia nada",
+   "url": "https://www.twitch.tv/fiestafps/clip/LivelyStupidCiderDAESuppy-xIGobrccX_KhPyJs",
+   "content_id": "VCI-95444be059",
+   "views": 925,
+   "rights": "credited_third_party",
+   "attribution": "@fiestafps (Twitch)",
+   "value": 4.9,
+   "short_form_review": null,
+   "at": "2026-12-12T09:53:21+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-LivelyStupidCiderDAESuppy-xIGobrccX_KhPyJs.mp4",
+   "metrics": {
+    "width": 1280,
+    "height": 720,
+    "fps": 59.94,
+    "seconds": 30.02,
+    "kbps": 370,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.05,
+    "mean_db": -37.8,
+    "static_share": 0.025,
+    "pass": false,
+    "reasons": [
+     "370 kbps < 2500"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-EntertainingOptimisticFlyCorgiDerp-vJI4OGBswJnhDDG4": {
+   "source": "twitch",
+   "creator": "cohhcarnage",
+   "title": "Bye Lucia o7",
+   "url": "https://www.twitch.tv/cohhcarnage/clip/EntertainingOptimisticFlyCorgiDerp-vJI4OGBswJnhDDG4",
+   "content_id": "VCI-96276f779e",
+   "views": 748,
+   "rights": "credited_third_party",
+   "attribution": "@cohhcarnage (Twitch)",
+   "value": 4.88,
+   "short_form_review": null,
+   "at": "2026-12-12T09:53:32+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-EntertainingOptimisticFlyCorgiDerp-vJI4OGBswJnhDDG4.mp4",
+   "metrics": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60.0,
+    "seconds": 20.78,
+    "kbps": 9072,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -26.5,
+    "static_share": 0.052,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-EntertainingOptimisticFlyCorgiDerp-vJI4OGBswJnhDDG4.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "facecam overlay, dark night bike crash",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-MiniatureDignifiedScorpionHeyGuys-bLySj-EJgjKoRhd6": {
+   "source": "twitch",
+   "creator": "illojuan",
+   "title": "jason nurmagomedov",
+   "url": "https://www.twitch.tv/illojuan/clip/MiniatureDignifiedScorpionHeyGuys-bLySj-EJgjKoRhd6",
+   "content_id": "VCI-24ff475023",
+   "views": 727,
+   "rights": "credited_third_party",
+   "attribution": "@illojuan (Twitch)",
+   "value": 4.87,
+   "short_form_review": null,
+   "at": "2026-12-12T09:54:06+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-MiniatureDignifiedScorpionHeyGuys-bLySj-EJgjKoRhd6.mp4",
+   "metrics": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60.0,
+    "seconds": 30.0,
+    "kbps": 9994,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -31.3,
+    "static_share": 0.021,
+    "facecam": {
+     "box": [
+      0,
+      452,
+      798,
+      727
+     ],
+     "crop": [
+      797,
+      224,
+      1760,
+      989
+     ],
+     "crop_share": 0.688
+    },
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-MiniatureDignifiedScorpionHeyGuys-bLySj-EJgjKoRhd6.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "ordinary street fistfight",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-MildBoringCrowBabyRage-ypcRbSf6Na1XWZac": {
+   "source": "twitch",
+   "creator": "grimmmz",
+   "title": "[DROPS] GTA 6 Chapter 4 DAY 14! [Professional status}  !gta6 later | !youtube |🌙Afternoon Gaming🌙|",
+   "url": "https://www.twitch.tv/grimmmz/clip/MildBoringCrowBabyRage-ypcRbSf6Na1XWZac",
+   "content_id": "VCI-c0d48d2b7b",
+   "views": 305,
+   "rights": "credited_third_party",
+   "attribution": "@grimmmz (Twitch)",
+   "value": 4.87,
+   "short_form_review": null,
+   "at": "2026-12-12T09:54:44+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-MildBoringCrowBabyRage-ypcRbSf6Na1XWZac.mp4",
+   "metrics": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60.0,
+    "seconds": 30.0,
+    "kbps": 7324,
+    "audio": true,
+    "black_share": 0.111,
+    "frozen_share": 0.087,
+    "mean_db": -29.9,
+    "static_share": 0.026,
+    "pass": false,
+    "reasons": [
+     "black 11%"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-AdventurousDirtySaladOMGScoots-vBNvHrVMFAid9x9s": {
+   "source": "twitch",
+   "creator": "anaismrn",
+   "title": "Jason et Lucas",
+   "url": "https://www.twitch.tv/anaismrn/clip/AdventurousDirtySaladOMGScoots-vBNvHrVMFAid9x9s",
+   "content_id": "VCI-b317b9117b",
+   "views": 881,
+   "rights": "credited_third_party",
+   "attribution": "@anaismrn (Twitch)",
+   "value": 4.84,
+   "short_form_review": null,
+   "at": "2026-12-12T09:55:00+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-AdventurousDirtySaladOMGScoots-vBNvHrVMFAid9x9s.mp4",
+   "metrics": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60.0,
+    "seconds": 30.0,
+    "kbps": 9248,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -26.8,
+    "static_share": 0.026,
+    "facecam": {
+     "box": [
+      1899,
+      513,
+      661,
+      610
+     ],
+     "crop": [
+      0,
+      184,
+      1899,
+      1067
+     ],
+     "crop_share": 0.742
+    },
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-AdventurousDirtySaladOMGScoots-vBNvHrVMFAid9x9s.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "weapon wheel menus, nothing happens",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-SmilingDifficultClintUnSane-P00H9kvARTJIko-_": {
+   "source": "twitch",
+   "creator": "bigpuffer",
+   "title": "jason.. hold me",
+   "url": "https://www.twitch.tv/bigpuffer/clip/SmilingDifficultClintUnSane-P00H9kvARTJIko-_",
+   "content_id": "VCI-b91f4d5d67",
+   "views": 143,
+   "rights": "credited_third_party",
+   "attribution": "@bigpuffer (Twitch)",
+   "value": 4.82,
+   "short_form_review": null,
+   "at": "2026-12-12T09:55:37+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-SmilingDifficultClintUnSane-P00H9kvARTJIko-_.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.02,
+    "kbps": 3069,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.115,
+    "mean_db": -26.2,
+    "static_share": 0.025,
+    "pass": false,
+    "reasons": [
+     "3069 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-DignifiedMushyCarabeefCopyThis-POnEioYrdbmsfR6-": {
+   "source": "twitch",
+   "creator": "auronplay",
+   "title": "jason sigueme",
+   "url": "https://www.twitch.tv/auronplay/clip/DignifiedMushyCarabeefCopyThis-POnEioYrdbmsfR6-",
+   "content_id": "VCI-c9d4424a80",
+   "views": 201,
+   "rights": "credited_third_party",
+   "attribution": "@auronplay (Twitch)",
+   "value": 4.82,
+   "short_form_review": null,
+   "at": "2026-12-12T09:55:50+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-DignifiedMushyCarabeefCopyThis-POnEioYrdbmsfR6-.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 17.17,
+    "kbps": 3868,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -24.4,
+    "static_share": 0.03,
+    "pass": false,
+    "reasons": [
+     "3868 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-AdorablePowerfulStarCurseLit-mK9lXYTKmNde5OIB": {
+   "source": "twitch",
+   "creator": "saber2080",
+   "title": "BLOODLUSTED MURDEROUS LUCIA",
+   "url": "https://www.twitch.tv/saber2080/clip/AdorablePowerfulStarCurseLit-mK9lXYTKmNde5OIB",
+   "content_id": "VCI-06212f609c",
+   "views": 1438,
+   "rights": "credited_third_party",
+   "attribution": "@saber2080 (Twitch)",
+   "value": 4.81,
+   "short_form_review": null,
+   "at": "2026-12-12T09:56:05+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-AdorablePowerfulStarCurseLit-mK9lXYTKmNde5OIB.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "seconds": 55.36,
+    "kbps": 3217,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.018,
+    "mean_db": -23.4,
+    "static_share": 0.001,
+    "pass": false,
+    "reasons": [
+     "3217 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-BovineHelpfulPandaYouWHY-6RNsaq1PQ-i3GzXk": {
+   "source": "twitch",
+   "creator": "jacque",
+   "title": "FEMALE NICKEH30 🔴CHAPTER 2 🔴GTA VI🔴 BRO THINKS SHES LUCIA 🔴  DROPS ON 🔴LUCIA COSPLAY🔴!socials",
+   "url": "https://www.twitch.tv/jacque/clip/BovineHelpfulPandaYouWHY-6RNsaq1PQ-i3GzXk",
+   "content_id": "VCI-bafaed8aca",
+   "views": 815,
+   "rights": "credited_third_party",
+   "attribution": "@jacque (Twitch)",
+   "value": 4.8,
+   "short_form_review": null,
+   "at": "2026-12-12T09:56:28+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-BovineHelpfulPandaYouWHY-6RNsaq1PQ-i3GzXk.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 60.01,
+    "kbps": 3443,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -24.9,
+    "static_share": 0.043,
+    "pass": false,
+    "reasons": [
+     "3443 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-PeppyGiantWebDxAbomb-RjHn9QRPLc3p0v41": {
+   "source": "twitch",
+   "creator": "salomelons",
+   "title": "LUCIA COSPLAY PINK DRESS",
+   "url": "https://www.twitch.tv/salomelons/clip/PeppyGiantWebDxAbomb-RjHn9QRPLc3p0v41",
+   "content_id": "VCI-ec16ca7b59",
+   "views": 677,
+   "rights": "credited_third_party",
+   "attribution": "@salomelons (Twitch)",
+   "value": 4.78,
+   "short_form_review": null,
+   "at": "2026-12-12T09:56:51+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-PeppyGiantWebDxAbomb-RjHn9QRPLc3p0v41.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 19.5,
+    "kbps": 984,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -30.4,
+    "static_share": 0.117,
+    "pass": false,
+    "reasons": [
+     "984 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-LuckyPoliteTurnipDAESuppy-zfhtumo5lBWvWEV8": {
+   "source": "twitch",
+   "creator": "notandierhoe",
+   "title": "STREAMAS DAY3! GTA 6 | Chapter 4 <3",
+   "url": "https://www.twitch.tv/notandierhoe/clip/LuckyPoliteTurnipDAESuppy-zfhtumo5lBWvWEV8",
+   "content_id": "VCI-99352e0b30",
+   "views": 825,
+   "rights": "credited_third_party",
+   "attribution": "@notandierhoe (Twitch)",
+   "value": 4.77,
+   "short_form_review": null,
+   "at": "2026-12-12T09:57:01+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-LuckyPoliteTurnipDAESuppy-zfhtumo5lBWvWEV8.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "seconds": 60.01,
+    "kbps": 2443,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.09,
+    "mean_db": -36.2,
+    "static_share": 0.088,
+    "pass": false,
+    "reasons": [
+     "2443 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-ConsiderateMiniatureHyenaMrDestructoid-3EGRieQk0jR2ACxc": {
+   "source": "twitch",
+   "creator": "alyska",
+   "title": "dont mess with Lucia!",
+   "url": "https://www.twitch.tv/alyska/clip/ConsiderateMiniatureHyenaMrDestructoid-3EGRieQk0jR2ACxc",
+   "content_id": "VCI-f716e5031e",
+   "views": 723,
+   "rights": "credited_third_party",
+   "attribution": "@alyska (Twitch)",
+   "value": 4.77,
+   "short_form_review": null,
+   "at": "2026-12-12T09:57:22+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-ConsiderateMiniatureHyenaMrDestructoid-3EGRieQk0jR2ACxc.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.02,
+    "kbps": 6070,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -35.6,
+    "static_share": 0.043,
+    "facecam": {
+     "box": [
+      1306,
+      0,
+      614,
+      621
+     ],
+     "crop": [
+      0,
+      172,
+      1304,
+      734
+     ],
+     "crop_share": 0.679
+    },
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-ConsiderateMiniatureHyenaMrDestructoid-3EGRieQk0jR2ACxc.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "mundane package pick-up errand",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-VictoriousPolishedThymeWow-vdn9OPw7l-a7Xi6j": {
+   "source": "twitch",
+   "creator": "fanum",
+   "title": "🌴 CHAPTER 4 🌴 77% 🌴",
+   "url": "https://www.twitch.tv/fanum/clip/VictoriousPolishedThymeWow-vdn9OPw7l-a7Xi6j",
+   "content_id": "VCI-add5a2e43d",
+   "views": 755,
+   "rights": "credited_third_party",
+   "attribution": "@fanum (Twitch)",
+   "value": 4.75,
+   "short_form_review": null,
+   "at": "2026-12-12T09:57:56+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-VictoriousPolishedThymeWow-vdn9OPw7l-a7Xi6j.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.02,
+    "kbps": 3223,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.08,
+    "mean_db": -32.0,
+    "static_share": 0.015,
+    "pass": false,
+    "reasons": [
+     "3223 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-SpeedyBillowingJayThunBeast-fKBaqmiXYA535H65": {
+   "source": "twitch",
+   "creator": "kyr_sp33dy",
+   "title": "Jason joins Lucia in the sky",
+   "url": "https://www.twitch.tv/kyr_sp33dy/clip/SpeedyBillowingJayThunBeast-fKBaqmiXYA535H65",
+   "content_id": "VCI-261bd5e4ef",
+   "views": 744,
+   "rights": "credited_third_party",
+   "attribution": "@kyr_sp33dy (Twitch)",
+   "value": 4.74,
+   "short_form_review": null,
+   "at": "2026-12-12T09:58:12+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-SpeedyBillowingJayThunBeast-fKBaqmiXYA535H65.mp4",
+   "metrics": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60.0,
+    "seconds": 43.38,
+    "kbps": 9306,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -26.1,
+    "static_share": 0.061,
+    "facecam": null,
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-SpeedyBillowingJayThunBeast-fKBaqmiXYA535H65.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "facecam inside the game area",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-HappyPluckyHorseDogFace-ArxkdPGKr-roA6zH": {
+   "source": "twitch",
+   "creator": "ifrostbolt",
+   "title": "[DROPS] CHAPTER 3 IS THE BEST?! GTA 6 @ 60 fps",
+   "url": "https://www.twitch.tv/ifrostbolt/clip/HappyPluckyHorseDogFace-ArxkdPGKr-roA6zH",
+   "content_id": "VCI-92aa2bdc6f",
+   "views": 719,
+   "rights": "credited_third_party",
+   "attribution": "@ifrostbolt (Twitch)",
+   "value": 4.71,
+   "short_form_review": null,
+   "at": "2026-12-12T09:58:53+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-HappyPluckyHorseDogFace-ArxkdPGKr-roA6zH.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 30.0,
+    "kbps": 6140,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -28.4,
+    "static_share": 0.045,
+    "facecam": {
+     "box": [
+      1313,
+      106,
+      607,
+      525
+     ],
+     "crop": [
+      0,
+      170,
+      1312,
+      738
+     ],
+     "crop_share": 0.683
+    },
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-HappyPluckyHorseDogFace-ArxkdPGKr-roA6zH.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "facecam and sub counter overlays, ordinary car theft",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-AnnoyingSleepyTortoiseCeilingCat-ZkZclA1v04-1FAoC": {
+   "source": "twitch",
+   "creator": "luckychamu",
+   "title": "What the hell are you doing, Jason?",
+   "url": "https://www.twitch.tv/luckychamu/clip/AnnoyingSleepyTortoiseCeilingCat-ZkZclA1v04-1FAoC",
+   "content_id": "VCI-48780ee1cb",
+   "views": 432,
+   "rights": "credited_third_party",
+   "attribution": "@luckychamu (Twitch)",
+   "value": 4.68,
+   "short_form_review": null,
+   "at": "2026-12-12T09:59:30+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-AnnoyingSleepyTortoiseCeilingCat-ZkZclA1v04-1FAoC.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 16.94,
+    "kbps": 4751,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -23.2,
+    "static_share": 0.029,
+    "facecam": {
+     "box": [
+      1397,
+      92,
+      523,
+      471
+     ],
+     "crop": [
+      0,
+      146,
+      1396,
+      784
+     ],
+     "crop_share": 0.727
+    },
+    "pass": true,
+    "reasons": []
+   },
+   "sheet": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\sheets\\tw-AnnoyingSleepyTortoiseCeilingCat-ZkZclA1v04-1FAoC.jpg",
+   "status": "rejected_review",
+   "review": {
+    "verdict": "reject",
+    "reason": "phone app and trunk menus, live captions",
+    "by": "claude",
+    "at": "2026-12-12T10:02:27+00:00"
+   }
+  },
+  "tw-SmellyGiantChinchillaBudBlast-1Oc1C8fez-WTfBrX": {
+   "source": "twitch",
+   "creator": "gamemeneer",
+   "title": "JASON!!",
+   "url": "https://www.twitch.tv/gamemeneer/clip/SmellyGiantChinchillaBudBlast-1Oc1C8fez-WTfBrX",
+   "content_id": "VCI-dea830fe13",
+   "views": 593,
+   "rights": "credited_third_party",
+   "attribution": "@gamemeneer (Twitch)",
+   "value": 4.66,
+   "short_form_review": null,
+   "at": "2026-12-12T10:00:00+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-SmellyGiantChinchillaBudBlast-1Oc1C8fez-WTfBrX.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "seconds": 30.02,
+    "kbps": 3950,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -13.8,
+    "static_share": 0.048,
+    "pass": false,
+    "reasons": [
+     "3950 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "tw-DiligentDistinctWormSuperVinlin-RA-3qiQbg5flfHVg": {
+   "source": "twitch",
+   "creator": "norianne",
+   "title": "WzBot CLIP | ON CONTINUE LE CHAPITRE 4 DE GTA 6 ! | GO ATTEINDRE LE MILLION ! !holy (by vanessa_hyz)",
+   "url": "https://www.twitch.tv/norianne/clip/DiligentDistinctWormSuperVinlin-RA-3qiQbg5flfHVg",
+   "content_id": "VCI-27e7d021f4",
+   "views": 431,
+   "rights": "credited_third_party",
+   "attribution": "@norianne (Twitch)",
+   "value": 4.66,
+   "short_form_review": null,
+   "at": "2026-12-12T10:00:17+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-DiligentDistinctWormSuperVinlin-RA-3qiQbg5flfHVg.mp4",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 60.01,
+    "kbps": 3410,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -21.5,
+    "static_share": 0.028,
+    "pass": false,
+    "reasons": [
+     "3410 kbps < 4000"
+    ]
+   },
+   "status": "rejected_quality"
+  },
+  "clip_01M8NNHTZVMHJNS8WWX07MDJS6": {
+   "source": "kick",
+   "creator": "universalunfiltered",
+   "title": "Dance lap for Lucia! ",
+   "url": "https://kick.com/universalunfiltered/clips/clip_01M8NNHTZVMHJNS8WWX07MDJS6",
+   "content_id": "VCI-788266a07b",
+   "views": 1150,
+   "rights": "credited_third_party",
+   "attribution": "@universalunfiltered (Kick)",
+   "value": 4.65,
+   "short_form_review": null,
+   "at": "2026-12-12T10:00:58+00:00",
+   "media": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\clip_01M8NNHTZVMHJNS8WWX07MDJS6.mp4",
+   "metrics": {
+    "width": 1280,
+    "height": 720,
+    "fps": 16.64,
+    "seconds": 102.03,
+    "kbps": 1167,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -32.1,
+    "static_share": 0.0,
+    "pass": false,
+    "reasons": [
+     "16.64 fps",
+     "1167 kbps < 2500"
     ]
    },
    "status": "rejected_quality"

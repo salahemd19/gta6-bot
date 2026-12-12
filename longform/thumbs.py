@@ -116,7 +116,7 @@ def render(concept, out_dir):
     if mock:
         d.text((W - 430, H - 52), "MOCKUP - NOT FOR UPLOAD", font=font(32), fill=(255, 176, 32, 255),
                stroke_width=3, stroke_fill=(0, 0, 0, 255))
-    out_dir = Path(out_dir)
+    out_dir = Path(out_dir) if Path(out_dir).is_absolute() else C.ROOT / out_dir
     out_dir.mkdir(parents=True, exist_ok=True)
     full = out_dir / f"thumb_{concept['id']}.png"
     im.convert("RGB").save(full, optimize=True)
