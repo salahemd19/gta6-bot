@@ -1757,3 +1757,12 @@
 {"at": "2026-12-12T07:57:53+00:00", "job": "analytics_collect", "result": "ok", "detail": "99 YouTube readings; 7 new retention readings (TikTok needs a CSV import)"}
 {"at": "2026-12-12T07:57:53+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
 {"at": "2026-12-12T07:58:37+00:00", "job": "produce", "result": "error (attempt 1/1)", "detail": "RuntimeError: vci-20261212-075759 failed quality control"}
+{"at": "2026-12-12T08:59:34+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-12-12T09:01:02+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
+{"at": "2026-12-12T09:01:02+00:00", "job": "calendar", "result": "ok", "detail": "youtube 0/3 today | tiktok 0/3 today"}
+{"at": "2026-12-12T09:01:03+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled nothing; confirmed nothing"}
+{"at": "2026-12-12T09:01:03+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
+{"at": "2026-12-12T09:01:06+00:00", "job": "analytics_collect", "result": "ok", "detail": "99 YouTube readings; 7 new retention readings (TikTok needs a CSV import)"}
+{"at": "2026-12-12T09:01:06+00:00", "job": "analytics_report", "result": "ok", "detail": "youtube: 156 videos, 38 with 24 h; tiktok: 20 videos, 0 with 24 h"}
+{"at": "2026-12-12T09:01:06+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
+{"at": "2026-12-12T09:01:57+00:00", "job": "produce", "result": "error (attempt 1/1)", "detail": "RuntimeError: vci-20261212-090110 failed quality control"}

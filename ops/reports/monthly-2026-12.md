@@ -1,9 +1,9 @@
-# VICECITY INTEL — Monthly strategic review (2026-12-11)
+# VICECITY INTEL — Monthly strategic review (2026-12-12)
 
 ## Youtube
 - Videos published in the last 30 days with data: 109
 - Median 24 h views: 148 (n=38)
-- Most viewed: GTA 6 Gameplay – Lucia Falls Off a Highway Overpass [60FPS] (1925)
+- Most viewed: GTA 6 Gameplay – Lucia Falls Off a Highway Overpass [60FPS] (1934)
 - Not collected: completion, rewatches
 
 ## Tiktok
