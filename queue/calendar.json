@@ -1,15 +1,10 @@
 {
- "generated": "2026-12-11T22:26+00:00",
+ "generated": "2026-12-12T00:19+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
   "youtube": {
    "days": [
-    {
-     "date": "2026-12-11",
-     "cap": 3,
-     "slots": []
-    },
     {
      "date": "2026-12-12",
      "cap": 3,
@@ -69,20 +64,45 @@
        "title": null
       }
      ]
+    },
+    {
+     "date": "2026-12-14",
+     "cap": 3,
+     "slots": [
+      {
+       "local": "12:45",
+       "utc": "2026-12-14T12:45+00:00",
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "19:20",
+       "utc": "2026-12-14T19:20+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "21:05",
+       "utc": "2026-12-14T21:05+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      }
+     ]
     }
    ],
    "target": 21,
    "cap": 3,
    "filled_today": 0,
-   "empty_next_days": 6
+   "empty_next_days": 9
   },
   "tiktok": {
    "days": [
-    {
-     "date": "2026-12-11",
-     "cap": 3,
-     "slots": []
-    },
     {
      "date": "2026-12-12",
      "cap": 3,
@@ -142,12 +162,42 @@
        "title": null
       }
      ]
+    },
+    {
+     "date": "2026-12-14",
+     "cap": 3,
+     "slots": [
+      {
+       "local": "12:45",
+       "utc": "2026-12-14T12:45+00:00",
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "19:20",
+       "utc": "2026-12-14T19:20+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "21:50",
+       "utc": "2026-12-14T21:50+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      }
+     ]
     }
    ],
    "target": 21,
    "cap": 3,
    "filled_today": 0,
-   "empty_next_days": 6
+   "empty_next_days": 9
   }
  },
  "blocked": [],
