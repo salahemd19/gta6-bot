@@ -2,8 +2,8 @@
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 9,
-  "previous_24h": 12,
-  "news_24h": 20,
+  "previous_24h": 10,
+  "news_24h": 22,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
@@ -26,18 +26,14 @@
     "url": "https://www.twitch.tv/mrgibbon/clip/RelievedLongMallardM4xHeh-7GZ4WQ9o2gO0Oidp"
    }
   ],
-  "trend": 0.77
+  "trend": 0.91
  },
  "races": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 7,
-  "previous_24h": 7,
+  "last_24h": 6,
+  "previous_24h": 8,
   "news_24h": 0,
   "examples": [
-   {
-    "title": "race me!",
-    "url": "https://kick.com/dlit-entertainment/clips/clip_01M9J3Q3TPEWJ7ZTRQ5J6TQDNB"
-   },
    {
     "title": "race",
     "url": "https://kick.com/demonhunter98/clips/clip_01M9JBFG6GJ8V7ARPMMB8HPB4M"
@@ -53,23 +49,23 @@
    {
     "title": "STREET RACE",
     "url": "https://kick.com/xlreightgaming/clips/clip_01M9KYD7A4T7XPAG32ABD2F3DZ"
+   },
+   {
+    "title": "Bueno... quien quiere carreras?",
+    "url": "https://kick.com/m4ster-g4mes/clips/clip_01M9M5SVYWD8C3FGXEHEGMNH93"
    }
   ],
-  "trend": 1.0
+  "trend": 0.78
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 20,
-  "previous_24h": 22,
-  "news_24h": 5,
+  "last_24h": 18,
+  "previous_24h": 23,
+  "news_24h": 6,
   "examples": [
    {
     "title": "plane",
     "url": "https://kick.com/feshowflp/clips/clip_01M9J9R7AVKANXNADRW3G47761"
-   },
-   {
-    "title": "boat lose",
-    "url": "https://kick.com/schlump/clips/clip_01M9J577VFTYRD6YAZ3GTDZARB"
    },
    {
     "title": "Neboj se bike crash :D",
@@ -82,15 +78,19 @@
    {
     "title": "Bike",
     "url": "https://kick.com/mathpaiva/clips/clip_01M9JM0586B1JW2HCHTF0E9PMP"
+   },
+   {
+    "title": "Bike ride gone wrong",
+    "url": "https://kick.com/theshowboat/clips/clip_01M9JJ3JFG9Y7RM22KAFXTTK2P"
    }
   ],
-  "trend": 0.91
+  "trend": 0.79
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
   "last_24h": 13,
   "previous_24h": 7,
-  "news_24h": 3,
+  "news_24h": 4,
   "examples": [
    {
     "title": "Ghost or Tommy cause it definitely Power 🤷🏽‍♂️ ",
@@ -117,21 +117,13 @@
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 71,
-  "previous_24h": 92,
+  "last_24h": 74,
+  "previous_24h": 90,
   "news_24h": 0,
   "examples": [
    {
     "title": "These crash cams are funny",
     "url": "https://kick.com/levelup-ruben/clips/clip_01M8C2Q4CWYQPMQJ4ZW2ZHPP2R"
-   },
-   {
-    "title": "😂",
-    "url": "https://kick.com/kaashplays/clips/clip_01M9J5A8JZ55TAZK9TD25MACH3"
-   },
-   {
-    "title": "WTF ",
-    "url": "https://kick.com/srxbrian/clips/clip_01M9J45ZJE0QACA70PVES4C7X5"
    },
    {
     "title": "PUHAHAHHAHAHAHAHA",
@@ -140,14 +132,22 @@
    {
     "title": "wtf??",
     "url": "https://kick.com/plesingr/clips/clip_01M9JEM81PM7Z8WT5MGM84PYV5"
+   },
+   {
+    "title": "5 kills hahaha",
+    "url": "https://kick.com/atmthereal/clips/clip_01M9JB7YD6AGZS6KS2PYCW7K11"
+   },
+   {
+    "title": "WTF!!!!! #gta #gtavi #gta6",
+    "url": "https://kick.com/delcornerbymac/clips/clip_01M9JNRBGJZCG94RCJ92QZF06J"
    }
   ],
-  "trend": 0.77
+  "trend": 0.82
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 32,
-  "previous_24h": 19,
+  "last_24h": 31,
+  "previous_24h": 22,
   "news_24h": 1,
   "examples": [
    {
@@ -171,12 +171,12 @@
     "url": "https://www.twitch.tv/yann/clip/PrettiestOddGuanacoYee-HoxuVSNPxQzaMlms"
    }
   ],
-  "trend": 1.65
+  "trend": 1.39
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 10,
-  "previous_24h": 8,
+  "last_24h": 11,
+  "previous_24h": 7,
   "news_24h": 7,
   "examples": [
    {
@@ -200,12 +200,12 @@
     "url": "https://kick.com/fatihmic/clips/clip_01M9K8GYFY9QX63083MZN4RS3C"
    }
   ],
-  "trend": 1.22
+  "trend": 1.5
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 21,
-  "previous_24h": 24,
+  "last_24h": 24,
+  "previous_24h": 19,
   "news_24h": 7,
   "examples": [
    {
@@ -229,11 +229,11 @@
     "url": "https://www.twitch.tv/rainhoe/clip/CarefulGracefulChowderSoonerLater-GF6rQsKLtl7X23TG"
    }
   ],
-  "trend": 0.88
+  "trend": 1.25
  },
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 26,
+  "last_24h": 25,
   "previous_24h": 22,
   "news_24h": 1,
   "examples": [
@@ -258,7 +258,7 @@
     "url": "https://kick.com/fattypillow/clips/clip_01M9JBEZ2JNY99M4GTR5HMD0SN"
    }
   ],
-  "trend": 1.17
+  "trend": 1.13
  },
  "english_vehicles": {
   "pillar": "RACING & VEHICLES",
@@ -276,8 +276,8 @@
  "english_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 10,
-  "previous_24h": 10,
-  "news_24h": 20,
+  "previous_24h": 8,
+  "news_24h": 22,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
@@ -300,7 +300,7 @@
     "url": "https://kick.com/viinon/clips/clip_01M9K1TMDWW0JPZSDVV2D029GE"
    }
   ],
-  "trend": 1.0
+  "trend": 1.22
  },
  "english_life": {
   "pillar": "LEONIDA LIFE & DETAILS",
