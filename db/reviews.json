@@ -11822,5 +11822,177 @@
   "verdict": "reject",
   "reason": "Camion bloqué, exploration; aucun événement.",
   "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-0ff227f1da": {
+  "verdict": "reject",
+  "reason": "carte puis conduite sans incident, facecam seule en fin",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-fcb8ebb14f": {
+  "verdict": "reject",
+  "reason": "pas de gameplay, seulement la streameuse",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-c9146ac6cf": {
+  "verdict": "reject",
+  "reason": "moto dans un parking, sans événement net, sombre",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-642d57eb89": {
+  "verdict": "reject",
+  "reason": "marche dans un magasin, menu d'armes, sans événement",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-c8ac6b244e": {
+  "verdict": "reject",
+  "reason": "moto sur route sans incident clair",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-47002b49af": {
+  "verdict": "reject",
+  "reason": "bagarre à mains nues sur personne, pas d'événement fort",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-6ff3fb5cce": {
+  "verdict": "reject",
+  "reason": "fusillade/braquage avec armes, pas assez marquant",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-daf0367ba7": {
+  "verdict": "reject",
+  "reason": "bagarre dans un cours de yoga, violence sur personne, pas assez fort",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-750c9f6b7b": {
+  "verdict": "reject",
+  "reason": "gore/sang visible, menu, pas d'événement fort",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-f10d0fbeed": {
+  "verdict": "reject",
+  "reason": "course à pied et téléphone, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-db6f1ccb25": {
+  "verdict": "reject",
+  "reason": "marche et conduite sans événement",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-b45d9a924e": {
+  "verdict": "reject",
+  "reason": "conduite/marche sans événement net",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-59e4d4a3dc": {
+  "verdict": "reject",
+  "reason": "moto sur piste, chute mineure, score inférieur à 8",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-d49f4b26eb": {
+  "verdict": "keep",
+  "action_fr": "Un pick-up gris percute un obstacle sur une route côtière puis termine sa course sur le bas-côté.",
+  "hooks_fr": [
+   "LE PICK-UP GRIS S'EN SORT ?",
+   "ROUTE CÔTIÈRE : LE PICK-UP TIENT ?",
+   "CE PICK-UP A PRIS QUOI EN PLEIN VIRAGE ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   15.0,
+   25.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 18.8,
+  "title_fr": "Un pick-up gris se crashe sur une route côtière",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": true,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-82710fffca": {
+  "verdict": "reject",
+  "reason": "scène de câlin, contenu suggestif, pas d'événement",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-b0f3b67d55": {
+  "verdict": "reject",
+  "reason": "moto en ville sans incident",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-e68eb7bcdb": {
+  "verdict": "reject",
+  "reason": "conduite de nuit sans incident, trop sombre",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-a7ef03edf1": {
+  "verdict": "reject",
+  "reason": "moto de nuit, sombre, rien ne se passe de net",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-8fc68b6736": {
+  "verdict": "keep",
+  "action_fr": "Un pilote de quad enchaîne une cascade puis est éjecté et retombe près de plots orange.",
+  "hooks_fr": [
+   "CETTE CASCADE EN QUAD : ELLE PASSE ?",
+   "QUAD CONTRE PLOTS ORANGE : QUI GAGNE ?",
+   "LE PILOTE ATTERRIT OÙ ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   12.0,
+   21.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 17.5,
+  "title_fr": "Cascade en quad qui finit en vol plané",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-935e0475c2": {
+  "verdict": "reject",
+  "reason": "moto renverse un piéton, événement mineur et violence sur personne",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-25f9677cfd": {
+  "verdict": "reject",
+  "reason": "dialogue/cutscène, pas d'événement",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-adeaeb30f8": {
+  "verdict": "reject",
+  "reason": "conduite puis cinématique, pas d'événement",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-8469d94533": {
+  "verdict": "reject",
+  "reason": "avatar VTuber plein écran, pas de gameplay lisible",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-15d02556b7": {
+  "verdict": "reject",
+  "reason": "couloir sombre, marche sans événement",
+  "by": "Cloud Claude review 2026-12-12"
  }
 }
