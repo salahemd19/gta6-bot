@@ -11212,5 +11212,151 @@
   "verdict": "reject",
   "reason": "pas d'événement fort (marche, conduite, menu, cutscene, parachute, tir ou non GTA 6) ; strict",
   "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-2e47f63db1": {
+  "verdict": "keep",
+  "action_fr": "Une moto percute un obstacle sur l'autoroute, son pilote est projeté sur la chaussée.",
+  "hooks_fr": [
+   "LA MOTO A FAIT QUOI SUR L'AUTOROUTE ?",
+   "LE PILOTE S'EN SORT-IL APRÈS LE BARIL ?",
+   "MOTO OU FOURGON : QUI PASSE ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   1.0,
+   11.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 5.0,
+  "title_fr": "Un motard est projeté sur l'autoroute",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-abd610661e": {
+  "verdict": "reject",
+  "reason": "boutique de vêtements/menu de personnalisation, aucun événement",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-e4415f9d50": {
+  "verdict": "reject",
+  "reason": "camion dans un péage, aucun événement net avec payoff",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-6a6195c631": {
+  "verdict": "reject",
+  "reason": "braquage de bijouterie, armes, pas d'événement clair",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-9c7feea6f8": {
+  "verdict": "reject",
+  "reason": "voiture et PNJ, événement mineur peu lisible (score < 8)",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-3c5e9b16d4": {
+  "verdict": "reject",
+  "reason": "magasin/carte/écran de fin, pas d'événement",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-e59037af57": {
+  "verdict": "reject",
+  "reason": "achat de moto puis balade, pas d'événement fort; tenue dénudée",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-5a03c7f6d1": {
+  "verdict": "reject",
+  "reason": "nudité, conduite sans incident",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-87ea57d557": {
+  "verdict": "reject",
+  "reason": "poursuite à pied sans payoff",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-a881f0bdd4": {
+  "verdict": "reject",
+  "reason": "conduite de nuit sans incident",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-1c570acd4e": {
+  "verdict": "reject",
+  "reason": "combat au corps à corps / contenu sexuel suggéré",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-d6cea3bd02": {
+  "verdict": "reject",
+  "reason": "scène de magasin, menaces armées, pas d'événement fort",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-8b268c4b8e": {
+  "verdict": "reject",
+  "reason": "mort, menus, carte, pas un moment unique",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-470adb3257": {
+  "verdict": "reject",
+  "reason": "intérieurs, cambriolage sans payoff clair",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-b62a44b432": {
+  "verdict": "reject",
+  "reason": "course en moto sans incident marquant",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-02e39b366a": {
+  "verdict": "reject",
+  "reason": "chute de moto mineure, score < 8",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-2e5e17fbf1": {
+  "verdict": "reject",
+  "reason": "voiture traverse une clôture, événement mineur (score < 8)",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-794f9d7289": {
+  "verdict": "reject",
+  "reason": "plage, tirs, rien de clair",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-d85419ef3d": {
+  "verdict": "reject",
+  "reason": "char d'assaut, armes/explosions, écran de mort",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-24346dcc10": {
+  "verdict": "reject",
+  "reason": "PNJ debout, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-544982d908": {
+  "verdict": "reject",
+  "reason": "moto sans incident, téléphone",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-80b3dd24ae": {
+  "verdict": "reject",
+  "reason": "scène scénarisée/cutscene dans un appartement",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-8fe6a2d506": {
+  "verdict": "reject",
+  "reason": "scène de dialogue/soins, pas d'événement",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-508c793beb": {
+  "verdict": "reject",
+  "reason": "marche et escalade de clôture, pas d'événement",
+  "by": "Cloud Claude review 2026-12-12"
  }
 }
