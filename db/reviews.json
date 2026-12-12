@@ -11066,5 +11066,151 @@
   "reason": "pas du gameplay GTA 6 (streamer en caméra)",
   "not_gta6": true,
   "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-c16b9d04ac": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (marche, conduite, menu, cutscene, parachute, tir ou non GTA 6) ; strict",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-85e1d07c4a": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (marche, conduite, menu, cutscene, parachute, tir ou non GTA 6) ; strict",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-ec4f2a0b32": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (marche, conduite, menu, cutscene, parachute, tir ou non GTA 6) ; strict",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-c799c52013": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (marche, conduite, menu, cutscene, parachute, tir ou non GTA 6) ; strict",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-01b155f6d7": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (marche, conduite, menu, cutscene, parachute, tir ou non GTA 6) ; strict",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-379954effb": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (marche, conduite, menu, cutscene, parachute, tir ou non GTA 6) ; strict",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-1e64b076ee": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (marche, conduite, menu, cutscene, parachute, tir ou non GTA 6) ; strict",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-edaa8ac273": {
+  "verdict": "keep",
+  "action_fr": "Un motard fait un wheeling puis percute une voiture et est projeté sur la route.",
+  "hooks_fr": [
+   "LA MOTO VA OÙ APRÈS CE WHEELING ?",
+   "CETTE BERLINE EST-ELLE PRÊTE À ÇA ?",
+   "WHEELING SUR LA ROUTE : ÇA FINIT COMMENT ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   3.0,
+   13.5
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "none",
+  "focus_x": 0.5,
+  "impact_s": 7.7,
+  "title_fr": "Un motard percute une voiture après un wheeling",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-3f2c1ee57b": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (marche, conduite, menu, cutscene, parachute, tir ou non GTA 6) ; strict",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-f31e4675e5": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (marche, conduite, menu, cutscene, parachute, tir ou non GTA 6) ; strict",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-aabbe3a22b": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (marche, conduite, menu, cutscene, parachute, tir ou non GTA 6) ; strict",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-227769a0b3": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (marche, conduite, menu, cutscene, parachute, tir ou non GTA 6) ; strict",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-a20c463c30": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (marche, conduite, menu, cutscene, parachute, tir ou non GTA 6) ; strict",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-e828363714": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (marche, conduite, menu, cutscene, parachute, tir ou non GTA 6) ; strict",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-86f8acb2cd": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (marche, conduite, menu, cutscene, parachute, tir ou non GTA 6) ; strict",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-0bf05a3b64": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (marche, conduite, menu, cutscene, parachute, tir ou non GTA 6) ; strict",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-1bdebbd6c3": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (marche, conduite, menu, cutscene, parachute, tir ou non GTA 6) ; strict",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-3a3ae4c059": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (marche, conduite, menu, cutscene, parachute, tir ou non GTA 6) ; strict",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-c6cce47f49": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (marche, conduite, menu, cutscene, parachute, tir ou non GTA 6) ; strict",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-ceb85f2d97": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (marche, conduite, menu, cutscene, parachute, tir ou non GTA 6) ; strict",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-2e8c32e4a3": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (marche, conduite, menu, cutscene, parachute, tir ou non GTA 6) ; strict",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-777e16afe1": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (marche, conduite, menu, cutscene, parachute, tir ou non GTA 6) ; strict",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-1bc0267aba": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (marche, conduite, menu, cutscene, parachute, tir ou non GTA 6) ; strict",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-56536988db": {
+  "verdict": "reject",
+  "reason": "pas d'événement fort (marche, conduite, menu, cutscene, parachute, tir ou non GTA 6) ; strict",
+  "by": "Cloud Claude review 2026-12-12"
  }
 }
