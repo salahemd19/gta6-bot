@@ -10945,5 +10945,126 @@
   "verdict": "reject",
   "reason": "événement mineur, pas assez fort",
   "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-6adb18bdfe": {
+  "verdict": "reject",
+  "reason": "marche dans une volière, aucun événement",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-857cca06f4": {
+  "verdict": "reject",
+  "reason": "saut de yacht peu lisible, pas d'événement net",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-27e66bb861": {
+  "verdict": "reject",
+  "reason": "nudité à l'écran",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-6f7c264bc6": {
+  "verdict": "reject",
+  "reason": "conduite de voiture de police, impact seulement sur la dernière image, pas de setup",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-24241d2eea": {
+  "verdict": "reject",
+  "reason": "parachute sur la ville, pas d'événement",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-9e35d93e6b": {
+  "verdict": "reject",
+  "reason": "marche avec une pelle, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-ae8653d57f": {
+  "verdict": "reject",
+  "reason": "personnage accroupi près d'un poteau, rien de notable",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-62fa2c866b": {
+  "verdict": "reject",
+  "reason": "scène de rue confuse avec un chien, pas d'événement clair",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-b67907f0c1": {
+  "verdict": "reject",
+  "reason": "défi BMX sans moment fort lisible",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-25b8843962": {
+  "verdict": "reject",
+  "reason": "marche dans une volière, aucun événement",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-f082964d2e": {
+  "verdict": "reject",
+  "reason": "bagarre de rue, violence sur personne, pas de payoff net",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-5088fa2665": {
+  "verdict": "reject",
+  "reason": "conduite sur autoroute sans incident",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-f14e971a26": {
+  "verdict": "reject",
+  "reason": "voiture sur un pont, accident trop lointain et peu lisible",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-a3873ce1c9": {
+  "verdict": "reject",
+  "reason": "gore (corps ensanglanté)",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-5cd5d4ff1f": {
+  "verdict": "reject",
+  "reason": "salle de sport, aucun événement",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-6211c86ad9": {
+  "verdict": "reject",
+  "reason": "course de nuit sombre, peu lisible, sans payoff",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-80002abd91": {
+  "verdict": "reject",
+  "reason": "menus puis braquage en arme, pas assez clair",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-f8b13af8f2": {
+  "verdict": "reject",
+  "reason": "marche dans un avion, pas d'événement",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-079139e01b": {
+  "verdict": "reject",
+  "reason": "scène de voiture et armes, pas d'événement net",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-25f946d10e": {
+  "verdict": "reject",
+  "reason": "scène d'intérieur sans événement",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-15b00368a2": {
+  "verdict": "reject",
+  "reason": "parachute puis mort et écran noir, pas un événement fort",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-e3b6f134fa": {
+  "verdict": "reject",
+  "reason": "marche dans un hôtel, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-e228f6ea84": {
+  "verdict": "reject",
+  "reason": "conduite d'un pick-up sans incident",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-bd9d19dd2b": {
+  "verdict": "reject",
+  "reason": "pas du gameplay GTA 6 (streamer en caméra)",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-12-12"
  }
 }
