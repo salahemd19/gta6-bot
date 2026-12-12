@@ -3,7 +3,7 @@
 ## Youtube
 - Videos published in the last 7 days with data: 7
 - Median 24 h views: 835 (n=7)
-- Most viewed: GTA 6 Gameplay – Lucia Falls Off a Highway Overpass [60FPS] (1934)
+- Most viewed: GTA 6 Gameplay – Lucia Falls Off a Highway Overpass [60FPS] (1963)
 - Not collected: completion, rewatches
 
 ## Tiktok
