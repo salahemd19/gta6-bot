@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T09:01+00:00",
+ "generated": "2026-12-12T09:04+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -13,17 +13,67 @@
        "local": "12:45",
        "utc": "2026-12-12T12:45+00:00",
        "window": "lunch",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261211-204734",
+       "status": "assigned",
+       "title": "GTA 6 Gameplay FR – Un parachute rate sa cible contre une tour [60FPS]",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261211-204734_youtube.mp4",
+        "title": "GTA 6 Gameplay FR – Un parachute rate sa cible contre une tour [60FPS]",
+        "description": "Un parachutiste fonce vers une tour de Vice City, la percute puis tombe jusqu'à l'écran de mort.\n\nGameplay : monodie sur Twitch – https://www.twitch.tv/monodie/clip/RichScrumptiousDiscDuDudu-uyfCH-4_EmLm9UNl\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
+        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-drift",
+         "title": "VCI Drift",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -16.5
+        }
+       }
       },
       {
        "local": "19:20",
        "utc": "2026-12-12T19:20+00:00",
        "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261211-204709",
+       "status": "assigned",
+       "title": "GTA 6 Gameplay FR – Il saute d'un balcon dans un cabriolet pour fuir les flics [60FPS]",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261211-204709_youtube.mp4",
+        "title": "GTA 6 Gameplay FR – Il saute d'un balcon dans un cabriolet pour fuir les flics [60FPS]",
+        "description": "Pris par des flics sur un balcon, le personnage saute dans un cabriolet rose garé en dessous et démarre.\n\nGameplay : lu_k sur Twitch – https://www.twitch.tv/lu_k/clip/ExuberantKindNuggetsStinkyCheese-yGuq6vrjgRDHyd3O\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
+        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-drift",
+         "title": "VCI Drift",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -16.5
+        }
+       }
       },
       {
        "local": "21:05",
@@ -98,8 +148,8 @@
    ],
    "target": 21,
    "cap": 3,
-   "filled_today": 0,
-   "empty_next_days": 9
+   "filled_today": 2,
+   "empty_next_days": 7
   },
   "tiktok": {
    "days": [
@@ -111,9 +161,32 @@
        "local": "12:45",
        "utc": "2026-12-12T12:45+00:00",
        "window": "lunch",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261211-204734",
+       "status": "assigned",
+       "title": "GTA 6 Gameplay FR – Un parachute rate sa cible contre une tour [60FPS]",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261211-204734_tiktok.mp4",
+        "caption": "GTA 6 Gameplay FR – Un parachute rate sa cible contre une tour [60FPS] 🎥 monodie (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-drift",
+         "title": "VCI Drift",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -16.5
+        }
+       }
       },
       {
        "local": "19:20",
@@ -196,11 +269,17 @@
    ],
    "target": 21,
    "cap": 3,
-   "filled_today": 0,
-   "empty_next_days": 9
+   "filled_today": 1,
+   "empty_next_days": 8
   }
  },
- "blocked": [],
+ "blocked": [
+  {
+   "id": "vci-20261211-204709",
+   "platform": "tiktok",
+   "why": "risque TikTok élevé (lu_k : arme visible; lu_k : tirs; lu_k : bagarre, vol ou police)"
+  }
+ ],
  "waiting_approval": [],
  "missed": []
 }
