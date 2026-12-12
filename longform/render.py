@@ -8,6 +8,7 @@ render(pid)     -> r/<id>_animatic.mp4 (or _final.mp4 when every beat has footag
 qc(pid)         -> r/qc.json: resolution, fps, duration, audio present, integrated loudness and true peak, black
                    segments, open results, frames extracted for a person to look at. Animatics never pass as finals.
 """
+import hashlib
 import json
 import re
 import subprocess
@@ -35,8 +36,161 @@ def rdir(pid):
 
 
 def footage_for(pid, beat):
+    """Own capture first (footage/beat_<n>*.mp4), then reviewed library clips assigned to the beat in script.json
+    ({"library": [{"id": ...}]}): only clips the library marks usable, cut to their reviewed window, with a credit."""
     fd = C.folder(pid) / "footage"
-    return sorted(str(p) for p in fd.glob(f"beat_{beat}_*.mp4")) + sorted(str(p) for p in fd.glob(f"beat_{beat}.mp4")) if fd.exists() else []
+    own = sorted(str(p) for p in fd.glob(f"beat_{beat}_*.mp4")) + sorted(str(p) for p in fd.glob(f"beat_{beat}.mp4")) if fd.exists() else []
+    from . import footage as FT  # noqa: PLC0415
+    lib = FT.load()["clips"]
+    b = next((x for x in S.load(pid)["beats"] if x["id"] == beat), {}) if (C.folder(pid) / "script.json").exists() else {}
+    used = []
+    f = FT.cfg()
+    for ref in b.get("library", []):
+        e = lib.get(ref["id"])
+        if e and f.get("gameplay_only") and e.get("source") in f.get("trailer_sources", []):
+            continue  # owner rule: real gameplay only, never trailer footage
+        if e and e["status"] == "kept" and FT.media_for(ref["id"]):
+            w = e["review"]["window"]
+            credit = e["attribution"] + (" - atmosphere, not the claim" if ref.get("atmosphere") else "")
+            used.append({"file": FT.media_for(ref["id"]), "start": w[0], "len": min(w[1] - w[0], FT.cfg()["max_use_seconds"]),
+                         "credit": credit, "id": ref["id"], "crop": FT.crop_px(e)})
+    return own + used
+
+
+def used_elsewhere(pid):
+    """{clip id: [other projects]} for every library clip this project shares with another project."""
+    me = {r["id"] for b in S.load(pid)["beats"] for r in b.get("library", [])}
+    out = {}
+    for sp in sorted((C.ROOT / "db" / "longform" / "projects").glob("*/script.json")):
+        other = sp.parent.name
+        if other == pid:
+            continue
+        for b in json.loads(sp.read_text(encoding="utf-8-sig")).get("beats", []):
+            for r in b.get("library", []):
+                if r["id"] in me:
+                    out.setdefault(r["id"], []).append(other)
+    return {k: sorted(set(v)) for k, v in out.items()}
+
+
+def footage_policy(pid):
+    """Problems with the owner's footage rule (empty list = fine): trailer clips, clips reused from another video,
+    and footage beats with no real gameplay (own capture or a kept, non-trailer library clip)."""
+    from . import footage as FT  # noqa: PLC0415
+    f, lib = FT.cfg(), FT.load()["clips"]
+    if not f.get("gameplay_only"):
+        return []
+    problems = []
+    for b in S.load(pid)["beats"]:
+        trailer = [r["id"] for r in b.get("library", []) if (lib.get(r["id"]) or {}).get("source") in f.get("trailer_sources", [])]
+        if trailer:
+            problems.append(f"beat {b['id']}: Rockstar trailer footage {trailer}")
+        if not is_graphic(pid, b["id"]) and not footage_for(pid, b["id"]):
+            problems.append(f"beat {b['id']}: no real gameplay clip")
+    if f.get("no_reuse_across_projects"):
+        for cid, others in used_elsewhere(pid).items():
+            problems.append(f"clip {cid} already used in {', '.join(others)}")
+    return problems
+
+
+def platform_sound(pid):
+    """script.json "platform_sound": {"file", "track", "volume_pct"}: a YouTube Audio Library track mixed under the
+    whole video at a fixed volume. Refused (None) above the owner's cap or when the file is missing."""
+    from . import publish as P  # noqa: PLC0415
+    if not (C.folder(pid) / "script.json").exists():
+        return None
+    ps = S.load(pid).get("platform_sound")
+    if not ps or not (C.ROOT / ps.get("file", "")).exists() or not 0 < float(ps.get("volume_pct", 0)) <= P.MAX_SOUND_PCT:
+        return None
+    return ps
+
+
+def is_graphic(pid, beat):
+    """A beat marked "graphic": true in script.json is meant to be a card (rules, scoreboard, end screen): its card is
+    the finished visual, not a placeholder for missing footage."""
+    if not (C.folder(pid) / "script.json").exists():
+        return False
+    return bool(next((x for x in S.load(pid)["beats"] if x["id"] == beat), {}).get("graphic"))
+
+
+def credit_png(text, path):
+    im = Image.new("RGBA", (1920, 1080), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    f = font(30)
+    label = f"CLIP: {text}"
+    w = d.textlength(label, font=f)
+    d.rounded_rectangle((40, 40, 40 + w + 36, 96), radius=10, fill=(7, 6, 13, 200))
+    d.text((58, 50), label, font=f, fill=(0, 240, 255, 255))
+    im.save(path)
+
+
+def still(frame, out, credit, tag, circles=(), crop=None, rows=(), lift=False):
+    """An annotated freeze-frame (a beat's "still"): the source frame cropped to 16:9, circles on what the narration
+    points at (1920x1080 coordinates after the crop), a tag line at the bottom, optional checklist rows on the right
+    [(label, state, colour)], and the source credit baked in so a still is never shown uncredited."""
+    brand = C.cfg()["brand"]
+    im = Image.open(frame).convert("RGB")
+    if crop:
+        im = im.crop(crop)
+    im = im.resize((1920, 1080), Image.LANCZOS)
+    if lift:  # the frame's own bottom is evidence (an on-screen caption): shrink it above the burned-in caption band
+        k = 0.82
+        small = im.resize((int(1920 * k), int(1080 * k)), Image.LANCZOS)
+        im = Image.new("RGB", (1920, 1080), (7, 6, 13))
+        im.paste(small, ((1920 - small.width) // 2, 20))
+        circles = [((x0 * k) + (1920 - small.width) // 2, y0 * k + 20, (x1 * k) + (1920 - small.width) // 2, y1 * k + 20)
+                   for x0, y0, x1, y1 in circles]
+    d = ImageDraw.Draw(im, "RGBA")
+    cyan, mag = hexrgb(brand["cyan"]), hexrgb(brand["magenta"])
+    for x0, y0, x1, y1 in circles:
+        for k, a in ((14, 70), (6, 255)):
+            d.ellipse((x0 - k, y0 - k, x1 + k, y1 + k), outline=cyan + (a,), width=6)
+    if rows:
+        f = font(46)
+        d.rounded_rectangle((1280, 300, 1880, 330 + 90 * len(rows)), 16, fill=(7, 6, 13, 215))
+        for i, (label, state, col) in enumerate(rows):
+            c = hexrgb(brand[col])
+            d.text((1310, 325 + 90 * i), label, font=f, fill=(240, 242, 255, 255))
+            d.text((1310 + 300, 335 + 90 * i), state, font=font(32), fill=c + (255,))
+    if tag:
+        f = font(54)
+        w = d.textlength(tag, font=f)
+        ty = 120  # under the credit: the bottom band belongs to the burned-in captions
+        d.rounded_rectangle((60, ty, 60 + w + 48, ty + 76), 12, fill=(7, 6, 13, 220))
+        d.text((84, ty + 8), tag, font=f, fill=mag + (255,) if tag.startswith("NOT") else (255, 255, 255, 255))
+    label = f"CLIP: {credit}"
+    f = font(30)
+    d.rounded_rectangle((40, 40, 40 + d.textlength(label, font=f) + 36, 96), 10, fill=(7, 6, 13, 200))
+    d.text((58, 50), label, font=f, fill=cyan + (255,))
+    im.save(out, quality=90)
+    return out
+
+
+def has_still(pid, beat):
+    if not (C.folder(pid) / "script.json").exists():
+        return False
+    return still_for(pid, next((x for x in S.load(pid)["beats"] if x["id"] == beat), {})) is not None
+
+
+def still_for(pid, b):
+    """A beat's annotated still (script.json "still": path inside the project), or None."""
+    p = C.folder(pid) / b["still"] if b.get("still") else None
+    return p if p and p.exists() else None
+
+
+SEG_VERSION = 3  # bump when the segment-building code changes, so cached beats are rebuilt
+
+
+def _stat(p):
+    p = Path(p)
+    return [str(p), p.stat().st_size, int(p.stat().st_mtime)] if p.exists() else [str(p), None]
+
+
+def seg_key(b, dur, files, crf, chapter_no, total, animatic, still_png):
+    """Everything a beat's video segment is built from. Same key -> the segment on disk is still right."""
+    src = [dict(f, file=_stat(f["file"])) if isinstance(f, dict) else _stat(f) for f in files]
+    blob = json.dumps([SEG_VERSION, b, dur, crf, chapter_no, total, animatic, src, _stat(still_png) if still_png else None],
+                      sort_keys=True, default=str)
+    return hashlib.sha1(blob.encode()).hexdigest()
 
 
 def edit_plan(pid):
@@ -62,7 +216,7 @@ def edit_plan(pid):
     plan = {"id": pid, "at": C.now(), "frame": "1920x1080 30 fps", "beats": beats, "music": mp,
             "audio_mix": {"voice": "-14 LUFS integrated after mix", "music_under_voice_db": C.cfg()["render"]["music_db_under_voice"],
                           "ducking": "sidechain on the voice, 250 ms release", "true_peak": C.cfg()["render"]["loudness_tp"]},
-            "missing_footage": [x["beat"] for x in beats if not x["footage_files"]],
+            "missing_footage": [x["beat"] for x in beats if not x["footage_files"] and not is_graphic(pid, x["beat"]) and not has_still(pid, x["beat"])],
             "open_results": [x["beat"] for x in beats if x["results_open"]]}
     C.save(C.folder(pid) / "edit_plan.json", plan)
     return plan
@@ -154,18 +308,57 @@ def render(pid, quality="final"):
             seg = out / f"s{b['id']:02d}.mp4"
             files = footage_for(pid, b["id"])
             dur = f"{tl['dur']:.3f}"
-            if files:
-                N.ffmpeg("-stream_loop", "-1", "-i", files[0], "-t", dur, "-an", "-vf",
-                         "scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30,format=yuv420p",
+            fit = "scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30,format=yuv420p"
+            key = seg_key(b, dur, files, crf, seen.index(b["chapter"]) + 1, len(seen), animatic, still_for(pid, b))
+            kf = seg.with_suffix(".key")
+            if seg.exists() and kf.exists() and kf.read_text() == key:  # unchanged beat: reuse its segment
+                sl.write(f"file '{seg.name}'\n")
+                continue
+            if files and isinstance(files[0], dict):
+                # reviewed library clips, each its own window and credit, played in order (never looped: a repeated
+                # 2 s shot reads as filler); the beat's card holds the rest of the narration with a slow push-in
+                parts, used_s = [], 0.0
+                for k, f0 in enumerate(x for x in files if isinstance(x, dict)):
+                    if used_s >= tl["dur"] - 0.5:
+                        break
+                    ln = min(f0["len"], tl["dur"] - used_s)
+                    win = out / f"w{b['id']:02d}_{k}.mp4"
+                    cr = out / f"cr{b['id']:02d}_{k}.png"
+                    credit_png(f0["credit"], cr)
+                    cut = (f"crop={f0['crop'][2]}:{f0['crop'][3]}:{f0['crop'][0]}:{f0['crop'][1]}," if f0.get("crop") else "") + fit
+                    N.ffmpeg("-ss", f"{f0['start']:.2f}", "-t", f"{ln:.3f}", "-i", f0["file"], "-i", cr, "-an", "-filter_complex",
+                             f"[0:v]{cut}[v];[v][1:v]overlay=0:0,format=yuv420p", "-r", "30",
+                             "-c:v", "libx264", "-preset", "veryfast", "-crf", crf, win)
+                    parts.append(win)
+                    used_s += ln
+                rest = tl["dur"] - used_s
+                if rest > 0.05:
+                    png = still_for(pid, b) or out / f"c{b['id']:02d}.png"
+                    if not still_for(pid, b):
+                        card(b, seen.index(b["chapter"]) + 1, len(seen), png, animatic=False)
+                    frames = max(1, int(round(rest * 30)))
+                    hold = out / f"w{b['id']:02d}_card.mp4"
+                    N.ffmpeg("-i", png, "-vf", f"zoompan=z='1+0.04*on/{frames}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
+                             f":d={frames}:s=1920x1080:fps=30,format=yuv420p", "-frames:v", frames,
+                             "-c:v", "libx264", "-preset", "veryfast", "-crf", crf, hold)
+                    parts.append(hold)
+                lst = out / f"w{b['id']:02d}.txt"
+                lst.write_text("".join(f"file '{p.name}'\n" for p in parts), encoding="utf-8")
+                N.ffmpeg("-f", "concat", "-safe", "0", "-i", lst.name, "-t", dur, "-c:v", "libx264", "-preset", "veryfast",
+                         "-crf", crf, "-pix_fmt", "yuv420p", seg.name, cwd=out)
+            elif files:
+                N.ffmpeg("-stream_loop", "-1", "-i", files[0], "-t", dur, "-an", "-vf", fit,
                          "-c:v", "libx264", "-preset", "veryfast", "-crf", crf, seg)
             else:
-                png = out / f"c{b['id']:02d}.png"
-                card(b, seen.index(b["chapter"]) + 1, len(seen), png, animatic)
+                png = still_for(pid, b) or out / f"c{b['id']:02d}.png"
+                if not still_for(pid, b):
+                    card(b, seen.index(b["chapter"]) + 1, len(seen), png, animatic and not b.get("graphic"))
                 frames = max(1, int(round(tl["dur"] * 30)))
                 # centred 5 % push-in over the beat (zoompan keeps the frame centred; a moving crop would pan)
                 N.ffmpeg("-i", png, "-vf", f"zoompan=z='1+0.05*on/{frames}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
                          f":d={frames}:s=1920x1080:fps=30,format=yuv420p", "-frames:v", frames,
                          "-c:v", "libx264", "-preset", "veryfast", "-crf", crf, seg)
+            kf.write_text(key)
             sl.write(f"file '{seg.name}'\n")
     N.ffmpeg("-f", "concat", "-safe", "0", "-i", seg_list.name, "-c", "copy", "video.mp4", cwd=out)
     # narration: each beat's voice padded to its slot, then joined
@@ -178,13 +371,19 @@ def render(pid, quality="final"):
     N.ffmpeg("-f", "concat", "-safe", "0", "-i", vlist.name, "-c", "pcm_s16le", "narration.wav", cwd=out)
     how, cues = N.transcribe(out / "narration.wav", out / "narration.srt",
                              [(tl["start"] + 0.3, tl["start"] + 0.3 + v["seconds"], v["text"]) for tl, v in zip(timeline, voices)],
-                             terms=N.glossary(v["text"] for v in voices))
+                             terms=N.glossary(v["text"] for v in voices), script=" ".join(v["text"] for v in voices), lang=C.language(pid))
     _ass(cues, out / "captions.ass")
     # mix: voice + ducked owned bed + transition sfx at each chapter start after the first
     r = C.cfg()["render"]
     inputs = ["-i", "narration.wav"]
     fc = []
-    if BED.exists():
+    ps = platform_sound(pid)
+    if ps:  # owner rule: a platform library track at a fixed volume (<= the cap) replaces the owned bed
+        inputs += ["-stream_loop", "-1", "-i", str(C.ROOT / ps["file"])]
+        fc.append(f"[1:a]atrim=0:{total:.3f},volume={ps['volume_pct'] / 100:.3f},aformat=channel_layouts=stereo[duck]")
+        fc.append("[0:a]aformat=channel_layouts=stereo[vo]")
+        mix = ["[vo]", "[duck]"]
+    elif BED.exists():
         inputs += ["-stream_loop", "-1", "-i", str(BED)]
         fc.append(f"[1:a]atrim=0:{total:.3f},volume={r['music_db_alone']}dB,aformat=channel_layouts=stereo[bed]")
         fc.append("[0:a]aformat=channel_layouts=stereo,asplit=2[vo][key]")
@@ -194,7 +393,7 @@ def render(pid, quality="final"):
         fc.append("[0:a]aformat=channel_layouts=stereo[vo]")
         mix = ["[vo]"]
     if SFX.exists():
-        k = 1 if not BED.exists() else 2   # next input index: 0 = narration, 1 = bed (when present)
+        k = 2 if (ps or BED.exists()) else 1   # next input index: 0 = narration, 1 = bed (when present)
         for i, ch in enumerate(chapters[1:]):
             inputs += ["-i", str(SFX)]
             k += 1 if i else 0
@@ -213,10 +412,33 @@ def render(pid, quality="final"):
     edl = skills.deadair(out / "narration.srt", floor=0.6, project=pid)  # 0.6 s: long-form keeps sentence breaths
     info = {"id": pid, "at": C.now(), "file": str((out / name).relative_to(C.ROOT)), "animatic": animatic,
             "duration_s": round(total, 2), "voice_sources": sorted({tl["source"] for tl in timeline}),
-            "captions": how, "music_bed": BED.name if BED.exists() else None, "timeline": timeline,
+            "captions": how, "music_bed": (ps["track"] if ps else (BED.name if BED.exists() else None)), "platform_sound": ps, "timeline": timeline,
             "chapters": chapters, "yt_chapters": ych, "yt_edit": edl}
     C.save(out / "render.json", info)
     return info
+
+
+def finish_capclip(pid, export):
+    """Owner rule (11 Dec 2026): no long video is published without a pro montage edit in CapClip. CapClip exports by
+    recording its canvas in real time (MediaRecorder, variable frame rate, webm or mp4), so the export is conformed here
+    to 1920x1080, constant 30 fps, H.264 + AAC 48 kHz at -14 LUFS, recorded as the project's final, then QC runs."""
+    out = rdir(pid)
+    src = Path(export)
+    if not src.exists():
+        return {"finished": False, "why": f"no such export: {src}"}
+    info = C.read(out / "render.json")
+    r = C.cfg()["render"]
+    dst = out / f"{pid}_final_capclip.mp4"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(src),
+                    "-vf", "scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2,fps=30,format=yuv420p",
+                    "-af", f"loudnorm=I={r['loudness_i']}:TP={r['loudness_tp']}:LRA=11,aresample=48000",
+                    "-c:v", "libx264", "-preset", "slow", "-crf", "18", "-r", "30", "-c:a", "aac", "-b:a", "320k",
+                    "-movflags", "+faststart", str(dst)], check=True)
+    dur = float(_probe(dst).get("format", {}).get("duration", 0))
+    info.update(file=str(dst.relative_to(C.ROOT)), duration_s=round(dur, 2), animatic=False,
+                edited_in="capclip", capclip_export=str(src), capclip_at=C.now())
+    C.save(out / "render.json", info)
+    return {"finished": True, "file": info["file"], "qc": qc(pid)}
 
 
 def qc(pid):
@@ -248,10 +470,16 @@ def qc(pid):
         "true_peak_ok": bool(peak) and float(peak[-1]) <= target["loudness_tp"] + 0.5,
         "no_black_over_1.5s": not blacks,
         "chapters_valid": (info.get("yt_chapters") or {}).get("valid", False) or len(info["chapters"]) >= 3}
+    policy = footage_policy(pid)
+    checks["real_gameplay_only"] = not policy
+    checks["edited_in_capclip"] = info.get("edited_in") == "capclip"
     res = {"at": C.now(), "file": info["file"], "duration_s": round(dur, 2), "integrated_lufs": float(I[-1]) if I else None,
            "true_peak_dbfs": float(peak[-1]) if peak else None, "black_segments": blacks, "checks": checks,
+           "footage_problems": policy,
            "pass": all(checks.values()), "animatic": info["animatic"], "frames_to_inspect": frames,
-           "uploadable": all(checks.values()) and not info["animatic"]}
+           "draft_voice": any("draft" in s or s == "none" for s in info.get("voice_sources", [])),
+           "uploadable": all(checks.values()) and not info["animatic"]
+           and not any("draft" in s or s == "none" for s in info.get("voice_sources", []))}
     C.save(out / "qc.json", res)
     return res
 

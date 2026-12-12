@@ -1,0 +1,746 @@
+{
+ "id": "lf002",
+ "at": "2026-12-11T20:27:40+00:00",
+ "frame": "1920x1080 30 fps",
+ "beats": [
+  {
+   "beat": 1,
+   "chapter": "Le défi",
+   "kind": "hook",
+   "final_cut_target_s": 13,
+   "capture": "Cold open on @ishowspeed's swamp alligator lunge (credited), punch-in on the lunge.",
+   "overlay_text": "DEVINEZ LE CHIFFRE",
+   "claims": [
+    "G1",
+    "R1"
+   ],
+   "transition_in": "cold open, hard cut",
+   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
+   "map": null,
+   "music": {
+    "cue": "tension-low",
+    "track_options": [
+     "ytal-mirror-mirror",
+     "ytal-legend",
+     "ytal-digital-sunlight"
+    ],
+    "brief": "dark ambient, slow pulse, no drums for the first 20 s"
+   },
+   "sfx": [],
+   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
+   "footage_files": [
+    {
+     "file": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-SaltyNurturingLemurTheTarFu-3ej0bUCgdkgqGxkT.mp4",
+     "start": 0,
+     "len": 16,
+     "credit": "@ishowspeed (Twitch)",
+     "id": "tw-SaltyNurturingLemurTheTarFu-3ej0bUCgdkgqGxkT",
+     "crop": [
+      486,
+      136,
+      1432,
+      806
+     ]
+    }
+   ],
+   "results_open": false
+  },
+  {
+   "beat": 2,
+   "chapter": "Le défi",
+   "kind": "turn",
+   "final_cut_target_s": 24,
+   "capture": "Board: LEONIDA (real gameplay filmed by players, credited) vs FLORIDE (wildlife agencies, scientists, press).",
+   "overlay_text": "LEONIDA VS FLORIDE",
+   "claims": [],
+   "transition_in": "straight cut on action",
+   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
+   "map": null,
+   "music": {
+    "cue": "tension-low",
+    "track_options": [
+     "ytal-mirror-mirror",
+     "ytal-legend",
+     "ytal-digital-sunlight"
+    ],
+    "brief": "dark ambient, slow pulse, no drums for the first 20 s"
+   },
+   "sfx": [],
+   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
+   "footage_files": [],
+   "results_open": false
+  },
+  {
+   "beat": 3,
+   "chapter": "Les alligators des marais",
+   "kind": "body",
+   "final_cut_target_s": 32,
+   "capture": "Gameplay: @gta6world-50 stalks an alligator on a muddy bank; @rossihd's truck through flooded grassland; @nyanners' seaplane over the wetland. Then the board: 8 700+.",
+   "overlay_text": "8 700+ EN 2024",
+   "claims": [
+    "G1",
+    "R1"
+   ],
+   "transition_in": "chapter card 0.6 s + transition sfx",
+   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
+   "map": null,
+   "music": {
+    "cue": "swamp-pulse",
+    "track_options": [
+     "ytal-digital-sunlight",
+     "ytal-legend",
+     "vci-night-drive"
+    ],
+    "brief": "humid synth pulse, sparse percussion, 80-95 bpm"
+   },
+   "sfx": [
+    "vci-transition"
+   ],
+   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
+   "footage_files": [
+    {
+     "file": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\clip_01M9602EJTK62V4A8JM4NNPSXX.mp4",
+     "start": 12,
+     "len": 12,
+     "credit": "@gta6world-50 (Kick)",
+     "id": "clip_01M9602EJTK62V4A8JM4NNPSXX",
+     "crop": null
+    },
+    {
+     "file": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\clip_01M93ZQBCTZA7MYGDZGVC8YDDZ.mp4",
+     "start": 6,
+     "len": 20,
+     "credit": "@rossihd (Kick)",
+     "id": "clip_01M93ZQBCTZA7MYGDZGVC8YDDZ",
+     "crop": [
+      0,
+      216,
+      1304,
+      732
+     ]
+    },
+    {
+     "file": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-EmpathicTastySoybeanEagleEye-I46gZj8fCiwRlV_9.mp4",
+     "start": 0,
+     "len": 20,
+     "credit": "@nyanners (Twitch)",
+     "id": "tw-EmpathicTastySoybeanEagleEye-I46gZj8fCiwRlV_9",
+     "crop": [
+      0,
+      129,
+      1458,
+      820
+     ]
+    }
+   ],
+   "results_open": false
+  },
+  {
+   "beat": 4,
+   "chapter": "L'alligator de la piscine",
+   "kind": "body",
+   "final_cut_target_s": 30,
+   "capture": "Chip SPOILER LÉGER. Gameplay: @desi-pixele-007, the alligator under the mattress in the drained pool. Then the board: 1,20 m.",
+   "overlay_text": "1,20 M",
+   "claims": [
+    "G2",
+    "R1"
+   ],
+   "transition_in": "chapter card 0.6 s + transition sfx",
+   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
+   "map": null,
+   "music": {
+    "cue": "swamp-pulse",
+    "track_options": [
+     "ytal-digital-sunlight",
+     "ytal-legend",
+     "vci-night-drive"
+    ],
+    "brief": "humid synth pulse, sparse percussion, 80-95 bpm"
+   },
+   "sfx": [
+    "vci-transition"
+   ],
+   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
+   "footage_files": [
+    {
+     "file": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\clip_01M8J3XHVB4174ZS59VEC1C2N4.mp4",
+     "start": 12,
+     "len": 14,
+     "credit": "@desi-pixele-007 (Kick)",
+     "id": "clip_01M8J3XHVB4174ZS59VEC1C2N4",
+     "crop": [
+      0,
+      172,
+      1304,
+      734
+     ]
+    }
+   ],
+   "results_open": false
+  },
+  {
+   "beat": 5,
+   "chapter": "Les requins",
+   "kind": "body",
+   "final_cut_target_s": 20,
+   "capture": "Gameplay: @magicmagytv's boat and the fins around the burning wreck; @maximilian_dood's jet ski.",
+   "overlay_text": "REQUINS",
+   "claims": [
+    "G3"
+   ],
+   "transition_in": "chapter card 0.6 s + transition sfx",
+   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
+   "map": null,
+   "music": {
+    "cue": "tension-rise",
+    "track_options": [
+     "vci-heist",
+     "ytal-cutscene-crush",
+     "ytal-taking-flight"
+    ],
+    "brief": "rising strings or synth swell, builds for 60-90 s"
+   },
+   "sfx": [
+    "vci-transition"
+   ],
+   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
+   "footage_files": [
+    {
+     "file": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-OpenPuzzledSowPrimeMe-P3fyzXwmOY3JOfbW.mp4",
+     "start": 9,
+     "len": 15,
+     "credit": "@magicmagytv (Twitch)",
+     "id": "tw-OpenPuzzledSowPrimeMe-P3fyzXwmOY3JOfbW",
+     "crop": [
+      0,
+      148,
+      1386,
+      780
+     ]
+    },
+    {
+     "file": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-TriumphantDiligentSheepBibleThump-kg0YBHHZifK3h0q8.mp4",
+     "start": 9,
+     "len": 15,
+     "credit": "@maximilian_dood (Twitch)",
+     "id": "tw-TriumphantDiligentSheepBibleThump-kg0YBHHZifK3h0q8",
+     "crop": [
+      616,
+      172,
+      1302,
+      732
+     ]
+    }
+   ],
+   "results_open": false
+  },
+  {
+   "beat": 6,
+   "chapter": "Les flamants roses",
+   "kind": "body",
+   "final_cut_target_s": 38,
+   "capture": "Gameplay: @viinon wades among plastic flamingos in a river. Then the board: 101 FLAMANTS, chip NON VÉRIFIÉ.",
+   "overlay_text": "101 FLAMANTS",
+   "claims": [
+    "G4",
+    "R3"
+   ],
+   "transition_in": "chapter card 0.6 s + transition sfx",
+   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
+   "map": null,
+   "music": {
+    "cue": "curious-pluck",
+    "track_options": [
+     "ytal-vibe-check",
+     "ytal-travelling-light",
+     "ytal-comin-wit-it"
+    ],
+    "brief": "light plucked synth or marimba, playful but not comic"
+   },
+   "sfx": [
+    "vci-transition"
+   ],
+   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
+   "footage_files": [
+    {
+     "file": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\clip_01M971FS3YW10QXJETBSRRFAJM.mp4",
+     "start": 8,
+     "len": 20,
+     "credit": "@viinon (Kick)",
+     "id": "clip_01M971FS3YW10QXJETBSRRFAJM",
+     "crop": [
+      0,
+      140,
+      1420,
+      798
+     ]
+    }
+   ],
+   "results_open": false
+  },
+  {
+   "beat": 7,
+   "chapter": "Cerf, singes et panthère",
+   "kind": "body",
+   "final_cut_target_s": 40,
+   "capture": "Gameplay: @caughtbyzay's binoculars on a deer buck. Then the board: macaques and panther.",
+   "overlay_text": "DANS LES HERBES",
+   "claims": [
+    "G5",
+    "R5",
+    "R6",
+    "C2",
+    "C4"
+   ],
+   "transition_in": "chapter card 0.6 s + transition sfx",
+   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
+   "map": null,
+   "music": {
+    "cue": "tension-rise",
+    "track_options": [
+     "ytal-cutscene-crush",
+     "ytal-taking-flight",
+     "ytal-ego-chall"
+    ],
+    "brief": "rising strings or synth swell, builds for 60-90 s"
+   },
+   "sfx": [
+    "vci-transition"
+   ],
+   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
+   "footage_files": [
+    {
+     "file": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\clip_01M8M1KKZZDH3GRE48AV8TB0X0.mp4",
+     "start": 21,
+     "len": 11,
+     "credit": "@caughtbyzay (Kick)",
+     "id": "clip_01M8M1KKZZDH3GRE48AV8TB0X0",
+     "crop": [
+      0,
+      180,
+      870,
+      488
+     ]
+    }
+   ],
+   "results_open": false
+  },
+  {
+   "beat": 8,
+   "chapter": "L'iguane",
+   "kind": "body",
+   "final_cut_target_s": 24,
+   "capture": "Board: 5 195, left side WANTED card: no clean player clip yet.",
+   "overlay_text": "5 195 EN 2 JOURS",
+   "claims": [
+    "F1",
+    "R4"
+   ],
+   "transition_in": "chapter card 0.6 s + transition sfx",
+   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
+   "map": null,
+   "music": {
+    "cue": "curious-pluck",
+    "track_options": [
+     "ytal-vibe-check",
+     "ytal-travelling-light",
+     "ytal-comin-wit-it"
+    ],
+    "brief": "light plucked synth or marimba, playful but not comic"
+   },
+   "sfx": [
+    "vci-transition"
+   ],
+   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
+   "footage_files": [],
+   "results_open": false
+  },
+  {
+   "beat": 9,
+   "chapter": "Le bilan",
+   "kind": "payoff",
+   "final_cut_target_s": 26,
+   "capture": "Scoreboard with gameplay thumbnails: alligators, pool, sharks, flamingos, iguana.",
+   "overlay_text": "LE BILAN",
+   "claims": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "R1",
+    "R3",
+    "R4"
+   ],
+   "transition_in": "chapter card 0.6 s + transition sfx",
+   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
+   "map": null,
+   "music": {
+    "cue": "resolve",
+    "track_options": [
+     "ytal-taking-flight",
+     "ytal-visions",
+     "vci-night-drive"
+    ],
+    "brief": "warm synthwave resolve, steady tempo for a scoreboard"
+   },
+   "sfx": [
+    "vci-transition"
+   ],
+   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
+   "footage_files": [],
+   "results_open": false
+  },
+  {
+   "beat": 10,
+   "chapter": "Le bilan",
+   "kind": "close",
+   "final_cut_target_s": 18,
+   "capture": "@marcuszeboulet's inflatable crocodile on Vice Beach, then the end screen VOTRE CLIP ?",
+   "overlay_text": "VOTRE CLIP ?",
+   "claims": [],
+   "transition_in": "straight cut on action",
+   "motion": "slow push-in 5 % on stills; no shake; freeze-frame + zoom on each test result",
+   "map": null,
+   "music": {
+    "cue": "resolve",
+    "track_options": [
+     "ytal-taking-flight",
+     "ytal-visions",
+     "vci-night-drive"
+    ],
+    "brief": "warm synthwave resolve, steady tempo for a scoreboard"
+   },
+   "sfx": [],
+   "captions": "burned-in, 7 words max per cue, bottom third, white on black outline",
+   "footage_files": [
+    {
+     "file": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\library\\media\\tw-ResilientKnottyPuffinTBCheesePull-qDrGyCuunZgBC_ix.mp4",
+     "start": 0,
+     "len": 10,
+     "credit": "@marcuszeboulet (Twitch)",
+     "id": "tw-ResilientKnottyPuffinTBCheesePull-qDrGyCuunZgBC_ix",
+     "crop": [
+      0,
+      158,
+      1356,
+      762
+     ]
+    }
+   ],
+   "results_open": false
+  }
+ ],
+ "music": {
+  "sections": [
+   {
+    "cue": "tension-low",
+    "seconds": 37,
+    "energy": "low",
+    "audio_library_brief": "dark ambient, slow pulse, no drums for the first 20 s",
+    "tracks": [
+     {
+      "id": "ytal-mirror-mirror",
+      "title": "Mirror Mirror",
+      "artist": "Anno Domini Beats",
+      "mood": "Dramatic",
+      "energy": "medium",
+      "duration": 148,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "ytal-legend",
+      "title": "Legend",
+      "artist": "Anno Domini Beats",
+      "mood": "Calm",
+      "energy": "low",
+      "duration": 178,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "ytal-digital-sunlight",
+      "title": "Digital Sunlight (feat. Annie Elise)",
+      "artist": "half.cool",
+      "mood": "Romantic",
+      "energy": "medium",
+      "duration": 208,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     }
+    ],
+    "beats": [
+     1,
+     2
+    ]
+   },
+   {
+    "cue": "swamp-pulse",
+    "seconds": 62,
+    "energy": "medium",
+    "audio_library_brief": "humid synth pulse, sparse percussion, 80-95 bpm",
+    "tracks": [
+     {
+      "id": "ytal-digital-sunlight",
+      "title": "Digital Sunlight (feat. Annie Elise)",
+      "artist": "half.cool",
+      "mood": "Romantic",
+      "energy": "medium",
+      "duration": 208,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "ytal-legend",
+      "title": "Legend",
+      "artist": "Anno Domini Beats",
+      "mood": "Calm",
+      "energy": "low",
+      "duration": 178,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "vci-night-drive",
+      "title": "VCI Night Drive",
+      "artist": "VICECITY INTEL (original)",
+      "mood": "neon synthwave",
+      "energy": "medium",
+      "duration": 36.9,
+      "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+      "loop_needed": true
+     }
+    ],
+    "beats": [
+     3,
+     4
+    ]
+   },
+   {
+    "cue": "tension-rise",
+    "seconds": 20,
+    "energy": "high",
+    "audio_library_brief": "rising strings or synth swell, builds for 60-90 s",
+    "tracks": [
+     {
+      "id": "vci-heist",
+      "title": "VCI Heist",
+      "artist": "VICECITY INTEL (original)",
+      "mood": "tense dark trap",
+      "energy": "high",
+      "duration": 27.4,
+      "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+      "loop_needed": false
+     },
+     {
+      "id": "ytal-cutscene-crush",
+      "title": "Cutscene Crush",
+      "artist": "Blue Deer Studio",
+      "mood": "Inspiring",
+      "energy": "medium",
+      "duration": 108,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "ytal-taking-flight",
+      "title": "Taking Flight",
+      "artist": "Blue Deer Studio",
+      "mood": "Inspiring",
+      "energy": "medium",
+      "duration": 106,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     }
+    ],
+    "beats": [
+     5
+    ]
+   },
+   {
+    "cue": "curious-pluck",
+    "seconds": 38,
+    "energy": "medium",
+    "audio_library_brief": "light plucked synth or marimba, playful but not comic",
+    "tracks": [
+     {
+      "id": "ytal-vibe-check",
+      "title": "Vibe Check",
+      "artist": "Blue Deer Studio",
+      "mood": "Inspiring",
+      "energy": "medium",
+      "duration": 249,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "ytal-travelling-light",
+      "title": "Travelling Light",
+      "artist": "Blue Deer Studio",
+      "mood": "Upbeat",
+      "energy": "medium",
+      "duration": 72,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "ytal-comin-wit-it",
+      "title": "Comin Wit It",
+      "artist": "Anno Domini Beats",
+      "mood": "Funky",
+      "energy": "medium",
+      "duration": 134,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     }
+    ],
+    "beats": [
+     6
+    ]
+   },
+   {
+    "cue": "tension-rise",
+    "seconds": 40,
+    "energy": "high",
+    "audio_library_brief": "rising strings or synth swell, builds for 60-90 s",
+    "tracks": [
+     {
+      "id": "ytal-cutscene-crush",
+      "title": "Cutscene Crush",
+      "artist": "Blue Deer Studio",
+      "mood": "Inspiring",
+      "energy": "medium",
+      "duration": 108,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "ytal-taking-flight",
+      "title": "Taking Flight",
+      "artist": "Blue Deer Studio",
+      "mood": "Inspiring",
+      "energy": "medium",
+      "duration": 106,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "ytal-ego-chall",
+      "title": "Ego Chall",
+      "artist": "Blue Deer Studio",
+      "mood": "Dramatic",
+      "energy": "high",
+      "duration": 200,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     }
+    ],
+    "beats": [
+     7
+    ]
+   },
+   {
+    "cue": "curious-pluck",
+    "seconds": 24,
+    "energy": "medium",
+    "audio_library_brief": "light plucked synth or marimba, playful but not comic",
+    "tracks": [
+     {
+      "id": "ytal-vibe-check",
+      "title": "Vibe Check",
+      "artist": "Blue Deer Studio",
+      "mood": "Inspiring",
+      "energy": "medium",
+      "duration": 249,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "ytal-travelling-light",
+      "title": "Travelling Light",
+      "artist": "Blue Deer Studio",
+      "mood": "Upbeat",
+      "energy": "medium",
+      "duration": 72,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "ytal-comin-wit-it",
+      "title": "Comin Wit It",
+      "artist": "Anno Domini Beats",
+      "mood": "Funky",
+      "energy": "medium",
+      "duration": 134,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     }
+    ],
+    "beats": [
+     8
+    ]
+   },
+   {
+    "cue": "resolve",
+    "seconds": 44,
+    "energy": "medium",
+    "audio_library_brief": "warm synthwave resolve, steady tempo for a scoreboard",
+    "tracks": [
+     {
+      "id": "ytal-taking-flight",
+      "title": "Taking Flight",
+      "artist": "Blue Deer Studio",
+      "mood": "Inspiring",
+      "energy": "medium",
+      "duration": 106,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "ytal-visions",
+      "title": "Visions",
+      "artist": "Patrick Jordan Patrikios",
+      "mood": "Inspiring",
+      "energy": "medium",
+      "duration": 148,
+      "licence": "YouTube Audio Library (YouTube Studio > Bibliothèque audio, channel VICECITY INTEL), licence shown as 'Licence de la bib",
+      "loop_needed": false
+     },
+     {
+      "id": "vci-night-drive",
+      "title": "VCI Night Drive",
+      "artist": "VICECITY INTEL (original)",
+      "mood": "neon synthwave",
+      "energy": "medium",
+      "duration": 36.9,
+      "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+      "loop_needed": true
+     }
+    ],
+    "beats": [
+     9,
+     10
+    ]
+   }
+  ],
+  "mix": {
+   "voice_lufs_target": -14,
+   "music_under_voice_db": -22
+  },
+  "chart_reference": {
+   "available": true,
+   "count": 3,
+   "use_in_long_form": "DO NOT USE - commercial chart music, Content ID claims",
+   "examples": []
+  }
+ },
+ "audio_mix": {
+  "voice": "-14 LUFS integrated after mix",
+  "music_under_voice_db": -22,
+  "ducking": "sidechain on the voice, 250 ms release",
+  "true_peak": -1.5
+ },
+ "missing_footage": [],
+ "open_results": []
+}

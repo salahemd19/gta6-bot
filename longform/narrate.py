@@ -1,12 +1,17 @@
 """Narration: per-beat voice files and a real timed transcript.
 
 Voice sources, first available wins:
-  1. recorded  - the owner's own recording, db/longform/projects/<id>/vo/beat_<n>.wav (the publishable option)
-  2. piper     - the Short-Form TTS (env PIPER_VOICE, PIPER_DIR), same engine as cloud/factory.py speak()
-  3. sapi      - Windows built-in voice (draft only: good enough to time an animatic, not to publish)
+  1. recorded   - the owner's own recording, db/longform/projects/<id>/vo/beat_<n>.wav
+  2. chatterbox - Resemble AI Chatterbox (MIT), the most human voice; isolated venv in shared/voices (tts_chatterbox.py)
+  3. kokoro     - Kokoro-82M (Apache-2.0) via kokoro-onnx, natural and fast
+  4. piper      - the Short-Form TTS (draft only for long-form)
+  5. sapi       - Windows built-in voice (draft only)
+  Order and settings: config/longform.json "narration".
 Then the full narration is transcribed with faster-whisper (word timings) into an SRT, which is what yt-chapters and
 yt-edit read. If whisper is unavailable the SRT falls back to sentence timings estimated from word counts (labelled).
 """
+import hashlib
+import json
 import os
 import re
 import shutil
@@ -45,45 +50,230 @@ def _sapi(text, wav, voice="Microsoft Zira Desktop", rate=0):
     return r.returncode == 0 and Path(wav).exists()
 
 
+SHARED_VOICES = C.ROOT.parent / "shared" / "voices"  # VICECITY-INTEL/shared/voices, outside git
+DEFAULT_VOICE = "en_US-ljspeech-medium"  # the voice the Shorts factory uses, so both formats sound the same
+
+
 def _piper(text, wav):
-    voice = os.environ.get("PIPER_VOICE")
+    voice, data = os.environ.get("PIPER_VOICE"), os.environ.get("PIPER_DIR", ".")
+    if not voice and (SHARED_VOICES / f"{DEFAULT_VOICE}.onnx").exists():
+        voice, data = DEFAULT_VOICE, str(SHARED_VOICES)
     if not voice:
         return False
-    r = subprocess.run([sys.executable, "-m", "piper", "-m", voice, "--data-dir", os.environ.get("PIPER_DIR", "."),
+    r = subprocess.run([sys.executable, "-m", "piper", "-m", voice, "--data-dir", data,
                         "-f", str(wav), "--", text], capture_output=True, text=True, timeout=300)
     return r.returncode == 0 and Path(wav).exists()
 
 
+CHATTERBOX_DIR = SHARED_VOICES / "chatterbox"
+CHATTERBOX_MTL_DIR = SHARED_VOICES / "chatterbox_mtl"  # multilingual weights (French and 22 other languages)
+CHATTERBOX_PY = SHARED_VOICES / ".venv-chatterbox" / ("Scripts/python.exe" if sys.platform == "win32" else "bin/python")
+KOKORO_MODEL, KOKORO_VOICES = SHARED_VOICES / "kokoro-v1.0.onnx", SHARED_VOICES / "voices-v1.0.bin"
+
+
+def _chatterbox(jobs, out_dir, lang="en"):
+    """jobs: [(text, raw_wav)] -> the raw wavs produced. One worker process for all of them (the model loads once).
+    English uses the English model; another language the multilingual one, with config narration.chatterbox_<lang>."""
+    n = C.cfg()["narration"]
+    if lang == "en":
+        model_dir, conf, weights = CHATTERBOX_DIR, dict(n["chatterbox"]), "t3_cfg.safetensors"
+    else:
+        model_dir, conf, weights = CHATTERBOX_MTL_DIR, dict(n.get(f"chatterbox_{lang}") or n["chatterbox"]), \
+            "t3_mtl23ls_v2.safetensors"
+        conf["language"] = lang
+    if not (CHATTERBOX_PY.exists() and (model_dir / weights).exists()):
+        return set()
+    if conf.get("voice_ref"):  # a reference clip in shared/voices sets the timbre (a synthetic voice, never a real person's)
+        ref = SHARED_VOICES / conf["voice_ref"]
+        if not ref.exists():
+            return set()
+        conf["voice_ref"] = str(ref)
+    def tag(text):  # a finished wav carries this next to it: same text + same settings = reusable after an interruption
+        return hashlib.sha1(json.dumps([text, conf], sort_keys=True).encode()).hexdigest()
+
+    def done(text, w):
+        side = Path(str(w) + ".done")
+        return Path(w).exists() and Path(w).stat().st_size > 1000 and side.exists() and side.read_text() == tag(text)
+
+    todo = [(t, w) for t, w in jobs if not done(t, w)]
+    if todo:
+        spec = out_dir / "chatterbox_jobs.json"
+        spec.write_text(json.dumps({"model_dir": str(model_dir), **conf,
+                                    "jobs": [{"text": t, "out": str(w), "tag": tag(t)} for t, w in todo]}), encoding="utf-8")
+        subprocess.run([str(CHATTERBOX_PY), str(Path(__file__).with_name("tts_chatterbox.py")), str(spec)],
+                       capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=6 * 3600)
+    return {str(w) for t, w in jobs if done(t, w)}
+
+
+def _azure_credentials():
+    """AZURE_SPEECH_KEY / AZURE_SPEECH_REGION from the environment, else from VICECITY-INTEL/.env (those two names
+    only). Never printed or logged."""
+    key, region = os.environ.get("AZURE_SPEECH_KEY"), os.environ.get("AZURE_SPEECH_REGION")
+    env = C.ROOT.parent / ".env"
+    if not (key and region) and env.exists():
+        for line in env.read_text(encoding="utf-8", errors="replace").splitlines():
+            name, _, value = line.partition("=")
+            value = value.strip().strip('"').strip("'")
+            if name.strip() == "AZURE_SPEECH_KEY" and not key:
+                key = value
+            elif name.strip() == "AZURE_SPEECH_REGION" and not region:
+                region = value
+    return key, region
+
+
+def azure_ssml(text, voice, lang, rate="0%", pitch="0%", say=None):
+    """SSML for one beat. `say` maps written forms to how they are spoken (e.g. "GTA 6" -> "GTA six")."""
+    from xml.sax.saxutils import escape  # noqa: PLC0415
+    for written, spoken in (say or {}).items():
+        text = text.replace(written, spoken)
+    locale = {"fr": "fr-FR", "en": "en-US"}.get(lang, lang)
+    return (f'<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="{locale}">'
+            f'<voice name="{voice}"><prosody rate="{rate}" pitch="{pitch}">{escape(text)}</prosody></voice></speak>')
+
+
+def _azure(jobs, out_dir, lang="en"):
+    """Microsoft Azure neural voices (REST, no SDK). Config narration.azure_<lang> (else narration.azure):
+    {"voice": "fr-FR-HenriNeural", "rate": "0%", "pitch": "0%", "say": {...}}. Needs the owner's Azure key."""
+    n = C.cfg()["narration"]
+    conf = n.get(f"azure_{lang}") or n.get("azure")
+    key, region = _azure_credentials()
+    if not (conf and key and region):
+        return set()
+    import requests  # noqa: PLC0415
+    url = f"https://{region}.tts.speech.microsoft.com/cognitiveservices/v1"
+    headers = {"Ocp-Apim-Subscription-Key": key, "Content-Type": "application/ssml+xml",
+               "X-Microsoft-OutputFormat": "riff-48khz-16bit-mono-pcm", "User-Agent": "vicecity-longform"}
+    done = set()
+    for text, w in jobs:
+        ssml = azure_ssml(text, conf["voice"], lang, conf.get("rate", "0%"), conf.get("pitch", "0%"), conf.get("say"))
+        r = requests.post(url, data=ssml.encode("utf-8"), headers=headers, timeout=120)
+        if r.ok and len(r.content) > 1000:
+            Path(w).write_bytes(r.content)
+            done.add(str(w))
+    return done
+
+
+POCKET_PY = SHARED_VOICES / ".venv-pocket" / ("Scripts/python.exe" if sys.platform == "win32" else "bin/python")
+
+
+def spoken(text, say):
+    """The text as the voice should read it (`say` maps written forms, e.g. "GTA 6" -> "GTA six"); captions keep the
+    written form."""
+    for written, sp in (say or {}).items():
+        text = text.replace(written, sp)
+    return text
+
+
+def _pocket(jobs, out_dir, lang="en"):
+    """Kyutai Pocket TTS (MIT code, CC BY 4.0 weights): a native-sounding voice on CPU, a few seconds per sentence.
+    Config narration.pocket_<lang>: {"language": "french", "voice": "charles", "say": {...}}. Catalog voices only."""
+    conf = C.cfg()["narration"].get(f"pocket_{lang}")
+    if not (conf and POCKET_PY.exists()):
+        return set()
+
+    def tag(text):
+        return hashlib.sha1(json.dumps([text, conf], sort_keys=True).encode()).hexdigest()
+
+    def done(text, w):
+        side = Path(str(w) + ".done")
+        return Path(w).exists() and Path(w).stat().st_size > 1000 and side.exists() and side.read_text() == tag(text)
+
+    todo = [(t, w) for t, w in jobs if not done(t, w)]
+    if todo:
+        spec = out_dir / "pocket_jobs.json"
+        spec.write_text(json.dumps({"language": conf.get("language", "french"), "voice": conf["voice"],
+                                    "jobs": [{"text": spoken(t, conf.get("say")), "out": str(w), "tag": tag(t)}
+                                             for t, w in todo]}, ensure_ascii=False), encoding="utf-8")
+        subprocess.run([str(POCKET_PY), str(Path(__file__).with_name("tts_pocket.py")), str(spec)],
+                       capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=3 * 3600)
+    return {str(w) for t, w in jobs if done(t, w)}
+
+
+def _kokoro(jobs, out_dir, lang="en"):
+    if lang != "en" or not (KOKORO_MODEL.exists() and KOKORO_VOICES.exists()):
+        return set()
+    try:
+        import soundfile as sf  # noqa: PLC0415
+        from kokoro_onnx import Kokoro  # noqa: PLC0415
+    except ImportError:
+        return set()
+    conf = C.cfg()["narration"]["kokoro"]
+    k = Kokoro(str(KOKORO_MODEL), str(KOKORO_VOICES))
+    done = set()
+    for text, w in jobs:
+        a, sr = k.create(text, voice=conf["voice"], speed=conf.get("speed", 1.0),
+                         lang="en-gb" if conf["voice"].startswith("b") else "en-us")
+        sf.write(str(w), a, sr)
+        done.add(str(w))
+    return done
+
+
+def _one_by_one(fn):  # piper and sapi are English voices here: they never read another language
+    return lambda jobs, out_dir, lang="en": {str(w) for t, w in jobs if lang == "en" and fn(t, w)}
+
+
+ENGINES = {"pocket": _pocket, "azure": _azure, "chatterbox": _chatterbox, "kokoro": _kokoro, "piper": _one_by_one(_piper), "sapi": _one_by_one(_sapi)}
+
+
+def engine_settings(name):
+    n = C.cfg()["narration"]
+    return {"pocket": n.get("pocket_fr"), "azure": n.get("azure_fr") or n.get("azure"), "chatterbox": n.get("chatterbox"), "kokoro": n.get("kokoro"),
+            "piper": os.environ.get("PIPER_VOICE") or DEFAULT_VOICE}.get(name)
+
+
 def voice_beats(pid, fill_results=True):
-    """One 48 kHz mono wav per beat. Returns [{beat, file, seconds, source}]."""
+    """One 48 kHz mono wav per beat. Returns [{beat, file, seconds, source}].
+
+    Order: the owner's recording, then the engines in config narration.engines (most human first). Each engine gets
+    every beat still missing in one batch. A beat voiced by a draft engine (piper, sapi) is marked "(draft voice)"
+    and retried on the next render, so a finished video never keeps a robotic voice by accident."""
     s = S.load(pid)
+    narr = C.cfg()["narration"]
     out_dir = C.folder(pid) / "r" / "vo"
     out_dir.mkdir(parents=True, exist_ok=True)
     rec_dir = C.folder(pid) / "vo"
-    rows = []
+    rows, todo = {}, []
     for item in S.narration_text(s, fill_results=fill_results):
         n, text = item["beat"], item["text"]
-        final = out_dir / f"b{n:02d}.wav"
-        raw = out_dir / f"b{n:02d}_raw.wav"
-        rec = rec_dir / f"beat_{n}.wav"
+        final, raw, rec = out_dir / f"b{n:02d}.wav", out_dir / f"b{n:02d}_raw.wav", rec_dir / f"beat_{n}.wav"
+        kf = out_dir / f"b{n:02d}.key"
         if rec.exists():
-            src, ok = "recorded", True
             shutil.copy(rec, raw)
-        elif _piper(text, raw):
-            src, ok = "piper", True
-        elif _sapi(text, raw):
-            src, ok = "sapi (draft voice)", True
-        else:
-            src, ok = "none", False
-        if ok:
+            todo.append((n, text, final, raw, kf, "recorded"))
+            continue
+        if final.exists() and kf.exists():  # same text, same engine and settings: reuse (a draft voice is retried)
+            c = json.loads(kf.read_text(encoding="utf-8"))
+            if c.get("source") in narr.get(f"engines_{C.language(pid)}", narr["engines"]) and c["source"] not in narr["draft_engines"] \
+                    and c.get("key") == _voice_key(text, rec, c["source"]):
+                rows[n] = {"beat": n, "file": str(final), "seconds": c["seconds"], "source": c["source"], "text": text}
+                continue
+        todo.append((n, text, final, raw, kf, None))
+    pending = [t for t in todo if t[5] is None]
+    for name in narr.get(f"engines_{C.language(pid)}", narr["engines"]):
+        if not pending:
+            break
+        made = ENGINES[name]([(t[1], t[3]) for t in pending], out_dir, C.language(pid))
+        todo = [(*t[:5], name) if t[5] is None and str(t[3]) in made else t for t in todo]
+        pending = [t for t in todo if t[5] is None]
+    for n, text, final, raw, kf, src in todo:
+        if src:
             ffmpeg("-i", raw, "-ar", "48000", "-ac", "1", final)
             raw.unlink(missing_ok=True)
+            Path(str(raw) + ".done").unlink(missing_ok=True)
             secs = _dur(final)
         else:
-            secs = S.words(text) / C.cfg()["words_per_minute"] * 60
+            src, secs = "none", S.words(text) / C.cfg()["words_per_minute"] * 60
             ffmpeg("-f", "lavfi", "-i", "anullsrc=r=48000:cl=mono", "-t", f"{secs:.2f}", final)
-        rows.append({"beat": n, "file": str(final), "seconds": round(secs, 2), "source": src, "text": text})
-    return rows
+        label = f"{src} (draft voice)" if src in narr["draft_engines"] else src
+        rows[n] = {"beat": n, "file": str(final), "seconds": round(secs, 2), "source": label, "text": text}
+        kf.write_text(json.dumps({"key": _voice_key(text, rec_dir / f"beat_{n}.wav", src), "source": src,
+                                  "seconds": round(secs, 2)}), encoding="utf-8")
+    return [rows[k] for k in sorted(rows)]
+
+
+def _voice_key(text, rec, engine="recorded"):
+    st = [rec.stat().st_size, int(rec.stat().st_mtime)] if rec.exists() else None
+    return hashlib.sha1(json.dumps([text, st, engine, engine_settings(engine)], sort_keys=True).encode()).hexdigest()
 
 
 def srt_time(t):
@@ -111,8 +301,52 @@ def fix_terms(text, terms):
     return "".join(out)
 
 
-def transcribe(wav, srt, fallback_segments=None, terms=()):
-    """Whisper word timings -> SRT cues of <= 7 words. Returns ('whisper'|'estimated', cues)."""
+def norm(w):
+    return re.sub(r"[^a-z0-9]", "", w.lower())
+
+
+def align(script, timed):
+    """Script words carrying whisper's timings. `timed` is [(start, end, word)]. Whisper mishears names ("Rockstar" ->
+    "Rock stur", "macaques" -> "macx"), but the script is what was read, so the caption text comes from the script
+    and only the timing from whisper. Unmatched script words are spread between their matched neighbours. Returns
+    None when the two disagree too much (the recording does not follow the script): keep whisper's text then."""
+    import difflib  # noqa: PLC0415
+    toks = script.split()
+    a, b = [norm(x) for x in toks], [norm(w) for _, _, w in timed]
+    sm = difflib.SequenceMatcher(None, a, b, autojunk=False)
+    if not toks or sm.ratio() < 0.6:
+        return None
+    at = [None] * len(toks)
+    for blk in sm.get_matching_blocks():
+        for k in range(blk.size):
+            at[blk.a + k] = timed[blk.b + k][:2]
+    i = 0
+    while i < len(toks):
+        if at[i] is None:
+            j = i
+            while j < len(toks) and at[j] is None:
+                j += 1
+            lo = at[i - 1][1] if i else (timed[0][0] if timed else 0.0)
+            hi = at[j][0] if j < len(toks) else (timed[-1][1] if timed else lo)
+            step = max(hi - lo, 0.0) / (j - i)
+            for k in range(i, j):
+                at[k] = (lo + step * (k - i), lo + step * (k - i + 1))
+            i = j
+        else:
+            i += 1
+    return [(s, e, w) for (s, e), w in zip(at, toks)]
+
+
+def transcribe(wav, srt, fallback_segments=None, terms=(), script=None, lang="en"):
+    """Whisper word timings -> SRT cues of <= 7 words. With `script` (the exact text that was voiced) the cue text is
+    the script's, timed by whisper (see align). Returns ('whisper'|'whisper+script'|'estimated', cues)."""
+    cache = Path(srt).with_suffix(".cues.json")
+    key = hashlib.sha1(Path(wav).read_bytes() + json.dumps([script, list(terms), lang]).encode()).hexdigest() \
+        if Path(wav).exists() else None
+    if key and cache.exists() and Path(srt).exists():  # same audio, same script: the transcript cannot change
+        c = json.loads(cache.read_text(encoding="utf-8"))
+        if c.get("key") == key:
+            return c["how"], [tuple(x) for x in c["cues"]]
     cues = []
     # use the cached model without contacting the hub (the hub check fails on this PC's SSL setup; CI may set 0)
     os.environ.setdefault("HF_HUB_OFFLINE", "1")
@@ -124,18 +358,21 @@ def transcribe(wav, srt, fallback_segments=None, terms=()):
         pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", str(wav), "-f", "s16le", "-ac", "1", "-ar", "16000", "-"],
                              capture_output=True, check=True).stdout
         audio = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768.0
-        segs, _ = model.transcribe(audio, language="en", word_timestamps=True, vad_filter=False,
+        segs, _ = model.transcribe(audio, language=lang, word_timestamps=True, vad_filter=False,
                                   initial_prompt=("GTA 6. " + ", ".join(terms))[:800] if terms else None)
-        words = [w for sg in segs for w in (sg.words or [])]
+        timed = [(w.start, w.end, w.word.strip()) for sg in segs for w in (sg.words or [])]
+        aligned = align(script, timed) if script else None
+        how = "whisper+script" if aligned else "whisper"
         chunk = []
-        for w in words:
+        for w in aligned or timed:
             chunk.append(w)
-            if len(chunk) >= 7 or re.search(r"[.?!,]$", w.word.strip()):
-                cues.append((chunk[0].start, chunk[-1].end, fix_terms("".join(x.word for x in chunk).strip(), terms)))
+            if len(chunk) >= 7 or re.search(r"[.?!,:]$", w[2]):
+                cues.append((chunk[0][0], chunk[-1][1], " ".join(x[2] for x in chunk)))
                 chunk = []
         if chunk:
-            cues.append((chunk[0].start, chunk[-1].end, fix_terms("".join(x.word for x in chunk).strip(), terms)))
-        how = "whisper"
+            cues.append((chunk[0][0], chunk[-1][1], " ".join(x[2] for x in chunk)))
+        if not aligned:
+            cues = [(s, e, fix_terms(x, terms)) for s, e, x in cues]
     except Exception as e:  # noqa: BLE001
         how = f"estimated ({type(e).__name__})"
         for start, end, text in fallback_segments or []:
@@ -149,4 +386,6 @@ def transcribe(wav, srt, fallback_segments=None, terms=()):
     with open(srt, "w", encoding="utf-8") as f:
         for i, (a, b, t) in enumerate(cues, 1):
             f.write(f"{i}\n{srt_time(a)} --> {srt_time(b)}\n{t}\n\n")
+    if key and how.startswith("whisper"):
+        cache.write_text(json.dumps({"key": key, "how": how, "cues": cues}), encoding="utf-8")
     return how, cues
