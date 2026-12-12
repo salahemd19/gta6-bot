@@ -1,7 +1,7 @@
 {
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 9,
+  "last_24h": 10,
   "previous_24h": 11,
   "news_24h": 19,
   "examples": [
@@ -26,18 +26,14 @@
     "url": "https://kick.com/denofwarrior/clips/clip_01M9JVQ4127BMTDG7JNXRK9GYG"
    }
   ],
-  "trend": 0.83
+  "trend": 0.92
  },
  "races": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 4,
-  "previous_24h": 6,
+  "last_24h": 6,
+  "previous_24h": 7,
   "news_24h": 0,
   "examples": [
-   {
-    "title": "La journée des courses",
-    "url": "https://www.twitch.tv/marcuszeboulet/clip/ImpossibleHilariousChickpeaKreygasm--3ihazLGBjg4CZU-"
-   },
    {
     "title": "race me!",
     "url": "https://kick.com/dlit-entertainment/clips/clip_01M9J3Q3TPEWJ7ZTRQ5J6TQDNB"
@@ -49,20 +45,24 @@
    {
     "title": "BACK 2 BACK RACE DUBS (GTA VI)",
     "url": "https://kick.com/ilyjye/clips/clip_01M9KE7EFZWW9XX7VA2CQFNDYJ"
+   },
+   {
+    "title": "stick drift made Jason an air ballerina",
+    "url": "https://www.twitch.tv/i_am_izanami/clip/CleverExpensiveArmadilloTwitchRaid-3aggO3qFSdiBEX2E"
+   },
+   {
+    "title": "Cocaine Drag Race",
+    "url": "https://kick.com/realitywithriss/clips/clip_01M9HQPAVNK65MAN8FW5V7A3T4"
    }
   ],
-  "trend": 0.71
+  "trend": 0.88
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 18,
-  "previous_24h": 26,
-  "news_24h": 4,
+  "last_24h": 19,
+  "previous_24h": 22,
+  "news_24h": 5,
   "examples": [
-   {
-    "title": "La moto",
-    "url": "https://kick.com/babyrandyrd/clips/clip_01M9HCCNWYM3V8B33B1DA9BB7A"
-   },
    {
     "title": "Ahi va el Avion",
     "url": "https://kick.com/m4ster-g4mes/clips/clip_01M9HRVMMBNM1BYW0ZYGPXV0DJ"
@@ -78,15 +78,19 @@
    {
     "title": "plane",
     "url": "https://kick.com/feshowflp/clips/clip_01M9J9R7AVKANXNADRW3G47761"
+   },
+   {
+    "title": "boat lose",
+    "url": "https://kick.com/schlump/clips/clip_01M9J577VFTYRD6YAZ3GTDZARB"
    }
   ],
-  "trend": 0.7
+  "trend": 0.87
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
   "last_24h": 12,
-  "previous_24h": 9,
-  "news_24h": 3,
+  "previous_24h": 7,
+  "news_24h": 4,
   "examples": [
    {
     "title": "Ghost or Tommy cause it definitely Power 🤷🏽‍♂️ ",
@@ -109,12 +113,12 @@
     "url": "https://www.twitch.tv/fasffy/clip/SullenSpineyLasagnaWholeWheat-FbjmLCtqTVXdAPO9"
    }
   ],
-  "trend": 1.3
+  "trend": 1.62
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
   "last_24h": 62,
-  "previous_24h": 98,
+  "previous_24h": 101,
   "news_24h": 0,
   "examples": [
    {
@@ -122,42 +126,30 @@
     "url": "https://kick.com/levelup-ruben/clips/clip_01M8C2Q4CWYQPMQJ4ZW2ZHPP2R"
    },
    {
-    "title": "mdrrr",
-    "url": "https://kick.com/jolavanille/clips/clip_01M9H5F7A8BREJN7Z5KMAREY2W"
+    "title": "BRO FUNNY ASH",
+    "url": "https://kick.com/roytec/clips/clip_01M9HM7Q7TPJNZGHCZYZ3WNJFA"
    },
    {
-    "title": "1p jajajsjj",
-    "url": "https://www.twitch.tv/matisaker/clip/ThirstySecretiveGnatOSfrog-WoZojsg-WAcF_6wr"
+    "title": "JAJAJAJAJA",
+    "url": "https://kick.com/franbooksoficial/clips/clip_01M9HJY98VRJZ0Z50ABXPJPS89"
    },
    {
-    "title": "doucement nos oreilles 😂",
-    "url": "https://www.twitch.tv/mohleking/clip/DrabElegantBulgogiRuleFive-CiscInwwlmS6_EDC"
+    "title": "COSAS QUE SOLO ME PASAN A MI JAJAJAJA",
+    "url": "https://kick.com/franbooksoficial/clips/clip_01M9HJ4V7M5PRXQX5S7DFNVE2S"
    },
    {
-    "title": "TIMING DE FOU ENCORE 😂",
-    "url": "https://www.twitch.tv/mastersnakou/clip/CautiousFragileAnacondaYouWHY-taU0AWe1VyLUchcj"
+    "title": "GTA 6 Funny Fail !!!",
+    "url": "https://kick.com/dabromo/clips/clip_01M9J2E178M8TTEJVC7A5Y26EW"
    }
   ],
-  "trend": 0.64
+  "trend": 0.62
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 22,
-  "previous_24h": 29,
-  "news_24h": 2,
+  "last_24h": 27,
+  "previous_24h": 30,
+  "news_24h": 1,
   "examples": [
-   {
-    "title": "a road rage pt 2",
-    "url": "https://kick.com/saudijaetv/clips/clip_01M9HDXG1R9P709K856NFW4SE5"
-   },
-   {
-    "title": "a road rage",
-    "url": "https://kick.com/saudijaetv/clips/clip_01M9HDVHJ7NQ8SMZ15KF7WXGA2"
-   },
-   {
-    "title": "CRAZY MOMENTS IN GTA Vl 😂",
-    "url": "https://kick.com/traqueadorsv/clips/clip_01M9HBC293EP821S4WJCDS0AN4"
-   },
    {
     "title": "😱🚔 ATAQUE A LA POLICÍA | GTA IV EN DIRECTO",
     "url": "https://kick.com/a7zelz/clips/clip_01M9HMX7B1E20VDMNDXQ9HR9F1"
@@ -165,14 +157,26 @@
    {
     "title": "GTA vi driving crazy luck",
     "url": "https://kick.com/tnarkiv/clips/clip_01M9JX9E97Y74KR52NMGRKQM71"
+   },
+   {
+    "title": "😭😭😭Son was a cop thats crazy ",
+    "url": "https://kick.com/anil3os-th3-jugg3rnaut/clips/clip_01M9JX5M8XS4G0X61FS6HXV5JN"
+   },
+   {
+    "title": "Jerzykowy Rage",
+    "url": "https://kick.com/jerzykoficjalny/clips/clip_01M9JWX72H1FEPFXYV5KN1WEAF"
+   },
+   {
+    "title": "ELA VAI ATROPELAR ELE! DESACELERA! 😱 GTA 6",
+    "url": "https://kick.com/digo-games/clips/clip_01M9JS68YWDV4196SJC8X2N7EH"
    }
   ],
-  "trend": 0.77
+  "trend": 0.9
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 9,
-  "previous_24h": 18,
+  "last_24h": 11,
+  "previous_24h": 13,
   "news_24h": 6,
   "examples": [
    {
@@ -196,41 +200,41 @@
     "url": "https://kick.com/fatihmic/clips/clip_01M9K9BAR4HATYRF6FK6BPST1E"
    }
   ],
-  "trend": 0.53
+  "trend": 0.86
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 17,
-  "previous_24h": 32,
+  "last_24h": 18,
+  "previous_24h": 27,
   "news_24h": 5,
   "examples": [
    {
-    "title": "NERDS+FAME+ HOES=MONEY",
-    "url": "https://kick.com/treyunlimitedtv/clips/clip_01M9HE29X0BS01WNJ90F46F5TP"
+    "title": "clean robbery part 2",
+    "url": "https://kick.com/shinobijedi-13/clips/clip_01M9HTV8P1QSK2PE7DZF8H21DE"
    },
    {
-    "title": "GTA 6 [FIRST BANK HEIST]",
-    "url": "https://kick.com/kelechiflaunt/clips/clip_01M9HC1FVAC717WGCETDETQ9NP"
+    "title": "clean robbery pt.1",
+    "url": "https://kick.com/shinobijedi-13/clips/clip_01M9HTKXBP8SMHNQKET549GSS7"
    },
    {
-    "title": "GTA 6 [FIRST BANK HEIST]",
-    "url": "https://kick.com/kelechiflaunt/clips/clip_01M9HB4TR7BSD77R10XV2H53PC"
+    "title": "@taydoubleyou for more tips",
+    "url": "https://kick.com/taydoubleyou/clips/clip_01M9J8YX8VVDY83NPBWFB1HZB5"
    },
    {
-    "title": "GTA 6 W MJ [FIRST BANK HEIST]",
-    "url": "https://kick.com/kelechiflaunt/clips/clip_01M9HAZ47XS6MH8HNPWG0TCPYX"
+    "title": "Loochy’s restauraunt stealth robbery gone wrong!  ",
+    "url": "https://kick.com/loochy/clips/clip_01M9JC6T59YBXKBD3V39DH3VRC"
    },
    {
-    "title": "GTA 6 W MJ [FIRST BANK HEIST]",
-    "url": "https://kick.com/kelechiflaunt/clips/clip_01M9HAEQBWKGS9Q8RJNKNJ0Z8S"
+    "title": "Get yah money up not yo funny up yah heard 😭😭",
+    "url": "https://kick.com/anil3os-th3-jugg3rnaut/clips/clip_01M9JSXZKQ85FCSM4TXQWY3YEK"
    }
   ],
-  "trend": 0.55
+  "trend": 0.68
  },
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 17,
-  "previous_24h": 27,
+  "last_24h": 25,
+  "previous_24h": 25,
   "news_24h": 1,
   "examples": [
    {
@@ -246,34 +250,38 @@
     "url": "https://kick.com/saudijaetv/clips/clip_01M9HMHARJNCFBPDMJ1G3JTH18"
    },
    {
-    "title": "Bov Jump",
-    "url": "https://www.twitch.tv/pieface23/clip/FriendlyPowerfulSandstormCeilingCat-9rfuUXafWpM35iyL"
+    "title": "Neboj se bike crash :D",
+    "url": "https://kick.com/fattypillow/clips/clip_01M9JBS7XP5B778J2WSQZ4Y4MF"
    },
    {
     "title": "Neboj se bike crash :D",
-    "url": "https://kick.com/fattypillow/clips/clip_01M9JBS7XP5B778J2WSQZ4Y4MF"
+    "url": "https://kick.com/fattypillow/clips/clip_01M9JBKVR5KQEDCX1TRCRV30YF"
    }
   ],
-  "trend": 0.64
+  "trend": 1.0
  },
  "english_vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 1,
-  "previous_24h": 2,
+  "last_24h": 2,
+  "previous_24h": 1,
   "news_24h": 0,
   "examples": [
    {
     "title": "Helicopter, helicopter",
     "url": "https://kick.com/loochy/clips/clip_01M9JSACRJJAQQ1A2JHHPN4RSJ"
+   },
+   {
+    "title": "Cocaine Drag Race",
+    "url": "https://kick.com/realitywithriss/clips/clip_01M9HQPAVNK65MAN8FW5V7A3T4"
    }
   ],
-  "trend": 0.67
+  "trend": 1.5
  },
  "english_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 10,
+  "last_24h": 11,
   "previous_24h": 9,
-  "news_24h": 18,
+  "news_24h": 17,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
@@ -296,11 +304,11 @@
     "url": "https://kick.com/denofwarrior/clips/clip_01M9JVQ4127BMTDG7JNXRK9GYG"
    }
   ],
-  "trend": 1.1
+  "trend": 1.2
  },
  "english_life": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 2,
+  "last_24h": 4,
   "previous_24h": 1,
   "news_24h": 1,
   "examples": [
@@ -309,10 +317,18 @@
     "url": "https://www.twitch.tv/emilycc/clip/CleanFriendlyChipmunkPlanking-iiPlSavjANLVWNZp"
    },
    {
+    "title": "🟩 DROPS ON 🟩 HUNTING EVERY LEGENDARY ANIMAL IN GTA 6 🟩 GAME OF THE YEAR... - Clip 2",
+    "url": "https://www.twitch.tv/nixstah/clip/BelovedDeafTroutBlargNaut-e4mHu_rH5FjlBGRP"
+   },
+   {
     "title": "GTA 6 😱 INSANE REALISTIC GAMEPLAY! 🔥",
     "url": "https://kick.com/mdazad9888"
+   },
+   {
+    "title": "alligator attack",
+    "url": "https://www.twitch.tv/emilycc/clip/CleanFriendlyChipmunkPlanking-iiPlSavjANLVWNZp"
    }
   ],
-  "trend": 1.5
+  "trend": 2.5
  }
 }
