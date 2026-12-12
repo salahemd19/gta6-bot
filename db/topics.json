@@ -2,7 +2,7 @@
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 9,
-  "previous_24h": 10,
+  "previous_24h": 7,
   "news_24h": 22,
   "examples": [
    {
@@ -26,18 +26,14 @@
     "url": "https://www.twitch.tv/mrgibbon/clip/RelievedLongMallardM4xHeh-7GZ4WQ9o2gO0Oidp"
    }
   ],
-  "trend": 0.91
+  "trend": 1.25
  },
  "races": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 6,
-  "previous_24h": 8,
+  "last_24h": 7,
+  "previous_24h": 9,
   "news_24h": 0,
   "examples": [
-   {
-    "title": "race",
-    "url": "https://kick.com/demonhunter98/clips/clip_01M9JBFG6GJ8V7ARPMMB8HPB4M"
-   },
    {
     "title": "BACK 2 BACK RACE DUBS (GTA VI)",
     "url": "https://kick.com/ilyjye/clips/clip_01M9KE7EFZWW9XX7VA2CQFNDYJ"
@@ -53,28 +49,20 @@
    {
     "title": "Bueno... quien quiere carreras?",
     "url": "https://kick.com/m4ster-g4mes/clips/clip_01M9M5SVYWD8C3FGXEHEGMNH93"
+   },
+   {
+    "title": "an other free rAce car",
+    "url": "https://kick.com/ihssan4/clips/clip_01M9MMBW086CNB370TPPMR32FW"
    }
   ],
-  "trend": 0.78
+  "trend": 0.8
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 18,
-  "previous_24h": 23,
-  "news_24h": 6,
+  "last_24h": 15,
+  "previous_24h": 26,
+  "news_24h": 7,
   "examples": [
-   {
-    "title": "plane",
-    "url": "https://kick.com/feshowflp/clips/clip_01M9J9R7AVKANXNADRW3G47761"
-   },
-   {
-    "title": "Neboj se bike crash :D",
-    "url": "https://kick.com/fattypillow/clips/clip_01M9JBS7XP5B778J2WSQZ4Y4MF"
-   },
-   {
-    "title": "Neboj se bike crash :D",
-    "url": "https://kick.com/fattypillow/clips/clip_01M9JBKVR5KQEDCX1TRCRV30YF"
-   },
    {
     "title": "Bike",
     "url": "https://kick.com/mathpaiva/clips/clip_01M9JM0586B1JW2HCHTF0E9PMP"
@@ -82,14 +70,26 @@
    {
     "title": "Bike ride gone wrong",
     "url": "https://kick.com/theshowboat/clips/clip_01M9JJ3JFG9Y7RM22KAFXTTK2P"
+   },
+   {
+    "title": "Bike ride",
+    "url": "https://kick.com/theshowboat/clips/clip_01M9JHVCAGF3C1QK6JPYDBB6CC"
+   },
+   {
+    "title": "Helicopter, helicopter",
+    "url": "https://kick.com/loochy/clips/clip_01M9JSACRJJAQQ1A2JHHPN4RSJ"
+   },
+   {
+    "title": "L'helico se rebelle",
+    "url": "https://www.twitch.tv/sackzi/clip/TangibleFancyCocoaMoreCowbell-IRhVpBMKrCRWqelw"
    }
   ],
-  "trend": 0.79
+  "trend": 0.59
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
-  "last_24h": 13,
-  "previous_24h": 7,
+  "last_24h": 12,
+  "previous_24h": 8,
   "news_24h": 4,
   "examples": [
    {
@@ -113,12 +113,12 @@
     "url": "https://kick.com/shavonhanma/clips/clip_01M9KE20W14CNF70D6A8Z71WWZ"
    }
   ],
-  "trend": 1.75
+  "trend": 1.44
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 74,
-  "previous_24h": 90,
+  "last_24h": 76,
+  "previous_24h": 89,
   "news_24h": 0,
   "examples": [
    {
@@ -130,24 +130,24 @@
     "url": "https://kick.com/oguzsasi/clips/clip_01M9JEWR3H0D354JHYVCGZ1RFX"
    },
    {
-    "title": "wtf??",
-    "url": "https://kick.com/plesingr/clips/clip_01M9JEM81PM7Z8WT5MGM84PYV5"
-   },
-   {
-    "title": "5 kills hahaha",
-    "url": "https://kick.com/atmthereal/clips/clip_01M9JB7YD6AGZS6KS2PYCW7K11"
-   },
-   {
     "title": "WTF!!!!! #gta #gtavi #gta6",
     "url": "https://kick.com/delcornerbymac/clips/clip_01M9JNRBGJZCG94RCJ92QZF06J"
+   },
+   {
+    "title": "Fail",
+    "url": "https://kick.com/kiskis98/clips/clip_01M9JWXJ444PBMC7Y2DW1P6F65"
+   },
+   {
+    "title": "kkk",
+    "url": "https://kick.com/maccyb/clips/clip_01M9JVD67ZDWKJG7RDW4P5NRGM"
    }
   ],
-  "trend": 0.82
+  "trend": 0.86
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 31,
-  "previous_24h": 22,
+  "last_24h": 32,
+  "previous_24h": 23,
   "news_24h": 1,
   "examples": [
    {
@@ -171,12 +171,12 @@
     "url": "https://www.twitch.tv/yann/clip/PrettiestOddGuanacoYee-HoxuVSNPxQzaMlms"
    }
   ],
-  "trend": 1.39
+  "trend": 1.38
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 11,
-  "previous_24h": 7,
+  "last_24h": 9,
+  "previous_24h": 8,
   "news_24h": 7,
   "examples": [
    {
@@ -188,34 +188,26 @@
     "url": "https://kick.com/ogabaddest/clips/clip_01M9JJR7BBNRTYJ3F5YC05V3Z5"
    },
    {
-    "title": "alligator attack",
-    "url": "https://www.twitch.tv/emilycc/clip/CleanFriendlyChipmunkPlanking-iiPlSavjANLVWNZp"
-   },
-   {
     "title": "FatihMic Npc ye kürekle saldırıyor",
     "url": "https://kick.com/fatihmic/clips/clip_01M9K9BAR4HATYRF6FK6BPST1E"
    },
    {
     "title": "FatihMic Npcleri Denize atıyor part 2",
     "url": "https://kick.com/fatihmic/clips/clip_01M9K8GYFY9QX63083MZN4RS3C"
+   },
+   {
+    "title": "FatihMic npcleri denize atıyor part 1",
+    "url": "https://kick.com/fatihmic/clips/clip_01M9K8BSV6DY0G7X6H50EV3T3W"
    }
   ],
-  "trend": 1.5
+  "trend": 1.11
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 24,
-  "previous_24h": 19,
-  "news_24h": 7,
+  "last_24h": 23,
+  "previous_24h": 22,
+  "news_24h": 5,
   "examples": [
-   {
-    "title": "@taydoubleyou for more tips",
-    "url": "https://kick.com/taydoubleyou/clips/clip_01M9J8YX8VVDY83NPBWFB1HZB5"
-   },
-   {
-    "title": "Loochy’s restauraunt stealth robbery gone wrong!  ",
-    "url": "https://kick.com/loochy/clips/clip_01M9JC6T59YBXKBD3V39DH3VRC"
-   },
    {
     "title": "Get yah money up not yo funny up yah heard 😭😭",
     "url": "https://kick.com/anil3os-th3-jugg3rnaut/clips/clip_01M9JSXZKQ85FCSM4TXQWY3YEK"
@@ -227,13 +219,21 @@
    {
     "title": "ur favorite third monitor streamer 🚨 continuing gta 6 😈 | !ggsupps use code \"RAIN\" ✨ !socials  !clippers",
     "url": "https://www.twitch.tv/rainhoe/clip/CarefulGracefulChowderSoonerLater-GF6rQsKLtl7X23TG"
+   },
+   {
+    "title": "Robbery",
+    "url": "https://kick.com/slashley/clips/clip_01M9KP66G69KHMEWTTK6E60Z5Y"
+   },
+   {
+    "title": "Jason & Luci on the Road !d !tip | Clip",
+    "url": "https://kick.com/steffan/clips/clip_01M9KN68D6PSA0QS7KXJYC1PW4"
    }
   ],
-  "trend": 1.25
+  "trend": 1.04
  },
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 25,
+  "last_24h": 22,
   "previous_24h": 22,
   "news_24h": 1,
   "examples": [
@@ -246,19 +246,19 @@
     "url": "https://kick.com/levelup-ruben/clips/clip_01M8C2Q4CWYQPMQJ4ZW2ZHPP2R"
    },
    {
-    "title": "Neboj se bike crash :D",
-    "url": "https://kick.com/fattypillow/clips/clip_01M9JBS7XP5B778J2WSQZ4Y4MF"
+    "title": "how did that happen ",
+    "url": "https://kick.com/skantefoo12/clips/clip_01M9JQFGC9BWQ3WT9C36960694"
    },
    {
-    "title": "Neboj se bike crash :D",
-    "url": "https://kick.com/fattypillow/clips/clip_01M9JBKVR5KQEDCX1TRCRV30YF"
+    "title": "stuntman Eddi",
+    "url": "https://kick.com/magnetiicz/clips/clip_01M9JKDCZBRWNCC4ED0YHPPEFM"
    },
    {
-    "title": "Ferari crash",
-    "url": "https://kick.com/fattypillow/clips/clip_01M9JBEZ2JNY99M4GTR5HMD0SN"
+    "title": "crash 1",
+    "url": "https://kick.com/sangtar/clips/clip_01M9JV98HXG17A0QB8JN8SDQSJ"
    }
   ],
-  "trend": 1.13
+  "trend": 1.0
  },
  "english_vehicles": {
   "pillar": "RACING & VEHICLES",
@@ -275,8 +275,8 @@
  },
  "english_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 10,
-  "previous_24h": 8,
+  "last_24h": 11,
+  "previous_24h": 6,
   "news_24h": 22,
   "examples": [
    {
@@ -300,18 +300,14 @@
     "url": "https://kick.com/viinon/clips/clip_01M9K1TMDWW0JPZSDVV2D029GE"
    }
   ],
-  "trend": 1.22
+  "trend": 1.71
  },
  "english_life": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 4,
-  "previous_24h": 0,
+  "last_24h": 2,
+  "previous_24h": 3,
   "news_24h": 2,
   "examples": [
-   {
-    "title": "alligator attack",
-    "url": "https://www.twitch.tv/emilycc/clip/CleanFriendlyChipmunkPlanking-iiPlSavjANLVWNZp"
-   },
    {
     "title": "🟩 DROPS ON 🟩 HUNTING EVERY LEGENDARY ANIMAL IN GTA 6 🟩 GAME OF THE YEAR... - Clip 2",
     "url": "https://www.twitch.tv/nixstah/clip/BelovedDeafTroutBlargNaut-e4mHu_rH5FjlBGRP"
@@ -319,12 +315,8 @@
    {
     "title": "GTA 6 😱 INSANE REALISTIC GAMEPLAY! 🔥",
     "url": "https://kick.com/mdazad9888"
-   },
-   {
-    "title": "alligator attack",
-    "url": "https://www.twitch.tv/emilycc/clip/CleanFriendlyChipmunkPlanking-iiPlSavjANLVWNZp"
    }
   ],
-  "trend": 5.0
+  "trend": 0.75
  }
 }
