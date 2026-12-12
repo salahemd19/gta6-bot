@@ -10799,5 +10799,151 @@
   "verdict": "reject",
   "reason": "marche sur un chantier portuaire, rien ne se passe",
   "by": "Cloud Claude review 2026-12-11"
+ },
+ "VCI-8e866c7c26": {
+  "verdict": "reject",
+  "reason": "pas du gameplay (écran de chargement/kit)",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-c0ae130495": {
+  "verdict": "reject",
+  "reason": "chute de moto mineure, pas assez forte",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-678735173f": {
+  "verdict": "reject",
+  "reason": "dialogue/menu téléphone, pas d'événement",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-335a6920c6": {
+  "verdict": "reject",
+  "reason": "scène sans événement net",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-1fbde6eec7": {
+  "verdict": "reject",
+  "reason": "marche dans un bâtiment, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-11c58ccb00": {
+  "verdict": "reject",
+  "reason": "exploration/carte, pas d'événement",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-e8a7d1606b": {
+  "verdict": "reject",
+  "reason": "dialogue, pas d'événement fort",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-8e82f3efbc": {
+  "verdict": "reject",
+  "reason": "conduite de nuit, événement mineur",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-29cbc8c007": {
+  "verdict": "reject",
+  "reason": "nage, nudité possible, mort",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-eea6dd1379": {
+  "verdict": "reject",
+  "reason": "conduite sans incident",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-c714207a32": {
+  "verdict": "reject",
+  "reason": "conduite/carte, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-2254607549": {
+  "verdict": "reject",
+  "reason": "scène de dialogue/cinématique",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-0048656aeb": {
+  "verdict": "reject",
+  "reason": "voiture retournée statique, pas d'événement",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-9f20448318": {
+  "verdict": "keep",
+  "action_fr": "Un motard est projeté dans les airs après avoir croisé une voiture, puis retombe sur la route.",
+  "hooks_fr": [
+   "LA MOTO ET LA VOITURE : QUI CÈDE ?",
+   "CE MOTARD VA ATTERRIR OÙ ?",
+   "LA MOTO PASSE OU PAS ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   7.5,
+   17.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 11.5,
+  "title_fr": "Un motard est projeté après une collision",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-8cbbb2b23e": {
+  "verdict": "reject",
+  "reason": "trop court (6 s), moins de 8 s",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-b637bbf617": {
+  "verdict": "reject",
+  "reason": "retournement de voiture, événement de force 7 seulement",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-ec24f63172": {
+  "verdict": "reject",
+  "reason": "conduite sans incident",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-1290f8f953": {
+  "verdict": "reject",
+  "reason": "braquage/armes, pas d'événement clair",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-1bebb8d827": {
+  "verdict": "reject",
+  "reason": "marche dans un bâtiment, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-4697d1e6ab": {
+  "verdict": "reject",
+  "reason": "accident puis éjection, raccord incertain, force 7",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-ff3b62bb14": {
+  "verdict": "reject",
+  "reason": "cinématique/téléphone, pas d'événement",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-9d5b954fff": {
+  "verdict": "reject",
+  "reason": "cinématique de l'histoire",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-f2aff9656f": {
+  "verdict": "reject",
+  "reason": "facecam seule, pas de jeu",
+  "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-f21f36880c": {
+  "verdict": "reject",
+  "reason": "événement mineur, pas assez fort",
+  "by": "Cloud Claude review 2026-12-12"
  }
 }
