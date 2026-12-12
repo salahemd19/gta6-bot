@@ -1,0 +1,176 @@
+{
+ "VCI-ad18c8b9cf": {
+  "verdict": "keep",
+  "action_fr": "Une voiture de sport bleue se fait percuter dans un carrefour et part en vrille, le conducteur repart ensuite.",
+  "hooks_fr": [
+   "LA VOITURE BLEUE EST SORTIE D'OÙ ?",
+   "QUI A TOUCHÉ LA DÉCAPOTABLE BLEUE ?",
+   "LA DÉCAPOTABLE S'EN SORT-ELLE ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   5.5,
+   14.5
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 8.9,
+  "title_fr": "Une voiture bleue est percutée en pleine rue",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": true,
+   "fight_or_crime": false
+  }
+ },
+ "VCI-1a586ff018": {
+  "verdict": "keep",
+  "action_fr": "Une voiture rouge heurte un camion sur un pont de nuit puis se retourne plusieurs fois.",
+  "hooks_fr": [
+   "LA BERLINE ROUGE A FAIT QUOI SUR LE PONT ?",
+   "LE CAMION OU LA ROUGE : QUI GAGNE ?",
+   "ELLE FINIT COMMENT, CETTE VOITURE ROUGE ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   4.5,
+   16.5
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 7.3,
+  "title_fr": "Une voiture se retourne après un camion sur un pont",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  }
+ },
+ "VCI-71f1eece0f": {
+  "verdict": "keep",
+  "action_fr": "Un pick-up noir est percuté sur l'autoroute, roule contre un mur de béton et retombe sur ses roues.",
+  "hooks_fr": [
+   "LE PICK-UP NOIR A FAIT QUOI AU MUR ?",
+   "PICK-UP OU MUR : QUI GAGNE ?",
+   "IL RETOMBE COMMENT, CE PICK-UP ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   0.5,
+   13.5
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "game",
+  "focus_x": 0.5,
+  "impact_s": 6.0,
+  "title_fr": "Un pick-up roule contre un mur sur l'autoroute",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  }
+ },
+ "VCI-979ccdb2e3": {
+  "verdict": "reject",
+  "reason": "marche sans événement"
+ },
+ "VCI-cc3ef28ffa": {
+  "verdict": "reject",
+  "reason": "nage puis scène sans événement, torses nus"
+ },
+ "VCI-5e5f1ca30b": {
+  "verdict": "reject",
+  "reason": "PNJ qui marchent, rien de nommable"
+ },
+ "VCI-5c859f2b18": {
+  "verdict": "reject",
+  "reason": "gore, cadavres et sang"
+ },
+ "VCI-1769c94152": {
+  "verdict": "reject",
+  "reason": "chasse, animal mort, aucun événement fort"
+ },
+ "VCI-e232ceabfa": {
+  "verdict": "reject",
+  "reason": "trop sombre"
+ },
+ "VCI-a1bcaa5df9": {
+  "verdict": "reject",
+  "reason": "payoff peu lisible, personnage non identifiable"
+ },
+ "VCI-1d3d21bce3": {
+  "verdict": "reject",
+  "reason": "téléphone puis mort, moment confus"
+ },
+ "VCI-d79c2ac087": {
+  "verdict": "reject",
+  "reason": "marche vers une camionnette, rien ne se passe"
+ },
+ "VCI-026966a70d": {
+  "verdict": "reject",
+  "reason": "chute en ragdoll mineure puis écran de mort, force < 8"
+ },
+ "VCI-977f5cc9a5": {
+  "verdict": "reject",
+  "reason": "conduite de nuit sans incident"
+ },
+ "VCI-8726048e50": {
+  "verdict": "reject",
+  "reason": "conduite de camion sans incident"
+ },
+ "VCI-6071d2faa7": {
+  "verdict": "reject",
+  "reason": "nage et bateau, aucun événement"
+ },
+ "VCI-57c33dab22": {
+  "verdict": "reject",
+  "reason": "boîte de nuit, aucun événement"
+ },
+ "VCI-2c8095e580": {
+  "verdict": "reject",
+  "reason": "agression d'une personne dans un magasin"
+ },
+ "VCI-6f84283531": {
+  "verdict": "reject",
+  "reason": "conduite puis écran de mort, cause illisible"
+ },
+ "VCI-47c8af96f5": {
+  "verdict": "reject",
+  "reason": "conduite avec un accrochage mineur"
+ },
+ "VCI-fc4a502900": {
+  "verdict": "reject",
+  "reason": "événement peu clair, de nuit"
+ },
+ "VCI-b214d93587": {
+  "verdict": "reject",
+  "reason": "fusillade sur la plage"
+ },
+ "VCI-f1c9ee7fb5": {
+  "verdict": "reject",
+  "reason": "armes, incendie et menus"
+ },
+ "VCI-60ab40a5ee": {
+  "verdict": "reject",
+  "reason": "conduite sans incident"
+ }
+}
