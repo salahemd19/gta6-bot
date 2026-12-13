@@ -12406,5 +12406,151 @@
   "verdict": "reject",
   "reason": "pas d'événement assez fort (score < 8), cinématique, scène sans événement ou contenu non conforme",
   "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-33bef032f7": {
+  "verdict": "reject",
+  "reason": "violence sur un PNJ au sol, pas d'événement net",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-8706e8db3d": {
+  "verdict": "reject",
+  "reason": "scène assise dans une grande roue, rien ne se passe, cinématique",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-ef8d3b57c1": {
+  "verdict": "reject",
+  "reason": "marche et course le long d'une voie ferrée, sans événement",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-95798cc4a4": {
+  "verdict": "reject",
+  "reason": "course à pied en ville, aucun événement",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-37c09c9d57": {
+  "verdict": "reject",
+  "reason": "scène confuse avec effets visuels, aucun événement lisible",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-dd4fb759bc": {
+  "verdict": "reject",
+  "reason": "conduite à moto sans incident, sombre",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-6fc617df28": {
+  "verdict": "reject",
+  "reason": "séquence de garage / véhicule, aucun événement",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-6eb5199760": {
+  "verdict": "reject",
+  "reason": "exploration sombre, aucun événement lisible",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-ec09728ac9": {
+  "verdict": "reject",
+  "reason": "conduite de nuit sans incident",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-fde50fcc18": {
+  "verdict": "reject",
+  "reason": "course sans incident, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-ab944eec00": {
+  "verdict": "reject",
+  "reason": "conduite sans incident, streamer qui parle",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-e23985d8ea": {
+  "verdict": "reject",
+  "reason": "tir sur un toit, aucun payoff clair, armes",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-b6be9f830f": {
+  "verdict": "reject",
+  "reason": "menu et intérieur sombre, armes, pas d'événement net",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-f93ab8d0c3": {
+  "verdict": "reject",
+  "reason": "chute d'une bretelle avec coupures de caméra dans la fenêtre, pas un moment continu",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-4df81d7e7d": {
+  "verdict": "reject",
+  "reason": "écran de streamer et conduite sans événement",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-0891689bc9": {
+  "verdict": "reject",
+  "reason": "contenu de boîte de nuit, sexuel, cinématique",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-7b954ccf7a": {
+  "verdict": "reject",
+  "reason": "mission échouée, facecam, pas d'événement",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-51102511c9": {
+  "verdict": "reject",
+  "reason": "conduite de nuit sans incident",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-eb8e37c293": {
+  "verdict": "reject",
+  "reason": "conduite de nuit sans incident",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-52b8d2bf46": {
+  "verdict": "reject",
+  "reason": "cinématique d'ascenseur / couloir, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-d305cf2334": {
+  "verdict": "reject",
+  "reason": "avion qui tourne puis échec de mission, cinématique",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-15d383262f": {
+  "verdict": "reject",
+  "reason": "voiture puis marche, aucun événement net",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-96ca8ec55d": {
+  "verdict": "reject",
+  "reason": "chute de moto trop mineure (force < 8), sous-titres",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-6c737f85f8": {
+  "verdict": "keep",
+  "action_fr": "Un pilote de jet-ski est projeté par-dessus un gros tuyau sur la plage et retombe dans l'eau.",
+  "hooks_fr": [
+   "LE TUYAU, IL A FAIT QUOI AU JET-SKI ?",
+   "CE PILOTE ATTERRIT OÙ APRÈS LE TUYAU ?",
+   "JET-SKI OU TUYAU : QUI GAGNE ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   1.0,
+   9.5
+  ],
+  "clean": false,
+  "captions": true,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 3.5,
+  "title_fr": "Un pilote de jet-ski vole par-dessus un tuyau",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-13"
  }
 }
