@@ -12140,5 +12140,20 @@
   "verdict": "reject",
   "reason": "pas d'événement clair, cutscène, écran de menu ou contenu à risque; rejeté par prudence",
   "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-f7945ec5f7": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), cutscène/menu, scène sans incident ou contenu à risque",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-0c9056f419": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), cutscène/menu, scène sans incident ou contenu à risque",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-22746ca0c9": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), cutscène/menu, scène sans incident ou contenu à risque",
+  "by": "Cloud Claude review 2026-12-13"
  }
 }
