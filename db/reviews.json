@@ -11994,5 +11994,151 @@
   "verdict": "reject",
   "reason": "couloir sombre, marche sans événement",
   "by": "Cloud Claude review 2026-12-12"
+ },
+ "VCI-9a900b13d3": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, cutscène, écran de menu ou contenu à risque; rejeté par prudence",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-56e2be26ca": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, cutscène, écran de menu ou contenu à risque; rejeté par prudence",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-c9f8ea6342": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, cutscène, écran de menu ou contenu à risque; rejeté par prudence",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-dfe7609db1": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, cutscène, écran de menu ou contenu à risque; rejeté par prudence",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-86f569af69": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, cutscène, écran de menu ou contenu à risque; rejeté par prudence",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-8a076b094d": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, cutscène, écran de menu ou contenu à risque; rejeté par prudence",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-f498cd4008": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, cutscène, écran de menu ou contenu à risque; rejeté par prudence",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-da445ac7cc": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, cutscène, écran de menu ou contenu à risque; rejeté par prudence",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-2463f3e4a3": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, cutscène, écran de menu ou contenu à risque; rejeté par prudence",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-8d27f28d93": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, cutscène, écran de menu ou contenu à risque; rejeté par prudence",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-b727215967": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, cutscène, écran de menu ou contenu à risque; rejeté par prudence",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-9872f75479": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, cutscène, écran de menu ou contenu à risque; rejeté par prudence",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-306af48ac4": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, cutscène, écran de menu ou contenu à risque; rejeté par prudence",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-f9a4628c5f": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, cutscène, écran de menu ou contenu à risque; rejeté par prudence",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-2e79b5c6e9": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, cutscène, écran de menu ou contenu à risque; rejeté par prudence",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-f990777389": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, cutscène, écran de menu ou contenu à risque; rejeté par prudence",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-11bf4e2a9b": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, cutscène, écran de menu ou contenu à risque; rejeté par prudence",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-87afd92a18": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, cutscène, écran de menu ou contenu à risque; rejeté par prudence",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-3d8496d0be": {
+  "verdict": "keep",
+  "action_fr": "Une décapotable rouge est propulsée et atterrit sur un toit à côté d'un pneu géant.",
+  "hooks_fr": [
+   "CETTE DÉCAPOTABLE ATTERRIT OÙ ?",
+   "LE PNEU GÉANT : RAMPE OU PIÈGE ?",
+   "ROUGE CONTRE PNEU GÉANT : QUI GAGNE ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   0.5,
+   11.5
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.55,
+  "impact_s": 4.6,
+  "title_fr": "Une décapotable atterrit sur un toit avec un pneu géant",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-4b1d02abc5": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, cutscène, écran de menu ou contenu à risque; rejeté par prudence",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-2f10da1d3b": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, cutscène, écran de menu ou contenu à risque; rejeté par prudence",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-7b1848b5b1": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, cutscène, écran de menu ou contenu à risque; rejeté par prudence",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-c2d3e4cf15": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, cutscène, écran de menu ou contenu à risque; rejeté par prudence",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-f65459ef6d": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, cutscène, écran de menu ou contenu à risque; rejeté par prudence",
+  "by": "Cloud Claude review 2026-12-13"
  }
 }
