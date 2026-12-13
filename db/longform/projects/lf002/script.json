@@ -1,0 +1,404 @@
+{
+ "id": "lf002",
+ "working_title": "La faune de GTA 6 face à la vraie Floride (vrai gameplay)",
+ "pillar": "D",
+ "format": "comparison",
+ "target_duration": "short",
+ "language": "fr",
+ "spoilers": "mild: one story scene (the pool alligator and Lucia's mother), flagged on screen; no plot",
+ "thesis": "Real GTA 6 gameplay filmed by players, compared with dated real-Florida facts: Leonida's swamp and pool alligators match Florida (8,700+ nuisance alligators captured in 2024, 4 ft rule); sharks have no comparable figure; live flamingos are unverified in game (only plastic ones found) while 101 wild ones were counted in Florida in 2024; the iguana has no clean player clip yet (5,195 collected in two days in Feb 2026).",
+ "rewrite": "gameplay rebuild, 11 Dec 2026: no Rockstar trailer footage (owner rule)",
+ "chosen_hook": "A",
+ "hooks": [
+  {
+   "id": "A",
+   "formula": "The Warning",
+   "score": 73,
+   "band": "STRONG",
+   "text": "Before you say GTA 6 got Florida wrong, ask how many nuisance alligators the real Florida removed in 2024. You will not guess it.",
+   "panel": {
+    "SPECIFICITY": 96,
+    "ADDRESS": 96,
+    "STAKES": 62,
+    "CURIOSITY": 58,
+    "BREVITY": 100
+   }
+  },
+  {
+   "id": "B",
+   "formula": "The Warning",
+   "score": 70,
+   "band": "WORKABLE",
+   "text": "Before you say GTA 6 got Florida wrong, guess how many problem alligators the real Florida removed in 2024. Then guess the iguanas.",
+   "panel": {
+    "SPECIFICITY": 96,
+    "ADDRESS": 76,
+    "STAKES": 62,
+    "CURIOSITY": 58,
+    "BREVITY": 100
+   }
+  },
+  {
+   "id": "C",
+   "formula": "The Warning",
+   "score": 69,
+   "band": "WORKABLE",
+   "text": "Before you say GTA 6 made its alligators too common, ask how many the real Florida pulled out of yards and pools in 2024. Guess first.",
+   "panel": {
+    "SPECIFICITY": 96,
+    "ADDRESS": 76,
+    "STAKES": 62,
+    "CURIOSITY": 58,
+    "BREVITY": 86
+   }
+  }
+ ],
+ "protocol": "Game side: real GTA 6 gameplay clips filmed by players (Twitch/Kick), reviewed frame by frame and credited on screen and in the description; nothing from Rockstar's trailers is shown. Real side: dated sources from wildlife agencies, scientists and the press.",
+ "claims": [
+  {
+   "id": "F1",
+   "label": "CONFIRMED",
+   "text": "A green iguana crosses a road in Rockstar's GTA 6 launch trailer (mentioned, not shown: no trailer footage in this video).",
+   "sources": [
+    "https://www.youtube.com/watch?v=QdBZY2fkU-0 (Rockstar Games, Trailer 1)",
+    "https://www.youtube.com/watch?v=VQRLujxTm3c (Rockstar Games, Trailer 2)",
+    "https://www.youtube.com/watch?v=rz1B4B2yBZY (Rockstar Games, Launch Trailer)",
+    "lf001 frame count, 5 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "G1",
+   "label": "COMMUNITY DISCOVERY",
+   "text": "Alligators live in Leonida's wetlands and lunge at players who come close on foot.",
+   "sources": [
+    "https://www.twitch.tv/ishowspeed/clip/SaltyNurturingLemurTheTarFu-3ej0bUCgdkgqGxkT (@ishowspeed)",
+    "https://kick.com/gta6world-50/clips/clip_01M9602EJTK62V4A8JM4NNPSXX (@gta6world-50)"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "G2",
+   "label": "COMMUNITY DISCOVERY",
+   "text": "In a story scene, an alligator hidden under an old mattress in a drained backyard pool bites Lucia's mother (mild spoiler).",
+   "sources": [
+    "https://kick.com/desi-pixele-007/clips/clip_01M8J3XHVB4174ZS59VEC1C2N4 (@desi-pixele-007)"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "G3",
+   "label": "COMMUNITY DISCOVERY",
+   "text": "Shark fins circle boat wrecks in Leonida's waters.",
+   "sources": [
+    "https://www.twitch.tv/magicmagytv/clip/OpenPuzzledSowPrimeMe-P3fyzXwmOY3JOfbW (@magicmagytv)",
+    "https://www.twitch.tv/maximilian_dood/clip/TriumphantDiligentSheepBibleThump-kg0YBHHZifK3h0q8 (@maximilian_dood)"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "G4",
+   "label": "UNVERIFIED",
+   "text": "Live flamingos in gameplay: the player clips we reviewed show only plastic lawn flamingos standing in a river.",
+   "sources": [
+    "https://kick.com/viinon/clips/clip_01M971FS3YW10QXJETBSRRFAJM (@viinon)"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "G5",
+   "label": "COMMUNITY DISCOVERY",
+   "text": "White-tailed deer bucks live in Leonida's grasslands.",
+   "sources": [
+    "https://kick.com/caughtbyzay/clips/clip_01M8M1KKZZDH3GRE48AV8TB0X0 (@caughtbyzay)"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "R1",
+   "text": "Florida's Statewide Nuisance Alligator Program: an alligator is generally a nuisance when it is at least 4 feet long and believed to threaten people, pets or property; more than 8,700 were captured statewide in 2024.",
+   "label": "CONFIRMED",
+   "sources": [
+    "https://www.clickorlando.com/news/investigators/2026/06/11/414-alligators-removed-from-disney-world-since-toddlers-death-10-years-ago/ (WKMG, 11 Jun 2026, citing FWC records)",
+    "https://myfwc.com/wildlifehabitats/wildlife/alligator/snap/ (FWC programme page)"
+   ],
+   "protocol": null,
+   "result": "real-world fact"
+  },
+  {
+   "id": "R3",
+   "text": "Flamingos used to live and probably bred in Florida, and declined with the plume trade and the draining of the Everglades. Hurricane Idalia (August 2023) blew flamingos into Florida; a February 2024 Audubon census counted 101 wild American Flamingos.",
+   "label": "CONFIRMED",
+   "sources": [
+    "https://www.audubon.org/florida/news/more-100-american-flamingos-counted-florida-during-february-census (Audubon Florida, 6 May 2024)",
+    "https://www.audubon.org/florida/news/flamingos-arrive-hurricane-idalia (Audubon Florida, 2023)"
+   ],
+   "protocol": null,
+   "result": "real-world fact"
+  },
+  {
+   "id": "R4",
+   "text": "Green iguanas are an invasive species in Florida. During the February 2026 cold snap, an FWC executive order let people collect cold-stunned iguanas without a permit for two days; 5,195 were removed.",
+   "label": "CONFIRMED",
+   "sources": [
+    "https://myfwc.com/news/all-news/green-iguanas-removed/ (FWC news release, 4 Feb 2026)",
+    "https://www.wusf.org/environment/2026-02-04/over-5000-invasive-green-iguanas-removed-florida-ecosystems (WUSF, 4 Feb 2026)"
+   ],
+   "protocol": null,
+   "result": "real-world fact"
+  },
+  {
+   "id": "R5",
+   "text": "Rhesus macaques were introduced at Silver Springs in the 1930s to draw tourists; about 175 lived there in 2015, and 4-14% of macaques sampled in the fall 2015 mating season shed herpes B virus orally.",
+   "label": "CONFIRMED",
+   "sources": [
+    "https://wwwnc.cdc.gov/eid/article/24/2/17-1439 (Emerging Infectious Diseases, CDC, Feb 2018)"
+   ],
+   "protocol": null,
+   "result": "real-world fact"
+  },
+  {
+   "id": "R6",
+   "text": "The Florida panther population was estimated at 120 to 230 adults and subadults in 2017 (breeding range, kittens excluded).",
+   "label": "CONFIRMED",
+   "sources": [
+    "https://www.fws.gov/press-release/2017-02/florida-panther-population-estimate-updated (US Fish and Wildlife Service, 22 Feb 2017)"
+   ],
+   "protocol": null,
+   "result": "real-world fact"
+  },
+  {
+   "id": "C2",
+   "text": "Cane toads and rhesus macaques live in the wild in Leonida.",
+   "label": "COMMUNITY DISCOVERY",
+   "sources": [
+    "https://www.gta6heistguide.com/animals",
+    "neither is in any of Rockstar's four main videos (F1)"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "C4",
+   "text": "A 'Leonida black panther' can be found and hunted.",
+   "label": "UNVERIFIED",
+   "sources": [
+    "GuidingLight and MonkeyKingHero location guides (YouTube)",
+    "one fan wiki lists it as unverified"
+   ],
+   "protocol": null,
+   "result": null
+  }
+ ],
+ "beats": [
+  {
+   "id": 1,
+   "chapter": "Le défi",
+   "kind": "hook",
+   "est_s": 13,
+   "music": "tension-low",
+   "claims": [
+    "G1",
+    "R1"
+   ],
+   "on_screen": "Cold open on @ishowspeed's swamp alligator lunge (credited), punch-in on the lunge.",
+   "text": "DEVINEZ LE CHIFFRE",
+   "library": [
+    {
+     "id": "tw-SaltyNurturingLemurTheTarFu-3ej0bUCgdkgqGxkT"
+    }
+   ],
+   "narration": "Ce joueur s'est approché d'un alligator dans les marais de Leonida. Mauvaise idée. Mais dans la vraie Floride, combien d'alligators à problèmes sont capturés en une seule année ? Gardez votre réponse en tête."
+  },
+  {
+   "id": 2,
+   "chapter": "Le défi",
+   "kind": "turn",
+   "est_s": 24,
+   "music": "tension-low",
+   "claims": [],
+   "on_screen": "Board: LEONIDA (real gameplay filmed by players, credited) vs FLORIDE (wildlife agencies, scientists, press).",
+   "text": "LEONIDA VS FLORIDE",
+   "graphic": true,
+   "still": "st/s02.jpg",
+   "narration": "Cette fois, pas de trailer. Uniquement du vrai gameplay de GTA 6, filmé par des joueurs et crédité à l'écran. On a fouillé plus de cent clips d'animaux et on a gardé les plus propres. En face, la vraie Floride : des agences de la faune, des scientifiques et la presse, chaque fait daté, à l'écran et en description."
+  },
+  {
+   "id": 3,
+   "chapter": "Les alligators des marais",
+   "kind": "body",
+   "est_s": 32,
+   "music": "swamp-pulse",
+   "claims": [
+    "G1",
+    "R1"
+   ],
+   "on_screen": "Gameplay: @gta6world-50 stalks an alligator on a muddy bank; @rossihd's truck through flooded grassland; @nyanners' seaplane over the wetland. Then the board: 8 700+.",
+   "text": "8 700+ EN 2024",
+   "library": [
+    {
+     "id": "clip_01M9602EJTK62V4A8JM4NNPSXX"
+    },
+    {
+     "id": "clip_01M93ZQBCTZA7MYGDZGVC8YDDZ"
+    },
+    {
+     "id": "tw-EmpathicTastySoybeanEagleEye-I46gZj8fCiwRlV_9"
+    }
+   ],
+   "still": "st/s03.jpg",
+   "narration": "Les marais de Leonida sont pleins d'alligators. Ici, un joueur en traque un au bord de l'eau. Là, un hydravion survole une zone humide qui ressemble trait pour trait aux Everglades. Dans la vraie Floride, la commission de la faune gère un programme pour les alligators dits nuisibles. En deux mille vingt-quatre, plus de huit mille sept cents ont été capturés dans tout l'État."
+  },
+  {
+   "id": 4,
+   "chapter": "L'alligator de la piscine",
+   "kind": "body",
+   "est_s": 30,
+   "music": "swamp-pulse",
+   "claims": [
+    "G2",
+    "R1"
+   ],
+   "on_screen": "Chip SPOILER LÉGER. Gameplay: @desi-pixele-007, the alligator under the mattress in the drained pool. Then the board: 1,20 m.",
+   "text": "1,20 M",
+   "library": [
+    {
+     "id": "clip_01M8J3XHVB4174ZS59VEC1C2N4"
+    }
+   ],
+   "still": "st/s04.jpg",
+   "narration": "Petit spoiler sur une scène de l'histoire. Au fond d'un jardin, dans une piscine vide, un alligator se cache sous un vieux matelas, et il mord la mère de Lucia. Dans la vraie Floride, un alligator est en général considéré comme nuisible quand il mesure au moins un mètre vingt, et que quelqu'un pense qu'il menace des personnes, des animaux ou des biens."
+  },
+  {
+   "id": 5,
+   "chapter": "Les requins",
+   "kind": "body",
+   "est_s": 20,
+   "music": "tension-rise",
+   "claims": [
+    "G3"
+   ],
+   "on_screen": "Gameplay: @magicmagytv's boat and the fins around the burning wreck; @maximilian_dood's jet ski.",
+   "text": "REQUINS",
+   "library": [
+    {
+     "id": "tw-OpenPuzzledSowPrimeMe-P3fyzXwmOY3JOfbW"
+    },
+    {
+     "id": "tw-TriumphantDiligentSheepBibleThump-kg0YBHHZifK3h0q8"
+    }
+   ],
+   "narration": "Au large, d'autres joueurs tombent sur des requins. Une dizaine d'ailerons tournent autour d'une épave en feu. Là, on n'a pas trouvé de chiffre officiel assez précis pour comparer avec la vraie Floride. Donc pas de verdict, juste une scène à voir."
+  },
+  {
+   "id": 6,
+   "chapter": "Les flamants roses",
+   "kind": "body",
+   "est_s": 38,
+   "music": "curious-pluck",
+   "claims": [
+    "G4",
+    "R3"
+   ],
+   "on_screen": "Gameplay: @viinon wades among plastic flamingos in a river. Then the board: 101 FLAMANTS, chip NON VÉRIFIÉ.",
+   "text": "101 FLAMANTS",
+   "library": [
+    {
+     "id": "clip_01M971FS3YW10QXJETBSRRFAJM"
+    }
+   ],
+   "still": "st/s06.jpg",
+   "narration": "Les flamants roses. Dans les clips de joueurs qu'on a examinés, on n'a trouvé que des faux : des flamants en plastique plantés au milieu d'une rivière. Des flamants vivants dans le jeu ? Pour l'instant, non vérifié. Dans la vraie Floride, ils avaient disparu à cause du commerce des plumes et de l'assèchement des Everglades. Puis, en août deux mille vingt-trois, l'ouragan Idalia en a ramené. En février deux mille vingt-quatre, Audubon a compté cent un flamants roses sauvages dans tout l'État."
+  },
+  {
+   "id": 7,
+   "chapter": "Cerf, singes et panthère",
+   "kind": "body",
+   "est_s": 40,
+   "music": "tension-rise",
+   "claims": [
+    "G5",
+    "R5",
+    "R6",
+    "C2",
+    "C4"
+   ],
+   "on_screen": "Gameplay: @caughtbyzay's binoculars on a deer buck. Then the board: macaques and panther.",
+   "text": "DANS LES HERBES",
+   "library": [
+    {
+     "id": "clip_01M8M1KKZZDH3GRE48AV8TB0X0"
+    }
+   ],
+   "still": "st/s07.jpg",
+   "narration": "Dans les herbes hautes, un joueur repère un cerf aux grands bois. Et deux animaux que tout le monde attend existent bel et bien en Floride. Des macaques rhésus, relâchés à Silver Springs dans les années trente pour attirer les touristes : environ cent soixante-quinze en deux mille quinze. Selon des guides, il y en a aussi à Leonida. Et la panthère de Floride, fauve : entre cent vingt et deux cent trente estimées en deux mille dix-sept. Les guides parlent d'une panthère noire à Leonida. Personne ne l'a encore montrée en vidéo, donc ça reste non vérifié."
+  },
+  {
+   "id": 8,
+   "chapter": "L'iguane",
+   "kind": "body",
+   "est_s": 24,
+   "music": "curious-pluck",
+   "claims": [
+    "F1",
+    "R4"
+   ],
+   "on_screen": "Board: 5 195, left side WANTED card: no clean player clip yet.",
+   "text": "5 195 EN 2 JOURS",
+   "graphic": true,
+   "still": "st/s08.jpg",
+   "narration": "Et l'iguane vert ? Il apparaît dans le trailer de lancement, mais on n'a trouvé aucun clip de joueur assez net pour vous le montrer. Dans la vraie Floride, c'est une espèce invasive. En février dernier, une vague de froid en a tellement engourdi qu'ils tombaient des arbres. En deux jours, cinq mille cent quatre-vingt-quinze ont été ramassés."
+  },
+  {
+   "id": 9,
+   "chapter": "Le bilan",
+   "kind": "payoff",
+   "est_s": 26,
+   "music": "resolve",
+   "claims": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "R1",
+    "R3",
+    "R4"
+   ],
+   "on_screen": "Scoreboard with gameplay thumbnails: alligators, pool, sharks, flamingos, iguana.",
+   "text": "LE BILAN",
+   "graphic": true,
+   "still": "st/s09.jpg",
+   "narration": "Le bilan. Les alligators des marais : conformes à la Floride. L'alligator dans une piscine de jardin : conforme aussi. Les requins : pas de chiffre pour juger. Les flamants : bien réels en Floride, mais vivants dans le jeu, non vérifiés. Et l'iguane : il nous manque encore le clip."
+  },
+  {
+   "id": 10,
+   "chapter": "Le bilan",
+   "kind": "close",
+   "est_s": 18,
+   "music": "resolve",
+   "claims": [],
+   "on_screen": "@marcuszeboulet's inflatable crocodile on Vice Beach, then the end screen VOTRE CLIP ?",
+   "text": "VOTRE CLIP ?",
+   "library": [
+    {
+     "id": "tw-ResilientKnottyPuffinTBCheesePull-qDrGyCuunZgBC_ix"
+    }
+   ],
+   "still": "st/s10.jpg",
+   "narration": "Et non, le crocodile gonflable de Vice Beach ne compte pas. Si vous avez filmé un flamant vivant, un iguane ou une panthère noire à Leonida, envoyez-le-nous avec l'endroit. Les meilleurs clips seront dans la prochaine vidéo, avec votre nom à l'écran."
+  }
+ ],
+ "ending_cta": "Et non, le crocodile gonflable de Vice Beach ne compte pas. Si vous avez filmé un flamant vivant, un iguane ou une panthère noire à Leonida, envoyez-le-nous avec l'endroit. Les meilleurs clips seront dans la prochaine vidéo, avec votre nom à l'écran.",
+ "platform_sound": {
+  "file": "music/files/ytlib/fire_in_the_sky.mp3",
+  "track": "Fire In The Sky - Alex Jones / Xander Jones",
+  "source": "YouTube Audio Library (YouTube Audio Library licence)",
+  "volume_pct": 25
+ }
+}

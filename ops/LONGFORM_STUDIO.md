@@ -84,6 +84,45 @@ FOOTAGE_NEEDED; `studio approve` refuses it. The render is an ANIMATIC (cards + 
 - YouTube Analytics API collection, traffic sources, publication confirmation (no long-form video exists yet)
 - The gated private upload (deliberately never executed)
 
+**FOOTAGE LIBRARY (2026-12-05)** - `longform/footage.py`, bar in `ops/FOOTAGE_REVIEW.md`
+- The owner has no console and no captures: every frame comes from online footage, measured (resolution, bitrate,
+  black/frozen/static share, streamer-camera crop >= 66 % width) and then reviewed on a 12-frame sheet
+- 87 candidates: 21 usable (strength >= 7), 8 weak, 58 rejected. All 21 usable clips are Rockstar's official trailer
+  footage (credited "Rockstar Games"): flamingos over a swamp, an alligator walking into a store, an alligator pulled
+  from a pool, an iguana on a road, a wing-walker biplane, a dirt-bike jump off a train track, a vault heist...
+- 0 of 33 streamer clips from the Shorts pool passed review: most were nudity, strip clubs or story cutscenes, and 7
+  streamer cameras were not detected by the face finder (the review caught them). Their creators now score lower
+- Consequence for lf001: "We Tested 7 Claims" cannot be filmed. With library footage only, claims can be CONFIRMED
+  (official footage, primary source) or COMMUNITY DISCOVERY (credited clip), never TESTED
+- lf001 REWRITTEN (2026-12-05): "GTA 6 Has 170 Animals. The Trailers Show 11 Seconds". A frame count of Rockstar's
+  four main videos (376.7 s, 2 fps + scene cuts, checked by eye): six animal shots, about 11 s. The flamingo shot hides
+  at least two alligators in the grass (the "Did you catch it?" beat). The seven community claims stay labelled
+  (2 COMMUNITY DISCOVERY, 5 UNVERIFIED); no TESTED claim, no [RESULT] slot. 14 beats, 783 words, hook 73 STRONG,
+  title 100/100 with thumb "WE COUNTED" (real CCTV frame, contrast 14.3). Render: Rockstar clips each cut to their
+  reviewed window and credited, then the beat card; `"graphic": true` beats are finished cards, not missing footage;
+  `"atmosphere": true` clips are credited "atmosphere, not the claim". The description no longer says "captured on
+  PS5" unless the project has its own capture
+- Render 2026-12-05: `lf001_final.mp4`, 5:01, Piper voice (same as the Shorts), -14.4 LUFS, QC 8/8, status
+  QC_PASSED. Annotated stills (`st/`, rebuilt by `st/build_stills.py`) hold each animal beat after its clip: circles
+  on the alligators in the grass, the pool post lifted above the caption band, both seagulls, the iguana checklist and
+  a tally timeline. Captions now take the script's words with whisper's timings (0 words outside the script, was 51)
+- 2026-12-06: every beat has a finished visual. Boards for the method (a wall of 12 real trailer frames), the four
+  unverified claims with their sources, the Mesocosm credit, the Skunk Ape checklist, the scoreboard and the end screen
+  (left and right kept empty for YouTube's end-screen elements). No plain title card is left
+- Render speed: beat segments, Piper voices and the whisper transcript are cached on their inputs, so a re-render only
+  rebuilds what changed; the final encode uses preset "faster" (CRF 18, SSIM 0.997 against "medium"). A full studio
+  render with QC went from about 4-5 minutes to 53 s
+- 2026-12-07 narration voice: the owner wants a human voice on every video. Engines in order (config
+  `narration`): own recording > Chatterbox (Resemble AI, MIT; US-male timbre from a synthetic Kokoro reference clip, its
+  audio watermark kept) > Kokoro > Piper/Windows. Piper and Windows renders are marked draft and cannot be approved or
+  uploaded. Chatterbox runs in its own venv (`shared/voices/.venv-chatterbox`, outside git) so PyTorch never touches
+  the Shorts environment; about 5x slower than real time on this CPU, cached per beat
+- 2026-12-07 shared Python: the Short-Form raw format added RapidOCR, which pulled `opencv-python` 5.1; OpenCV 5
+  dropped `CascadeClassifier`, which the footage library's facecam gate uses. `opencv-python` is now 4.14.0.94 (the same
+  version as the headless package); RapidOCR needs only >= 4.5 and was checked to still read text. Keep OpenCV below 5
+- Left for the owner: watch the final, then `studio approve lf001`; the upload stays private and needs
+  `--i-am-the-owner`. Music is the channel's own bed
+
 **AVAILABLE BUT NOT CONNECTED**
 - Weekly research job `.github/workflows/longform-research.yml` (Mondays 05:15 UTC, `longform/collect.py`, YouTube
   Data API with the existing `YT_API_KEY` secret, capped at 1,400 units): topic saturation, competitor outliers,
@@ -96,7 +135,8 @@ FOOTAGE_NEEDED; `studio approve` refuses it. The render is an ANIMATIC (cards + 
 - YouTube Analytics API (scope already authorised); impressions/CTR/returning viewers need the Studio export
 
 **REQUIRES MANUAL ACTION**
-- Capture the 7 protocols on PS5 and fill the 8 [RESULT] slots; drop clips as `footage/beat_<n>_*.mp4`
+- ~~Capture the 7 protocols on PS5~~ - not possible (no console, 2026-12-05); lf001 was rewritten around official
+  footage instead (see FOOTAGE LIBRARY)
 - Record the narration yourself (`vo/beat_<n>.wav`) or install Piper; the Windows voice is draft only
 - Real thumbnail frames from capture; final music pick in YouTube's Audio Library
 - Set each Short's Related video in Studio; review `~/.claude/youtube/voice.md` (still inferred)
@@ -128,3 +168,17 @@ FOOTAGE_NEEDED; `studio approve` refuses it. The render is an ANIMATIC (cards + 
 - Hugging Face hub check fails on this PC's SSL; whisper runs offline from the cached model (HF_HUB_OFFLINE=1)
 - faster-whisper's own decoder breaks on the installed PyAV; audio is decoded with ffmpeg instead
 - The viral song database is commercial chart music: shown only as a reference, never recommended for long-form
+
+## lf001 launch pass with the 11 yt-* skills (7 Dec 2026)
+
+- Uploaded PRIVATE as hWbWixBlzdM. Thumbnail swapped to T4 (store alligator zoomed so it survives at feed size; T1's
+  alligator vanished at 246 px). `publish.set_thumbnail(pid)` replaces a thumbnail without touching privacy.
+- yt-script: five 11-seconds-first hooks scored 37-41 vs the current 73, so the video was not re-cut.
+- yt-package: title kept ("GTA 6 Has 170 Animals. The Trailers Show 11 Seconds"); "You've Seen 6 of Them" and
+  "Rockstar Hid 2 Alligators" were rejected as inaccurate.
+- yt-edit: narration pauses max 2.0 s, all at beat cuts over footage; nothing to cut.
+- yt-chapters / yt-seo: chapters match the final's pauses; package_ok, all three queries covered.
+- yt-shorts: five new suggestions from the final (db/longform/shorts_suggestions.json); the old ones promised
+  tests that were never filmed and were removed.
+- yt-plan: the Studio export has no views per weekday, so no "best day" is claimed.
+- yt-retention / yt-comment: run 48 h after the video is public (retention export, first comments).

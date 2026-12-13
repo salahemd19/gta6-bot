@@ -4,8 +4,24 @@
     {
       "name": "studios-hub",
       "runtimeExecutable": "python",
-      "runtimeArgs": ["-m", "http.server", "8765", "--bind", "127.0.0.1"],
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8765",
+        "--bind",
+        "127.0.0.1"
+      ],
       "port": 8765
+    },
+    {
+      "name": "capclip-lf002",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "longform/capclip_server.py",
+        "lf002",
+        "8790"
+      ],
+      "port": 8790
     }
   ]
 }

@@ -3,10 +3,10 @@
  "projects": [
   {
    "id": "lf001",
-   "title": "We Tested 7 Claims About GTA 6's Animals",
+   "title": "GTA 6 Has 170 Animals. The Trailers Show 11 Seconds",
    "pillar": "B",
    "format": "investigation",
-   "status": "FOOTAGE_NEEDED",
+   "status": "PUBLISHED",
    "history": [
     {
      "at": "2026-12-04T10:50:45+00:00",
@@ -37,8 +37,133 @@
      "at": "2026-12-04T11:08:35+00:00",
      "status": "FOOTAGE_NEEDED",
      "note": "animatic rendered, QC passed (8/8); 8 [RESULT] slots need capture"
+    },
+    {
+     "at": "2026-12-05T08:08:30+00:00",
+     "status": "EDITING",
+     "note": "footage present"
+    },
+    {
+     "at": "2026-12-05T08:08:30+00:00",
+     "status": "RENDERED",
+     "note": "db\\longform\\projects\\lf001\\r\\lf001_final.mp4"
+    },
+    {
+     "at": "2026-12-05T08:08:30+00:00",
+     "status": "QC_PASSED",
+     "note": "{\"resolution_1920x1080\": true, \"fps_30\": true, \"audio_present\": true, \"duration_matches_timeline\": true, \"loudness_within_1.5_LU\": true, \"true_peak_ok\": true, \"no_black_over_1.5s\": true, \"chapters_valid\": true}"
+    },
+    {
+     "at": "2026-12-07T11:03:58+00:00",
+     "status": "AWAITING_APPROVAL",
+     "note": "owner reviewing"
+    },
+    {
+     "at": "2026-12-07T11:03:58+00:00",
+     "status": "APPROVED",
+     "note": "approved by the owner on the command line"
+    },
+    {
+     "at": "2026-12-07T15:00:18+00:00",
+     "status": "SCHEDULED",
+     "note": "uploaded PRIVATE; owner sets the public time in Studio"
+    },
+    {
+     "at": "2026-12-07T21:18:09+00:00",
+     "status": "SCHEDULED",
+     "note": "uploaded PRIVATE; owner sets the public time in Studio"
+    },
+    {
+     "at": "2026-12-07T21:43:48+00:00",
+     "status": "PUBLISHED",
+     "note": "confirmed public through the Data API"
     }
+   ],
+   "youtube_id": "gx-kdSre8fg",
+   "replaced_youtube_ids": [
+    "hWbWixBlzdM"
    ]
+  },
+  {
+   "id": "lf002",
+   "title": "Every animal in GTA 6's trailers vs the real Florida",
+   "pillar": "D",
+   "format": "comparison",
+   "source_idea": "lf-004-leonida-real-florida",
+   "status": "SCHEDULED",
+   "history": [
+    {
+     "at": "2026-12-07T20:33:26+00:00",
+     "status": "IDEA",
+     "note": "created"
+    },
+    {
+     "at": "2026-12-07T20:33:26+00:00",
+     "status": "RESEARCHED",
+     "note": "FWC/Audubon/CDC/FWS + dated news, 7 Dec 2026; competitor landscape_20261204"
+    },
+    {
+     "at": "2026-12-07T20:33:26+00:00",
+     "status": "SCORED",
+     "note": "backlog lf-004: 71.5/100 (top remaining idea that needs no gameplay)"
+    },
+    {
+     "at": "2026-12-07T20:35:25+00:00",
+     "status": "SCRIPTED",
+     "note": "script.json validated (603 words, ~4:30); hook A 73 STRONG via hookscore"
+    },
+    {
+     "at": "2026-12-07T20:35:25+00:00",
+     "status": "PACKAGED",
+     "note": "package.json checks passed; title 100/100; thumbnail T1 contrast ok"
+    },
+    {
+     "at": "2026-12-07T20:52:23+00:00",
+     "status": "EDITING",
+     "note": "render requested"
+    },
+    {
+     "at": "2026-12-07T20:52:23+00:00",
+     "status": "RENDERED",
+     "note": "db\\longform\\projects\\lf002\\r\\lf002_final.mp4"
+    },
+    {
+     "at": "2026-12-07T20:52:23+00:00",
+     "status": "QC_PASSED",
+     "note": "{\"resolution_1920x1080\": true, \"fps_30\": true, \"audio_present\": true, \"duration_matches_timeline\": true, \"loudness_within_1.5_LU\": true, \"true_peak_ok\": true, \"no_black_over_1.5s\": true, \"chapters_valid\": true}"
+    },
+    {
+     "at": "2026-12-08T21:05:16+00:00",
+     "status": "EDITING",
+     "note": "switched to French: script and boards translated, English render is superseded; waiting for the French voice"
+    },
+    {
+     "at": "2026-12-09T22:07:05+00:00",
+     "status": "RENDERED",
+     "note": "db\\longform\\projects\\lf002\\r\\lf002_final.mp4"
+    },
+    {
+     "at": "2026-12-09T22:07:05+00:00",
+     "status": "QC_PASSED",
+     "note": "{\"resolution_1920x1080\": true, \"fps_30\": true, \"audio_present\": true, \"duration_matches_timeline\": true, \"loudness_within_1.5_LU\": true, \"true_peak_ok\": true, \"no_black_over_1.5s\": true, \"chapters_valid\": true}"
+    },
+    {
+     "at": "2026-12-10T21:05:07+00:00",
+     "status": "AWAITING_APPROVAL",
+     "note": "owner reviewing"
+    },
+    {
+     "at": "2026-12-10T21:05:07+00:00",
+     "status": "APPROVED",
+     "note": "approved by the owner on the command line"
+    },
+    {
+     "at": "2026-12-10T21:05:32+00:00",
+     "status": "SCHEDULED",
+     "note": "uploaded PRIVATE; owner sets the public time in Studio"
+    }
+   ],
+   "youtube_id": "kpLlexiiJ3c"
   }
  ]
 }

@@ -48,6 +48,12 @@ def cfg():
     return json.loads(CFG_FILE.read_text(encoding="utf-8"))
 
 
+def language(pid):
+    """The project's narration language: script.json "language", else config "language" (default for new projects)."""
+    s = read(folder(pid) / "script.json", {}) or {}
+    return s.get("language") or cfg().get("language", "en")
+
+
 def read(path, default=None):
     p = Path(path)
     if not p.exists():

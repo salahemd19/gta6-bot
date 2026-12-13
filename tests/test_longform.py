@@ -218,6 +218,139 @@ class RenderPieces(Sandbox):
         from PIL import Image
         self.assertEqual(Image.open(png).size, (1920, 1080))
 
+    def test_graphic_beats_are_finished_cards_and_atmosphere_is_credited_as_such(self):
+        from longform import footage as FT
+        s = mini_script()
+        s["beats"][0]["graphic"] = True
+        s["beats"][1]["library"] = [{"id": "a"}, {"id": "b", "atmosphere": True}, {"id": "weak"}]
+        C.save(S.path("t1"), s)
+        self.assertTrue(R.is_graphic("t1", 1))
+        self.assertFalse(R.is_graphic("t1", 2))
+        clip = {"status": "kept", "attribution": "Rockstar Games", "review": {"window": [1, 3]}}
+        lib = {"clips": {"a": clip, "b": clip, "weak": {**clip, "status": "kept_weak"}}}
+        with mock.patch.object(FT, "load", return_value=lib), mock.patch.object(FT, "media_for", return_value="m.mp4"), \
+                mock.patch.object(FT, "crop_px", return_value=None):
+            used = R.footage_for("t1", 2)
+        self.assertEqual([u["id"] for u in used], ["a", "b"])  # kept_weak never renders
+        self.assertEqual(used[0]["credit"], "Rockstar Games")
+        self.assertIn("atmosphere, not the claim", used[1]["credit"])
+
+    def test_still_is_credited_and_counts_as_the_beats_visual(self):
+        from PIL import Image
+        src = self.tmp / "f.png"
+        Image.new("RGB", (3840, 2160), (40, 90, 40)).save(src)
+        s = mini_script()
+        s["beats"][2]["still"] = "st/s03.jpg"
+        C.save(S.path("t1"), s)
+        (C.folder("t1") / "st").mkdir()
+        R.still(src, C.folder("t1") / "st" / "s03.jpg", "Rockstar Games", "TRAILER 1 - 0:20", circles=[(100, 100, 300, 200)],
+                crop=(0, 0, 1920, 1080), rows=[("IGUANA", "IN FOOTAGE", "cyan")])
+        im = Image.open(C.folder("t1") / "st" / "s03.jpg")
+        self.assertEqual(im.size, (1920, 1080))
+        px = im.getpixel((45, 92))  # inside the credit box, below its text
+        self.assertGreater(abs(px[1] - 90), 40)  # the credit box is drawn over the frame
+        self.assertTrue(R.has_still("t1", 3))
+        self.assertFalse(R.has_still("t1", 4))
+
+    def test_captions_take_the_script_words_and_whisper_timings(self):
+        from longform import narrate as N
+        timed = [(0.0, 0.4, "Rock"), (0.4, 0.8, "stur"), (0.8, 1.0, "showed"), (1.0, 1.2, "a"), (1.2, 1.8, "recon,"),
+                 (2.0, 2.2, "not"), (2.2, 2.6, "a"), (2.6, 3.0, "panther.")]
+        out = N.align("Rockstar showed a raccoon, not a panther.", timed)
+        self.assertEqual([w for _, _, w in out], ["Rockstar", "showed", "a", "raccoon,", "not", "a", "panther."])
+        self.assertEqual(out[1][:2], (0.8, 1.0))  # matched word keeps whisper's timing
+        self.assertTrue(0.0 <= out[0][0] < out[0][1] <= 0.8)  # unmatched word sits between its neighbours
+        self.assertIsNone(N.align("Completely different words from the recording here.", timed))
+
+    def test_voice_engines_fall_back_in_order_and_drafts_are_retried(self):
+        from longform import narrate as N
+        s = mini_script()
+        s["beats"] = s["beats"][:3]
+        s["language"] = "en"  # the English engine chain
+        C.save(S.path("t1"), s)
+        calls = []
+
+        def make(name, ok_beats):
+            def eng(jobs, out_dir, lang="en"):
+                calls.append((name, len(jobs)))
+                done = set()
+                for _, w in jobs:
+                    if any(f"b{n:02d}_raw" in str(w) for n in ok_beats):
+                        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "sine=d=0.5", "-ac", "1", str(w)], check=True)
+                        done.add(str(w))
+                return done
+            return eng
+        fakes = {"chatterbox": make("chatterbox", [1]), "kokoro": make("kokoro", [2]), "piper": make("piper", [3]),
+                 "sapi": make("sapi", [])}
+        with mock.patch.dict(N.ENGINES, fakes):
+            rows = N.voice_beats("t1")
+            self.assertEqual([r["source"] for r in rows], ["chatterbox", "kokoro", "piper (draft voice)"])
+            self.assertEqual(calls[:3], [("chatterbox", 3), ("kokoro", 2), ("piper", 1)])
+            calls.clear()
+            N.voice_beats("t1")  # human voices are reused; only the draft beat is tried again from the top
+            self.assertEqual(calls[0], ("chatterbox", 1))
+
+    def test_english_only_engines_never_read_another_language(self):
+        from longform import narrate as N
+        jobs = [("Bonjour.", self.tmp / "b01_raw.wav")]
+        self.assertEqual(N._kokoro(jobs, self.tmp, "fr"), set())
+        self.assertEqual(N.ENGINES["piper"](jobs, self.tmp, "fr"), set())
+        self.assertEqual(N.ENGINES["sapi"](jobs, self.tmp, "fr"), set())
+        s = mini_script()
+        s["language"] = "fr"
+        C.save(S.path("t1"), s)
+        self.assertEqual(C.language("t1"), "fr")
+
+    def test_azure_ssml_escapes_text_and_applies_spoken_forms(self):
+        from longform import narrate as N
+        x = N.azure_ssml("GTA 6 & la Floride <vraie>", "fr-FR-HenriNeural", "fr", say={"GTA 6": "GTA six"})
+        self.assertIn('xml:lang="fr-FR"', x)
+        self.assertIn('name="fr-FR-HenriNeural"', x)
+        self.assertIn("GTA six &amp; la Floride &lt;vraie&gt;", x)
+
+    def test_spoken_forms_change_the_voice_text_only(self):
+        from longform import narrate as N
+        self.assertEqual(N.spoken("GTA 6 et la Floride", {"GTA 6": "GTA six"}), "GTA six et la Floride")
+        self.assertEqual(N.spoken("GTA 6", None), "GTA 6")
+
+    def test_pocket_without_its_environment_voices_nothing(self):
+        from longform import narrate as N
+        with mock.patch.object(N, "POCKET_PY", self.tmp / "missing.exe"):
+            self.assertEqual(N._pocket([("Bonjour.", self.tmp / "b01_raw.wav")], self.tmp, "fr"), set())
+
+    def test_azure_without_a_key_voices_nothing(self):
+        from longform import narrate as N
+        with mock.patch.object(N, "_azure_credentials", return_value=(None, None)):
+            self.assertEqual(N._azure([("Bonjour.", self.tmp / "b01_raw.wav")], self.tmp, "fr"), set())
+
+    def test_segment_cache_key_changes_with_any_input(self):
+        img = self.tmp / "s.jpg"
+        img.write_bytes(b"a")
+        b = {"id": 1, "chapter": "c", "narration": "x"}
+        k = R.seg_key(b, "10.000", [], "18", 1, 3, False, img)
+        self.assertEqual(k, R.seg_key(dict(b), "10.000", [], "18", 1, 3, False, img))  # same inputs -> reuse
+        self.assertNotEqual(k, R.seg_key({**b, "narration": "y"}, "10.000", [], "18", 1, 3, False, img))
+        self.assertNotEqual(k, R.seg_key(b, "10.500", [], "18", 1, 3, False, img))
+        self.assertNotEqual(k, R.seg_key(b, "10.000", [], "18", 1, 3, True, img))
+        img.write_bytes(b"a longer, changed still")
+        self.assertNotEqual(k, R.seg_key(b, "10.000", [], "18", 1, 3, False, img))
+
+    def test_description_never_claims_our_own_capture_without_it(self):
+        s = mini_script()
+        meta = {"description_lead": ["a", "b"], "hashtags": ["#x"], "timestamps": ["Trailer 1: 0:19"]}
+        d = P.description(meta, S.chapters_estimate(s), s)
+        self.assertNotIn("captured by VICECITY INTEL", d)
+        self.assertIn("No footage in this video was captured by us", d)
+        self.assertIn("Trailer 1: 0:19", d)
+        self.assertIn("Method", d)
+        fd = C.folder("t1") / "footage"
+        fd.mkdir(parents=True)
+        (fd / "beat_1_a.mp4").write_bytes(b"x")
+        s["claims"][0].update(label="TESTED", result="filmed")
+        d = P.description(meta, S.chapters_estimate(s), s)
+        self.assertIn("captured by VICECITY INTEL", d)
+        self.assertIn("Test protocol", d)
+
 
 class Collect(Sandbox):
     """Weekly API research, against a fake YouTube Data API: levels, carry-over, quota, nothing written outside db."""
@@ -297,6 +430,104 @@ class Collect(Sandbox):
         with mock.patch.dict("os.environ", {"YT_API_KEY": "", "YT_REFRESH_TOKEN": ""}):
             self.assertFalse(CL.collect(session=object())["collected"])
 
+
+@unittest.skipUnless(HAVE_FFMPEG, "ffmpeg not installed")
+class FootageGates(Sandbox):
+    """Measured gates reject bad footage; reviews need evidence; only strong keeps are usable."""
+
+    def clip(self, name, vf, size="1920x1080", rate=30, secs=10):
+        out = self.tmp / name
+        subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", (f"{vf}:size={size}:rate={rate}" if "=" in vf else f"{vf}=size={size}:rate={rate}"), "-f", "lavfi", "-i",
+                        "sine=frequency=440", "-t", str(secs), "-b:v", "8M", "-shortest", str(out)], check=True)
+        return out
+
+    def test_good_clip_passes_and_bad_ones_say_why(self):
+        from longform import footage as FT
+        good = FT.measure(self.clip("good.mp4", "mandelbrot"))
+        self.assertTrue(good["pass"], good["reasons"])
+        low = FT.measure(self.clip("low.mp4", "testsrc2", size="640x360"))
+        self.assertIn("resolution", " ".join(low["reasons"]))
+        vertical = FT.measure(self.clip("vert.mp4", "testsrc2", size="1080x1920"))
+        self.assertFalse(vertical["pass"])
+        still = FT.measure(self.clip("still.mp4", "color=c=gray:d=10"))
+        self.assertTrue(any("frozen" in r or "static" in r for r in still["reasons"]))
+
+    def test_review_rules_and_usable_threshold(self):
+        from longform import footage as FT
+        with mock.patch.object(FT, "LIBRARY", self.tmp / "library.json"):
+            C.save(FT.LIBRARY, {"clips": {c: {"status": "awaiting_review", "metrics": {"seconds": 12}, "attribution": "a on Kick",
+                                              "url": "u", "media": "m", "title": "t", "creator": "a", "sheet": "s"} for c in ("a", "b", "c", "d")}})
+            good = {"verdict": "keep", "shows": "a red supercar drifts through a wet city intersection at night",
+                    "tags": ["supercar", "drift", "night"], "window": [1, 9], "strength": 8}
+            out = FT.apply({"a": good, "b": {**good, "tags": ["made-up"]}, "c": {**good, "strength": 5},
+                            "d": {**good, "shows": "car"}}, by="test")
+            self.assertEqual(out["recorded"], 2)
+            self.assertIn("unknown tags", out["refused"]["b"])
+            self.assertIn("literal description", out["refused"]["d"])
+            self.assertEqual([x["id"] for x in FT.supply(["drift"])], ["a"])  # c is kept_weak, never used
+            self.assertEqual(FT.load()["clips"]["c"]["status"], "kept_weak")
+
+
+class FootageLogic(unittest.TestCase):
+    def test_crop_avoids_the_camera_and_keeps_16_9(self):
+        from longform import footage as FT
+        for box in [(0, 0, 480, 400), (1440, 450, 480, 380), (0, 700, 500, 380)]:
+            x, y, w, h = FT.best_crop(1920, 1080, box)
+            self.assertAlmostEqual(w / h, 16 / 9, delta=0.02)
+            bx, by, bw, bh = box
+            overlap = not (x >= bx + bw or x + w <= bx or y >= by + bh or y + h <= by)
+            self.assertFalse(overlap, (box, (x, y, w, h)))
+            self.assertGreater(w, 1300)
+
+    def test_segments_cut_on_scene_changes_within_bounds(self):
+        from longform import footage as FT
+        segs = FT.segments([3, 7, 11, 19, 24, 60], 70)
+        self.assertEqual(segs[0], (0.0, 11))
+        self.assertTrue(all(b - a <= 16 for a, b in segs))
+        self.assertEqual(segs[-1][1], 70)
+
+    def test_creator_track_record(self):
+        from longform import footage as FT
+        self.assertEqual(FT.creator_bonus({"judged": 5, "usable": 0, "weak": 0}), -3.0)
+        self.assertEqual(FT.creator_bonus({"judged": 3, "usable": 3, "weak": 0}), 3.0)
+        self.assertEqual(FT.creator_bonus(None), 0.0)
+
+
+
+class GameplayRule(unittest.TestCase):
+    """Owner rule (10 Dec 2026): real GTA 6 gameplay only, no trailer footage, no clip reused across videos."""
+
+    def test_trailer_footage_and_reuse_fail_qc(self):
+        from longform import footage as FT
+        from longform import render as R
+        beats = {"beats": [{"id": 1, "library": [{"id": "rockstar_x"}]}, {"id": 2, "library": [{"id": "kick_y"}]}]}
+        lib = {"clips": {"rockstar_x": {"source": "rockstar", "status": "kept"},
+                         "kick_y": {"source": "kick", "status": "kept"}}}
+        rule = {"gameplay_only": True, "trailer_sources": ["rockstar"], "no_reuse_across_projects": True}
+        with mock.patch.object(R.S, "load", return_value=beats), mock.patch.object(FT, "load", return_value=lib), \
+                mock.patch.object(FT, "cfg", return_value=rule), mock.patch.object(R, "is_graphic", return_value=False), \
+                mock.patch.object(R, "footage_for", side_effect=lambda pid, b: ["clip.mp4"] if b == 2 else []), \
+                mock.patch.object(R, "used_elsewhere", return_value={"kick_y": ["lf001"]}):
+            problems = R.footage_policy("lfX")
+        self.assertIn("beat 1: Rockstar trailer footage ['rockstar_x']", problems)
+        self.assertIn("beat 1: no real gameplay clip", problems)
+        self.assertIn("clip kick_y already used in lf001", problems)
+        self.assertEqual(len(problems), 3)
+
+
+class PlatformSoundRule(unittest.TestCase):
+    """Owner rule: a platform library sound at <= 15% before any video goes public."""
+
+    def test_sound_is_required_and_capped(self):
+        import tempfile
+        from longform import publish as P
+        tmp = Path(tempfile.mkdtemp())
+        with mock.patch.object(C, "folder", return_value=tmp):
+            self.assertFalse(P.sound_ok("lfX"))
+            self.assertFalse(P.record_sound("lfX", "Track", 40)["recorded"])  # cap 25%
+            self.assertFalse(P.sound_ok("lfX"))
+            self.assertTrue(P.record_sound("lfX", "Track", 12)["recorded"])
+            self.assertTrue(P.sound_ok("lfX"))
 
 if __name__ == "__main__":
     unittest.main()
