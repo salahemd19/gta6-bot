@@ -12724,5 +12724,151 @@
    "fight_or_crime": false
   },
   "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-eaf2ade143": {
+  "verdict": "reject",
+  "reason": "promenade en plage et moto sans événement net",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-ca859c5bbb": {
+  "verdict": "reject",
+  "reason": "conduite moto sans incident, puis menu",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-d716aa9e0d": {
+  "verdict": "reject",
+  "reason": "rien de net ne se passe, scène confuse",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-1c878a2a35": {
+  "verdict": "reject",
+  "reason": "coiffeur et personnalisation, écrans de menu",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-e53dd0c759": {
+  "verdict": "reject",
+  "reason": "chute de moto dans les bois, coupures et écran de mort, moment pas net",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-47c8bc82c0": {
+  "verdict": "reject",
+  "reason": "course à pied puis boutique de coques de téléphone, menu",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-7ba0671903": {
+  "verdict": "reject",
+  "reason": "chute de motard PNJ peu lisible, pas de payoff net",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-aa7be3b33b": {
+  "verdict": "reject",
+  "reason": "bagarre sur un PNJ dans une boutique, violence sur personne",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-68c4efe193": {
+  "verdict": "reject",
+  "reason": "fusillade et armes dans un diner",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-637e115d60": {
+  "verdict": "reject",
+  "reason": "conduite dans un parking, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-8663ad61d7": {
+  "verdict": "reject",
+  "reason": "PNJ dans un restaurant, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-8b2507d316": {
+  "verdict": "reject",
+  "reason": "scène de bar sans événement clair",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-1addb8fa9b": {
+  "verdict": "reject",
+  "reason": "saut de pont avec coupures de caméra, armes visibles",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-6fed12be71": {
+  "verdict": "reject",
+  "reason": "conduite de nuit puis garage, pas d'événement",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-8f0eed42ec": {
+  "verdict": "reject",
+  "reason": "nage et jumelles, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-48bb79dacd": {
+  "verdict": "reject",
+  "reason": "avatar plein écran, pas de gameplay",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-bc365ba5af": {
+  "verdict": "reject",
+  "reason": "exploration d'une plage, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-ffcd97de3f": {
+  "verdict": "reject",
+  "reason": "marche de deux PNJ, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-a69075056c": {
+  "verdict": "reject",
+  "reason": "contenu sexuel et nudité",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-73d7111d9d": {
+  "verdict": "reject",
+  "reason": "accident de voiture avec coupures de caméra, pas une prise continue",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-9f1f9be20e": {
+  "verdict": "reject",
+  "reason": "avion en vol puis coupure, pas de moment continu",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-a4d42bd714": {
+  "verdict": "reject",
+  "reason": "plusieurs coupures, chute de personnage peu lisible",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-4b0d648611": {
+  "verdict": "reject",
+  "reason": "trop sombre, plusieurs coupures",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-bb9f0ca50c": {
+  "verdict": "keep",
+  "action_fr": "Une moto file sur l'autoroute, percute un obstacle et explose en morceaux.",
+  "hooks_fr": [
+   "LA MOTO A FAIT QUOI ?",
+   "CETTE MOTO TIENT ENCORE ?",
+   "L'AUTOROUTE OU LA MOTO : QUI GAGNE ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   31,
+   40
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 37.5,
+  "title_fr": "Une moto s'écrase sur l'autoroute",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": true,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-13"
  }
 }
