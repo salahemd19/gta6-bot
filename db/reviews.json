@@ -12155,5 +12155,110 @@
   "verdict": "reject",
   "reason": "pas d'événement assez fort (score < 8), cutscène/menu, scène sans incident ou contenu à risque",
   "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-f7fd965599": {
+  "verdict": "reject",
+  "reason": "Bagarre de PNJ confuse, pas de setup/payoff clair, violence sur personne",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-8915915acd": {
+  "verdict": "reject",
+  "reason": "Moto en ville sans incident, puis écran de mort; pas d'événement lisible",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-d65d5dc24f": {
+  "verdict": "reject",
+  "reason": "Promenade dans un parc, rien de nommable ne se passe",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-57a4f1d5f2": {
+  "verdict": "reject",
+  "reason": "Conduite derrière un pick-up sans incident",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-d6aad6838a": {
+  "verdict": "reject",
+  "reason": "Marche puis voiture, saut de scène, pas d'événement net",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-e813c294f7": {
+  "verdict": "reject",
+  "reason": "Cinématique / scène d'histoire sombre",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-abb7e5fc39": {
+  "verdict": "reject",
+  "reason": "Course de nuit, personnage dénudé, pas d'événement clair",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-55698ff958": {
+  "verdict": "reject",
+  "reason": "Braquage armé avec sang et armes, scène de mission, risque trop élevé",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-cbfad519f0": {
+  "verdict": "reject",
+  "reason": "Moto de nuit trop sombre, événement illisible",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-8959c1f0ad": {
+  "verdict": "reject",
+  "reason": "Toit d'aéroport avec armes, pas d'événement clair, coupures",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-9c72f7458e": {
+  "verdict": "reject",
+  "reason": "Crash trop bref, fenêtre dominée par menu/carte",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-f65cdc2997": {
+  "verdict": "reject",
+  "reason": "Conduite sans incident, écran blanc/transition",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-61ae5ed553": {
+  "verdict": "reject",
+  "reason": "Moto en ville sans événement, cinématique en fin de clip",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-7bc3c5b8e3": {
+  "verdict": "reject",
+  "reason": "Marche/vélo en ville sans événement",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-592710fb34": {
+  "verdict": "reject",
+  "reason": "Conduite de nuit sans événement, sombre",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-ce05067b31": {
+  "verdict": "reject",
+  "reason": "Course-poursuite avec armes/coups de feu et sang, risque trop élevé, pas assez clair",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-58458acec5": {
+  "verdict": "reject",
+  "reason": "Cinématique d'histoire (baleine)",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-374666ba09": {
+  "verdict": "reject",
+  "reason": "Bagarre à coups de pied, violence sur personne, pas de payoff clair",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-f269e6c76b": {
+  "verdict": "reject",
+  "reason": "Cinématique / mode photo, pas de gameplay",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-2863d76615": {
+  "verdict": "reject",
+  "reason": "Voiture arrêtée coffre ouvert, aucun événement",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-5c0e5072a3": {
+  "verdict": "reject",
+  "reason": "Trop sombre, illisible",
+  "by": "Cloud Claude review 2026-12-13"
  }
 }
