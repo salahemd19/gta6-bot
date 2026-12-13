@@ -12260,5 +12260,151 @@
   "verdict": "reject",
   "reason": "Trop sombre, illisible",
   "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-478ef920b6": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), cinématique, scène sans événement ou contenu non conforme",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-80c34819a7": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), cinématique, scène sans événement ou contenu non conforme",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-71efafb7f0": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), cinématique, scène sans événement ou contenu non conforme",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-4036ec2d44": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), cinématique, scène sans événement ou contenu non conforme",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-42b2cb199a": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), cinématique, scène sans événement ou contenu non conforme",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-6b079af726": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), cinématique, scène sans événement ou contenu non conforme",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-a9a44614c2": {
+  "verdict": "keep",
+  "action_fr": "Une voiture orange percute le trafic de nuit et finit retournée sur une autre voiture.",
+  "hooks_fr": [
+   "LA VOITURE ORANGE : ELLE PASSE ?",
+   "CE TURBO DE NUIT, ÇA FINIT OÙ ?",
+   "ORANGE CONTRE TRAFIC : QUI GAGNE ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   15.5,
+   29.5
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 23.0,
+  "title_fr": "Une voiture orange se retourne dans le trafic de nuit",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-07e43cd368": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), cinématique, scène sans événement ou contenu non conforme",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-e4cc407e9b": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), cinématique, scène sans événement ou contenu non conforme",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-6cf887ad76": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), cinématique, scène sans événement ou contenu non conforme",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-2df18e5b8d": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), cinématique, scène sans événement ou contenu non conforme",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-604a63cb64": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), cinématique, scène sans événement ou contenu non conforme",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-e0299c61a5": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), cinématique, scène sans événement ou contenu non conforme",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-0f6096a61c": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), cinématique, scène sans événement ou contenu non conforme",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-f95cbc1ae0": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), cinématique, scène sans événement ou contenu non conforme",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-fd5b607c6c": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), cinématique, scène sans événement ou contenu non conforme",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-3ac096962d": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), cinématique, scène sans événement ou contenu non conforme",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-30c0dd3d9a": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), cinématique, scène sans événement ou contenu non conforme",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-af36299dac": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), cinématique, scène sans événement ou contenu non conforme",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-d21c722e9d": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), cinématique, scène sans événement ou contenu non conforme",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-ff80e3135e": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), cinématique, scène sans événement ou contenu non conforme",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-45ce8653ca": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), cinématique, scène sans événement ou contenu non conforme",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-2933285592": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), cinématique, scène sans événement ou contenu non conforme",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-91b40cd832": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), cinématique, scène sans événement ou contenu non conforme",
+  "by": "Cloud Claude review 2026-12-13"
  }
 }
