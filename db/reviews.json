@@ -12870,5 +12870,204 @@
    "fight_or_crime": false
   },
   "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-60e1b82350": {
+  "verdict": "reject",
+  "reason": "menus et carte, voiture garée sans événement",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-7eef30a3a4": {
+  "verdict": "reject",
+  "reason": "conduite en cabriolet puis discussion de PNJ, rien de net",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-c543da1531": {
+  "verdict": "reject",
+  "reason": "discussion devant un stand de hot-dogs, aucun événement",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-7af364abcc": {
+  "verdict": "reject",
+  "reason": "scène de méditation du récit, cinématique",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-26a46476aa": {
+  "verdict": "reject",
+  "reason": "cinématique de l'histoire",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-5edaceb7ec": {
+  "verdict": "reject",
+  "reason": "poursuite avec la police peu lisible, clip trop court pour 8 s propres",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-7c6f85af6c": {
+  "verdict": "reject",
+  "reason": "bagarres et corps à la piscine, nudité et sang possibles",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-bd49bb8d72": {
+  "verdict": "reject",
+  "reason": "présentation de voiture dans un garage, pas d'événement",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-d6cba41c85": {
+  "verdict": "reject",
+  "reason": "conduite de moto sans incident",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-831d7afd4a": {
+  "verdict": "reject",
+  "reason": "violence sur des PNJ et sang",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-7b14379db9": {
+  "verdict": "reject",
+  "reason": "violence et gore dans une boutique",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-a76d14b079": {
+  "verdict": "reject",
+  "reason": "braquage armé dans une bijouterie",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-38dfb74166": {
+  "verdict": "reject",
+  "reason": "conduite sans incident",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-e67b84764b": {
+  "verdict": "reject",
+  "reason": "conduite puis écran de mort, aucun événement visible",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-ff01bea946": {
+  "verdict": "reject",
+  "reason": "cinématique de boîte de nuit, violence sur personne",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-c35e83f3d3": {
+  "verdict": "reject",
+  "reason": "voiture dans une foule, PNJ percutés, scène peu lisible",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-e0b018ea9f": {
+  "verdict": "reject",
+  "reason": "parachute de nuit au-dessus de la ville, paysage seul",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-13ed676a0f": {
+  "verdict": "reject",
+  "reason": "braquage armé et mort du personnage",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-b2169f8c36": {
+  "verdict": "reject",
+  "reason": "PNJ qui marche près d'une voiture, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-7c4c8d616e": {
+  "verdict": "reject",
+  "reason": "pas GTA 6, vidéo en vrai",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-c2baa03b0d": {
+  "verdict": "reject",
+  "reason": "conduite et changement de radio, sans événement",
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-3b4193698b": {
+  "verdict": "keep",
+  "action_fr": "Un motard roule en ville puis s'écrase sous un pont et est projeté au sol.",
+  "hooks_fr": [
+   "LA MOTO JAUNE VA OÙ SOUS CE PONT ?",
+   "LE MOTARD S'EN SORT OU PAS ?",
+   "QU'EST-CE QUI ATTEND LA MOTO EN BAS ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   45.0,
+   57.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 53.0,
+  "title_fr": "Un motard s'écrase sous un pont",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-f415f16012": {
+  "verdict": "keep",
+  "action_fr": "Lucia croise une lumière dans la nuit, un ovni apparaît au-dessus d'un champ et une voiture brûle.",
+  "hooks_fr": [
+   "QUE FAIT CETTE LUMIÈRE AU-DESSUS DE LUCIA ?",
+   "L'OVNI VISE LA VOITURE OU LUCIA ?",
+   "QUI A ALLUMÉ CE FEU DANS LE MARAIS ?"
+  ],
+  "category": "MAP & SECRET DISCOVERIES",
+  "strength": 8,
+  "window": [
+   12.5,
+   24.0
+  ],
+  "clean": false,
+  "captions": true,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 22.0,
+  "title_fr": "Un ovni survole une voiture en feu",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": true,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-86b81c9a87": {
+  "verdict": "keep",
+  "action_fr": "Une Lamborghini jaune percute une dépanneuse sur l'autoroute et part en tonneaux.",
+  "hooks_fr": [
+   "LA LAMBO JAUNE SORT D'OÙ APRÈS CE CHOC ?",
+   "LE PLATEAU OU LA LAMBO : QUI GAGNE ?",
+   "COMBIEN DE TONNEAUX POUR LA LAMBO ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   1.0,
+   11.0
+  ],
+  "clean": false,
+  "captions": true,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 8.4,
+  "title_fr": "Une Lamborghini jaune part en tonneaux",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-13"
  }
 }
