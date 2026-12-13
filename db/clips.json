@@ -1207096,7 +1207096,7 @@
   "duration": 30,
   "created_at": "2026-12-02T15:00:10Z",
   "discovered_at": "2026-12-05T05:58:06+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1207126,8 +1207126,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-05T19:37:29+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-13T17:29:40+00:00",
   "seen_at": "2026-12-13T16:40:57+00:00",
   "radar": {
    "momentum": 2.7,
@@ -1207294,7 +1207294,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-05T19:30:47+00:00",
-  "viral_potential": 7.33
+  "viral_potential": 7.33,
+  "manual_state": true
  },
  "tw-PatientThoughtfulDiamondRiPepperonis-35a_hiDUpOJ3FPjM": {
   "id": "tw-PatientThoughtfulDiamondRiPepperonis-35a_hiDUpOJ3FPjM",
@@ -1234240,7 +1234241,7 @@
   "created_at": "2026-12-01T23:22:22Z",
   "discovered_at": "2026-12-05T05:58:07+00:00",
   "status": "analysed",
-  "authenticity": "unchecked",
+  "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -1234250,8 +1234251,10 @@
   "platform": "twitch",
   "account_url": "",
   "clip_url": "https://www.twitch.tv/mistermv/clip/MagnificentEvilWolfPipeHype-d-M_Xi6flQT2bFYO",
-  "authenticity_evidence": [],
-  "category": "VIRAL MOMENTS & CHAOS",
+  "authenticity_evidence": [
+   "Frame sheet reviewed 2026-12-13"
+  ],
+  "category": "RACING & VEHICLES",
   "subcategory": "",
   "description": "\"Là je me sens en danger\"",
   "editorial_notes": "",
@@ -1234270,7 +1234273,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-05T11:48:30+00:00",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "seen_at": "2026-12-13T16:40:57+00:00",
   "radar": {
    "momentum": 4.2,
@@ -1234299,14 +1234302,14 @@
    "entertainment": 5.9,
    "emotion": 3.4,
    "replayability": 8.5,
-   "share_potential": 5.9,
+   "share_potential": 6.0,
    "clarity": 10.0,
    "french_relevance": 9.0,
-   "category": 8.0,
+   "category": 7.0,
    "source_quality": 10.0,
    "originality": null,
    "storytelling": null,
-   "total": 7.39,
+   "total": 7.35,
    "method": {
     "first_second": "measured",
     "hook_potential": "heuristic",
@@ -1234318,12 +1234321,12 @@
     "french_relevance": "heuristic",
     "category": "heuristic",
     "source_quality": "measured",
-    "originality": "not_assessed",
-    "storytelling": "not_assessed"
+    "originality": "review",
+    "storytelling": "review"
    },
    "coverage": 0.86,
    "model": "v2.0",
-   "reviewed": false
+   "reviewed": true
   },
   "analysis": {
    "start": 0.5,
@@ -1234385,19 +1234388,19 @@
   },
   "brief": {
    "treatment": "ACTION_CUT",
-   "series": "ALERTE LEONIDA",
-   "category": "VIRAL MOMENTS & CHAOS",
+   "series": "LE BANC D'ESSAI",
+   "category": "RACING & VEHICLES",
    "hooks": [
-    "HE SHOULD NEVER HAVE DONE THAT",
-    "IT GOES WRONG IN SECONDS",
-    "WATCH UNTIL THE END"
+    "LE PICK-UP JAUNE FINIT OÙ ?",
+    "LE PONT PASSE-T-IL SANS CASSE ?",
+    "PICK-UP OU AUTOROUTE : QUI GAGNE ?"
    ],
-   "best_hook": "HE SHOULD NEVER HAVE DONE THAT",
-   "title": "HE SHOULD NEVER HAVE DONE THAT 😱 GTA 6",
-   "description": "A moment spotted live in GTA 6. Creator: @mistermv (Twitch).",
-   "caption": "HE SHOULD NEVER HAVE DONE THAT 😱 Rate this moment out of 10 👇 🎥 @mistermv #GTA6 #GTAVI #fyp",
+   "best_hook": "LE PICK-UP JAUNE FINIT OÙ ?",
+   "title": "LE PICK-UP JAUNE FINIT OÙ ? 😱 GTA 6",
+   "description": "Un pick-up jaune se retourne sur un pont d'autoroute et le conducteur en sort. Créateur: @mistermv (Twitch).",
+   "caption": "LE PICK-UP JAUNE FINIT OÙ ? 😱 Note ce moment sur 10 👇 🎥 @mistermv #GTA6 #GTA6FR #GTAVI #pourtoi",
    "narration": null,
-   "cta": "Rate this moment out of 10",
+   "cta": "Note ce moment sur 10",
    "editing": [
     "Cut source 0.50s -> 7.00s (6.5s).",
     "Cut on every impact, no intro, speed ramp into the first peak, rank or counter overlay.",
@@ -1234417,10 +1234420,11 @@
      "METAMORPHOSIS - INTERWORLD"
     ]
    },
-   "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
+   "needs_review": null
   },
   "analysed_at": "2026-12-05T11:43:25+00:00",
-  "viral_potential": 7.39
+  "viral_potential": 7.35,
+  "category_reviewed": true
  },
  "tw-AnnoyingSassyGrassAMPEnergyCherry-aQ4VwsGRYz5J5m7m": {
   "id": "tw-AnnoyingSassyGrassAMPEnergyCherry-aQ4VwsGRYz5J5m7m",
@@ -1278248,7 +1278252,7 @@
   "duration": 30,
   "created_at": "2026-11-30T21:30:47Z",
   "discovered_at": "2026-12-05T05:58:07+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1278278,8 +1278282,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-05T08:01:33+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-13T17:29:40+00:00",
   "seen_at": "2026-12-13T16:40:57+00:00",
   "radar": {
    "momentum": 5.1,
@@ -1278439,7 +1278443,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-05T07:53:13+00:00",
-  "viral_potential": 7.31
+  "viral_potential": 7.31,
+  "manual_state": true
  },
  "tw-NimbleReliableRaccoonBlargNaut-yFp1sE4yKqBRzl7B": {
   "id": "tw-NimbleReliableRaccoonBlargNaut-yFp1sE4yKqBRzl7B",
@@ -1341483,7 +1341488,7 @@
   "duration": 37.2,
   "created_at": "2026-11-29T22:19:26Z",
   "discovered_at": "2026-12-05T05:58:09+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1341513,8 +1341518,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-06T13:34:29+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-13T17:29:40+00:00",
   "seen_at": "2026-12-13T16:40:57+00:00",
   "radar": {
    "momentum": 2.0,
@@ -1341666,7 +1341671,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-06T13:20:20+00:00",
-  "viral_potential": 7.34
+  "viral_potential": 7.34,
+  "manual_state": true
  },
  "tw-WrongPiercingYogurtArgieB8-eNfvm_HS3NUd_DNH": {
   "id": "tw-WrongPiercingYogurtArgieB8-eNfvm_HS3NUd_DNH",
@@ -1365123,7 +1365129,7 @@
   "duration": 60,
   "created_at": "2026-12-03T14:52:13Z",
   "discovered_at": "2026-12-05T07:13:42+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1365153,8 +1365159,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-06T19:26:52+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-13T17:29:40+00:00",
   "seen_at": "2026-12-13T16:40:57+00:00",
   "radar": {
    "momentum": 1.9,
@@ -1365401,7 +1365407,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-06T19:16:52+00:00",
-  "viral_potential": 7.43
+  "viral_potential": 7.43,
+  "manual_state": true
  },
  "tw-EnergeticTenderFlamingoTBTacoLeft-VBzy27uU6QkvjeNv": {
   "id": "tw-EnergeticTenderFlamingoTBTacoLeft-VBzy27uU6QkvjeNv",
@@ -1456432,7 +1456439,7 @@
   "duration": 30,
   "created_at": "2026-11-30T20:56:24Z",
   "discovered_at": "2026-12-05T16:27:18+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -1456462,8 +1456469,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-05T21:38:43+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-13T17:29:40+00:00",
   "seen_at": "2026-12-13T16:40:57+00:00",
   "radar": {
    "momentum": 3.5,
@@ -1456663,7 +1456670,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-05T21:03:05+00:00",
-  "viral_potential": 7.37
+  "viral_potential": 7.37,
+  "manual_state": true
  },
  "tw-RepleteThoughtfulBadgerItsBoshyTime-umv6oNEzLk1nROWB": {
   "id": "tw-RepleteThoughtfulBadgerItsBoshyTime-umv6oNEzLk1nROWB",
@@ -1704058,8 +1704066,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:05+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M9668A32VF42JK8PF35B1P4V": {
@@ -1704120,8 +1704128,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:05+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M9667HKN6GDXHPVSESXS4M39": {
@@ -1704182,8 +1704190,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:05+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M9666F7X9Z33PHTGRNQ1SX37": {
@@ -1704244,8 +1704252,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:05+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M966636895XYQE6G26M4AVES": {
@@ -1704306,8 +1704314,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:05+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M9665CYTJQCEQGXTJ3Z8P2WS": {
@@ -1704368,8 +1704376,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:05+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M966560RN4DK4WTXHBYC03J0": {
@@ -1704652,8 +1704660,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:05+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M9664SBD1CHWAMR588W0BNAX": {
@@ -1704714,8 +1704722,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:05+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M9663RPW7CS5X1D1KCZEFQJ6": {
@@ -1704776,8 +1704784,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:05+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M9662JVJZRKNB8FGXQDSR1J1": {
@@ -1704838,8 +1704846,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:05+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M96623BJB4VQC9WQK85GGT44": {
@@ -1704900,8 +1704908,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:05+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M9661KTHXRFNGC3Z1EN0DK48": {
@@ -1704962,8 +1704970,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:05+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M965YZAYWNHW587AG0G7Z57E": {
@@ -1705024,8 +1705032,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:05+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M965YJA7XPHYTW0AC4ST490J": {
@@ -1705086,8 +1705094,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:05+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M965XJFA3JJZVRBTAMVWP7PJ": {
@@ -1705148,8 +1705156,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:05+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M965WKZHYK748N4BAKWGSMZ9": {
@@ -1705210,8 +1705218,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:05+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M965TN1AKZ06KSVJAMKT05ZC": {
@@ -1705272,8 +1705280,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:05+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M965TKM894B7ZWB7CYXC12M7": {
@@ -1705334,8 +1705342,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:05+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M965SJB1QZ6KPE83JQTMHMEH": {
@@ -1705396,8 +1705404,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:05+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M965RY5K9HEGSZY3S5ARS7SF": {
@@ -1705458,8 +1705466,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:06+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M965QHVCHF5NXZAJTBZQ3G1A": {
@@ -1705520,8 +1705528,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:06+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M965Q5DQA0ZZB6BZWFA51NWJ": {
@@ -1705582,8 +1705590,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:06+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M965PC8XMSHSJYXE6M77ABEH": {
@@ -1705644,8 +1705652,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:06+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M965P3YNXTHH2CSRP8ZDV3R9": {
@@ -1705706,8 +1705714,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:06+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M965N194JW54K2E5PZF8AWN0": {
@@ -1705768,8 +1705776,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:06+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M965MEK7VKTM06WWHJNXNYFH": {
@@ -1705834,8 +1705842,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:06+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M965KR53T9QMDPCE94JR8NPK": {
@@ -1705896,8 +1705904,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:06+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M965K7EPG8F4991VGNAQXJD5": {
@@ -1705958,8 +1705966,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:06+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M965HZXC7D0RZE0HN6CA0AWT": {
@@ -1706020,8 +1706028,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:06+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M965HZ7SP5FTNRQP60E3DJXS": {
@@ -1706082,8 +1706090,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:06+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M965H4YZJYZC77SEV5D7WZSQ": {
@@ -1706385,8 +1706393,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:06+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M965F4WQXFQ30XVW5A4V1DG8": {
@@ -1706447,8 +1706455,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:06+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M965EXKJDPY465MCDSR686BV": {
@@ -1706509,8 +1706517,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:06+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M965EF3HMF6N4J3MDSR21PPF": {
@@ -1706571,8 +1706579,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:06+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M965D6GJVN75GEY40XC8Y50Y": {
@@ -1706633,8 +1706641,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:06+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M965CYD0S34AT2P9NNAXN0ZR": {
@@ -1706695,8 +1706703,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:06+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M965BS3SWTH3EE9AM8ZRDMPC": {
@@ -1706757,8 +1706765,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:06+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M965AFWW59CK8ZX7PXACM8VS": {
@@ -1706819,8 +1706827,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:06+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M965A55TARH249PGHRB9A6H6": {
@@ -1706958,8 +1706966,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M9659GGBTX9K23FX9T74NJ6X": {
@@ -1707020,8 +1707028,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M9658KZHQ4A5C34Z3Q39FZSH": {
@@ -1707082,8 +1707090,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M9657H1G5WPR3D7J9NS6RYRY": {
@@ -1707144,8 +1707152,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M9656Y4634VH37F2W940VRZK": {
@@ -1707206,8 +1707214,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M965491FBDA125AXJVBP4KFZ": {
@@ -1707268,8 +1707276,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M96539N3A99K5C08289PR34G": {
@@ -1707330,8 +1707338,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M9652JK4YR0TMC9Q4DEY532T": {
@@ -1707392,8 +1707400,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M9652DCT3CGAKY39Z6DQ1J0T": {
@@ -1707454,8 +1707462,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M9651Z834KPF1C6871BGYQYM": {
@@ -1707516,8 +1707524,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M9651VXX4TN16ZV66DGRWMXA": {
@@ -1707578,8 +1707586,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M9651RDXKTV4ZXMXNEQY2RET": {
@@ -1707640,8 +1707648,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M96514KQ4H856YX6ZZF5JVR5": {
@@ -1707779,8 +1707787,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M9650NT0TT7R5068EQKRSH93": {
@@ -1707841,8 +1707849,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M9650MY547GMNGCN89J5EYES": {
@@ -1707903,8 +1707911,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M964YW7RYADDFFTFMQK570SQ": {
@@ -1707965,8 +1707973,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M964XHK0P3R4A2Z8X0C483W6": {
@@ -1708027,8 +1708035,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M964XDDC691NWWSWHQ7MRTB4": {
@@ -1708089,8 +1708097,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M964X774F2PKRGR7ECTFJ32F": {
@@ -1708151,8 +1708159,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M964WNXZP6SE03Q6GQC6QS1F": {
@@ -1708213,8 +1708221,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M964V56E3SFBNKY0TA679MK1": {
@@ -1708275,8 +1708283,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M964V09MD4EXDX37HNKQDM2F": {
@@ -1708337,8 +1708345,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M964Q2SF1HDXYB3KAFJTYB50": {
@@ -1708399,8 +1708407,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M964PDPVHVJW7EMHVDN90AN6": {
@@ -1708461,8 +1708469,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M964NFHCE4YDYHVRAJKG9YE8": {
@@ -1708523,8 +1708531,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M964MG6CWDQEZ7FCG74314YH": {
@@ -1708585,8 +1708593,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M964K5MSJZJVKGR23WWYMCX1": {
@@ -1708647,8 +1708655,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M964HTMTK1YARDWTS90W6M42": {
@@ -1708709,8 +1708717,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M964HPXA0SQ6JW4D7F31SDW3": {
@@ -1708771,8 +1708779,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M964HMA8YK1N46GPDEEP4MPS": {
@@ -1708833,8 +1708841,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M964H7BX9KT9YAKC1AG8MGK6": {
@@ -1708895,8 +1708903,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M964H10FQ09KQZFB7CFB4C0Q": {
@@ -1708957,8 +1708965,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M964EZTME4GMB2TRHME4729Q": {
@@ -1709019,8 +1709027,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M964EWN2CBTKAB1VV88AZXV0": {
@@ -1709081,8 +1709089,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M964D4S9VWXQRYH7S2R2AKWT": {
@@ -1709143,8 +1709151,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M964CMM0CS59M3K1MJ3QWKYH": {
@@ -1709205,8 +1709213,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M964C9682NV0ER158VC5W7DG": {
@@ -1709267,8 +1709275,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M964C8H9GJ031MWA37ZNG7Y0": {
@@ -1709329,8 +1709337,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:07+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M964BPWBSXKZADV7HKNTQK1P": {
@@ -1709391,8 +1709399,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:08+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M9649RT2QYD4GCN29ZWRXX4T": {
@@ -1709453,8 +1709461,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:08+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M9649KEKS4EPABXBV2BG4SMZ": {
@@ -1709515,8 +1709523,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:08+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M9649ADWAHEGZP13HV7A2ER3": {
@@ -1709577,8 +1709585,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:08+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M9648PW01541WRAHJ8W86FW6": {
@@ -1709639,8 +1709647,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:08+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M9647Q26NJKAV11BQRJV2R5J": {
@@ -1709701,8 +1709709,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:08+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M9643PG542MES27JKGAK4JZX": {
@@ -1709763,8 +1709771,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:08+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M9642B6GM5K4BKMV6KFEGEJF": {
@@ -1709825,8 +1709833,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:08+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M96420NSHTEVKXSZQYANZ86Z": {
@@ -1709887,8 +1709895,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:08+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M9640AR6C8WVKN6D61YNV4SY": {
@@ -1709949,8 +1709957,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:08+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M963YZGDZYA2ENJTCZSHTC9N": {
@@ -1710011,8 +1710019,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:08+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M963YVE8XQ23ANEVTV1H1ANB": {
@@ -1710073,8 +1710081,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:08+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M963YMBT2M8X57CNWWEK35N8": {
@@ -1710135,8 +1710143,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:08+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M963YKQTA9F2X7MBX6Y331Z4": {
@@ -1710197,8 +1710205,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:08+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M963X4X18S421X7T2Z2CWFHR": {
@@ -1710259,8 +1710267,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:08+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M963X2VTYT229Q8EMRC3W2Z5": {
@@ -1710321,8 +1710329,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:08+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M963WF68R905QJ37VH2ST3H9": {
@@ -1710383,8 +1710391,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:08+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M963W7V92MTZM7QKMDTW4AZR": {
@@ -1710445,8 +1710453,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:08+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M963W2CC1D01S7MFDZYJ2QTW": {
@@ -1710507,8 +1710515,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:08+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "clip_01M963VRR3TPFYZH8TMVA5Z2M4": {
@@ -1710569,8 +1710577,8 @@
   "publications": [],
   "analytics": {},
   "stage": "DISCOVERED",
-  "state": "active",
-  "updated_at": "2026-12-06T17:27:08+00:00",
+  "state": "expired",
+  "updated_at": "2026-12-13T17:29:42+00:00",
   "views_per_hour_recent": 0.0
  },
  "tw-MildBoringCrowBabyRage-ypcRbSf6Na1XWZac": {
@@ -2272994,7 +2273002,7 @@
   "duration": 29,
   "created_at": "2026-12-06T17:49:50Z",
   "discovered_at": "2026-12-08T22:32:20+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -2273025,8 +2273033,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-08T23:50:56+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-13T17:29:40+00:00",
   "seen_at": "2026-12-13T16:40:57+00:00",
   "radar": {
    "momentum": 0.0,
@@ -2273223,7 +2273231,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-08T23:39:37+00:00",
-  "viral_potential": 7.32
+  "viral_potential": 7.32,
+  "manual_state": true
  },
  "tw-OddEmpathicPigeonPunchTrees-yT1ATM8r1HoUERMS": {
   "id": "tw-OddEmpathicPigeonPunchTrees-yT1ATM8r1HoUERMS",
@@ -2693891,7 +2693900,7 @@
   "duration": 12.1,
   "created_at": "2026-12-09T19:48:54Z",
   "discovered_at": "2026-12-10T15:47:06+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -2693922,8 +2693931,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-10T16:51:30+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-13T17:29:40+00:00",
   "metrics": {
    "motion": 13.6,
    "still": 0.02,
@@ -2694057,7 +2694066,8 @@
    "topics": []
   },
   "origin": "original",
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "tw-AmericanAwkwardHedgehogSoBayed-BNOdAzFmYdmbN5Io": {
   "id": "tw-AmericanAwkwardHedgehogSoBayed-BNOdAzFmYdmbN5Io",
@@ -2774062,7 +2774072,7 @@
   "created_at": "2026-12-06T18:42:43Z",
   "discovered_at": "2026-12-10T23:25:39+00:00",
   "status": "analysed",
-  "authenticity": "unchecked",
+  "authenticity": "verified_by_review",
   "rights": "credited_third_party",
   "used_in": [],
   "duplicate_of": null,
@@ -2774073,8 +2774083,10 @@
   "platform": "twitch",
   "account_url": "",
   "clip_url": "https://www.twitch.tv/iwaiike/clip/BlueSillyStorkTheThing-pXmzPFVR8UQRX9uT",
-  "authenticity_evidence": [],
-  "category": "VIRAL MOMENTS & CHAOS",
+  "authenticity_evidence": [
+   "Frame sheet reviewed 2026-12-13"
+  ],
+  "category": "LEONIDA LIFE & DETAILS",
   "subcategory": "",
   "description": "a",
   "editorial_notes": "",
@@ -2774093,7 +2774105,7 @@
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
   "state": "active",
-  "updated_at": "2026-12-11T02:41:43+00:00",
+  "updated_at": "2026-12-13T17:29:43+00:00",
   "seen_at": "2026-12-13T16:40:57+00:00",
   "radar": {
    "momentum": 0.0,
@@ -2774124,11 +2774136,11 @@
    "share_potential": 4.8,
    "clarity": 8.0,
    "french_relevance": 9.0,
-   "category": 8.0,
+   "category": 6.0,
    "source_quality": 9.7,
    "originality": null,
    "storytelling": null,
-   "total": 7.07,
+   "total": 6.97,
    "method": {
     "first_second": "measured",
     "hook_potential": "heuristic",
@@ -2774140,12 +2774152,12 @@
     "french_relevance": "heuristic",
     "category": "heuristic",
     "source_quality": "measured",
-    "originality": "not_assessed",
-    "storytelling": "not_assessed"
+    "originality": "review",
+    "storytelling": "review"
    },
    "coverage": 0.86,
    "model": "v2.0",
-   "reviewed": false
+   "reviewed": true
   },
   "analysis": {
    "start": 2.5,
@@ -2774208,17 +2774220,17 @@
   },
   "brief": {
    "treatment": "REACTION",
-   "series": "ALERTE LEONIDA",
-   "category": "VIRAL MOMENTS & CHAOS",
+   "series": "LEONIDA VIVANTE",
+   "category": "LEONIDA LIFE & DETAILS",
    "hooks": [
-    "ÇA DÉRAPE EN QUELQUES SECONDES",
-    "REGARDE JUSQU'À LA FIN",
-    "LE CHAOS TOTAL À LEONIDA"
+    "L'ALLIGATOR A FAIT QUOI ?",
+    "QUI SORT DU MARAIS VIVANT ?",
+    "ALLIGATOR OU JOUEUR : QUI GAGNE ?"
    ],
-   "best_hook": "ÇA DÉRAPE EN QUELQUES SECONDES",
-   "title": "ÇA DÉRAPE EN QUELQUES SECONDES 😱 GTA 6",
-   "description": "Un moment repéré en live sur GTA 6. Créateur: @iwaiike (Twitch).",
-   "caption": "ÇA DÉRAPE EN QUELQUES SECONDES 😱 Tu aurais fait quoi ? Dis-le en commentaire 👇 🎥 @iwaiike #GTA6 #GTA6FR #GTAVI #pourtoi",
+   "best_hook": "L'ALLIGATOR A FAIT QUOI ?",
+   "title": "L'ALLIGATOR A FAIT QUOI ? 😱 GTA 6",
+   "description": "Un alligator attaque le joueur dans un marais et l'entraîne jusqu'à l'écran de mort. Créateur: @iwaiike (Twitch).",
+   "caption": "L'ALLIGATOR A FAIT QUOI ? 😱 Tu aurais fait quoi ? Dis-le en commentaire 👇 🎥 @iwaiike #GTA6 #GTA6FR #GTAVI #pourtoi",
    "narration": null,
    "cta": "Tu aurais fait quoi ? Dis-le en commentaire",
    "editing": [
@@ -2774237,11 +2774249,12 @@
     ],
     "tiktok": []
    },
-   "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
+   "needs_review": null
   },
   "analysed_at": "2026-12-11T01:39:28+00:00",
-  "viral_potential": 7.07,
-  "views_per_hour_recent": 0.0
+  "viral_potential": 6.97,
+  "views_per_hour_recent": 0.0,
+  "category_reviewed": true
  },
  "tw-MildCulturedWrenNerfBlueBlaster-tSdvcflm0m6HIY2A": {
   "id": "tw-MildCulturedWrenNerfBlueBlaster-tSdvcflm0m6HIY2A",
@@ -2858449,7 +2858462,7 @@
   "duration": 52,
   "created_at": "2026-12-10T23:38:10Z",
   "discovered_at": "2026-12-11T08:34:23+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -2858480,8 +2858493,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-11T10:44:17+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-13T17:29:40+00:00",
   "seen_at": "2026-12-13T16:40:57+00:00",
   "radar": {
    "momentum": 0.0,
@@ -2858669,7 +2858682,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-11T10:01:12+00:00",
-  "viral_potential": 7.21
+  "viral_potential": 7.21,
+  "manual_state": true
  },
  "tw-SpineyCreativeTroutPanicBasket-_1XIF9UZ1oyC-_fd": {
   "id": "tw-SpineyCreativeTroutPanicBasket-_1XIF9UZ1oyC-_fd",
@@ -2903384,7 +2903398,7 @@
   "duration": 30,
   "created_at": "2026-12-11T12:15:59Z",
   "discovered_at": "2026-12-11T13:38:36+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -2903415,8 +2903429,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-11T14:16:07+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-13T17:29:40+00:00",
   "metrics": {
    "motion": 13.5,
    "still": 0.07,
@@ -2903560,7 +2903574,8 @@
    "topics": []
   },
   "origin": "original",
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "tw-BlushingBlightedDiscKevinTurtle-97cgqnchSiCkq5A6": {
   "id": "tw-BlushingBlightedDiscKevinTurtle-97cgqnchSiCkq5A6",
@@ -2961829,7 +2961844,7 @@
   "duration": 9.1,
   "created_at": "2026-12-11T19:07:57Z",
   "discovered_at": "2026-12-11T19:22:21+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -2961860,8 +2961875,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-11T19:52:26+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-13T17:29:40+00:00",
   "metrics": {
    "motion": 15.2,
    "still": 0.06,
@@ -2962009,7 +2962024,8 @@
    "topics": []
   },
   "origin": "original",
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "tw-PoorCleanDadTwitchRPG-6psiI0uQIKl-mhfN": {
   "id": "tw-PoorCleanDadTwitchRPG-6psiI0uQIKl-mhfN",
@@ -3016971,7 +3016987,7 @@
   "duration": 30,
   "created_at": "2026-12-09T18:57:22Z",
   "discovered_at": "2026-12-11T23:12:10+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -3017002,8 +3017018,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-11T23:56:29+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-13T17:29:40+00:00",
   "metrics": {
    "motion": 16.3,
    "still": 0.0,
@@ -3017177,7 +3017193,8 @@
    "topics": []
   },
   "origin": "original",
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "tw-IntelligentNimbleRutabagaKappaPride-akjQcJiTrc_O7k-f": {
   "id": "tw-IntelligentNimbleRutabagaKappaPride-akjQcJiTrc_O7k-f",
@@ -3151154,7 +3151171,7 @@
   "duration": 24.4,
   "created_at": "2026-12-12T12:14:41Z",
   "discovered_at": "2026-12-12T13:57:35+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -3151185,8 +3151202,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-12T15:55:30+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-13T17:29:40+00:00",
   "seen_at": "2026-12-13T16:40:57+00:00",
   "radar": {
    "momentum": 1.4,
@@ -3151328,7 +3151345,8 @@
   },
   "analysed_at": "2026-12-12T15:37:01+00:00",
   "viral_potential": 8.1,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "tw-SavoryShakingWasabiTooSpicy-Uy5B9CtYm72uill-": {
   "id": "tw-SavoryShakingWasabiTooSpicy-Uy5B9CtYm72uill-",
@@ -3185381,7 +3185399,7 @@
   "duration": 30,
   "created_at": "2026-12-12T08:46:44Z",
   "discovered_at": "2026-12-12T16:39:18+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -3185412,8 +3185430,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-12T17:41:16+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-13T17:29:40+00:00",
   "seen_at": "2026-12-13T16:40:57+00:00",
   "radar": {
    "momentum": 0.5,
@@ -3185521,7 +3185539,8 @@
   "brief": null,
   "analysed_at": "2026-12-12T17:16:31+00:00",
   "viral_potential": 5.71,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "tw-TallAmorphousRedpandaBigBrother-PCuDR_yv_-Sut3eS": {
   "id": "tw-TallAmorphousRedpandaBigBrother-PCuDR_yv_-Sut3eS",
@@ -3219626,7 +3219645,7 @@
   "duration": 40,
   "created_at": "2026-12-11T19:37:40Z",
   "discovered_at": "2026-12-12T19:11:45+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -3219657,8 +3219676,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-12T19:55:40+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-13T17:29:40+00:00",
   "metrics": {
    "motion": 21.0,
    "still": 0.01,
@@ -3219812,7 +3219831,8 @@
    "topics": []
   },
   "origin": "original",
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "tw-OilyDiligentKuduKippa-sA3VAozNG2oLeXoV": {
   "id": "tw-OilyDiligentKuduKippa-sA3VAozNG2oLeXoV",
@@ -3249715,7 +3249735,7 @@
   "duration": 30,
   "created_at": "2026-12-08T23:02:01Z",
   "discovered_at": "2026-12-12T21:04:45+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -3249746,8 +3249766,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-12T21:46:32+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-13T17:29:40+00:00",
   "metrics": {
    "motion": 31.1,
    "still": 0.0,
@@ -3249913,7 +3249933,8 @@
    "topics": []
   },
   "origin": "original",
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "tw-VivaciousMotionlessSrirachaRedCoat-tCRgk-GjwQ5F_IwO": {
   "id": "tw-VivaciousMotionlessSrirachaRedCoat-tCRgk-GjwQ5F_IwO",
@@ -3278724,7 +3278745,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-13T00:48:30+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -3278766,8 +3278787,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-13T08:56:44+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-13T17:29:40+00:00",
   "views_per_hour_recent": 0.0,
   "metrics": {
    "motion": 18.0,
@@ -3278931,7 +3278952,8 @@
    "needs_review": "Hooks are generic: nobody has described what happens yet. Check the footage before using."
   },
   "analysed_at": "2026-12-13T08:34:52+00:00",
-  "viral_potential": 6.55
+  "viral_potential": 6.55,
+  "manual_state": true
  },
  "clip_01M9PCRSG6Y2PA6HB9DJAWRZJ5": {
   "id": "clip_01M9PCRSG6Y2PA6HB9DJAWRZJ5",
@@ -3341785,7 +3341807,7 @@
   "duration": 57.8,
   "created_at": "2026-12-12T17:23:22Z",
   "discovered_at": "2026-12-13T06:03:21+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -3341816,8 +3341838,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-13T06:56:39+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-13T17:29:40+00:00",
   "metrics": {
    "motion": 25.1,
    "still": 0.0,
@@ -3342008,7 +3342030,8 @@
    "topics": []
   },
   "origin": "original",
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "tw-YawningTangentialChimpanzeeLeeroyJenkins-0kvts9WaBLbaXSbW": {
   "id": "tw-YawningTangentialChimpanzeeLeeroyJenkins-0kvts9WaBLbaXSbW",
@@ -3385072,7 +3385095,7 @@
   "vod_starts_at": 0,
   "is_mature": true,
   "discovered_at": "2026-12-13T12:40:55+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "category_only",
   "rights": "credited_third_party",
   "used_in": [],
@@ -3385114,8 +3385137,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-13T14:06:21+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-13T17:29:40+00:00",
   "metrics": {
    "motion": 18.1,
    "still": 0.0,
@@ -3385285,7 +3385308,8 @@
   },
   "analysed_at": "2026-12-13T13:41:00+00:00",
   "viral_potential": 7.05,
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "clip_01M9QMAJEMBBWCHCSVMTCK533V": {
   "id": "clip_01M9QMAJEMBBWCHCSVMTCK533V",
@@ -3388821,7 +3388845,7 @@
   "duration": 23.3,
   "created_at": "2026-12-12T19:47:57Z",
   "discovered_at": "2026-12-13T13:23:01+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -3388852,8 +3388876,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-13T14:06:21+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-13T17:29:40+00:00",
   "metrics": {
    "motion": 29.2,
    "still": 0.0,
@@ -3388997,7 +3389021,8 @@
    "topics": []
   },
   "origin": "original",
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "tw-AdventurousShinyCardAliens-O8khKw11HaUS9Afy": {
   "id": "tw-AdventurousShinyCardAliens-O8khKw11HaUS9Afy",
@@ -3393847,7 +3393872,7 @@
   "duration": 57.9,
   "created_at": "2026-12-12T20:02:43Z",
   "discovered_at": "2026-12-13T13:23:01+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -3393878,8 +3393903,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-13T14:06:21+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-13T17:29:40+00:00",
   "metrics": {
    "motion": 27.7,
    "still": 0.0,
@@ -3394173,7 +3394198,8 @@
    "topics": []
   },
   "origin": "original",
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "tw-BrainyProudLobsterEleGiggle-ahABKXKVDPdq_f15": {
   "id": "tw-BrainyProudLobsterEleGiggle-ahABKXKVDPdq_f15",
@@ -3395527,7 +3395553,7 @@
   "duration": 60,
   "created_at": "2026-12-12T19:55:01Z",
   "discovered_at": "2026-12-13T13:23:08+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -3395558,8 +3395584,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-13T14:06:21+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-13T17:29:40+00:00",
   "metrics": {
    "motion": 21.5,
    "still": 0.11,
@@ -3395754,7 +3395780,8 @@
    "topics": []
   },
   "origin": "original",
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "tw-CogentMotionlessAsteriskPeteZaroll-RB4gIJ6aAdvdQ_oW": {
   "id": "tw-CogentMotionlessAsteriskPeteZaroll-RB4gIJ6aAdvdQ_oW",
@@ -3396700,7 +3396727,7 @@
   "duration": 30,
   "created_at": "2026-12-13T11:25:30Z",
   "discovered_at": "2026-12-13T13:23:11+00:00",
-  "status": "analysed",
+  "status": "rejected_review",
   "authenticity": "unchecked",
   "rights": "credited_third_party",
   "used_in": [],
@@ -3396731,8 +3396758,8 @@
   "publications": [],
   "analytics": {},
   "stage": "RIGHTS_RECORDED",
-  "state": "active",
-  "updated_at": "2026-12-13T14:06:21+00:00",
+  "state": "rejected",
+  "updated_at": "2026-12-13T17:29:40+00:00",
   "metrics": {
    "motion": 17.6,
    "still": 0.13,
@@ -3396917,7 +3396944,8 @@
    "topics": []
   },
   "origin": "original",
-  "views_per_hour_recent": 0.0
+  "views_per_hour_recent": 0.0,
+  "manual_state": true
  },
  "tw-HappyFrigidCodLeeroyJenkins-6w9B1NsiBXvSuEue": {
   "id": "tw-HappyFrigidCodLeeroyJenkins-6w9B1NsiBXvSuEue",
