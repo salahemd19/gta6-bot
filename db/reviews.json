@@ -13267,5 +13267,152 @@
   "verdict": "reject",
   "reason": "Pas d'événement assez fort (score < 8), cinématique, marche/conduite sans incident ou même scène répétée.",
   "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-c6aad9f70f": {
+  "verdict": "reject",
+  "reason": "Marche sur l'autoroute après une chute de moto, aucun événement dans la fenêtre.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-1ebc94b46b": {
+  "verdict": "reject",
+  "reason": "Voiture qui se retourne mais cause invisible, événement moyen (7), sous le seuil de 8.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-579691f549": {
+  "verdict": "reject",
+  "reason": "Streamer à pied dans la ville puis tour de tour, panneau et personnages posés, aucun événement net (cinématique/dialogue).",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-0caf6c5b98": {
+  "verdict": "reject",
+  "reason": "Mort sur une tour puis scène de dialogue avec panneau, pas d'événement exploitable.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-ee96013c38": {
+  "verdict": "reject",
+  "reason": "Marche le long du quai, aucun événement.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-474bbcf759": {
+  "verdict": "reject",
+  "reason": "Pas de GTA 6 lisible / aucun événement clair, marche en intérieur sombre.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-70ab8ff1ae": {
+  "verdict": "reject",
+  "reason": "Scène confuse de vol de scooter, pas de setup ni de payoff clair.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-797ecfffef": {
+  "verdict": "reject",
+  "reason": "Couloir d'hôtel sombre, rien de nommable.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-e2b959ccc3": {
+  "verdict": "reject",
+  "reason": "Menu pour une partie de la durée, puis scène de tirs, sans événement net.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-fb4cac4064": {
+  "verdict": "reject",
+  "reason": "Escalade de haies puis plongeon, rien de marquant.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-6c7ca42829": {
+  "verdict": "reject",
+  "reason": "Conduite sans incident.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-bf62cabdc6": {
+  "verdict": "reject",
+  "reason": "Scène avec arme et menace sur une passante, pas d'événement clair, risque élevé.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-8f156d9e35": {
+  "verdict": "reject",
+  "reason": "Carte puis conduite sans incident.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-84cc6f9c47": {
+  "verdict": "reject",
+  "reason": "Course à pied dans un complexe de tennis, rien de net.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-ab684a801e": {
+  "verdict": "reject",
+  "reason": "Conduite, impact visible seulement en toute fin et peu lisible (sous 8).",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-bcd98e69a8": {
+  "verdict": "reject",
+  "reason": "Jumelles sur un lac puis dialogue, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-3748ae8874": {
+  "verdict": "reject",
+  "reason": "Chute de moto de nuit trop sombre et peu lisible.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-0dd2276901": {
+  "verdict": "reject",
+  "reason": "Scène de boîte de nuit sombre avec dialogues, pas d'événement net.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-8d4a04b44d": {
+  "verdict": "reject",
+  "reason": "Conduite avec embardée peu lisible, séquence incertaine, titre suggère de la violence sur personne.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-6543074cd4": {
+  "verdict": "reject",
+  "reason": "Fusillade de nuit trop sombre, armes et tirs, rien de lisible.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-4259d7a0f0": {
+  "verdict": "reject",
+  "reason": "Conduite sur autoroute, aucun crash visible dans les images.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-0d0baecad7": {
+  "verdict": "reject",
+  "reason": "Poursuite avec armes et tirs, pas d'événement net.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-cedc8b7947": {
+  "verdict": "reject",
+  "reason": "Pas du GTA 6 (ouverture de cartes Pokémon).",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-13833de524": {
+  "verdict": "keep",
+  "action_fr": "Un homme est éjecté d'un SUV rouge près d'une station-service, une camionnette arrive et une explosion éclate.",
+  "hooks_fr": [
+   "LA CAMIONNETTE ARRIVE : IL S'EN SORT ?",
+   "LE SUV ROUGE A FAIT QUOI ?",
+   "QUI A FAIT SAUTER LA STATION-SERVICE ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   4.0,
+   12.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 9.1,
+  "title_fr": "Un homme éjecté d'un SUV près d'une station-service",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": true,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-14"
  }
 }
