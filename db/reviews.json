@@ -13069,5 +13069,203 @@
    "fight_or_crime": false
   },
   "by": "Cloud Claude review 2026-12-13"
+ },
+ "VCI-39912ca4db": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), cinématique, marche/conduite sans incident ou même scène répétée.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-c67e56f023": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), cinématique, marche/conduite sans incident ou même scène répétée.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-940d09f453": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), cinématique, marche/conduite sans incident ou même scène répétée.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-55772b1695": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), cinématique, marche/conduite sans incident ou même scène répétée.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-c484971f2c": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), cinématique, marche/conduite sans incident ou même scène répétée.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-95d7a48cc0": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), cinématique, marche/conduite sans incident ou même scène répétée.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-fd8023b237": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), cinématique, marche/conduite sans incident ou même scène répétée.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-b3113aba03": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), cinématique, marche/conduite sans incident ou même scène répétée.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-94be12f1d0": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), cinématique, marche/conduite sans incident ou même scène répétée.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-59c22fa187": {
+  "verdict": "keep",
+  "action_fr": "Une motard percute un van sur un pont et roule sur la chaussée avant de se relever.",
+  "hooks_fr": [
+   "LA MOTO A FAIT QUOI SUR LE PONT ?",
+   "LE VAN OU LA MOTARDE : QUI GAGNE ?",
+   "ELLE SE RELÈVE APRÈS CE VAN ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   0.5,
+   11.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.45,
+  "impact_s": 2.0,
+  "title_fr": "Une motarde percute un van sur un pont",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-c5dfef047e": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), cinématique, marche/conduite sans incident ou même scène répétée.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-baf9493306": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), cinématique, marche/conduite sans incident ou même scène répétée.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-f5d51d31e8": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), cinématique, marche/conduite sans incident ou même scène répétée.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-e5d55cf60f": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), cinématique, marche/conduite sans incident ou même scène répétée.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-31a78381b9": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), cinématique, marche/conduite sans incident ou même scène répétée.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-4be3f4095e": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), cinématique, marche/conduite sans incident ou même scène répétée.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-6f1fdc3e9b": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), cinématique, marche/conduite sans incident ou même scène répétée.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-c83b1b1321": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), cinématique, marche/conduite sans incident ou même scène répétée.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-f61a147a7e": {
+  "verdict": "keep",
+  "action_fr": "Le joueur répond au téléphone au volant d'une voiture rose et percute un camion.",
+  "hooks_fr": [
+   "UN SMS AU VOLANT, LE CAMION FAIT QUOI ?",
+   "LA VOITURE ROSE OU LE CAMION ?",
+   "ELLE RÉPOND OU ELLE CONDUIT ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   0.5,
+   11.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 6.2,
+  "title_fr": "Un SMS au volant finit sous un camion",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-61493aab2e": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), cinématique, marche/conduite sans incident ou même scène répétée.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-07f487cb15": {
+  "verdict": "keep",
+  "action_fr": "Un hydravion amerrit de travers et finit dans les arbres au bord de l'eau.",
+  "hooks_fr": [
+   "L'HYDRAVION ATTERRIT OÙ EXACTEMENT ?",
+   "LE LAC OU LES ARBRES : QUI GAGNE ?",
+   "CET AMERRISSAGE FINIT COMMENT ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   0.0,
+   10.5
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "none",
+  "focus_x": 0.5,
+  "impact_s": 6.5,
+  "title_fr": "Un hydravion amerrit dans les arbres",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-36e37aec00": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), cinématique, marche/conduite sans incident ou même scène répétée.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-7f118b4829": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), cinématique, marche/conduite sans incident ou même scène répétée.",
+  "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-23cf227376": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), cinématique, marche/conduite sans incident ou même scène répétée.",
+  "by": "Cloud Claude review 2026-12-14"
  }
 }
