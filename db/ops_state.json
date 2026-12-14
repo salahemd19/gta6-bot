@@ -2,25 +2,25 @@
  "jobs": {
   "approvals": {
    "failures": 0,
-   "last_ok": "2026-12-14T15:13:59+00:00",
+   "last_ok": "2026-12-14T16:56:16+00:00",
    "result": "no new decision",
    "error": null
   },
   "produce": {
-   "failures": 48,
+   "failures": 49,
    "last_ok": "2026-12-10T20:43:36+00:00",
    "result": "failed",
-   "error": "vci-20261214-151609 failed quality control"
+   "error": "vci-20261214-170240 failed quality control"
   },
   "calendar": {
    "failures": 0,
-   "last_ok": "2026-12-14T15:15:57+00:00",
+   "last_ok": "2026-12-14T16:57:52+00:00",
    "result": "youtube 0/3 today | tiktok 0/3 today",
    "error": null
   },
   "analytics_collect": {
    "failures": 0,
-   "last_ok": "2026-12-14T15:16:04+00:00",
+   "last_ok": "2026-12-14T16:57:55+00:00",
    "result": "99 YouTube readings; 7 new retention readings (TikTok needs a CSV import)",
    "error": null
   },
@@ -32,32 +32,32 @@
   },
   "reviews": {
    "failures": 0,
-   "last_ok": "2026-12-14T15:15:57+00:00",
+   "last_ok": "2026-12-14T16:57:52+00:00",
    "result": "no new verdict",
    "error": null
   },
   "post_buffer": {
    "failures": 0,
-   "last_ok": "2026-12-14T15:15:58+00:00",
+   "last_ok": "2026-12-14T16:57:53+00:00",
    "result": "scheduled nothing; confirmed ['vci-20261211-204709 youtube reminder sent to the phone, waiting for the owner to publish', 'vci-20261211-204734 youtube reminder sent to the phone, waiting for the owner to publish', 'vci-20261211-204734 tiktok reminder sent to the phone, waiting for the owner to publish']",
    "error": null
   },
   "verify_youtube": {
    "failures": 0,
-   "last_ok": "2026-12-14T15:15:58+00:00",
+   "last_ok": "2026-12-14T16:57:53+00:00",
    "result": "nothing to verify",
    "error": null
   },
   "monitor": {
    "failures": 0,
-   "last_ok": "2026-12-14T15:16:04+00:00",
+   "last_ok": "2026-12-14T17:02:35+00:00",
    "result": "0 checks; alerts: none; unexpected state changes: 0",
    "error": null
   },
   "music_trends": {
    "failures": 0,
-   "last_ok": "2026-12-13T15:34:44+00:00",
-   "result": "3005 songs tracked",
+   "last_ok": "2026-12-14T17:02:35+00:00",
+   "result": "3033 songs tracked",
    "error": null
   }
  },
@@ -66,43 +66,41 @@
    "name": "Discovery radar",
    "health": "failed",
    "age_h": 0.7,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/49310888147",
-   "recovered": "failed:49310888147"
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/49333222794",
+   "recovered": "failed:49333222794"
   },
   "engine.yml": {
    "name": "Ingest and analysis",
    "health": "failed",
-   "age_h": 1.4,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/49302512917",
-   "recovered": "failed:49302512917"
+   "age_h": 1.1,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/49328165667",
+   "recovered": "failed:49328165667"
   },
   "backup.yml": {
    "name": "Database backup",
    "health": "ok",
-   "age_h": 10.4,
+   "age_h": 12.2,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/49215527553"
   },
   "post.yml": {
    "name": "Publisher",
    "health": "ok",
-   "age_h": 2.0,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/49294931488"
+   "age_h": 1.5,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/49322863706"
   },
   "telegram.yml": {
    "name": "Telegram approvals",
-   "health": "failed",
-   "age_h": 0.0,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/49294645087",
-   "recovered": "failed:49294645087"
+   "health": "ok",
+   "age_h": 0.1,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/49319365433"
   }
  },
  "alerts": [
-  "Job produce: vci-20261214-151609 failed quality control",
+  "Job produce: vci-20261214-170240 failed quality control",
   "Not confirmed public: vci-20261211-204709 on youtube",
   "Not confirmed public: vci-20261211-204734 on tiktok",
   "Not confirmed public: vci-20261211-204734 on youtube",
   "Workflow Discovery radar: failed",
-  "Workflow Ingest and analysis: failed",
-  "Workflow Telegram approvals: failed"
+  "Workflow Ingest and analysis: failed"
  ]
 }
