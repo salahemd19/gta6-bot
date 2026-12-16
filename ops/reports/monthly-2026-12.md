@@ -1,15 +1,15 @@
-# VICECITY INTEL — Monthly strategic review (2026-12-15)
+# VICECITY INTEL — Monthly strategic review (2026-12-16)
 
 ## Youtube
-- Videos published in the last 30 days with data: 108
+- Videos published in the last 30 days with data: 99
 - Median 24 h views: 148 (n=38)
 - Most viewed: GTA 6 Gameplay – Lucia Falls Off a Highway Overpass [60FPS] (1965)
 - Not collected: completion, rewatches
 
 ## Tiktok
-- Videos published in the last 30 days with data: 15
+- Videos published in the last 30 days with data: 12
 - Median 24 h views: no 24 h readings yet
-- Most viewed: Code GTA 6 déjà utilisé ou invalide ? Fais ça d'abord. Code GTA 6 déjà utilisé ou manquant ? Nacionale partage des conseils PS5 et Xbox avant le 19 novembre, mais aucune solution officielle de Rockstar. À prendre avec prudence. Ton code a bugué ? Dis-le en commentaire. Footage: Rockstar Games #GTA6 #CodeGTA6 #PS5 #XboxSeriesX #RockstarGames #ActuGTA #JeuxVideo (788)
+- Most viewed: Five vehicles, one Ultimate Edition. Rockstar's official screenshots show the Grotti Cheetah, the Squalo, the Stock 305 and more. Which one would you drive first? Footage: Rockstar Games #GTA6   #GTA6Cars #RockstarGames #GamingNews (773)
 - Not collected: impressions, avg_watch_s, retention, completion, rewatches, followers_gained, followers
 
 ## Recommendations

@@ -1,9 +1,9 @@
-# VICECITY INTEL — Weekly report (2026-12-15)
+# VICECITY INTEL — Weekly report (2026-12-16)
 
 ## Youtube
-- Videos published in the last 7 days with data: 6
-- Median 24 h views: 907 (n=6)
-- Most viewed: GTA 6 Gameplay – Lucia Falls Off a Highway Overpass [60FPS] (1965)
+- Videos published in the last 7 days with data: 2
+- Median 24 h views: 659 (n=2)
+- Most viewed: GTA 6 Gameplay FR – Une Porsche rouge dérape devant un train [60FPS] (1113)
 - Not collected: completion, rewatches
 
 ## Tiktok
