@@ -56,7 +56,7 @@
     "gameplay_only": true, "trailer_sources": ["rockstar"], "no_reuse_across_projects": true,
     "allowed_rights": ["credited_third_party", "licensed", "official_media"],
     "sources": ["kick", "twitch", "youtube"],
-    "min_height": 720, "min_fps": 29, "min_kbps_720": 2500, "min_kbps_1080": 4000, "min_seconds": 8, "require_audio": false,
+    "min_height": 720, "min_fps": 29, "min_kbps_720": 2500, "min_kbps_1080": 4000, "codec_efficiency": {"vp9": 0.5, "av1": 0.5, "hevc": 0.6}, "min_seconds": 8, "require_audio": false,
     "max_black_share": 0.10, "max_frozen_share": 0.25, "max_static_share": 0.20, "min_audio_db": -50,
     "min_strength": 7, "max_use_seconds": 20, "min_crop_share": 0.66,
     "tags": ["wildlife", "alligator", "bird", "marine", "pet", "police", "wanted", "chase", "shootout", "heist", "robbery",

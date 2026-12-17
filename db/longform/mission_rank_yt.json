@@ -1,0 +1,765 @@
+{
+ "fit": {
+  "a": 14.420335262331331,
+  "b": -0.9838470705689701,
+  "model": "log(views)=a+b*log(mission#)"
+ },
+ "missions": [
+  {
+   "n": 7,
+   "name": "Pipework",
+   "ch": 1,
+   "views": 1500000,
+   "dur": 405,
+   "id": "gyGEkYIcpYY",
+   "mult": 5.56
+  },
+  {
+   "n": 20,
+   "name": "Tourist Trap",
+   "ch": 1,
+   "views": 442000,
+   "dur": 1244,
+   "id": "K24cuLXKr5c",
+   "mult": 4.6
+  },
+  {
+   "n": 63,
+   "name": "The Cartel Heist Perfect Run Guide",
+   "ch": 3,
+   "views": 122000,
+   "dur": 1697,
+   "id": "BmbJh4BADIY",
+   "mult": 3.93
+  },
+  {
+   "n": 16,
+   "name": "Day Release",
+   "ch": 1,
+   "views": 403000,
+   "dur": 1941,
+   "id": "slPlJaZG8ww",
+   "mult": 3.37
+  },
+  {
+   "n": 21,
+   "name": "Home Sweet Home",
+   "ch": 1,
+   "views": 252000,
+   "dur": 442,
+   "id": "fmRmM9TRphE",
+   "mult": 2.75
+  },
+  {
+   "n": 63,
+   "name": "The Cartel Heist Bad Run Finale",
+   "ch": 3,
+   "views": 65000,
+   "dur": 1887,
+   "id": "i8hwUVFOz8s",
+   "mult": 2.09
+  },
+  {
+   "n": 17,
+   "name": "Swamped",
+   "ch": 1,
+   "views": 228000,
+   "dur": 1331,
+   "id": "EEtt8Zrwb6k",
+   "mult": 2.02
+  },
+  {
+   "n": 62,
+   "name": "Bricked Up",
+   "ch": 3,
+   "views": 59000,
+   "dur": 1415,
+   "id": "78XC4O0BJ28",
+   "mult": 1.87
+  },
+  {
+   "n": 22,
+   "name": "Discharge Time",
+   "ch": 1,
+   "views": 162000,
+   "dur": 837,
+   "id": "dckQ56Ro5_0",
+   "mult": 1.85
+  },
+  {
+   "n": 31,
+   "name": "Coffee Break",
+   "ch": 2,
+   "views": 110000,
+   "dur": 511,
+   "id": "p_662qX75Ts",
+   "mult": 1.76
+  },
+  {
+   "n": 18,
+   "name": "Don Gone",
+   "ch": 1,
+   "views": 179000,
+   "dur": 955,
+   "id": "9KwTkHEm28o",
+   "mult": 1.68
+  },
+  {
+   "n": 10,
+   "name": "Feng Shui",
+   "ch": 1,
+   "views": 317000,
+   "dur": 1200,
+   "id": "n05E916smas",
+   "mult": 1.67
+  },
+  {
+   "n": 35,
+   "name": "Checking Out",
+   "ch": 2,
+   "views": 89000,
+   "dur": 627,
+   "id": "ALuzezVU_JQ",
+   "mult": 1.61
+  },
+  {
+   "n": 69,
+   "name": "Party Hard",
+   "ch": 4,
+   "views": 43000,
+   "dur": 2120,
+   "id": "bPT0HIQkMak",
+   "mult": 1.51
+  },
+  {
+   "n": 30,
+   "name": "Breakfast Run",
+   "ch": 2,
+   "views": 95000,
+   "dur": 810,
+   "id": "yamjaUBNw_w",
+   "mult": 1.47
+  },
+  {
+   "n": 11,
+   "name": "Coming Home",
+   "ch": 1,
+   "views": 226000,
+   "dur": 3699,
+   "id": "DBI371PR9Us",
+   "mult": 1.31
+  },
+  {
+   "n": 68,
+   "name": "Heavy Lifting",
+   "ch": 4,
+   "views": 36000,
+   "dur": 2035,
+   "id": "yRrOnXGNKL8",
+   "mult": 1.25
+  },
+  {
+   "n": 59,
+   "name": "Safe Word",
+   "ch": 3,
+   "views": 41000,
+   "dur": 1595,
+   "id": "5qvDqnGrUKk",
+   "mult": 1.24
+  },
+  {
+   "n": 37,
+   "name": "Dealer's Choice",
+   "ch": 3,
+   "views": 65000,
+   "dur": 1525,
+   "id": "NQqzjetNjoA",
+   "mult": 1.24
+  },
+  {
+   "n": 9,
+   "name": "Island Dreams",
+   "ch": 1,
+   "views": 259000,
+   "dur": 878,
+   "id": "Sv1_DptbiYE",
+   "mult": 1.23
+  },
+  {
+   "n": 6,
+   "name": "Unwanted Attention",
+   "ch": 1,
+   "views": 380000,
+   "dur": 735,
+   "id": "m2APlrqUlqY",
+   "mult": 1.21
+  },
+  {
+   "n": 49,
+   "name": "Crosstown Traffic",
+   "ch": 3,
+   "views": 47000,
+   "dur": 1125,
+   "id": "HSF6sV1uSvA",
+   "mult": 1.18
+  },
+  {
+   "n": 50,
+   "name": "Credit Check",
+   "ch": 3,
+   "views": 45000,
+   "dur": 1226,
+   "id": "9hKY1Yy-7Vg",
+   "mult": 1.15
+  },
+  {
+   "n": 32,
+   "name": "Afternoon Delight",
+   "ch": 2,
+   "views": 69000,
+   "dur": 1884,
+   "id": "SgYSf7nELuk",
+   "mult": 1.14
+  },
+  {
+   "n": 65,
+   "name": "Another Life",
+   "ch": 4,
+   "views": 34000,
+   "dur": 1481,
+   "id": "hVeh42jnQfs",
+   "mult": 1.13
+  },
+  {
+   "n": 15,
+   "name": "Clear Skies",
+   "ch": 1,
+   "views": 144000,
+   "dur": 1746,
+   "id": "HKvWN48ln8A",
+   "mult": 1.13
+  },
+  {
+   "n": 19,
+   "name": "Recalibration",
+   "ch": 1,
+   "views": 111000,
+   "dur": 1338,
+   "id": "1w11tH5tUVU",
+   "mult": 1.1
+  },
+  {
+   "n": 47,
+   "name": "Dubious Provenance Part 2",
+   "ch": 3,
+   "views": 45000,
+   "dur": 1625,
+   "id": "lNdGgRHtK1o",
+   "mult": 1.09
+  },
+  {
+   "n": 70,
+   "name": "Photo/Shoot",
+   "ch": 4,
+   "views": 30000,
+   "dur": 960,
+   "id": "4n7Q7-viv9k",
+   "mult": 1.07
+  },
+  {
+   "n": 58,
+   "name": "South Leonida Real Estate",
+   "ch": 3,
+   "views": 36000,
+   "dur": 1395,
+   "id": "VQ4IF9OCrAg",
+   "mult": 1.07
+  },
+  {
+   "n": 12,
+   "name": "Buck Me",
+   "ch": 1,
+   "views": 168000,
+   "dur": 525,
+   "id": "QDgttkhvNGY",
+   "mult": 1.06
+  },
+  {
+   "n": 71,
+   "name": "Making Gainz",
+   "ch": 4,
+   "views": 29000,
+   "dur": 1423,
+   "id": "hzEuRFQbqpA",
+   "mult": 1.05
+  },
+  {
+   "n": 27,
+   "name": "Moses",
+   "ch": 2,
+   "views": 75000,
+   "dur": 820,
+   "id": "h6u6UoA-Kss",
+   "mult": 1.05
+  },
+  {
+   "n": 73,
+   "name": "Adventures in Babysitting",
+   "ch": 4,
+   "views": 28000,
+   "dur": 2475,
+   "id": "zFy8ZtoJgMc",
+   "mult": 1.04
+  },
+  {
+   "n": 34,
+   "name": "Twist Wrist, Smash, Grab",
+   "ch": 2,
+   "views": 57000,
+   "dur": 597,
+   "id": "3Lgp-3jKklQ",
+   "mult": 1.0
+  },
+  {
+   "n": 26,
+   "name": "Girls' Trip",
+   "ch": 2,
+   "views": 74000,
+   "dur": 1407,
+   "id": "I3LZ5yDLClE",
+   "mult": 1.0
+  },
+  {
+   "n": 51,
+   "name": "Ride or Die",
+   "ch": 3,
+   "views": 38000,
+   "dur": 868,
+   "id": "UUpfW_4XApE",
+   "mult": 0.99
+  },
+  {
+   "n": 48,
+   "name": "First Impressions",
+   "ch": 3,
+   "views": 40000,
+   "dur": 909,
+   "id": "5o2AX0Kt88s",
+   "mult": 0.99
+  },
+  {
+   "n": 23,
+   "name": "What's in the Bag?",
+   "ch": 2,
+   "views": 83000,
+   "dur": 285,
+   "id": "YuS9EunFmrs",
+   "mult": 0.99
+  },
+  {
+   "n": 40,
+   "name": "Mami Knows Best",
+   "ch": 3,
+   "views": 47000,
+   "dur": 1184,
+   "id": "z4b1dhnsHus",
+   "mult": 0.97
+  },
+  {
+   "n": 39,
+   "name": "Dubious Provenance",
+   "ch": 3,
+   "views": 48000,
+   "dur": 965,
+   "id": "PfBzX_pe6Pk",
+   "mult": 0.96
+  },
+  {
+   "n": 36,
+   "name": "Welcome to Vice City",
+   "ch": 3,
+   "views": 52000,
+   "dur": 712,
+   "id": "O0TGMmuaaUE",
+   "mult": 0.96
+  },
+  {
+   "n": 29,
+   "name": "Slam Dunk",
+   "ch": 2,
+   "views": 64000,
+   "dur": 1306,
+   "id": "sad_2h4bqTU",
+   "mult": 0.96
+  },
+  {
+   "n": 64,
+   "name": "Ocean Beach",
+   "ch": 4,
+   "views": 29000,
+   "dur": 725,
+   "id": "2goxJYA1HdY",
+   "mult": 0.95
+  },
+  {
+   "n": 41,
+   "name": "Tyrone & Here, Kitty Kitty",
+   "ch": 3,
+   "views": 44000,
+   "dur": 677,
+   "id": "G-37mFukFII",
+   "mult": 0.93
+  },
+  {
+   "n": 38,
+   "name": "Meet the Heders",
+   "ch": 3,
+   "views": 47000,
+   "dur": 1336,
+   "id": "0V9G0TffnJ4",
+   "mult": 0.92
+  },
+  {
+   "n": 14,
+   "name": "Down to Earth",
+   "ch": 1,
+   "views": 125000,
+   "dur": 1092,
+   "id": "Se-zLoWvB68",
+   "mult": 0.92
+  },
+  {
+   "n": 66,
+   "name": "Company Cars",
+   "ch": 4,
+   "views": 27000,
+   "dur": 695,
+   "id": "iiwkwxGGafY",
+   "mult": 0.91
+  },
+  {
+   "n": 45,
+   "name": "Car Service",
+   "ch": 3,
+   "views": 39000,
+   "dur": 500,
+   "id": "CJPnWAbSXGk",
+   "mult": 0.9
+  },
+  {
+   "n": 13,
+   "name": "Clean Up After Donnie",
+   "ch": 1,
+   "views": 128000,
+   "dur": 845,
+   "id": "XYMogXWZuUk",
+   "mult": 0.87
+  },
+  {
+   "n": 56,
+   "name": "Company Property",
+   "ch": 3,
+   "views": 30000,
+   "dur": 1225,
+   "id": "6K40bTXa5Hs",
+   "mult": 0.86
+  },
+  {
+   "n": 8,
+   "name": "Hey Arnold!",
+   "ch": 1,
+   "views": 204000,
+   "dur": 827,
+   "id": "eFMv_LH_k8M",
+   "mult": 0.86
+  },
+  {
+   "n": 72,
+   "name": "Too Much Baggage",
+   "ch": 4,
+   "views": 23000,
+   "dur": 921,
+   "id": "vcWhI3j6Eoo",
+   "mult": 0.84
+  },
+  {
+   "n": 61,
+   "name": "Hidden Charges",
+   "ch": 3,
+   "views": 27000,
+   "dur": 1013,
+   "id": "a07EeAyLTYo",
+   "mult": 0.84
+  },
+  {
+   "n": 44,
+   "name": "Yasmani's Jewelry Jobs",
+   "ch": 3,
+   "views": 37000,
+   "dur": 615,
+   "id": "UqM-FcpR87w",
+   "mult": 0.84
+  },
+  {
+   "n": 43,
+   "name": "Boobie Time",
+   "ch": 3,
+   "views": 38000,
+   "dur": 897,
+   "id": "Jt_SeKD9A8c",
+   "mult": 0.84
+  },
+  {
+   "n": 25,
+   "name": "Just Moved In",
+   "ch": 2,
+   "views": 65000,
+   "dur": 280,
+   "id": "UUKIre7ujEE",
+   "mult": 0.84
+  },
+  {
+   "n": 74,
+   "name": "Blood Sweat and Gear",
+   "ch": 4,
+   "views": 22000,
+   "dur": 638,
+   "id": "l3k3-UZpblc",
+   "mult": 0.83
+  },
+  {
+   "n": 28,
+   "name": "Daily Driver",
+   "ch": 2,
+   "views": 57000,
+   "dur": 256,
+   "id": "9NJ9qrfpG7c",
+   "mult": 0.83
+  },
+  {
+   "n": 81,
+   "name": "Power Play",
+   "ch": 4,
+   "views": 20000,
+   "dur": 1332,
+   "id": "AHG_oZABiwY",
+   "mult": 0.82
+  },
+  {
+   "n": 60,
+   "name": "The Missing Link",
+   "ch": 3,
+   "views": 26000,
+   "dur": 1476,
+   "id": "p3r4U5b6Wr0",
+   "mult": 0.8
+  },
+  {
+   "n": 78,
+   "name": "Fresh Evidence",
+   "ch": 4,
+   "views": 20000,
+   "dur": 1347,
+   "id": "4kxu_Q8SqXM",
+   "mult": 0.79
+  },
+  {
+   "n": 57,
+   "name": "Cooties",
+   "ch": 3,
+   "views": 27000,
+   "dur": 755,
+   "id": "bcDga3eL0AA",
+   "mult": 0.79
+  },
+  {
+   "n": 55,
+   "name": "Security Expert",
+   "ch": 3,
+   "views": 28000,
+   "dur": 655,
+   "id": "cWKoyiO-dwQ",
+   "mult": 0.79
+  },
+  {
+   "n": 24,
+   "name": "Ambulance Chasers",
+   "ch": 2,
+   "views": 63000,
+   "dur": 216,
+   "id": "rT7mEeUlagU",
+   "mult": 0.78
+  },
+  {
+   "n": 79,
+   "name": "Dirty Work",
+   "ch": 4,
+   "views": 19000,
+   "dur": 935,
+   "id": "oaJsZRtuadM",
+   "mult": 0.76
+  },
+  {
+   "n": 52,
+   "name": "Caught Slipping",
+   "ch": 3,
+   "views": 28000,
+   "dur": 455,
+   "id": "PET_iAU4-v0",
+   "mult": 0.75
+  },
+  {
+   "n": 76,
+   "name": "Amateur Hour",
+   "ch": 4,
+   "views": 19000,
+   "dur": 806,
+   "id": "ewU_aYnhr4E",
+   "mult": 0.74
+  },
+  {
+   "n": 80,
+   "name": "Child's Play",
+   "ch": 4,
+   "views": 18000,
+   "dur": 1945,
+   "id": "yR9MV_hqVZo",
+   "mult": 0.73
+  },
+  {
+   "n": 75,
+   "name": "Cash Injections",
+   "ch": 4,
+   "views": 19000,
+   "dur": 780,
+   "id": "Yc1xezhvuFk",
+   "mult": 0.73
+  },
+  {
+   "n": 33,
+   "name": "Thrilbillies",
+   "ch": 2,
+   "views": 43000,
+   "dur": 551,
+   "id": "IksPxlEv00s",
+   "mult": 0.73
+  },
+  {
+   "n": 54,
+   "name": "Sinfrontera National Bank",
+   "ch": 3,
+   "views": 26000,
+   "dur": 362,
+   "id": "rbZ14GAvvpU",
+   "mult": 0.72
+  },
+  {
+   "n": 53,
+   "name": "Steal the Zorusso for Randy",
+   "ch": 3,
+   "views": 26000,
+   "dur": 408,
+   "id": "sbqdipdd2Ss",
+   "mult": 0.71
+  },
+  {
+   "n": 77,
+   "name": "Watch It",
+   "ch": 4,
+   "views": 17000,
+   "dur": 900,
+   "id": "XAcDV9baIQc",
+   "mult": 0.67
+  },
+  {
+   "n": 67,
+   "name": "Lawyer Up",
+   "ch": 4,
+   "views": 19000,
+   "dur": 329,
+   "id": "0EWzX-lGPek",
+   "mult": 0.65
+  },
+  {
+   "n": 42,
+   "name": "Kitty Litter Labs",
+   "ch": 3,
+   "views": 29000,
+   "dur": 277,
+   "id": "IX29eCLrXus",
+   "mult": 0.63
+  },
+  {
+   "n": 46,
+   "name": "Top Billing",
+   "ch": 3,
+   "views": 25000,
+   "dur": 1215,
+   "id": "M1FgQ1pbVQE",
+   "mult": 0.59
+  },
+  {
+   "n": 82,
+   "name": "Close Surveillance",
+   "ch": 4,
+   "views": 14000,
+   "dur": 915,
+   "id": "I9dDbiuVLH4",
+   "mult": 0.58
+  },
+  {
+   "n": 83,
+   "name": "Delivery Method",
+   "ch": 4,
+   "views": 10000,
+   "dur": 455,
+   "id": "XRHhauomI0E",
+   "mult": 0.42
+  },
+  {
+   "n": 5,
+   "name": "Just a Scratch",
+   "ch": 1,
+   "views": 141000,
+   "dur": 182,
+   "id": "A_UeksX3Is0",
+   "mult": 0.38
+  },
+  {
+   "n": 84,
+   "name": "Team Building",
+   "ch": 4,
+   "views": 8600,
+   "dur": 950,
+   "id": "-LIwodrSt4Y",
+   "mult": 0.37
+  },
+  {
+   "n": 3,
+   "name": "Gear Up",
+   "ch": 1,
+   "views": 219000,
+   "dur": 383,
+   "id": "Lb6JyzX5gho",
+   "mult": 0.35
+  },
+  {
+   "n": 4,
+   "name": "Lab Fees",
+   "ch": 1,
+   "views": 159000,
+   "dur": 330,
+   "id": "IcmQT-rZoIw",
+   "mult": 0.34
+  },
+  {
+   "n": 2,
+   "name": "Gone Fishing",
+   "ch": 1,
+   "views": 244000,
+   "dur": 1935,
+   "id": "ejIdp8axfhY",
+   "mult": 0.26
+  }
+ ]
+}

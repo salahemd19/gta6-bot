@@ -113,6 +113,66 @@
    "source": "db/longform/projects/lf001/r/lf001_final.mp4",
    "credit": "Rockstar Games footage, credited on screen as in the long video",
    "release": "after lf001 goes public; each pins a comment linking the full video"
+  },
+  {
+   "rank": "M1",
+   "from_project": "missions-pilot",
+   "clip": "yt-yamjaUBNw_w-384",
+   "span": [
+    0,
+    28
+   ],
+   "hook": "Tu as 60 secondes pour braquer ce diner dans GTA 6. Regarde ce qui se passe.",
+   "hook_score": 43,
+   "on_screen": "60 SECONDES",
+   "ends_on": "Lucia vide la caisse, le chrono tourne toujours",
+   "loop": "the timer on screen answers the 60 seconds in the first line",
+   "vertical_note": "9:16 centre crop keeps Lucia and the till; the countdown sits bottom-right and is lost, so re-add it as text",
+   "claims": [
+    "Mission #30 Breakfast Run, chapter 2: CONFIRMED by the uploader's title; on-screen timer seen in the clip"
+   ],
+   "source": "https://www.youtube.com/watch?v=yamjaUBNw_w&t=384s",
+   "credit": "GTA Series Videos (YouTube), credited 10-30 s excerpt (owner's 17 Dec 2026 decision)"
+  },
+  {
+   "rank": "M2",
+   "from_project": "missions-pilot",
+   "clip": "yt-m2APlrqUlqY-348",
+   "span": [
+    0,
+    28
+   ],
+   "hook": "Tu sors une voiture de la fourrière dans GTA 6. Version Jason.",
+   "hook_score": 39,
+   "on_screen": "SORTIE DE FOURRIÈRE",
+   "ends_on": "\"Lose the cops\" à l'écran, Jason file",
+   "loop": "ends on the wanted stars the first line implies",
+   "vertical_note": "the ramp jump is wide: keep the car centred, accept losing the tow truck",
+   "claims": [
+    "Mission #6 Unwanted Attention, chapter 1: CONFIRMED by the uploader's title"
+   ],
+   "source": "https://www.youtube.com/watch?v=m2APlrqUlqY&t=348s",
+   "credit": "GTA Series Videos (YouTube), credited 10-30 s excerpt (owner's 17 Dec 2026 decision)"
+  },
+  {
+   "rank": "M3",
+   "from_project": "missions-pilot",
+   "clip": "yt-dckQ56Ro5_0-674",
+   "span": [
+    8,
+    28
+   ],
+   "hook": "Tu as raté cette mission de GTA 6 ? Regarde ce que fait Jason depuis l'ambulance.",
+   "hook_score": 41,
+   "on_screen": "AMBULANCE VOLÉE",
+   "ends_on": "la voiture de police dans la fumée",
+   "loop": "ends on the police car the hook sets up",
+   "vertical_note": "night scene: crop on Jason and the rear door; check brightness on a phone",
+   "claims": [
+    "Mission #22 Discharge Time, chapter 1: CONFIRMED by the uploader's title"
+   ],
+   "source": "https://www.youtube.com/watch?v=dckQ56Ro5_0&t=674s",
+   "credit": "GTA Series Videos (YouTube), credited 10-30 s excerpt (owner's 17 Dec 2026 decision)"
   }
  ]
 }

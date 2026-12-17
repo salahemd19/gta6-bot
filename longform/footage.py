@@ -118,7 +118,7 @@ def fetch(rec, local):
 
 
 def _probe(path):
-    r = _run("ffprobe", "-v", "error", "-show_entries", "stream=codec_type,width,height,avg_frame_rate,bit_rate:format=duration,bit_rate",
+    r = _run("ffprobe", "-v", "error", "-show_entries", "stream=codec_type,codec_name,width,height,avg_frame_rate,bit_rate:format=duration,bit_rate",
              "-of", "json", path)
     j = json.loads(r.stdout or "{}")
     v = next((s for s in j.get("streams", []) if s.get("codec_type") == "video"), {})
@@ -127,7 +127,7 @@ def _probe(path):
     dur = float(j.get("format", {}).get("duration") or 0)
     kbps = int(v.get("bit_rate") or j.get("format", {}).get("bit_rate") or 0) / 1000
     return {"width": v.get("width", 0), "height": v.get("height", 0), "fps": round(float(num) / float(den or 1), 2),
-            "seconds": round(dur, 2), "kbps": round(kbps), "audio": a}
+            "seconds": round(dur, 2), "kbps": round(kbps), "audio": a, "codec": v.get("codec_name")}
 
 
 def _shares(path, dur):
@@ -245,6 +245,8 @@ def measure(path):
     if m["fps"] < f["min_fps"]:
         why.append(f"{m['fps']} fps")
     need = f["min_kbps_1080"] if m["height"] >= 1080 else f["min_kbps_720"]
+    # the floors are H.264 figures; VP9/AV1/HEVC reach the same picture at about half the bits
+    need = round(need * f.get("codec_efficiency", {}).get(m.get("codec") or "", 1.0))
     if m["kbps"] and m["kbps"] < need:
         why.append(f"{m['kbps']} kbps < {need}")
     if m["seconds"] < f["min_seconds"]:
@@ -372,6 +374,57 @@ def refetch(ids):
             done["kept_for_review"] += 1
         _save(lib)
     return done
+
+def heat_peaks(heatmap, k=2, gap=45.0, floor=0.45):
+    """Most-replayed peaks of a YouTube video: the k highest heatmap bins at least `gap` seconds apart and at least
+    `floor` of the top value. This is YouTube's own viewer signal, so the excerpt is the moment people rewatched,
+    not one we picked."""
+    peaks = []
+    for h in sorted(heatmap or [], key=lambda h: -h["value"]):
+        if h["value"] < floor:
+            break
+        t = (h["start_time"] + h["end_time"]) / 2
+        if all(abs(t - p) >= gap for p in peaks):
+            peaks.append(t)
+        if len(peaks) == k:
+            break
+    return [round(p, 1) for p in peaks]
+
+
+def excerpt_window(peak, duration, before=8.0, after=20.0):
+    s = max(0.0, peak - before)
+    return round(s, 1), round(min(duration, peak + after), 1)
+
+
+def ingest_excerpt(meta, start, end, mission=None):
+    """Download one short section of a YouTube video (owner's 17 Dec 2026 decision: credited 10-30 s excerpts of
+    no-commentary walkthroughs), then measure and sheet it like harvest. `meta` is yt-dlp's JSON for the video."""
+    cid = f"yt-{meta['id']}-{int(start)}"
+    lib = load()
+    out = LIB / "media" / f"{cid}.mp4"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    entry = {"source": "youtube", "creator": meta.get("channel"), "title": meta.get("title"),
+             "url": f"https://www.youtube.com/watch?v={meta['id']}&t={int(start)}s", "views": meta.get("view_count"),
+             "rights": "credited_third_party", "attribution": f"{meta.get('channel')} (YouTube)",
+             "excerpt": [start, end], "mission": mission, "at": C.now()}
+    if not out.exists():
+        r = _run("yt-dlp", "--no-playlist", "-q", "-f", "bv*[height<=1440]+ba/b",
+                 "--download-sections", f"*{start}-{end}", "--merge-output-format", "mp4",
+                 "-o", out, f"https://www.youtube.com/watch?v={meta['id']}", timeout=600)
+        if r.returncode != 0 or not out.exists():
+            lib["clips"][cid] = {**entry, "status": "fetch_failed", "error": r.stderr[-300:]}
+            _save(lib)
+            return cid, "fetch_failed"
+    m = measure(out)
+    entry.update(media=str(out), metrics=m)
+    if not m["pass"]:
+        lib["clips"][cid] = {**entry, "status": "rejected_quality"}
+    else:
+        entry["sheet"] = str(sheet(out, cid, entry, m))
+        lib["clips"][cid] = {**entry, "status": "awaiting_review"}
+    _save(lib)
+    return cid, lib["clips"][cid]["status"]
+
 
 OFFICIAL = C.ROOT.parent / "short-form" / "archive" / "official"
 

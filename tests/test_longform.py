@@ -529,5 +529,22 @@ class PlatformSoundRule(unittest.TestCase):
             self.assertTrue(P.record_sound("lfX", "Track", 12)["recorded"])
             self.assertTrue(P.sound_ok("lfX"))
 
+class ExcerptPeaks(unittest.TestCase):
+    """YouTube excerpts are cut around the most-replayed peaks, spaced apart, never past the video."""
+
+    def test_peaks_are_spaced_and_above_floor(self):
+        from longform import footage as FT
+        hm = [{"start_time": t, "end_time": t + 4, "value": v} for t, v in
+              [(100, 1.0), (104, 0.97), (300, 0.8), (500, 0.3), (20, 0.6)]]
+        self.assertEqual(FT.heat_peaks(hm), [102.0, 302.0])
+        self.assertEqual(FT.heat_peaks(hm, k=5), [102.0, 302.0, 22.0])
+        self.assertEqual(FT.heat_peaks(None), [])
+
+    def test_window_is_clamped(self):
+        from longform import footage as FT
+        self.assertEqual(FT.excerpt_window(3, 600), (0.0, 23.0))
+        self.assertEqual(FT.excerpt_window(595, 600), (587.0, 600))
+
+
 if __name__ == "__main__":
     unittest.main()
