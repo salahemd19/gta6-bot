@@ -3,7 +3,7 @@
 ## Youtube
 - Videos published in the last 7 days with data: 1
 - Median 24 h views: 339 (n=1)
-- Most viewed: GTA 6 Gameplay FR – Une Porsche rouge dérape devant un train [60FPS] (1116)
+- Most viewed: GTA 6 Gameplay FR – Une Porsche rouge dérape devant un train [60FPS] (1117)
 - Not collected: completion, rewatches
 
 ## Tiktok
