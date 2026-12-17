@@ -1,0 +1,151 @@
+{
+ "VCI-c6aad9f70f": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou hors critères : marche/conduite sans incident, menu, tir, ou pas GTA 6."
+ },
+ "VCI-1ebc94b46b": {
+  "verdict": "keep",
+  "action_fr": "Une voiture sort de la route, heurte la glissière et se retourne sur le bas-côté.",
+  "hooks_fr": [
+   "CETTE VOITURE VA FAIRE QUOI ?",
+   "LA GLISSIÈRE TIENT OU PAS ?",
+   "ELLE FINIT SUR QUEL CÔTÉ ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   7.5,
+   17.5
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 12.5,
+  "title_fr": "Une voiture se retourne sur une route de montagne",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  }
+ },
+ "VCI-579691f549": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou hors critères : marche/conduite sans incident, menu, tir, ou pas GTA 6."
+ },
+ "VCI-0caf6c5b98": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou hors critères : marche/conduite sans incident, menu, tir, ou pas GTA 6."
+ },
+ "VCI-ee96013c38": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou hors critères : marche/conduite sans incident, menu, tir, ou pas GTA 6."
+ },
+ "VCI-474bbcf759": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou hors critères : marche/conduite sans incident, menu, tir, ou pas GTA 6."
+ },
+ "VCI-70ab8ff1ae": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou hors critères : marche/conduite sans incident, menu, tir, ou pas GTA 6."
+ },
+ "VCI-797ecfffef": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou hors critères : marche/conduite sans incident, menu, tir, ou pas GTA 6."
+ },
+ "VCI-e2b959ccc3": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou hors critères : marche/conduite sans incident, menu, tir, ou pas GTA 6."
+ },
+ "VCI-fb4cac4064": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou hors critères : marche/conduite sans incident, menu, tir, ou pas GTA 6."
+ },
+ "VCI-6c7ca42829": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou hors critères : marche/conduite sans incident, menu, tir, ou pas GTA 6."
+ },
+ "VCI-bf62cabdc6": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou hors critères : marche/conduite sans incident, menu, tir, ou pas GTA 6."
+ },
+ "VCI-13833de524": {
+  "verdict": "keep",
+  "action_fr": "Un homme est éjecté d'un SUV rouge, une camionnette lui roule dessus et une explosion éclate à la station-service.",
+  "hooks_fr": [
+   "LE SUV ROUGE A FAIT QUOI ?",
+   "LA CAMIONNETTE ARRIVE D'OÙ ?",
+   "LA STATION-SERVICE TIENT COMBIEN ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   4.1,
+   12.1
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 9.1,
+  "title_fr": "Un passant se fait faucher devant une station-service",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": true,
+   "fight_or_crime": true
+  }
+ },
+ "VCI-8f156d9e35": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou hors critères : marche/conduite sans incident, menu, tir, ou pas GTA 6."
+ },
+ "VCI-84cc6f9c47": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou hors critères : marche/conduite sans incident, menu, tir, ou pas GTA 6."
+ },
+ "VCI-ab684a801e": {
+  "verdict": "reject",
+  "reason": "Conduite avec un petit accrochage tardif, sans résolution dans la fenêtre (score < 8)."
+ },
+ "VCI-bcd98e69a8": {
+  "verdict": "reject",
+  "reason": "Observation aux jumelles puis dialogue, aucun événement."
+ },
+ "VCI-3748ae8874": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou hors critères : marche/conduite sans incident, menu, tir, ou pas GTA 6."
+ },
+ "VCI-0dd2276901": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou hors critères : marche/conduite sans incident, menu, tir, ou pas GTA 6."
+ },
+ "VCI-8d4a04b44d": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou hors critères : marche/conduite sans incident, menu, tir, ou pas GTA 6."
+ },
+ "VCI-6543074cd4": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou hors critères : marche/conduite sans incident, menu, tir, ou pas GTA 6."
+ },
+ "VCI-4259d7a0f0": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou hors critères : marche/conduite sans incident, menu, tir, ou pas GTA 6."
+ },
+ "VCI-0d0baecad7": {
+  "verdict": "reject",
+  "reason": "Fusillade et conduite sans événement clair (score < 8)."
+ },
+ "VCI-cedc8b7947": {
+  "verdict": "reject",
+  "reason": "Pas GTA 6 (ouverture de cartes Pokémon).",
+  "not_gta6": true
+ }
+}
