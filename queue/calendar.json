@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T05:58+00:00",
+ "generated": "2026-12-17T06:48+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -13,9 +13,34 @@
        "local": "12:45",
        "utc": "2026-12-17T12:45+00:00",
        "window": "lunch",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261213-223235",
+       "status": "assigned",
+       "title": "GTA 6 Gameplay FR – Un ovni survole une voiture en feu",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261213-223235_youtube.mp4",
+        "title": "GTA 6 Gameplay FR – Un ovni survole une voiture en feu",
+        "description": "Lucia croise une lumière dans la nuit, un ovni apparaît au-dessus d'un champ et une voiture brûle.\n\nGameplay : aiekillu sur Twitch – https://www.twitch.tv/aiekillu/clip/ExpensiveBoringBasenjiDoritosChip-NumZYudLTb7ooY9w\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
+        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-night-drive",
+         "title": "VCI Night Drive",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-night-drive.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -16.5
+        }
+       }
       },
       {
        "local": "19:20",
@@ -98,8 +123,8 @@
    ],
    "target": 21,
    "cap": 3,
-   "filled_today": 0,
-   "empty_next_days": 9
+   "filled_today": 1,
+   "empty_next_days": 8
   },
   "tiktok": {
    "days": [
@@ -108,28 +133,51 @@
      "cap": 3,
      "slots": [
       {
+       "local": "06:43",
+       "utc": "2026-12-17T06:43+00:00",
+       "window": "fixed",
+       "id": "vci-20261211-204709",
+       "status": "posted",
+       "title": "GTA 6 Gameplay FR – Il saute d'un balcon dans un cabriolet pour fuir les flics [60FPS]"
+      },
+      {
+       "local": "06:43",
+       "utc": "2026-12-17T06:43+00:00",
+       "window": "fixed",
+       "id": "vci-20261211-204734",
+       "status": "posted",
+       "title": "GTA 6 Gameplay FR – Un parachute rate sa cible contre une tour [60FPS]"
+      },
+      {
        "local": "12:45",
        "utc": "2026-12-17T12:45+00:00",
        "window": "lunch",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "19:20",
-       "utc": "2026-12-17T19:20+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "21:50",
-       "utc": "2026-12-17T21:50+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261213-223235",
+       "status": "assigned",
+       "title": "GTA 6 Gameplay FR – Un ovni survole une voiture en feu",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261213-223235_tiktok.mp4",
+        "caption": "GTA 6 Gameplay FR – Un ovni survole une voiture en feu 🎥 aiekillu (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-night-drive",
+         "title": "VCI Night Drive",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-night-drive.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -16.5
+        }
+       }
       }
      ]
     },
@@ -196,30 +244,11 @@
    ],
    "target": 21,
    "cap": 3,
-   "filled_today": 0,
-   "empty_next_days": 9
+   "filled_today": 3,
+   "empty_next_days": 6
   }
  },
- "blocked": [
-  {
-   "id": "vci-20261211-204709",
-   "platform": "tiktok",
-   "why": "risque TikTok élevé (lu_k : arme visible; lu_k : tirs; lu_k : bagarre, vol ou police)"
-  }
- ],
- "waiting_approval": [
-  {
-   "id": "vci-20261213-223235",
-   "platform": "youtube",
-   "issue": 66,
-   "title": "GTA 6 Gameplay FR – Un ovni survole une voiture en feu"
-  },
-  {
-   "id": "vci-20261213-223235",
-   "platform": "tiktok",
-   "issue": 66,
-   "title": "GTA 6 Gameplay FR – Un ovni survole une voiture en feu"
-  }
- ],
+ "blocked": [],
+ "waiting_approval": [],
  "missed": []
 }
