@@ -1,15 +1,15 @@
-# VICECITY INTEL — Monthly strategic review (2026-12-16)
+# VICECITY INTEL — Monthly strategic review (2026-12-17)
 
 ## Youtube
-- Videos published in the last 30 days with data: 99
+- Videos published in the last 30 days with data: 89
 - Median 24 h views: 148 (n=38)
 - Most viewed: GTA 6 Gameplay – Lucia Falls Off a Highway Overpass [60FPS] (1965)
 - Not collected: completion, rewatches
 
 ## Tiktok
-- Videos published in the last 30 days with data: 12
+- Videos published in the last 30 days with data: 11
 - Median 24 h views: no 24 h readings yet
-- Most viewed: Five vehicles, one Ultimate Edition. Rockstar's official screenshots show the Grotti Cheetah, the Squalo, the Stock 305 and more. Which one would you drive first? Footage: Rockstar Games #GTA6   #GTA6Cars #RockstarGames #GamingNews (773)
+- Most viewed: GTA 6 en live : ça devient fou 🔥 (clip du stream de Tobias sur Kick) #GTA6 #GTA6FR #GTAVI #pourtoi #fyp (772)
 - Not collected: impressions, avg_watch_s, retention, completion, rewatches, followers_gained, followers
 
 ## Recommendations

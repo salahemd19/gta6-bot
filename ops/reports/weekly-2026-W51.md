@@ -1,9 +1,9 @@
-# VICECITY INTEL — Weekly report (2026-12-16)
+# VICECITY INTEL — Weekly report (2026-12-17)
 
 ## Youtube
-- Videos published in the last 7 days with data: 2
-- Median 24 h views: 659 (n=2)
-- Most viewed: GTA 6 Gameplay FR – Une Porsche rouge dérape devant un train [60FPS] (1114)
+- Videos published in the last 7 days with data: 1
+- Median 24 h views: 339 (n=1)
+- Most viewed: GTA 6 Gameplay FR – Une Porsche rouge dérape devant un train [60FPS] (1116)
 - Not collected: completion, rewatches
 
 ## Tiktok
