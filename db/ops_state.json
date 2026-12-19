@@ -2,25 +2,25 @@
  "jobs": {
   "approvals": {
    "failures": 0,
-   "last_ok": "2026-12-19T13:02:11+00:00",
+   "last_ok": "2026-12-19T13:52:28+00:00",
    "result": "no new decision",
    "error": null
   },
   "produce": {
-   "failures": 147,
+   "failures": 148,
    "last_ok": "2026-12-10T20:43:36+00:00",
    "result": "failed",
-   "error": "vci-20261219-130430 failed quality control"
+   "error": "vci-20261219-135443 failed quality control"
   },
   "calendar": {
    "failures": 0,
-   "last_ok": "2026-12-19T13:04:22+00:00",
+   "last_ok": "2026-12-19T13:54:35+00:00",
    "result": "youtube 0/3 today | tiktok 0/3 today",
    "error": null
   },
   "analytics_collect": {
    "failures": 0,
-   "last_ok": "2026-12-19T13:04:25+00:00",
+   "last_ok": "2026-12-19T13:54:38+00:00",
    "result": "99 YouTube readings; 4 new retention readings (TikTok needs a CSV import)",
    "error": null
   },
@@ -32,26 +32,26 @@
   },
   "reviews": {
    "failures": 0,
-   "last_ok": "2026-12-19T13:04:22+00:00",
+   "last_ok": "2026-12-19T13:54:35+00:00",
    "result": "no new verdict",
    "error": null
   },
   "post_buffer": {
    "failures": 0,
-   "last_ok": "2026-12-19T13:04:23+00:00",
+   "last_ok": "2026-12-19T13:54:36+00:00",
    "result": "scheduled nothing; confirmed ['vci-20261211-204709 youtube reminder sent to the phone, waiting for the owner to publish', 'vci-20261211-204734 youtube reminder sent to the phone, waiting for the owner to publish', 'vci-20261213-223235 youtube reminder sent to the phone, waiting for the owner to publish', 'vci-20261213-223235 tiktok reminder sent to the phone, waiting for the owner to publish']",
    "error": null
   },
   "verify_youtube": {
    "failures": 0,
-   "last_ok": "2026-12-19T13:04:23+00:00",
+   "last_ok": "2026-12-19T13:54:36+00:00",
    "result": "nothing to verify",
    "error": null
   },
   "monitor": {
    "failures": 0,
-   "last_ok": "2026-12-19T13:04:25+00:00",
-   "result": "3 checks; alerts: ['vidéo 65 youtube : non publiée à 7d', 'vidéo 66 youtube : non publiée à 48h', 'vidéo 66 tiktok : non publiée à 48h']; unexpected state changes: 0",
+   "last_ok": "2026-12-19T13:54:38+00:00",
+   "result": "0 checks; alerts: none; unexpected state changes: 0",
    "error": null
   },
   "music_trends": {
@@ -65,45 +65,43 @@
   "radar.yml": {
    "name": "Discovery radar",
    "health": "failed",
-   "age_h": 1.0,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/50485376771",
-   "recovered": "failed:50485376771"
+   "age_h": 0.6,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/50492466182",
+   "recovered": "failed:50492466182"
   },
   "engine.yml": {
    "name": "Ingest and analysis",
    "health": "failed",
-   "age_h": 0.3,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/50476896050",
-   "recovered": "failed:50476896050"
+   "age_h": 1.2,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/50488993894",
+   "recovered": "failed:50488993894"
   },
   "backup.yml": {
    "name": "Database backup",
    "health": "ok",
-   "age_h": 9.3,
+   "age_h": 10.2,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/50439314369"
   },
   "post.yml": {
    "name": "Publisher",
    "health": "ok",
-   "age_h": 0.4,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/50488856578"
+   "age_h": 0.3,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/50494145029"
   },
   "telegram.yml": {
    "name": "Telegram approvals",
-   "health": "failed",
-   "age_h": 0.5,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/50488132646",
-   "recovered": "failed:50488132646"
+   "health": "ok",
+   "age_h": 0.6,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/50492419440"
   }
  },
  "alerts": [
-  "Job produce: vci-20261219-130430 failed quality control",
+  "Job produce: vci-20261219-135443 failed quality control",
   "Not confirmed public: vci-20261211-204709 on youtube",
   "Not confirmed public: vci-20261211-204734 on youtube",
   "Not confirmed public: vci-20261213-223235 on tiktok",
   "Not confirmed public: vci-20261213-223235 on youtube",
   "Workflow Discovery radar: failed",
-  "Workflow Ingest and analysis: failed",
-  "Workflow Telegram approvals: failed"
+  "Workflow Ingest and analysis: failed"
  ]
 }
