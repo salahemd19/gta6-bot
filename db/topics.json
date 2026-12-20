@@ -2,7 +2,7 @@
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 8,
-  "previous_24h": 4,
+  "previous_24h": 3,
   "news_24h": 8,
   "examples": [
    {
@@ -26,7 +26,7 @@
     "url": "https://kick.com/xlie"
    }
   ],
-  "trend": 1.8
+  "trend": 2.25
  },
  "races": {
   "pillar": "RACING & VEHICLES",
@@ -39,8 +39,8 @@
  "vehicles": {
   "pillar": "RACING & VEHICLES",
   "last_24h": 4,
-  "previous_24h": 7,
-  "news_24h": 3,
+  "previous_24h": 6,
+  "news_24h": 4,
   "examples": [
    {
     "title": "woman with a bike",
@@ -59,7 +59,7 @@
     "url": "https://www.twitch.tv/dizzykitten/clip/TallBoringVultureChocolateRain-smecMn2Qcp1Fz6Kj"
    }
   ],
-  "trend": 0.62
+  "trend": 0.71
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
@@ -76,7 +76,7 @@
     "url": "https://www.twitch.tv/sackzi/clip/ConcernedConsiderateHorseUncleNox-TCLRE9RWIoBx8p6v"
    },
    {
-    "title": "FIFA RUNS 1V1 DEMON..",
+    "title": "SUNDAY VIBES + GTA AND FIFA RUNS 1V1 DEMON..",
     "url": "https://kick.com/jahtv"
    },
    {
@@ -89,7 +89,7 @@
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
   "last_24h": 17,
-  "previous_24h": 10,
+  "previous_24h": 11,
   "news_24h": 1,
   "examples": [
    {
@@ -113,7 +113,7 @@
     "url": "https://www.twitch.tv/wehoopinx/clip/GeniusFilthyElkPipeHype-MHtWvV7lx6do6lis"
    }
   ],
-  "trend": 1.64
+  "trend": 1.5
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
@@ -148,7 +148,7 @@
   "pillar": "LEONIDA LIFE & DETAILS",
   "last_24h": 5,
   "previous_24h": 2,
-  "news_24h": 3,
+  "news_24h": 4,
   "examples": [
    {
     "title": "los NPC de GTA 6 te tienden trampas. ",
@@ -176,7 +176,7 @@
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
   "last_24h": 7,
-  "previous_24h": 7,
+  "previous_24h": 6,
   "news_24h": 10,
   "examples": [
    {
@@ -200,21 +200,17 @@
     "url": "https://www.twitch.tv/elina/clip/SincerePopularThymeItsBoshyTime-nPsU8xEugJniMfdS"
    }
   ],
-  "trend": 1.0
+  "trend": 1.14
  },
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 6,
-  "previous_24h": 12,
+  "last_24h": 5,
+  "previous_24h": 13,
   "news_24h": 0,
   "examples": [
    {
     "title": "These crash cams are funny",
     "url": "https://kick.com/levelup-ruben/clips/clip_01M8C2Q4CWYQPMQJ4ZW2ZHPP2R"
-   },
-   {
-    "title": "Scooter Trick Jumps",
-    "url": "https://www.twitch.tv/zoreee/clip/SpeedyDirtyHorseradishBudBlast-HIO8vESmdaAI1LOL"
    },
    {
     "title": "stunt échoue",
@@ -227,9 +223,13 @@
    {
     "title": "Jumped off roof nearly died",
     "url": "https://www.twitch.tv/t10nat/clip/ChillyInquisitiveSwordHassaanChop-g4F5ZujTCPsHjHPn"
+   },
+   {
+    "title": "stunt échoue",
+    "url": "https://www.twitch.tv/attachingboy/clip/BlightedLightOctopusSaltBae-BnagVhKU8dMeVFb3"
    }
   ],
-  "trend": 0.54
+  "trend": 0.43
  },
  "english_vehicles": {
   "pillar": "RACING & VEHICLES",
