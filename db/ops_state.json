@@ -2,25 +2,25 @@
  "jobs": {
   "approvals": {
    "failures": 0,
-   "last_ok": "2026-12-20T01:56:38+00:00",
+   "last_ok": "2026-12-20T02:56:04+00:00",
    "result": "no new decision",
    "error": null
   },
   "produce": {
-   "failures": 160,
+   "failures": 161,
    "last_ok": "2026-12-10T20:43:36+00:00",
    "result": "failed",
-   "error": "vci-20261220-015849 failed quality control"
+   "error": "vci-20261220-025748 failed quality control"
   },
   "calendar": {
    "failures": 0,
-   "last_ok": "2026-12-20T01:58:42+00:00",
+   "last_ok": "2026-12-20T02:57:41+00:00",
    "result": "youtube 0/3 today | tiktok 0/3 today",
    "error": null
   },
   "analytics_collect": {
    "failures": 0,
-   "last_ok": "2026-12-20T01:17:53+00:00",
+   "last_ok": "2026-12-20T02:57:44+00:00",
    "result": "99 YouTube readings; 4 new retention readings (TikTok needs a CSV import)",
    "error": null
   },
@@ -32,25 +32,25 @@
   },
   "reviews": {
    "failures": 0,
-   "last_ok": "2026-12-20T01:58:42+00:00",
+   "last_ok": "2026-12-20T02:57:41+00:00",
    "result": "no new verdict",
    "error": null
   },
   "post_buffer": {
    "failures": 0,
-   "last_ok": "2026-12-20T01:58:43+00:00",
+   "last_ok": "2026-12-20T02:57:42+00:00",
    "result": "scheduled nothing; confirmed ['vci-20261211-204709 youtube reminder sent to the phone, waiting for the owner to publish', 'vci-20261211-204734 youtube reminder sent to the phone, waiting for the owner to publish', 'vci-20261213-223235 youtube reminder sent to the phone, waiting for the owner to publish', 'vci-20261213-223235 tiktok reminder sent to the phone, waiting for the owner to publish']",
    "error": null
   },
   "verify_youtube": {
    "failures": 0,
-   "last_ok": "2026-12-20T01:58:43+00:00",
+   "last_ok": "2026-12-20T02:57:42+00:00",
    "result": "nothing to verify",
    "error": null
   },
   "monitor": {
    "failures": 0,
-   "last_ok": "2026-12-20T01:58:43+00:00",
+   "last_ok": "2026-12-20T02:57:44+00:00",
    "result": "0 checks; alerts: none; unexpected state changes: 0",
    "error": null
   },
@@ -65,38 +65,38 @@
   "radar.yml": {
    "name": "Discovery radar",
    "health": "failed",
-   "age_h": 0.5,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/50565130885",
-   "recovered": "failed:50565130885"
+   "age_h": 0.7,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/50569213768",
+   "recovered": "failed:50569213768"
   },
   "engine.yml": {
    "name": "Ingest and analysis",
    "health": "failed",
-   "age_h": 1.1,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/50561772671",
-   "recovered": "failed:50561772671"
+   "age_h": 0.3,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/50548352833",
+   "recovered": "failed:50548352833"
   },
   "backup.yml": {
    "name": "Database backup",
    "health": "ok",
-   "age_h": 22.3,
+   "age_h": 23.2,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/50439314369"
   },
   "post.yml": {
    "name": "Publisher",
    "health": "ok",
-   "age_h": 0.2,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/50566648690"
+   "age_h": 0.3,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/50571538890"
   },
   "telegram.yml": {
    "name": "Telegram approvals",
    "health": "ok",
-   "age_h": 0.6,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/50564911858"
+   "age_h": 0.2,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/50571869051"
   }
  },
  "alerts": [
-  "Job produce: vci-20261220-015849 failed quality control",
+  "Job produce: vci-20261220-025748 failed quality control",
   "Not confirmed public: vci-20261211-204709 on youtube",
   "Not confirmed public: vci-20261211-204734 on youtube",
   "Not confirmed public: vci-20261213-223235 on tiktok",
