@@ -81,6 +81,12 @@ def save(db):
 
 # ------------------------------------------------------------------ archive
 _ids = {}
+# refreshed on every scan: a clip put back by a job that started earlier is not written to the archive twice for these
+VOLATILE = {"seen_at", "updated_at", "discovered_at", "radar", "origin", "views", "views_per_hour_recent"}
+
+
+def _lasting(rec):
+    return {k: v for k, v in (rec or {}).items() if k not in VOLATILE}
 
 
 def archive_files():
@@ -130,7 +136,7 @@ def archive(db):
         return 0
     old, batches = load_archive(), {}
     for k in gone:
-        if old.get(k) != db[k]:
+        if _lasting(old.get(k)) != _lasting(db[k]):
             batches.setdefault(archive_file(db[k]), []).append(db[k])
     for f, recs in batches.items():
         f.parent.mkdir(parents=True, exist_ok=True)

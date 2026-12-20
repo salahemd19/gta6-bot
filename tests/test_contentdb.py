@@ -83,7 +83,7 @@ class ContentDB(unittest.TestCase):
         self.assertEqual({**c.load_archive(), **self.db}, before)
         self.assertTrue(c.path("db", "clips_archive_2026-11.jsonl").exists())
         self.assertEqual(c.archived_ids(), {"old"})
-        self.db["old"] = dict(old)  # a job that started earlier put it back: no second line, no loss
+        self.db["old"] = {**old, "seen_at": "later", "views": 9}  # a job that started earlier put it back: no second line, no loss
         self.assertEqual(c.archive(self.db), 1)
         self.assertEqual(len(c.path("db", "clips_archive_2026-11.jsonl").read_text(encoding="utf-8").splitlines()), 1)
 
