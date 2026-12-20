@@ -1,13 +1,21 @@
 {
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 6,
-  "previous_24h": 0,
+  "last_24h": 8,
+  "previous_24h": 4,
   "news_24h": 8,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
     "url": "https://kick.com/f8taljay/clips/clip_01M8C286HFJG889Z9208RYTVDF"
+   },
+   {
+    "title": "💊 Better Call Saul – Vice City Edition! | GTA VI Easter Egg | PL",
+    "url": "https://www.twitch.tv/gawedziarz_/clip/BeautifulBigCarabeefNotLikeThis-S9U0QACeSR4BDFyL"
+   },
+   {
+    "title": "🌴🔥 GTA VI 🤩❤️ BANGER MONUMENTAL ! 🤯 ON CONTINUE CETTE AVENTURE FOLLE À VICE CITY !!! 😍 | 👀 LA DÉCOUVERTE SE POURSUIT ! 🔥",
+    "url": "https://www.twitch.tv/mrs_sweetness/clip/ProtectiveDullRhinocerosCharlieBitMe-u3CFabtUGX6gusr7"
    },
    {
     "title": "☢️DROPS ON☢️| SECRETS & EASTER EGGS | DLSS5 60fps GTA VI 24/7 MARATHON | !FISH !GAMBLE & BOSSFIGHTS | GRAND THEFT AUTO Cx",
@@ -16,30 +24,22 @@
    {
     "title": "Tiktok: quangarage, GTA 6 Secret Cars And Gun Locations! Exploring Leonida, Scuf Partner! !sub !scuf",
     "url": "https://kick.com/xlie"
-   },
-   {
-    "title": "🎁 250 SAAT İZLE & GTA 6 SUNSETK ROZETİNİ KAZAN! // Easter Egg Önerilerine Açıgız !! drops !dc  !drops !points !insta   // [DROPS 24/7]",
-    "url": "https://kick.com/ssparkon"
-   },
-   {
-    "title": "💀 ¡EL SECRETO MÁS OSCURO DE GTA 6!",
-    "url": "https://kick.com/andresofc"
    }
   ],
-  "trend": 7.0
+  "trend": 1.8
  },
  "races": {
   "pillar": "RACING & VEHICLES",
   "last_24h": 0,
-  "previous_24h": 0,
+  "previous_24h": 1,
   "news_24h": 0,
   "examples": [],
-  "trend": 1.0
+  "trend": 0.5
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 2,
-  "previous_24h": 0,
+  "last_24h": 4,
+  "previous_24h": 7,
   "news_24h": 3,
   "examples": [
    {
@@ -49,16 +49,32 @@
    {
     "title": "How to park a plane",
     "url": "https://www.twitch.tv/dizzykitten/clip/TallBoringVultureChocolateRain-smecMn2Qcp1Fz6Kj"
+   },
+   {
+    "title": "woman with a bike",
+    "url": "https://www.twitch.tv/dragonboba_vt/clip/CuriousHealthyAyeayeJKanStyle-uD14lhpVUL9KO0zk"
+   },
+   {
+    "title": "How to park a plane",
+    "url": "https://www.twitch.tv/dizzykitten/clip/TallBoringVultureChocolateRain-smecMn2Qcp1Fz6Kj"
    }
   ],
-  "trend": 3.0
+  "trend": 0.62
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
-  "last_24h": 2,
-  "previous_24h": 0,
+  "last_24h": 4,
+  "previous_24h": 1,
   "news_24h": 1,
   "examples": [
+   {
+    "title": "🎮 Toujours pas fini le jeu… On valide des défis pour le PLATINE ! 💎 !miami",
+    "url": "https://www.twitch.tv/sackzi/clip/AgreeableShyTeaRaccAttack-Dp8Zg-KQL3eAbmUK"
+   },
+   {
+    "title": "🎮 Toujours pas fini le jeu… On valide des défis pour le PLATINE ! 💎 !miami",
+    "url": "https://www.twitch.tv/sackzi/clip/ConcernedConsiderateHorseUncleNox-TCLRE9RWIoBx8p6v"
+   },
    {
     "title": "FIFA RUNS 1V1 DEMON..",
     "url": "https://kick.com/jahtv"
@@ -68,21 +84,17 @@
     "url": "https://kick.com/andresofc"
    }
   ],
-  "trend": 3.0
+  "trend": 2.5
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 4,
-  "previous_24h": 0,
+  "last_24h": 17,
+  "previous_24h": 9,
   "news_24h": 1,
   "examples": [
    {
     "title": "These crash cams are funny",
     "url": "https://kick.com/levelup-ruben/clips/clip_01M8C2Q4CWYQPMQJ4ZW2ZHPP2R"
-   },
-   {
-    "title": "💀 ¡EL SECRETO MÁS OSCURO DE GTA 6!",
-    "url": "https://kick.com/andresofc"
    },
    {
     "title": "🍒 la cerise sur le gâteau 😂",
@@ -91,40 +103,64 @@
    {
     "title": "task failed successfully",
     "url": "https://www.twitch.tv/momo/clip/NaiveTacitBunnyOneHand-2_6CD1y-uvMJuFLu"
+   },
+   {
+    "title": "BIG JUZZ 💀",
+    "url": "https://www.twitch.tv/chiblee/clip/InventiveFaithfulOxChocolateRain-QoI5MhN9soVTD1dF"
+   },
+   {
+    "title": "caught lol",
+    "url": "https://www.twitch.tv/wehoopinx/clip/GeniusFilthyElkPipeHype-MHtWvV7lx6do6lis"
    }
   ],
-  "trend": 5.0
+  "trend": 1.8
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 3,
-  "previous_24h": 0,
+  "last_24h": 8,
+  "previous_24h": 5,
   "news_24h": 1,
   "examples": [
    {
-    "title": "Tiktok: quangarage, GTA 6 Secret Cars And Gun Locations! Exploring Leonida, Scuf Partner! !sub !scuf",
-    "url": "https://kick.com/xlie"
+    "title": "GTA 6❗️RANKED #1 BEST DRIVER IN GTA HISTORY❗️VEIN!❣️YAPPING&GAMING&REACTS ◕3◕❣️ !socials !PRIME !tip",
+    "url": "https://www.twitch.tv/michelleyroo/clip/ShinyAbnegateGrassPeoplesChamp-5MFDyX5ysltnNA0C"
    },
    {
-    "title": "GTA 6 | DIA #31 Jogo zerado | React de todos os finais + Gameplay do melhor jogo do mundo  !Pix !Sub",
-    "url": "https://kick.com/thatagamerx"
+    "title": "THIS MISSION IS CRAZY",
+    "url": "https://www.twitch.tv/elio/clip/CharmingMoistRhinocerosPastaThat-zYcv8_qYq2QXtA5L"
    },
    {
-    "title": "🔴 GTA 6 LIVE | ZAVRŠAVAMO CHAPTER 3! 😱 ŠTA NAS ČEKA U FINALU?! 🔥",
-    "url": "https://kick.com/ivanmilosevic899"
+    "title": "GTAVI Then Reactions",
+    "url": "https://www.twitch.tv/leetothevideogaming/clip/PeppyCourteousWolverineNotATK-2W6B2q1qeXc28f8j"
+   },
+   {
+    "title": "GTA 6❗️RANKED #1 BEST DRIVER IN GTA HISTORY❗️VEIN!❣️YAPPING&GAMING&REACTS ◕3◕❣️ !socials !PRIME !tip",
+    "url": "https://www.twitch.tv/michelleyroo/clip/SmokyGiantGooseUncleNox-S0QpSg4jg4T7dKwY"
+   },
+   {
+    "title": "🌴🔥 GTA VI 🤩❤️ BANGER MONUMENTAL ! 🤯 ON CONTINUE CETTE AVENTURE FOLLE À VICE CITY !!! 😍 | 👀 LA DÉCOUVERTE SE POURSUIT ! 🔥",
+    "url": "https://www.twitch.tv/mrs_sweetness/clip/ProtectiveDullRhinocerosCharlieBitMe-u3CFabtUGX6gusr7"
    }
   ],
-  "trend": 4.0
+  "trend": 1.5
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 3,
-  "previous_24h": 0,
+  "last_24h": 5,
+  "previous_24h": 2,
   "news_24h": 3,
   "examples": [
    {
     "title": "los NPC de GTA 6 te tienden trampas. ",
     "url": "https://kick.com/rdjohanx/clips/clip_01M8C2APVZW9E7ABRK4PD819X3"
+   },
+   {
+    "title": "SE ENOJA CON NPC",
+    "url": "https://www.twitch.tv/staryuuki/clip/IntelligentWiseAxeDancingBanana-LIfKh3gSKkyJDy2I"
+   },
+   {
+    "title": "😖GIVING CHAT BRAIN DAMAGE😖RELAXING CAT BURGLARY TIME😖 !merch !supps !nyanpc",
+    "url": "https://www.twitch.tv/nyanners/clip/SlipperyLongAlpacaNotATK-rsH5LJCMH1ZiITuR"
    },
    {
     "title": "💥[DROPS ON 24/7] KEEP THE CHANGE YA FILTHY ANIMAL💥",
@@ -135,25 +171,41 @@
     "url": "https://www.twitch.tv/staryuuki/clip/IntelligentWiseAxeDancingBanana-LIfKh3gSKkyJDy2I"
    }
   ],
-  "trend": 4.0
+  "trend": 2.0
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 1,
-  "previous_24h": 0,
+  "last_24h": 8,
+  "previous_24h": 5,
   "news_24h": 8,
   "examples": [
    {
-    "title": "GTA VI BADGE - ODPŮRCE FEMINISMU vs 15 FEMINISTŮ / GTA VI !clip !shop !tt !ig !dc !tip",
-    "url": "https://kick.com/petrmich99"
+    "title": "🦐 GTA 6 TIME! CHAPTER 4 - LIFE IS FINALLY GOOD! 🩷 VCard set 4 out now @ !GG - Code: Orca for 10% off 🗣️📢",
+    "url": "https://www.twitch.tv/shylily/clip/ComfortableAnimatedKeyboardPrimeMe-BgiGRQl0H6FgiRcx"
+   },
+   {
+    "title": "GTA 6❗️RANKED #1 BEST DRIVER IN GTA HISTORY❗️VEIN!❣️YAPPING&GAMING&REACTS ◕3◕❣️ !socials !PRIME !tip",
+    "url": "https://www.twitch.tv/michelleyroo/clip/ShinyAbnegateGrassPeoplesChamp-5MFDyX5ysltnNA0C"
+   },
+   {
+    "title": "WOAH! IS IT GAMING TIME?!! - !merch !discord ⛓️‍💥 CANT TAKE IT ANYMORE 🅱️ !YT !Socials !Tip",
+    "url": "https://www.twitch.tv/bocabola/clip/FragileEnergeticCoyoteChefFrank-jK8tEoOg1L6NGrCj"
+   },
+   {
+    "title": "🦐 GTA 6 TIME! CHAPTER 4 - LIFE IS FINALLY GOOD! 🩷 VCard set 4 out now @ !GG - Code: Orca for 10% off 🗣️📢",
+    "url": "https://www.twitch.tv/shylily/clip/AgileKawaiiPorcupineResidentSleeper-AYNdb1L1o531ginU"
+   },
+   {
+    "title": "GTA 6❗️RANKED #1 BEST DRIVER IN GTA HISTORY❗️VEIN!❣️YAPPING&GAMING&REACTS ◕3◕❣️ !socials !PRIME !tip",
+    "url": "https://www.twitch.tv/michelleyroo/clip/SmokyGiantGooseUncleNox-S0QpSg4jg4T7dKwY"
    }
   ],
-  "trend": 2.0
+  "trend": 1.5
  },
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 2,
-  "previous_24h": 0,
+  "last_24h": 7,
+  "previous_24h": 14,
   "news_24h": 0,
   "examples": [
    {
@@ -163,9 +215,21 @@
    {
     "title": "Scooter Trick Jumps",
     "url": "https://www.twitch.tv/zoreee/clip/SpeedyDirtyHorseradishBudBlast-HIO8vESmdaAI1LOL"
+   },
+   {
+    "title": "stunt échoue",
+    "url": "https://www.twitch.tv/attachingboy/clip/BlightedLightOctopusSaltBae-BnagVhKU8dMeVFb3"
+   },
+   {
+    "title": "Zhenya Dancing Crashes",
+    "url": "https://www.twitch.tv/gilticus/clip/GloriousLaconicCakeLeeroyJenkins-PwyS0Kk62CY7iXeq"
+   },
+   {
+    "title": "Jumpscareeeee",
+    "url": "https://www.twitch.tv/koijay/clip/SoftImpossibleDiamondPunchTrees-g7JopGrXHFjuWoa6"
    }
   ],
-  "trend": 3.0
+  "trend": 0.53
  },
  "english_vehicles": {
   "pillar": "RACING & VEHICLES",
@@ -177,13 +241,17 @@
  },
  "english_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 6,
+  "last_24h": 7,
   "previous_24h": 0,
   "news_24h": 6,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
     "url": "https://kick.com/f8taljay/clips/clip_01M8C286HFJG889Z9208RYTVDF"
+   },
+   {
+    "title": "💊 Better Call Saul – Vice City Edition! | GTA VI Easter Egg | PL",
+    "url": "https://www.twitch.tv/gawedziarz_/clip/BeautifulBigCarabeefNotLikeThis-S9U0QACeSR4BDFyL"
    },
    {
     "title": "☢️DROPS ON☢️| SECRETS & EASTER EGGS | DLSS5 60fps GTA VI 24/7 MARATHON | !FISH !GAMBLE & BOSSFIGHTS | GRAND THEFT AUTO Cx",
@@ -196,18 +264,14 @@
    {
     "title": "🎁 250 SAAT İZLE & GTA 6 SUNSETK ROZETİNİ KAZAN! // Easter Egg Önerilerine Açıgız !! drops !dc  !drops !points !insta   // [DROPS 24/7]",
     "url": "https://kick.com/ssparkon"
-   },
-   {
-    "title": "💀 ¡EL SECRETO MÁS OSCURO DE GTA 6!",
-    "url": "https://kick.com/andresofc"
    }
   ],
-  "trend": 7.0
+  "trend": 8.0
  },
  "english_life": {
   "pillar": "LEONIDA LIFE & DETAILS",
   "last_24h": 1,
-  "previous_24h": 0,
+  "previous_24h": 2,
   "news_24h": 0,
   "examples": [
    {
@@ -215,6 +279,6 @@
     "url": "https://kick.com/oxfive"
    }
   ],
-  "trend": 2.0
+  "trend": 0.67
  }
 }

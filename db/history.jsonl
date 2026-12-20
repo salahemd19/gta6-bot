@@ -85622,3 +85622,10 @@
 {"at": "2026-12-20T19:05:39+00:00", "id": "VCI-b95dd571a3", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 6.28], "suggested_hook": ["", "PERSONNE N'A VU CE SECRET SUR GTA 6"], "suggested_title": ["", "Personne n'a vu ce secret sur gta 6 😱 (@dahlia)"]}, "note": "sync"}
 {"at": "2026-12-20T19:05:39+00:00", "id": "VCI-b5c04afe06", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
 {"at": "2026-12-20T19:05:39+00:00", "id": "VCI-cae5729eb6", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
+{"at": "2026-12-20T19:10:30+00:00", "id": "VCI-1fec2b2ed2", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-20T19:10:30+00:00", "id": "VCI-c594a7cf5a", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-20T19:10:30+00:00", "id": "VCI-e1546af82e", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-20T19:10:30+00:00", "id": "VCI-a136271c49", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-20T19:10:30+00:00", "id": "VCI-3e88e1754a", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-20T19:10:30+00:00", "id": "VCI-0230fb3e20", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-20T19:10:30+00:00", "id": "VCI-ad0c0a4983", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
