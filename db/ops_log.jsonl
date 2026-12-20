@@ -1752,3 +1752,12 @@
 {"at": "2026-12-20T15:18:34+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
 {"at": "2026-12-20T15:19:20+00:00", "job": "produce", "result": "error (attempt 1/1)", "detail": "RuntimeError: vci-20261220-151838 failed quality control"}
 {"at": "2026-12-20T15:19:23+00:00", "job": "recovery", "result": "ok", "detail": "engine.yml was failed; started again"}
+{"at": "2026-12-20T15:20:28+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-12-20T15:22:08+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
+{"at": "2026-12-20T15:22:08+00:00", "job": "calendar", "result": "ok", "detail": "youtube 3/3 today | tiktok 1/3 today"}
+{"at": "2026-12-20T15:22:08+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled nothing; confirmed nothing"}
+{"at": "2026-12-20T15:22:08+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
+{"at": "2026-12-20T15:22:08+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
+{"at": "2026-12-20T15:22:58+00:00", "job": "produce", "result": "error (attempt 1/1)", "detail": "RuntimeError: vci-20261220-152213 failed quality control"}
+{"at": "2026-12-20T15:22:59+00:00", "job": "recovery", "result": "ok", "detail": "radar.yml was failed; started again"}
+{"at": "2026-12-20T15:23:00+00:00", "job": "recovery", "result": "ok", "detail": "engine.yml was failed; started again"}
