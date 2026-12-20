@@ -1808,3 +1808,9 @@
 {"at": "2026-12-20T18:36:10+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
 {"at": "2026-12-20T18:36:10+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
 {"at": "2026-12-20T18:36:11+00:00", "job": "recovery", "result": "ok", "detail": "radar.yml was failed; started again"}
+{"at": "2026-12-20T19:01:18+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-12-20T19:02:31+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
+{"at": "2026-12-20T19:02:31+00:00", "job": "calendar", "result": "ok", "detail": "youtube 5/3 today | tiktok 3/3 today"}
+{"at": "2026-12-20T19:02:32+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled nothing; confirmed nothing"}
+{"at": "2026-12-20T19:02:32+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
+{"at": "2026-12-20T19:02:32+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
