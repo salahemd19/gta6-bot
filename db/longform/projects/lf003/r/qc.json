@@ -1,0 +1,30 @@
+{
+ "at": "2026-12-20T13:14:40+00:00",
+ "file": "db\\longform\\projects\\lf003\\r\\lf003_final.mp4",
+ "duration_s": 187.6,
+ "integrated_lufs": -14.5,
+ "true_peak_dbfs": -1.0,
+ "black_segments": [],
+ "checks": {
+  "resolution_1920x1080": true,
+  "fps_30": true,
+  "audio_present": true,
+  "duration_matches_timeline": true,
+  "loudness_within_1.5_LU": true,
+  "true_peak_ok": true,
+  "no_black_over_1.5s": true,
+  "chapters_valid": true,
+  "real_gameplay_only": true,
+  "edited_in_capclip": false
+ },
+ "footage_problems": [],
+ "pass": false,
+ "animatic": false,
+ "frames_to_inspect": [
+  "db\\longform\\projects\\lf003\\r\\qc_0.png",
+  "db\\longform\\projects\\lf003\\r\\qc_1.png",
+  "db\\longform\\projects\\lf003\\r\\qc_2.png"
+ ],
+ "draft_voice": false,
+ "uploadable": false
+}

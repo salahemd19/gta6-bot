@@ -130,7 +130,7 @@ def longform_page():
     body.append("<section><h2>Installed YouTube skills</h2><table><tr><th>Skill</th><th>State</th><th>Kind</th><th>Stages</th><th>Pipeline runs</th><th>Last</th><th>Needs</th></tr>"
                 + "".join(srows) + f"</table><p class=mute>Voice profile: {tag('present' if vp['present'] else 'missing', 'ok' if vp['present'] else 'bad')} {e(vp['path'])}</p></section>")
     # shorts bridge + analytics + settings
-    s = "".join(f"<tr><td>{e(x['from_project'])} b{x['beat']}</td><td>{e(x['hook'])}</td><td>{e(x['hook_score'])} {tag(x['hook_band'] or '-', 'warn')}</td><td>{e(x['on_screen'])}</td><td class=mute>{e(x['status'])}</td></tr>" for x in sug)
+    s = "".join(f"<tr><td>{e(x['from_project'])} {e('b%s' % x['beat'] if 'beat' in x else x.get('rank', ''))}</td><td>{e(x['hook'])}</td><td>{e(x['hook_score'])} {tag(x.get('hook_band') or '-', 'warn')}</td><td>{e(x['on_screen'])}</td><td class=mute>{e(x.get('status', 'suggested'))}</td></tr>" for x in sug)
     body.append(f"<section class=half><h2>Shorts suggested to the Short-Form Studio</h2><table><tr><th>From</th><th>New first line</th><th>Hook</th><th>Text</th><th>State</th></tr>{s}</table></section>")
     g = "".join(f"<h3>{e(k)}</h3><p class=mute>{e(json.dumps(v))}</p>" for k, v in comp["groups"].items() if v)
     body.append(f"<section class=half><h2>Long-form analytics</h2><p>{comp['n_videos']} long-form videos with readings. "

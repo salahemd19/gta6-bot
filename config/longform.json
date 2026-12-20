@@ -12,7 +12,8 @@
   "render": {"width": 1920, "height": 1080, "fps": 30, "crf": 18, "preset": "faster", "maxrate": "16M", "bufsize": "32M",
              "loudness_i": -14, "loudness_tp": -1.5, "music_db_under_voice": -22, "music_db_alone": -14},
   "words_per_minute": 150,
-  "durations": {"short": [300, 480], "standard": [480, 720], "long": [720, 1200]},
+  "durations": {"compact": [150, 300],
+    "short": [300, 480], "standard": [480, 720], "long": [720, 1200]},
   "formats": {
     "investigation": "One question, a chain of evidence, a verdict. Claims labelled; the viewer sees the proof.",
     "experiment": "A protocol stated on screen (conditions, attempts), then results shown as they happened.",

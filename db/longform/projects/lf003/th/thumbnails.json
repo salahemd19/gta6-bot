@@ -1,0 +1,44 @@
+{
+ "concepts": [
+  {
+   "id": "T1",
+   "pairs_with": "GTA 6 : 8 missions classées par les vues (SPOILERS)",
+   "words": "LA N°1",
+   "lines": [
+    "LA",
+    "N°1"
+   ],
+   "accent": "cyan",
+   "frame": "db/longform/projects/lf003/th/frames/lucia_graded.jpg",
+   "dim": 0.12,
+   "focal": "Lucia aiming in Tourist Trap, the mission ranked first",
+   "brief": "Real gameplay frame, brightened; Lucia aims in the mission that is number 1. Gameplay credited to GTA Series Videos.",
+   "focal_box": [
+    50,
+    120,
+    560,
+    590
+   ],
+   "text_xy": [
+    770,
+    90
+   ],
+   "text_w": 480,
+   "text_size": 250
+  }
+ ],
+ "renders": [
+  {
+   "id": "T1",
+   "file": "db\\longform\\projects\\lf003\\th\\thumb_T1.png",
+   "feed_preview": "db\\longform\\projects\\lf003\\th\\thumb_T1_feed.png",
+   "mockup": false,
+   "words": 2,
+   "text_contrast": [
+    9.9,
+    4.77
+   ],
+   "contrast_ok": true
+  }
+ ]
+}

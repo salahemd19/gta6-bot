@@ -19,23 +19,26 @@ walkthroughs.
 2. **Which moment:** YouTube's own "most replayed" heatmap for each mission video. We cut 28 s around the top peaks
    (`footage.heat_peaks`), then reviewed every frame sheet by eye.
 
-Excluded: Pipework (#7, top multiple 5.6x) and Afternoon Delight because the peak moment is sexual content;
-Day Release and Bricked Up are age-restricted and were not fetched (that would need a signed-in session).
+**This is not "the 8 most watched missions"** (an earlier version of this report said so; that was wrong). Missions with
+a higher multiple than some of the eight were left out because their best scene could not be shown: Pipework (5.56x,
+sexual content), Cartel Heist (3.93x, guide captions burned in), Day Release (3.37x) and Bricked Up (1.87x)
+(age-restricted, not fetched), Home Sweet Home (2.75x, dark, assault), Coffee Break (1.76x), Don Gone (1.68x) and
+Feng Shui (1.67x) (weak or failed excerpts). Others above 1.13x were not kept either. The video must say the list is
+ours, limited to scenes we can show. lf003 does.
 
 ## Top 8 outline (long video, French)
 
-Working title: "GTA 6 : les 8 missions que les joueurs regardent le plus". The ranking follows the multiple, so the
-script can say exactly why each one is there.
+Built as project lf003 ("GTA 6 : 8 missions classées par les vues (SPOILERS)"). The order follows the multiple.
 
 | # | Mission (chapter) | Multiple | Excerpt kept | What is on screen | Spoiler |
 |---|---|---|---|---|---|
-| 1 | Tourist Trap #20 (ch. 1) | 4.6x | yt-K24cuLXKr5c-732 [9-28 s] | Lucia, wounded, shoots through a dark office, then kneels by a bleeding Jason | heavy: chapter 1 finale |
+| 1 | Tourist Trap #20 (ch. 1) | 4.6x | yt-K24cuLXKr5c-732 [9-28 s] | Lucia shoots through a dark office, then kneels by a bleeding Jason | heavy: chapter 1 finale |
 | 2 | Swamped #17 (ch. 1) | 2.0x | yt-EEtt8Zrwb6k-1010, -637 [11-28 s] | airboat escape at sunset under a helicopter; swamp camp shootout | mild |
 | 3 | Discharge Time #22 (ch. 1) | 1.9x | yt-dckQ56Ro5_0-674 [8-28 s] | Jason fires from a stolen ambulance at police cars at night | mild |
 | 4 | Checking Out #35 (ch. 2) | 1.6x | yt-ALuzezVU_JQ-321 | motel ambush on Lucia, shootout in the parking lot | medium |
 | 5 | Breakfast Run #30 (ch. 2) | 1.5x | yt-yamjaUBNw_w-384 | masked diner robbery against a countdown | mild |
 | 6 | Island Dreams #9 (ch. 1) | 1.2x | yt-Sv1_DptbiYE-417 [0-20 s] | scuba dive along a reef toward a wreck | none |
-| 7 | Unwanted Attention #6 (ch. 1) | 1.2x | yt-m2APlrqUlqY-348 | hotwire, ramp jump out of an impound lot, police | none |
+| 7 | Unwanted Attention #6 (ch. 1) | 1.2x | yt-m2APlrqUlqY-348 | hotwire, crash through the impound lot gate, police | none |
 | 8 | Clear Skies #15 (ch. 1) | 1.1x | yt-HKvWN48ln8A-699 [4-28 s] | hangar shootout with bikers on an airstrip | mild |
 
 Every excerpt credits "GTA Series Videos (YouTube)" on screen and in the description with the timestamped link.

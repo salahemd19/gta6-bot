@@ -1,0 +1,281 @@
+{
+ "id": "lf003",
+ "at": "2026-12-20T13:14:28+00:00",
+ "file": "db\\longform\\projects\\lf003\\r\\lf003_final.mp4",
+ "animatic": false,
+ "montage": true,
+ "duration_s": 187.6,
+ "voice_sources": [
+  "pocket"
+ ],
+ "captions": "script, estimated timing+whisper+script",
+ "music_bed": "Fire In The Sky - Alex Jones / Xander Jones",
+ "platform_sound": {
+  "file": "music/files/ytlib/fire_in_the_sky.mp3",
+  "track": "Fire In The Sky - Alex Jones / Xander Jones",
+  "source": "YouTube Audio Library (YouTube Audio Library licence)",
+  "volume_pct": 20
+ },
+ "timeline": [
+  {
+   "beat": 1,
+   "start": 0.0,
+   "dur": 10.5,
+   "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b01.wav",
+   "source": "pocket",
+   "voice_at": 0.3
+  },
+  {
+   "beat": 2,
+   "start": 10.5,
+   "dur": 9.3,
+   "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b02.wav",
+   "source": "pocket",
+   "voice_at": 10.7
+  },
+  {
+   "beat": 3,
+   "start": 19.8,
+   "dur": 6.3,
+   "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b03.wav",
+   "source": "pocket",
+   "voice_at": 20.2
+  },
+  {
+   "beat": 4,
+   "start": 26.1,
+   "dur": 9.7,
+   "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b04.wav",
+   "source": "pocket",
+   "voice_at": 26.4
+  },
+  {
+   "beat": 5,
+   "start": 35.8,
+   "dur": 6.8,
+   "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b05.wav",
+   "source": "pocket",
+   "voice_at": 36.1
+  },
+  {
+   "beat": 6,
+   "start": 42.6,
+   "dur": 13.7,
+   "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b06.wav",
+   "source": "pocket",
+   "voice_at": 45.2
+  },
+  {
+   "beat": 7,
+   "start": 56.3,
+   "dur": 6.2,
+   "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b07.wav",
+   "source": "pocket",
+   "voice_at": 56.6
+  },
+  {
+   "beat": 8,
+   "start": 62.5,
+   "dur": 11.5,
+   "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b08.wav",
+   "source": "pocket",
+   "voice_at": 62.5
+  },
+  {
+   "beat": 9,
+   "start": 74.0,
+   "dur": 9.0,
+   "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b09.wav",
+   "source": "pocket",
+   "voice_at": 74.2
+  },
+  {
+   "beat": 10,
+   "start": 83.0,
+   "dur": 9.3,
+   "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b10.wav",
+   "source": "pocket",
+   "voice_at": 84.6
+  },
+  {
+   "beat": 11,
+   "start": 92.3,
+   "dur": 6.7,
+   "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b11.wav",
+   "source": "pocket",
+   "voice_at": 92.6
+  },
+  {
+   "beat": 12,
+   "start": 99.0,
+   "dur": 14.0,
+   "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b12.wav",
+   "source": "pocket",
+   "voice_at": 99.2
+  },
+  {
+   "beat": 13,
+   "start": 113.0,
+   "dur": 7.0,
+   "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b13.wav",
+   "source": "pocket",
+   "voice_at": 113.3
+  },
+  {
+   "beat": 14,
+   "start": 120.0,
+   "dur": 11.4,
+   "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b14.wav",
+   "source": "pocket",
+   "voice_at": 121.9
+  },
+  {
+   "beat": 15,
+   "start": 131.4,
+   "dur": 12.2,
+   "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b15.wav",
+   "source": "pocket",
+   "voice_at": 134.3
+  },
+  {
+   "beat": 16,
+   "start": 143.6,
+   "dur": 13.5,
+   "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b16.wav",
+   "source": "pocket",
+   "voice_at": 144.2
+  },
+  {
+   "beat": 17,
+   "start": 157.1,
+   "dur": 7.6,
+   "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b17.wav",
+   "source": "pocket",
+   "voice_at": 157.4
+  },
+  {
+   "beat": 18,
+   "start": 164.7,
+   "dur": 10.4,
+   "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b18.wav",
+   "source": "pocket",
+   "voice_at": 172.0
+  },
+  {
+   "beat": 19,
+   "start": 175.1,
+   "dur": 12.5,
+   "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b19.wav",
+   "source": "pocket",
+   "voice_at": 175.4
+  }
+ ],
+ "chapters": [
+  {
+   "start_s": 0,
+   "title": "La règle du classement"
+  },
+  {
+   "start_s": 20,
+   "title": "8. Clear Skies"
+  },
+  {
+   "start_s": 36,
+   "title": "7. Unwanted Attention"
+  },
+  {
+   "start_s": 56,
+   "title": "6. Island Dreams"
+  },
+  {
+   "start_s": 74,
+   "title": "5. Breakfast Run"
+  },
+  {
+   "start_s": 92,
+   "title": "4. Checking Out"
+  },
+  {
+   "start_s": 113,
+   "title": "3. Discharge Time"
+  },
+  {
+   "start_s": 131,
+   "title": "2. Swamped"
+  },
+  {
+   "start_s": 157,
+   "title": "1. Tourist Trap"
+  },
+  {
+   "start_s": 175,
+   "title": "La mission absente"
+  }
+ ],
+ "game_lines_subtitled": 11,
+ "yt_chapters": {
+  "valid": true,
+  "chapters": [
+   {
+    "start": 0.0,
+    "label": "0:00",
+    "draft_title": "Qu'on Mission Vues",
+    "seconds": 20.2
+   },
+   {
+    "start": 20.2,
+    "label": "0:20",
+    "draft_title": "Rouge Citerne Gardez",
+    "seconds": 15.9
+   },
+   {
+    "start": 36.1,
+    "label": "0:36",
+    "draft_title": "Police Sept Semer",
+    "seconds": 20.5
+   },
+   {
+    "start": 56.6,
+    "label": "0:56",
+    "draft_title": "Trois Dreams Couverte",
+    "seconds": 17.6
+   },
+   {
+    "start": 74.2,
+    "label": "1:14",
+    "draft_title": "Cinq Braquage Diner",
+    "seconds": 10.4
+   },
+   {
+    "start": 84.6,
+    "label": "1:24",
+    "draft_title": "Vous Deux L'un",
+    "seconds": 28.7
+   },
+   {
+    "start": 113.3,
+    "label": "1:53",
+    "draft_title": "Trois Pital Crite",
+    "seconds": 21.0
+   },
+   {
+    "start": 134.3,
+    "label": "2:14",
+    "draft_title": "Dans Camp Tireuse",
+    "seconds": 23.1
+   },
+   {
+    "start": 157.4,
+    "label": "2:37",
+    "draft_title": "Tire Lucia Terre",
+    "seconds": 14.6
+   },
+   {
+    "start": 172.0,
+    "label": "2:52",
+    "draft_title": "Revue Passe Plus",
+    "seconds": 13.08
+   }
+  ]
+ }
+}

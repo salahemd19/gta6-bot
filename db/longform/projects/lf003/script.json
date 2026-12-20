@@ -1,0 +1,934 @@
+{
+ "id": "lf003",
+ "working_title": "Top 8 des missions de GTA 6, classées par les vues",
+ "pillar": "E",
+ "format": "ranked",
+ "target_duration": "compact",
+ "language": "fr",
+ "montage": true,
+ "spoilers": "heavy: chapters 1 and 2, Jason wounded in Tourist Trap; announced on screen from frame 1, by voice before 10 s, and in the title",
+ "spoiler_banner": "SPOILERS : CHAPITRES 1 ET 2",
+ "thesis": "Eight GTA 6 missions ranked by how far their walkthrough views beat the trend for their place in the story, shown with their best showable scene and the game's own sound. Not 'the eight most watched': missions whose peak scene could not be shown are left out, and the video says so.",
+ "chosen_hook": "A",
+ "hooks": [
+  {
+   "id": "A",
+   "text": "Une mission de GTA 6 fait plus de quatre fois les vues qu'on attendrait. Elle est numéro un. Attention : spoilers des chapitres un et deux.",
+   "score": 39,
+   "band": "WEAK",
+   "formula": "The Stack",
+   "panel": {
+    "SPECIFICITY": 74,
+    "ADDRESS": 26,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 86
+   }
+  },
+  {
+   "id": "B",
+   "text": "Huit missions de GTA 6, un chiffre pour les départager : les vues. La première fait plus de quatre fois son score attendu.",
+   "score": 40,
+   "band": "WEAK",
+   "formula": "The Stack",
+   "panel": {
+    "SPECIFICITY": 68,
+    "ADDRESS": 26,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "id": "C",
+   "text": "Dans GTA 6, Jason est à terre et Lucia tire. Cette mission fait plus de quatre fois les vues attendues. Spoilers.",
+   "score": 41,
+   "band": "WEAK",
+   "formula": "The Stack",
+   "panel": {
+    "SPECIFICITY": 74,
+    "ADDRESS": 26,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  }
+ ],
+ "protocol": "Vues publiques de 84 vidéos de missions de GTA Series Videos (une par mission), relevées mi-décembre 2026. Les vues baissent avec l'avancée dans l'histoire : on compare donc chaque mission à cette tendance. C'est notre calcul, pas un chiffre officiel. Ce n'est pas la liste des huit missions les plus vues : celles dont la scène forte ne pouvait pas être montrée (scène explicite, limite d'âge, image trop sombre) sont écartées, dont Pipework, première du calcul.",
+ "claims": [
+  {
+   "id": "V1",
+   "label": "UNVERIFIED",
+   "text": "Les multiples sont notre calcul, pas un chiffre officiel : vues publiques de 84 vidéos (une par mission), comparées à la tendance selon le numéro de mission, relevées mi-décembre 2026.",
+   "sources": [
+    "Chaîne GTA Series Videos (YouTube), vues publiques",
+    "db/longform/mission_rank_yt.json"
+   ],
+   "protocol": "log(vues) = a + b * log(numéro de mission)",
+   "result": null
+  },
+  {
+   "id": "V2",
+   "label": "UNVERIFIED",
+   "text": "Pipework (5,56x) est la seule mission au-dessus de Tourist Trap (4,60x) dans ce calcul ; d'autres missions dépassent les rangs 2 à 8 et ont été écartées car non montrables.",
+   "sources": [
+    "https://www.youtube.com/watch?v=gyGEkYIcpYY (GTA Series Videos)",
+    "db/longform/mission_rank_yt.json"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "M8",
+   "label": "CONFIRMED",
+   "text": "Clear Skies (#15) : fusillade contre des motards, la citerne passe en rouge pendant la visée.",
+   "sources": [
+    "https://www.youtube.com/watch?v=HKvWN48ln8A&t=699s (GTA Series Videos)",
+    "seen in the credited excerpt, frame by frame, 20 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "M7",
+   "label": "CONFIRMED",
+   "text": "Unwanted Attention (#6) : démarrage aux fils, mur « POLICE IMPOUND », consigne pour semer la police.",
+   "sources": [
+    "https://www.youtube.com/watch?v=m2APlrqUlqY&t=348s (GTA Series Videos)",
+    "seen in the credited excerpt, frame by frame, 20 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "M6",
+   "label": "CONFIRMED",
+   "text": "Island Dreams (#9) : compteur « Underwater Discoveries 1/33 ».",
+   "sources": [
+    "https://www.youtube.com/watch?v=Sv1_DptbiYE&t=417s (GTA Series Videos)",
+    "seen in the credited excerpt, frame by frame, 20 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "M5",
+   "label": "CONFIRMED",
+   "text": "Breakfast Run (#30) : braquage chronométré, la somme monte à chaque caisse.",
+   "sources": [
+    "https://www.youtube.com/watch?v=yamjaUBNw_w&t=384s (GTA Series Videos)",
+    "seen in the credited excerpt, frame by frame, 20 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "M4",
+   "label": "CONFIRMED",
+   "text": "Checking Out (#35) : message du jeu « switch characters » pendant la fusillade.",
+   "sources": [
+    "https://www.youtube.com/watch?v=ALuzezVU_JQ&t=321s (GTA Series Videos)",
+    "seen in the credited excerpt, frame by frame, 20 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "M3",
+   "label": "CONFIRMED",
+   "text": "Discharge Time (#22) : message du jeu « combat focus… vulnerable areas to target on vehicles ».",
+   "sources": [
+    "https://www.youtube.com/watch?v=dckQ56Ro5_0&t=674s (GTA Series Videos)",
+    "seen in the credited excerpt, frame by frame, 20 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "M2",
+   "label": "CONFIRMED",
+   "text": "Swamped (#17) : tireuse en embuscade, puis hydroglisseur et hélicoptère.",
+   "sources": [
+    "https://www.youtube.com/watch?v=EEtt8Zrwb6k&t=637s (GTA Series Videos)",
+    "seen in the credited excerpt, frame by frame, 20 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "M1",
+   "label": "CONFIRMED",
+   "text": "Tourist Trap (#20) : Jason blessé, Lucia tire puis s'agenouille près de lui.",
+   "sources": [
+    "https://www.youtube.com/watch?v=K24cuLXKr5c&t=732s (GTA Series Videos)",
+    "seen in the credited excerpt, frame by frame, 20 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  }
+ ],
+ "beats": [
+  {
+   "id": 1,
+   "chapter": "La règle du classement",
+   "kind": "hook",
+   "claims": [
+    "V1"
+   ],
+   "on_screen": "Muscle car drift, airboat at low sun, hangar gunfight",
+   "text": "SPOILERS",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "yt-m2APlrqUlqY-348",
+     "in": 20.5,
+     "out": 24,
+     "lowpass": 200
+    },
+    {
+     "id": "yt-EEtt8Zrwb6k-1010",
+     "in": 6,
+     "out": 9
+    },
+    {
+     "id": "yt-HKvWN48ln8A-699",
+     "in": 20.5,
+     "out": 24.5
+    }
+   ],
+   "narration": "Une mission de GTA 6 fait plus de quatre fois les vues qu'on attendrait. Elle est numéro un. Attention : spoilers des chapitres un et deux.",
+   "est_s": 10.5,
+   "music": "tension-low",
+   "library": [
+    {
+     "id": "yt-m2APlrqUlqY-348"
+    },
+    {
+     "id": "yt-EEtt8Zrwb6k-1010"
+    },
+    {
+     "id": "yt-HKvWN48ln8A-699"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "chapter": "La règle du classement",
+   "kind": "rule",
+   "claims": [
+    "V1"
+   ],
+   "on_screen": "Diner robbery, ambulance leaving, swamp camp",
+   "text": "",
+   "voice_at": 0.2,
+   "cuts": [
+    {
+     "id": "yt-yamjaUBNw_w-384",
+     "in": 21.3,
+     "out": 25
+    },
+    {
+     "id": "yt-dckQ56Ro5_0-674",
+     "in": 5.5,
+     "out": 9.6,
+     "gamma": 1.15
+    },
+    {
+     "id": "yt-EEtt8Zrwb6k-637",
+     "in": 23.6,
+     "out": 25.1
+    }
+   ],
+   "narration": "La règle : les vues d'une série de vidéos, corrigées selon la place de chaque mission dans l'histoire. Et seulement des scènes qu'on peut montrer.",
+   "est_s": 9.3,
+   "music": "tension-low",
+   "library": [
+    {
+     "id": "yt-yamjaUBNw_w-384"
+    },
+    {
+     "id": "yt-dckQ56Ro5_0-674"
+    },
+    {
+     "id": "yt-EEtt8Zrwb6k-637"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "chapter": "8. Clear Skies",
+   "kind": "mission",
+   "claims": [
+    "V1",
+    "M8"
+   ],
+   "on_screen": "Bikers on the airstrip open fire; Jason takes cover",
+   "text": "",
+   "voice_at": 0.4,
+   "cuts": [
+    {
+     "id": "yt-HKvWN48ln8A-699",
+     "in": 4.5,
+     "out": 10.8
+    }
+   ],
+   "narration": "Numéro huit : Clear Skies. Un sac rouge, un aérodrome, et des motards armés.",
+   "rank": {
+    "n": 8,
+    "name": "Clear Skies",
+    "sub": "1,13x sa tendance de vues  |  chapitre 1"
+   },
+   "est_s": 6.3,
+   "music": "chase",
+   "library": [
+    {
+     "id": "yt-HKvWN48ln8A-699"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "chapter": "8. Clear Skies",
+   "kind": "mission",
+   "claims": [
+    "M8"
+   ],
+   "on_screen": "Focus aiming turns the tanker trailer red, then the gunfight",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "yt-HKvWN48ln8A-699",
+     "in": 10.8,
+     "out": 20.5
+    }
+   ],
+   "narration": "Pendant la visée, la citerne passe en rouge. Gardez ce détail pour le numéro trois.",
+   "est_s": 9.7,
+   "music": "chase",
+   "library": [
+    {
+     "id": "yt-HKvWN48ln8A-699"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "chapter": "7. Unwanted Attention",
+   "kind": "mission",
+   "claims": [
+    "V1",
+    "M7"
+   ],
+   "on_screen": "Hotwire prompt, red muscle car among tow trucks",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "yt-m2APlrqUlqY-348",
+     "in": 0,
+     "out": 6.8
+    }
+   ],
+   "narration": "Numéro sept : Unwanted Attention. Une voiture à démarrer aux fils, dans la fourrière de la police.",
+   "rank": {
+    "n": 7,
+    "name": "Unwanted Attention",
+    "sub": "1,21x sa tendance de vues  |  chapitre 1"
+   },
+   "est_s": 6.8,
+   "music": "chase",
+   "library": [
+    {
+     "id": "yt-m2APlrqUlqY-348"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "chapter": "7. Unwanted Attention",
+   "kind": "mission",
+   "claims": [
+    "M7"
+   ],
+   "on_screen": "Through the gate, 'Crime reported', 'Lose the cops'",
+   "text": "",
+   "voice_at": 2.6,
+   "cuts": [
+    {
+     "id": "yt-m2APlrqUlqY-348",
+     "in": 6.8,
+     "out": 20.5,
+     "lowpass": 200
+    }
+   ],
+   "narration": "Le portail était fermé. Pour semer la police, il faut se cacher, ou sortir de la zone de recherche.",
+   "est_s": 13.7,
+   "music": "chase",
+   "library": [
+    {
+     "id": "yt-m2APlrqUlqY-348"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "chapter": "6. Island Dreams",
+   "kind": "mission",
+   "claims": [
+    "V1",
+    "M6"
+   ],
+   "on_screen": "Scuba dive along the reef",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "yt-Sv1_DptbiYE-417",
+     "in": 0,
+     "out": 6.2,
+     "gamma": 1.1
+    }
+   ],
+   "narration": "Numéro six : Island Dreams. Une plongée, sans un coup de feu.",
+   "rank": {
+    "n": 6,
+    "name": "Island Dreams",
+    "sub": "1,23x sa tendance de vues  |  chapitre 1"
+   },
+   "est_s": 6.2,
+   "music": "chase",
+   "library": [
+    {
+     "id": "yt-Sv1_DptbiYE-417"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "chapter": "6. Island Dreams",
+   "kind": "mission",
+   "claims": [
+    "M6"
+   ],
+   "on_screen": "'Underwater Discoveries 1/33', then the wreck",
+   "text": "",
+   "voice_at": 0.0,
+   "cuts": [
+    {
+     "id": "yt-Sv1_DptbiYE-417",
+     "in": 6.2,
+     "out": 17.7,
+     "gamma": 1.15
+    }
+   ],
+   "narration": "À droite : une découverte sous-marine, sur trente-trois.",
+   "est_s": 11.5,
+   "music": "chase",
+   "library": [
+    {
+     "id": "yt-Sv1_DptbiYE-417"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "chapter": "5. Breakfast Run",
+   "kind": "mission",
+   "claims": [
+    "V1",
+    "M5"
+   ],
+   "on_screen": "Two masked robbers enter the diner",
+   "text": "",
+   "voice_at": 0.2,
+   "cuts": [
+    {
+     "id": "yt-yamjaUBNw_w-384",
+     "in": 0,
+     "out": 9
+    }
+   ],
+   "narration": "Numéro cinq : Breakfast Run. Un braquage de diner.",
+   "rank": {
+    "n": 5,
+    "name": "Breakfast Run",
+    "sub": "1,47x sa tendance de vues  |  chapitre 2"
+   },
+   "est_s": 9,
+   "music": "chase",
+   "library": [
+    {
+     "id": "yt-yamjaUBNw_w-384"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "chapter": "5. Breakfast Run",
+   "kind": "mission",
+   "claims": [
+    "M5"
+   ],
+   "on_screen": "On-screen countdown; the till; the total climbs",
+   "text": "",
+   "voice_at": 1.6,
+   "cuts": [
+    {
+     "id": "yt-yamjaUBNw_w-384",
+     "in": 9,
+     "out": 11.6
+    },
+    {
+     "id": "yt-yamjaUBNw_w-384",
+     "in": 14.6,
+     "out": 21.3
+    }
+   ],
+   "narration": "Une minute au chrono. Et chaque caisse vidée fait monter la somme, en haut à droite.",
+   "est_s": 9.3,
+   "music": "chase",
+   "library": [
+    {
+     "id": "yt-yamjaUBNw_w-384"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "chapter": "4. Checking Out",
+   "kind": "mission",
+   "claims": [
+    "V1",
+    "M4"
+   ],
+   "on_screen": "Lucia drops behind the counter; blue lights outside",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "yt-ALuzezVU_JQ-321",
+     "in": 4.3,
+     "out": 11,
+     "gamma": 1.2,
+     "gain": -2
+    }
+   ],
+   "narration": "Numéro quatre : Checking Out. Un motel, la nuit. Quelqu'un a parlé.",
+   "rank": {
+    "n": 4,
+    "name": "Checking Out",
+    "sub": "1,61x sa tendance de vues  |  chapitre 2"
+   },
+   "est_s": 6.7,
+   "music": "chase",
+   "library": [
+    {
+     "id": "yt-ALuzezVU_JQ-321"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "chapter": "4. Checking Out",
+   "kind": "mission",
+   "claims": [
+    "M4"
+   ],
+   "on_screen": "Character switch in the middle of the gunfight, then the parking lot",
+   "text": "",
+   "voice_at": 0.2,
+   "cuts": [
+    {
+     "id": "yt-ALuzezVU_JQ-321",
+     "in": 14,
+     "out": 28,
+     "gamma": 1.2
+    }
+   ],
+   "narration": "Ils sont deux dans la pièce. Et vous pouvez passer de l'un à l'autre, en pleine fusillade.",
+   "est_s": 14,
+   "music": "chase",
+   "library": [
+    {
+     "id": "yt-ALuzezVU_JQ-321"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "chapter": "3. Discharge Time",
+   "kind": "mission",
+   "claims": [
+    "V1",
+    "M3"
+   ],
+   "on_screen": "Ambulance doors open, police car behind",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "yt-dckQ56Ro5_0-674",
+     "in": 9.6,
+     "out": 16.6,
+     "gamma": 1.2
+    }
+   ],
+   "narration": "Numéro trois : Discharge Time. Jason quitte l'hôpital. En blouse, et en ambulance.",
+   "rank": {
+    "n": 3,
+    "name": "Discharge Time",
+    "sub": "1,85x sa tendance de vues  |  chapitre 1"
+   },
+   "est_s": 7.0,
+   "music": "chase",
+   "library": [
+    {
+     "id": "yt-dckQ56Ro5_0-674"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "chapter": "3. Discharge Time",
+   "kind": "mission",
+   "claims": [
+    "M3"
+   ],
+   "on_screen": "Tooltip: combat focus shows vulnerable areas on vehicles",
+   "text": "",
+   "voice_at": 1.9,
+   "cuts": [
+    {
+     "id": "yt-dckQ56Ro5_0-674",
+     "in": 16.6,
+     "out": 28,
+     "gamma": 1.15
+    }
+   ],
+   "narration": "Voilà l'explication du numéro huit, écrite à l'écran. En visant, le focus montre les points faibles des véhicules.",
+   "est_s": 11.4,
+   "music": "chase",
+   "library": [
+    {
+     "id": "yt-dckQ56Ro5_0-674"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "chapter": "2. Swamped",
+   "kind": "mission",
+   "claims": [
+    "V1",
+    "M2"
+   ],
+   "on_screen": "Sniper in a pink cap, ambush, shootout in the camp",
+   "text": "",
+   "voice_at": 2.9,
+   "cuts": [
+    {
+     "id": "yt-EEtt8Zrwb6k-637",
+     "in": 11.4,
+     "out": 23.6
+    }
+   ],
+   "narration": "Numéro deux : Swamped. Un camp dans les marais, et une tireuse en embuscade.",
+   "rank": {
+    "n": 2,
+    "name": "Swamped",
+    "sub": "2,02x sa tendance de vues  |  chapitre 1"
+   },
+   "est_s": 12.2,
+   "music": "chase",
+   "library": [
+    {
+     "id": "yt-EEtt8Zrwb6k-637"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "chapter": "2. Swamped",
+   "kind": "mission",
+   "claims": [
+    "M2"
+   ],
+   "on_screen": "Airboat wake, helicopter over the mangroves, skyline",
+   "text": "",
+   "voice_at": 0.6,
+   "cuts": [
+    {
+     "id": "yt-EEtt8Zrwb6k-1010",
+     "in": 9,
+     "out": 13
+    },
+    {
+     "id": "yt-EEtt8Zrwb6k-1010",
+     "in": 18.5,
+     "out": 28
+    }
+   ],
+   "narration": "Plus loin dans la mission, le calme revient. Un hydroglisseur, un hélicoptère, et la ville à l'horizon.",
+   "est_s": 13.5,
+   "music": "chase",
+   "library": [
+    {
+     "id": "yt-EEtt8Zrwb6k-1010"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "chapter": "1. Tourist Trap",
+   "kind": "mission",
+   "claims": [
+    "V1",
+    "M1"
+   ],
+   "on_screen": "Lucia shoots through the dark office over the desk",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "yt-K24cuLXKr5c-732",
+     "in": 10,
+     "out": 17.6,
+     "gamma": 1.2,
+     "gain": -5
+    }
+   ],
+   "narration": "Numéro un : Tourist Trap. Jason est à terre. C'est Lucia qui tire.",
+   "rank": {
+    "n": 1,
+    "name": "Tourist Trap",
+    "sub": "4,60x sa tendance de vues  |  chapitre 1"
+   },
+   "est_s": 7.6,
+   "music": "chase",
+   "library": [
+    {
+     "id": "yt-K24cuLXKr5c-732"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "chapter": "1. Tourist Trap",
+   "kind": "mission",
+   "claims": [
+    "V1",
+    "M1"
+   ],
+   "on_screen": "Lucia kneels by Jason: 'How bad is it?' 'Bad enough.'",
+   "text": "",
+   "voice_at": 7.3,
+   "cuts": [
+    {
+     "id": "yt-K24cuLXKr5c-732",
+     "in": 17.6,
+     "out": 28,
+     "gamma": 1.25
+    }
+   ],
+   "narration": "Quatre fois et demie sa tendance.",
+   "est_s": 10.4,
+   "music": "chase",
+   "library": [
+    {
+     "id": "yt-K24cuLXKr5c-732"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "chapter": "La mission absente",
+   "kind": "outro",
+   "claims": [
+    "V1",
+    "V2"
+   ],
+   "on_screen": "Diner, red car, then the airboat disappears toward the horizon",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "yt-yamjaUBNw_w-384",
+     "in": 25,
+     "out": 28
+    },
+    {
+     "id": "yt-m2APlrqUlqY-348",
+     "in": 24,
+     "out": 28,
+     "lowpass": 200
+    },
+    {
+     "id": "yt-EEtt8Zrwb6k-1010",
+     "in": 13,
+     "out": 18.5
+    }
+   ],
+   "narration": "Une seule mission la dépasse dans notre calcul : Pipework. Sa scène la plus revue est trop explicite pour être montrée ici. Et votre numéro un, c'est laquelle ?",
+   "est_s": 12.5,
+   "music": "tension-low",
+   "library": [
+    {
+     "id": "yt-yamjaUBNw_w-384"
+    },
+    {
+     "id": "yt-m2APlrqUlqY-348"
+    },
+    {
+     "id": "yt-EEtt8Zrwb6k-1010"
+    }
+   ]
+  }
+ ],
+ "dialogue": {
+  "yt-K24cuLXKr5c-732": [
+   [
+    19.6,
+    20.6,
+    "Oh, Jay !"
+   ],
+   [
+    20.9,
+    21.6,
+    "Ils t'ont eu..."
+   ],
+   [
+    22.2,
+    22.9,
+    "C'est grave ?"
+   ],
+   [
+    23.0,
+    24.0,
+    "Ouais. Assez grave."
+   ]
+  ],
+  "yt-dckQ56Ro5_0-674": [
+   [
+    10.9,
+    13.2,
+    "Ambulance volée, elle quitte l'hôpital. On la poursuit."
+   ],
+   [
+    13.9,
+    15.2,
+    "Les flics sont sur nous."
+   ],
+   [
+    15.3,
+    16.5,
+    "Tu sais quoi faire."
+   ],
+   [
+    18.2,
+    19.2,
+    "Tu vas y arriver, Jay !"
+   ],
+   [
+    25.0,
+    26.9,
+    "D'autres flics arrivent. Accélère !"
+   ]
+  ],
+  "yt-EEtt8Zrwb6k-637": [
+   [
+    11.4,
+    14.0,
+    "Crevez, singes des marais !"
+   ],
+   [
+    15.1,
+    16.3,
+    "Faut y aller !"
+   ],
+   [
+    18.1,
+    19.0,
+    "Retiens-les !"
+   ],
+   [
+    21.3,
+    23.4,
+    "Je vais bouger. Ils savent où je suis."
+   ]
+  ],
+  "yt-yamjaUBNw_w-384": [
+   [
+    3.1,
+    4.7,
+    "Les mains en l'air, tout le monde !"
+   ],
+   [
+    5.4,
+    8.3,
+    "Les mains ! Ou vous crachez vos dents dans les gaufres."
+   ],
+   [
+    8.4,
+    10.9,
+    "C'est un braquage. Obéissez et personne n'aura mal."
+   ],
+   [
+    11.8,
+    14.6,
+    "Restez calmes, et on s'en va."
+   ]
+  ],
+  "yt-ALuzezVU_JQ-321": [
+   [
+    4.2,
+    5.5,
+    "On devrait partir, non ?"
+   ],
+   [
+    5.6,
+    7.2,
+    "Il y en a d'autres. Reste à terre."
+   ],
+   [
+    13.6,
+    15.9,
+    "Quelqu'un ici a parlé."
+   ],
+   [
+    19.6,
+    21.0,
+    "On les retient d'ici ?"
+   ]
+  ],
+  "yt-Sv1_DptbiYE-417": [
+   [
+    9.5,
+    11.1,
+    "Oh, la voilà !"
+   ],
+   [
+    11.1,
+    12.9,
+    "Oh, la vache !"
+   ],
+   [
+    13.1,
+    15.3,
+    "Allez voir l'épave, les gars."
+   ],
+   [
+    15.4,
+    17.6,
+    "Je reste pas loin. J'ai un truc à faire."
+   ]
+  ]
+ },
+ "ending_cta": "Et votre numéro un, c'est laquelle ?",
+ "platform_sound": {
+  "file": "music/files/ytlib/fire_in_the_sky.mp3",
+  "track": "Fire In The Sky - Alex Jones / Xander Jones",
+  "source": "YouTube Audio Library (YouTube Audio Library licence)",
+  "volume_pct": 20
+ }
+}

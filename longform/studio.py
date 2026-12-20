@@ -31,6 +31,7 @@ from . import collect as CL
 from . import common as C
 from . import dashboard as D
 from . import footage as FT
+from . import montage as MT
 from . import music as M
 from . import publish as P
 from . import render as R
@@ -89,7 +90,7 @@ def main(argv=None):
         show(M.plan(S.load(a.arg)))
     elif a.cmd == "render":
         p = C.project(a.arg)
-        info = R.render(a.arg)
+        info = (MT if S.load(a.arg).get("montage") else R).render(a.arg)
         q = R.qc(a.arg)
         if p["status"] in ("PACKAGED", "FOOTAGE_NEEDED", "EDITING", "QC_FAILED"):
             if p["status"] == "PACKAGED":

@@ -546,5 +546,36 @@ class ExcerptPeaks(unittest.TestCase):
         self.assertEqual(FT.excerpt_window(595, 600), (587.0, 600))
 
 
+class Montage(unittest.TestCase):
+    """longform/montage.py: gameplay montage with the game's own sound."""
+    CLIPS = {"a": {"status": "kept", "metrics": {"seconds": 28.0}}, "bad": {"status": "rejected", "metrics": {"seconds": 28.0}}}
+
+    def script(self, *cuts, **kw):
+        return {"beats": [{"id": 1, "voice_at": 1.0, "library": [{"id": c["id"]} for c in cuts], "cuts": list(cuts), **kw}],
+                "dialogue": {"a": [[2.0, 4.0, "ligne"]]}}
+
+    def test_refuses_repeats_rejects_uncredited_and_overlong_voice(self):
+        from longform import montage as MT
+        ok = self.script({"id": "a", "in": 0, "out": 5})
+        self.assertEqual(MT.problems(ok, [{"seconds": 4.0}], self.CLIPS), [])
+        self.assertIn("narration ends", MT.problems(ok, [{"seconds": 4.5}], self.CLIPS)[0])
+        twice = self.script({"id": "a", "in": 0, "out": 5}, {"id": "a", "in": 4, "out": 6})
+        self.assertIn("twice", MT.problems(twice, clips=self.CLIPS)[0])
+        self.assertIn("not a kept", MT.problems(self.script({"id": "bad", "in": 0, "out": 5}), clips=self.CLIPS)[0])
+        self.assertIn("uncredited", MT.problems(self.script({"id": "a", "in": 0, "out": 5}, library=[]), clips=self.CLIPS)[0])
+
+    def test_dialogue_follows_the_cut_and_yields_to_the_narration(self):
+        from longform import montage as MT
+        s = self.script({"id": "a", "in": 1, "out": 6})
+        self.assertEqual(MT.dialogue_cues(s, []), [(1.0, 3.0, "ligne")])
+        self.assertEqual(MT.dialogue_cues(s, [(2.5, 5.0)]), [])
+
+    def test_spread_keeps_every_word_of_the_script(self):
+        from longform import montage as MT
+        text = "Une plongée, sans un coup de feu. Et puis une épave, tout en bas du récif, loin de la côte."
+        cues = MT.spread(text, 6.0)
+        self.assertEqual(" ".join(c for _, _, c in cues), text)
+        self.assertAlmostEqual(cues[-1][1], 6.0)
+
 if __name__ == "__main__":
     unittest.main()

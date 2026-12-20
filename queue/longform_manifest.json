@@ -164,6 +164,56 @@
     }
    ],
    "youtube_id": "kpLlexiiJ3c"
+  },
+  {
+   "id": "lf003",
+   "title": "Top 8 des missions de GTA 6, classées par les vues",
+   "pillar": "E",
+   "format": "ranked",
+   "source_idea": "missions-pilot (owner: 'Yes, build Top 8')",
+   "status": "QC_FAILED",
+   "history": [
+    {
+     "at": "2026-12-20T13:03:52+00:00",
+     "status": "IDEA",
+     "note": "created"
+    },
+    {
+     "at": "2026-12-20T13:03:52+00:00",
+     "status": "RESEARCHED",
+     "note": "84 per-mission videos ranked, 33 excerpts reviewed (ops/MISSIONS_PILOT.md)"
+    },
+    {
+     "at": "2026-12-20T13:03:52+00:00",
+     "status": "SCORED",
+     "note": "owner chose this topic in chat, not the backlog scorer"
+    },
+    {
+     "at": "2026-12-20T13:03:52+00:00",
+     "status": "SCRIPTED",
+     "note": "script.json validated, French, compact band"
+    },
+    {
+     "at": "2026-12-20T13:12:48+00:00",
+     "status": "PACKAGED",
+     "note": "package.json checks passed"
+    },
+    {
+     "at": "2026-12-20T13:14:40+00:00",
+     "status": "EDITING",
+     "note": "render requested"
+    },
+    {
+     "at": "2026-12-20T13:14:40+00:00",
+     "status": "RENDERED",
+     "note": "db\\longform\\projects\\lf003\\r\\lf003_final.mp4"
+    },
+    {
+     "at": "2026-12-20T13:14:40+00:00",
+     "status": "QC_FAILED",
+     "note": "{\"resolution_1920x1080\": true, \"fps_30\": true, \"audio_present\": true, \"duration_matches_timeline\": true, \"loudness_within_1.5_LU\": true, \"true_peak_ok\": true, \"no_black_over_1.5s\": true, \"chapters_valid\": true, \"real_gameplay_only\": true, \"edited_in_capclip\": false}"
+    }
+   ]
   }
  ]
 }

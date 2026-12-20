@@ -90,10 +90,11 @@ def render(concept, out_dir):
     assert len(words) <= 3, "yt-package rule: three words maximum on the thumbnail"
     x, y = concept.get("text_xy", (60, 150))
     lines = concept.get("lines") or [concept["words"]]
-    size = 170
+    size = concept.get("text_size", 170)
+    room = concept.get("text_w") or fx - x - 30  # text_w: words on the right of a subject that stands on the left
     while size > 60:  # biggest size whose widest line still stops short of the focal subject
         f = font(size)
-        if max(d.textbbox((0, 0), ln, font=f, stroke_width=10)[2] for ln in lines) <= fx - x - 30:
+        if max(d.textbbox((0, 0), ln, font=f, stroke_width=10)[2] for ln in lines) <= room:
             break
         size -= 6
     colours = [hexrgb(brand["white"]), accent]
