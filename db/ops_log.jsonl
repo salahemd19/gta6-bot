@@ -1791,3 +1791,13 @@
 {"at": "2026-12-20T18:04:44+00:00", "job": "produce", "result": "error (attempt 1/1)", "detail": "RuntimeError: vci-20261220-180341 failed quality control"}
 {"at": "2026-12-20T18:04:46+00:00", "job": "recovery", "result": "ok", "detail": "radar.yml was failed; started again"}
 {"at": "2026-12-20T18:04:47+00:00", "job": "recovery", "result": "ok", "detail": "engine.yml was failed; started again"}
+{"at": "2026-12-20T18:31:37+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-12-20T18:33:28+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
+{"at": "2026-12-20T18:33:28+00:00", "job": "calendar", "result": "ok", "detail": "youtube 5/3 today | tiktok 3/3 today"}
+{"at": "2026-12-20T18:33:28+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled nothing; confirmed nothing"}
+{"at": "2026-12-20T18:33:28+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
+{"at": "2026-12-20T18:33:31+00:00", "job": "analytics_collect", "result": "ok", "detail": "100 YouTube readings; 6 new retention readings (TikTok needs a CSV import)"}
+{"at": "2026-12-20T18:33:31+00:00", "job": "monitor", "result": "ok", "detail": "2 checks; alerts: none; unexpected state changes: 0"}
+{"at": "2026-12-20T18:33:33+00:00", "job": "produce", "result": "ok", "detail": "nothing to make: pillars with an unposted video or too far ahead are paused (RACING & VEHICLES, VIRAL MOMENTS & CHAOS); approved footage only for paused pillars"}
+{"at": "2026-12-20T18:33:36+00:00", "job": "recovery", "result": "ok", "detail": "radar.yml was failed; started again"}
+{"at": "2026-12-20T18:33:37+00:00", "job": "recovery", "result": "ok", "detail": "engine.yml was failed; started again"}

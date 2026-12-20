@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T18:01+00:00",
+ "generated": "2026-12-20T18:33+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -32,6 +32,22 @@
        "id": "vci-20261211-204734",
        "status": "posted",
        "title": "GTA 6 Gameplay FR – Un parachute rate sa cible contre une tour [60FPS]"
+      },
+      {
+       "local": "18:30",
+       "utc": "2026-12-20T18:30+00:00",
+       "window": "fixed",
+       "id": "vci-20261220-blinde",
+       "status": "posted",
+       "title": "GTA 6 Gameplay FR – Il affronte l'armée en blindé à 6 étoiles [60FPS]"
+      },
+      {
+       "local": "18:30",
+       "utc": "2026-12-20T18:30+00:00",
+       "window": "fixed",
+       "id": "vci-20261220-helico",
+       "status": "posted",
+       "title": "GTA 6 Gameplay FR – Il fuit 3 étoiles en hélico, puis saute [60FPS]"
       }
      ]
     },
@@ -98,7 +114,7 @@
    ],
    "target": 21,
    "cap": 3,
-   "filled_today": 3,
+   "filled_today": 5,
    "empty_next_days": 6
   },
   "tiktok": {
@@ -116,20 +132,20 @@
        "title": "GTA 6 Gameplay FR – Un ovni survole une voiture en feu"
       },
       {
-       "local": "19:20",
-       "utc": "2026-12-20T19:20+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "local": "15:18",
+       "utc": "2026-12-20T15:18+00:00",
+       "window": "fixed",
+       "id": "vci-20261220-blinde",
+       "status": "posted",
+       "title": "GTA 6 Gameplay FR – Il affronte l'armée en blindé à 6 étoiles [60FPS]"
       },
       {
-       "local": "21:50",
-       "utc": "2026-12-20T21:50+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "local": "18:30",
+       "utc": "2026-12-20T18:30+00:00",
+       "window": "fixed",
+       "id": "vci-20261220-helico",
+       "status": "posted",
+       "title": "GTA 6 Gameplay FR – Il fuit 3 étoiles en hélico, puis saute [60FPS]"
       }
      ]
     },
@@ -196,8 +212,8 @@
    ],
    "target": 21,
    "cap": 3,
-   "filled_today": 1,
-   "empty_next_days": 8
+   "filled_today": 3,
+   "empty_next_days": 6
   }
  },
  "blocked": [],
