@@ -1,7 +1,7 @@
 """VICECITY INTEL central content database (Phase 3).
 
 One store: db/clips.json (one record per candidate), db/history.jsonl (append-only change log).
-Expired clips nobody used move to db/clips_archive_<month>.jsonl (one per line), so clips.json stays under GitHub's limit.
+Expired clips and old auto-rejected ones nobody used move to db/clips_archive_<month>.jsonl (one per line), so clips.json stays under GitHub's limit.
 This module owns the data model, the lifecycle, the publication gate, search, bulk edits and backups.
 
   python cloud/contentdb.py stats
@@ -12,7 +12,7 @@ This module owns the data model, the lifecycle, the publication gate, search, bu
   python cloud/contentdb.py bulk --stage DISCOVERED --creator spammer --state rejected --note "repost" [--apply]
   python cloud/contentdb.py edit VCI-... --notes "..." --hook "..." --subcategory chase --rights licensed --evidence "..."
   python cloud/contentdb.py metrics VCI-... youtube views=1200 likes=40
-  python cloud/contentdb.py archive | unarchive VCI-...      (move expired clips out | bring one back to use it)
+  python cloud/contentdb.py archive | unarchive VCI-...      (move old clips out | bring one back to use it)
   python cloud/contentdb.py validate | sync | backup | restore <file.zip> --into <dir>
 """
 import argparse
@@ -126,12 +126,26 @@ def archive_file(rec):
         part += 1
 
 
+def archivable(rec):
+    """Expired, or turned down by the automatic filter more than EXPIRE_DAYS ago. Clips a person rejected stay: scoring learns from them."""
+    if rec.get("used_in") or rec.get("publications"):
+        return False
+    if rec.get("state") == "expired":
+        return True
+    if rec.get("state") != "rejected" or rec.get("status") != "rejected_auto" or rec.get("manual_state"):
+        return False
+    try:
+        t = dt.datetime.fromisoformat(str(rec.get("created_at")).replace("Z", "+00:00"))
+        return (dt.datetime.now(t.tzinfo) - t).days >= EXPIRE_DAYS
+    except ValueError:
+        return False
+
+
 def archive(db):
-    """Move expired clips out of db. Anything used, published, reviewed or referenced by a duplicate stays.
+    """Move archivable clips out of db. Anything used, published, reviewed or referenced by a duplicate stays.
     The archive is written first: an interruption can leave a clip in both places, never in neither."""
     keep = set(read_json(path("db", "reviews.json"), {})) | {r.get("duplicate_of") for r in db.values()}
-    gone = [k for k, r in db.items() if r.get("state") == "expired" and r.get("id") == k and not r.get("used_in")
-            and not r.get("publications") and k not in keep and r.get("content_id") not in keep]
+    gone = [k for k, r in db.items() if archivable(r) and r.get("id") == k and k not in keep and r.get("content_id") not in keep]
     if not gone:
         return 0
     old, batches = load_archive(), {}
@@ -450,7 +464,7 @@ def resolve(db, key):
     for k, r in db.items():
         if key in (k, r.get("content_id")):
             return r
-    raise DBError(f"not found: {key} (if it expired: contentdb.py unarchive {key})")
+    raise DBError(f"not found: {key} (if it was archived: contentdb.py unarchive {key})")
 
 
 def line(r):
@@ -507,7 +521,7 @@ def main(argv=None):
     elif a.cmd == "sync":
         print(sync(db), "records changed"); save(db)
     elif a.cmd == "archive":
-        n = archive(db); save(db); print(n, "expired clips archived;", len(db), "records left")
+        n = archive(db); save(db); print(n, "clips archived;", len(db), "records left")
     elif a.cmd == "unarchive":
         r = unarchive(db, a.key, actor); save(db); print(r["content_id"], "is back in the database")
     elif a.cmd in ("search", "bulk"):

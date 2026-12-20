@@ -59,7 +59,7 @@ def load_db():
 
 def save_db(db):
     contentdb.sync(db)  # data model, lifecycle stage and history
-    contentdb.archive(db)  # expired clips move out, so clips.json stays under GitHub's file limit
+    contentdb.archive(db)  # expired and old auto-rejected clips move out, so clips.json stays under GitHub's file limit
     contentdb.save(db)
 
 
@@ -198,7 +198,8 @@ def analyse(db, limit):
     todo = sorted((r for r in db.values() if r["status"] == "discovered" and r.get("media_url") and r["duration"] <= 65
                    and r.get("state", "active") == "active"),
                   key=lambda r: -lead_score(r))[:limit]  # the owner's quiet pillars first, then radar's best leads
-    hashes = {r["id"]: r["dhash"] for r in db.values() if r.get("dhash")}
+    known = {**contentdb.load_archive(), **db}  # a repost of an archived clip is still a duplicate
+    hashes = {r["id"]: r["dhash"] for r in known.values() if r.get("dhash")}
     (WORK / "src").mkdir(parents=True, exist_ok=True)
     for rec in todo:
         f = WORK / "src" / f"{rec['id']}.mp4"

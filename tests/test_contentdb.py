@@ -100,6 +100,18 @@ class ContentDB(unittest.TestCase):
         c.sync(self.db)
         self.assertEqual((c.archive(self.db), self.db["old"]["state"]), (0, "active"))
 
+    def test_old_auto_rejected_clips_are_archived_but_human_decisions_stay(self):
+        self.expired("auto", status="rejected_auto", dhash="0101")
+        self.expired("human", status="rejected_review")
+        self.expired("fresh", status="rejected_auto", created_at=c.now())
+        c.sync(self.db)
+        self.assertEqual(c.archive(self.db), 1)
+        self.assertEqual(set(self.db), {"a1", "human", "fresh"})
+        self.assertEqual(c.load_archive()["auto"]["dhash"], "0101")
+        c.unarchive(self.db, "auto")
+        c.sync(self.db)
+        self.assertEqual((c.archive(self.db), self.db["auto"]["state"]), (0, "active"))
+
     def test_archive_starts_a_new_file_when_full(self):
         limit, c.ARCHIVE_MAX = c.ARCHIVE_MAX, 10
         self.addCleanup(setattr, c, "ARCHIVE_MAX", limit)
