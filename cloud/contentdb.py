@@ -1,6 +1,7 @@
 """VICECITY INTEL central content database (Phase 3).
 
 One store: db/clips.json (one record per candidate), db/history.jsonl (append-only change log).
+Expired clips nobody used move to db/clips_archive_<month>.jsonl (one per line), so clips.json stays under GitHub's limit.
 This module owns the data model, the lifecycle, the publication gate, search, bulk edits and backups.
 
   python cloud/contentdb.py stats
@@ -11,6 +12,7 @@ This module owns the data model, the lifecycle, the publication gate, search, bu
   python cloud/contentdb.py bulk --stage DISCOVERED --creator spammer --state rejected --note "repost" [--apply]
   python cloud/contentdb.py edit VCI-... --notes "..." --hook "..." --subcategory chase --rights licensed --evidence "..."
   python cloud/contentdb.py metrics VCI-... youtube views=1200 likes=40
+  python cloud/contentdb.py archive | unarchive VCI-...      (move expired clips out | bring one back to use it)
   python cloud/contentdb.py validate | sync | backup | restore <file.zip> --into <dir>
 """
 import argparse
@@ -18,6 +20,7 @@ import datetime as dt
 import hashlib
 import json
 import os
+import re
 import sys
 import zipfile
 from pathlib import Path
@@ -37,6 +40,7 @@ RIGHTS = ["owned", "licensed", "permission_granted", "credited_third_party", "un
 # to enforce "verified rights only"; bot/post_next.py has the matching list.
 PUBLISHABLE = {"owned", "licensed", "permission_granted", "credited_third_party"}
 EXPIRE_DAYS = 7
+ARCHIVE_MAX = 45_000_000  # bytes per archive file; GitHub warns at 50 MB and refuses at 100 MB
 
 
 class DBError(Exception):
@@ -73,6 +77,79 @@ def load():
 
 def save(db):
     write_json(path("db", "clips.json"), db, mergedb.compact)
+
+
+# ------------------------------------------------------------------ archive
+_ids = {}
+
+
+def archive_files():
+    return sorted(path("db").glob("clips_archive_*.jsonl"))
+
+
+def archived_ids():
+    """Ids of every archived clip, so discovery never records one again as new."""
+    key = tuple((str(f), f.stat().st_size, f.stat().st_mtime_ns) for f in archive_files())
+    if _ids.get("key") != key:
+        _ids.update(key=key, ids=set(load_archive()))
+    return _ids["ids"]
+
+
+def load_archive():
+    """Every archived record by id. When a clip was archived twice, the last line wins."""
+    out = {}
+    for f in archive_files():
+        for n, ln in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
+            if ln.strip():
+                try:
+                    r = json.loads(ln)
+                except json.JSONDecodeError as e:
+                    raise DBError(f"{f} line {n} is damaged ({e})") from e
+                out[r["id"]] = r
+    return out
+
+
+def archive_file(rec):
+    month = str(rec.get("created_at") or "")[:7]
+    month = month if re.fullmatch(r"\d{4}-\d{2}", month) else now()[:7]
+    part = 1
+    while True:
+        f = path("db", f"clips_archive_{month}{'' if part == 1 else f'_{part}'}.jsonl")
+        if not f.exists() or f.stat().st_size < ARCHIVE_MAX:
+            return f
+        part += 1
+
+
+def archive(db):
+    """Move expired clips out of db. Anything used, published, reviewed or referenced by a duplicate stays.
+    The archive is written first: an interruption can leave a clip in both places, never in neither."""
+    keep = set(read_json(path("db", "reviews.json"), {})) | {r.get("duplicate_of") for r in db.values()}
+    gone = [k for k, r in db.items() if r.get("state") == "expired" and r.get("id") == k and not r.get("used_in")
+            and not r.get("publications") and k not in keep and r.get("content_id") not in keep]
+    if not gone:
+        return 0
+    old, batches = load_archive(), {}
+    for k in gone:
+        if old.get(k) != db[k]:
+            batches.setdefault(archive_file(db[k]), []).append(db[k])
+    for f, recs in batches.items():
+        f.parent.mkdir(parents=True, exist_ok=True)
+        with f.open("a", encoding="utf-8", newline="\n") as h:
+            for r in recs:
+                h.write(json.dumps(r, ensure_ascii=False, separators=(",", ":")) + "\n")
+    for k in gone:
+        del db[k]
+    return len(gone)
+
+
+def unarchive(db, key, actor="owner"):
+    """Bring an archived clip back for use. It stays active (manual_state), so the next run does not archive it again."""
+    rec = resolve(load_archive(), key)
+    if rec["id"] in db:
+        raise DBError(f"{key} is already in the database")
+    db[rec["id"]] = rec
+    set_fields(rec, actor, "brought back from the archive", state="active", manual_state=True)
+    return rec
 
 
 def log_change(rec, changes, actor, note=""):
@@ -367,7 +444,7 @@ def resolve(db, key):
     for k, r in db.items():
         if key in (k, r.get("content_id")):
             return r
-    raise DBError(f"not found: {key}")
+    raise DBError(f"not found: {key} (if it expired: contentdb.py unarchive {key})")
 
 
 def line(r):
@@ -379,7 +456,7 @@ def main(argv=None):
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
-    for c in ("stats", "validate", "sync"):
+    for c in ("stats", "validate", "sync", "archive"):
         sub.add_parser(c)
     for c in ("search", "bulk"):
         p = sub.add_parser(c)
@@ -393,7 +470,7 @@ def main(argv=None):
             p.add_argument("--apply", action="store_true")
         else:
             p.add_argument("--limit", type=int, default=25)
-    for c in ("show", "history"):
+    for c in ("show", "history", "unarchive"):
         sub.add_parser(c).add_argument("key")
     p = sub.add_parser("advance"); p.add_argument("key"); p.add_argument("stage"); p.add_argument("--note", default="")
     p = sub.add_parser("edit"); p.add_argument("key")
@@ -417,12 +494,16 @@ def main(argv=None):
             for r in db.values():
                 c[r.get(f)] = c.get(r.get(f), 0) + 1
             print(f, c)
-        print("records", len(db), "| publication queue", len(publication_queue(db)))
+        print("records", len(db), "| archived", len(archived_ids()), "| publication queue", len(publication_queue(db)))
     elif a.cmd == "validate":
         pr = validate(db); print("\n".join(pr[:40]) or f"OK: {len(db)} records valid")
         sys.exit(1 if pr else 0)
     elif a.cmd == "sync":
         print(sync(db), "records changed"); save(db)
+    elif a.cmd == "archive":
+        n = archive(db); save(db); print(n, "expired clips archived;", len(db), "records left")
+    elif a.cmd == "unarchive":
+        r = unarchive(db, a.key, actor); save(db); print(r["content_id"], "is back in the database")
     elif a.cmd in ("search", "bulk"):
         rows = search(db, a.creator, a.category, a.platform, a.stage, a.in_state, a.min_score, a.rights, a.text)
         if a.cmd == "search":
@@ -436,7 +517,7 @@ def main(argv=None):
                 n = sum(set_fields(r, actor, a.note, state=a.state, manual_state=True) for r in rows)
                 save(db); print(n, "records updated")
     else:
-        r = resolve(db, a.key)
+        r = resolve({**load_archive(), **db} if a.cmd in ("show", "history") else db, a.key)
         if a.cmd == "show":
             print(json.dumps(r, indent=1, ensure_ascii=False))
         elif a.cmd == "history":

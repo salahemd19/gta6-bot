@@ -66,6 +66,50 @@ class ContentDB(unittest.TestCase):
         self.assertEqual(c.sync(self.db), 0)
         self.assertEqual(c.validate(self.db), [])
 
+    def expired(self, key, **f):
+        r, _ = c.add(self.db, {"source": "kick", "id": key, "creator": "demo", "url": f"https://kick.com/demo/clips/{key}",
+                               "created_at": "2026-11-01T00:00:00Z", "rights": "credited_third_party", **f})
+        return r
+
+    def test_expired_clips_are_archived_without_loss(self):
+        old = self.expired("old")
+        self.expired("used", used_in=["v1"])
+        reviewed = self.expired("seen")
+        c.write_json(c.path("db", "reviews.json"), {reviewed["content_id"]: {"verdict": "keep"}})
+        c.sync(self.db)
+        before = json.loads(json.dumps(self.db))
+        self.assertEqual(c.archive(self.db), 1)
+        self.assertEqual(set(self.db), {"a1", "used", "seen"})
+        self.assertEqual({**c.load_archive(), **self.db}, before)
+        self.assertTrue(c.path("db", "clips_archive_2026-11.jsonl").exists())
+        self.assertEqual(c.archived_ids(), {"old"})
+        self.db["old"] = dict(old)  # a job that started earlier put it back: no second line, no loss
+        self.assertEqual(c.archive(self.db), 1)
+        self.assertEqual(len(c.path("db", "clips_archive_2026-11.jsonl").read_text(encoding="utf-8").splitlines()), 1)
+
+    def test_archived_clip_is_not_rediscovered_and_can_come_back(self):
+        import engine
+        import sources
+        self.expired("old")
+        c.sync(self.db)
+        c.archive(self.db)
+        self.assertEqual(engine.record_kick_clip(self.db, {"id": "old", "channel": {"slug": "demo"}}), 0)
+        self.assertEqual(sources._record(self.db, "old", "twitch", "d", "t", "u", "", 1, 9, None, "owned"), 0)
+        self.assertNotIn("old", self.db)
+        c.unarchive(self.db, c.content_id("kick", "old"))
+        c.sync(self.db)
+        self.assertEqual((c.archive(self.db), self.db["old"]["state"]), (0, "active"))
+
+    def test_archive_starts_a_new_file_when_full(self):
+        limit, c.ARCHIVE_MAX = c.ARCHIVE_MAX, 10
+        self.addCleanup(setattr, c, "ARCHIVE_MAX", limit)
+        for k in ("o1", "o2"):
+            self.expired(k)
+            c.sync(self.db)
+            c.archive(self.db)
+        self.assertEqual([f.name for f in c.archive_files()], ["clips_archive_2026-11.jsonl", "clips_archive_2026-11_2.jsonl"])
+        self.assertEqual(c.archived_ids(), {"o1", "o2"})
+
     def test_backup_restore_and_damaged_file(self):
         c.save(self.db)
         z = c.backup()

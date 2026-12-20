@@ -59,6 +59,7 @@ def load_db():
 
 def save_db(db):
     contentdb.sync(db)  # data model, lifecycle stage and history
+    contentdb.archive(db)  # expired clips move out, so clips.json stays under GitHub's file limit
     contentdb.save(db)
 
 
@@ -77,6 +78,8 @@ def record_kick_clip(db, c):
     slug = (c.get("channel") or {}).get("slug") or str(c.get("channel_id"))
     if cid in db:
         db[cid]["views"] = c.get("views", db[cid].get("views"))
+        return 0
+    if cid in contentdb.archived_ids():
         return 0
     db[cid] = {
         "id": cid, "source": "kick", "creator": slug, "channel_id": c.get("channel_id"),

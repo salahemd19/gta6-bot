@@ -425,7 +425,7 @@ def main():
     prioritise(clips)
     contentdb.sync(clips)
     prune(items)
-    build_creators(creators, clips, items)
+    build_creators(creators, {**contentdb.load_archive(), **clips}, items)  # archived clips still count for their creator
     topics = build_topics(clips, items)
     runs = load("radar_log.json", [])
     runs.append({"at": iso(), "seconds": round(time.time() - t0), "new_clips": len(clips) - n0, "clips": len(clips),

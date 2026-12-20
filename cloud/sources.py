@@ -24,6 +24,8 @@ import requests
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
+import contentdb  # noqa: E402
+
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
 MAX_S = 65
 FR_STREAMERS = 40  # French GTA 6 streamers asked for their own clips each run
@@ -47,6 +49,8 @@ def now():
 def _record(db, cid, source, creator, title, url, thumb, views, duration, created, rights, **extra):
     if cid in db:
         db[cid]["views"] = views
+        return 0
+    if cid in contentdb.archived_ids():
         return 0
     db[cid] = {"id": cid, "source": source, "creator": creator, "title": title, "url": url, "media_url": url,
                "thumbnail": thumb, "views": views, "duration": duration, "created_at": created,

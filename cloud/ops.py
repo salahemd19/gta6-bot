@@ -336,7 +336,7 @@ def collect():
             "alerts": alerts(state), "workflows": state["workflows"], "jobs": state["jobs"],
             "targets": [{"platform": p, "done": done_today[p], "cap": conf["levels"][p][conf["level"]], "target": conf["targets"][p]}
                         for p in P.PLATFORMS],
-            "discoveries": {"count_24h": len(fresh), "total": len(db),
+            "discoveries": {"count_24h": len(fresh), "total": len(db) + len(contentdb.archived_ids() - set(db)),
                             "top": [{"creator": r["creator"], "title": r.get("title"), "views": r.get("views"), "url": r.get("url")}
                                     for r in fresh[:12]]},
             "candidates": candidates(),
