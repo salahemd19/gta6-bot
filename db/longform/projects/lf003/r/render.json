@@ -1,10 +1,10 @@
 {
  "id": "lf003",
  "at": "2026-12-20T13:14:28+00:00",
- "file": "db\\longform\\projects\\lf003\\r\\lf003_final.mp4",
+ "file": "db\\longform\\projects\\lf003\\r\\lf003_final_capclip.mp4",
  "animatic": false,
  "montage": true,
- "duration_s": 187.6,
+ "duration_s": 187.7,
  "voice_sources": [
   "pocket"
  ],
@@ -277,5 +277,8 @@
     "seconds": 13.08
    }
   ]
- }
+ },
+ "edited_in": "capclip",
+ "capclip_export": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\long-form\\exports\\lf003_capclip.mp4",
+ "capclip_at": "2026-12-20T18:24:55+00:00"
 }

@@ -14,11 +14,11 @@
       "port": 8765
     },
     {
-      "name": "capclip-lf002",
+      "name": "capclip-lf003",
       "runtimeExecutable": "python",
       "runtimeArgs": [
         "longform/capclip_server.py",
-        "lf002",
+        "lf003",
         "8790"
       ],
       "port": 8790

@@ -2,7 +2,9 @@
 
 GET  /                 -> C:\\Users\\salah\\CapClip (capclip.html)
 GET  /media/<file>     -> the project's render folder (read-only), e.g. /media/lf002_final.mp4
-POST /save?name=x.mp4  -> writes the CapClip export to long-form/exports/<name> (plain file name only)
+GET  /loader.js        -> longform/capclip_load.js, which loads r/cc_project.json into the open editor
+POST /save?name=x.mp4  -> writes the CapClip export to long-form/exports/<name> (plain file name only);
+                          &part=0, 1, 2... saves a large file in pieces, in order
 
 Run:  python longform/capclip_server.py <project-id> [port]
 """
@@ -28,6 +30,8 @@ class H(http.server.SimpleHTTPRequestHandler):
         if p.startswith("/media/"):
             name = Path(p[len("/media/"):]).name
             return str(MEDIA / name)
+        if p == "/loader.js":
+            return str(ROOT / "longform" / "capclip_load.js")
         return str(CAPCLIP / (Path(p.lstrip("/")).name or "capclip.html"))
 
     def do_POST(self):
@@ -39,7 +43,8 @@ class H(http.server.SimpleHTTPRequestHandler):
         n = int(self.headers.get("Content-Length", 0))
         EXPORTS.mkdir(parents=True, exist_ok=True)
         out = EXPORTS / name
-        with open(out, "wb") as f:
+        part = int((q.get("part") or ["0"])[0])   # a browser refuses one very large POST: parts 1, 2... are appended
+        with open(out, "ab" if part else "wb") as f:
             left = n
             while left:
                 chunk = self.rfile.read(min(left, 1 << 20))

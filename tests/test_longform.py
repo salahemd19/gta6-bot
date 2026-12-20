@@ -577,5 +577,28 @@ class Montage(unittest.TestCase):
         self.assertEqual(" ".join(c for _, _, c in cues), text)
         self.assertAlmostEqual(cues[-1][1], 6.0)
 
+    def test_capclip_speed_ramp_keeps_the_cut_its_length_and_its_footage(self):
+        import numpy as np
+        from longform import capclip_project as CP
+        r = CP.ramp([[0.8, 1.0], [1.7, 0.45], [9.0, 1.7], [13.7, None]], 13.7)
+        self.assertAlmostEqual(float(CP.source_at(r, 13.7, np.array([13.7]))[0]), 13.68, places=2)
+        self.assertGreater(CP.output_at(r, 13.7, 1.7), 2.5)  # slow motion: the crash ends later than in the footage
+        with self.assertRaises(ValueError):
+            CP.ramp([[5.0, 0.4], [10.0, None]], 10.0)
+
+    def test_capclip_zoom_never_shows_the_edge_of_the_picture(self):
+        from longform import capclip_project as CP
+        kf = CP.camera({"push": [1.0, 1.1, 0.5, 0.5], "punch": [[2, 1.2, 1.0, 0.0]], "hold": [[4, 7, 1.9, 0.0, 1.0]]}, None, 10.0)
+        for s, x, y in zip(kf["scale"], kf["x"], kf["y"]):
+            self.assertLessEqual(max(abs(x["v"]), abs(y["v"])), (s["v"] - 1) * 50 + 0.01)
+
+    def test_capclip_captions_keep_every_word(self):
+        from longform import capclip_project as CP
+        cues = [(0.0, 2.0, "Et chaque caisse vidée fait monter la"), (2.0, 2.3, "somme,"), (2.3, 3.0, "en haut à droite."), (4.0, 5.0, "Numéro huit :")]
+        out = CP.regroup(cues)
+        self.assertEqual(" ".join(x for _, _, x in out).replace("\u00a0", " "), " ".join(x for _, _, x in cues))
+        self.assertNotIn(out[0][2].split()[-1], CP.WEAK_END)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -171,7 +171,7 @@
    "pillar": "E",
    "format": "ranked",
    "source_idea": "missions-pilot (owner: 'Yes, build Top 8')",
-   "status": "QC_FAILED",
+   "status": "QC_PASSED",
    "history": [
     {
      "at": "2026-12-20T13:03:52+00:00",
@@ -212,6 +212,16 @@
      "at": "2026-12-20T13:14:40+00:00",
      "status": "QC_FAILED",
      "note": "{\"resolution_1920x1080\": true, \"fps_30\": true, \"audio_present\": true, \"duration_matches_timeline\": true, \"loudness_within_1.5_LU\": true, \"true_peak_ok\": true, \"no_black_over_1.5s\": true, \"chapters_valid\": true, \"real_gameplay_only\": true, \"edited_in_capclip\": false}"
+    },
+    {
+     "at": "2026-12-20T18:25:24+00:00",
+     "status": "RENDERED",
+     "note": "db\\longform\\projects\\lf003\\r\\lf003_final_capclip.mp4"
+    },
+    {
+     "at": "2026-12-20T18:25:24+00:00",
+     "status": "QC_PASSED",
+     "note": "{\"resolution_1920x1080\": true, \"fps_30\": true, \"audio_present\": true, \"duration_matches_timeline\": true, \"loudness_within_1.5_LU\": true, \"true_peak_ok\": true, \"no_black_over_1.5s\": true, \"chapters_valid\": true, \"real_gameplay_only\": true, \"edited_in_capclip\": true}"
     }
    ]
   }

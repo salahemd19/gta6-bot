@@ -127,8 +127,10 @@ FOOTAGE_NEEDED; `studio approve` refuses it. The render is an ANIMATIC (cards + 
 - Weekly research job `.github/workflows/longform-research.yml` (Mondays 05:15 UTC, `longform/collect.py`, YouTube
   Data API with the existing `YT_API_KEY` secret, capped at 1,400 units): topic saturation, competitor outliers,
   re-scored backlog, dashboard. Tested against a fake API; its first live run happens on GitHub
-- CapClip (the owner's browser-based editor in `C:\Users\salah\CapClip`) can be used for hand polish of a final; the
-  automated render stays in ffmpeg because CapClip is driven by clicks and keeps its projects in the browser
+- CapClip montage (required before any long upload), for a script with `"montage": true`: write the edit in
+  `projects/<id>/edit.json`, run `python longform/capclip_project.py <id>`, start `longform/capclip_server.py <id>`, then in
+  the editor page `m = await import('/loader.js')`, `await m.load()` (a normal editable CapClip project) and
+  `await m.exportTo('<id>_capclip.mp4')`; finally `studio finish <id> --export ../long-form/exports/<id>_capclip.mp4`
 
 **REQUIRES EXTERNAL SERVICE**
 - YouTube Data API upload (existing OAuth; Google locks API uploads private until the project audit passes)

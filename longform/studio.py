@@ -45,6 +45,16 @@ def show(x):
     print(json.dumps(x, indent=1, ensure_ascii=False, default=str))
 
 
+def after_finish(pid, res):
+    """The CapClip montage is a new render: the project leaves QC_FAILED (or an older QC_PASSED) with its own QC result."""
+    st = C.project(pid)["status"]
+    if st == "QC_PASSED":
+        C.move(pid, "EDITING", "new CapClip export")
+    if st in ("QC_PASSED", "QC_FAILED", "EDITING"):
+        C.move(pid, "RENDERED", res["file"])
+        C.move(pid, "QC_PASSED" if res["qc"]["pass"] else "QC_FAILED", json.dumps(res["qc"]["checks"]))
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="longform.studio", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("cmd")
@@ -121,7 +131,10 @@ def main(argv=None):
         ri = C.read(C.folder(a.arg) / "r" / "render.json", {})
         show(P.upload(a.arg, C.ROOT / ri.get("file", "missing.mp4"), a.i_am_the_owner))
     elif a.cmd == "finish":
-        show(R.finish_capclip(a.arg, a.export))
+        res = R.finish_capclip(a.arg, a.export)
+        if res["finished"]:
+            after_finish(a.arg, res)
+        show(res)
     elif a.cmd == "sound":
         show(P.record_sound(a.arg, a.track, a.volume, a.platform))
     elif a.cmd == "import-analytics":
