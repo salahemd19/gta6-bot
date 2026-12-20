@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T05:53+00:00",
+ "generated": "2026-12-20T18:01+00:00",
  "platforms": {
   "youtube": {
    "retention_by": {
@@ -10,11 +10,11 @@
     "length": [],
     "source_type": []
    },
-   "videos": 156,
+   "videos": 159,
    "measured_24h": 38,
    "median_24h": 148.0,
-   "median_latest_views": 369.5,
-   "median_like_rate_pct": 1.53,
+   "median_latest_views": 361.0,
+   "median_like_rate_pct": 1.52,
    "views_per_follower_median": 4.93,
    "top_share_of_views": 0.03,
    "not_collected": [
@@ -587,6 +587,30 @@
  "recent": [
   {
    "platform": "youtube",
+   "title": "GTA 6 Gameplay FR – Un parachute rate sa cible contre une tour [60FPS]",
+   "published_at": "2026-12-20T13:08:51Z",
+   "views": 3,
+   "views_24h": null,
+   "item": "vci-20261211-204734"
+  },
+  {
+   "platform": "youtube",
+   "title": "GTA 6 Gameplay FR – Il saute d'un balcon dans un cabriolet pour fuir les flics [60FPS]",
+   "published_at": "2026-12-20T13:06:10Z",
+   "views": 12,
+   "views_24h": null,
+   "item": "vci-20261211-204709"
+  },
+  {
+   "platform": "youtube",
+   "title": "GTA 6 Gameplay FR – Un ovni survole une voiture en feu [60FPS]",
+   "published_at": "2026-12-20T13:05:47Z",
+   "views": 4,
+   "views_24h": null,
+   "item": "vci-20261213-223235"
+  },
+  {
+   "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Une Porsche rouge dérape devant un train [60FPS]",
    "published_at": "2026-12-10T21:11:57Z",
    "views": 1121,
@@ -760,30 +784,6 @@
    "views": 584,
    "views_24h": 288,
    "item": "vci-20261130-084639"
-  },
-  {
-   "platform": "youtube",
-   "title": "BRAQUAGE : ÇA EXPLOSE ! 😱 GTA 6 #Shorts",
-   "published_at": "2026-11-30T19:45:39Z",
-   "views": 85,
-   "views_24h": 79,
-   "item": "vci-20261128-013722"
-  },
-  {
-   "platform": "youtube",
-   "title": "LA VOITURE FAIT UN TONNEAU 😱 GTA 6 #Shorts",
-   "published_at": "2026-11-30T18:40:33Z",
-   "views": 920,
-   "views_24h": 446,
-   "item": "vci-20261128-013508"
-  },
-  {
-   "platform": "youtube",
-   "title": "L'HÉLICO FINIT DANS LES ARBRES 😱 GTA 6 #Shorts",
-   "published_at": "2026-11-30T17:30:21Z",
-   "views": 131,
-   "views_24h": 22,
-   "item": "vci-20261127-221449"
   }
  ]
 }

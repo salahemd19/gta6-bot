@@ -1,9 +1,9 @@
 # VICECITY INTEL — Weekly report (2026-12-20)
 
 ## Youtube
-- Videos published in the last 7 days with data: 0
+- Videos published in the last 7 days with data: 3
 - Median 24 h views: no 24 h readings yet
-- Most viewed: none
+- Most viewed: GTA 6 Gameplay FR – Il saute d'un balcon dans un cabriolet pour fuir les flics [60FPS] (12)
 - Not collected: completion, rewatches
 
 ## Tiktok
