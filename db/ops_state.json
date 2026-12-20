@@ -2,7 +2,7 @@
  "jobs": {
   "approvals": {
    "failures": 0,
-   "last_ok": "2026-12-20T18:31:37+00:00",
+   "last_ok": "2026-12-20T18:34:43+00:00",
    "result": "no new decision",
    "error": null
   },
@@ -14,7 +14,7 @@
   },
   "calendar": {
    "failures": 0,
-   "last_ok": "2026-12-20T18:33:28+00:00",
+   "last_ok": "2026-12-20T18:36:09+00:00",
    "result": "youtube 5/3 today | tiktok 3/3 today",
    "error": null
   },
@@ -32,26 +32,26 @@
   },
   "reviews": {
    "failures": 0,
-   "last_ok": "2026-12-20T18:33:28+00:00",
+   "last_ok": "2026-12-20T18:36:09+00:00",
    "result": "no new verdict",
    "error": null
   },
   "post_buffer": {
    "failures": 0,
-   "last_ok": "2026-12-20T18:33:28+00:00",
+   "last_ok": "2026-12-20T18:36:10+00:00",
    "result": "scheduled nothing; confirmed nothing",
    "error": null
   },
   "verify_youtube": {
    "failures": 0,
-   "last_ok": "2026-12-20T18:33:28+00:00",
+   "last_ok": "2026-12-20T18:36:10+00:00",
    "result": "nothing to verify",
    "error": null
   },
   "monitor": {
    "failures": 0,
-   "last_ok": "2026-12-20T18:33:31+00:00",
-   "result": "2 checks; alerts: none; unexpected state changes: 0",
+   "last_ok": "2026-12-20T18:36:10+00:00",
+   "result": "0 checks; alerts: none; unexpected state changes: 0",
    "error": null
   },
   "music_trends": {
@@ -65,16 +65,15 @@
   "radar.yml": {
    "name": "Discovery radar",
    "health": "failed",
-   "age_h": 0.2,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/50662376325",
-   "recovered": "failed:50662376325"
+   "age_h": 0.3,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/50657119906",
+   "recovered": "failed:50657119906"
   },
   "engine.yml": {
    "name": "Ingest and analysis",
-   "health": "failed",
-   "age_h": 1.6,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/50614093646",
-   "recovered": "failed:50614093646"
+   "health": "ok",
+   "age_h": 1.7,
+   "url": null
   },
   "backup.yml": {
    "name": "Database backup",
@@ -85,18 +84,17 @@
   "post.yml": {
    "name": "Publisher",
    "health": "ok",
-   "age_h": 0.3,
+   "age_h": 0.4,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/50661598559"
   },
   "telegram.yml": {
    "name": "Telegram approvals",
    "health": "ok",
    "age_h": 0.1,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/50658491137"
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/50663381296"
   }
  },
  "alerts": [
-  "Workflow Discovery radar: failed",
-  "Workflow Ingest and analysis: failed"
+  "Workflow Discovery radar: failed"
  ]
 }
