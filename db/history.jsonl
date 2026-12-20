@@ -88314,3 +88314,9 @@
 {"at": "2026-12-20T20:02:09+00:00", "id": "VCI-b5c04afe06", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
 {"at": "2026-12-20T20:02:09+00:00", "id": "VCI-cae5729eb6", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
 {"at": "2026-12-20T20:02:09+00:00", "id": "VCI-720f466a5c", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
+{"at": "2026-12-20T20:14:40+00:00", "id": "VCI-c89fe9150d", "by": "pipeline", "changes": {"state": ["expired", "duplicated"]}, "note": "sync"}
+{"at": "2026-12-20T20:14:40+00:00", "id": "VCI-635dcd447a", "by": "pipeline", "changes": {"state": ["expired", "active"]}, "note": "sync"}
+{"at": "2026-12-20T20:14:40+00:00", "id": "VCI-17eacd4267", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"]}, "note": "sync"}
+{"at": "2026-12-20T20:14:40+00:00", "id": "VCI-29bf49ba61", "by": "pipeline", "changes": {"state": ["expired", "active"]}, "note": "sync"}
+{"at": "2026-12-20T20:14:40+00:00", "id": "VCI-8040887e6c", "by": "pipeline", "changes": {"state": ["expired", "active"]}, "note": "sync"}
+{"at": "2026-12-20T20:14:40+00:00", "id": "VCI-531db0a41b", "by": "pipeline", "changes": {"state": ["expired", "active"]}, "note": "sync"}
