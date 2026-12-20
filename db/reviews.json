@@ -13476,5 +13476,125 @@
    "fight_or_crime": true
   },
   "by": "Claude review, owner approved in chat 2026-12-20"
+ },
+ "VCI-a41804d8c5": {
+  "verdict": "reject",
+  "reason": "tir au sniper sur un motard et mort du joueur, violence, pas un moment partageable",
+  "by": "Cloud Claude review 2026-12-20"
+ },
+ "VCI-777ca0fc87": {
+  "verdict": "reject",
+  "reason": "camion qui se retourne sur un golf, événement mineur sans payoff clair, force < 8",
+  "by": "Cloud Claude review 2026-12-20"
+ },
+ "VCI-20c2b77b2f": {
+  "verdict": "reject",
+  "reason": "galerie, ascenseur, carte: marche et menus, aucun événement",
+  "by": "Cloud Claude review 2026-12-20"
+ },
+ "VCI-1d20ae974f": {
+  "verdict": "reject",
+  "reason": "mini-golf, rien de marquant, pas de payoff",
+  "by": "Cloud Claude review 2026-12-20"
+ },
+ "VCI-5019c760aa": {
+  "verdict": "reject",
+  "reason": "petit accrochage puis marche, événement mineur, force < 8",
+  "by": "Cloud Claude review 2026-12-20"
+ },
+ "VCI-215cca423e": {
+  "verdict": "reject",
+  "reason": "conduite sans incident en ville",
+  "by": "Cloud Claude review 2026-12-20"
+ },
+ "VCI-a114d25dc5": {
+  "verdict": "reject",
+  "reason": "carte puis personnage qui monte sur un mur, pas d'événement net",
+  "by": "Cloud Claude review 2026-12-20"
+ },
+ "VCI-36913df6c7": {
+  "verdict": "reject",
+  "reason": "tête-à-queue sur un pont puis poursuite, événement correct mais force < 8, coupure à la fin",
+  "by": "Cloud Claude review 2026-12-20"
+ },
+ "VCI-9255d81f96": {
+  "verdict": "reject",
+  "reason": "dialogue avec un habitant et voiture ouverte, pas de payoff visible, violence",
+  "by": "Cloud Claude review 2026-12-20"
+ },
+ "VCI-e5f8403282": {
+  "verdict": "reject",
+  "reason": "hélico posé sur la plage puis marche, rien de net, force < 8",
+  "by": "Cloud Claude review 2026-12-20"
+ },
+ "VCI-4e36b86c3e": {
+  "verdict": "reject",
+  "reason": "carjacking avec violence sur personne, pas de payoff véhicule clair",
+  "by": "Cloud Claude review 2026-12-20"
+ },
+ "VCI-1f000df58c": {
+  "verdict": "reject",
+  "reason": "moto puis intérieur de concession, aucun événement",
+  "by": "Cloud Claude review 2026-12-20"
+ },
+ "VCI-5b8a968a14": {
+  "verdict": "reject",
+  "reason": "voiture dans un étang, événement mineur, force < 8",
+  "by": "Cloud Claude review 2026-12-20"
+ },
+ "VCI-2e187393e6": {
+  "verdict": "reject",
+  "reason": "crash moto puis écran MORTE, mort du joueur, force < 8",
+  "by": "Cloud Claude review 2026-12-20"
+ },
+ "VCI-abbf8f1a01": {
+  "verdict": "reject",
+  "reason": "salle de sport et cinématique, pas du gameplay",
+  "by": "Cloud Claude review 2026-12-20"
+ },
+ "VCI-25cd9bb735": {
+  "verdict": "reject",
+  "reason": "moto sur autoroute sans incident",
+  "by": "Cloud Claude review 2026-12-20"
+ },
+ "VCI-0c61f04dcd": {
+  "verdict": "reject",
+  "reason": "moto puis chute et écran MORT, mort du joueur, force < 8",
+  "by": "Cloud Claude review 2026-12-20"
+ },
+ "VCI-4dce42d2aa": {
+  "verdict": "reject",
+  "reason": "cascade moto en ville puis MORT, mêlée avec des piétons, force < 8",
+  "by": "Cloud Claude review 2026-12-20"
+ },
+ "VCI-5ca3c6b745": {
+  "verdict": "reject",
+  "reason": "hydravion sur l'eau, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-20"
+ },
+ "VCI-93eb4aef6d": {
+  "verdict": "reject",
+  "reason": "hors-bord sur l'eau sans incident",
+  "by": "Cloud Claude review 2026-12-20"
+ },
+ "VCI-ab0a5c278a": {
+  "verdict": "reject",
+  "reason": "personnage qui marche dans un hôtel, cinématique, pas d'événement",
+  "by": "Cloud Claude review 2026-12-20"
+ },
+ "VCI-ec05033e4a": {
+  "verdict": "reject",
+  "reason": "showcase de voitures, aucun événement",
+  "by": "Cloud Claude review 2026-12-20"
+ },
+ "VCI-34dfde25e5": {
+  "verdict": "reject",
+  "reason": "vitrine de voitures de luxe, pas d'événement",
+  "by": "Cloud Claude review 2026-12-20"
+ },
+ "VCI-96132b16f1": {
+  "verdict": "reject",
+  "reason": "tracteur et personnage près d'une clôture, rien de net",
+  "by": "Cloud Claude review 2026-12-20"
  }
 }
