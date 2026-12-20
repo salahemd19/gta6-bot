@@ -14,6 +14,12 @@ RANK = ["awaiting", "pending", "failed", "hold", "scheduled", "rejected", "retir
 MISSING = object()
 
 
+def compact(records):
+    """One record per line, no extra spacing: db/clips.json must stay under GitHub's 100 MB file limit."""
+    one = lambda v: json.dumps(v, ensure_ascii=False, separators=(",", ":"))
+    return "{\n" + ",\n".join(f"{one(str(k))}:{one(v)}" for k, v in records.items()) + "\n}"
+
+
 def rank(v):
     return next((i for i, p in enumerate(RANK) if str(v).startswith(p)), -1)
 
@@ -57,7 +63,10 @@ def merge_text(base, ours, theirs, path):
         return "\n".join(a + [x for x in theirs.splitlines() if x not in seen]) + "\n"
     if path.endswith(".json"):
         load = lambda s: json.loads(s) if s.strip() else None
-        return json.dumps(merge(load(base), load(ours), load(theirs)), indent=1, ensure_ascii=False)
+        out = merge(load(base), load(ours), load(theirs))
+        if path.replace("\\", "/").endswith("db/clips.json") and isinstance(out, dict):
+            return compact(out)
+        return json.dumps(out, indent=1, ensure_ascii=False)
     return theirs
 
 

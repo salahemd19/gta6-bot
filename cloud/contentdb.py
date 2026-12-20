@@ -22,6 +22,9 @@ import sys
 import zipfile
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import mergedb  # noqa: E402
+
 ROOT = Path(os.environ.get("VCI_ROOT") or Path(__file__).resolve().parent.parent)
 
 STAGES = ["DISCOVERED", "AUTHENTICITY_REVIEW", "ANALYSED", "SCORED", "RIGHTS_RECORDED", "EDITORIAL_REVIEW",
@@ -57,10 +60,10 @@ def read_json(f, default):
         raise DBError(f"{f} is damaged ({e}). Restore it with git or 'contentdb.py restore'.") from e
 
 
-def write_json(f, obj):
+def write_json(f, obj, dumps=None):
     f.parent.mkdir(parents=True, exist_ok=True)
     tmp = f.with_suffix(f.suffix + ".tmp")
-    tmp.write_text(json.dumps(obj, indent=1, ensure_ascii=False), encoding="utf-8")
+    tmp.write_text(dumps(obj) if dumps else json.dumps(obj, indent=1, ensure_ascii=False), encoding="utf-8")
     os.replace(tmp, f)  # atomic: a crash never leaves a half-written database
 
 
@@ -69,7 +72,7 @@ def load():
 
 
 def save(db):
-    write_json(path("db", "clips.json"), db)
+    write_json(path("db", "clips.json"), db, mergedb.compact)
 
 
 def log_change(rec, changes, actor, note=""):

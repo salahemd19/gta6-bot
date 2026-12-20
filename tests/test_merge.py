@@ -28,6 +28,15 @@ class Merge(unittest.TestCase):
         self.assertEqual(M.merge(base, {"x": {"n": 1}}, {"x": {"hold": "h", "n": 2}}), {"x": {"n": 2}})
         self.assertEqual(M.merge_text("1\n", "1\n2\n", "1\n3\n", "a.jsonl"), "1\n2\n3\n")
 
+    def test_clip_database_stays_compact_after_a_merge(self):
+        base = {"a": {"id": "a", "n": 1}, "b": {"id": "b", "t": "é"}}
+        old = lambda o: json.dumps(o, indent=1, ensure_ascii=False)  # a job still running the previous code
+        out = M.merge_text(old(base), M.compact({**base, "c": {"id": "c"}}), old({**base, "a": {"id": "a", "n": 2}}),
+                           "db/clips.json")
+        self.assertEqual(json.loads(out), {"a": {"id": "a", "n": 2}, "b": base["b"], "c": {"id": "c"}})
+        self.assertEqual(len(out.splitlines()), 5)  # one record per line
+        self.assertEqual(json.loads(M.compact({})), {})
+
     def test_real_git_race_is_resolved_without_losing_data(self):
         with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as d:
             d = Path(d)
