@@ -13414,5 +13414,67 @@
    "fight_or_crime": true
   },
   "by": "Cloud Claude review 2026-12-14"
+ },
+ "VCI-780a4cd252": {
+  "verdict": "keep",
+  "category": "VIRAL MOMENTS & CHAOS",
+  "action_fr": "Six étoiles au compteur : en plein échange de tirs avec l'armée, son blindé finit détruit.",
+  "hooks_fr": [
+   "SURVIVRE À 6 ÉTOILES",
+   "ILS ENVOIENT LES BLINDÉS",
+   "IL TIENT COMBIEN DE TEMPS ?"
+  ],
+  "strength": 8,
+  "window": [
+   0,
+   21.9
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 17.3,
+  "title_fr": "Il affronte l'armée en blindé à 6 étoiles",
+  "risk": {
+   "weapons": true,
+   "gunfire": true,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": true,
+   "fight_or_crime": true
+  },
+  "by": "Claude review, owner approved in chat 2026-12-20"
+ },
+ "VCI-099136a665": {
+  "verdict": "keep",
+  "category": "RACING & VEHICLES",
+  "action_fr": "Recherché à 3 étoiles, il saute de son hélico en pleine nuit, ouvre son parachute et rate l'atterrissage.",
+  "hooks_fr": [
+   "SEMER 3 ÉTOILES",
+   "IL SAUTE DE L'HÉLICO",
+   "PRESQUE ARRIVÉ…"
+  ],
+  "strength": 8,
+  "window": [
+   3,
+   31.4
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "game",
+  "focus_x": 0.5,
+  "impact_s": 26.9,
+  "title_fr": "Il fuit 3 étoiles en hélico, puis saute",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": true
+  },
+  "by": "Claude review, owner approved in chat 2026-12-20"
  }
 }
