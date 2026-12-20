@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T13:08+00:00",
+ "generated": "2026-12-20T13:15+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -10,20 +10,28 @@
      "cap": 3,
      "slots": [
       {
-       "local": "19:20",
-       "utc": "2026-12-20T19:20+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "local": "13:06",
+       "utc": "2026-12-20T13:06+00:00",
+       "window": "fixed",
+       "id": "vci-20261211-204709",
+       "status": "posted",
+       "title": "GTA 6 Gameplay FR – Il saute d'un balcon dans un cabriolet pour fuir les flics [60FPS]"
       },
       {
-       "local": "21:05",
-       "utc": "2026-12-20T21:05+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "local": "13:06",
+       "utc": "2026-12-20T13:06+00:00",
+       "window": "fixed",
+       "id": "vci-20261213-223235",
+       "status": "posted",
+       "title": "GTA 6 Gameplay FR – Un ovni survole une voiture en feu"
+      },
+      {
+       "local": "13:09",
+       "utc": "2026-12-20T13:09+00:00",
+       "window": "fixed",
+       "id": "vci-20261211-204734",
+       "status": "posted",
+       "title": "GTA 6 Gameplay FR – Un parachute rate sa cible contre une tour [60FPS]"
       }
      ]
     },
@@ -90,8 +98,8 @@
    ],
    "target": 21,
    "cap": 3,
-   "filled_today": 0,
-   "empty_next_days": 8
+   "filled_today": 3,
+   "empty_next_days": 6
   },
   "tiktok": {
    "days": [
@@ -99,6 +107,14 @@
      "date": "2026-12-20",
      "cap": 3,
      "slots": [
+      {
+       "local": "13:06",
+       "utc": "2026-12-20T13:06+00:00",
+       "window": "fixed",
+       "id": "vci-20261213-223235",
+       "status": "posted",
+       "title": "GTA 6 Gameplay FR – Un ovni survole une voiture en feu"
+      },
       {
        "local": "19:20",
        "utc": "2026-12-20T19:20+00:00",
@@ -180,7 +196,7 @@
    ],
    "target": 21,
    "cap": 3,
-   "filled_today": 0,
+   "filled_today": 1,
    "empty_next_days": 8
   }
  },
