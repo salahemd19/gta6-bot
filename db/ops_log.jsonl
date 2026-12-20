@@ -1671,3 +1671,13 @@
 {"at": "2026-12-20T08:58:31+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
 {"at": "2026-12-20T08:59:33+00:00", "job": "produce", "result": "error (attempt 1/1)", "detail": "RuntimeError: vci-20261220-085836 failed quality control"}
 {"at": "2026-12-20T08:59:35+00:00", "job": "recovery", "result": "ok", "detail": "radar.yml was failed; started again"}
+{"at": "2026-12-20T09:50:24+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-12-20T09:52:34+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
+{"at": "2026-12-20T09:52:34+00:00", "job": "calendar", "result": "ok", "detail": "youtube 0/3 today | tiktok 0/3 today"}
+{"at": "2026-12-20T09:52:34+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled nothing; confirmed ['vci-20261211-204709 youtube reminder sent to the phone, waiting for the owner to publish', 'vci-20261211-204734 youtube reminder sent to the phone, waiting for the owner to publish', 'vci-20261213-223235 youtube reminder sent to the phone, waiting for the owner to publ"}
+{"at": "2026-12-20T09:52:34+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
+{"at": "2026-12-20T09:52:36+00:00", "job": "analytics_collect", "result": "ok", "detail": "99 YouTube readings; 4 new retention readings (TikTok needs a CSV import)"}
+{"at": "2026-12-20T09:52:37+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
+{"at": "2026-12-20T09:53:38+00:00", "job": "produce", "result": "error (attempt 1/1)", "detail": "RuntimeError: vci-20261220-095241 failed quality control"}
+{"at": "2026-12-20T09:53:39+00:00", "job": "recovery", "result": "ok", "detail": "radar.yml was failed; started again"}
+{"at": "2026-12-20T09:53:40+00:00", "job": "recovery", "result": "ok", "detail": "engine.yml was failed; started again"}
