@@ -14181,5 +14181,151 @@
   "verdict": "reject",
   "reason": "Accident de jeep sur autoroute mais la fenêtre utile est courte et peu lisible, score 7 max.",
   "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-12e3384399": {
+  "verdict": "reject",
+  "reason": "Tir sur une voiture qui brûle puis trajet, armes et gunfire, pas d'événement net.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-efed3efb94": {
+  "verdict": "reject",
+  "reason": "Voiture écrasée dans une casse, mission de défi, pas de payoff clair.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-3e5f0713e2": {
+  "verdict": "reject",
+  "reason": "Marche dans le marais, cause de l'explosion non visible.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-0b83906a91": {
+  "verdict": "reject",
+  "reason": "Conduite sans incident.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-75dab64895": {
+  "verdict": "reject",
+  "reason": "Conduite en ville sans incident.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-6f86c418ce": {
+  "verdict": "reject",
+  "reason": "Moto sur l'autoroute, rien ne se passe.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-bcb2bd0185": {
+  "verdict": "keep",
+  "action_fr": "Une voiture grise saute d'une rampe, se retourne en l'air et atterrit sur le toit devant une passante.",
+  "hooks_fr": [
+   "LA RAMPE, ELLE L'ENVOIE OÙ ?",
+   "ELLE ATTERRIT COMMENT, CETTE VOITURE ?",
+   "QUI A TESTÉ CETTE RAMPE EN VOITURE ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   6.0,
+   19.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 12.5,
+  "title_fr": "Une voiture se retourne après une rampe",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-50e4e1c38a": {
+  "verdict": "reject",
+  "reason": "Piéton renversé, événement mineur et violence sur personne.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-f3e06c5e19": {
+  "verdict": "reject",
+  "reason": "Scène de plage avec contenu sexualisé.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-78309e3c06": {
+  "verdict": "reject",
+  "reason": "Escalade de toits, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-f0c6185835": {
+  "verdict": "reject",
+  "reason": "Escalade de toits, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-471f035d8e": {
+  "verdict": "reject",
+  "reason": "Escalade de toits, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-6bb90f96e8": {
+  "verdict": "reject",
+  "reason": "Piétons renversés, violence sur personne, événement mineur.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-62e0854354": {
+  "verdict": "reject",
+  "reason": "Fusillade dans un hôpital, armes et violence.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-31bd8138ca": {
+  "verdict": "reject",
+  "reason": "Nuit, chute et écran de mort, rien de clair.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-740d9c72bd": {
+  "verdict": "reject",
+  "reason": "Parachute au-dessus de la ville, scenery seulement.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-420c2e5b9d": {
+  "verdict": "reject",
+  "reason": "Fusillade avec police sur un ranch puis écran de mort, armes.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-99931c5290": {
+  "verdict": "reject",
+  "reason": "Intérieur sombre puis carte, menu.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-40fd21d9a5": {
+  "verdict": "reject",
+  "reason": "Poursuite de camion blindé à moto, armes et personnes visées, pas de payoff net.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-4619cb2044": {
+  "verdict": "reject",
+  "reason": "Course dans un champ en feu, pas de payoff net.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-407afa3e21": {
+  "verdict": "reject",
+  "reason": "Cinématique d'histoire dans un bus.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-fbbf7cd1fe": {
+  "verdict": "reject",
+  "reason": "Scène de piscine à contenu sexualisé.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-7dae623a29": {
+  "verdict": "reject",
+  "reason": "Moto garée et camion, aucun événement.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-35ea36fe01": {
+  "verdict": "reject",
+  "reason": "Cinématique de dialogue, graffiti, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-21"
  }
 }
