@@ -92270,3 +92270,17 @@
 {"at": "2026-12-21T21:40:14+00:00", "id": "VCI-6a5b3fb8a4", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 6.52], "suggested_hook": ["", "ILS ONT FAIT ÇA SUR GTA 6"], "suggested_title": ["", "Ils ont fait ça sur gta 6 😱 (@juliettearz)"]}, "note": "sync"}
 {"at": "2026-12-21T21:40:14+00:00", "id": "VCI-a7c7a7952c", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
 {"at": "2026-12-21T21:40:14+00:00", "id": "VCI-4a22c991ed", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
+{"at": "2026-12-21T21:32:37+00:00", "id": "VCI-8948d7a9dc", "by": "owner", "changes": {"manual_state": [null, true]}, "note": "owner ordered scheduling in chat 2026-12-21 (previews sent for two; third chosen to complete the three asked)"}
+{"at": "2026-12-21T21:32:37+00:00", "id": "VCI-7e691e132b", "by": "owner", "changes": {"manual_state": [null, true]}, "note": "owner ordered scheduling in chat 2026-12-21 (previews sent for two; third chosen to complete the three asked)"}
+{"at": "2026-12-21T21:32:37+00:00", "id": "VCI-6d239b64d0", "by": "owner", "changes": {"manual_state": [null, true]}, "note": "owner ordered scheduling in chat 2026-12-21 (previews sent for two; third chosen to complete the three asked)"}
+{"at": "2026-12-21T21:32:40+00:00", "id": "VCI-8948d7a9dc", "by": "review", "changes": {"authenticity": ["unchecked", "verified_by_review"], "authenticity_evidence": [[], ["Frame sheet reviewed 2026-12-21"]]}, "note": "kept after frame review"}
+{"at": "2026-12-21T21:32:47+00:00", "id": "VCI-7e691e132b", "by": "review", "changes": {"authenticity": ["unchecked", "verified_by_review"], "authenticity_evidence": [[], ["Frame sheet reviewed 2026-12-21"]]}, "note": "kept after frame review"}
+{"at": "2026-12-21T21:32:54+00:00", "id": "VCI-6d239b64d0", "by": "review", "changes": {"authenticity": ["unchecked", "verified_by_review"], "authenticity_evidence": [[], ["Frame sheet reviewed 2026-12-21"]]}, "note": "kept after frame review"}
+{"at": "2026-12-21T21:33:00+00:00", "id": "VCI-7e691e132b", "by": "review", "changes": {"viral_potential": [7.55, 7.6]}, "note": "sync"}
+{"at": "2026-12-21T21:33:00+00:00", "id": "VCI-d578e3155c", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T21:33:23+00:00", "id": "VCI-8948d7a9dc", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2026-12-21T21:33:23+00:00", "id": "VCI-8948d7a9dc", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}
+{"at": "2026-12-21T21:33:45+00:00", "id": "VCI-7e691e132b", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2026-12-21T21:33:45+00:00", "id": "VCI-7e691e132b", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}
+{"at": "2026-12-21T21:34:08+00:00", "id": "VCI-6d239b64d0", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2026-12-21T21:34:09+00:00", "id": "VCI-6d239b64d0", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}

@@ -14655,5 +14655,98 @@
    "fight_or_crime": false
   },
   "by": "Claude review, owner approved in chat 2026-12-21"
+ },
+ "VCI-8948d7a9dc": {
+  "verdict": "keep",
+  "category": "MAP & SECRET DISCOVERIES",
+  "action_fr": "Il fonce à moto vers ce qu'il croit être un tremplin secret… et finit dans le mur du garage.",
+  "hooks_fr": [
+   "TREMPLIN SECRET DANS GTA 6 ?",
+   "AH.",
+   "CE N'ÉTAIT PAS UN TREMPLIN"
+  ],
+  "strength": 7,
+  "window": [
+   0,
+   17.2
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 8.0,
+  "title_fr": "Il teste un tremplin secret à moto et finit dans le mur",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": true,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Claude review, owner approved in chat 2026-12-21"
+ },
+ "VCI-7e691e132b": {
+  "verdict": "keep",
+  "category": "RACING & VEHICLES",
+  "action_fr": "Il personnalise sa voiture toute neuve, se fait rechercher, le garage se ferme devant lui et le moteur finit détruit.",
+  "hooks_fr": [
+   "VOITURE TOUTE NEUVE",
+   "RECHERCHÉ ? GARAGE FERMÉ",
+   "MOTEUR DÉTRUIT"
+  ],
+  "strength": 7,
+  "window": [
+   2.9,
+   24.2
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "game",
+  "focus_x": 0.5,
+  "impact_s": 11.0,
+  "title_fr": "Il détruit sa voiture toute neuve en sortant du garage",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": true
+  },
+  "by": "Claude review, owner approved in chat 2026-12-21"
+ },
+ "VCI-6d239b64d0": {
+  "verdict": "keep",
+  "category": "VIRAL MOMENTS & CHAOS",
+  "action_fr": "Elle saute d'une tour en parachute, rate le checkpoint et s'écrase sur le coin d'un toit.",
+  "hooks_fr": [
+   "SAUT EN PARACHUTE DEPUIS UNE TOUR",
+   "CHECKPOINT RATÉ…",
+   "LE PARACHUTE ?!"
+  ],
+  "strength": 7,
+  "window": [
+   0,
+   16.9
+  ],
+  "clean": true,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 12.0,
+  "title_fr": "Elle saute d'une tour en parachute et s'écrase sur un toit",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Claude review, owner approved in chat 2026-12-21"
  }
 }
