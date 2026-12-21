@@ -92071,3 +92071,12 @@
 {"at": "2026-12-21T19:42:52+00:00", "id": "VCI-70ec02ca7c", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
 {"at": "2026-12-21T19:43:09+00:00", "id": "VCI-e05c7def7c", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
 {"at": "2026-12-21T19:43:09+00:00", "id": "VCI-e05c7def7c", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}
+{"at": "2026-12-21T20:17:57+00:00", "id": "VCI-46a6f759dd", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T20:17:57+00:00", "id": "VCI-e0479dbc89", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T20:17:57+00:00", "id": "VCI-e834d40a22", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T20:17:57+00:00", "id": "VCI-ec0acdad82", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T20:17:57+00:00", "id": "VCI-9ecb7c7fae", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T20:17:57+00:00", "id": "VCI-f9b815c0af", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T20:17:57+00:00", "id": "VCI-f1cf20a67a", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T20:17:57+00:00", "id": "VCI-e9be8e440f", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T20:17:57+00:00", "id": "VCI-5c651015f8", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
