@@ -117,7 +117,7 @@ def camera(e, r, dur):
 
 
 # ---------- captions ----------
-WEAK_END = {"et", "ou", "de", "des", "du", "la", "le", "les", "un", "une", "en", "à", "sa", "son", "sans", "sur", "dans", "se", "il", "pas", "pour", "que", "trop"}
+WEAK_END = {"et", "ou", "de", "des", "du", "la", "le", "les", "un", "une", "en", "à", "sa", "son", "sans", "sur", "dans", "se", "il", "pas", "pour", "que", "trop", "est", "on", "notre", "votre", "qui"}
 
 
 def size(words):
@@ -151,8 +151,8 @@ def regroup(cues, limit=27):
                 d = (b - a) * (len(w) + 1) / n
                 words.append([t, t + d, w]); t += d
         glued = []
-        for w in words:  # French spacing: never start a chunk with ":" or "?"
-            if glued and re.fullmatch(r"[:?!;]", w[2]):
+        for w in words:  # never start a chunk with ":", "?" or the 6 of "GTA 6"
+            if glued and re.fullmatch(r"[:?!;]|\d+", w[2]):
                 glued[-1][1], glued[-1][2] = w[1], glued[-1][2] + "\u00a0" + w[2]
             else:
                 glued.append(w)

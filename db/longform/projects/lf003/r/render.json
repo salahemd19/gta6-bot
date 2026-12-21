@@ -1,12 +1,12 @@
 {
  "id": "lf003",
- "at": "2026-12-20T13:14:28+00:00",
+ "at": "2026-12-21T20:18:51+00:00",
  "file": "db\\longform\\projects\\lf003\\r\\lf003_final_capclip.mp4",
  "animatic": false,
  "montage": true,
  "duration_s": 187.7,
  "voice_sources": [
-  "pocket"
+  "voxcpm"
  ],
  "captions": "script, estimated timing+whisper+script",
  "music_bed": "Fire In The Sky - Alex Jones / Xander Jones",
@@ -22,7 +22,7 @@
    "start": 0.0,
    "dur": 10.5,
    "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b01.wav",
-   "source": "pocket",
+   "source": "voxcpm",
    "voice_at": 0.3
   },
   {
@@ -30,7 +30,7 @@
    "start": 10.5,
    "dur": 9.3,
    "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b02.wav",
-   "source": "pocket",
+   "source": "voxcpm",
    "voice_at": 10.7
   },
   {
@@ -38,7 +38,7 @@
    "start": 19.8,
    "dur": 6.3,
    "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b03.wav",
-   "source": "pocket",
+   "source": "voxcpm",
    "voice_at": 20.2
   },
   {
@@ -46,7 +46,7 @@
    "start": 26.1,
    "dur": 9.7,
    "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b04.wav",
-   "source": "pocket",
+   "source": "voxcpm",
    "voice_at": 26.4
   },
   {
@@ -54,15 +54,15 @@
    "start": 35.8,
    "dur": 6.8,
    "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b05.wav",
-   "source": "pocket",
-   "voice_at": 36.1
+   "source": "voxcpm",
+   "voice_at": 35.95
   },
   {
    "beat": 6,
    "start": 42.6,
    "dur": 13.7,
    "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b06.wav",
-   "source": "pocket",
+   "source": "voxcpm",
    "voice_at": 45.2
   },
   {
@@ -70,7 +70,7 @@
    "start": 56.3,
    "dur": 6.2,
    "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b07.wav",
-   "source": "pocket",
+   "source": "voxcpm",
    "voice_at": 56.6
   },
   {
@@ -78,7 +78,7 @@
    "start": 62.5,
    "dur": 11.5,
    "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b08.wav",
-   "source": "pocket",
+   "source": "voxcpm",
    "voice_at": 62.5
   },
   {
@@ -86,7 +86,7 @@
    "start": 74.0,
    "dur": 9.0,
    "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b09.wav",
-   "source": "pocket",
+   "source": "voxcpm",
    "voice_at": 74.2
   },
   {
@@ -94,7 +94,7 @@
    "start": 83.0,
    "dur": 9.3,
    "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b10.wav",
-   "source": "pocket",
+   "source": "voxcpm",
    "voice_at": 84.6
   },
   {
@@ -102,7 +102,7 @@
    "start": 92.3,
    "dur": 6.7,
    "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b11.wav",
-   "source": "pocket",
+   "source": "voxcpm",
    "voice_at": 92.6
   },
   {
@@ -110,7 +110,7 @@
    "start": 99.0,
    "dur": 14.0,
    "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b12.wav",
-   "source": "pocket",
+   "source": "voxcpm",
    "voice_at": 99.2
   },
   {
@@ -118,7 +118,7 @@
    "start": 113.0,
    "dur": 7.0,
    "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b13.wav",
-   "source": "pocket",
+   "source": "voxcpm",
    "voice_at": 113.3
   },
   {
@@ -126,7 +126,7 @@
    "start": 120.0,
    "dur": 11.4,
    "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b14.wav",
-   "source": "pocket",
+   "source": "voxcpm",
    "voice_at": 121.9
   },
   {
@@ -134,7 +134,7 @@
    "start": 131.4,
    "dur": 12.2,
    "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b15.wav",
-   "source": "pocket",
+   "source": "voxcpm",
    "voice_at": 134.3
   },
   {
@@ -142,7 +142,7 @@
    "start": 143.6,
    "dur": 13.5,
    "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b16.wav",
-   "source": "pocket",
+   "source": "voxcpm",
    "voice_at": 144.2
   },
   {
@@ -150,7 +150,7 @@
    "start": 157.1,
    "dur": 7.6,
    "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b17.wav",
-   "source": "pocket",
+   "source": "voxcpm",
    "voice_at": 157.4
   },
   {
@@ -158,7 +158,7 @@
    "start": 164.7,
    "dur": 10.4,
    "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b18.wav",
-   "source": "pocket",
+   "source": "voxcpm",
    "voice_at": 172.0
   },
   {
@@ -166,7 +166,7 @@
    "start": 175.1,
    "dur": 12.5,
    "voice": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\gta6-longform\\db\\longform\\projects\\lf003\\r\\vo\\b19.wav",
-   "source": "pocket",
+   "source": "voxcpm",
    "voice_at": 175.4
   }
  ],
@@ -212,73 +212,73 @@
    "title": "La mission absente"
   }
  ],
- "game_lines_subtitled": 11,
+ "game_lines_subtitled": 13,
  "yt_chapters": {
   "valid": true,
   "chapters": [
    {
     "start": 0.0,
     "label": "0:00",
-    "draft_title": "Qu'on Mission Vues",
-    "seconds": 20.2
+    "draft_title": "Rouge Gardez Vues",
+    "seconds": 35.95
    },
    {
-    "start": 20.2,
-    "label": "0:20",
-    "draft_title": "Rouge Citerne Gardez",
-    "seconds": 15.9
-   },
-   {
-    "start": 36.1,
-    "label": "0:36",
-    "draft_title": "Police Sept Semer",
-    "seconds": 20.5
+    "start": 35.95,
+    "label": "0:35",
+    "draft_title": "Police Soit Ferm",
+    "seconds": 20.65
    },
    {
     "start": 56.6,
     "label": "0:56",
-    "draft_title": "Trois Dreams Couverte",
+    "draft_title": "Marine Droite Regardez",
     "seconds": 17.6
    },
    {
     "start": 74.2,
     "label": "1:14",
-    "draft_title": "Cinq Braquage Diner",
+    "draft_title": "Cinq Resto Braque",
     "seconds": 10.4
    },
    {
     "start": 84.6,
     "label": "1:24",
-    "draft_title": "Vous Deux L'un",
-    "seconds": 28.7
+    "draft_title": "Vide Parl Minute",
+    "seconds": 14.6
+   },
+   {
+    "start": 99.2,
+    "label": "1:39",
+    "draft_title": "L'un Fusillade Coup",
+    "seconds": 14.1
    },
    {
     "start": 113.3,
     "label": "1:53",
-    "draft_title": "Trois Pital Crite",
+    "draft_title": "Discharge Vise Time",
     "seconds": 21.0
    },
    {
     "start": 134.3,
     "label": "2:14",
-    "draft_title": "Dans Camp Tireuse",
+    "draft_title": "Dans Plus Marais",
     "seconds": 23.1
    },
    {
     "start": 157.4,
     "label": "2:37",
-    "draft_title": "Tire Lucia Terre",
+    "draft_title": "Trap Tire Jason",
     "seconds": 14.6
    },
    {
     "start": 172.0,
     "label": "2:52",
-    "draft_title": "Revue Passe Plus",
-    "seconds": 13.08
+    "draft_title": "Tendance Trop Pour",
+    "seconds": 11.68
    }
   ]
  },
  "edited_in": "capclip",
- "capclip_export": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\long-form\\exports\\lf003_capclip.mp4",
- "capclip_at": "2026-12-20T18:24:55+00:00"
+ "capclip_export": "C:\\Users\\salah\\Desktop\\VICECITY-INTEL\\long-form\\exports\\lf003_capclip_v2.mp4",
+ "capclip_at": "2026-12-21T20:25:35+00:00"
 }

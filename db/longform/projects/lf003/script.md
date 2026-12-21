@@ -8,7 +8,7 @@ Pillar E - Story, characters & deep analysis | format: ranked | band: compact | 
 
 ## Hooks (yt-script / hookscore.py)
 
-- **A** [39 WEAK, The Stack] <- chosen: Une mission de GTA 6 fait plus de quatre fois les vues qu'on attendrait. Elle est numéro un. Attention : spoilers des chapitres un et deux.
+- **A** [33 WEAK, The Stack] <- chosen: Il y a une mission de GTA 6 qui fait plus de quatre fois les vues qu'on attendrait. Et c'est notre numéro un ! Par contre, attention : spoilers des chapitres un et deux.
 - **B** [40 WEAK, The Stack]: Huit missions de GTA 6, un chiffre pour les départager : les vues. La première fait plus de quatre fois son score attendu.
 - **C** [41 WEAK, The Stack]: Dans GTA 6, Jason est à terre et Lucia tire. Cette mission fait plus de quatre fois les vues attendues. Spoilers.
 
@@ -34,14 +34,14 @@ Pillar E - Story, characters & deep analysis | format: ranked | band: compact | 
 [ON SCREEN: Muscle car drift, airboat at low sun, hangar gunfight]
 [TEXT: SPOILERS]  [MUSIC: tension-low]
 
-Une mission de GTA 6 fait plus de quatre fois les vues qu'on attendrait. Elle est numéro un. Attention : spoilers des chapitres un et deux.
+Il y a une mission de GTA 6 qui fait plus de quatre fois les vues qu'on attendrait. Et c'est notre numéro un ! Par contre, attention : spoilers des chapitres un et deux.
 
 ### 00:10 - beat 2 (rule) - La règle du classement
 
 [ON SCREEN: Diner robbery, ambulance leaving, swamp camp]
 [TEXT: ]  [MUSIC: tension-low]
 
-La règle : les vues d'une série de vidéos, corrigées selon la place de chaque mission dans l'histoire. Et seulement des scènes qu'on peut montrer.
+La règle ? On prend les vues d'une série de vidéos, et on corrige selon la place de la mission dans l'histoire. Et seulement des scènes qu'on peut montrer.
 
 ### 00:20 - beat 3 (mission) - 8. Clear Skies
 
@@ -55,77 +55,77 @@ Numéro huit : Clear Skies. Un sac rouge, un aérodrome, et des motards armés.
 [ON SCREEN: Focus aiming turns the tanker trailer red, then the gunfight]
 [TEXT: ]  [MUSIC: chase]
 
-Pendant la visée, la citerne passe en rouge. Gardez ce détail pour le numéro trois.
+Regardez la citerne : quand on vise, elle passe en rouge. Gardez ça en tête pour le numéro trois.
 
 ### 00:36 - beat 5 (mission) - 7. Unwanted Attention
 
 [ON SCREEN: Hotwire prompt, red muscle car among tow trucks]
 [TEXT: ]  [MUSIC: chase]
 
-Numéro sept : Unwanted Attention. Une voiture à démarrer aux fils, dans la fourrière de la police.
+Numéro sept : Unwanted Attention. Là, il faut démarrer une voiture aux fils, en pleine fourrière de la police !
 
 ### 00:43 - beat 6 (mission) - 7. Unwanted Attention
 
 [ON SCREEN: Through the gate, 'Crime reported', 'Lose the cops']
 [TEXT: ]  [MUSIC: chase]
 
-Le portail était fermé. Pour semer la police, il faut se cacher, ou sortir de la zone de recherche.
+Et le portail ? Il était fermé. Maintenant, pour semer la police, soit on se cache, soit on sort de la zone de recherche.
 
 ### 00:56 - beat 7 (mission) - 6. Island Dreams
 
 [ON SCREEN: Scuba dive along the reef]
 [TEXT: ]  [MUSIC: chase]
 
-Numéro six : Island Dreams. Une plongée, sans un coup de feu.
+Numéro six : Island Dreams. Une plongée, et pas un seul coup de feu.
 
 ### 01:02 - beat 8 (mission) - 6. Island Dreams
 
 [ON SCREEN: 'Underwater Discoveries 1/33', then the wreck]
 [TEXT: ]  [MUSIC: chase]
 
-À droite : une découverte sous-marine, sur trente-trois.
+Regardez à droite : une découverte sous-marine, sur trente-trois.
 
 ### 01:14 - beat 9 (mission) - 5. Breakfast Run
 
 [ON SCREEN: Two masked robbers enter the diner]
 [TEXT: ]  [MUSIC: chase]
 
-Numéro cinq : Breakfast Run. Un braquage de diner.
+Numéro cinq : Breakfast Run. Cette fois, on braque un resto !
 
 ### 01:23 - beat 10 (mission) - 5. Breakfast Run
 
 [ON SCREEN: On-screen countdown; the till; the total climbs]
 [TEXT: ]  [MUSIC: chase]
 
-Une minute au chrono. Et chaque caisse vidée fait monter la somme, en haut à droite.
+Il y a une minute au chrono. Et chaque caisse qu'on vide fait monter la somme, en haut à droite.
 
 ### 01:32 - beat 11 (mission) - 4. Checking Out
 
 [ON SCREEN: Lucia drops behind the counter; blue lights outside]
 [TEXT: ]  [MUSIC: chase]
 
-Numéro quatre : Checking Out. Un motel, la nuit. Quelqu'un a parlé.
+Numéro quatre : Checking Out. Un motel, la nuit. Et quelqu'un a parlé.
 
 ### 01:39 - beat 12 (mission) - 4. Checking Out
 
 [ON SCREEN: Character switch in the middle of the gunfight, then the parking lot]
 [TEXT: ]  [MUSIC: chase]
 
-Ils sont deux dans la pièce. Et vous pouvez passer de l'un à l'autre, en pleine fusillade.
+Et là, ils sont deux dans la pièce. Du coup, vous pouvez passer de l'un à l'autre, en pleine fusillade !
 
 ### 01:53 - beat 13 (mission) - 3. Discharge Time
 
 [ON SCREEN: Ambulance doors open, police car behind]
 [TEXT: ]  [MUSIC: chase]
 
-Numéro trois : Discharge Time. Jason quitte l'hôpital. En blouse, et en ambulance.
+Numéro trois : Discharge Time. Jason quitte l'hôpital. En blouse, et en ambulance !
 
 ### 02:00 - beat 14 (mission) - 3. Discharge Time
 
 [ON SCREEN: Tooltip: combat focus shows vulnerable areas on vehicles]
 [TEXT: ]  [MUSIC: chase]
 
-Voilà l'explication du numéro huit, écrite à l'écran. En visant, le focus montre les points faibles des véhicules.
+Et voilà l'explication du numéro huit, écrite à l'écran : quand on vise, le focus montre les points faibles des véhicules.
 
 ### 02:11 - beat 15 (mission) - 2. Swamped
 
@@ -139,31 +139,31 @@ Numéro deux : Swamped. Un camp dans les marais, et une tireuse en embuscade.
 [ON SCREEN: Airboat wake, helicopter over the mangroves, skyline]
 [TEXT: ]  [MUSIC: chase]
 
-Plus loin dans la mission, le calme revient. Un hydroglisseur, un hélicoptère, et la ville à l'horizon.
+Plus loin dans la mission, tout se calme. Un hydroglisseur, un hélicoptère, et la ville à l'horizon.
 
 ### 02:37 - beat 17 (mission) - 1. Tourist Trap
 
 [ON SCREEN: Lucia shoots through the dark office over the desk]
 [TEXT: ]  [MUSIC: chase]
 
-Numéro un : Tourist Trap. Jason est à terre. C'est Lucia qui tire.
+Numéro un : Tourist Trap. Jason est au sol. Et c'est Lucia qui tire !
 
 ### 02:45 - beat 18 (mission) - 1. Tourist Trap
 
 [ON SCREEN: Lucia kneels by Jason: 'How bad is it?' 'Bad enough.']
 [TEXT: ]  [MUSIC: chase]
 
-Quatre fois et demie sa tendance.
+Quatre fois et demie la tendance !
 
 ### 02:55 - beat 19 (outro) - La mission absente
 
 [ON SCREEN: Diner, red car, then the airboat disappears toward the horizon]
 [TEXT: ]  [MUSIC: tension-low]
 
-Une seule mission la dépasse dans notre calcul : Pipework. Sa scène la plus revue est trop explicite pour être montrée ici. Et votre numéro un, c'est laquelle ?
+Une seule mission la dépasse dans notre calcul : Pipework. Mais sa scène la plus revue est trop explicite pour être montrée ici. Et vous, votre numéro un, c'est laquelle ?
 
 ## Checks
 
-- spoken words: 315 -> 02:06 of narration at 150 wpm; planned cut 03:08
+- spoken words: 352 -> 02:21 of narration at 150 wpm; planned cut 03:08
 - validation: OK
 - open [RESULT] slots: 0 (cannot be approved until filled from capture)

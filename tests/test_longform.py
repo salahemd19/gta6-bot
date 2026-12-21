@@ -287,8 +287,8 @@ class RenderPieces(Sandbox):
             self.assertEqual([r["source"] for r in rows], ["chatterbox", "kokoro", "piper (draft voice)"])
             self.assertEqual(calls[:3], [("chatterbox", 3), ("kokoro", 2), ("piper", 1)])
             calls.clear()
-            N.voice_beats("t1")  # human voices are reused; only the draft beat is tried again from the top
-            self.assertEqual(calls[0], ("chatterbox", 1))
+            N.voice_beats("t1")  # the first-choice voice is reused; every fallback beat is tried again: one video, one voice
+            self.assertEqual(calls[0], ("chatterbox", 2))
 
     def test_english_only_engines_never_read_another_language(self):
         from longform import narrate as N
@@ -317,6 +317,25 @@ class RenderPieces(Sandbox):
         from longform import narrate as N
         with mock.patch.object(N, "POCKET_PY", self.tmp / "missing.exe"):
             self.assertEqual(N._pocket([("Bonjour.", self.tmp / "b01_raw.wav")], self.tmp, "fr"), set())
+
+    def test_voxcpm_without_its_environment_voices_nothing(self):
+        from longform import narrate as N
+        with mock.patch.object(N, "VOXCPM_PY", self.tmp / "missing.exe"):
+            self.assertEqual(N._voxcpm([("Bonjour.", self.tmp / "b01_raw.wav")], self.tmp, "fr"), set())
+
+    def test_a_take_with_stray_or_missing_words_scores_lower(self):
+        from longform import narrate as N
+        text = "Numéro sept : la voiture était fermée, sur GTA 6."
+        good = N.take_score(text, "Numero 7, la voiture etait fermée sur GTA VI", 3.5)
+        self.assertGreater(good, 0.97)  # digits, accents and the game's spelling are not mistakes
+        self.assertLess(N.take_score(text, "Dima l'îme numéro 7, la voiture était fermée sur GTA 6", 3.5), good)
+        self.assertLess(N.take_score(text, "Numéro 7, la voiture", 3.5), 0.8)
+        self.assertLess(N.take_score(text, "Numéro 7, la voiture était fermée sur GTA 6", 30), good)  # a ramble
+
+    def test_finish_limits_peaks_before_the_resample(self):
+        a = R.finish_audio({"loudness_i": -14, "loudness_tp": -1.5})
+        self.assertLess(a.index("loudnorm"), a.index("alimiter=limit=0.7499"))
+        self.assertLess(a.index("alimiter"), a.index("aresample=48000"))
 
     def test_azure_without_a_key_voices_nothing(self):
         from longform import narrate as N

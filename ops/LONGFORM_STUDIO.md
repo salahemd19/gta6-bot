@@ -164,6 +164,15 @@ FOOTAGE_NEEDED; `studio approve` refuses it. The render is an ANIMATIC (cards + 
 - Final render: `lf001_animatic.mp4`, 4:28, 1920x1080 30 fps, -14.4 LUFS, -1.5 dBTP, whisper captions, QC 8/8,
   uploadable = false (animatic)
 
+## French narrator since 21 Dec 2026: VoxCPM2 "grave"
+
+- Chosen by the owner from five samples. VoxCPM2 (OpenBMB, Apache 2.0), a voice made from a written description, no real
+  person cloned. Model, venv and reference clip in `shared/voices` (outside git); worker `longform/tts_voxcpm.py`.
+- Each line is read, checked by whisper against the script and read again if unclear (up to 4 takes); the scores are in
+  `r/vo/voxcpm_takes.json`. Rushed takes are slowed to 3.9 words a second at the same pitch.
+- Write English mission names normally (phonetic spelling reads worse). Write lines as people speak.
+- About 7x slower than real time on this CPU: 10 to 20 minutes for a video, cached per line.
+
 ## 6. Limits found during the build
 
 - Windows 260-character paths: the worktree is deep, so project folders use short ids (`lf001`, `th/`, `r/`)

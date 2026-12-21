@@ -28,21 +28,21 @@
   "25": {"trans": ["zoom", 0.25], "speed": [[1.2, 1.2], [2.3, 0.6], [4.0, null]]},
   "26": {"trans": ["fade", 0.5], "push": [1.0, 1.08, 0.5, 0.4]}
  },
- "highlight": ["Pipework", "Elle est numéro un", "Quatre fois et demie"],
+ "highlight": ["Pipework", "Et c'est notre numéro un", "Quatre fois et demie"],
  "text": [
-  {"at": 2.45, "dur": 1.5, "text": "4x LA TENDANCE", "size": 130, "color": "#00f0ff", "anim": "pop", "fadeOut": 0.15, "y": -4},
-  {"at": 4.65, "dur": 1.6, "text": "N°1 = ?", "size": 190, "color": "#ff2bd6", "stroke": "#ffffff", "anim": "pop", "fadeOut": 0.15, "y": -4},
+  {"at": 2.25, "dur": 1.6, "text": "4x LA TENDANCE", "size": 130, "color": "#00f0ff", "anim": "pop", "fadeOut": 0.15, "y": -4},
+  {"at": 4.85, "dur": 1.5, "text": "N°1 = ?", "size": 190, "color": "#ff2bd6", "stroke": "#ffffff", "anim": "pop", "fadeOut": 0.15, "y": -4},
   {"at": 11.6, "dur": 3.2, "text": "84 MISSIONS COMPARÉES", "size": 92, "color": "#00f0ff", "anim": "pop", "fadeOut": 0.2, "y": -10},
   {"at": 12.1, "dur": 2.7, "text": "notre calcul, pas un chiffre officiel", "size": 40, "color": "#ffffff", "strokeW": 8, "anim": "slide", "fadeOut": 0.2, "y": 3},
   {"at": 172.1, "dur": 2.8, "text": "4,60x", "size": 170, "color": "#ff2bd6", "stroke": "#ffffff", "anim": "pop", "fadeOut": 0.2, "y": -24},
   {"at": 177.8, "dur": 4.3, "text": "PIPEWORK  5,56x", "size": 120, "color": "#00f0ff", "anim": "pop", "fadeOut": 0.2, "y": -8},
-  {"at": 183.1, "dur": 4.5, "text": "VOTRE N°1 ?", "size": 170, "color": "#ff2bd6", "stroke": "#ffffff", "anim": "pop", "y": -8},
-  {"at": 184.9, "dur": 2.7, "text": "dites-le en commentaire", "size": 46, "color": "#ffffff", "strokeW": 8, "anim": "slide", "y": 8}
+  {"at": 182.4, "dur": 5.2, "text": "VOTRE N°1 ?", "size": 170, "color": "#ff2bd6", "stroke": "#ffffff", "anim": "pop", "y": -8},
+  {"at": 183.9, "dur": 3.7, "text": "dites-le en commentaire", "size": 46, "color": "#ffffff", "strokeW": 8, "anim": "slide", "y": 8}
  ],
  "sfx": [
-  ["hit", 2.45, 0.5], ["hit", 4.65, 0.55], ["whoosh", 3.1, 0.25], ["whoosh", 6.2, 0.25], ["pop", 11.6, 0.35], ["whoosh", 13.8, 0.22],
+  ["hit", 2.25, 0.5], ["hit", 4.85, 0.55], ["whoosh", 3.1, 0.25], ["whoosh", 6.2, 0.25], ["pop", 11.6, 0.35], ["whoosh", 13.8, 0.22],
   ["whoosh", 26.8, 0.2], ["whoosh", 62.5, 0.2], ["whoosh", 84.3, 0.2], ["ding", 89.5, 0.16], ["ding", 90.3, 0.16], ["ding", 91.2, 0.16],
   ["whoosh", 101.2, 0.2], ["hit", 102.95, 0.4], ["whoosh", 122.7, 0.2], ["whoosh", 125.5, 0.2],
-  ["riser", 155.1, 0.3], ["hit", 172.0, 0.22], ["pop", 177.8, 0.35], ["pop", 183.1, 0.4]
+  ["riser", 155.1, 0.3], ["hit", 172.0, 0.22], ["pop", 177.8, 0.35], ["pop", 182.4, 0.4]
  ]
 }

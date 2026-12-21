@@ -46,7 +46,7 @@
  "music_credit": "Fire In The Sky - Alex Jones / Xander Jones (Bibliothèque audio YouTube)",
  "credits": [
   "Gameplay : extraits courts de la chaîne GTA Series Videos https://www.youtube.com/@GTASeriesVideos, crédités à l'écran pendant toute la vidéo",
-  "Voix off : synthèse vocale Kyutai Pocket TTS (CC BY 4.0, kyutai.org), voix « charles » issue du corpus VCTK (CC BY 4.0)"
+  "Voix off : voix de synthèse VoxCPM2 (OpenBMB, Apache 2.0), créée pour la chaîne"
  ],
  "chapters_source": "render timeline (beat starts)"
 }

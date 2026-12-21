@@ -13,8 +13,8 @@
  "hooks": [
   {
    "id": "A",
-   "text": "Une mission de GTA 6 fait plus de quatre fois les vues qu'on attendrait. Elle est numéro un. Attention : spoilers des chapitres un et deux.",
-   "score": 39,
+   "text": "Il y a une mission de GTA 6 qui fait plus de quatre fois les vues qu'on attendrait. Et c'est notre numéro un ! Par contre, attention : spoilers des chapitres un et deux.",
+   "score": 33,
    "band": "WEAK",
    "formula": "The Stack",
    "panel": {
@@ -22,7 +22,7 @@
     "ADDRESS": 26,
     "STAKES": 36,
     "CURIOSITY": 24,
-    "BREVITY": 86
+    "BREVITY": 37
    }
   },
   {
@@ -196,7 +196,7 @@
      "out": 24.5
     }
    ],
-   "narration": "Une mission de GTA 6 fait plus de quatre fois les vues qu'on attendrait. Elle est numéro un. Attention : spoilers des chapitres un et deux.",
+   "narration": "Il y a une mission de GTA 6 qui fait plus de quatre fois les vues qu'on attendrait. Et c'est notre numéro un ! Par contre, attention : spoilers des chapitres un et deux.",
    "est_s": 10.5,
    "music": "tension-low",
    "library": [
@@ -239,7 +239,7 @@
      "out": 25.1
     }
    ],
-   "narration": "La règle : les vues d'une série de vidéos, corrigées selon la place de chaque mission dans l'histoire. Et seulement des scènes qu'on peut montrer.",
+   "narration": "La règle ? On prend les vues d'une série de vidéos, et on corrige selon la place de la mission dans l'histoire. Et seulement des scènes qu'on peut montrer.",
    "est_s": 9.3,
    "music": "tension-low",
    "library": [
@@ -303,7 +303,7 @@
      "out": 20.5
     }
    ],
-   "narration": "Pendant la visée, la citerne passe en rouge. Gardez ce détail pour le numéro trois.",
+   "narration": "Regardez la citerne : quand on vise, elle passe en rouge. Gardez ça en tête pour le numéro trois.",
    "est_s": 9.7,
    "music": "chase",
    "library": [
@@ -322,7 +322,7 @@
    ],
    "on_screen": "Hotwire prompt, red muscle car among tow trucks",
    "text": "",
-   "voice_at": 0.3,
+   "voice_at": 0.15,
    "cuts": [
     {
      "id": "yt-m2APlrqUlqY-348",
@@ -330,7 +330,7 @@
      "out": 6.8
     }
    ],
-   "narration": "Numéro sept : Unwanted Attention. Une voiture à démarrer aux fils, dans la fourrière de la police.",
+   "narration": "Numéro sept : Unwanted Attention. Là, il faut démarrer une voiture aux fils, en pleine fourrière de la police !",
    "rank": {
     "n": 7,
     "name": "Unwanted Attention",
@@ -362,7 +362,7 @@
      "lowpass": 200
     }
    ],
-   "narration": "Le portail était fermé. Pour semer la police, il faut se cacher, ou sortir de la zone de recherche.",
+   "narration": "Et le portail ? Il était fermé. Maintenant, pour semer la police, soit on se cache, soit on sort de la zone de recherche.",
    "est_s": 13.7,
    "music": "chase",
    "library": [
@@ -390,7 +390,7 @@
      "gamma": 1.1
     }
    ],
-   "narration": "Numéro six : Island Dreams. Une plongée, sans un coup de feu.",
+   "narration": "Numéro six : Island Dreams. Une plongée, et pas un seul coup de feu.",
    "rank": {
     "n": 6,
     "name": "Island Dreams",
@@ -422,7 +422,7 @@
      "gamma": 1.15
     }
    ],
-   "narration": "À droite : une découverte sous-marine, sur trente-trois.",
+   "narration": "Regardez à droite : une découverte sous-marine, sur trente-trois.",
    "est_s": 11.5,
    "music": "chase",
    "library": [
@@ -449,7 +449,7 @@
      "out": 9
     }
    ],
-   "narration": "Numéro cinq : Breakfast Run. Un braquage de diner.",
+   "narration": "Numéro cinq : Breakfast Run. Cette fois, on braque un resto !",
    "rank": {
     "n": 5,
     "name": "Breakfast Run",
@@ -485,7 +485,7 @@
      "out": 21.3
     }
    ],
-   "narration": "Une minute au chrono. Et chaque caisse vidée fait monter la somme, en haut à droite.",
+   "narration": "Il y a une minute au chrono. Et chaque caisse qu'on vide fait monter la somme, en haut à droite.",
    "est_s": 9.3,
    "music": "chase",
    "library": [
@@ -514,7 +514,7 @@
      "gain": -2
     }
    ],
-   "narration": "Numéro quatre : Checking Out. Un motel, la nuit. Quelqu'un a parlé.",
+   "narration": "Numéro quatre : Checking Out. Un motel, la nuit. Et quelqu'un a parlé.",
    "rank": {
     "n": 4,
     "name": "Checking Out",
@@ -546,7 +546,7 @@
      "gamma": 1.2
     }
    ],
-   "narration": "Ils sont deux dans la pièce. Et vous pouvez passer de l'un à l'autre, en pleine fusillade.",
+   "narration": "Et là, ils sont deux dans la pièce. Du coup, vous pouvez passer de l'un à l'autre, en pleine fusillade !",
    "est_s": 14,
    "music": "chase",
    "library": [
@@ -574,7 +574,7 @@
      "gamma": 1.2
     }
    ],
-   "narration": "Numéro trois : Discharge Time. Jason quitte l'hôpital. En blouse, et en ambulance.",
+   "narration": "Numéro trois : Discharge Time. Jason quitte l'hôpital. En blouse, et en ambulance !",
    "rank": {
     "n": 3,
     "name": "Discharge Time",
@@ -606,7 +606,7 @@
      "gamma": 1.15
     }
    ],
-   "narration": "Voilà l'explication du numéro huit, écrite à l'écran. En visant, le focus montre les points faibles des véhicules.",
+   "narration": "Et voilà l'explication du numéro huit, écrite à l'écran : quand on vise, le focus montre les points faibles des véhicules.",
    "est_s": 11.4,
    "music": "chase",
    "library": [
@@ -669,7 +669,7 @@
      "out": 28
     }
    ],
-   "narration": "Plus loin dans la mission, le calme revient. Un hydroglisseur, un hélicoptère, et la ville à l'horizon.",
+   "narration": "Plus loin dans la mission, tout se calme. Un hydroglisseur, un hélicoptère, et la ville à l'horizon.",
    "est_s": 13.5,
    "music": "chase",
    "library": [
@@ -698,7 +698,7 @@
      "gain": -5
     }
    ],
-   "narration": "Numéro un : Tourist Trap. Jason est à terre. C'est Lucia qui tire.",
+   "narration": "Numéro un : Tourist Trap. Jason est au sol. Et c'est Lucia qui tire !",
    "rank": {
     "n": 1,
     "name": "Tourist Trap",
@@ -731,7 +731,7 @@
      "gamma": 1.25
     }
    ],
-   "narration": "Quatre fois et demie sa tendance.",
+   "narration": "Quatre fois et demie la tendance !",
    "est_s": 10.4,
    "music": "chase",
    "library": [
@@ -769,7 +769,7 @@
      "out": 18.5
     }
    ],
-   "narration": "Une seule mission la dépasse dans notre calcul : Pipework. Sa scène la plus revue est trop explicite pour être montrée ici. Et votre numéro un, c'est laquelle ?",
+   "narration": "Une seule mission la dépasse dans notre calcul : Pipework. Mais sa scène la plus revue est trop explicite pour être montrée ici. Et vous, votre numéro un, c'est laquelle ?",
    "est_s": 12.5,
    "music": "tension-low",
    "library": [

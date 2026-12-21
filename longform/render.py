@@ -418,6 +418,13 @@ def render(pid, quality="final"):
     return info
 
 
+def finish_audio(r):
+    """Loudness, then a limiter 1 dB under the peak target, because AAC raises the peaks it is given. The limiter runs
+    at loudnorm's own 192 kHz, before the 48 kHz resample: at 48 kHz it misses the peaks between samples."""
+    return (f"loudnorm=I={r['loudness_i']}:TP={r['loudness_tp']}:LRA=11,"
+            f"alimiter=limit={10 ** ((r['loudness_tp'] - 1) / 20):.4f}:attack=2:release=60:level=false,aresample=48000")
+
+
 def finish_capclip(pid, export):
     """Owner rule (11 Dec 2026): no long video is published without a pro montage edit in CapClip. CapClip exports by
     recording its canvas in real time (MediaRecorder, variable frame rate, webm or mp4), so the export is conformed here
@@ -431,7 +438,7 @@ def finish_capclip(pid, export):
     dst = out / f"{pid}_final_capclip.mp4"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(src),
                     "-vf", "scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2,fps=30,format=yuv420p",
-                    "-af", f"loudnorm=I={r['loudness_i']}:TP={r['loudness_tp']}:LRA=11,aresample=48000",
+                    "-af", finish_audio(r),
                     "-c:v", "libx264", "-preset", "slow", "-crf", "18", "-r", "30", "-c:a", "aac", "-b:a", "320k",
                     "-movflags", "+faststart", str(dst)], check=True)
     dur = float(_probe(dst).get("format", {}).get("duration", 0))

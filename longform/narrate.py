@@ -3,6 +3,7 @@
 Voice sources, first available wins:
   1. recorded   - the owner's own recording, db/longform/projects/<id>/vo/beat_<n>.wav
   2. chatterbox - Resemble AI Chatterbox (MIT), the most human voice; isolated venv in shared/voices (tts_chatterbox.py)
+  French: voxcpm - VoxCPM2 (Apache-2.0), a designed synthetic narrator, best of several takes (tts_voxcpm.py)
   3. kokoro     - Kokoro-82M (Apache-2.0) via kokoro-onnx, natural and fast
   4. piper      - the Short-Form TTS (draft only for long-form)
   5. sapi       - Windows built-in voice (draft only)
@@ -189,6 +190,96 @@ def _pocket(jobs, out_dir, lang="en"):
     return {str(w) for t, w in jobs if done(t, w)}
 
 
+VOXCPM_PY = SHARED_VOICES / ".venv-voxcpm" / ("Scripts/python.exe" if sys.platform == "win32" else "bin/python")
+VOXCPM_DIR = SHARED_VOICES / "voxcpm2"
+
+
+def plain_words(text):
+    """Words for comparing what was read with what was written: digits and accents never count as a difference."""
+    import unicodedata  # noqa: PLC0415
+    text = unicodedata.normalize("NFD", text.lower().replace("gta vi", "gta 6"))
+    text = "".join(c for c in text if not unicodedata.combining(c))
+    names = {"1": "un", "2": "deux", "3": "trois", "4": "quatre", "5": "cinq", "6": "six", "7": "sept", "8": "huit",
+             "33": "trente trois"}
+    return " ".join(names.get(w, w) for w in re.findall(r"[a-z0-9]+", text)).split()
+
+
+def take_score(text, heard, seconds):
+    """0..1: how much of the script is heard, less a penalty when the take is far too slow or fast (a ramble or a
+    skipped phrase)."""
+    import difflib  # noqa: PLC0415
+    a, b = plain_words(text), plain_words(heard)
+    pace = len(a) / max(seconds, 0.1)
+    return difflib.SequenceMatcher(None, "".join(a), "".join(b), autojunk=False).ratio() - (0.2 if not 1.6 <= pace <= 5.6 else 0)
+
+
+def hear(model, wav, lang):
+    import numpy as np  # noqa: PLC0415
+    pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", str(wav), "-f", "s16le", "-ac", "1", "-ar", "16000", "-"],
+                         capture_output=True, check=True).stdout
+    segs, _ = model.transcribe(np.frombuffer(pcm, np.int16).astype(np.float32) / 32768.0, language=lang, beam_size=5)
+    return " ".join(x.text.strip() for x in segs)
+
+
+def _voxcpm(jobs, out_dir, lang="en"):
+    """VoxCPM2 (Apache-2.0): a designed, synthetic narrator. Config narration.voxcpm_<lang>: {"voice_ref", "takes",
+    "good", "cfg", "steps", "lufs", "max_pace" (words a second), "say", "pick"}. Each beat is read, checked by whisper against the script, and read
+    again (up to "takes") while it scores under "good"; the best take wins. "pick" {"beat text start": take} overrides."""
+    conf = C.cfg()["narration"].get(f"voxcpm_{lang}")
+    if not (conf and VOXCPM_PY.exists() and (VOXCPM_DIR / "model.safetensors").exists()):
+        return set()
+    ref = SHARED_VOICES / conf["voice_ref"]
+    if not ref.exists():
+        return set()
+    os.environ.setdefault("HF_HUB_OFFLINE", "1")
+    from faster_whisper import WhisperModel  # noqa: PLC0415
+    ears = WhisperModel(os.environ.get("WHISPER_MODEL", "base"), device="cpu", compute_type="int8")
+    heard = {}  # wav of a beat -> [(score, take number, file, transcript)]
+
+    def take(text, i):
+        read = spoken(text, conf.get("say"))
+        key = hashlib.sha1(json.dumps([read, conf["voice_ref"], conf["cfg"], conf["steps"]]).encode()).hexdigest()[:12]
+        return read, out_dir / f"take_{key}_{i}.wav"
+
+    for i in range(1, conf["takes"] + 1):
+        todo = [(t, w) for t, w in jobs if max((r[0] for r in heard.get(str(w), [])), default=0) < conf["good"]]
+        new = [{"text": take(t, i)[0], "seed": 11 * i, "out": str(take(t, i)[1])} for t, _ in todo if not take(t, i)[1].exists()]
+        if new:
+            spec = out_dir / "voxcpm_jobs.json"
+            spec.write_text(json.dumps({"model_dir": str(VOXCPM_DIR), "voice_ref": str(ref), "cfg": conf["cfg"],
+                                        "steps": conf["steps"], "jobs": new}, ensure_ascii=False), encoding="utf-8")
+            subprocess.run([str(VOXCPM_PY), str(Path(__file__).with_name("tts_voxcpm.py")), str(spec)], capture_output=True,
+                           text=True, encoding="utf-8", errors="replace", timeout=6 * 3600,
+                           env={**os.environ, "PYTHONUTF8": "1"})
+        for t, w in todo:
+            f = take(t, i)[1]
+            if f.exists():
+                x = hear(ears, f, lang)
+                heard.setdefault(str(w), []).append((round(take_score(t, x, _dur(f)), 3), i, f.name, x))
+    report = []
+    for t, w in jobs:
+        rows = sorted(heard.get(str(w), []), key=lambda r: (-r[0], r[1]))
+        if rows:
+            forced = next((n for k, n in conf.get("pick", {}).items() if t.startswith(k)), None)
+            best = next((r for r in rows if r[1] == forced), rows[0])
+            pace = len(plain_words(t)) / _dur(out_dir / best[2])
+            level(out_dir / best[2], w, conf["lufs"], tempo=min(1.0, max(0.85, conf.get("max_pace", 9) / pace)))
+            report.append({"text": t, "best": best[1], "takes": rows})
+    C.save(out_dir / "voxcpm_takes.json", report)
+    return {str(w) for _, w in jobs if str(w) in heard}
+
+
+def level(src, dst, lufs, tempo=1.0):
+    """Silence trimmed at both ends, a rushed take slowed a little (same pitch), then one gain to the target loudness (no compression: the delivery stays intact)."""
+    trim = "silenceremove=start_periods=1:start_threshold=-48dB:start_silence=0.04"
+    chain = f"{trim},areverse,{trim},areverse" + (f",rubberband=tempo={tempo:.3f}:formant=preserved" if tempo < 0.995 else "")
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(src), "-af", chain + ",apad=pad_dur=1,ebur128=peak=sample", "-f", "null", "-"],
+                       capture_output=True, text=True, encoding="utf-8", errors="replace")
+    tail = r.stderr[r.stderr.rfind("Summary:"):]
+    now, peak = float(re.search(r"I:\s+(-?[\d.]+)", tail)[1]), float(re.search(r"Peak:\s+(-?[\d.]+)", tail)[1])
+    ffmpeg("-i", src, "-af", f"{chain},volume={min(lufs - now, -1.0 - peak):.2f}dB", "-c:a", "pcm_s16le", dst)
+
+
 def _kokoro(jobs, out_dir, lang="en"):
     if lang != "en" or not (KOKORO_MODEL.exists() and KOKORO_VOICES.exists()):
         return set()
@@ -212,12 +303,12 @@ def _one_by_one(fn):  # piper and sapi are English voices here: they never read 
     return lambda jobs, out_dir, lang="en": {str(w) for t, w in jobs if lang == "en" and fn(t, w)}
 
 
-ENGINES = {"pocket": _pocket, "azure": _azure, "chatterbox": _chatterbox, "kokoro": _kokoro, "piper": _one_by_one(_piper), "sapi": _one_by_one(_sapi)}
+ENGINES = {"voxcpm": _voxcpm, "pocket": _pocket, "azure": _azure, "chatterbox": _chatterbox, "kokoro": _kokoro, "piper": _one_by_one(_piper), "sapi": _one_by_one(_sapi)}
 
 
 def engine_settings(name):
     n = C.cfg()["narration"]
-    return {"pocket": n.get("pocket_fr"), "azure": n.get("azure_fr") or n.get("azure"), "chatterbox": n.get("chatterbox"), "kokoro": n.get("kokoro"),
+    return {"voxcpm": n.get("voxcpm_fr"), "pocket": n.get("pocket_fr"), "azure": n.get("azure_fr") or n.get("azure"), "chatterbox": n.get("chatterbox"), "kokoro": n.get("kokoro"),
             "piper": os.environ.get("PIPER_VOICE") or DEFAULT_VOICE}.get(name)
 
 
@@ -233,6 +324,7 @@ def voice_beats(pid, fill_results=True):
     out_dir.mkdir(parents=True, exist_ok=True)
     rec_dir = C.folder(pid) / "vo"
     rows, todo = {}, []
+    order = narr.get(f"engines_{C.language(pid)}", narr["engines"])
     for item in S.narration_text(s, fill_results=fill_results):
         n, text = item["beat"], item["text"]
         final, raw, rec = out_dir / f"b{n:02d}.wav", out_dir / f"b{n:02d}_raw.wav", rec_dir / f"beat_{n}.wav"
@@ -241,15 +333,15 @@ def voice_beats(pid, fill_results=True):
             shutil.copy(rec, raw)
             todo.append((n, text, final, raw, kf, "recorded"))
             continue
-        if final.exists() and kf.exists():  # same text, same engine and settings: reuse (a draft voice is retried)
+        if final.exists() and kf.exists():  # same text, first-choice engine, same settings: reuse. A beat voiced by a
+            # fallback is tried again, so a change of voice never leaves two narrators in one video
             c = json.loads(kf.read_text(encoding="utf-8"))
-            if c.get("source") in narr.get(f"engines_{C.language(pid)}", narr["engines"]) and c["source"] not in narr["draft_engines"] \
-                    and c.get("key") == _voice_key(text, rec, c["source"]):
+            if c.get("source") == order[0] and c.get("key") == _voice_key(text, rec, c["source"]):
                 rows[n] = {"beat": n, "file": str(final), "seconds": c["seconds"], "source": c["source"], "text": text}
                 continue
         todo.append((n, text, final, raw, kf, None))
     pending = [t for t in todo if t[5] is None]
-    for name in narr.get(f"engines_{C.language(pid)}", narr["engines"]):
+    for name in order:
         if not pending:
             break
         made = ENGINES[name]([(t[1], t[3]) for t in pending], out_dir, C.language(pid))
