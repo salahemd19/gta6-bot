@@ -40,7 +40,7 @@
   "pillar": "RACING & VEHICLES",
   "last_24h": 9,
   "previous_24h": 10,
-  "news_24h": 1,
+  "news_24h": 2,
   "examples": [
    {
     "title": "Stylée la moto là",
@@ -68,7 +68,7 @@
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
   "last_24h": 15,
-  "previous_24h": 2,
+  "previous_24h": 1,
   "news_24h": 2,
   "examples": [
    {
@@ -92,12 +92,12 @@
     "url": "https://www.twitch.tv/sol_hms/clip/SpineyHandsomeLobsterCharlietheUnicorn-owAnXotun2bEO4YH"
    }
   ],
-  "trend": 5.33
+  "trend": 8.0
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
   "last_24h": 26,
-  "previous_24h": 18,
+  "previous_24h": 17,
   "news_24h": 1,
   "examples": [
    {
@@ -121,7 +121,7 @@
     "url": "https://www.twitch.tv/attachingboy/clip/TallNimbleStarlingBCWarrior-pRrxECizI4oAhteu"
    }
   ],
-  "trend": 1.42
+  "trend": 1.5
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
@@ -154,17 +154,13 @@
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 6,
-  "previous_24h": 6,
+  "last_24h": 5,
+  "previous_24h": 7,
   "news_24h": 4,
   "examples": [
    {
     "title": "los NPC de GTA 6 te tienden trampas. ",
     "url": "https://kick.com/rdjohanx/clips/clip_01M8C2APVZW9E7ABRK4PD819X3"
-   },
-   {
-    "title": "I'm Not Weird I Promise... SMACK",
-    "url": "https://www.twitch.tv/patty/clip/GloriousTsundereWoodpeckerTheTarFu-HiL4Dl5JkYCiuzY8"
    },
    {
     "title": "😖STUPID TIME WITH PINGK CAT😖COZY SUNDAY CRIMINAL ACTIVITY😖 !merch !supps !nyanpc",
@@ -177,9 +173,13 @@
    {
     "title": "🎄 OFICIAL : LICITAȚII BUSINESS 🎄 ULTIMA ZI : TIME SKIP 🎄 SHOP DE CRĂCIUN : SKIN PE ARME & ANIMALUȚ 🎄 NAȘA & SCRISORILE : MISTER 🎄12H+",
     "url": "https://kick.com/uzzyzvr"
+   },
+   {
+    "title": "😖STUPID TIME WITH PINGK CAT😖COZY SUNDAY CRIMINAL ACTIVITY😖 !merch !supps !nyanpc",
+    "url": "https://www.twitch.tv/nyanners/clip/ObedientEasyOrcaBCWarrior-Mn2Sjqzz5w8rjT7k"
    }
   ],
-  "trend": 1.0
+  "trend": 0.75
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
@@ -243,7 +243,7 @@
   "pillar": "RACING & VEHICLES",
   "last_24h": 0,
   "previous_24h": 1,
-  "news_24h": 0,
+  "news_24h": 1,
   "examples": [],
   "trend": 0.5
  },
