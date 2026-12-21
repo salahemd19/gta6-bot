@@ -14060,5 +14060,126 @@
   "verdict": "reject",
   "reason": "Marche dans l'herbe, rien ne se passe.",
   "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-78e10f0b88": {
+  "verdict": "reject",
+  "reason": "Carte puis marche de nuit et infiltration, aucun événement net.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-cf2d8cdf1b": {
+  "verdict": "reject",
+  "reason": "Furtivité dans un entrepôt, soft-lock, pas de payoff visible.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-561482abf6": {
+  "verdict": "reject",
+  "reason": "Menu puis cinématique d'histoire en décapotable.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-e91305412b": {
+  "verdict": "reject",
+  "reason": "Voiture qui dérape dans la boue, événement mineur (6 max), piéton touché.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-bbdcac677f": {
+  "verdict": "reject",
+  "reason": "Chute de moto contre un camion de nuit, lisible mais score 7 max et personne projetée; doute donc rejet.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-82779094fb": {
+  "verdict": "reject",
+  "reason": "Station-service, glitch et carte, pas d'événement net.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-3f0a954c4e": {
+  "verdict": "reject",
+  "reason": "Petit accrochage sur autoroute puis conduite normale, événement mineur.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-f56ddb8a3c": {
+  "verdict": "reject",
+  "reason": "Fouille d'une voiture de police et arrestation, tenue suggestive, pas d'événement fort.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-4ea96e52f9": {
+  "verdict": "reject",
+  "reason": "Personnage torse nu en magasin de vêtements, aucun événement.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-37ea7245ed": {
+  "verdict": "reject",
+  "reason": "Balade en moto puis téléphone, aucun événement.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-6e7c5de9fa": {
+  "verdict": "reject",
+  "reason": "Téléphone et menu, pas d'événement lisible.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-e28596fb3c": {
+  "verdict": "reject",
+  "reason": "Chute de moto puis bagarre avec des passants, violence sur personnes, pas assez net.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-6a1a71264e": {
+  "verdict": "reject",
+  "reason": "Voiture qui grimpe un tas de sable, rien de marquant.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-7570f123ef": {
+  "verdict": "reject",
+  "reason": "Écran de mort, carte et marche, pas d'événement exploitable.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-25491c0e2d": {
+  "verdict": "reject",
+  "reason": "Scooter qui renverse un piéton, score 7 max et violence sur personne.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-ae8e5a3ad7": {
+  "verdict": "reject",
+  "reason": "Conduite sans incident, carte.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-d50a74a13e": {
+  "verdict": "reject",
+  "reason": "Parachute et chute dans un stade, rien de net, pas de payoff.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-4c9542fe72": {
+  "verdict": "reject",
+  "reason": "Nage et marche près d'un canal, aucun événement.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-ed6af392b4": {
+  "verdict": "reject",
+  "reason": "Conduite sans incident, pas d'événement visible.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-5df3dcffed": {
+  "verdict": "reject",
+  "reason": "Extrait de film et facecam, pas du GTA 6.",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-4ec6111cad": {
+  "verdict": "reject",
+  "reason": "Dialogue et marche, aucun événement.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-8a33873381": {
+  "verdict": "reject",
+  "reason": "Voiture qui percute un abri, événement mineur puis transitions.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-c7cbcda3b4": {
+  "verdict": "reject",
+  "reason": "Cinématique d'histoire en décapotable.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-9163603c24": {
+  "verdict": "reject",
+  "reason": "Accident de jeep sur autoroute mais la fenêtre utile est courte et peu lisible, score 7 max.",
+  "by": "Cloud Claude review 2026-12-21"
  }
 }
