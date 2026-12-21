@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T21:39+00:00",
+ "generated": "2026-12-21T21:55+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -32,28 +32,28 @@
      "cap": 3,
      "slots": [
       {
-       "local": "12:45",
-       "utc": "2026-12-22T12:45+00:00",
-       "window": "lunch",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "local": "17:30",
+       "utc": "2026-12-22T17:30+00:00",
+       "window": "fixed",
+       "id": "vci-20261222-chute",
+       "status": "scheduled",
+       "title": "GTA 6 Gameplay FR – Elle saute d'une tour en parachute et s'écrase sur un toit [60FPS]"
       },
       {
-       "local": "19:20",
-       "utc": "2026-12-22T19:20+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "local": "18:30",
+       "utc": "2026-12-22T18:30+00:00",
+       "window": "fixed",
+       "id": "vci-20261222-voiture",
+       "status": "scheduled",
+       "title": "GTA 6 Gameplay FR – Il détruit sa voiture toute neuve en sortant du garage [60FPS]"
       },
       {
-       "local": "21:05",
-       "utc": "2026-12-22T21:05+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "local": "19:30",
+       "utc": "2026-12-22T19:30+00:00",
+       "window": "fixed",
+       "id": "vci-20261222-tremplin",
+       "status": "scheduled",
+       "title": "GTA 6 Gameplay FR – Il teste un tremplin secret à moto et finit dans le mur [60FPS]"
       }
      ]
     },
@@ -91,7 +91,7 @@
    "target": 21,
    "cap": 3,
    "filled_today": 2,
-   "empty_next_days": 6
+   "empty_next_days": 3
   },
   "tiktok": {
    "days": [
@@ -130,20 +130,20 @@
        "title": null
       },
       {
-       "local": "19:20",
-       "utc": "2026-12-22T19:20+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "local": "18:00",
+       "utc": "2026-12-22T18:00+00:00",
+       "window": "fixed",
+       "id": "vci-20261222-voiture",
+       "status": "scheduled",
+       "title": "GTA 6 Gameplay FR – Il détruit sa voiture toute neuve en sortant du garage [60FPS]"
       },
       {
-       "local": "21:50",
-       "utc": "2026-12-22T21:50+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "local": "20:30",
+       "utc": "2026-12-22T20:30+00:00",
+       "window": "fixed",
+       "id": "vci-20261222-chute",
+       "status": "scheduled",
+       "title": "GTA 6 Gameplay FR – Elle saute d'une tour en parachute et s'écrase sur un toit [60FPS]"
       }
      ]
     },
@@ -181,7 +181,7 @@
    "target": 21,
    "cap": 3,
    "filled_today": 2,
-   "empty_next_days": 6
+   "empty_next_days": 4
   }
  },
  "blocked": [],

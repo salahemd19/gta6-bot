@@ -14748,5 +14748,177 @@
    "fight_or_crime": false
   },
   "by": "Claude review, owner approved in chat 2026-12-21"
+ },
+ "VCI-85d84f4841": {
+  "verdict": "reject",
+  "reason": "Marche et dialogue dans un parc, aucun événement net.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-560b13e66e": {
+  "verdict": "reject",
+  "reason": "Conduite sans incident, collision mineure seulement.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-a6511be4db": {
+  "verdict": "reject",
+  "reason": "Escalade de toits puis menu, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-6345a44e88": {
+  "verdict": "reject",
+  "reason": "Course à pied dans un champ, pas de payoff clair.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-2a2d38379d": {
+  "verdict": "reject",
+  "reason": "Marche puis écran de mort, pas d'événement fort.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-548ff38a5f": {
+  "verdict": "reject",
+  "reason": "Accidents multiples mais confus, force 7 au mieux.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-2bb0d569d0": {
+  "verdict": "reject",
+  "reason": "Voiture garée, menu de garage, rien ne se passe.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-0de7448a97": {
+  "verdict": "reject",
+  "reason": "Cutscene/dialogue.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-ff216bf853": {
+  "verdict": "reject",
+  "reason": "Collision de course de nuit, force 7 au mieux.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-587b0967e6": {
+  "verdict": "keep",
+  "action_fr": "Une Lamborghini roule sur des voies ferrées entre deux trains et se fait écraser avant de s'enflammer.",
+  "hooks_fr": [
+   "LA LAMBO PASSE ENTRE LES TRAINS ?",
+   "QUI GAGNE : LA LAMBO OU LE TRAIN ?",
+   "ELLE VA OÙ, CETTE LAMBO SUR LES RAILS ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   22.0,
+   36.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.4,
+  "impact_s": 30.0,
+  "title_fr": "Une voiture est écrasée par un train sur les rails",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": true,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-f77601900f": {
+  "verdict": "reject",
+  "reason": "Marche dans un magasin, rien ne se passe.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-e3c323bc14": {
+  "verdict": "reject",
+  "reason": "Course de nuit sans événement fort, scène sombre.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-5e1fc776fe": {
+  "verdict": "reject",
+  "reason": "Moto sur autoroute, rien ne se passe.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-ae630f6ebf": {
+  "verdict": "reject",
+  "reason": "Course avec contacts mineurs, force 6.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-0670d59241": {
+  "verdict": "reject",
+  "reason": "Collisions mineures en voiture, force 6.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-b4def22b51": {
+  "verdict": "reject",
+  "reason": "Vélo et PNJ au sol, événement confus, violence sur personne.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-7257ac93fb": {
+  "verdict": "reject",
+  "reason": "Événement confus, personnage au sol sans setup clair.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-44a5ca5f9d": {
+  "verdict": "reject",
+  "reason": "Vélo près de rails, rien de marquant.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-164ea04b25": {
+  "verdict": "reject",
+  "reason": "Contenu sexuel/contact intime.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-df49a753b6": {
+  "verdict": "reject",
+  "reason": "Mort du joueur, violence, pas d'événement partageable.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-eccb009c28": {
+  "verdict": "reject",
+  "reason": "Bagarre dans une forêt, violence sur personne, faible.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-f65c10abb0": {
+  "verdict": "reject",
+  "reason": "Dépanneuse de nuit, sombre, écran de mort.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-827bb973da": {
+  "verdict": "reject",
+  "reason": "Conduite de nuit sans incident puis nage.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-20ef0679e2": {
+  "verdict": "keep",
+  "action_fr": "Un SUV renverse une passante qui fait un salto avant de retomber sur la route.",
+  "hooks_fr": [
+   "LE SUV A FAIT QUOI À LA PASSANTE ?",
+   "ELLE ATTERRIT OÙ, LA PASSANTE ?",
+   "LE SUV OU LE PIÉTON : QUI GAGNE ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   0.0,
+   10.5
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 3.5,
+  "title_fr": "Un SUV renverse une passante sous un pont",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-21"
  }
 }
