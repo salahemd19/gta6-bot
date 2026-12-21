@@ -91344,3 +91344,7 @@
 {"at": "2026-12-21T13:57:29+00:00", "id": "VCI-6d36640f9f", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
 {"at": "2026-12-21T13:57:29+00:00", "id": "VCI-7e3ced89de", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 7.52], "suggested_hook": ["", "IL A TENTÉ L'IMPOSSIBLE SUR GTA 6"], "suggested_title": ["", "Il a tenté l'impossible sur gta 6 😱 (@xababtv)"]}, "note": "sync"}
 {"at": "2026-12-21T13:57:29+00:00", "id": "VCI-78158bcedb", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 7.59], "suggested_hook": ["", "ILS ONT FAIT ÇA SUR GTA 6"], "suggested_title": ["", "Ils ont fait ça sur gta 6 😱 (@xababtv)"]}, "note": "sync"}
+{"at": "2026-12-21T15:27:00+00:00", "id": "VCI-702dd5e8d1", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T15:27:00+00:00", "id": "VCI-be673d67db", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T15:27:00+00:00", "id": "VCI-5f05b3a8d4", "by": "pipeline", "changes": {"created": [null, "https://kick.com/willbooyman/clips/clip_01M9X9Y6Q7G07F3E5FVRDYP0YD"]}, "note": ""}
+{"at": "2026-12-21T15:27:00+00:00", "id": "VCI-1883c60a3d", "by": "pipeline", "changes": {"created": [null, "https://kick.com/videoyun/clips/clip_01M9TW72GB1T0RJTJNEX8SKKH9"]}, "note": ""}
