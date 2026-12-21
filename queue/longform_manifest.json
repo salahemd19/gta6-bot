@@ -171,7 +171,7 @@
    "pillar": "E",
    "format": "ranked",
    "source_idea": "missions-pilot (owner: 'Yes, build Top 8')",
-   "status": "QC_PASSED",
+   "status": "SCHEDULED",
    "history": [
     {
      "at": "2026-12-20T13:03:52+00:00",
@@ -257,8 +257,24 @@
      "at": "2026-12-21T20:29:54+00:00",
      "status": "QC_PASSED",
      "note": "{\"resolution_1920x1080\": true, \"fps_30\": true, \"audio_present\": true, \"duration_matches_timeline\": true, \"loudness_within_1.5_LU\": true, \"true_peak_ok\": true, \"no_black_over_1.5s\": true, \"chapters_valid\": true, \"real_gameplay_only\": true, \"edited_in_capclip\": true}"
+    },
+    {
+     "at": "2026-12-21T20:56:58+00:00",
+     "status": "AWAITING_APPROVAL",
+     "note": "owner reviewing"
+    },
+    {
+     "at": "2026-12-21T20:56:58+00:00",
+     "status": "APPROVED",
+     "note": "approved by the owner on the command line"
+    },
+    {
+     "at": "2026-12-21T20:58:40+00:00",
+     "status": "SCHEDULED",
+     "note": "uploaded PRIVATE; owner sets the public time in Studio"
     }
-   ]
+   ],
+   "youtube_id": "CxkWKBW6yMo"
   }
  ]
 }
