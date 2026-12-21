@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T20:00+00:00",
+ "generated": "2026-12-21T20:05+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -9,6 +9,22 @@
      "date": "2026-12-21",
      "cap": 3,
      "slots": [
+      {
+       "local": "20:01",
+       "utc": "2026-12-21T20:01+00:00",
+       "window": "fixed",
+       "id": "vci-20261221-avion",
+       "status": "posted",
+       "title": "GTA 6 Gameplay FR – Il rate son atterrissage, puis fait exploser l'avion [60FPS]"
+      },
+      {
+       "local": "20:01",
+       "utc": "2026-12-21T20:01+00:00",
+       "window": "fixed",
+       "id": "vci-20261221-hydravion",
+       "status": "posted",
+       "title": "GTA 6 Gameplay FR – Il vole trop bas en hydravion et finit dans l'eau [60FPS]"
+      },
       {
        "local": "21:05",
        "utc": "2026-12-21T21:05+00:00",
@@ -82,7 +98,7 @@
    ],
    "target": 21,
    "cap": 3,
-   "filled_today": 0,
+   "filled_today": 2,
    "empty_next_days": 7
   },
   "tiktok": {
@@ -92,12 +108,20 @@
      "cap": 3,
      "slots": [
       {
-       "local": "21:50",
-       "utc": "2026-12-21T21:50+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "local": "19:50",
+       "utc": "2026-12-21T19:50+00:00",
+       "window": "fixed",
+       "id": "vci-20261221-avion",
+       "status": "posted",
+       "title": "GTA 6 Gameplay FR – Il rate son atterrissage, puis fait exploser l'avion [60FPS]"
+      },
+      {
+       "local": "19:50",
+       "utc": "2026-12-21T19:50+00:00",
+       "window": "fixed",
+       "id": "vci-20261221-hydravion",
+       "status": "posted",
+       "title": "GTA 6 Gameplay FR – Il vole trop bas en hydravion et finit dans l'eau [60FPS]"
       }
      ]
     },
@@ -164,8 +188,8 @@
    ],
    "target": 21,
    "cap": 3,
-   "filled_today": 0,
-   "empty_next_days": 7
+   "filled_today": 2,
+   "empty_next_days": 6
   }
  },
  "blocked": [],
