@@ -2,7 +2,7 @@
  "jobs": {
   "approvals": {
    "failures": 0,
-   "last_ok": "2026-12-21T19:54:27+00:00",
+   "last_ok": "2026-12-21T19:57:40+00:00",
    "result": "no new decision",
    "error": null
   },
@@ -14,7 +14,7 @@
   },
   "calendar": {
    "failures": 0,
-   "last_ok": "2026-12-21T19:56:24+00:00",
+   "last_ok": "2026-12-21T20:00:13+00:00",
    "result": "youtube 0/3 today | tiktok 0/3 today",
    "error": null
   },
@@ -32,25 +32,25 @@
   },
   "reviews": {
    "failures": 0,
-   "last_ok": "2026-12-21T19:56:24+00:00",
+   "last_ok": "2026-12-21T20:00:13+00:00",
    "result": "no new verdict",
    "error": null
   },
   "post_buffer": {
    "failures": 0,
-   "last_ok": "2026-12-21T19:56:25+00:00",
+   "last_ok": "2026-12-21T20:00:18+00:00",
    "result": "scheduled nothing; confirmed nothing",
    "error": null
   },
   "verify_youtube": {
    "failures": 0,
-   "last_ok": "2026-12-21T19:56:25+00:00",
+   "last_ok": "2026-12-21T20:00:18+00:00",
    "result": "nothing to verify",
    "error": null
   },
   "monitor": {
    "failures": 0,
-   "last_ok": "2026-12-21T19:56:27+00:00",
+   "last_ok": "2026-12-21T20:00:18+00:00",
    "result": "0 checks; alerts: none; unexpected state changes: 0",
    "error": null
   },
@@ -65,13 +65,13 @@
   "radar.yml": {
    "name": "Discovery radar",
    "health": "ok",
-   "age_h": 0.5,
+   "age_h": 0.6,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/50880241764"
   },
   "engine.yml": {
    "name": "Ingest and analysis",
    "health": "ok",
-   "age_h": 1.1,
+   "age_h": 1.2,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/50873442306"
   },
   "backup.yml": {
@@ -83,13 +83,13 @@
   "post.yml": {
    "name": "Publisher",
    "health": "ok",
-   "age_h": 0.2,
+   "age_h": 0.3,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/50883577172"
   },
   "telegram.yml": {
    "name": "Telegram approvals",
    "health": "ok",
-   "age_h": 0.1,
+   "age_h": 0.2,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/50884691977"
   }
  },

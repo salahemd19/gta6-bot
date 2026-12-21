@@ -1498,3 +1498,9 @@
 {"at": "2026-12-21T19:56:25+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
 {"at": "2026-12-21T19:56:27+00:00", "job": "analytics_collect", "result": "ok", "detail": "98 YouTube readings; 6 new retention readings (TikTok needs a CSV import)"}
 {"at": "2026-12-21T19:56:27+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
+{"at": "2026-12-21T19:57:40+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-12-21T20:00:13+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
+{"at": "2026-12-21T20:00:13+00:00", "job": "calendar", "result": "ok", "detail": "youtube 0/3 today | tiktok 0/3 today"}
+{"at": "2026-12-21T20:00:18+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled nothing; confirmed nothing"}
+{"at": "2026-12-21T20:00:18+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
+{"at": "2026-12-21T20:00:18+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
