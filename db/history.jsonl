@@ -91702,3 +91702,4 @@
 {"at": "2026-12-21T17:39:50+00:00", "id": "VCI-2feea015ed", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "duplicated"]}, "note": "sync"}
 {"at": "2026-12-21T17:39:50+00:00", "id": "VCI-5bd7688a12", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 7.1], "suggested_hook": ["", "ILS ONT FAIT ÇA SUR GTA 6"], "suggested_title": ["", "Ils ont fait ça sur gta 6 😱 (@xababtv)"]}, "note": "sync"}
 {"at": "2026-12-21T17:39:50+00:00", "id": "VCI-50ee2d9310", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 6.99], "suggested_hook": ["", "PERSONNE N'A VU CE SECRET SUR GTA 6"], "suggested_title": ["", "Personne n'a vu ce secret sur gta 6 😱 (@gtamen)"]}, "note": "sync"}
+{"at": "2026-12-21T18:15:05+00:00", "id": "VCI-dd8df19e91", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
