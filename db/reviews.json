@@ -13742,5 +13742,203 @@
    "fight_or_crime": false
   },
   "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-a447483437": {
+  "verdict": "reject",
+  "reason": "Hydravion puis marche et mort; aucun événement net sur la fenêtre.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-be61feb556": {
+  "verdict": "reject",
+  "reason": "Marche dans un quartier, rien ne se passe.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-4419de3e02": {
+  "verdict": "reject",
+  "reason": "Cinématique d'histoire.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-23dbcd255f": {
+  "verdict": "reject",
+  "reason": "Webcam du streamer seulement, pas de jeu.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-18cf0dda5d": {
+  "verdict": "reject",
+  "reason": "Webcam seulement, pas de jeu visible.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-99a54a1757": {
+  "verdict": "reject",
+  "reason": "Événement flou, violence sur une personne; incertain donc rejet.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-69a3edb0b1": {
+  "verdict": "reject",
+  "reason": "Marche en infiltration, aucun événement.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-2412a7684a": {
+  "verdict": "reject",
+  "reason": "Marche dans un train, aucun événement.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-64407151b9": {
+  "verdict": "reject",
+  "reason": "Course à pied derrière un animal, aucun événement net.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-0db77ac32b": {
+  "verdict": "reject",
+  "reason": "Exploration d'un parking, rien ne se passe.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-a163766a80": {
+  "verdict": "reject",
+  "reason": "Course le long d'un train, aucun événement.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-99525c0240": {
+  "verdict": "reject",
+  "reason": "Carte/menu puis un crash de moto mineur, trop faible (score 7 max).",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-605c01114b": {
+  "verdict": "reject",
+  "reason": "Voiture qui renverse des passants: violence sur personnes, score insuffisant.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-7732ee460e": {
+  "verdict": "reject",
+  "reason": "Moment confus, pas d'événement net.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-c8ba610845": {
+  "verdict": "reject",
+  "reason": "Fusillade avec cadavres puis écran de mort; gore et rien de partageable.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-9d02883324": {
+  "verdict": "reject",
+  "reason": "Marche en ville puis intérieur, aucun événement.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-fd9981dde4": {
+  "verdict": "reject",
+  "reason": "Bateau puis webcam, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-10234bab1e": {
+  "verdict": "reject",
+  "reason": "Conduite sans incident.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-fed5f5ef5d": {
+  "verdict": "reject",
+  "reason": "Chasse/exploration, aucun événement partageable.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-c02c408665": {
+  "verdict": "reject",
+  "reason": "Vitrine de moto, rien de notable.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-0aaa9a20fd": {
+  "verdict": "reject",
+  "reason": "Arrestation par la police avec violence sur personne, événement faible.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-776c516add": {
+  "verdict": "keep",
+  "action_fr": "Un camion-citerne explose dans une rue, le joueur est projeté au sol.",
+  "hooks_fr": [
+   "LE CAMION-CITERNE VA FAIRE QUOI ?",
+   "UN TIR SUR LA CITERNE, ÇA DONNE QUOI ?",
+   "LE JOUEUR OU LA CITERNE : QUI TIENT ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   7.5,
+   16.5
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.55,
+  "impact_s": 11.3,
+  "title_fr": "Un camion-citerne explose dans une rue",
+  "risk": {
+   "weapons": true,
+   "gunfire": true,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": true,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-b33ac45ae5": {
+  "verdict": "keep",
+  "action_fr": "Pendant un SMS au volant, la voiture grise part dans un chantier et se retourne.",
+  "hooks_fr": [
+   "UN SMS AU VOLANT : LA VOITURE FAIT QUOI ?",
+   "LE CHANTIER ARRIVE : ÇA PASSE OU ÇA CASSE ?",
+   "LE TÉLÉPHONE OU LA ROUTE : QUI GAGNE ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   2.5,
+   11.5
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 6.1,
+  "title_fr": "Une voiture grise part dans un chantier pendant un SMS",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-bd17a252ed": {
+  "verdict": "keep",
+  "action_fr": "Une moto percute la remorque d'un camion sur l'autoroute et le pilote est projeté.",
+  "hooks_fr": [
+   "LA MOTO ET LE CAMION : QUI CÈDE ?",
+   "LA MOTO PASSE-T-ELLE SOUS LA REMORQUE ?",
+   "UN APPEL SUR L'AUTOROUTE, ÇA FINIT COMMENT ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   3.0,
+   12.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 5.2,
+  "title_fr": "Une moto percute une remorque sur l'autoroute",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-21"
  }
 }
