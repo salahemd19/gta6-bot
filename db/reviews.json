@@ -13940,5 +13940,125 @@
    "fight_or_crime": false
   },
   "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-dea593a19d": {
+  "verdict": "reject",
+  "reason": "Explosion et PNJ en feu de nuit, mais séquence confuse et violence sur personnes; score 7 max.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-ab56c91232": {
+  "verdict": "reject",
+  "reason": "Fenêtre sans événement net (combat de chat hors écran, marche).",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-c72994353f": {
+  "verdict": "reject",
+  "reason": "Moto qui tombe et écrans noirs, cascade échouée sans payoff lisible.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-4a470354a1": {
+  "verdict": "reject",
+  "reason": "Séquence de salle de sport / marche, pas d'événement clair.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-c48bd2429d": {
+  "verdict": "reject",
+  "reason": "Marche et discussion devant des conteneurs, rien d'identifiable.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-72340b9aa8": {
+  "verdict": "reject",
+  "reason": "Avatar plein écran, pas de gameplay.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-912633f38a": {
+  "verdict": "reject",
+  "reason": "Parachute au-dessus de la ville, survol sans événement.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-2bfc5fb395": {
+  "verdict": "reject",
+  "reason": "Dialogues et marche au bord de l'eau, rien de net.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-699a183e25": {
+  "verdict": "reject",
+  "reason": "Voiture à l'arrêt et marche, aucun événement.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-c4c1dbc24f": {
+  "verdict": "reject",
+  "reason": "Scène de toilettes et magasin, contenu douteux et pas d'événement.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-13fee3bfae": {
+  "verdict": "reject",
+  "reason": "Vol d'avion au-dessus du paysage, sans incident.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-0cc36b7e3b": {
+  "verdict": "reject",
+  "reason": "Marche et parachute dans la ville, pas d'événement fort.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-8e0f3e51e7": {
+  "verdict": "reject",
+  "reason": "Moto dans un champ puis mort; pas de payoff lisible.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-67ab8b24a1": {
+  "verdict": "reject",
+  "reason": "Conduite de moto avec téléphone, rien de net.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-70329bf990": {
+  "verdict": "reject",
+  "reason": "Conduite de moto, camion et menus, pas d'événement net.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-aa7e258f81": {
+  "verdict": "reject",
+  "reason": "Voiture sur route, pas d'événement net.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-d167372842": {
+  "verdict": "reject",
+  "reason": "Conduite de nuit puis mort, pas de payoff lisible.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-20ffaaccd3": {
+  "verdict": "reject",
+  "reason": "Voiture retournée sur autoroute mais cause et crash non visibles; score 7 max.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-87a74214e7": {
+  "verdict": "reject",
+  "reason": "Poursuite à moto floue et menus, pas d'événement net.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-1dedfab1f0": {
+  "verdict": "reject",
+  "reason": "Webcam seulement, pas de jeu.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-814fd6739b": {
+  "verdict": "reject",
+  "reason": "Streamer en webcam seulement, pas de jeu.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-12534a2bdb": {
+  "verdict": "reject",
+  "reason": "Dépanneuse qui roule dans un champ, rien ne se passe.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-3f7338f7cf": {
+  "verdict": "reject",
+  "reason": "Pick-up jaune en ville sans incident.",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-2d45fa7404": {
+  "verdict": "reject",
+  "reason": "Marche dans l'herbe, rien ne se passe.",
+  "by": "Cloud Claude review 2026-12-21"
  }
 }
