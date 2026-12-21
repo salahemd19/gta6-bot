@@ -1,7 +1,7 @@
 {
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 7,
+  "last_24h": 8,
   "previous_24h": 6,
   "news_24h": 7,
   "examples": [
@@ -26,7 +26,7 @@
     "url": "https://kick.com/ssparkon"
    }
   ],
-  "trend": 1.14
+  "trend": 1.29
  },
  "races": {
   "pillar": "RACING & VEHICLES",
@@ -38,17 +38,13 @@
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 11,
-  "previous_24h": 9,
-  "news_24h": 1,
+  "last_24h": 9,
+  "previous_24h": 10,
+  "news_24h": 2,
   "examples": [
    {
     "title": "Stylée la moto là",
     "url": "https://www.twitch.tv/mrs_sweetness/clip/BrainySaltyCrabVoHiYo-p0kpAXHVl6mTp0Sr"
-   },
-   {
-    "title": "japanese plane",
-    "url": "https://www.twitch.tv/psp1g/clip/BetterAbstemiousKathyTTours-VaHsKmznY2y289Xs"
    },
    {
     "title": "avionpt2",
@@ -61,13 +57,17 @@
    {
     "title": "Avionon",
     "url": "https://www.twitch.tv/sackzi/clip/BlazingMoralBottleM4xHeh-TdXPY9oysUCGVJRw"
+   },
+   {
+    "title": "Motorboat",
+    "url": "https://www.twitch.tv/skybfly/clip/LittleSmellyCatVoteYea-9JloV2Y1KHFsf6Eu"
    }
   ],
-  "trend": 1.2
+  "trend": 0.91
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
-  "last_24h": 13,
+  "last_24h": 14,
   "previous_24h": 5,
   "news_24h": 3,
   "examples": [
@@ -92,12 +92,12 @@
     "url": "https://www.twitch.tv/sackzi/clip/CleverPoorMeerkatOhMyDog-c3-HiSfHRHNU0lbL"
    }
   ],
-  "trend": 2.33
+  "trend": 2.5
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 28,
-  "previous_24h": 20,
+  "last_24h": 25,
+  "previous_24h": 23,
   "news_24h": 1,
   "examples": [
    {
@@ -109,33 +109,29 @@
     "url": "https://www.twitch.tv/attachingboy/clip/SilkyTacitOtterArsonNoSexy-u4RZGZPNcTYs0Rwg"
    },
    {
-    "title": "un ÉCHEC trop vite célébrer par AB😂",
-    "url": "https://www.twitch.tv/attachingboy/clip/SwissNaiveDootCmonBruh-VHYnt5dCMAISK1WS"
-   },
-   {
     "title": "il aime trop provoquer les camtar😂💔",
     "url": "https://www.twitch.tv/attachingboy/clip/TallNimbleStarlingBCWarrior-pRrxECizI4oAhteu"
    },
    {
-    "title": "😂",
-    "url": "https://www.twitch.tv/noahlunsi/clip/SpinelessFreezingSalsifyBabyRage-ee5ZXAbzIyouFvoT"
+    "title": "Jason's funny scooter trick",
+    "url": "https://www.twitch.tv/snapscube/clip/ImportantFastBurritoPMSTwin-ZkuxxRsXUE76IPs2"
+   },
+   {
+    "title": "WTF fermer les yeux MDRR",
+    "url": "https://www.twitch.tv/alcapoutee/clip/DifferentMiniatureHeronSSSsss-qJT_Cme4YWgx6iAY"
    }
   ],
-  "trend": 1.38
+  "trend": 1.08
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 13,
-  "previous_24h": 13,
+  "last_24h": 12,
+  "previous_24h": 15,
   "news_24h": 2,
   "examples": [
    {
     "title": "lest go #fyp check out crazy tings in gta",
     "url": "https://www.twitch.tv/vlimow/clip/AmazingCaringEggplantLeeroyJenkins-4e3owN5byXo0MzYj"
-   },
-   {
-    "title": "Un lieu incroyable !",
-    "url": "https://www.twitch.tv/tone/clip/BlightedPleasantSageAMPTropPunch-wVUCIa8tvcPbegNw"
    },
    {
     "title": "EXTREMELY FESTIVE CRIMES 🎅 💜 GTA VI ARC DAY 12 🤯 🎀 hi i'm shondo! 🍫 !merch",
@@ -148,9 +144,13 @@
    {
     "title": "EXTREMELY FESTIVE CRIMES 🎅 💜 GTA VI ARC DAY 12 🤯 🎀 hi i'm shondo! 🍫 !merch",
     "url": "https://www.twitch.tv/fallenshadow/clip/SingleMiniatureNuggetsJebaited-FYfHJTe8_uPAQg9U"
+   },
+   {
+    "title": "Reactions & GTA With Autie Later!",
+    "url": "https://www.twitch.tv/cashnastygaming/clip/AlluringKindJamImGlitch-F6lHmYJR6LrnzyXE"
    }
   ],
-  "trend": 1.0
+  "trend": 0.81
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
@@ -181,7 +181,7 @@
   "pillar": "CHEATS, TIPS & MONEY",
   "last_24h": 5,
   "previous_24h": 14,
-  "news_24h": 5,
+  "news_24h": 6,
   "examples": [
    {
     "title": "WOAH! IS IT GAMING TIME?!! - !merch !discord ⛓️‍💥 CANT TAKE IT ANYMORE 🅱️ !YT !Socials !Tip",
@@ -208,7 +208,7 @@
  },
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 12,
+  "last_24h": 10,
   "previous_24h": 12,
   "news_24h": 1,
   "examples": [
@@ -221,19 +221,19 @@
     "url": "https://www.twitch.tv/attachingboy/clip/BlightedLightOctopusSaltBae-BnagVhKU8dMeVFb3"
    },
    {
-    "title": "Jumpscare",
-    "url": "https://www.twitch.tv/emiru/clip/InnocentPatientChinchillaDAESuppy-SH_a8FAiG-oANumb"
-   },
-   {
     "title": "take the jump",
     "url": "https://www.twitch.tv/brookeab/clip/HilariousYummyFlamingoDAESuppy-P51eLYIVXN1x_t6K"
    },
    {
     "title": "GTA VI but I've Never Crashed / Chpt. 4 // !discord 😎 !youtube",
     "url": "https://www.twitch.tv/wyattsociety/clip/DepressedBloodyStinkbugWholeWheat-McMcZpUe4Qk_p_Rg"
+   },
+   {
+    "title": "explosion douteuse",
+    "url": "https://www.twitch.tv/sackzi/clip/OutstandingPeacefulEndiveRiPepperonis-ybFkLixfWi7pxJsO"
    }
   ],
-  "trend": 1.0
+  "trend": 0.85
  },
  "english_vehicles": {
   "pillar": "RACING & VEHICLES",
@@ -250,7 +250,7 @@
  },
  "english_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 4,
+  "last_24h": 5,
   "previous_24h": 5,
   "news_24h": 6,
   "examples": [
@@ -269,9 +269,13 @@
    {
     "title": "💀 ¡EL SECRETO MÁS OSCURO DE GTA 6!",
     "url": "https://kick.com/andresofc"
+   },
+   {
+    "title": "Tiktok: quangarage, GTA 6 Secret Cars And Gun Locations! Exploring Leonida, Scuf Partner! !sub !scuf",
+    "url": "https://kick.com/xlie"
    }
   ],
-  "trend": 0.83
+  "trend": 1.0
  },
  "english_life": {
   "pillar": "LEONIDA LIFE & DETAILS",
