@@ -4016,5 +4016,101 @@
     "mode": "add in TikTok's sound picker"
    }
   }
+ },
+ {
+  "id": "vci-20261221-avion",
+  "created": "2026-12-21T19:40:07+00:00",
+  "template": "raw",
+  "format": "raw",
+  "category": "VIRAL MOMENTS & CHAOS",
+  "duration_s": 19.9,
+  "hook": "POSER L'AVION",
+  "sources": [
+   {
+    "content_id": "VCI-c2b3912667",
+    "creator": "dasgasd3m",
+    "platform": "kick",
+    "url": "https://kick.com/dasgasd3m/clips/clip_01M7YC7W3ZBSN3PY3CVEF79NXH",
+    "rights": "credited_third_party",
+    "start": 0.0,
+    "end": 46.95,
+    "at": 0.0,
+    "len": 19.9,
+    "height": 1080,
+    "dhash": "f3c2e4e293982d2e",
+    "rank": null
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 0,
+  "qc": {
+   "youtube": "warn",
+   "tiktok": "warn"
+  },
+  "copy": {
+   "youtube": {
+    "title": "GTA 6 Gameplay FR – Il rate son atterrissage, puis fait exploser l'avion [60FPS]",
+    "description": "Il pose l'avion en plein dans les avions garés, sort, tire sur une citerne et tout explose.\n\nGameplay : dasgasd3m sur Kick – https://kick.com/dasgasd3m/clips/clip_01M7YC7W3ZBSN3PY3CVEF79NXH\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts"
+   },
+   "tiktok": {
+    "caption": "GTA 6 Gameplay FR – Il rate son atterrissage, puis fait exploser l'avion [60FPS] 🎥 dasgasd3m (Kick) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "add in the YouTube Studio editor"
+   },
+   "tiktok": {
+    "mode": "add in TikTok's sound picker"
+   }
+  }
+ },
+ {
+  "id": "vci-20261221-hydravion",
+  "created": "2026-12-21T19:40:18+00:00",
+  "template": "raw",
+  "format": "raw",
+  "category": "RACING & VEHICLES",
+  "duration_s": 16.1,
+  "hook": "REJOINDRE LA MARINA",
+  "sources": [
+   {
+    "content_id": "VCI-e05c7def7c",
+    "creator": "aetheogg",
+    "platform": "kick",
+    "url": "https://kick.com/aetheogg/clips/clip_01M8DGZYYGVX00ASRTNNXB2307",
+    "rights": "credited_third_party",
+    "start": 11.0,
+    "end": 31.4,
+    "at": 0.0,
+    "len": 16.1,
+    "height": 720,
+    "dhash": "10200010c0408000",
+    "rank": null
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 0,
+  "qc": {
+   "youtube": "warn",
+   "tiktok": "warn"
+  },
+  "copy": {
+   "youtube": {
+    "title": "GTA 6 Gameplay FR – Il vole trop bas en hydravion et finit dans l'eau [60FPS]",
+    "description": "Il doit ramener l'hydravion à la marina, vole trop bas en plein orage et s'écrase dans l'eau.\n\nGameplay : aetheogg sur Kick – https://kick.com/aetheogg/clips/clip_01M8DGZYYGVX00ASRTNNXB2307\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts"
+   },
+   "tiktok": {
+    "caption": "GTA 6 Gameplay FR – Il vole trop bas en hydravion et finit dans l'eau [60FPS] 🎥 aetheogg (Kick) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "add in the YouTube Studio editor"
+   },
+   "tiktok": {
+    "mode": "add in TikTok's sound picker"
+   }
+  }
  }
 ]

@@ -14593,5 +14593,67 @@
   "verdict": "reject",
   "reason": "Aucun événement fort visible (score <8) ou hors critères",
   "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-c2b3912667": {
+  "verdict": "keep",
+  "category": "VIRAL MOMENTS & CHAOS",
+  "action_fr": "Il pose l'avion en plein dans les avions garés, sort, tire sur une citerne et tout explose.",
+  "hooks_fr": [
+   "POSER L'AVION",
+   "ATTERRISSAGE « PARFAIT »",
+   "IL TIRE SUR LA CITERNE…"
+  ],
+  "strength": 8,
+  "window": [
+   0,
+   46.95
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 39.3,
+  "title_fr": "Il rate son atterrissage, puis fait exploser l'avion",
+  "risk": {
+   "weapons": true,
+   "gunfire": true,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": true,
+   "fight_or_crime": false
+  },
+  "by": "Claude review, owner approved in chat 2026-12-21"
+ },
+ "VCI-e05c7def7c": {
+  "verdict": "keep",
+  "category": "RACING & VEHICLES",
+  "action_fr": "Il doit ramener l'hydravion à la marina, vole trop bas en plein orage et s'écrase dans l'eau.",
+  "hooks_fr": [
+   "REJOINDRE LA MARINA",
+   "IL VOLE TROP BAS…",
+   "REMONTE !"
+  ],
+  "strength": 7,
+  "window": [
+   11,
+   30
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "game",
+  "focus_x": 0.5,
+  "impact_s": 20.3,
+  "title_fr": "Il vole trop bas en hydravion et finit dans l'eau",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Claude review, owner approved in chat 2026-12-21"
  }
 }
