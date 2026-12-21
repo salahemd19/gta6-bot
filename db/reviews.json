@@ -14447,5 +14447,151 @@
   "verdict": "reject",
   "reason": "Conduite de nuit sombre, crash final minime, score <8",
   "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-2f7afedb6f": {
+  "verdict": "reject",
+  "reason": "Aucun événement fort visible (score <8) ou hors critères",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-a231ad416f": {
+  "verdict": "reject",
+  "reason": "Aucun événement fort visible (score <8) ou hors critères",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-dde7dd68f8": {
+  "verdict": "reject",
+  "reason": "Aucun événement fort visible (score <8) ou hors critères",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-ff95d3fcc9": {
+  "verdict": "reject",
+  "reason": "Aucun événement fort visible (score <8) ou hors critères",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-d5c1af795d": {
+  "verdict": "reject",
+  "reason": "Aucun événement fort visible (score <8) ou hors critères",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-3e645e0a85": {
+  "verdict": "reject",
+  "reason": "Aucun événement fort visible (score <8) ou hors critères",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-8813b5e3b6": {
+  "verdict": "keep",
+  "action_fr": "Une voiture rouge percute une autre voiture sur l'autoroute et finit en vrac.",
+  "hooks_fr": [
+   "LA VOITURE ROUGE A FAIT QUOI ?",
+   "ROUGE OU NOIRE : QUI A TAMPONNÉ ?",
+   "LA VOITURE ROUGE S'EN SORT-ELLE ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   4.5,
+   13.5
+  ],
+  "clean": false,
+  "captions": true,
+  "voice": "none",
+  "focus_x": 0.5,
+  "impact_s": 8.0,
+  "title_fr": "Une voiture rouge se crashe sur l'autoroute",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-5e11d5778a": {
+  "verdict": "reject",
+  "reason": "Aucun événement fort visible (score <8) ou hors critères",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-f2c714647e": {
+  "verdict": "reject",
+  "reason": "Aucun événement fort visible (score <8) ou hors critères",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-b378171c9c": {
+  "verdict": "reject",
+  "reason": "Aucun événement fort visible (score <8) ou hors critères",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-f093bb2f0a": {
+  "verdict": "reject",
+  "reason": "Aucun événement fort visible (score <8) ou hors critères",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-a9ef247d9a": {
+  "verdict": "reject",
+  "reason": "Aucun événement fort visible (score <8) ou hors critères",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-447a983096": {
+  "verdict": "reject",
+  "reason": "Aucun événement fort visible (score <8) ou hors critères",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-33cb858230": {
+  "verdict": "reject",
+  "reason": "Aucun événement fort visible (score <8) ou hors critères",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-f246d7c42d": {
+  "verdict": "reject",
+  "reason": "Aucun événement fort visible (score <8) ou hors critères",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-738b4270a1": {
+  "verdict": "reject",
+  "reason": "Aucun événement fort visible (score <8) ou hors critères",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-d1cea2083a": {
+  "verdict": "reject",
+  "reason": "Aucun événement fort visible (score <8) ou hors critères",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-6e0510cda8": {
+  "verdict": "reject",
+  "reason": "Aucun événement fort visible (score <8) ou hors critères",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-08048a5ecc": {
+  "verdict": "reject",
+  "reason": "Aucun événement fort visible (score <8) ou hors critères",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-75d1de30e5": {
+  "verdict": "reject",
+  "reason": "Aucun événement fort visible (score <8) ou hors critères",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-b63c38a6c0": {
+  "verdict": "reject",
+  "reason": "Aucun événement fort visible (score <8) ou hors critères",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-1d40edabf8": {
+  "verdict": "reject",
+  "reason": "Aucun événement fort visible (score <8) ou hors critères",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-7a46ed72a9": {
+  "verdict": "reject",
+  "reason": "Aucun événement fort visible (score <8) ou hors critères",
+  "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-4d2510145d": {
+  "verdict": "reject",
+  "reason": "Aucun événement fort visible (score <8) ou hors critères",
+  "by": "Cloud Claude review 2026-12-21"
  }
 }
