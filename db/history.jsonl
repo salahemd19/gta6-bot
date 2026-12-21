@@ -89284,3 +89284,66 @@
 {"at": "2026-12-21T00:16:14+00:00", "id": "VCI-781e4272e0", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
 {"at": "2026-12-21T00:16:14+00:00", "id": "VCI-a8fd948ea2", "by": "pipeline", "changes": {"created": [null, "https://kick.com/astrinhoqy/clips/clip_01M7XQAK045Y4NHYTHVTD9FXXB"]}, "note": ""}
 {"at": "2026-12-21T00:16:14+00:00", "id": "VCI-a8fd948ea2", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:03+00:00", "id": "VCI-706a402f07", "by": "review", "changes": {"status": ["analysed", "rejected_review"], "state": ["active", "rejected"], "manual_state": [null, true]}, "note": "cinématique de l'histoire, aucun événement de gameplay"}
+{"at": "2026-12-21T01:46:03+00:00", "id": "VCI-d934658168", "by": "review", "changes": {"status": ["analysed", "rejected_review"], "state": ["active", "rejected"], "manual_state": [null, true]}, "note": "balade à moto en terrain, petite chute sans payoff, force < 8"}
+{"at": "2026-12-21T01:46:03+00:00", "id": "VCI-bd18cccabd", "by": "review", "changes": {"status": ["analysed", "rejected_review"], "state": ["active", "rejected"], "manual_state": [null, true]}, "note": "exploration à pied/moto, aucun événement"}
+{"at": "2026-12-21T01:46:03+00:00", "id": "VCI-71c1879ab9", "by": "review", "changes": {"status": ["analysed", "rejected_review"], "state": ["active", "rejected"], "manual_state": [null, true]}, "note": "parachute au-dessus de la ville puis marche, pas d'événement net, force < 8"}
+{"at": "2026-12-21T01:46:03+00:00", "id": "VCI-009d9e0996", "by": "review", "changes": {"status": ["analysed", "rejected_review"], "state": ["active", "rejected"], "manual_state": [null, true]}, "note": "carjacking et violence sur des passants, risque élevé, pas assez clair"}
+{"at": "2026-12-21T01:46:03+00:00", "id": "VCI-cb9bec0130", "by": "review", "changes": {"status": ["analysed", "rejected_review"], "state": ["active", "rejected"], "manual_state": [null, true]}, "note": "scène confuse (menu, feu, course à pied), pas d'événement lisible"}
+{"at": "2026-12-21T01:46:03+00:00", "id": "VCI-abec5c45ac", "by": "review", "changes": {"status": ["analysed", "rejected_review"], "state": ["active", "rejected"], "manual_state": [null, true]}, "note": "chute de moto sur autoroute puis écran de mort, événement mineur, force < 8"}
+{"at": "2026-12-21T01:46:03+00:00", "id": "VCI-28087400f5", "by": "review", "changes": {"status": ["analysed", "rejected_review"], "state": ["active", "rejected"], "manual_state": [null, true]}, "note": "scène de piscine avec nudité, rejet"}
+{"at": "2026-12-21T01:46:03+00:00", "id": "VCI-6d95fd6f26", "by": "review", "changes": {"status": ["analysed", "rejected_review"], "state": ["active", "rejected"], "manual_state": [null, true]}, "note": "bateau et plage, événement flou, force < 8"}
+{"at": "2026-12-21T01:46:03+00:00", "id": "VCI-68c98a16ed", "by": "review", "changes": {"status": ["analysed", "rejected_review"], "state": ["active", "rejected"], "manual_state": [null, true]}, "note": "balade sur un bateau, rien ne se passe"}
+{"at": "2026-12-21T01:46:03+00:00", "id": "VCI-5e9b228b6d", "by": "review", "changes": {"status": ["analysed", "rejected_review"], "state": ["active", "rejected"], "manual_state": [null, true]}, "note": "vélo sur le toit d'une camionnette, événement mineur, force < 8"}
+{"at": "2026-12-21T01:46:03+00:00", "id": "VCI-4aa5878f95", "by": "review", "changes": {"status": ["analysed", "rejected_review"], "state": ["active", "rejected"], "manual_state": [null, true]}, "note": "BMX en terrain vague, puis menu, aucun événement"}
+{"at": "2026-12-21T01:46:03+00:00", "id": "VCI-5aab001b44", "by": "review", "changes": {"status": ["analysed", "rejected_review"], "state": ["active", "rejected"], "manual_state": [null, true]}, "note": "scène dans un magasin, rien de marquant"}
+{"at": "2026-12-21T01:46:03+00:00", "id": "VCI-491d58f863", "by": "review", "changes": {"status": ["analysed", "rejected_review"], "state": ["active", "rejected"], "manual_state": [null, true]}, "note": "mini-golf, rien de marquant"}
+{"at": "2026-12-21T01:46:03+00:00", "id": "VCI-2e72370ed3", "by": "review", "changes": {"status": ["analysed", "rejected_review"], "state": ["active", "rejected"], "manual_state": [null, true]}, "note": "infiltration dans un entrepôt, aucun événement partageable"}
+{"at": "2026-12-21T01:46:03+00:00", "id": "VCI-1cbeb35584", "by": "review", "changes": {"status": ["analysed", "rejected_review"], "state": ["active", "rejected"], "manual_state": [null, true]}, "note": "course à pied et montée en voiture, aucun événement"}
+{"at": "2026-12-21T01:46:03+00:00", "id": "VCI-791ff4d328", "by": "review", "changes": {"status": ["analysed", "rejected_review"], "state": ["active", "rejected"], "manual_state": [null, true]}, "note": "atterrissage d'hélicoptère confus, événement peu lisible, force < 8"}
+{"at": "2026-12-21T01:46:03+00:00", "id": "VCI-511bd09005", "by": "review", "changes": {"status": ["analysed", "rejected_review"], "state": ["active", "rejected"], "manual_state": [null, true]}, "note": "conduite sur autoroute, léger accrochage, force < 8"}
+{"at": "2026-12-21T01:46:03+00:00", "id": "VCI-383541456c", "by": "review", "changes": {"status": ["analysed", "rejected_review"], "state": ["active", "rejected"], "manual_state": [null, true]}, "note": "marche dans un quartier, aucun événement clair"}
+{"at": "2026-12-21T01:46:03+00:00", "id": "VCI-8c70b6751d", "by": "review", "changes": {"status": ["analysed", "rejected_review"], "state": ["active", "rejected"], "manual_state": [null, true]}, "note": "dérapage et accrochage mineurs, force < 8"}
+{"at": "2026-12-21T01:46:03+00:00", "id": "VCI-0652e1213c", "by": "review", "changes": {"status": ["analysed", "rejected_review"], "state": ["active", "rejected"], "manual_state": [null, true]}, "note": "grenade et mort du joueur, violence et explosion, pas un moment partageable"}
+{"at": "2026-12-21T01:46:03+00:00", "id": "VCI-5ac6d676de", "by": "review", "changes": {"status": ["analysed", "rejected_review"], "state": ["active", "rejected"], "manual_state": [null, true]}, "note": "carte puis conduite sans incident"}
+{"at": "2026-12-21T01:46:03+00:00", "id": "VCI-ee50fffaa5", "by": "review", "changes": {"status": ["analysed", "rejected_review"], "state": ["active", "rejected"], "manual_state": [null, true]}, "note": "marche dans un centre commercial de nuit, aucun événement"}
+{"at": "2026-12-21T01:46:03+00:00", "id": "VCI-6b2310e3ed", "by": "review", "changes": {"authenticity": ["unchecked", "verified_by_review"], "authenticity_evidence": [[], ["Frame sheet reviewed 2026-12-21"]]}, "note": "kept after frame review"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-509967affa", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-d5c9a7e589", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-2fbcfcbc68", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-42a60f7321", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-acfb8c07eb", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-8688df97fc", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-17e0fdaebb", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-37c79ae0f4", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-f408c60a8c", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-bf406d83b2", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-9a39991d06", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-46a8117aa6", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-f20cc12a09", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-5260bf944f", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-c321452393", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-e17fbc3dca", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-4b5a0572ae", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-b6064f675b", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-eb83549313", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-469f04b12e", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-431af1552a", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-be2b0b6e6a", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-bc9fe3ea44", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-f7f99ebde0", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-d9e491e8f8", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-41db599bec", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-911b6e6121", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-9357105d6a", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-fa4ba85faa", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-38c876293b", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-e4af121cd6", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-10aed000a3", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-96ccb69c9e", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-3c65ff1acc", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-2af7fee79f", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-a6861a0f1c", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-79bea655af", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-2b7ceea4f3", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-21T01:46:05+00:00", "id": "VCI-f91f85797e", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
