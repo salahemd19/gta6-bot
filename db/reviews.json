@@ -15239,5 +15239,177 @@
   "reason": "Pas du jeu : écran de concert streamer.",
   "not_gta6": true,
   "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-300c719457": {
+  "verdict": "reject",
+  "reason": "Conduite de nuit sur autoroute, pas d'événement lisible.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-b0470eb47e": {
+  "verdict": "reject",
+  "reason": "Scène confuse de nuit, armes et feu, setup/payoff pas clairs.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-77552f9e05": {
+  "verdict": "reject",
+  "reason": "Bus sur autoroute puis écran de mort, événement pas lisible.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-7da5c77830": {
+  "verdict": "reject",
+  "reason": "Parachute au-dessus des toits, rien ne se passe.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-37c51a8a6c": {
+  "verdict": "reject",
+  "reason": "Accrochage avec une camionnette, événement mineur (7 max).",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-de2f6dc1b1": {
+  "verdict": "reject",
+  "reason": "Conduite en ville avec voiture jaune, sans incident.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-44164d7b2d": {
+  "verdict": "reject",
+  "reason": "Camion renversé et PNJ qui marchent, pas de payoff clair.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-c55920d5d7": {
+  "verdict": "reject",
+  "reason": "Clip de 7 s, chute de moto avec personnage quasi nu, rejet par prudence.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-f21a9fc2c2": {
+  "verdict": "reject",
+  "reason": "Fusillade de nuit avec armes, rien de net, trop sombre.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-4b61f8be75": {
+  "verdict": "reject",
+  "reason": "Billard et menus, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-b929d4eb29": {
+  "verdict": "reject",
+  "reason": "Conduite sur autoroute sans incident.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-a08ffb1a19": {
+  "verdict": "reject",
+  "reason": "Marche en ville et exploration de nuit, aucun événement.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-405c3afa83": {
+  "verdict": "reject",
+  "reason": "Conduite de nuit, événement pas lisible, scène sombre.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-5e3f8cd37c": {
+  "verdict": "reject",
+  "reason": "Streamer en facecam plein écran puis voiture qui roule, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-a1c71f0b94": {
+  "verdict": "reject",
+  "reason": "Scène de dialogue en restaurant, cinématique.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-d9bbfe5d4e": {
+  "verdict": "reject",
+  "reason": "Scène de laboratoire sombre, cinématique, rien de visible.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-2a0446c83f": {
+  "verdict": "reject",
+  "reason": "Fusillade sur un toit avec armes et mort, pas de payoff fort.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-11abf5d594": {
+  "verdict": "reject",
+  "reason": "Marche et chambre, menus et dialogue, aucun événement.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-79e389c30e": {
+  "verdict": "reject",
+  "reason": "Scène de maison avec PNJ dénudés et violence, rejet.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-25b6d1a966": {
+  "verdict": "reject",
+  "reason": "Fuite à pied puis écran de mort, événement pas net.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-318738ed05": {
+  "verdict": "reject",
+  "reason": "Cinématique et personnage en avatar, rien de jouable.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-c0324571ac": {
+  "verdict": "reject",
+  "reason": "Marche dans une cour, aucun événement.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-c34e0a935c": {
+  "verdict": "keep",
+  "action_fr": "Une voiture poursuivie par la police prend feu puis explose.",
+  "hooks_fr": [
+   "CETTE POURSUITE FINIT COMMENT ?",
+   "LA VOITURE EN FEU TIENT COMBIEN ?",
+   "LES FLICS OU LE FEU : QUI GAGNE ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   9.0,
+   20.5
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.45,
+  "impact_s": 18.8,
+  "title_fr": "Une voiture en fuite prend feu et explose",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": true,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-f17a2cbf38": {
+  "verdict": "keep",
+  "action_fr": "Un motard roule sur l'autoroute puis percute une voiture et est projeté.",
+  "hooks_fr": [
+   "LA MOTO FACE À CETTE VOITURE : QUI GAGNE ?",
+   "LE MOTARD VA S'EN SORTIR COMMENT ?",
+   "CETTE MOTO PASSE OÙ EXACTEMENT ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   36.5,
+   49.5
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 43.0,
+  "title_fr": "Un motard percute une voiture sur la route",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-22"
  }
 }

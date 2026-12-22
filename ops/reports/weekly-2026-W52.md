@@ -1,9 +1,9 @@
-# VICECITY INTEL — Weekly report (2026-12-21)
+# VICECITY INTEL — Weekly report (2026-12-22)
 
 ## Youtube
-- Videos published in the last 7 days with data: 5
+- Videos published in the last 7 days with data: 7
 - Median 24 h views: 50 (n=5)
-- Most viewed: GTA 6 Gameplay FR – Il saute d'un balcon dans un cabriolet pour fuir les flics [60FPS] (107)
+- Most viewed: GTA 6 Gameplay FR – Il vole trop bas en hydravion et finit dans l'eau [60FPS] (902)
 - Not collected: completion, rewatches
 
 ## Tiktok

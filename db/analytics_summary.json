@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T19:05+00:00",
+ "generated": "2026-12-22T07:31+00:00",
  "platforms": {
   "youtube": {
    "retention_by": {
@@ -10,11 +10,11 @@
     "length": [],
     "source_type": []
    },
-   "videos": 161,
+   "videos": 163,
    "measured_24h": 43,
    "median_24h": 117,
-   "median_latest_views": 344,
-   "median_like_rate_pct": 1.51,
+   "median_latest_views": 341,
+   "median_like_rate_pct": 1.5,
    "views_per_follower_median": 3.69,
    "top_share_of_views": 0.03,
    "not_collected": [
@@ -660,9 +660,25 @@
  "recent": [
   {
    "platform": "youtube",
+   "title": "GTA 6 Gameplay FR – Il vole trop bas en hydravion et finit dans l'eau [60FPS]",
+   "published_at": "2026-12-21T20:00:38Z",
+   "views": 902,
+   "views_24h": null,
+   "item": "vci-20261221-hydravion"
+  },
+  {
+   "platform": "youtube",
+   "title": "GTA 6 Gameplay FR – Il rate son atterrissage, puis fait exploser l'avion [60FPS]",
+   "published_at": "2026-12-21T19:57:04Z",
+   "views": 505,
+   "views_24h": null,
+   "item": "vci-20261221-avion"
+  },
+  {
+   "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Il fuit 3 étoiles en hélico, puis saute [60FPS]",
    "published_at": "2026-12-20T18:23:38Z",
-   "views": 65,
+   "views": 107,
    "views_24h": 50,
    "item": "vci-20261220-helico"
   },
@@ -670,7 +686,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Il affronte l'armée en blindé à 6 étoiles [60FPS]",
    "published_at": "2026-12-20T18:13:17Z",
-   "views": 100,
+   "views": 149,
    "views_24h": 75,
    "item": "vci-20261220-blinde"
   },
@@ -678,7 +694,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Un parachute rate sa cible contre une tour [60FPS]",
    "published_at": "2026-12-20T13:08:51Z",
-   "views": 15,
+   "views": 19,
    "views_24h": 9,
    "item": "vci-20261211-204734"
   },
@@ -686,7 +702,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Il saute d'un balcon dans un cabriolet pour fuir les flics [60FPS]",
    "published_at": "2026-12-20T13:06:10Z",
-   "views": 107,
+   "views": 127,
    "views_24h": 80,
    "item": "vci-20261211-204709"
   },
@@ -694,7 +710,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Un ovni survole une voiture en feu [60FPS]",
    "published_at": "2026-12-20T13:05:47Z",
-   "views": 20,
+   "views": 22,
    "views_24h": 20,
    "item": "vci-20261213-223235"
   },
@@ -702,7 +718,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Une Porsche rouge dérape devant un train [60FPS]",
    "published_at": "2026-12-10T21:11:57Z",
-   "views": 1124,
+   "views": 1129,
    "views_24h": 339,
    "item": "vci-20261209-002031"
   },
@@ -841,22 +857,6 @@
    "views": 92,
    "views_24h": 57,
    "item": "vci-20261128-160344"
-  },
-  {
-   "platform": "youtube",
-   "title": "FUSILLADE DANS UNE CASSE AUTO 😱 GTA 6 #Shorts",
-   "published_at": "2026-12-02T11:32:01Z",
-   "views": 546,
-   "views_24h": 530,
-   "item": "vci-20261130-131632"
-  },
-  {
-   "platform": "youtube",
-   "title": "CARAMBOLAGE MONSTRE SUR L'AUTOROUTE 😱 GTA 6 #Shorts",
-   "published_at": "2026-12-01T14:07:54Z",
-   "views": 216,
-   "views_24h": 163,
-   "item": "vci-20261129-100847"
   }
  ]
 }
