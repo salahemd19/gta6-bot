@@ -84,6 +84,7 @@ comments you wrote, what the Explore tab shows now, and any warning Instagram sh
 | 1 | 11 Dec 2026 | 5: ryansaiib, looky_x, elysia.vi, phyzikk, rockstargames | 13 | 4 | 0 | ~19 | ~8 | about 1 tile in 4 is GTA, rest generic French | none |
 | 1b (extra, owner asked "deeper") | 11 Dec 2026 | +4: fauxfilou, rimkuus13_, somallaury, gta6france1 (total 9) | +11 (total ~24) | +3 (total 7) | 3, in French, on fauxfilou, rimkuus13_, gta6france1 | ~15 more, Reels feed now mostly GTA | ~6 | about half the tiles now GTA / gaming | none |
 | Deep (owner asked, before first Reel) | 22 Dec 2026 | +13: viceversaa1, _mocca_31, itspowertv, homme_masque11, wigyt_, mohkinggta, lepirategamer, goodspawn_fr, bri_player, bureaudeleonida, norianne_, onedayinvicecity, vicecentralfr (total 22) | 30 (+1 Story like) | 8 | 5, in French, on somallaury, itspowertv, norianne_, r2s_fut, n3cro.yt | ~30 | ~15 | about 7 tiles in 8 are GTA 6 | none |
+| Deep round 2 (owner asked "more deeper") | 22 Dec 2026 | +2: agguatii, xlaconni (total 24) | +15 (day total 45) | +2 (day total 10) | 0 (day limit of 5 already reached) | ~15 more, watched longer | ~4 | still about 7 tiles in 8 GTA 6 | none |
 
 Days 2-7 were not run (account idle 12-21 Dec). The 22 Dec session stayed inside the Day 5-7 limits.
 
