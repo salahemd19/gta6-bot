@@ -14920,5 +14920,203 @@
    "fight_or_crime": true
   },
   "by": "Cloud Claude review 2026-12-21"
+ },
+ "VCI-5743ddfbfd": {
+  "verdict": "reject",
+  "reason": "Voiture qui brûle, aucun événement net avec payoff.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-7aa1ba664d": {
+  "verdict": "reject",
+  "reason": "Conduite sans incident, léger dérapage seulement.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-bc31800a5f": {
+  "verdict": "reject",
+  "reason": "Quad puis boutique, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-179324b663": {
+  "verdict": "reject",
+  "reason": "Moment flou, l'explosion de mine n'est pas lisible.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-08adf8e72e": {
+  "verdict": "reject",
+  "reason": "Buggy qui roule dans la forêt, événement mineur et fouillis.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-9590e8ab87": {
+  "verdict": "reject",
+  "reason": "Conduite sans incident, épave à peine visible.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-1f5e6bd8b5": {
+  "verdict": "reject",
+  "reason": "Marche dans une salle de sport, aucun événement.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-0a0221b866": {
+  "verdict": "reject",
+  "reason": "Violence sur personnes et armes, payoff peu clair.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-fdb737a2ee": {
+  "verdict": "reject",
+  "reason": "Course à pied puis salon de coiffure, menu, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-66f1b2fed3": {
+  "verdict": "reject",
+  "reason": "Conduite, incident illisible.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-4c0c488a0c": {
+  "verdict": "reject",
+  "reason": "Départ de feu dans un champ mais pas de payoff clair.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-edd784bb70": {
+  "verdict": "reject",
+  "reason": "Escalade puis chute mortelle, écran de mort, payoff faible.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-4a7869c69c": {
+  "verdict": "reject",
+  "reason": "Marche sur un toit, aucun événement.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-798ab1df04": {
+  "verdict": "reject",
+  "reason": "Marche dans un café, aucun événement.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-188d30993e": {
+  "verdict": "reject",
+  "reason": "Conduite puis écran de mort, pas de moment net.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-73221abd9e": {
+  "verdict": "reject",
+  "reason": "Marche et PNJ à terre, événement peu lisible.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-cc82d45cc4": {
+  "verdict": "reject",
+  "reason": "Moto, moment peu lisible.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-8c9e094ea7": {
+  "verdict": "reject",
+  "reason": "Accident sous la pluie illisible, plans coupés.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-20833e2c1a": {
+  "verdict": "reject",
+  "reason": "Bateau en mer, pas d'événement net.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-c3f98eabc7": {
+  "verdict": "reject",
+  "reason": "Appartement sombre, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-9031806ca6": {
+  "verdict": "reject",
+  "reason": "Moto en ville, conduite sans incident.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-9d23af7e17": {
+  "verdict": "keep",
+  "action_fr": "Une voiture bleue percute un camion sur l'autoroute et finit en vrille.",
+  "hooks_fr": [
+   "LA BLEUE VA PASSER OÙ ?",
+   "UN CAMION, UNE BLEUE : QUI GAGNE ?",
+   "CE CAMION VA FAIRE QUOI À LA BLEUE ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   5.0,
+   13.5
+  ],
+  "clean": false,
+  "captions": true,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 9.0,
+  "title_fr": "Une voiture bleue percute un camion sur l'autoroute",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-33c75b3004": {
+  "verdict": "keep",
+  "action_fr": "Une voiture rouge fumante percute une glissière sur l'autoroute puis le conducteur en sort.",
+  "hooks_fr": [
+   "CETTE ROUGE FUMANTE VA OÙ ?",
+   "LA GLISSIÈRE OU LA ROUGE : QUI CÈDE ?",
+   "QUE FAIT LA ROUGE CONTRE LE POTEAU ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   22.5,
+   33.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "game",
+  "focus_x": 0.45,
+  "impact_s": 25.5,
+  "title_fr": "Une voiture rouge percute une glissière d'autoroute",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-09641ae8c2": {
+  "verdict": "keep",
+  "action_fr": "Une voiture bleue décolle sur un talus et fait un salto en l'air.",
+  "hooks_fr": [
+   "CETTE VOITURE VA ATTERRIR OÙ ?",
+   "LE TALUS A FAIT QUOI À LA BLEUE ?",
+   "SALTO OU PAS SALTO : ÇA FINIT COMMENT ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   2.5,
+   11.0
+  ],
+  "clean": false,
+  "captions": true,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 4.7,
+  "title_fr": "Une voiture fait un salto dans la campagne",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-22"
  }
 }
