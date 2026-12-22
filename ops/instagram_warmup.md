@@ -93,7 +93,7 @@ comments you wrote, what the Explore tab shows now, and any warning Instagram sh
 | 3 | scheduled 22 Dec 2026 22:45 (moved up by owner) | vci-20261222-voiture (new car destroyed, joe_bartolozzi/Twitch) | (after it goes live) | Good Day – Nova, Meta default | scheduled in Meta Business Suite |
 | 4 | scheduled 22 Dec 2026 23:00 (moved up by owner) | vci-20261222-tremplin (motorbike "secret ramp", joblessgarrett/Twitch) | (after it goes live) | Europa – JUL, Meta default | owner approved Instagram despite the TikTok blood flag |
 
-Since 22 Dec 2026 (owner): every approved Short also goes to Instagram as a Reel.
+Since 22 Dec 2026 (owner): every approved Short also goes to Instagram as a Reel, 7 Reels per day (no ramp-up), in the windows 12:00-13:30, 15:30-17:30 and 18:30-22:00 Paris, at least 40 min apart.
 
 ## Log
 
