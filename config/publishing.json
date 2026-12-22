@@ -1,25 +1,25 @@
 {
  "timezone": "Europe/London",
  "targets": {
-  "youtube": 21,
-  "tiktok": 21
+  "youtube": 49,
+  "tiktok": 49
  },
  "levels": {
   "youtube": [
-   3,
-   3,
-   3
+   7,
+   7,
+   7
   ],
   "tiktok": [
-   3,
-   4,
-   5
+   7,
+   7,
+   7
   ]
  },
  "level": 0,
  "min_gap_minutes": {
   "youtube": 40,
-  "tiktok": 150
+  "tiktok": 60
  },
  "windows": {
   "youtube": [
@@ -27,6 +27,12 @@
     "name": "lunch",
     "from": "12:00",
     "to": "13:30",
+    "weight": 1
+   },
+   {
+    "name": "afternoon",
+    "from": "15:30",
+    "to": "17:30",
     "weight": 1
    },
    {
@@ -41,6 +47,12 @@
     "name": "lunch",
     "from": "12:00",
     "to": "13:30",
+    "weight": 1
+   },
+   {
+    "name": "afternoon",
+    "from": "15:30",
+    "to": "17:30",
     "weight": 1
    },
    {
