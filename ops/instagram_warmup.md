@@ -77,6 +77,19 @@ comments you wrote, what the Explore tab shows now, and any warning Instagram sh
 
 ---
 
+## Posting notes
+
+- instagram.com on the web has NO music library for Reels. Post through Meta Business Suite instead
+  (business.facebook.com > Créer un reel, logged in with Instagram as vicecity_intel1 since 22 Dec 2026): it has the
+  audio library and a "Programmer" option, but no volume slider, so the song plays at Meta's default level.
+- Browser uploads are capped at 10 MB: re-encode to ~4 Mbps (1080x1920, 60 fps) first.
+
+## Reels posted
+
+| # | Date | Short | Link | Sound | Notes |
+|---|---|---|---|---|---|
+| 1 | 22 Dec 2026 19:21 | vci-20261221-hydravion (seaplane crash, aetheogg/Kick) | https://www.instagram.com/p/DhQypAGlXHb/ | Paradise – Coldplay, Meta default level (owner approved, no volume control) | owner asked 19:00; went out 21 min late |
+
 ## Log
 
 | Day | Date | Follows | Likes | Saves | Comments | Reels watched | Stories | Explore | Warnings |
