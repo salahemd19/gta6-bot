@@ -2,8 +2,8 @@
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 10,
-  "previous_24h": 8,
-  "news_24h": 26,
+  "previous_24h": 6,
+  "news_24h": 25,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
@@ -26,7 +26,7 @@
     "url": "https://kick.com/masonshortland"
    }
   ],
-  "trend": 1.22
+  "trend": 1.57
  },
  "races": {
   "pillar": "RACING & VEHICLES",
@@ -85,7 +85,7 @@
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
   "last_24h": 19,
-  "previous_24h": 20,
+  "previous_24h": 19,
   "news_24h": 0,
   "examples": [
    {
@@ -109,21 +109,17 @@
     "url": "https://www.twitch.tv/kwesiblackslegacy/clip/GleamingSolidMuleDBstyle-DoG9hu29d2lJ84g_"
    }
   ],
-  "trend": 0.95
+  "trend": 1.0
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 23,
-  "previous_24h": 32,
-  "news_24h": 0,
+  "last_24h": 22,
+  "previous_24h": 33,
+  "news_24h": 1,
   "examples": [
    {
     "title": "These crash cams are funny",
     "url": "https://kick.com/levelup-ruben/clips/clip_01M8C2Q4CWYQPMQJ4ZW2ZHPP2R"
-   },
-   {
-    "title": "CHEF 😂",
-    "url": "https://www.twitch.tv/mastersnakou/clip/ImpossibleBlightedRadicchioOneHand-2FZpsrufxs-H-Fwd"
    },
    {
     "title": "LA GLISSADE 😂",
@@ -136,14 +132,18 @@
    {
     "title": "EDIT PRINCESS 💀",
     "url": "https://www.twitch.tv/arckon/clip/ObeseExquisiteMarrowWoofer-0NlQFXRS3-2garfy"
+   },
+   {
+    "title": "STUNT JUMP FAILED",
+    "url": "https://www.twitch.tv/chiblee/clip/BumblingObliviousUdonFrankerZ-9I4RI0dUjH7EALuY"
    }
   ],
-  "trend": 0.73
+  "trend": 0.68
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
   "last_24h": 8,
-  "previous_24h": 16,
+  "previous_24h": 15,
   "news_24h": 2,
   "examples": [
    {
@@ -167,7 +167,7 @@
     "url": "https://kick.com/lowtiergod"
    }
   ],
-  "trend": 0.53
+  "trend": 0.56
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
@@ -221,7 +221,7 @@
  },
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 14,
+  "last_24h": 15,
   "previous_24h": 12,
   "news_24h": 0,
   "examples": [
@@ -246,7 +246,7 @@
     "url": "https://www.twitch.tv/chiblee/clip/BumblingObliviousUdonFrankerZ-9I4RI0dUjH7EALuY"
    }
   ],
-  "trend": 1.15
+  "trend": 1.23
  },
  "english_vehicles": {
   "pillar": "RACING & VEHICLES",
@@ -259,7 +259,7 @@
  "english_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 8,
-  "previous_24h": 5,
+  "previous_24h": 3,
   "news_24h": 22,
   "examples": [
    {
@@ -283,7 +283,7 @@
     "url": "https://kick.com/aikobliss"
    }
   ],
-  "trend": 1.5
+  "trend": 2.25
  },
  "english_life": {
   "pillar": "LEONIDA LIFE & DETAILS",
