@@ -1,7 +1,7 @@
 {
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 8,
+  "last_24h": 9,
   "previous_24h": 7,
   "news_24h": 15,
   "examples": [
@@ -26,7 +26,7 @@
     "url": "https://kick.com/masonshortland"
    }
   ],
-  "trend": 1.12
+  "trend": 1.25
  },
  "races": {
   "pillar": "RACING & VEHICLES",
@@ -85,7 +85,7 @@
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
   "last_24h": 17,
-  "previous_24h": 22,
+  "previous_24h": 21,
   "news_24h": 1,
   "examples": [
    {
@@ -109,12 +109,12 @@
     "url": "https://www.twitch.tv/kwesiblackslegacy/clip/GleamingSolidMuleDBstyle-DoG9hu29d2lJ84g_"
    }
   ],
-  "trend": 0.78
+  "trend": 0.82
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 19,
-  "previous_24h": 35,
+  "last_24h": 17,
+  "previous_24h": 36,
   "news_24h": 0,
   "examples": [
    {
@@ -122,29 +122,29 @@
     "url": "https://kick.com/levelup-ruben/clips/clip_01M8C2Q4CWYQPMQJ4ZW2ZHPP2R"
    },
    {
-    "title": "pauvre madame 😂",
-    "url": "https://www.twitch.tv/yavanah__/clip/HotTalentedBaconGOWSkull-I7bGfWgSL_ZeWhPG"
-   },
-   {
     "title": "CHEF 😂",
     "url": "https://www.twitch.tv/mastersnakou/clip/ImpossibleBlightedRadicchioOneHand-2FZpsrufxs-H-Fwd"
    },
    {
-    "title": "fail",
-    "url": "https://www.twitch.tv/varvaria/clip/TameSpikyPassionfruitPRChase-5zZbOAOrKS5izF9F"
-   },
-   {
     "title": "LA GLISSADE 😂",
     "url": "https://www.twitch.tv/mastersnakou/clip/CreativeCuriousCaterpillarPeanutButterJellyTime-xM_uesCe4Uuy1e6x"
+   },
+   {
+    "title": "J'ai failli rouler sur un lézard → le lézard en question fait 6m de long",
+    "url": "https://www.twitch.tv/hortyunderscore/clip/CulturedSarcasticConsoleFreakinStinkin-eAkf9s6xDvOK_JKv"
+   },
+   {
+    "title": "EDIT PRINCESS 💀",
+    "url": "https://www.twitch.tv/arckon/clip/ObeseExquisiteMarrowWoofer-0NlQFXRS3-2garfy"
    }
   ],
-  "trend": 0.56
+  "trend": 0.49
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
   "last_24h": 8,
   "previous_24h": 19,
-  "news_24h": 2,
+  "news_24h": 3,
   "examples": [
    {
     "title": "omgggstink",
@@ -172,8 +172,8 @@
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
   "last_24h": 3,
-  "previous_24h": 6,
-  "news_24h": 2,
+  "previous_24h": 5,
+  "news_24h": 1,
   "examples": [
    {
     "title": "los NPC de GTA 6 te tienden trampas. ",
@@ -188,18 +188,14 @@
     "url": "https://kick.com/oxfive"
    }
   ],
-  "trend": 0.57
+  "trend": 0.67
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 9,
-  "previous_24h": 11,
+  "last_24h": 7,
+  "previous_24h": 13,
   "news_24h": 7,
   "examples": [
-   {
-    "title": "˚ ༘`⊹ 🌴 Grand Thong Arthur is officially our GOTY!🌴 TY @rockstargames for gifting GTA VI! ‧₊⭑ !pp !slap !tip",
-    "url": "https://www.twitch.tv/elysa/clip/EnticingSpoopyWeaselPRChase-k7yCL_0wiO6dB-FQ"
-   },
    {
     "title": "braquage bancale",
     "url": "https://www.twitch.tv/kandicabri/clip/FriendlyBumblingCheetahMoreCowbell-fA6UZrqZ_0N4zG9F"
@@ -215,9 +211,13 @@
    {
     "title": "🦐 GTA 6 TIME! CHAPTER 4 - LIFE IS FINALLY GOOD! 🩷 VCard set 4 out now @ !GG - Code: Orca for 10% off 🗣️📢",
     "url": "https://www.twitch.tv/shylily/clip/ElegantBlueBeefRaccAttack-TOK_d6K8Qji7HCxD"
+   },
+   {
+    "title": "🦐 GTA 6 TIME! CHAPTER 4 - LIFE IS FINALLY GOOD! 🩷 VCard set 4 out now @ !GG - Code: Orca for 10% off 🗣️📢",
+    "url": "https://www.twitch.tv/shylily/clip/ConcernedCalmIguanaAliens-jd3PZ1pBRYX5D7C6"
    }
   ],
-  "trend": 0.83
+  "trend": 0.57
  },
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
@@ -258,7 +258,7 @@
  },
  "english_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 7,
+  "last_24h": 8,
   "previous_24h": 4,
   "news_24h": 12,
   "examples": [
@@ -283,7 +283,7 @@
     "url": "https://kick.com/razzgo"
    }
   ],
-  "trend": 1.6
+  "trend": 1.8
  },
  "english_life": {
   "pillar": "LEONIDA LIFE & DETAILS",
