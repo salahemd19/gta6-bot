@@ -5461,9 +5461,11 @@
   "score": 0,
   "render_seconds": 157,
   "slot": "2026-12-22T21:09:33+00:00",
-  "youtube": "awaiting approval",
-  "tiktok": "awaiting approval",
-  "issue": 77
+  "youtube": "pending",
+  "tiktok": "pending",
+  "issue": 77,
+  "slot_youtube": "2026-12-23T21:30+00:00",
+  "slot_tiktok": "2026-12-23T20:55+00:00"
  },
  {
   "id": "vci-20261223-pneu",
@@ -5543,9 +5545,11 @@
   "score": 0,
   "render_seconds": 143,
   "slot": "2026-12-22T21:09:36+00:00",
-  "youtube": "awaiting approval",
-  "tiktok": "awaiting approval",
-  "issue": 78
+  "youtube": "pending",
+  "tiktok": "pending",
+  "issue": 78,
+  "slot_youtube": "2026-12-23T20:40+00:00",
+  "slot_tiktok": "2026-12-23T19:55+00:00"
  },
  {
   "id": "vci-20261223-trains",
@@ -5625,9 +5629,11 @@
   "score": 0,
   "render_seconds": 86,
   "slot": "2026-12-22T21:11:58+00:00",
-  "youtube": "awaiting approval",
-  "tiktok": "awaiting approval",
-  "issue": 79
+  "youtube": "pending",
+  "tiktok": "pending",
+  "issue": 79,
+  "slot_youtube": "2026-12-23T16:30+00:00",
+  "slot_tiktok": "2026-12-23T13:20+00:00"
  },
  {
   "id": "vci-20261223-rails",
@@ -5707,10 +5713,12 @@
   "score": 0,
   "render_seconds": 112,
   "slot": "2026-12-22T21:15:49+00:00",
-  "youtube": "awaiting approval",
-  "tiktok": "awaiting approval",
+  "youtube": "pending",
+  "tiktok": "pending",
   "issue": 80,
-  "tg": 281
+  "tg": 281,
+  "slot_youtube": "2026-12-23T13:05+00:00",
+  "slot_tiktok": "2026-12-23T12:20+00:00"
  },
  {
   "id": "vci-20261223-police",
@@ -5790,10 +5798,12 @@
   "score": 0,
   "render_seconds": 71,
   "slot": "2026-12-22T21:15:42+00:00",
-  "youtube": "awaiting approval",
-  "tiktok": "awaiting approval",
+  "youtube": "pending",
+  "tiktok": "pending",
   "issue": 81,
-  "tg": 282
+  "tg": 282,
+  "slot_youtube": "2026-12-23T19:45+00:00",
+  "slot_tiktok": "2026-12-23T18:55+00:00"
  },
  {
   "id": "vci-20261223-motard",
@@ -5873,10 +5883,11 @@
   "score": 0,
   "render_seconds": 90,
   "slot": "2026-12-22T21:15:58+00:00",
-  "youtube": "awaiting approval",
-  "tiktok": "awaiting approval",
+  "youtube": "pending",
+  "tiktok": "pending",
   "issue": 82,
-  "tg": 283
+  "tg": 283,
+  "slot_youtube": "2026-12-23T12:20+00:00"
  },
  {
   "id": "vci-20261223-rampe",
@@ -5956,9 +5967,11 @@
   "score": 0,
   "render_seconds": 117,
   "slot": "2026-12-22T21:15:48+00:00",
-  "youtube": "awaiting approval",
-  "tiktok": "awaiting approval",
+  "youtube": "pending",
+  "tiktok": "pending",
   "issue": 83,
-  "tg": 284
+  "tg": 284,
+  "slot_youtube": "2026-12-23T18:55+00:00",
+  "slot_tiktok": "2026-12-23T16:30+00:00"
  }
 ]
