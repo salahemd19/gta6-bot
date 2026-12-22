@@ -39,22 +39,10 @@
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 10,
-  "previous_24h": 9,
+  "last_24h": 7,
+  "previous_24h": 12,
   "news_24h": 6,
   "examples": [
-   {
-    "title": "avionpt2",
-    "url": "https://www.twitch.tv/sackzi/clip/FrigidCourageousSwallowTebowing-Gy1IvWnDRtFcqAJ3"
-   },
-   {
-    "title": "saut avion fin",
-    "url": "https://www.twitch.tv/sackzi/clip/ResoluteVastOryxAsianGlow-MY1_fMMt1EMgc46b"
-   },
-   {
-    "title": "Avionon",
-    "url": "https://www.twitch.tv/sackzi/clip/BlazingMoralBottleM4xHeh-TdXPY9oysUCGVJRw"
-   },
    {
     "title": "Motorboat",
     "url": "https://www.twitch.tv/skybfly/clip/LittleSmellyCatVoteYea-9JloV2Y1KHFsf6Eu"
@@ -62,9 +50,21 @@
    {
     "title": "GTA VI...CHAPTER 3...Gotta get the SUPERCAR and Finish the RED HULK!",
     "url": "https://www.twitch.tv/persephanii/clip/ResilientRockyKumquatFunRun-z08XuMbCky2S0nIt"
+   },
+   {
+    "title": "spinning helicopter",
+    "url": "https://www.twitch.tv/daddydimmutv/clip/TallMoralSardineDancingBanana-R2I1J-VvqnkqXbT4"
+   },
+   {
+    "title": "Motorboat",
+    "url": "https://www.twitch.tv/skybfly/clip/LittleSmellyCatVoteYea-9JloV2Y1KHFsf6Eu"
+   },
+   {
+    "title": "spinning helicopter",
+    "url": "https://www.twitch.tv/daddydimmutv/clip/TallMoralSardineDancingBanana-R2I1J-VvqnkqXbT4"
    }
   ],
-  "trend": 1.1
+  "trend": 0.62
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
@@ -97,7 +97,7 @@
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 18,
+  "last_24h": 16,
   "previous_24h": 37,
   "news_24h": 0,
   "examples": [
@@ -110,19 +110,19 @@
     "url": "https://www.twitch.tv/alcapoutee/clip/DifferentMiniatureHeronSSSsss-qJT_Cme4YWgx6iAY"
    },
    {
-    "title": "JAJAJAJAJAJA",
-    "url": "https://www.twitch.tv/elvisayomastercard/clip/FunnyKawaiiGoshawkSoonerLater-TN2Oib6tSkZ4RYEU"
-   },
-   {
     "title": "I'll put my ba11s ....lol wait what",
     "url": "https://www.twitch.tv/yogiibutt/clip/AbstemiousBlueTrollSquadGoals-h07gll5O2GB_AXPF"
    },
    {
     "title": "😂😂",
     "url": "https://www.twitch.tv/stormfall33/clip/CooperativeSneakySquidOhMyDog-fEK2c9Gav5ZVkkIU"
+   },
+   {
+    "title": "pauvre madame 😂",
+    "url": "https://www.twitch.tv/yavanah__/clip/HotTalentedBaconGOWSkull-I7bGfWgSL_ZeWhPG"
    }
   ],
-  "trend": 0.5
+  "trend": 0.45
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
@@ -143,12 +143,12 @@
     "url": "https://www.twitch.tv/muvaellaivy/clip/BrainyRudeGarbageWholeWheat-186GnpQb4aEU3WC0"
    },
    {
-    "title": "EOTW! HIT A GOAL - GAMES - REACTS",
-    "url": "https://kick.com/lowtiergod"
+    "title": "OMG did you see that head",
+    "url": "https://www.twitch.tv/weenbomb/clip/CalmThoughtfulScorpionOhMyDog-N7ehRjw5l3FLd_H0"
    },
    {
-    "title": "FIFINHA COM A GALERINHA ▪︎ !react !amazon !social",
-    "url": "https://kick.com/sinxplays"
+    "title": "EOTW! HIT A GOAL - GAMES - REACTS",
+    "url": "https://kick.com/lowtiergod"
    }
   ],
   "trend": 0.45
@@ -156,7 +156,7 @@
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
   "last_24h": 5,
-  "previous_24h": 8,
+  "previous_24h": 7,
   "news_24h": 1,
   "examples": [
    {
@@ -180,11 +180,11 @@
     "url": "https://www.twitch.tv/nyanners/clip/ObedientEasyOrcaBCWarrior-Mn2Sjqzz5w8rjT7k"
    }
   ],
-  "trend": 0.67
+  "trend": 0.75
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 5,
+  "last_24h": 6,
   "previous_24h": 12,
   "news_24h": 6,
   "examples": [
@@ -197,24 +197,24 @@
     "url": "https://www.twitch.tv/bocabola/clip/BadInexpensiveMonitorOSsloth-x1vPKRgzXF0gRAUL"
    },
    {
+    "title": "A little affection before the big Heist",
+    "url": "https://www.twitch.tv/fulipopstreaming/clip/LongInexpensiveEyeballSoonerLater-BrAqq8tNdwFWmgf8"
+   },
+   {
+    "title": "braquage bancale",
+    "url": "https://www.twitch.tv/kandicabri/clip/FriendlyBumblingCheetahMoreCowbell-fA6UZrqZ_0N4zG9F"
+   },
+   {
     "title": "HOY ES MI CUMPLEAÑOS. acepto regalos en forma de dinero",
     "url": "https://kick.com/eldemente"
-   },
-   {
-    "title": "🔥 24/7 STREAM GTA 6 VI DROPS FREE NEW BADGE 🔥 SUNSET DROP DROPS ACTIVE BADGE !clip !shop !tt !ig !dc !tip",
-    "url": "https://kick.com/petrmich99"
-   },
-   {
-    "title": "LETS DO SOME small ROBBERY",
-    "url": "https://kick.com/spuddfps"
    }
   ],
-  "trend": 0.46
+  "trend": 0.54
  },
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
   "last_24h": 4,
-  "previous_24h": 18,
+  "previous_24h": 17,
   "news_24h": 1,
   "examples": [
    {
@@ -234,7 +234,7 @@
     "url": "https://www.twitch.tv/psp1g/clip/FitZanyPeafowlTheRinger-H-mLrxqDn-v6S9Ko"
    }
   ],
-  "trend": 0.26
+  "trend": 0.28
  },
  "english_vehicles": {
   "pillar": "RACING & VEHICLES",
