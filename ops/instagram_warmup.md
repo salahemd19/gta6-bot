@@ -91,6 +91,7 @@ comments you wrote, what the Explore tab shows now, and any warning Instagram sh
 | 1 | 22 Dec 2026 19:21 | vci-20261221-hydravion (seaplane crash, aetheogg/Kick) | https://www.instagram.com/p/DhQypAGlXHb/ | Paradise – Coldplay, Meta default level (owner approved, no volume control) | owner asked 19:00; went out 21 min late. After 1 h: 116 views, 75 viewers (100 % non-followers), avg watch 0:03 of 0:16, 0 likes / comments / saves / shares |
 | 2 | scheduled 23 Dec 2026 12:30 | vci-20261222-chute (parachute, samwitch/Twitch) | (after it goes live) | Jet Lag – Tiakola, Jorja Smith, Meta default | scheduled in Meta Business Suite |
 | 3 | scheduled 23 Dec 2026 19:00 | vci-20261222-voiture (new car destroyed, joe_bartolozzi/Twitch) | (after it goes live) | Good Day – Nova, Meta default | scheduled in Meta Business Suite |
+| 4 | scheduled 24 Dec 2026 12:30 | vci-20261222-tremplin (motorbike "secret ramp", joblessgarrett/Twitch) | (after it goes live) | Europa – JUL, Meta default | owner approved Instagram despite the TikTok blood flag |
 
 Since 22 Dec 2026 (owner): every approved Short also goes to Instagram as a Reel.
 
