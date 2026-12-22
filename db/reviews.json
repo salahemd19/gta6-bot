@@ -15609,5 +15609,203 @@
    "fight_or_crime": false
   },
   "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-a8708afc3d": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (marche, conduite sans incident, menu ou moment peu clair)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-cca0273121": {
+  "verdict": "keep",
+  "action_fr": "Une voiture bleue décolle d'une rampe puis s'écrase contre une grue sur un chantier.",
+  "hooks_fr": [
+   "LA RAMPE, ELLE MÈNE OÙ ?",
+   "LA GRUE VA-T-ELLE TENIR ?",
+   "LA VOITURE BLEUE S'EN SORT ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   4.0,
+   17.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 13.7,
+  "title_fr": "Une voiture saute d'une rampe et percute une grue",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-2ab46385f5": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (marche, conduite sans incident, menu ou moment peu clair)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-62f0ecd4f1": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (marche, conduite sans incident, menu ou moment peu clair)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-09f25ebf42": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (marche, conduite sans incident, menu ou moment peu clair)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-c247894412": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (marche, conduite sans incident, menu ou moment peu clair)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-d67fe6c8b7": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (marche, conduite sans incident, menu ou moment peu clair)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-ea0f0e315a": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (marche, conduite sans incident, menu ou moment peu clair)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-76b5b2cc32": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (marche, conduite sans incident, menu ou moment peu clair)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-723e838a6c": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (marche, conduite sans incident, menu ou moment peu clair)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-bae93b2a96": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (marche, conduite sans incident, menu ou moment peu clair)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-c067d4f0bb": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (marche, conduite sans incident, menu ou moment peu clair)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-d00d9256ef": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (marche, conduite sans incident, menu ou moment peu clair)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-5b837ef9e5": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (marche, conduite sans incident, menu ou moment peu clair)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-497e9ec175": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (marche, conduite sans incident, menu ou moment peu clair)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-45182741a3": {
+  "verdict": "keep",
+  "action_fr": "Un fourgon blindé roule sur l'autoroute puis se retourne et dévale la chaussée.",
+  "hooks_fr": [
+   "LE FOURGON, IL PASSE OÙ ?",
+   "L'AUTOROUTE, ELLE LAISSE QUI ?",
+   "LE BLINDÉ VA FINIR COMMENT ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   6.0,
+   16.5
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "game",
+  "focus_x": 0.5,
+  "impact_s": 8.4,
+  "title_fr": "Un fourgon blindé se retourne sur l'autoroute",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-8fbe283f91": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (marche, conduite sans incident, menu ou moment peu clair)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-8ccb5c2bc1": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (marche, conduite sans incident, menu ou moment peu clair)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-e44a406294": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (marche, conduite sans incident, menu ou moment peu clair)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-d2c3ea3b0b": {
+  "verdict": "keep",
+  "action_fr": "Une voiture verte fonce dans un tas de ferraille et finit retournée, puis Lucia sort de l'épave.",
+  "hooks_fr": [
+   "LUCIA OU LA FERRAILLE : QUI GAGNE ?",
+   "LA VOITURE VERTE, ELLE FINIT OÙ ?",
+   "LE TAS DE FERRAILLE, ÇA PASSE ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   2.0,
+   14.5
+  ],
+  "clean": false,
+  "captions": true,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 3.3,
+  "title_fr": "Lucia s'écrase dans un tas de ferraille",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-5e6793bc96": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (marche, conduite sans incident, menu ou moment peu clair)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-e2bd1d560d": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (marche, conduite sans incident, menu ou moment peu clair)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-21c3c62a62": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (marche, conduite sans incident, menu ou moment peu clair)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-2555ee1da3": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (marche, conduite sans incident, menu ou moment peu clair)",
+  "by": "Cloud Claude review 2026-12-22"
  }
 }
