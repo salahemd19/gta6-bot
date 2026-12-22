@@ -1712,3 +1712,9 @@
 {"at": "2026-12-22T21:27:55+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
 {"at": "2026-12-22T21:27:56+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
 {"at": "2026-12-22T21:27:59+00:00", "job": "recovery", "result": "ok", "detail": "telegram.yml was failed; started again"}
+{"at": "2026-12-22T21:29:14+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-12-22T21:32:16+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
+{"at": "2026-12-22T21:32:16+00:00", "job": "calendar", "result": "ok", "detail": "youtube 3/7 today | tiktok 2/7 today"}
+{"at": "2026-12-22T21:32:17+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled nothing; confirmed nothing"}
+{"at": "2026-12-22T21:32:17+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
+{"at": "2026-12-22T21:32:17+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}

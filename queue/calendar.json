@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T21:27+00:00",
+ "generated": "2026-12-22T21:32+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -186,14 +186,6 @@
        "id": "vci-20261222-chute",
        "status": "scheduled",
        "title": "GTA 6 Gameplay FR – Elle saute d'une tour en parachute et s'écrase sur un toit [60FPS]"
-      },
-      {
-       "local": "21:55",
-       "utc": "2026-12-22T21:55+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
       }
      ]
     },
@@ -325,10 +317,95 @@
    "target": 49,
    "cap": 7,
    "filled_today": 2,
-   "empty_next_days": 15
+   "empty_next_days": 14
   }
  },
- "blocked": [],
- "waiting_approval": [],
+ "blocked": [
+  {
+   "id": "vci-20261223-motard",
+   "platform": "tiktok",
+   "why": "risque TikTok élevé (titre : violence contre une personne)"
+  }
+ ],
+ "waiting_approval": [
+  {
+   "id": "vci-20261223-jetski",
+   "platform": "youtube",
+   "issue": 77,
+   "title": "GTA 6 Gameplay FR – Un jet-ski percute un yacht en pleine mer [60FPS]"
+  },
+  {
+   "id": "vci-20261223-pneu",
+   "platform": "youtube",
+   "issue": 78,
+   "title": "GTA 6 Gameplay FR – Une décapotable atterrit sur un toit avec un pneu géant [60FPS]"
+  },
+  {
+   "id": "vci-20261223-trains",
+   "platform": "youtube",
+   "issue": 79,
+   "title": "GTA 6 Gameplay FR – Une voiture est écrasée par un train sur les rails [60FPS]"
+  },
+  {
+   "id": "vci-20261223-rails",
+   "platform": "youtube",
+   "issue": 80,
+   "title": "GTA 6 Gameplay FR – Une voiture tombe d'un pont levant dans l'eau [60FPS]"
+  },
+  {
+   "id": "vci-20261223-police",
+   "platform": "youtube",
+   "issue": 81,
+   "title": "GTA 6 Gameplay FR – Une voiture en fuite prend feu et explose"
+  },
+  {
+   "id": "vci-20261223-motard",
+   "platform": "youtube",
+   "issue": 82,
+   "title": "GTA 6 Gameplay FR – Un motard est projeté par-dessus une grille"
+  },
+  {
+   "id": "vci-20261223-rampe",
+   "platform": "youtube",
+   "issue": 83,
+   "title": "GTA 6 Gameplay FR – Une voiture se retourne après une rampe [60FPS]"
+  },
+  {
+   "id": "vci-20261223-jetski",
+   "platform": "tiktok",
+   "issue": 77,
+   "title": "GTA 6 Gameplay FR – Un jet-ski percute un yacht en pleine mer [60FPS]"
+  },
+  {
+   "id": "vci-20261223-pneu",
+   "platform": "tiktok",
+   "issue": 78,
+   "title": "GTA 6 Gameplay FR – Une décapotable atterrit sur un toit avec un pneu géant [60FPS]"
+  },
+  {
+   "id": "vci-20261223-trains",
+   "platform": "tiktok",
+   "issue": 79,
+   "title": "GTA 6 Gameplay FR – Une voiture est écrasée par un train sur les rails [60FPS]"
+  },
+  {
+   "id": "vci-20261223-rails",
+   "platform": "tiktok",
+   "issue": 80,
+   "title": "GTA 6 Gameplay FR – Une voiture tombe d'un pont levant dans l'eau [60FPS]"
+  },
+  {
+   "id": "vci-20261223-police",
+   "platform": "tiktok",
+   "issue": 81,
+   "title": "GTA 6 Gameplay FR – Une voiture en fuite prend feu et explose"
+  },
+  {
+   "id": "vci-20261223-rampe",
+   "platform": "tiktok",
+   "issue": 83,
+   "title": "GTA 6 Gameplay FR – Une voiture se retourne après une rampe [60FPS]"
+  }
+ ],
  "missed": []
 }
