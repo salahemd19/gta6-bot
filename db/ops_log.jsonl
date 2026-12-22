@@ -1740,3 +1740,10 @@
 {"at": "2026-12-22T21:53:19+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
 {"at": "2026-12-22T21:53:21+00:00", "job": "analytics_collect", "result": "ok", "detail": "99 YouTube readings; 7 new retention readings (TikTok needs a CSV import)"}
 {"at": "2026-12-22T21:53:21+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
+{"at": "2026-12-22T22:52:08+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-12-22T22:53:53+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
+{"at": "2026-12-22T22:53:53+00:00", "job": "calendar", "result": "ok", "detail": "youtube 3/7 today | tiktok 2/7 today"}
+{"at": "2026-12-22T22:53:54+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled nothing; confirmed nothing; Buffer queue full for ['youtube'], waiting"}
+{"at": "2026-12-22T22:53:54+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
+{"at": "2026-12-22T22:53:56+00:00", "job": "analytics_collect", "result": "ok", "detail": "99 YouTube readings; 7 new retention readings (TikTok needs a CSV import)"}
+{"at": "2026-12-22T22:53:56+00:00", "job": "monitor", "result": "ok", "detail": "1 checks; alerts: none; unexpected state changes: 0"}
