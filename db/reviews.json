@@ -16126,5 +16126,125 @@
   "verdict": "reject",
   "reason": "pas d'événement assez fort (score < 8), écran non jouable, cutscène ou contenu inadapté (strict)",
   "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-e5ae2c6287": {
+  "verdict": "reject",
+  "reason": "Conduite sans incident, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-314da951b2": {
+  "verdict": "reject",
+  "reason": "Facecam, pas de gameplay",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-d900656127": {
+  "verdict": "reject",
+  "reason": "Embouteillage sans événement clair, trop court",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-916cfa8ca3": {
+  "verdict": "reject",
+  "reason": "Marche sur un toit puis carte, pas d'événement fort",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-038c251a67": {
+  "verdict": "reject",
+  "reason": "Conduite sans incident",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-faf6548961": {
+  "verdict": "reject",
+  "reason": "Marche sur un viaduc, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-a31824a494": {
+  "verdict": "reject",
+  "reason": "Voiture abîmée, pas d'événement net (moins de 8)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-146f3d2363": {
+  "verdict": "reject",
+  "reason": "Conduite normale",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-26a1332f93": {
+  "verdict": "reject",
+  "reason": "Conduite sans incident",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-887bb7b0cb": {
+  "verdict": "reject",
+  "reason": "Collisions de nuit, payoff peu lisible, score sous 8",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-f650f96be6": {
+  "verdict": "reject",
+  "reason": "Conduite sans incident",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-a52a41a01e": {
+  "verdict": "reject",
+  "reason": "Conduite sans incident",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-c114cc5062": {
+  "verdict": "reject",
+  "reason": "Chute de moto, événement mineur (7 max)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-f9bcb9601a": {
+  "verdict": "reject",
+  "reason": "Chute de moto et camion, événement mineur et confus",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-461f7e55b5": {
+  "verdict": "reject",
+  "reason": "Plongée, exploration seulement",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-6929d87e30": {
+  "verdict": "reject",
+  "reason": "Bateau sur scenery, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-a0e321f69a": {
+  "verdict": "reject",
+  "reason": "Cinématique de l'histoire",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-35e66e9f7b": {
+  "verdict": "reject",
+  "reason": "Téléphone et scooter, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-e017183281": {
+  "verdict": "reject",
+  "reason": "Facecam uniquement, pas de gameplay",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-e1011af79a": {
+  "verdict": "reject",
+  "reason": "Boutique, violence, écran flou, pas d'événement net",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-ddfeed7186": {
+  "verdict": "reject",
+  "reason": "Bagarre violente de nuit, trop risqué",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-82e1b798f2": {
+  "verdict": "reject",
+  "reason": "Atterrissage d'avion sans événement",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-885502b281": {
+  "verdict": "reject",
+  "reason": "Bagarre violente de nuit, trop risqué",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-92e6852a81": {
+  "verdict": "reject",
+  "reason": "Conduite sans incident",
+  "by": "Cloud Claude review 2026-12-22"
  }
 }
