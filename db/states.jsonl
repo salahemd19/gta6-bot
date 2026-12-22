@@ -279,3 +279,4 @@
 {"at": "2026-12-21T21:55:20+00:00", "item": "vci-20261222-chute", "issue": 74, "platform": "tiktok", "state": "SCHEDULED", "evidence": "scheduled 2026-12-22T20:30+00:00 (owner ordered in chat 2026-12-21; scheduled by hand in TikTok Studio)", "from": null}
 {"at": "2026-12-22T18:01:44+00:00", "item": "vci-20261222-voiture", "issue": 73, "platform": "tiktok", "state": "PROCESSING", "evidence": "time passed, public page not confirmed", "from": "SCHEDULED"}
 {"at": "2026-12-22T18:01:44+00:00", "item": "vci-20261222-chute", "issue": 74, "platform": "youtube", "state": "ANALYTICS_PENDING", "evidence": "public link, no statistics yet: https://www.youtube.com/shorts/eft0pJLPCkU", "from": "SCHEDULED"}
+{"at": "2026-12-22T19:20:13+00:00", "item": "vci-20261222-voiture", "issue": 73, "platform": "youtube", "state": "PUBLICATION_CONFIRMED", "evidence": "public link and statistics: https://www.youtube.com/shorts/Em4-ASeROd0", "from": "SCHEDULED"}

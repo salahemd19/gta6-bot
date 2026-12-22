@@ -15979,5 +15979,152 @@
   "verdict": "reject",
   "reason": "pas d'événement clair, écran non jouable, contenu inadapté ou hors format (strict)",
   "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-b015cb6deb": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran non jouable, cutscène ou contenu inadapté (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-83dd7c0e96": {
+  "verdict": "reject",
+  "reason": "pas du gameplay GTA 6 (avatar VTuber)",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-0f8044a52e": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran non jouable, cutscène ou contenu inadapté (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-6449eff2f6": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran non jouable, cutscène ou contenu inadapté (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-73cb2d21c7": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran non jouable, cutscène ou contenu inadapté (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-9b50ee1568": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran non jouable, cutscène ou contenu inadapté (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-9b377722e5": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran non jouable, cutscène ou contenu inadapté (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-be22dc2b76": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran non jouable, cutscène ou contenu inadapté (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-b472128b05": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran non jouable, cutscène ou contenu inadapté (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-7f379b32eb": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran non jouable, cutscène ou contenu inadapté (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-abf3ccee0b": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran non jouable, cutscène ou contenu inadapté (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-ba98b8c28f": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran non jouable, cutscène ou contenu inadapté (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-3bd39bc922": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran non jouable, cutscène ou contenu inadapté (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-26b8b63796": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran non jouable, cutscène ou contenu inadapté (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-f60c15c0e3": {
+  "verdict": "keep",
+  "action_fr": "Un camion se renverse sur l'autoroute de nuit, puis la voiture rose finit sur le toit.",
+  "hooks_fr": [
+   "LE CAMION A FAIT QUOI SUR L'AUTOROUTE ?",
+   "LA PORSCHE ROSE EN SORT COMMENT ?",
+   "QUI A TOUCHÉ LE SEMI EN PREMIER ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   0.0,
+   8.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "none",
+  "focus_x": 0.5,
+  "impact_s": 6.0,
+  "title_fr": "Un camion se renverse sur l'autoroute de nuit",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-6cbd59edeb": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran non jouable, cutscène ou contenu inadapté (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-c4b1cb1594": {
+  "verdict": "reject",
+  "reason": "cutscène de l'histoire",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-88eaf9a49d": {
+  "verdict": "reject",
+  "reason": "contenu sexuel / scène suggestive, rejeté",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-31b542363c": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran non jouable, cutscène ou contenu inadapté (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-93c60e778c": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran non jouable, cutscène ou contenu inadapté (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-6271b1b943": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran non jouable, cutscène ou contenu inadapté (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-b0b146eb54": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran non jouable, cutscène ou contenu inadapté (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-48e189e3ca": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran non jouable, cutscène ou contenu inadapté (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-e8c32dff05": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran non jouable, cutscène ou contenu inadapté (strict)",
+  "by": "Cloud Claude review 2026-12-22"
  }
 }
