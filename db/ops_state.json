@@ -2,7 +2,7 @@
  "jobs": {
   "approvals": {
    "failures": 0,
-   "last_ok": "2026-12-22T21:21:14+00:00",
+   "last_ok": "2026-12-22T21:25:01+00:00",
    "result": "no new decision",
    "error": null
   },
@@ -14,7 +14,7 @@
   },
   "calendar": {
    "failures": 0,
-   "last_ok": "2026-12-22T21:23:44+00:00",
+   "last_ok": "2026-12-22T21:27:55+00:00",
    "result": "youtube 3/7 today | tiktok 2/7 today",
    "error": null
   },
@@ -32,26 +32,26 @@
   },
   "reviews": {
    "failures": 0,
-   "last_ok": "2026-12-22T21:23:44+00:00",
+   "last_ok": "2026-12-22T21:27:55+00:00",
    "result": "no new verdict",
    "error": null
   },
   "post_buffer": {
    "failures": 0,
-   "last_ok": "2026-12-22T21:23:44+00:00",
+   "last_ok": "2026-12-22T21:27:55+00:00",
    "result": "scheduled nothing; confirmed nothing",
    "error": null
   },
   "verify_youtube": {
    "failures": 0,
-   "last_ok": "2026-12-22T21:23:44+00:00",
+   "last_ok": "2026-12-22T21:27:55+00:00",
    "result": "nothing to verify",
    "error": null
   },
   "monitor": {
    "failures": 0,
-   "last_ok": "2026-12-22T21:23:45+00:00",
-   "result": "2 checks; alerts: none; unexpected state changes: 0",
+   "last_ok": "2026-12-22T21:27:56+00:00",
+   "result": "0 checks; alerts: none; unexpected state changes: 0",
    "error": null
   },
   "music_trends": {
@@ -65,7 +65,7 @@
   "radar.yml": {
    "name": "Discovery radar",
    "health": "ok",
-   "age_h": 0.1,
+   "age_h": 0.2,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51171772305"
   },
   "engine.yml": {
@@ -77,23 +77,25 @@
   "backup.yml": {
    "name": "Database backup",
    "health": "ok",
-   "age_h": 17.5,
+   "age_h": 17.6,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/50967153075"
   },
   "post.yml": {
    "name": "Publisher",
    "health": "ok",
-   "age_h": 0.7,
+   "age_h": 0.8,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51164926306"
   },
   "telegram.yml": {
    "name": "Telegram approvals",
-   "health": "ok",
-   "age_h": 0.0,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51165977621"
+   "health": "failed",
+   "age_h": 0.1,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51173029560",
+   "recovered": "failed:51173029560"
   }
  },
  "alerts": [
-  "Not confirmed public: vci-20261222-voiture on tiktok"
+  "Not confirmed public: vci-20261222-voiture on tiktok",
+  "Workflow Telegram approvals: failed"
  ]
 }
