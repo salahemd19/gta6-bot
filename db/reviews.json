@@ -15807,5 +15807,177 @@
   "verdict": "reject",
   "reason": "pas d'événement assez fort (marche, conduite sans incident, menu ou moment peu clair)",
   "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-26819b14c9": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, écran non jouable, contenu inadapté ou hors format (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-3d19215b5b": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, écran non jouable, contenu inadapté ou hors format (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-bf08d39a16": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, écran non jouable, contenu inadapté ou hors format (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-021bb44146": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, écran non jouable, contenu inadapté ou hors format (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-f943590ce5": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, écran non jouable, contenu inadapté ou hors format (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-d65d8a8083": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, écran non jouable, contenu inadapté ou hors format (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-0c247ee78b": {
+  "verdict": "keep",
+  "action_fr": "Un motard perd le contrôle sur l'autoroute et chute lourdement sur la chaussée.",
+  "hooks_fr": [
+   "LA MOTO TIENT-ELLE SUR CETTE ROUTE ?",
+   "LE MOTARD VA FINIR OÙ ?",
+   "CETTE MOTO ROULE ENCORE LONGTEMPS ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   6.5,
+   14.5
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.45,
+  "impact_s": 8.5,
+  "title_fr": "Un motard chute sur l'autoroute",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-8cab0b55e0": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, écran non jouable, contenu inadapté ou hors format (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-fabc5f7d63": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, écran non jouable, contenu inadapté ou hors format (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-375cbf05ce": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, écran non jouable, contenu inadapté ou hors format (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-1a4a03d81b": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, écran non jouable, contenu inadapté ou hors format (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-5001f583b4": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, écran non jouable, contenu inadapté ou hors format (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-89d0e857f7": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, écran non jouable, contenu inadapté ou hors format (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-c03b65947d": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, écran non jouable, contenu inadapté ou hors format (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-f40f36f9a0": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, écran non jouable, contenu inadapté ou hors format (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-12fc708760": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, écran non jouable, contenu inadapté ou hors format (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-b0ad28b0b6": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, écran non jouable, contenu inadapté ou hors format (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-b2fabd446f": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, écran non jouable, contenu inadapté ou hors format (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-f7936790bd": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, écran non jouable, contenu inadapté ou hors format (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-3060db796e": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, écran non jouable, contenu inadapté ou hors format (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-21d40c013b": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, écran non jouable, contenu inadapté ou hors format (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-54de488dd1": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, écran non jouable, contenu inadapté ou hors format (strict)",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-a3c4cfc9d9": {
+  "verdict": "keep",
+  "action_fr": "Une voiture roule sur des rails vers un pont levant et finit dans l'eau, puis une voiture est projetée hors de l'eau.",
+  "hooks_fr": [
+   "LE PONT LEVANT : LA VOITURE PASSE ?",
+   "LA VOITURE FAIT QUOI AU BOUT DES RAILS ?",
+   "CE PONT, ELLE LE SAUTE OU PAS ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   3.5,
+   13.5
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 7.0,
+  "title_fr": "Une voiture tombe d'un pont levant dans l'eau",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-8dc159a104": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, écran non jouable, contenu inadapté ou hors format (strict)",
+  "by": "Cloud Claude review 2026-12-22"
  }
 }
