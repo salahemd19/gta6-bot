@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T21:41+00:00",
+ "generated": "2026-12-22T21:44+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -42,41 +42,16 @@
       {
        "local": "12:20",
        "utc": "2026-12-23T12:20+00:00",
-       "window": "lunch",
+       "window": "fixed",
        "id": "vci-20261223-motard",
-       "status": "assigned",
-       "title": "GTA 6 Gameplay FR – Un motard est projeté par-dessus une grille",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261223-motard_youtube.mp4",
-        "title": "GTA 6 Gameplay FR – Un motard est projeté par-dessus une grille",
-        "description": "Un motard heurte une camionnette et est propulsé par-dessus une grille.\n\nGameplay : wachinanii sur Kick – https://kick.com/wachinanii/clips/clip_01M8PRFXJKE73J7648E2Z9C05W\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
-        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-drift",
-         "title": "VCI Drift",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [],
-         "volume_db": -16.5
-        }
-       }
+       "status": "scheduled",
+       "title": "GTA 6 Gameplay FR – Un motard est projeté par-dessus une grille"
       },
       {
        "local": "13:05",
        "utc": "2026-12-23T13:05+00:00",
-       "window": "lunch",
        "id": "vci-20261223-rails",
+       "window": "lunch",
        "status": "assigned",
        "title": "GTA 6 Gameplay FR – Une voiture tombe d'un pont levant dans l'eau [60FPS]",
        "package": {
@@ -108,8 +83,8 @@
       {
        "local": "16:30",
        "utc": "2026-12-23T16:30+00:00",
-       "window": "afternoon",
        "id": "vci-20261223-trains",
+       "window": "afternoon",
        "status": "assigned",
        "title": "GTA 6 Gameplay FR – Une voiture est écrasée par un train sur les rails [60FPS]",
        "package": {
@@ -141,8 +116,8 @@
       {
        "local": "18:55",
        "utc": "2026-12-23T18:55+00:00",
-       "window": "evening",
        "id": "vci-20261223-rampe",
+       "window": "evening",
        "status": "assigned",
        "title": "GTA 6 Gameplay FR – Une voiture se retourne après une rampe [60FPS]",
        "package": {
@@ -174,8 +149,8 @@
       {
        "local": "19:45",
        "utc": "2026-12-23T19:45+00:00",
-       "window": "evening",
        "id": "vci-20261223-police",
+       "window": "evening",
        "status": "assigned",
        "title": "GTA 6 Gameplay FR – Une voiture en fuite prend feu et explose",
        "package": {
@@ -207,8 +182,8 @@
       {
        "local": "20:40",
        "utc": "2026-12-23T20:40+00:00",
-       "window": "evening",
        "id": "vci-20261223-pneu",
+       "window": "evening",
        "status": "assigned",
        "title": "GTA 6 Gameplay FR – Une décapotable atterrit sur un toit avec un pneu géant [60FPS]",
        "package": {
@@ -240,8 +215,8 @@
       {
        "local": "21:30",
        "utc": "2026-12-23T21:30+00:00",
-       "window": "evening",
        "id": "vci-20261223-jetski",
+       "window": "evening",
        "status": "assigned",
        "title": "GTA 6 Gameplay FR – Un jet-ski percute un yacht en pleine mer [60FPS]",
        "package": {
@@ -365,6 +340,68 @@
      ]
     },
     {
+     "date": "2026-12-23",
+     "cap": 7,
+     "slots": [
+      {
+       "local": "12:20",
+       "utc": "2026-12-23T12:20+00:00",
+       "window": "fixed",
+       "id": "vci-20261223-rails",
+       "status": "scheduled",
+       "title": "GTA 6 Gameplay FR – Une voiture tombe d'un pont levant dans l'eau [60FPS]"
+      },
+      {
+       "local": "13:20",
+       "utc": "2026-12-23T13:20+00:00",
+       "window": "fixed",
+       "id": "vci-20261223-trains",
+       "status": "scheduled",
+       "title": "GTA 6 Gameplay FR – Une voiture est écrasée par un train sur les rails [60FPS]"
+      },
+      {
+       "local": "16:30",
+       "utc": "2026-12-23T16:30+00:00",
+       "window": "fixed",
+       "id": "vci-20261223-rampe",
+       "status": "scheduled",
+       "title": "GTA 6 Gameplay FR – Une voiture se retourne après une rampe [60FPS]"
+      },
+      {
+       "local": "18:55",
+       "utc": "2026-12-23T18:55+00:00",
+       "window": "fixed",
+       "id": "vci-20261223-police",
+       "status": "scheduled",
+       "title": "GTA 6 Gameplay FR – Une voiture en fuite prend feu et explose"
+      },
+      {
+       "local": "19:55",
+       "utc": "2026-12-23T19:55+00:00",
+       "window": "fixed",
+       "id": "vci-20261223-pneu",
+       "status": "scheduled",
+       "title": "GTA 6 Gameplay FR – Une décapotable atterrit sur un toit avec un pneu géant [60FPS]"
+      },
+      {
+       "local": "20:55",
+       "utc": "2026-12-23T20:55+00:00",
+       "window": "fixed",
+       "id": "vci-20261223-jetski",
+       "status": "scheduled",
+       "title": "GTA 6 Gameplay FR – Un jet-ski percute un yacht en pleine mer [60FPS]"
+      },
+      {
+       "local": "21:55",
+       "utc": "2026-12-23T21:55+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      }
+     ]
+    },
+    {
      "date": "2026-12-24",
      "cap": 7,
      "slots": [
@@ -419,206 +456,6 @@
       {
        "local": "21:55",
        "utc": "2026-12-24T21:55+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "cap": 7,
-     "slots": [
-      {
-       "local": "12:20",
-       "utc": "2026-12-23T12:20+00:00",
-       "window": "lunch",
-       "id": "vci-20261223-rails",
-       "status": "assigned",
-       "title": "GTA 6 Gameplay FR – Une voiture tombe d'un pont levant dans l'eau [60FPS]",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261223-rails_tiktok.mp4",
-        "caption": "GTA 6 Gameplay FR – Une voiture tombe d'un pont levant dans l'eau [60FPS] 🎥 jeuserieux (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-heist",
-         "title": "VCI Heist",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [],
-         "volume_db": -16.5
-        }
-       }
-      },
-      {
-       "local": "13:20",
-       "utc": "2026-12-23T13:20+00:00",
-       "window": "lunch",
-       "id": "vci-20261223-trains",
-       "status": "assigned",
-       "title": "GTA 6 Gameplay FR – Une voiture est écrasée par un train sur les rails [60FPS]",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261223-trains_tiktok.mp4",
-        "caption": "GTA 6 Gameplay FR – Une voiture est écrasée par un train sur les rails [60FPS] 🎥 amslowtw (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-drift",
-         "title": "VCI Drift",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [],
-         "volume_db": -16.5
-        }
-       }
-      },
-      {
-       "local": "16:30",
-       "utc": "2026-12-23T16:30+00:00",
-       "window": "afternoon",
-       "id": "vci-20261223-rampe",
-       "status": "assigned",
-       "title": "GTA 6 Gameplay FR – Une voiture se retourne après une rampe [60FPS]",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261223-rampe_tiktok.mp4",
-        "caption": "GTA 6 Gameplay FR – Une voiture se retourne après une rampe [60FPS] 🎥 tone (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-heist",
-         "title": "VCI Heist",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [],
-         "volume_db": -16.5
-        }
-       }
-      },
-      {
-       "local": "18:55",
-       "utc": "2026-12-23T18:55+00:00",
-       "window": "evening",
-       "id": "vci-20261223-police",
-       "status": "assigned",
-       "title": "GTA 6 Gameplay FR – Une voiture en fuite prend feu et explose",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261223-police_tiktok.mp4",
-        "caption": "GTA 6 Gameplay FR – Une voiture en fuite prend feu et explose 🎥 kandicabri (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-heist",
-         "title": "VCI Heist",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [],
-         "volume_db": -16.5
-        }
-       }
-      },
-      {
-       "local": "19:55",
-       "utc": "2026-12-23T19:55+00:00",
-       "window": "evening",
-       "id": "vci-20261223-pneu",
-       "status": "assigned",
-       "title": "GTA 6 Gameplay FR – Une décapotable atterrit sur un toit avec un pneu géant [60FPS]",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261223-pneu_tiktok.mp4",
-        "caption": "GTA 6 Gameplay FR – Une décapotable atterrit sur un toit avec un pneu géant [60FPS] 🎥 yann (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-heist",
-         "title": "VCI Heist",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [],
-         "volume_db": -16.5
-        }
-       }
-      },
-      {
-       "local": "20:55",
-       "utc": "2026-12-23T20:55+00:00",
-       "window": "evening",
-       "id": "vci-20261223-jetski",
-       "status": "assigned",
-       "title": "GTA 6 Gameplay FR – Un jet-ski percute un yacht en pleine mer [60FPS]",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261223-jetski_tiktok.mp4",
-        "caption": "GTA 6 Gameplay FR – Un jet-ski percute un yacht en pleine mer [60FPS] 🎥 marcuszeboulet (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-heist",
-         "title": "VCI Heist",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [],
-         "volume_db": -16.5
-        }
-       }
-      },
-      {
-       "local": "21:55",
-       "utc": "2026-12-23T21:55+00:00",
        "window": "evening",
        "id": null,
        "status": "empty",
