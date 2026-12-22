@@ -15411,5 +15411,203 @@
    "fight_or_crime": false
   },
   "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-4051917e14": {
+  "verdict": "reject",
+  "reason": "Exploration de toits, rien ne se passe.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-d6e548f9f4": {
+  "verdict": "reject",
+  "reason": "Marche dans la rue, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-26f30130d6": {
+  "verdict": "reject",
+  "reason": "Poursuite de nuit confuse, impact pas lisible, doute.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-78158bcedb": {
+  "verdict": "reject",
+  "reason": "Chute de moto possible mais échantillonnage trop espacé, setup/payoff pas clairs.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-b2c130ab8b": {
+  "verdict": "reject",
+  "reason": "Escalade de structure, rien ne se passe.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-781cc63a3a": {
+  "verdict": "reject",
+  "reason": "Conduite sans incident.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-00a65ecadc": {
+  "verdict": "reject",
+  "reason": "Arrestation/coups de feu avec police, confus et violent.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-c536607c8d": {
+  "verdict": "reject",
+  "reason": "Course/dérapage sans moment net, doute sur le jeu.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-0694da9e02": {
+  "verdict": "reject",
+  "reason": "Voiture déjà détruite, personnage qui marche, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-63aca99a17": {
+  "verdict": "reject",
+  "reason": "Taxi qui dévie sans impact clair.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-5f80eb03b5": {
+  "verdict": "reject",
+  "reason": "Nuit, quai sombre, rien ne se passe.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-8c68175da2": {
+  "verdict": "reject",
+  "reason": "Animal et joueur, pas de payoff lisible.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-023ee32afd": {
+  "verdict": "reject",
+  "reason": "Couloirs, bug mineur, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-fd09fb6165": {
+  "verdict": "reject",
+  "reason": "Électrocution/chute au sol, jeu douteux et violence sur personne.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-46ecd98ce8": {
+  "verdict": "reject",
+  "reason": "Avion qui s'écrase peu lisible, coupure/menu dans la fenêtre.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-e52b5a3dec": {
+  "verdict": "reject",
+  "reason": "Nage, rien ne se passe.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-4b6e089f8f": {
+  "verdict": "reject",
+  "reason": "Marche dans l'espace, jeu non identifié, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-96a16d9851": {
+  "verdict": "reject",
+  "reason": "Scène de violence sur personne, confuse.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-4f12c5e78c": {
+  "verdict": "reject",
+  "reason": "Conduite sans incident.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-c8efdce4d6": {
+  "verdict": "reject",
+  "reason": "Cinématique d'histoire.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-2be45659f8": {
+  "verdict": "reject",
+  "reason": "Moto, personne renversée, violence sur personne, pas net.",
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-b9a66f647e": {
+  "verdict": "keep",
+  "action_fr": "Une voiture néon fuit de nuit, part en tonneaux dans un terrain vague puis retombe sur ses roues.",
+  "hooks_fr": [
+   "LA VOITURE NÉON LES SEME OU PAS ?",
+   "ELLE ATTERRIT COMMENT, CETTE VOITURE ?",
+   "LA POURSUITE : QUI LÂCHE EN PREMIER ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   3.0,
+   14.5
+  ],
+  "clean": false,
+  "captions": true,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 9.5,
+  "title_fr": "Une voiture néon part en tonneaux en fuyant",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-bfece885a2": {
+  "verdict": "keep",
+  "action_fr": "Une voiture verte fuit de nuit, percute une barrière et se retourne avant l'écran MORT.",
+  "hooks_fr": [
+   "LA VOITURE VERTE VA OÙ APRÈS CE VIRAGE ?",
+   "FUIR LA NUIT : ELLE TIENT OU PAS ?",
+   "LA BARRIÈRE OU LA VOITURE VERTE : QUI GAGNE ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   13.5,
+   22.0
+  ],
+  "clean": false,
+  "captions": true,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 19.0,
+  "title_fr": "Une voiture verte se retourne sur une barrière",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-af3cb9127c": {
+  "verdict": "keep",
+  "action_fr": "Une voiture roule sur une route de montagne, explose en débris et finit sur le toit.",
+  "hooks_fr": [
+   "CETTE ROUTE DE MONTAGNE, ELLE FINIT COMMENT ?",
+   "LA VOITURE VERTE A FAIT QUOI ICI ?",
+   "L'ACCIDENT SUR LA ROUTE : QUI A TORT ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   25.5,
+   36.0
+  ],
+  "clean": false,
+  "captions": true,
+  "voice": "streamer",
+  "focus_x": 0.45,
+  "impact_s": 29.5,
+  "title_fr": "Une voiture se retourne sur une route de montagne",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": true,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-22"
  }
 }
