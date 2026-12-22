@@ -2,7 +2,7 @@
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 7,
-  "previous_24h": 8,
+  "previous_24h": 7,
   "news_24h": 13,
   "examples": [
    {
@@ -26,20 +26,24 @@
     "url": "https://kick.com/masonshortland"
    }
   ],
-  "trend": 0.89
+  "trend": 1.0
  },
  "races": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 1,
+  "last_24h": 2,
   "previous_24h": 2,
   "news_24h": 3,
   "examples": [
    {
     "title": "course poursuite (normal)",
     "url": "https://www.twitch.tv/kandicabri/clip/ColorfulPatientPorpoiseCeilingCat-ycaDViPf1GqBHJXI"
+   },
+   {
+    "title": "ANALIZANDO ARBOLES DE NAVIDAD 🎄 Unboxing Pokémon con TCG.Fans 📦 Piramides ⌛ Carreras 🪐 GTA VI 🌴",
+    "url": "https://kick.com/passthor"
    }
   ],
-  "trend": 0.67
+  "trend": 1.0
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
@@ -97,8 +101,8 @@
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 15,
-  "previous_24h": 39,
+  "last_24h": 14,
+  "previous_24h": 40,
   "news_24h": 0,
   "examples": [
    {
@@ -110,19 +114,19 @@
     "url": "https://www.twitch.tv/yavanah__/clip/HotTalentedBaconGOWSkull-I7bGfWgSL_ZeWhPG"
    },
    {
-    "title": "lol",
-    "url": "https://www.twitch.tv/muvaellaivy/clip/FreezingCrackyWhaleHoneyBadger-yToxTvpHJV1gWsYU"
-   },
-   {
     "title": "CHEF 😂",
     "url": "https://www.twitch.tv/mastersnakou/clip/ImpossibleBlightedRadicchioOneHand-2FZpsrufxs-H-Fwd"
    },
    {
     "title": "fail",
     "url": "https://www.twitch.tv/varvaria/clip/TameSpikyPassionfruitPRChase-5zZbOAOrKS5izF9F"
+   },
+   {
+    "title": "LA GLISSADE 😂",
+    "url": "https://www.twitch.tv/mastersnakou/clip/CreativeCuriousCaterpillarPeanutButterJellyTime-xM_uesCe4Uuy1e6x"
    }
   ],
-  "trend": 0.4
+  "trend": 0.37
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
@@ -156,7 +160,7 @@
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
   "last_24h": 2,
-  "previous_24h": 9,
+  "previous_24h": 7,
   "news_24h": 2,
   "examples": [
    {
@@ -168,21 +172,17 @@
     "url": "https://www.twitch.tv/larryfishburger/clip/DependableYummyCheesecakeDancingBaby-AkACrhGrVTL0Np2d"
    }
   ],
-  "trend": 0.3
+  "trend": 0.38
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 9,
-  "previous_24h": 12,
+  "last_24h": 8,
+  "previous_24h": 13,
   "news_24h": 7,
   "examples": [
    {
     "title": "˚ ༘`⊹ 🌴 Grand Thong Arthur is officially our GOTY!🌴 TY @rockstargames for gifting GTA VI! ‧₊⭑ !pp !slap !tip",
     "url": "https://www.twitch.tv/elysa/clip/EnticingSpoopyWeaselPRChase-k7yCL_0wiO6dB-FQ"
-   },
-   {
-    "title": "A little affection before the big Heist",
-    "url": "https://www.twitch.tv/fulipopstreaming/clip/LongInexpensiveEyeballSoonerLater-BrAqq8tNdwFWmgf8"
    },
    {
     "title": "braquage bancale",
@@ -195,9 +195,13 @@
    {
     "title": "🦐 GTA 6 TIME! CHAPTER 4 - LIFE IS FINALLY GOOD! 🩷 VCard set 4 out now @ !GG - Code: Orca for 10% off 🗣️📢",
     "url": "https://www.twitch.tv/shylily/clip/ConcernedCalmIguanaAliens-jd3PZ1pBRYX5D7C6"
+   },
+   {
+    "title": "pov: tu achètes ton permis avec de l'argent haram",
+    "url": "https://www.twitch.tv/kandicabri/clip/BrainySullenPlumberHumbleLife-OJsSQV0zcsJWOR9Z"
    }
   ],
-  "trend": 0.77
+  "trend": 0.64
  },
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
@@ -248,7 +252,7 @@
  "english_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 6,
-  "previous_24h": 5,
+  "previous_24h": 4,
   "news_24h": 10,
   "examples": [
    {
@@ -272,7 +276,7 @@
     "url": "https://kick.com/razzgo"
    }
   ],
-  "trend": 1.17
+  "trend": 1.4
  },
  "english_life": {
   "pillar": "LEONIDA LIFE & DETAILS",
