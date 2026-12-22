@@ -88,7 +88,7 @@ comments you wrote, what the Explore tab shows now, and any warning Instagram sh
 
 | # | Date | Short | Link | Sound | Notes |
 |---|---|---|---|---|---|
-| 1 | 22 Dec 2026 19:21 | vci-20261221-hydravion (seaplane crash, aetheogg/Kick) | https://www.instagram.com/p/DhQypAGlXHb/ | Paradise – Coldplay, Meta default level (owner approved, no volume control) | owner asked 19:00; went out 21 min late |
+| 1 | 22 Dec 2026 19:21 | vci-20261221-hydravion (seaplane crash, aetheogg/Kick) | https://www.instagram.com/p/DhQypAGlXHb/ | Paradise – Coldplay, Meta default level (owner approved, no volume control) | owner asked 19:00; went out 21 min late. After 1 h: 116 views, 75 viewers (100 % non-followers), avg watch 0:03 of 0:16, 0 likes / comments / saves / shares |
 
 ## Log
 
