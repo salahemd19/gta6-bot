@@ -2,7 +2,7 @@
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 5,
-  "previous_24h": 11,
+  "previous_24h": 9,
   "news_24h": 13,
   "examples": [
    {
@@ -26,7 +26,7 @@
     "url": "https://kick.com/masonshortland"
    }
   ],
-  "trend": 0.5
+  "trend": 0.6
  },
  "races": {
   "pillar": "RACING & VEHICLES",
@@ -43,14 +43,10 @@
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 5,
-  "previous_24h": 13,
+  "last_24h": 3,
+  "previous_24h": 15,
   "news_24h": 6,
   "examples": [
-   {
-    "title": "GTA VI...CHAPTER 3...Gotta get the SUPERCAR and Finish the RED HULK!",
-    "url": "https://www.twitch.tv/persephanii/clip/ResilientRockyKumquatFunRun-z08XuMbCky2S0nIt"
-   },
    {
     "title": "spinning helicopter",
     "url": "https://www.twitch.tv/daddydimmutv/clip/TallMoralSardineDancingBanana-R2I1J-VvqnkqXbT4"
@@ -62,18 +58,14 @@
    {
     "title": "🔥 GTA VI | HOY SE VIENE EL CAOS, CERO PLANES Y MUCHOS DELITOS 😂🚔",
     "url": "https://kick.com/edgar_barron"
-   },
-   {
-    "title": "GTA VI...CHAPTER 3...Gotta get the SUPERCAR and Finish the RED HULK!",
-    "url": "https://www.twitch.tv/persephanii/clip/ResilientRockyKumquatFunRun-z08XuMbCky2S0nIt"
    }
   ],
-  "trend": 0.43
+  "trend": 0.25
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
-  "last_24h": 18,
-  "previous_24h": 13,
+  "last_24h": 21,
+  "previous_24h": 14,
   "news_24h": 2,
   "examples": [
    {
@@ -97,12 +89,12 @@
     "url": "https://www.twitch.tv/sackzi/clip/OddBelovedLaptopRiPepperonis-1d47AavjTVsiuOif"
    }
   ],
-  "trend": 1.36
+  "trend": 1.47
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 16,
-  "previous_24h": 36,
+  "last_24h": 15,
+  "previous_24h": 38,
   "news_24h": 0,
   "examples": [
    {
@@ -114,24 +106,24 @@
     "url": "https://www.twitch.tv/yogiibutt/clip/AbstemiousBlueTrollSquadGoals-h07gll5O2GB_AXPF"
    },
    {
-    "title": "😂😂",
-    "url": "https://www.twitch.tv/stormfall33/clip/CooperativeSneakySquidOhMyDog-fEK2c9Gav5ZVkkIU"
-   },
-   {
     "title": "pauvre madame 😂",
     "url": "https://www.twitch.tv/yavanah__/clip/HotTalentedBaconGOWSkull-I7bGfWgSL_ZeWhPG"
    },
    {
     "title": "lol",
     "url": "https://www.twitch.tv/muvaellaivy/clip/FreezingCrackyWhaleHoneyBadger-yToxTvpHJV1gWsYU"
+   },
+   {
+    "title": "CHEF 😂",
+    "url": "https://www.twitch.tv/mastersnakou/clip/ImpossibleBlightedRadicchioOneHand-2FZpsrufxs-H-Fwd"
    }
   ],
-  "trend": 0.46
+  "trend": 0.41
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
   "last_24h": 8,
-  "previous_24h": 20,
+  "previous_24h": 21,
   "news_24h": 2,
   "examples": [
    {
@@ -155,36 +147,28 @@
     "url": "https://www.twitch.tv/yavanah__/clip/BoldSuaveHabaneroKappaClaus-cA5klXn8bL-gWGKS"
    }
   ],
-  "trend": 0.43
+  "trend": 0.41
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 4,
-  "previous_24h": 7,
-  "news_24h": 1,
+  "last_24h": 2,
+  "previous_24h": 9,
+  "news_24h": 2,
   "examples": [
    {
     "title": "los NPC de GTA 6 te tienden trampas. ",
     "url": "https://kick.com/rdjohanx/clips/clip_01M8C2APVZW9E7ABRK4PD819X3"
    },
    {
-    "title": "😖STUPID TIME WITH PINGK CAT😖COZY SUNDAY CRIMINAL ACTIVITY😖 !merch !supps !nyanpc",
-    "url": "https://www.twitch.tv/nyanners/clip/ObedientEasyOrcaBCWarrior-Mn2Sjqzz5w8rjT7k"
-   },
-   {
     "title": "what da npc doin?",
     "url": "https://www.twitch.tv/larryfishburger/clip/DependableYummyCheesecakeDancingBaby-AkACrhGrVTL0Np2d"
-   },
-   {
-    "title": "😖STUPID TIME WITH PINGK CAT😖COZY SUNDAY CRIMINAL ACTIVITY😖 !merch !supps !nyanpc",
-    "url": "https://www.twitch.tv/nyanners/clip/ObedientEasyOrcaBCWarrior-Mn2Sjqzz5w8rjT7k"
    }
   ],
-  "trend": 0.62
+  "trend": 0.3
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 5,
+  "last_24h": 7,
   "previous_24h": 13,
   "news_24h": 7,
   "examples": [
@@ -205,16 +189,16 @@
     "url": "https://www.twitch.tv/ceymoneyy/clip/CoweringSucculentTeaWoofer-ZGkDIfolNAZSImTN"
    },
    {
-    "title": "LETS DO SOME small ROBBERY",
-    "url": "https://kick.com/spuddfps"
+    "title": "🦐 GTA 6 TIME! CHAPTER 4 - LIFE IS FINALLY GOOD! 🩷 VCard set 4 out now @ !GG - Code: Orca for 10% off 🗣️📢",
+    "url": "https://www.twitch.tv/shylily/clip/ConcernedCalmIguanaAliens-jd3PZ1pBRYX5D7C6"
    }
   ],
-  "trend": 0.43
+  "trend": 0.57
  },
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
   "last_24h": 3,
-  "previous_24h": 17,
+  "previous_24h": 16,
   "news_24h": 0,
   "examples": [
    {
@@ -230,7 +214,7 @@
     "url": "https://www.twitch.tv/psp1g/clip/FitZanyPeafowlTheRinger-H-mLrxqDn-v6S9Ko"
    }
   ],
-  "trend": 0.22
+  "trend": 0.24
  },
  "english_vehicles": {
   "pillar": "RACING & VEHICLES",
@@ -252,7 +236,7 @@
  "english_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 4,
-  "previous_24h": 8,
+  "previous_24h": 6,
   "news_24h": 10,
   "examples": [
    {
@@ -272,7 +256,7 @@
     "url": "https://kick.com/masonshortland"
    }
   ],
-  "trend": 0.56
+  "trend": 0.71
  },
  "english_life": {
   "pillar": "LEONIDA LIFE & DETAILS",
