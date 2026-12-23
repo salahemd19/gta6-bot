@@ -1859,3 +1859,10 @@
 {"at": "2026-12-23T16:04:30+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
 {"at": "2026-12-23T16:04:30+00:00", "job": "monitor", "result": "ok", "detail": "1 checks; alerts: ['vidéo 80 youtube : non publiée à 3h']; unexpected state changes: 0"}
 {"at": "2026-12-23T16:04:33+00:00", "job": "recovery", "result": "ok", "detail": "telegram.yml was failed; started again"}
+{"at": "2026-12-23T17:03:09+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-12-23T17:06:12+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
+{"at": "2026-12-23T17:06:12+00:00", "job": "calendar", "result": "ok", "detail": "youtube 7/7 today | tiktok 6/7 today"}
+{"at": "2026-12-23T17:06:13+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled nothing; confirmed ['vci-20261223-trains tiktok reminder sent to the phone, waiting for the owner to publish', 'vci-20261223-rails tiktok reminder sent to the phone, waiting for the owner to publish', 'vci-20261223-motard youtube reminder sent to the phone, waiting for the owner to publish"}
+{"at": "2026-12-23T17:06:13+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
+{"at": "2026-12-23T17:06:16+00:00", "job": "analytics_collect", "result": "ok", "detail": "95 YouTube readings; 11 new retention readings (TikTok needs a CSV import)"}
+{"at": "2026-12-23T17:06:16+00:00", "job": "monitor", "result": "ok", "detail": "1 checks; alerts: ['vidéo 79 tiktok : non publiée à 3h']; unexpected state changes: 0"}
