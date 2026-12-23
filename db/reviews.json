@@ -16909,5 +16909,151 @@
   "verdict": "reject",
   "reason": "pas d'événement assez fort (score < 8) ou contenu inadapté",
   "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-b0028595de": {
+  "verdict": "reject",
+  "reason": "Conduite sans incident, aucun événement.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-1d63a5a35d": {
+  "verdict": "reject",
+  "reason": "Électrocution d'un PNJ près d'un transformateur: événement mineur (force 7 max), le reste est de l'attente.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-a827242e8f": {
+  "verdict": "reject",
+  "reason": "Moto sur la route sans incident, puis menu.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-45f9555842": {
+  "verdict": "reject",
+  "reason": "Fusillade/combat avec armes, pas d'événement clair et fort.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-d0dbd6ee9d": {
+  "verdict": "reject",
+  "reason": "Conduite sans incident, puis menu.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-475db9daf0": {
+  "verdict": "reject",
+  "reason": "Marche en ville, rien de nommable.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-df6c90aed4": {
+  "verdict": "reject",
+  "reason": "Couloirs et horloges, pas d'événement visible, pas clairement GTA 6 en jeu.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-2664711ce8": {
+  "verdict": "reject",
+  "reason": "Inventaire de coffre de voiture, menu pour l'essentiel.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-0fac127980": {
+  "verdict": "reject",
+  "reason": "Intérieur sombre, mission, pas d'événement fort.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-30803fca0c": {
+  "verdict": "reject",
+  "reason": "Intrusion armée et mort du joueur: violence, pas assez fort.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-7178a3abf9": {
+  "verdict": "reject",
+  "reason": "Parachute sur la ville, rien ne se passe.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-0f75577051": {
+  "verdict": "reject",
+  "reason": "Scène de boîte de nuit, rien de nommable, contenu suggestif.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-d7cb0407ea": {
+  "verdict": "reject",
+  "reason": "Marche dans la forêt, sans événement.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-f3cbbc97bb": {
+  "verdict": "reject",
+  "reason": "Parking, effets visuels confus, pas d'événement clair.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-99b76267a3": {
+  "verdict": "reject",
+  "reason": "Fuite à pied puis écran de mort, pas d'événement net.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-af6622ac62": {
+  "verdict": "reject",
+  "reason": "Voiture qui croise des PNJ, passant renversé, rien de fort; risque violence.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-c478156561": {
+  "verdict": "reject",
+  "reason": "Embardée sur autoroute mineure, fenêtre trop courte et incertaine.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-bd870225b3": {
+  "verdict": "keep",
+  "action_fr": "Le jet privé part en vrille dans les nuages, puis les passagers tombent vers la mer.",
+  "hooks_fr": [
+   "LE JET PRIVÉ : ILS S'EN SORTENT ?",
+   "LE JET FUME : QUI SAUTE EN PREMIER ?",
+   "UN JET, UNE MER : ÇA FINIT COMMENT ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   10.0,
+   22.4
+  ],
+  "clean": false,
+  "captions": true,
+  "voice": "game",
+  "focus_x": 0.5,
+  "impact_s": 22.0,
+  "title_fr": "Un jet privé s'écrase et les passagers tombent à la mer",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": true,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-fe9722e026": {
+  "verdict": "reject",
+  "reason": "Escalade d'une tour puis mort hors champ, chute pas visible.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-b627e7c216": {
+  "verdict": "reject",
+  "reason": "Moto sans incident, chute seulement dans la dernière image.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-81e5a60714": {
+  "verdict": "reject",
+  "reason": "Moto de nuit sans événement, chute seulement à la fin.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-fdce203f9a": {
+  "verdict": "reject",
+  "reason": "Bagarre avec violence sur des personnes, pas assez lisible.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-b7fe6025fc": {
+  "verdict": "reject",
+  "reason": "Moto sur la route sans incident.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-c884efd911": {
+  "verdict": "reject",
+  "reason": "Déplacement et menu, pas d'événement fort.",
+  "by": "Cloud Claude review 2026-12-23"
  }
 }
