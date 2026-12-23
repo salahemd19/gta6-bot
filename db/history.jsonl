@@ -96550,3 +96550,5 @@
 {"at": "2026-12-23T06:07:37+00:00", "id": "VCI-7325ee315b", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "duplicated"]}, "note": "sync"}
 {"at": "2026-12-23T06:07:37+00:00", "id": "VCI-6359b56fb6", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 6.82], "suggested_hook": ["", "ILS ONT FAIT ÇA SUR GTA 6"], "suggested_title": ["", "Ils ont fait ça sur gta 6 😱 (@attachingboy)"]}, "note": "sync"}
 {"at": "2026-12-23T06:07:37+00:00", "id": "VCI-396799e211", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
+{"at": "2026-12-23T06:28:46+00:00", "id": "VCI-06cd5374d8", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-23T06:28:46+00:00", "id": "VCI-7ef62f5c88", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}

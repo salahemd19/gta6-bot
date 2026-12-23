@@ -1,70 +1,5 @@
 [
  {
-  "at": "2026-11-30T09:56:55+00:00",
-  "seconds": 13,
-  "new_clips": 60,
-  "clips": 5072,
-  "items": 1618,
-  "creators": 1650,
-  "sources": {
-   "kick_clips": {
-    "state": "ok",
-    "detail": "",
-    "new": 60
-   },
-   "kick_live": {
-    "state": "ok",
-    "detail": "25 live GTA 6 streams",
-    "new": 8
-   },
-   "kick_chat": {
-    "state": "ok",
-    "new": 2,
-    "detail": "3 of 3 chats read"
-   },
-   "Google News FR": {
-    "state": "ok",
-    "detail": "",
-    "new": 21
-   },
-   "Google News secrets EN": {
-    "state": "ok",
-    "detail": "",
-    "new": 6
-   },
-   "jeuxvideo.com": {
-    "state": "ok",
-    "detail": "",
-    "new": 0
-   },
-   "Google Trends FR": {
-    "state": "ok",
-    "detail": "",
-    "new": 0
-   },
-   "youtube_channel_feeds": {
-    "state": "ok",
-    "detail": "",
-    "new": 0
-   },
-   "twitch": {
-    "state": "not_connected",
-    "detail": "add secret(s): TWITCH_CLIENT_ID, TWITCH_CLIENT_SECRET",
-    "new": 0
-   },
-   "youtube_search": {
-    "state": "not_connected",
-    "detail": "add secret(s): YT_API_KEY",
-    "new": 0
-   },
-   "reddit": {
-    "state": "not_connected",
-    "detail": "add secret(s): REDDIT_CLIENT_ID, REDDIT_CLIENT_SECRET",
-    "new": 0
-   }
-  }
- },
- {
   "at": "2026-11-30T11:41:05+00:00",
   "seconds": 14,
   "new_clips": 60,
@@ -15586,6 +15521,71 @@
     "state": "ok",
     "detail": "",
     "new": 3
+   },
+   "youtube_search": {
+    "state": "not_connected",
+    "detail": "add secret(s): YT_API_KEY",
+    "new": 0
+   },
+   "reddit": {
+    "state": "not_connected",
+    "detail": "add secret(s): REDDIT_CLIENT_ID, REDDIT_CLIENT_SECRET",
+    "new": 0
+   }
+  }
+ },
+ {
+  "at": "2026-12-23T06:28:19+00:00",
+  "seconds": 29,
+  "new_clips": 0,
+  "clips": 13579,
+  "items": 1743,
+  "creators": 7238,
+  "sources": {
+   "kick_clips": {
+    "state": "ok",
+    "detail": "",
+    "new": 0
+   },
+   "kick_live": {
+    "state": "ok",
+    "detail": "50 live GTA 6 streams",
+    "new": 8
+   },
+   "kick_chat": {
+    "state": "ok",
+    "new": 2,
+    "detail": "3 of 3 chats read"
+   },
+   "Google News FR": {
+    "state": "ok",
+    "detail": "",
+    "new": 3
+   },
+   "Google News secrets EN": {
+    "state": "ok",
+    "detail": "",
+    "new": 2
+   },
+   "jeuxvideo.com": {
+    "state": "ok",
+    "detail": "",
+    "new": 0
+   },
+   "Google Trends FR": {
+    "state": "ok",
+    "detail": "",
+    "new": 0
+   },
+   "youtube_channel_feeds": {
+    "state": "ok",
+    "detail": "",
+    "new": 0
+   },
+   "twitch": {
+    "state": "ok",
+    "detail": "",
+    "new": 10
    },
    "youtube_search": {
     "state": "not_connected",
