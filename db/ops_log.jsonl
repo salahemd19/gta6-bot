@@ -1903,3 +1903,10 @@
 {"at": "2026-12-23T22:01:10+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
 {"at": "2026-12-23T22:01:11+00:00", "job": "monitor", "result": "ok", "detail": "4 checks; alerts: ['vidéo 81 tiktok : non publiée à 3h', 'vidéo 83 youtube : non publiée à 3h']; unexpected state changes: 0"}
 {"at": "2026-12-23T22:01:11+00:00", "job": "produce", "result": "ok", "detail": "nothing to make: pillars with an unposted video or too far ahead are paused (RACING & VEHICLES, VIRAL MOMENTS & CHAOS); approved footage only for paused pillars"}
+{"at": "2026-12-23T23:01:08+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-12-23T23:03:13+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
+{"at": "2026-12-23T23:03:13+00:00", "job": "calendar", "result": "ok", "detail": "youtube 7/7 today | tiktok 6/7 today"}
+{"at": "2026-12-23T23:03:15+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled nothing; confirmed ['vci-20261223-jetski tiktok reminder sent to the phone, waiting for the owner to publish', 'vci-20261223-pneu tiktok reminder sent to the phone, waiting for the owner to publish', 'vci-20261223-trains tiktok reminder sent to the phone, waiting for the owner to publish',"}
+{"at": "2026-12-23T23:03:15+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
+{"at": "2026-12-23T23:03:17+00:00", "job": "analytics_collect", "result": "ok", "detail": "99 YouTube readings; 12 new retention readings (TikTok needs a CSV import)"}
+{"at": "2026-12-23T23:03:18+00:00", "job": "monitor", "result": "ok", "detail": "3 checks; alerts: ['vidéo 78 tiktok : non publiée à 3h', 'vidéo 81 youtube : non publiée à 3h']; unexpected state changes: 0"}
