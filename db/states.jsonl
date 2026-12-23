@@ -312,3 +312,9 @@
 {"at": "2026-12-22T21:41:24+00:00", "item": "vci-20261223-motard", "issue": 82, "platform": "tiktok", "state": "APPROVED", "evidence": "owner approved", "from": "READY_FOR_REVIEW"}
 {"at": "2026-12-22T21:41:24+00:00", "item": "vci-20261223-rampe", "issue": 83, "platform": "youtube", "state": "APPROVED", "evidence": "owner approved", "from": "READY_FOR_REVIEW"}
 {"at": "2026-12-22T21:41:24+00:00", "item": "vci-20261223-rampe", "issue": 83, "platform": "tiktok", "state": "SCHEDULED", "evidence": "scheduled 2026-12-23T16:30+00:00", "from": "READY_FOR_REVIEW", "anomaly": true}
+{"at": "2026-12-23T11:02:12+00:00", "item": "vci-20261223-jetski", "issue": 77, "platform": "youtube", "state": "SCHEDULED", "evidence": "scheduled 2026-12-23T21:30+00:00 (scheduled by hand in YouTube Studio)", "from": "APPROVED"}
+{"at": "2026-12-23T11:02:12+00:00", "item": "vci-20261223-pneu", "issue": 78, "platform": "youtube", "state": "SCHEDULED", "evidence": "scheduled 2026-12-23T20:40+00:00 (scheduled by hand in YouTube Studio)", "from": "APPROVED"}
+{"at": "2026-12-23T11:02:12+00:00", "item": "vci-20261223-trains", "issue": 79, "platform": "youtube", "state": "SCHEDULED", "evidence": "scheduled 2026-12-23T16:30+00:00 (scheduled by hand in YouTube Studio)", "from": "APPROVED"}
+{"at": "2026-12-23T11:02:12+00:00", "item": "vci-20261223-rails", "issue": 80, "platform": "youtube", "state": "SCHEDULED", "evidence": "scheduled 2026-12-23T13:05+00:00 (scheduled by hand in YouTube Studio)", "from": "APPROVED"}
+{"at": "2026-12-23T11:02:12+00:00", "item": "vci-20261223-police", "issue": 81, "platform": "youtube", "state": "SCHEDULED", "evidence": "scheduled 2026-12-23T19:45+00:00 (scheduled by hand in YouTube Studio)", "from": "APPROVED"}
+{"at": "2026-12-23T11:02:12+00:00", "item": "vci-20261223-rampe", "issue": 83, "platform": "youtube", "state": "SCHEDULED", "evidence": "scheduled 2026-12-23T18:55+00:00 (scheduled by hand in YouTube Studio)", "from": "APPROVED"}
