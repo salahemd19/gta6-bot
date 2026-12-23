@@ -2,8 +2,8 @@
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 11,
-  "previous_24h": 16,
-  "news_24h": 14,
+  "previous_24h": 15,
+  "news_24h": 15,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
@@ -26,11 +26,11 @@
     "url": "https://www.twitch.tv/yann/clip/BraveSuaveParrotMrDestructoid-oHcWyKwKHymG28zh"
    }
   ],
-  "trend": 0.71
+  "trend": 0.75
  },
  "races": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 3,
+  "last_24h": 4,
   "previous_24h": 4,
   "news_24h": 0,
   "examples": [
@@ -45,9 +45,13 @@
    {
     "title": "DAY 2 OF GTAVI THEN SLOTS TONIGHT !ROO !PACK !RACE",
     "url": "https://kick.com/clubchedda"
+   },
+   {
+    "title": "Tokyo drift!",
+    "url": "https://www.twitch.tv/nexzou/clip/CoweringSingleStorkUnSane-61oRXhMEpWsBwk1X"
    }
   ],
-  "trend": 0.8
+  "trend": 1.0
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
@@ -80,8 +84,8 @@
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
-  "last_24h": 7,
-  "previous_24h": 15,
+  "last_24h": 8,
+  "previous_24h": 9,
   "news_24h": 3,
   "examples": [
    {
@@ -105,12 +109,12 @@
     "url": "https://www.twitch.tv/sackzi/clip/CleverSnappyBoarDogFace-K2DpWjxyUSlig339"
    }
   ],
-  "trend": 0.5
+  "trend": 0.9
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 23,
-  "previous_24h": 29,
+  "last_24h": 21,
+  "previous_24h": 26,
   "news_24h": 0,
   "examples": [
    {
@@ -130,11 +134,11 @@
     "url": "https://www.twitch.tv/dizzykitten/clip/AlluringDarkSalamanderBudStar-2L3f8AgVP9iNqEvf"
    },
    {
-    "title": "Literalmente todos JAJAJAJ",
-    "url": "https://www.twitch.tv/rubius/clip/FastWonderfulBeeCoolCat-t5sIe0nKOETSNoRn"
+    "title": "LOL like shiesty PD in GTA 6",
+    "url": "https://www.twitch.tv/acie/clip/BoredDependableTeaHassanChop-Fp_YbiguNRn34ooo"
    }
   ],
-  "trend": 0.8
+  "trend": 0.81
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
@@ -167,34 +171,26 @@
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 4,
-  "previous_24h": 6,
-  "news_24h": 1,
+  "last_24h": 2,
+  "previous_24h": 8,
+  "news_24h": 2,
   "examples": [
    {
     "title": "los NPC de GTA 6 te tienden trampas. ",
     "url": "https://kick.com/rdjohanx/clips/clip_01M8C2APVZW9E7ABRK4PD819X3"
    },
    {
-    "title": "tot durch npc",
-    "url": "https://www.twitch.tv/maxiliecuy/clip/SuperCogentEggplantCoolStoryBob-JYZkYSKhWVcIh-_t"
-   },
-   {
     "title": "NPC Threats",
     "url": "https://www.twitch.tv/nexzou/clip/AwkwardMoldyCoffeeDxAbomb-Gvo75L1wC-Koh9TU"
-   },
-   {
-    "title": "tot durch npc",
-    "url": "https://www.twitch.tv/maxiliecuy/clip/SuperCogentEggplantCoolStoryBob-JYZkYSKhWVcIh-_t"
    }
   ],
-  "trend": 0.71
+  "trend": 0.33
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
   "last_24h": 4,
-  "previous_24h": 8,
-  "news_24h": 5,
+  "previous_24h": 7,
+  "news_24h": 3,
   "examples": [
    {
     "title": "braquage reussie",
@@ -213,21 +209,17 @@
     "url": "https://kick.com/petrmich99"
    }
   ],
-  "trend": 0.56
+  "trend": 0.62
  },
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 13,
+  "last_24h": 12,
   "previous_24h": 15,
   "news_24h": 0,
   "examples": [
    {
     "title": "These crash cams are funny",
     "url": "https://kick.com/levelup-ruben/clips/clip_01M8C2Q4CWYQPMQJ4ZW2ZHPP2R"
-   },
-   {
-    "title": "le crash out",
-    "url": "https://www.twitch.tv/hortyunderscore/clip/PowerfulArborealSnailPrimeMe-kJgJeXsHw9WztyD7"
    },
    {
     "title": "le stunt de leaaaaa",
@@ -240,9 +232,13 @@
    {
     "title": "GTA 6 CHAOS AND GIRLY ADVENTURES 🌴💕🌺 sponsored by !razer #AD",
     "url": "https://www.twitch.tv/carmen/clip/PerfectFragileDillEleGiggle-97Ipbiy1eQSZsVAy"
+   },
+   {
+    "title": "LAST STREAM OF 2026🔴STUNT JUMPS🔴LETS GET THIS PLATINUM 🔴NEW YOUTUBE VIDEOS OUT!🔴!more !socials",
+    "url": "https://www.twitch.tv/swiddynz/clip/WanderingTiredPoxYee-JezML5zwFH1wUY2C"
    }
   ],
-  "trend": 0.88
+  "trend": 0.81
  },
  "english_vehicles": {
   "pillar": "RACING & VEHICLES",
@@ -265,7 +261,7 @@
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 10,
   "previous_24h": 14,
-  "news_24h": 13,
+  "news_24h": 14,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
