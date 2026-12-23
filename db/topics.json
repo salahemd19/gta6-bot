@@ -1,9 +1,9 @@
 {
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 13,
-  "previous_24h": 7,
-  "news_24h": 22,
+  "last_24h": 14,
+  "previous_24h": 8,
+  "news_24h": 23,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
@@ -26,7 +26,7 @@
     "url": "https://www.twitch.tv/heyar/clip/ArborealEnthusiasticClipzStoneLightning-Pm96SqHGTZVsNHQX"
    }
   ],
-  "trend": 1.75
+  "trend": 1.67
  },
  "races": {
   "pillar": "RACING & VEHICLES",
@@ -51,8 +51,8 @@
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 9,
-  "previous_24h": 12,
+  "last_24h": 13,
+  "previous_24h": 11,
   "news_24h": 5,
   "examples": [
    {
@@ -76,12 +76,12 @@
     "url": "https://www.twitch.tv/alcapoutee/clip/EndearingTacitArmadilloEleGiggle-BYQxM95rNqRnH_8k"
    }
   ],
-  "trend": 0.77
+  "trend": 1.17
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
   "last_24h": 7,
-  "previous_24h": 28,
+  "previous_24h": 27,
   "news_24h": 0,
   "examples": [
    {
@@ -105,12 +105,12 @@
     "url": "https://kick.com/alecmaes1"
    }
   ],
-  "trend": 0.28
+  "trend": 0.29
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 9,
-  "previous_24h": 32,
+  "last_24h": 12,
+  "previous_24h": 31,
   "news_24h": 1,
   "examples": [
    {
@@ -130,21 +130,25 @@
     "url": "https://www.twitch.tv/aiekillu/clip/FaithfulFancyCrabsCmonBruh-o3vK7-2NdI4x4uv-"
    },
    {
-    "title": "💀 ¡EL SECRETO MÁS OSCURO DE GTA 6!",
-    "url": "https://kick.com/andresofc"
+    "title": "WzBot CLIP | Day 21 | 🎮 GTA 6 VIBES 🌴 | JUST A GIRL CAUSING SIDE QUESTS 😂💅? (by kayystronomy)",
+    "url": "https://www.twitch.tv/amberrtyson/clip/RoughAttractiveEelKappaClaus-JcZGBfsdKUmtGLz3"
    }
   ],
-  "trend": 0.3
+  "trend": 0.41
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 4,
-  "previous_24h": 12,
+  "last_24h": 5,
+  "previous_24h": 11,
   "news_24h": 2,
   "examples": [
    {
     "title": "Vinny reacts to Jerma's Jason and Lucia",
     "url": "https://www.twitch.tv/vinesauce/clip/WonderfulBoldApePunchTrees-CFTlmDpCiXHrncZy"
+   },
+   {
+    "title": "NEW WEEEK LETS HIT HIT A GOAL - GAMES - REACTS",
+    "url": "https://www.twitch.tv/lowtiergod/clip/SpotlessTallEggnogDoggo-ocH2E1QacJkeT8GY"
    },
    {
     "title": "NEW WEEEK LETS HIT HIT A GOAL - GAMES - REACTS",
@@ -159,21 +163,17 @@
     "url": "https://www.twitch.tv/vinesauce/clip/WonderfulBoldApePunchTrees-CFTlmDpCiXHrncZy"
    }
   ],
-  "trend": 0.38
+  "trend": 0.5
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 5,
-  "previous_24h": 4,
+  "last_24h": 4,
+  "previous_24h": 3,
   "news_24h": 1,
   "examples": [
    {
     "title": "los NPC de GTA 6 te tienden trampas. ",
     "url": "https://kick.com/rdjohanx/clips/clip_01M8C2APVZW9E7ABRK4PD819X3"
-   },
-   {
-    "title": "weird speed bump",
-    "url": "https://www.twitch.tv/marisoki/clip/SmoothReliableHorseFrankerZ-SwWfdvZ9xO-se5Ea"
    },
    {
     "title": "the cows are too detailed",
@@ -188,34 +188,34 @@
     "url": "https://kick.com/oxfive"
    }
   ],
-  "trend": 1.2
+  "trend": 1.25
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 1,
-  "previous_24h": 13,
+  "last_24h": 2,
+  "previous_24h": 14,
   "news_24h": 8,
   "examples": [
+   {
+    "title": "braquage reussie",
+    "url": "https://www.twitch.tv/attachingboy/clip/GlutenFreeCarelessSnoodMingLee-doXxnJ9xYMS6MeuE"
+   },
    {
     "title": "lets do some car robbery",
     "url": "https://kick.com/spuddfps"
    }
   ],
-  "trend": 0.14
+  "trend": 0.2
  },
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 9,
-  "previous_24h": 14,
+  "last_24h": 8,
+  "previous_24h": 16,
   "news_24h": 0,
   "examples": [
    {
     "title": "These crash cams are funny",
     "url": "https://kick.com/levelup-ruben/clips/clip_01M8C2Q4CWYQPMQJ4ZW2ZHPP2R"
-   },
-   {
-    "title": "Whale Explosion",
-    "url": "https://www.twitch.tv/whatifjulia/clip/ObedientChillySlothPogChamp-wRIjcqs-t6I468Pl"
    },
    {
     "title": "How bad can you crash?",
@@ -228,9 +228,13 @@
    {
     "title": "Silvervale crashed her truck while jamming to the music.",
     "url": "https://www.twitch.tv/silvervale/clip/AggressiveTiredAuberginePJSugar-nS2zXoJFylX30Oty"
+   },
+   {
+    "title": "le stunt de leaaaaa",
+    "url": "https://www.twitch.tv/kandicabri/clip/ThankfulMoralWitchTwitchRaid-pqjJo58Nsaw6veJh"
    }
   ],
-  "trend": 0.67
+  "trend": 0.53
  },
  "english_vehicles": {
   "pillar": "RACING & VEHICLES",
@@ -242,9 +246,9 @@
  },
  "english_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 13,
-  "previous_24h": 4,
-  "news_24h": 21,
+  "last_24h": 14,
+  "previous_24h": 5,
+  "news_24h": 22,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
@@ -267,7 +271,7 @@
     "url": "https://www.twitch.tv/heyar/clip/ArborealEnthusiasticClipzStoneLightning-Pm96SqHGTZVsNHQX"
    }
   ],
-  "trend": 2.8
+  "trend": 2.5
  },
  "english_life": {
   "pillar": "LEONIDA LIFE & DETAILS",
