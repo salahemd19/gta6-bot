@@ -2,8 +2,8 @@
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 11,
-  "previous_24h": 15,
-  "news_24h": 15,
+  "previous_24h": 14,
+  "news_24h": 14,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
@@ -26,7 +26,7 @@
     "url": "https://www.twitch.tv/yann/clip/BraveSuaveParrotMrDestructoid-oHcWyKwKHymG28zh"
    }
   ],
-  "trend": 0.75
+  "trend": 0.8
  },
  "races": {
   "pillar": "RACING & VEHICLES",
@@ -56,7 +56,7 @@
  "vehicles": {
   "pillar": "RACING & VEHICLES",
   "last_24h": 10,
-  "previous_24h": 13,
+  "previous_24h": 12,
   "news_24h": 3,
   "examples": [
    {
@@ -80,18 +80,14 @@
     "url": "https://www.twitch.tv/blukitsune9/clip/CoyDaintyRavenFrankerZ-BP7uLdeWpbSbx4ov"
    }
   ],
-  "trend": 0.79
+  "trend": 0.85
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
-  "last_24h": 8,
-  "previous_24h": 9,
+  "last_24h": 9,
+  "previous_24h": 10,
   "news_24h": 3,
   "examples": [
-   {
-    "title": "WzBot CLIP | 🔥[-35% SUBS] DEFI IMPOSSIBLE sur GTA 6 !hellofresh !holy !prime (by ninis_38)",
-    "url": "https://www.twitch.tv/phyzikk/clip/HedonisticSarcasticGarageAMPEnergyCherry-Oe8SHWf5VKEOpVmb"
-   },
    {
     "title": "🦩On cherche les styles ! Toujours pas fini le jeu… On valide des défis pour le PLATINE ! 💎 !miami",
     "url": "https://www.twitch.tv/sackzi/clip/SpinelessTawdrySlothBIRB-a7FcyQaaZt3G6pPj"
@@ -107,14 +103,18 @@
    {
     "title": "📖On cherche les magasines ! Toujours pas fini le jeu… On valide des défis pour le PLATINE ! 💎 !miami",
     "url": "https://www.twitch.tv/sackzi/clip/CleverSnappyBoarDogFace-K2DpWjxyUSlig339"
+   },
+   {
+    "title": "📖On cherche les magasines ! Toujours pas fini le jeu… On valide des défis pour le PLATINE ! 💎 !miami",
+    "url": "https://www.twitch.tv/sackzi/clip/ScrumptiousPerfectVanillaKAPOW-MYkjLOux0MKW9pio"
    }
   ],
-  "trend": 0.9
+  "trend": 0.91
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 21,
-  "previous_24h": 26,
+  "last_24h": 26,
+  "previous_24h": 22,
   "news_24h": 0,
   "examples": [
    {
@@ -138,12 +138,12 @@
     "url": "https://www.twitch.tv/acie/clip/BoredDependableTeaHassanChop-Fp_YbiguNRn34ooo"
    }
   ],
-  "trend": 0.81
+  "trend": 1.17
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 7,
-  "previous_24h": 9,
+  "last_24h": 11,
+  "previous_24h": 7,
   "news_24h": 1,
   "examples": [
    {
@@ -159,20 +159,20 @@
     "url": "https://www.twitch.tv/zwebackhd/clip/AffluentResoluteZebraFunRun-oZWltsq5AZTSADVX"
    },
    {
-    "title": "NEW WEEEK LETS HIT HIT A GOAL - GAMES - REACTS",
-    "url": "https://kick.com/lowtiergod"
+    "title": "🔴 [FR/ENG] 😱 QUOI? 🚨 MARDI CHEF BANDIT 💸 GTA 6 🌴 CHAPITRE 3 💀 |❗SUB ❗Discord ❗Socials",
+    "url": "https://www.twitch.tv/standingwaltz/clip/ExquisiteAuspiciousPheasantEleGiggle-l52zV0CvkjcP6Vxg"
    },
    {
-    "title": "Emily reacts to Lucia in bed",
-    "url": "https://www.twitch.tv/extraemily/clip/CloudyHonestParrotRiPepperonis-XnXFKL-G4Xtu7eAz"
+    "title": "🔴 [FR/ENG] 😱 QUOI? 🚨 MARDI CHEF BANDIT 💸 GTA 6 🌴 CHAPITRE 3 💀 |❗SUB ❗Discord ❗Socials",
+    "url": "https://www.twitch.tv/standingwaltz/clip/SmilingCredulousMouseOSfrog-yzRoZh5auMxxTO36"
    }
   ],
-  "trend": 0.8
+  "trend": 1.5
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
   "last_24h": 2,
-  "previous_24h": 8,
+  "previous_24h": 7,
   "news_24h": 2,
   "examples": [
    {
@@ -184,12 +184,12 @@
     "url": "https://www.twitch.tv/nexzou/clip/AwkwardMoldyCoffeeDxAbomb-Gvo75L1wC-Koh9TU"
    }
   ],
-  "trend": 0.33
+  "trend": 0.38
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
   "last_24h": 4,
-  "previous_24h": 7,
+  "previous_24h": 3,
   "news_24h": 3,
   "examples": [
    {
@@ -209,21 +209,17 @@
     "url": "https://kick.com/petrmich99"
    }
   ],
-  "trend": 0.62
+  "trend": 1.25
  },
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 12,
-  "previous_24h": 15,
+  "last_24h": 13,
+  "previous_24h": 18,
   "news_24h": 0,
   "examples": [
    {
     "title": "These crash cams are funny",
     "url": "https://kick.com/levelup-ruben/clips/clip_01M8C2Q4CWYQPMQJ4ZW2ZHPP2R"
-   },
-   {
-    "title": "le stunt de leaaaaa",
-    "url": "https://www.twitch.tv/kandicabri/clip/ThankfulMoralWitchTwitchRaid-pqjJo58Nsaw6veJh"
    },
    {
     "title": "WzBot CLIP | 🏝️ GTA 6: Slow Runner - 150h - Chap 3 🏝️ | !Appli !LT #261 (by jumpyman_)",
@@ -236,9 +232,13 @@
    {
     "title": "LAST STREAM OF 2026🔴STUNT JUMPS🔴LETS GET THIS PLATINUM 🔴NEW YOUTUBE VIDEOS OUT!🔴!more !socials",
     "url": "https://www.twitch.tv/swiddynz/clip/WanderingTiredPoxYee-JezML5zwFH1wUY2C"
+   },
+   {
+    "title": "yaya crash more!!",
+    "url": "https://www.twitch.tv/banthony/clip/LivelyKawaiiTurtleLitFam-B9rW1PmU3-EY-VD4"
    }
   ],
-  "trend": 0.81
+  "trend": 0.74
  },
  "english_vehicles": {
   "pillar": "RACING & VEHICLES",
@@ -261,7 +261,7 @@
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 10,
   "previous_24h": 14,
-  "news_24h": 14,
+  "news_24h": 13,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
@@ -289,9 +289,9 @@
  "english_life": {
   "pillar": "LEONIDA LIFE & DETAILS",
   "last_24h": 0,
-  "previous_24h": 4,
+  "previous_24h": 3,
   "news_24h": 0,
   "examples": [],
-  "trend": 0.2
+  "trend": 0.25
  }
 }
