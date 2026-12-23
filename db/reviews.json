@@ -17201,5 +17201,151 @@
   "verdict": "reject",
   "reason": "marche dans un hangar, menus, carte",
   "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-37d246d251": {
+  "verdict": "reject",
+  "reason": "Piscine et streamer face à la caméra, rien ne se passe.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-779f869730": {
+  "verdict": "reject",
+  "reason": "Facecam et conduite sans incident, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-dfad079542": {
+  "verdict": "reject",
+  "reason": "NPC à vélo qui tombe, événement mineur et confus, pas de payoff net.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-1f82b83520": {
+  "verdict": "reject",
+  "reason": "Mines en boucle, événement répétitif et peu lisible, pas assez fort.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-3a76c8d8d0": {
+  "verdict": "reject",
+  "reason": "Scène dans un appartement sombre avec avatar plein écran, aucun événement.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-1c17a9745e": {
+  "verdict": "reject",
+  "reason": "Moto de nuit, trop sombre, crash illisible.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-6641c74af4": {
+  "verdict": "reject",
+  "reason": "Vol de voiture banal, pas de payoff marquant.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-9507e25144": {
+  "verdict": "reject",
+  "reason": "Moto sur route, mort en fin de fenêtre, rien de clair avant, menu de mort.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-496aab44ef": {
+  "verdict": "reject",
+  "reason": "Marche en ville, aucun événement.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-7c7364f6e5": {
+  "verdict": "reject",
+  "reason": "Chasse avec animal, trop court et confus.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-820d97f007": {
+  "verdict": "reject",
+  "reason": "Marche vers un taxi, aucun événement.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-15a0273a23": {
+  "verdict": "reject",
+  "reason": "Personnage au sol, scène sans événement lisible.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-d15912eba7": {
+  "verdict": "reject",
+  "reason": "Moto percutée par un train mais l'écran de mort occupe la moitié du clip, trop court.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-68b1295380": {
+  "verdict": "reject",
+  "reason": "Scène d'hôtel/voiture sans événement.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-fcfde8770b": {
+  "verdict": "reject",
+  "reason": "Parachute/tour, pas d'événement net.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-b92591cc34": {
+  "verdict": "reject",
+  "reason": "Entrée de boîte, marche, aucun événement.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-a72ee2803e": {
+  "verdict": "reject",
+  "reason": "Course de moto sans incident.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-d0f5bfdfca": {
+  "verdict": "reject",
+  "reason": "Saut en moto trop lointain et petit, événement peu lisible.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-ffd14c4ac8": {
+  "verdict": "reject",
+  "reason": "Scène de dialogue avec contact entre personnages, contenu sexuel possible, écran de menu.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-391f6aa627": {
+  "verdict": "reject",
+  "reason": "Conduite avec tir et chasse, pas de payoff net, trop confus.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-5bab33f5b8": {
+  "verdict": "reject",
+  "reason": "Collision moto/pick-up de nuit, événement mineur, score 7 sous le seuil de 8.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-8bcace391b": {
+  "verdict": "reject",
+  "reason": "Jet-ski sans incident.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-f3e1073147": {
+  "verdict": "reject",
+  "reason": "Chasse d'un animal, marche sans événement.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-b873bf23f8": {
+  "verdict": "keep",
+  "action_fr": "Un motard percute un SUV sur l'autoroute et est projeté sur un panneau de signalisation.",
+  "hooks_fr": [
+   "LE MOTARD A ATTERRI OÙ ?",
+   "LE RANGE ROVER ÉTAIT-IL ÉVITABLE ?",
+   "MOTO CONTRE SUV : QUI GAGNE ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   7.5,
+   20.0
+  ],
+  "clean": false,
+  "captions": true,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 10.5,
+  "title_fr": "Un motard percute un SUV et finit sur un panneau",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-23"
  }
 }
