@@ -16,6 +16,8 @@ What each check can and cannot see (nothing here is a guarantee; the limits are 
  - radio_song: a song in the game audio (the car radio plays licensed music, which Content ID claims). The reviewer's
    "radio" flag blocks outright; otherwise the sound of the cut is measured: a steady beat with sustained pitched
    sound over most of the cut fails. It cannot tell a licensed song from game score, so it fails both.
+ - letterbox: black bars (a cinematic letterbox some clips switch to at the crash) over 5% of the picture for
+   0.75 s or more.
  - tiktok_safety: the TikTok risk level from cloud/safety.py. HIGH blocks TikTok only, never YouTube.
 """
 import argparse
@@ -35,6 +37,8 @@ W, H = 1080, 1920
 EDGE_PX = 8           # a text box this close to the left or right edge of the 1080 px picture is cut
 EDGE_FPS = 2          # frames per second read for cut text
 EDGE_MIN_FRAMES = 2   # in at least this many frames (one frame alone is often a road sign seen in passing)
+BAR_SHARE = 0.05      # black bars covering 5% of the picture or more...
+BAR_SECONDS = 0.75    # ...for this long fail (a cut through black is the black_frames check)
 STEADY_PX = 14        # ...at the same height (in 1920 px) each time: drawn on the picture, not part of the scene
 OFFICIAL = re.compile(r"\btrailers?\b|bande[- ]annonce|\bofficial\b|\bofficiel(?:le)?\b|rockstar ?games|rockstar newswire", re.I)
 OFFICIAL_CREATORS = {"rockstargames", "rockstar games", "rockstar"}
@@ -140,6 +144,44 @@ def edge_verdict(hits):
                 + (f": {sample}" if hits else ""))
 
 
+# ------------------------------------------------------------------ black bars in the picture
+def bars(video, fps=4, width=270):
+    """[(second, share of the height or width that is black bars, counted only when both sides have one)]. Some sources switch to a cinematic letterbox at
+    the crash (e.g. VCI-2db9868bdb: 120 of 1080 rows): in a 9:16 Short that is a black band over the impact."""
+    hgt = int(width * H / W) // 2 * 2
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(video), "-vf", f"fps={fps},scale={width}:{hgt},format=gray",
+                          "-f", "rawvideo", "-"], capture_output=True).stdout
+    n = len(raw) // (width * hgt)
+    out = []
+    for k, g in enumerate(np.frombuffer(raw[:n * width * hgt], np.uint8).reshape(n, hgt, width)):
+        dark = g < 12
+
+        def edge_run(line):  # how many full black lines from one side
+            return int(np.argmin(line)) if not line.all() else len(line)
+        rows, cols = dark.mean(1) > 0.98, dark.mean(0) > 0.98
+        if rows.all():  # a fully black frame is the black_frames check's business
+            continue
+        def pair(line, size):  # a letterbox has two bars of the same size; a night sky over a dark road does not
+            a, b = edge_run(line), edge_run(line[::-1])
+            return 2 * min(a, b) / size if min(a, b) and abs(a - b) <= 0.25 * max(a, b) + 1 else 0.0
+        share = max(pair(rows, hgt), pair(cols, width))
+        out.append((round(k / fps, 2), round(share, 3)))
+    return out, fps
+
+
+def bars_verdict(measured):
+    """Fails on bars held without a break for BAR_SECONDS (a letterbox is continuous; a dark night frame here and
+    there is not)."""
+    rows, fps = measured
+    longest = run = 0
+    for _, share in rows:
+        run = run + 1 if share >= BAR_SHARE else 0
+        longest = max(longest, run)
+    worst = max((share for _, share in rows), default=0)
+    ok = longest / fps < BAR_SECONDS
+    return ok, f"black bars held {longest / fps:.2f} s (worst {worst:.0%} of the picture; limit {BAR_SHARE:.0%} for {BAR_SECONDS} s)"
+
+
 # ------------------------------------------------------------------ a song in the game audio
 def pcm(f, start, end, sr):
     raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{float(start):.3f}", "-t", f"{float(end - start):.3f}", "-i", str(f),
@@ -185,7 +227,8 @@ def song_share(f, start, end, sr=22050):
 # ------------------------------------------------------------------ all of it
 def run(video, meta, rec, rv, platform, song, edge=None):
     """Checks for one rendered export. `song` is song_share() of the SOURCE cut (the render carries our own music bed,
-    which has a beat); `edge` can be passed in when already measured on the other export (same picture)."""
+    which has a beat). `edge` is what was read from the picture ({"edge_text": .., "bars": ..}), returned so the other
+    export (same picture, other music) is not read again."""
     import safety
     res = {}
     missing = credit({platform: meta["exports"][platform]["copy"]} if platform in meta.get("exports", {})
@@ -197,9 +240,13 @@ def run(video, meta, rec, rv, platform, song, edge=None):
         f"already in {elsewhere or used or meta.get('duplicates')}" if (elsewhere or used or meta.get("duplicates")) else "first use")
     why = official(rec, rv)
     put(res, "real_gameplay", not why, why or "player gameplay clip")
-    if edge is None:
-        edge = edge_verdict(edge_hits(video))
-    put(res, "edge_text", *edge)
+    edge = dict(edge or {})
+    if "edge_text" not in edge:
+        edge["edge_text"] = edge_verdict(edge_hits(video))
+    if "bars" not in edge:
+        edge["bars"] = bars_verdict(bars(video))
+    put(res, "edge_text", *edge["edge_text"])
+    put(res, "letterbox", *edge["bars"])
     if (rv or {}).get("radio") is True:
         put(res, "radio_song", False, "reviewer heard a radio song")
     else:

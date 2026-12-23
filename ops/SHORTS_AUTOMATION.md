@@ -36,12 +36,17 @@ On top of `factory.qc` (format, -14 LUFS, black frames, music licence and presen
 | real_gameplay | creator is Rockstar, or "trailer / official / officiel / bande-annonce / Rockstar Games" in the source, or the reviewer said not GTA VI / official | reads metadata, does not look at the picture |
 | edge_text | OCR (2 frames/s) finds text of 5+ letters touching the left or right edge in 2+ frames at the same height on screen | a sign the camera follows stays put and fails (one clip lost); a caption on screen under 1 s can slip through |
 | radio_song | reviewer flag `"radio": true`, or 50%+ of the source cut has a steady beat with mostly pitched sound | calibrated on 15 clips and 2 tracks; a song 14 dB under the game sound was NOT caught |
+| letterbox | black bars of equal height on both sides (top+bottom or left+right), 5%+ of the picture, held 0.75 s without a break | a dark night frame can look like bars for an instant; only an unbroken stretch fails |
 | tiktok_safety | `safety.clip` says HIGH_RISK | blocks TikTok only; YouTube still goes out |
 
 Calibration on the renders of 20-23 Dec (edge_text), looked at by eye: `vci-20261223-trains` (streamer chat overlay
 cut on the right) and `vci-20261223-pont` (game subtitle cut on both sides) are real and fail; `vci-20261223-jetski`
 (a yacht's name drifting past) passes; `vci-20261222-tremplin` (a "KEROSENE" truck sign the camera follows) fails: a
 known false positive. pneu, corvette, voiture, motard pass.
+
+Letterbox, checked by eye on 24 Dec: some sources switch to a cinematic letterbox at the crash (11% of the height).
+It fails 2 of the 7 dry-run Shorts (214537, 220105) and the already-made rails, pneu and rampe; night scenes
+(220753, police) pass. With it, the daily job just tries the next clip.
 
 ## Creative edits (raw renderer)
 
