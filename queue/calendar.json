@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T21:12+00:00",
+ "generated": "2026-12-23T22:01+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -250,14 +250,6 @@
        "id": "vci-20261223-jetski",
        "status": "scheduled",
        "title": "GTA 6 Gameplay FR – Un jet-ski percute un yacht en pleine mer [60FPS]"
-      },
-      {
-       "local": "21:55",
-       "utc": "2026-12-23T21:55+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
       }
      ]
     },
@@ -389,7 +381,7 @@
    "target": 49,
    "cap": 7,
    "filled_today": 6,
-   "empty_next_days": 15
+   "empty_next_days": 14
   }
  },
  "blocked": [

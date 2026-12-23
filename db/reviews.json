@@ -17347,5 +17347,177 @@
    "fight_or_crime": false
   },
   "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-a6107e725e": {
+  "verdict": "reject",
+  "reason": "Piscine et marche sans événement.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-9a8cd6e231": {
+  "verdict": "reject",
+  "reason": "Boîte de nuit, exploration sans événement.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-d0e3f7a73d": {
+  "verdict": "reject",
+  "reason": "Suites d'une agression, pas de moment net, violence sur personne.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-4627b24739": {
+  "verdict": "reject",
+  "reason": "Vol de camion blindé confus, conduite sans payoff clair.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-57ebf8e9fc": {
+  "verdict": "reject",
+  "reason": "Bagarre de rue confuse, violence sur personnes.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-0cb06b6ccd": {
+  "verdict": "reject",
+  "reason": "Marche et moto sans événement net.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-33f7707036": {
+  "verdict": "reject",
+  "reason": "Vol à moto, rien de lisible; pas d'événement fort.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-f55ad0cf3e": {
+  "verdict": "reject",
+  "reason": "Petite attaque de chien, événement mineur et confus.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-1d2dc984c7": {
+  "verdict": "reject",
+  "reason": "Voiture qui touche un lampadaire, événement mineur (moins de 8).",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-6ba3c25a46": {
+  "verdict": "reject",
+  "reason": "Fusillade en prison, armes, rien de net.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-9b37680e78": {
+  "verdict": "reject",
+  "reason": "Vol en avion au-dessus du paysage, rien ne se passe.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-57683c3bd3": {
+  "verdict": "reject",
+  "reason": "Conduite de moto sans incident.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-f473920ee9": {
+  "verdict": "reject",
+  "reason": "Jet-ski sans incident.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-09fbdbe0e9": {
+  "verdict": "reject",
+  "reason": "Scène de décor devant une caravane, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-4481fde5ec": {
+  "verdict": "reject",
+  "reason": "Scène scénarisée puis marche, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-cf0b861cc6": {
+  "verdict": "reject",
+  "reason": "Bus et passant, rien de marquant.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-eecbafe943": {
+  "verdict": "reject",
+  "reason": "Course en pick-up sans incident.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-3d7c867b0a": {
+  "verdict": "reject",
+  "reason": "Chute de scooter peu lisible, pas de payoff net.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-11eea2bce8": {
+  "verdict": "reject",
+  "reason": "Course à pied et chute mineure.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-0c31a3b57a": {
+  "verdict": "reject",
+  "reason": "Moto et saut, moment trop incertain dans la fenêtre.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-2e7fc8e7c6": {
+  "verdict": "reject",
+  "reason": "Conduite de moto sans incident.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-16d7e660a0": {
+  "verdict": "reject",
+  "reason": "Scène d'intérieur et menu, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-5b57b70d77": {
+  "verdict": "keep",
+  "action_fr": "Un motard percute une barrière jaune sur l'autoroute et est éjecté.",
+  "hooks_fr": [
+   "LA MOTO VA FAIRE QUOI SUR L'AUTOROUTE ?",
+   "CETTE BARRIÈRE JAUNE : QUI GAGNE ?",
+   "LE MOTARD S'EN SORT COMMENT ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   7.0,
+   16.5
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.6,
+  "impact_s": 10.4,
+  "title_fr": "Un motard percute une barrière sur l'autoroute",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-7ab02a35fb": {
+  "verdict": "keep",
+  "action_fr": "Une berline entre sur une place du parc et part en tonneau.",
+  "hooks_fr": [
+   "LA BERLINE ROULE SUR QUOI ?",
+   "LA PLACE DU PARC : QUI GAGNE ?",
+   "CETTE VOITURE VA OÙ ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   5.5,
+   14.5
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "none",
+  "focus_x": 0.5,
+  "impact_s": 12.0,
+  "title_fr": "Une berline part en tonneau sur une place",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-23"
  }
 }

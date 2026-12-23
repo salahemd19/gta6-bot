@@ -2,19 +2,19 @@
  "jobs": {
   "approvals": {
    "failures": 0,
-   "last_ok": "2026-12-23T21:10:13+00:00",
+   "last_ok": "2026-12-23T22:00:54+00:00",
    "result": "no new decision",
    "error": null
   },
   "produce": {
    "failures": 0,
-   "last_ok": "2026-12-23T19:11:00+00:00",
+   "last_ok": "2026-12-23T22:01:11+00:00",
    "result": "nothing to make: pillars with an unposted video or too far ahead are paused (RACING & VEHICLES, VIRAL MOMENTS & CHAOS); approved footage only for paused pillars",
    "error": null
   },
   "calendar": {
    "failures": 0,
-   "last_ok": "2026-12-23T21:12:40+00:00",
+   "last_ok": "2026-12-23T22:01:00+00:00",
    "result": "youtube 7/7 today | tiktok 6/7 today",
    "error": null
   },
@@ -32,26 +32,26 @@
   },
   "reviews": {
    "failures": 0,
-   "last_ok": "2026-12-23T21:12:40+00:00",
-   "result": "no new verdict",
+   "last_ok": "2026-12-23T22:01:00+00:00",
+   "result": "24 verdicts recorded, 0 refused",
    "error": null
   },
   "post_buffer": {
    "failures": 0,
-   "last_ok": "2026-12-23T21:12:41+00:00",
+   "last_ok": "2026-12-23T22:01:10+00:00",
    "result": "scheduled nothing; confirmed ['vci-20261223-jetski tiktok reminder sent to the phone, waiting for the owner to publish', 'vci-20261223-pneu tiktok reminder sent to the phone, waiting for the owner to publish', 'vci-20261223-trains tiktok reminder sent to the phone, waiting for the owner to publish', 'vci-20261223-rails tiktok reminder sent to the phone, waiting for the owner to publish', 'vci-20261223-police tiktok reminder sent to the phone, waiting for the owner to publish', 'vci-20261223-motard youtube reminder sent to the phone, waiting for the owner to publish', 'vci-20261223-rampe tiktok reminder sent to the phone, waiting for the owner to publish']",
    "error": null
   },
   "verify_youtube": {
    "failures": 0,
-   "last_ok": "2026-12-23T21:12:41+00:00",
+   "last_ok": "2026-12-23T22:01:10+00:00",
    "result": "nothing to verify",
    "error": null
   },
   "monitor": {
    "failures": 0,
-   "last_ok": "2026-12-23T21:12:44+00:00",
-   "result": "3 checks; alerts: ['vidéo 74 tiktok : non publiée à 24h']; unexpected state changes: 0",
+   "last_ok": "2026-12-23T22:01:11+00:00",
+   "result": "4 checks; alerts: ['vidéo 81 tiktok : non publiée à 3h', 'vidéo 83 youtube : non publiée à 3h']; unexpected state changes: 0",
    "error": null
   },
   "music_trends": {
@@ -65,41 +65,43 @@
   "radar.yml": {
    "name": "Discovery radar",
    "health": "ok",
-   "age_h": 0.9,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51428564293"
+   "age_h": 0.8,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51439808997"
   },
   "engine.yml": {
    "name": "Ingest and analysis",
    "health": "ok",
-   "age_h": 0.5,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51411549113"
+   "age_h": 1.3,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51433484039"
   },
   "backup.yml": {
    "name": "Database backup",
    "health": "ok",
-   "age_h": 17.3,
+   "age_h": 18.1,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51241958432"
   },
   "post.yml": {
    "name": "Publisher",
    "health": "ok",
-   "age_h": 0.5,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51433159452"
+   "age_h": 0.4,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51444111925"
   },
   "telegram.yml": {
    "name": "Telegram approvals",
    "health": "ok",
-   "age_h": 0.3,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51436457720"
+   "age_h": 0.5,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51443061585"
   }
  },
  "alerts": [
   "Not confirmed public: vci-20261222-chute on tiktok",
   "Not confirmed public: vci-20261222-voiture on tiktok",
   "Not confirmed public: vci-20261223-motard on youtube",
+  "Not confirmed public: vci-20261223-police on tiktok",
   "Not confirmed public: vci-20261223-rails on tiktok",
   "Not confirmed public: vci-20261223-rails on youtube",
   "Not confirmed public: vci-20261223-rampe on tiktok",
+  "Not confirmed public: vci-20261223-rampe on youtube",
   "Not confirmed public: vci-20261223-trains on tiktok",
   "Not confirmed public: vci-20261223-trains on youtube"
  ]
