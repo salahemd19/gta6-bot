@@ -1,8 +1,11 @@
 name: operations
 # Central control: approvals, production, calendar, analytics, health checks, alerts, control centre.
+# Daily at 05:30 UTC (06:30 Paris): the "daily" job renders production.daily_videos Shorts, checks them (cloud/autoqc.py),
+# submits the ones that pass (approval "auto": no owner step) and plans them; the hourly run posts them through Buffer.
 on:
   schedule:
     - cron: "20 * * * *"
+    - cron: "30 5 * * *"
   issues:
     types: [labeled, closed]
   workflow_dispatch:
@@ -19,7 +22,7 @@ concurrency:
 jobs:
   ops:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: ${{ github.event.schedule == '30 5 * * *' && 170 || 60 }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -46,7 +49,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
-          JOB: ${{ github.event.inputs.job }}
+          JOB: ${{ github.event.schedule == '30 5 * * *' && 'daily' || github.event.inputs.job }}
           PYTHONUNBUFFERED: "1"
         run: python cloud/ops.py run ${JOB:+--job "$JOB"}
       - name: Save state

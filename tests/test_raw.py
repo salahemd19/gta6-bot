@@ -84,7 +84,7 @@ class RawFormat(unittest.TestCase):
             n = raw.ass(f, [(2.0, 4.0, "Jason: Go.")], hook="QUI GAGNE ?", speech=[(1.0, 2.5, "non"), (5.0, 6.0, "oh là là")])
             text = f.read_text(encoding="utf-8")
         self.assertEqual(n, 3)  # the speech cue under the game line is dropped
-        self.assertIn("Hook,,0,0,0,,{\\fad(80,250)}QUI GAGNE ?", text)
+        self.assertIn("Hook,,0,0,0,,{\\fad(80,250)\\fscx130\\fscy130\\t(0,160,\\fscx100\\fscy100)}QUI GAGNE ?", text)
         self.assertIn("oh là là", text)
         self.assertNotIn(",non", text)
 
@@ -97,3 +97,21 @@ class RawFormat(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CreativeEdits(unittest.TestCase):
+    def test_short_hook(self):
+        self.assertEqual(raw.short_hook(["CE PONT FAIT QUOI ?", "x" * 40]), "CE PONT FAIT QUOI ?")
+        self.assertEqual(raw.short_hook(["UNE PHRASE BEAUCOUP TROP LONGUE POUR L'ECRAN", "TROP COURT ?"]), "TROP COURT ?")
+        self.assertIsNone(raw.short_hook([]))
+
+    def test_speed_ramp_needs_room_and_shifts_later_moments(self):
+        self.assertIsNone(raw.ramp(None, 12))
+        self.assertIsNone(raw.ramp(0.3, 12))   # too close to the start
+        self.assertIsNone(raw.ramp(11.5, 12))  # too close to the end
+        r = raw.ramp(5.0, 12)
+        self.assertEqual(r, (4.85, 5.45, 0.5))
+        self.assertEqual(raw.out_time(2.0, r), 2.0)
+        self.assertAlmostEqual(raw.out_time(5.45, r), 4.85 + 1.2)
+        self.assertAlmostEqual(raw.out_time(12, r), 12.6)  # the cut gets 0.6 s longer
+        self.assertEqual(raw.out_time(7, None), 7)

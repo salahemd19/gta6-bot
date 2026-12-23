@@ -2,6 +2,7 @@
 
   python cloud/ops.py run [--job NAME]     run due jobs, check the workflows, alert, rebuild the control centre
   python cloud/ops.py build                only rebuild ops/control_center.html
+  python cloud/ops.py dry-daily            render and check today's Shorts, submit and post nothing
   python cloud/ops.py pause | resume       global kill switch (also stops cloud posting)
   python cloud/ops.py disable NAME | enable NAME
 """
@@ -28,6 +29,7 @@ OVER = ROOT / "config" / "overrides.json"
 STATE = ROOT / "db" / "ops_state.json"
 LOG = ROOT / "db" / "ops_log.jsonl"
 HTML = ROOT / "ops" / "control_center.html"
+QC_REJECTS = ROOT / "db" / "autoqc_rejects.json"  # clips whose render failed automatic QC: never picked again
 UTC = dt.timezone.utc
 REPO = os.environ.get("GITHUB_REPOSITORY", "salahemd19/gta6-bot")
 
@@ -67,6 +69,7 @@ def candidates():
     import raw
     db = contentdb.load()
     by, used, out = factory.index(db), factory.used_sources(), []
+    rejects = P.load(QC_REJECTS, {})
     for cid, rv in intelligence.reviews().items():
         r = by.get(cid)
         if r and rv.get("verdict") == "keep":
@@ -76,6 +79,8 @@ def candidates():
                 why = why + [f"risque TikTok élevé: {', '.join(risks)}"]
             if raw.active():  # owner's reference style: only clean clips (no facecam or overlay, no streamer voice)
                 why = why + raw.blockers(rv)
+            if cid in rejects:
+                why = why + [f"failed automatic QC in {rejects[cid]['id']}: {rejects[cid]['why'][:80]}"]
             if not why and not r.get("media_url") and not (ROOT.parent / "kickclips" / f"{r['id']}.mp4").exists():
                 why = ["source file not retrievable from here"]
             out.append({"id": cid, "creator": r["creator"], "category": r.get("category"), "what": rv.get("action_en") or rv.get("action_fr"),
@@ -83,13 +88,44 @@ def candidates():
     return out
 
 
-def job_produce():
+def made_today():
+    """Raw videos created today (Paris day) that were not rejected or retired."""
+    day = now().astimezone(P.tz()).date()
+    return sum(1 for i in P.load(P.MANIFEST, []) if i.get("type") == "raw" and (t := P.when(i.get("created")))
+               and t.astimezone(P.tz()).date() == day
+               and not all(str(i.get(p, "")).startswith(("rejected", "retired", "deleted")) for p in P.PLATFORMS))
+
+
+def reject_clip(cid, meta_id, why):
+    rows = P.load(QC_REJECTS, {})
+    rows[cid] = {"at": now().isoformat(timespec="seconds"), "id": meta_id, "why": why}
+    P.save(QC_REJECTS, rows)
+
+
+def failed_checks(meta):
+    return "; ".join(sorted({f"{k}: {c['detail']}" for e in meta["exports"].values() for k, c in e["checks"].items()
+                             if c["result"] == "fail" and k != "tiktok_safety"}))
+
+
+def job_daily(dry=False):
+    """Owner, 23 Dec 2026: every day the cloud makes production.daily_videos Shorts with no approval, then plans them.
+    dry: render and run every check, submit nothing, record nothing, plan nothing (python cloud/ops.py dry-daily)."""
+    conf = P.cfg()["production"]
+    want = int(conf.get("daily_videos", 7)) - (0 if dry else made_today())
+    produced = job_produce(limit=max(0, want), keep_going=True, dry=dry) if want > 0 else f"already {made_today()} made today"
+    return produced if dry else f"{produced} | {job_calendar()}"
+
+
+def job_produce(limit=None, keep_going=False, dry=False):
+    """Make up to `limit` videos (default production.max_videos_per_run). keep_going (the daily job): a clip that fails
+    automatic QC is recorded and skipped, the next one is tried, and a pillar may give several videos in one run."""
     conf = P.cfg()["production"]
     if not conf["enabled"]:
         return "production disabled"
     import factory
     ready = [c for c in candidates() if not c["blockers"]]
-    made = []
+    made, skipped = [], []
+    limit = conf["max_videos_per_run"] if limit is None else limit
     # the owner's pillar mix: every video comes from ONE pillar, and the pillar used least in the videos made so far
     # (posted, queued or just produced) goes first, so no pillar takes over the channel
     seen, waiting = {}, {}
@@ -108,12 +144,16 @@ def job_produce():
     # videos is paused (nothing is produced from it) until the others catch up, even when its footage is the only footage ready.
     six = ["RACING & VEHICLES", "MAP & SECRET DISCOVERIES", "VIRAL MOMENTS & CHAOS", "CHALLENGES & EXPERIMENTS",
            "LEONIDA LIFE & DETAILS", "CHEATS, TIPS & MONEY"]
-    floor = min(seen.get(k, 0) for k in six)
+    # a pillar with no ready footage cannot catch up: with automatic approval it no longer freezes the others
+    have = {c["category"] for c in ready} if factory.auto_approval() else set(six)
+    floor = min((seen.get(k, 0) for k in six if k in have), default=0)
     lead = conf.get("max_pillar_lead", 2)
-    paused = {k for k in six if seen.get(k, 0) - floor > lead}
+    paused = {k for k in six if seen.get(k, 0) - floor > lead and k in have}
     # owner, 6 Dec: at most one unposted video per pillar, so one pillar never stacks up in the approval queue
     paused |= {k for k in six if waiting.get(k, 0) >= conf.get("max_waiting_per_pillar", 1)}
-    for _ in range(conf["max_videos_per_run"]):
+    tries = 0
+    while len(made) < limit and tries < limit * 2 + 3:
+        tries += 1
         best = None
         for cat in sorted({c["category"] for c in ready if c["category"] not in paused}, key=lambda k: (seen.get(k, 0), k or "")):
             pick, creators = [], set()
@@ -129,25 +169,42 @@ def job_produce():
             break
         pick = best[1]
         seen[best[0]] = seen.get(best[0], 0) + 1
-        paused.add(best[0])  # never two from the same pillar in one run
+        if not keep_going:
+            paused.add(best[0])  # never two from the same pillar in one run (the daily job alternates by least used)
         media = ROOT.parent / "kickclips"
         # owner, 5 Dec: no more "Top 3" rankings. One strong moment per video, from one pillar.
         if conf.get("format") == "raw":  # owner, 7 Dec: raw gameplay in the style of their reference Short
             import raw
-            meta = raw.produce(pick[0]["id"])
+            try:
+                meta = raw.produce(pick[0]["id"])
+            except SystemExit as e:  # source not retrievable this time: skip it for this run only
+                if not keep_going:
+                    raise
+                skipped.append(f"{pick[0]['id']} ({str(e)[:60]})")
+                ready = [c for c in ready if c not in pick]
+                seen[best[0]] -= 1
+                continue
         else:
             ordered = pick if conf.get("format") == "single" else factory.countdown(pick)
             meta = factory.produce([c["id"] for c in ordered], media=str(media) if media.exists() else None)
-        if not meta["publishable"]:
-            raise RuntimeError(f"{meta['id']} failed quality control")
         missing = [p for p, e in meta["exports"].items() if not e["music"].get("id")]
-        if missing:
-            raise RuntimeError(f"{meta['id']} has no library music for {missing}; not submitted")
-        factory.submit(meta)
+        if not meta["publishable"] or missing:
+            why = failed_checks(meta) or f"no library music for {missing}"
+            if not keep_going:
+                raise RuntimeError(f"{meta['id']} failed quality control: {why}")
+            if not dry:
+                reject_clip(pick[0]["id"], meta["id"], why)
+            skipped.append(f"{pick[0]['id']} ({why[:60]})")
+            ready = [c for c in ready if c not in pick]
+            seen[best[0]] -= 1
+            paused.discard(best[0])
+            continue
+        if not dry:
+            factory.submit(meta)
         made.append(meta["id"])
         ready = [c for c in ready if c not in pick]
-    if made:
-        return f"produced {', '.join(made)}"
+    if made or skipped:
+        return f"produced {', '.join(made) or 'nothing'}" + (f"; failed automatic QC: {', '.join(skipped)}" if skipped else "")
     free = sorted({c["category"] for c in ready} - paused)
     return (f"nothing to make: pillars with an unposted video or too far ahead are paused ({', '.join(sorted(paused))}); "
             f"approved footage only for {', '.join(free) or 'paused pillars'}")
@@ -208,16 +265,25 @@ def job_verify_youtube():
     return analytics.verify_youtube()
 
 
+def job_produce_hourly():
+    if P.cfg().get("approval") == "auto" and P.cfg()["production"].get("daily_videos"):
+        return "automatic approval: the daily job makes the videos (ops.yml daily cron)"
+    return job_produce()
+
+
 JOBS = {"approvals": job_approvals, "reviews": job_reviews, "calendar": job_calendar,
         "post_buffer": job_post_buffer, "verify_youtube": job_verify_youtube,
         "analytics_collect": job_analytics_collect, "analytics_report": job_analytics_report,
-        "music_trends": job_music_trends, "monitor": job_monitor, "produce": job_produce}  # last: rendering is slow and must never hold back approvals or posting
+        "music_trends": job_music_trends, "monitor": job_monitor, "produce": job_produce_hourly,
+        "daily": job_daily}  # last: rendering is slow and must never hold back approvals or posting
 
 
 def run_jobs(state, over, only=None):
     for name, fn in JOBS.items():
         conf, st = CFG["jobs"][name], state["jobs"].setdefault(name, {"failures": 0})
         if only and name != only:
+            continue
+        if conf.get("on_request") and name != only:  # the daily job runs from its own cron (JOB=daily), never hourly
             continue
         if name in over.get("disabled_jobs", []):
             st["result"] = "disabled by override"
@@ -373,12 +439,14 @@ def run(only=None):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["run", "build", "pause", "resume", "disable", "enable"])
+    ap.add_argument("cmd", choices=["run", "build", "pause", "resume", "disable", "enable", "dry-daily"])
     ap.add_argument("name", nargs="?")
     ap.add_argument("--job", choices=list(JOBS))
     a = ap.parse_args()
     if a.cmd == "run":
         run(a.job)
+    elif a.cmd == "dry-daily":  # renders and checks today's Shorts locally; submits, posts and records nothing
+        print(job_daily(dry=True))
     elif a.cmd == "build":
         build()
     else:

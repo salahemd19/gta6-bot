@@ -4,7 +4,7 @@ One unbroken moment of 8-20 s, cropped to 9:16 around the action, game audio, no
 searchable title in the content language ("GTA 6 Gameplay FR - <what happens> [60FPS]"). Owner, 8 Dec: French again,
 plus the reviewer's first hook on screen for HOOK_S seconds, a punch-in zoom on the impact second (reviewer's
 "impact_s"), the streamer's French words as subtitles, and a fade from the last frames into the first so it loops. Library music stays under the game
-at 15% at most (owner rule: never a video without music, never louder than 15%).
+at 5% (MUSIC_MAX_DB; owner, 23 Dec 2026: never a video without music).
 
 Only clips the reviewer marked clean can be used: no facecam, webcam, chat, alerts, streamer overlay or burned-in
 streamer captions, and a window without the streamer talking. The game's own subtitles are usually wider than a
@@ -28,6 +28,7 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
+import autoqc  # noqa: E402
 import contentdb  # noqa: E402
 import factory  # noqa: E402
 import intelligence  # noqa: E402
@@ -45,6 +46,16 @@ VOICES = ("game", "none", "streamer")
 HOOK_S = 1.8      # the reviewer's first hook sits on screen this long at the start
 LOOP_S = 0.35     # the last frames fade into the first one, so the Short loops without a jump
 ZOOM = 0.12       # punch-in on the impact moment (12% closer, about 0.4 s each side)
+# "extra creative editing" (owner, 23 Dec 2026), all built around the impact second:
+SLOW = (0.15, 0.45, 0.5)  # speed ramp: from 0.15 s before to 0.45 s after the impact, played at half speed
+FLASH_S = 0.07            # white flash on the impact frame
+SFX_DIR = HERE.parent / "music" / "sfx"  # our own generated sounds (music/make_sfx.py)
+HOOK_MAX = 34             # the on-screen hook stays short: the shortest reviewer hook when the first is longer
+
+
+def creative():
+    """Speed ramp, flash, sound hits and a guessed impact (config production.creative, default on)."""
+    return (publisher.cfg().get("production") or {}).get("creative", True) is not False
 
 
 def title_key():
@@ -92,6 +103,8 @@ def check_fields(v):
         return "impact_s must be the second of the impact in the clip"
     if "captions" in v and not isinstance(v["captions"], bool):
         return "captions must be true or false"
+    if "radio" in v and not isinstance(v["radio"], bool):
+        return "radio must be true or false (true: a song plays in the game sound, e.g. the car radio)"
     return None
 
 
@@ -246,7 +259,8 @@ def ass(path, lines, hook=None, speech=()):
     ev += "".join(f"Dialogue: 0,{factory.ts(a)},{factory.ts(b)},Game,,0,0,0,,{t}\n" for a, b, t in speech
                   if t and not any(x < b and a < y for x, y, _ in lines))
     if hook:
-        ev += f"Dialogue: 1,{factory.ts(0)},{factory.ts(HOOK_S)},Hook,,0,0,0,,{{\\fad(80,250)}}{hook}\n"
+        pop = "\\fscx130\\fscy130\\t(0,160,\\fscx100\\fscy100)"  # lands a little big, then settles
+        ev += f"Dialogue: 1,{factory.ts(0)},{factory.ts(HOOK_S)},Hook,,0,0,0,,{{\\fad(80,250){pop}}}{hook}\n"
     path.write_text(head + ev, encoding="utf-8")
     return ev.count("Dialogue:")
 
@@ -266,7 +280,50 @@ def impact_at(rv, s, e):
     return round(t - s, 2)
 
 
-def render(f, work, s, e, w, h, fps, focus, lines, music, out, subs=False, impact=None):
+def short_hook(hooks):
+    """The hook drawn on screen: the reviewer's first one, or the shortest when the first is too long to read at once."""
+    hooks = [x.strip() for x in hooks or [] if x and x.strip()]
+    if not hooks:
+        return None
+    return hooks[0] if len(hooks[0]) <= HOOK_MAX else min(hooks, key=len)
+
+
+def loudest_moment(f, s, e):
+    """Second (inside the cut) where the game sound jumps most: the impact when the reviewer gave none."""
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{s:.3f}", "-t", f"{e - s:.3f}", "-i", str(f), "-vn", "-ac", "1",
+                          "-ar", "8000", "-f", "s16le", "-"], capture_output=True).stdout
+    y = np.frombuffer(raw[:len(raw) // 2 * 2], np.int16).astype(float)
+    hop = 400  # 50 ms
+    if len(y) < hop * 40:
+        return None
+    rms = np.sqrt(np.convolve(y[:len(y) // hop * hop].reshape(-1, hop).__pow__(2).mean(1), np.ones(3) / 3, "same"))
+    rise = np.diff(rms, prepend=rms[0])
+    lo, hi = 20, len(rise) - 20  # not in the first or last second
+    if hi <= lo:
+        return None
+    return round(int(np.argmax(rise[lo:hi]) + lo) * hop / 8000, 2)
+
+
+def ramp(impact, total):
+    """(a, b, rate) of the slow-motion stretch in cut time, or None when the impact is too close to an end."""
+    if impact is None:
+        return None
+    before, after, rate = SLOW
+    a, b = round(impact - before, 3), round(impact + after, 3)
+    if a < 0.4 or b > total - 1.0:
+        return None
+    return a, b, rate
+
+
+def out_time(t, r):
+    """Where a moment of the cut lands in the output once the slow-motion stretch is applied."""
+    if not r or t <= r[0]:
+        return t
+    a, b, rate = r
+    return a + (min(t, b) - a) / rate + max(0.0, t - b)
+
+
+def render(f, work, s, e, w, h, fps, focus, lines, music, out, subs=False, impact=None, slow=None):
     cw, cx = crop_box(w, h, focus)
     x0, _, y0, y1 = BAND
     py, ph = int(h * y0) - 6, int(h * (y1 - y0)) + 12
@@ -293,15 +350,43 @@ def render(f, work, s, e, w, h, fps, focus, lines, music, out, subs=False, impac
         z = f"(1+{ZOOM}*exp(-pow((t-{impact:.2f})/0.4,2)))"  # quoted below, so the comma needs no escape
         zoom = f",scale=w='2*trunc(540*{z})':h='2*trunc(960*{z})':eval=frame:flags=bicubic,crop=1080:1920"
     look = f"crop={cw}:{h}:{cx}:0,scale=1080:1920:flags=lanczos,unsharp=5:5:0.5"
-    fc.append(f"{v}{look}{zoom}{sub},fps={rate},format=yuv420p,settb=AVTB[main]")
+    flash = ""
+    if impact is not None:
+        flash = f",drawbox=x=0:y=0:w=iw:h=ih:color=white@0.35:t=fill:enable='between(t,{impact:.2f},{impact + FLASH_S:.2f})'"
+    cut_len = total
+    if slow:  # speed ramp: the stretch around the impact plays at `rate`, the game sound slows and drops with it
+        a, b, r = slow
+        total = round(out_time(cut_len, slow), 3)
+        fc.append(f"{v}{look}{zoom}{flash}{sub},fps={rate},format=yuv420p,settb=AVTB,split=3[q0][q1][q2];"
+                  f"[q0]trim=0:{a:.3f},setpts=PTS-STARTPTS[r0];[q1]trim={a:.3f}:{b:.3f},setpts=(PTS-STARTPTS)/{r}[r1];"
+                  f"[q2]trim={b:.3f},setpts=PTS-STARTPTS[r2];[r0][r1][r2]concat=n=3:v=1:a=0,fps={rate},settb=AVTB[main]")
+        fc.append(f"[0:a]aresample=48000,aformat=channel_layouts=stereo,asplit=3[g0][g1][g2];"
+                  f"[g0]atrim=0:{a:.3f},asetpts=PTS-STARTPTS[h0];"
+                  f"[g1]atrim={a:.3f}:{b:.3f},asetpts=PTS-STARTPTS,asetrate={int(48000 * r)},aresample=48000[h1];"
+                  f"[g2]atrim={b:.3f},asetpts=PTS-STARTPTS[h2];[h0][h1][h2]concat=n=3:v=0:a=1[gr]")
+        game_in = "[gr]"
+    else:
+        fc.append(f"{v}{look}{zoom}{flash}{sub},fps={rate},format=yuv420p,settb=AVTB[main]")
+        game_in = "[0:a]"
     # loop: the opening frames fade in over the last LOOP_S seconds, so the end meets the start
     ins += ["-ss", f"{s:.3f}", "-t", f"{LOOP_S + 0.2:.2f}", "-i", str(f)]
     fc.append(f"[{k}:v]{look},fps={rate},format=yuv420p,settb=AVTB[head];"
               f"[main][head]xfade=transition=fade:duration={LOOP_S}:offset={max(0.0, total - LOOP_S):.3f}[v]")
     k += 1
-    fc.append(f"[0:a]aresample=48000,aformat=channel_layouts=stereo,afade=t=in:d=0.15,"
+    fc.append(f"{game_in}aresample=48000,aformat=channel_layouts=stereo,afade=t=in:d=0.15,"
               f"afade=t=out:st={max(0, total - 0.4):.2f}:d=0.4[game]")
     bed = ["[game]"]
+    if impact is not None:  # sound-effect hits: a riser into the impact, then the hit on it
+        hit = out_time(impact, slow)
+        for name, at, db in (("riser", hit - 0.42, -18), ("impact", hit, -11)):
+            sfx = SFX_DIR / f"vci_{name}.wav"
+            if not sfx.exists():
+                continue
+            ms = max(0, int(at * 1000))
+            ins += ["-i", str(sfx)]
+            fc.append(f"[{k}:a]aresample=48000,aformat=channel_layouts=stereo,volume={db}dB,adelay={ms}|{ms}[x{k}]")
+            bed.append(f"[x{k}]")
+            k += 1
     if music:
         mf, start, db = music
         ins += ["-ss", str(start), "-i", str(mf)]
@@ -312,6 +397,31 @@ def render(f, work, s, e, w, h, fps, focus, lines, music, out, subs=False, impac
     factory.run(["ffmpeg", "-y", *ins, "-filter_complex", ";".join(fc), "-map", "[v]", "-map", "[a]", "-t", f"{total:.3f}",
                  "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-maxrate", "12M", "-bufsize", "24M", "-pix_fmt",
                  "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", out.resolve()], cwd=work)
+    fix_loudness(out)
+    return total
+
+
+def loudness(f):
+    log = factory.run(["ffmpeg", "-i", f, "-af", "ebur128=peak=true", "-f", "null", "-"], check=False).stderr
+    tail = log[log.rfind("Summary:"):]
+    i, p = re.search(r"I:\s+(-?[\d.]+) LUFS", tail), re.search(r"Peak:\s+(-?[\d.]+) dBFS", tail)
+    return (float(i.group(1)) if i else None), (float(p.group(1)) if p else None)
+
+
+def fix_loudness(out, target=-14.0, ceiling=-1.5):
+    """One-pass loudnorm undershoots on 10-20 s clips with sharp hits: bring the mix to -14 LUFS afterwards, picture
+    copied untouched, peaks held under the ceiling by a limiter."""
+    i, peak = loudness(out)
+    if i is None or abs(i - target) <= 1.0:
+        return i
+    gain = round(target - i, 2)
+    lim = 10 ** (ceiling / 20)
+    tmp = out.with_name(out.stem + "_lev.mp4")
+    factory.run(["ffmpeg", "-v", "error", "-y", "-i", out, "-c:v", "copy", "-af",
+                 f"volume={gain}dB,alimiter=limit={lim:.3f}:level=disabled,aresample=48000", "-c:a", "aac", "-b:a", "192k",
+                 "-ar", "48000", "-movflags", "+faststart", tmp])
+    tmp.replace(out)
+    return loudness(out)[0]
 
 
 def fonts(work):
@@ -356,8 +466,15 @@ def produce(cid, name=None, test=False):
     if rv.get("voice") == "streamer" and not rv.get("captions"):  # burned-in streamer captions already say it
         speech, _ = factory.french_speech(f, s, e)
     hooks = lang.hooks(rv)
-    n_subs = ass(work / "subs.ass", lines, hook=hooks[0] if hooks else None, speech=speech)
+    hook = short_hook(hooks)
+    n_subs = ass(work / "subs.ass", lines, hook=hook, speech=speech)
     impact = impact_at(rv, s, e)
+    impact_from = "reviewer" if impact is not None else None
+    if impact is None and creative():
+        found = loudest_moment(f, s, e)
+        impact, impact_from = (found, "loudest moment of the game sound") if found is not None else (None, None)
+    slow = ramp(impact, total) if creative() else None
+    out_len = round(out_time(total, slow), 3)
     title = title_for(rv, h, fps)
     action = lang.action(rv) or ""
     plat = PLATFORM_NAME.get(rec.get("source") or rec.get("platform"), str(rec.get("platform") or "").title())
@@ -369,27 +486,40 @@ def produce(cid, name=None, test=False):
            "rights": rec["rights"], "start": s, "end": e, "at": 0.0, "len": total, "height": h,
            "dhash": factory.frame_hash(f, (s + e) / 2), "rank": None}
     meta = {"id": name, "created": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "template": "raw",
-            "badge": "", "format": "raw", "category": rec.get("category"), "duration_s": total, "sources": [seg],
-            "hook": hooks[0] if hooks else title_text(rv) or action, "alternative_hooks": hooks[1:], "language": lang.code(),
-            "impact_s": impact, "speech_subtitles": len(speech), "loop_s": LOOP_S,
+            "badge": "", "format": "raw", "category": rec.get("category"), "duration_s": out_len, "sources": [seg],
+            "hook": hook or title_text(rv) or action, "alternative_hooks": [x for x in hooks if x != hook], "language": lang.code(),
+            "impact_s": impact, "impact_from": impact_from, "cut_s": total,
+            "edits": {"zoom_punch": impact is not None, "speed_ramp": list(slow) if slow else None,
+                      "flash": impact is not None, "sfx": ["riser", "impact"] if impact is not None else [],
+                      "hook_pop": bool(hook)}, "speech_subtitles": len(speech), "loop_s": LOOP_S,
             "narration": {"status": "none: raw gameplay format", "lines": [], "dropped": []},
             "subtitles": [list(x) for x in lines if x[2]], "game_subtitles_redrawn": len([x for x in lines if x[2]]),
             "crop": {"focus_x": rv.get("focus_x", 0.5), "source": f"{w}x{h}@{fps:.0f}"},
             "duplicates": [] if test else factory.duplicates([seg["dhash"]], [cid]), "test": test, "exports": {}}
+    song = edge = None
     for platform in ("youtube", "tiktok"):
         music, mmeta = factory.music_for(factory.template(factory.CFG["pillars"].get(rec.get("category"), "chaos")),
-                                         platform, total)
+                                         platform, out_len)
         if music:
             mmeta["volume_db"] = min(music[2], MUSIC_MAX_DB)
         out = work / f"{name}_{platform}.mp4"
-        render(f, work, s, e, w, h, fps, float(rv.get("focus_x", 0.5)), lines, music, out, subs=n_subs > 0, impact=impact)
+        render(f, work, s, e, w, h, fps, float(rv.get("focus_x", 0.5)), lines, music, out, subs=n_subs > 0, impact=impact,
+               slow=slow)
         checks = factory.qc(out, {**meta, "music": mmeta})
-        verdict = "fail" if any(c["result"] == "fail" for c in checks.values()) else \
+        # the hard gate that replaces the owner's look (cloud/autoqc.py): credit, reuse, real gameplay, cut text, radio
+        # song, TikTok safety. The picture is the same on both exports, so cut text is read once.
+        if song is None:
+            song = autoqc.song_share(f, s, e)
+        extra, edge = autoqc.run(out, {**meta, "copy": copy}, rec, rv, platform, song, edge)
+        checks.update(extra)
+        tiktok_only = platform == "tiktok" and extra.get("tiktok_safety", {}).get("result") == "fail"
+        rest = {k: c for k, c in checks.items() if k != "tiktok_safety"}
+        verdict = "fail" if any(c["result"] == "fail" for c in rest.values()) else "blocked" if tiktok_only else \
             "warn" if any(c["result"] == "warn" for c in checks.values()) else "pass"
         meta["exports"][platform] = {"file": out.name, "music": mmeta, "copy": copy[platform], "qc": verdict, "checks": checks}
         factory.run(["ffmpeg", "-v", "error", "-y", "-i", out, "-vf", "fps=1,scale=180:-2,tile=8x3", "-frames:v", "1",
                      work / f"{name}_{platform}_sheet.jpg"])
-    ok = all(x["qc"] != "fail" for x in meta["exports"].values())
+    ok = all(x["qc"] != "fail" for x in meta["exports"].values())  # "blocked" = TikTok safety: YouTube still goes out
     meta["status"] = "test_only" if test else "ready_for_approval" if ok else "failed_qc"
     meta["publishable"] = ok and not test
     meta["render_seconds"] = round((dt.datetime.now() - started).total_seconds())

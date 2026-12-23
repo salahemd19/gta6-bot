@@ -525,11 +525,34 @@ def countdown(picks):
     return [by[1]] + by[2:][::-1] + [by[0]] if len(by) > 1 else by
 
 
+def auto_approval():
+    """True when QC-passed videos go out without the owner (config/publishing.json "approval": "auto", owner 23 Dec 2026)."""
+    return publisher.cfg().get("approval") == "auto"
+
+
+def statuses(meta, auto):
+    """Queue status per platform for a new video. Auto: approved by QC, except a platform whose export QC blocked."""
+    out = {}
+    for p, e in meta["exports"].items():
+        if e["qc"] == "blocked":  # TikTok safety gate: this platform only
+            why = "; ".join(c["detail"] for c in e["checks"].values() if c["result"] == "fail")
+            out[p] = f"skipped: blocked by automatic QC ({why})"[:200]
+        else:
+            out[p] = "pending" if auto else "awaiting approval"
+    return out
+
+
 def submit(meta):
-    """Upload the exports, open the approval issue and add the queue entry. Nothing is published here."""
+    """Upload the exports, open the approval issue and add the queue entry. Nothing is published here. With
+    approval "auto" the entry is approved by quality control at once and the planner gives it a slot."""
     import approvals
     if not meta.get("publishable"):
         raise SystemExit(f"{meta['id']} is not publishable ({meta['status']}); not submitted")
+    auto = auto_approval()
+    if auto:
+        bad = {p: [k for k, c in e["checks"].items() if c["result"] == "fail"] for p, e in meta["exports"].items()}
+        if any(v and meta["exports"][p]["qc"] != "blocked" for p, v in bad.items()):
+            raise SystemExit(f"{meta['id']} failed automatic QC {bad}; not submitted")
     if not os.environ.get("GH_TOKEN"):
         os.environ["GH_TOKEN"] = run(["gh", "auth", "token"]).stdout.strip()
     repo = os.environ.get("GITHUB_REPOSITORY", "salahemd19/gta6-bot")
@@ -547,12 +570,15 @@ def submit(meta):
              "authenticity": "verified_by_review", "category": meta["category"], "series": meta["badge"],
              "template": meta["template"], "hook": meta["hook"], "duration_s": meta["duration_s"], "score": 0,
              "render_seconds": meta["render_seconds"], "slot": meta["created"],
-             "youtube": "awaiting approval", "tiktok": "awaiting approval"}
+             **statuses(meta, auto)}
+    if auto:
+        entry["approved_by"] = f"automatic QC {dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')}"
+        entry["edits"] = meta.get("edits")
     body = (f"YouTube : {entry['video_url']}\nTikTok : {entry['video_url_tiktok']}\n\n![planche]({entry['sheet_url']})\n\n"
             f"Contrôle qualité : YouTube {yt['qc']}, TikTok {tt['qc']}\nMusique : YouTube {yt['music']['mode']} "
             f"({yt['music'].get('title')}), TikTok {tt['music']['mode']} ({tt['music'].get('title')})")
     approvals.ensure_labels()
-    entry["issue"] = approvals.open_issue({**entry, "video_url": body})
+    entry["issue"] = approvals.open_issue({**entry, "video_url": body}, auto=auto)
     f = ROOT / "queue" / "manifest.json"
     contentdb.write_json(f, json.loads(f.read_text(encoding="utf-8")) + [entry])
     db = contentdb.load()

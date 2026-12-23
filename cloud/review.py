@@ -11,7 +11,9 @@ Verdict file: {"VCI-...": {"verdict": "reject", "reason": "...", "not_gta6": fal
                "VCI-...": {"verdict": "keep", "action_en": "...", "hooks_en": ["", "", ""], "category": "...",  # _fr if French
                            "strength": 1-10, "window": [start_s, end_s],
                            # raw gameplay format (config production.format = "raw"):
-                           "voice": "game|none|streamer", "focus_x": 0.0-1.0, "title_en": "Jason Holds Up a Local"}}
+                           "voice": "game|none|streamer", "focus_x": 0.0-1.0, "title_en": "Jason Holds Up a Local",
+                           # automatic publishing (cloud/autoqc.py) also reads: "radio": true when a song plays in
+                           # the game sound (car radio), "captions": true for burned-in streamer captions}}
 
 A countdown shows only the first 6.5 s of the window: the key moment must fall inside them.
 """
