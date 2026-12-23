@@ -2,7 +2,7 @@
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 13,
-  "previous_24h": 6,
+  "previous_24h": 7,
   "news_24h": 24,
   "examples": [
    {
@@ -26,21 +26,17 @@
     "url": "https://www.twitch.tv/heyar/clip/ArborealEnthusiasticClipzStoneLightning-Pm96SqHGTZVsNHQX"
    }
   ],
-  "trend": 2.0
+  "trend": 1.75
  },
  "races": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 4,
-  "previous_24h": 1,
+  "last_24h": 3,
+  "previous_24h": 2,
   "news_24h": 0,
   "examples": [
    {
     "title": "Course poursuite mais chill chill",
     "url": "https://www.twitch.tv/kandicabri/clip/ElatedFairOstrichPogChamp-e-J0TgZEtE7q8FJ7"
-   },
-   {
-    "title": "ANALIZANDO ARBOLES DE NAVIDAD 🎄 Unboxing Pokémon con TCG.Fans 📦 Piramides ⌛ Carreras 🪐 GTA VI 🌴",
-    "url": "https://kick.com/passthor"
    },
    {
     "title": "SLOTS GTAVI SLOTS! !ROO !PACK !RACE",
@@ -51,12 +47,12 @@
     "url": "https://www.twitch.tv/kandicabri/clip/ElatedFairOstrichPogChamp-e-J0TgZEtE7q8FJ7"
    }
   ],
-  "trend": 2.5
+  "trend": 1.33
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
   "last_24h": 10,
-  "previous_24h": 15,
+  "previous_24h": 12,
   "news_24h": 5,
   "examples": [
    {
@@ -80,7 +76,7 @@
     "url": "https://www.twitch.tv/florabloom40/clip/EasyArtsyPeachDatBoi-e5IiOFzEwDVX76D6"
    }
   ],
-  "trend": 0.69
+  "trend": 0.85
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
@@ -113,17 +109,13 @@
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 13,
+  "last_24h": 11,
   "previous_24h": 32,
   "news_24h": 1,
   "examples": [
    {
     "title": "These crash cams are funny",
     "url": "https://kick.com/levelup-ruben/clips/clip_01M8C2Q4CWYQPMQJ4ZW2ZHPP2R"
-   },
-   {
-    "title": "STUNT JUMP FAILED",
-    "url": "https://www.twitch.tv/chiblee/clip/BumblingObliviousUdonFrankerZ-9I4RI0dUjH7EALuY"
    },
    {
     "title": "karma lol",
@@ -134,16 +126,20 @@
     "url": "https://www.twitch.tv/amberrtyson/clip/MuddyOriginalKoalaTheThing-kjskz9d4KlHSu1tT"
    },
    {
-    "title": "Mensagem de milhoes kkkkkkkkkkkkkkkkkkkkkk",
-    "url": "https://www.twitch.tv/batatashiras/clip/DeterminedBlushingChoughGingerPower-4DNGGnhFGpKS2NVX"
+    "title": "no hice nada jaja",
+    "url": "https://www.twitch.tv/perxitaa/clip/GiantBreakableMinkFrankerZ-G8KsHcGOt90Vj1M8"
+   },
+   {
+    "title": "Moi ? PAS DU TOUT non non pas moi !! MDRRRR",
+    "url": "https://www.twitch.tv/aiekillu/clip/FaithfulFancyCrabsCmonBruh-o3vK7-2NdI4x4uv-"
    }
   ],
-  "trend": 0.42
+  "trend": 0.36
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
   "last_24h": 5,
-  "previous_24h": 14,
+  "previous_24h": 13,
   "news_24h": 2,
   "examples": [
    {
@@ -167,7 +163,7 @@
     "url": "https://www.twitch.tv/vinesauce/clip/WonderfulBoldApePunchTrees-CFTlmDpCiXHrncZy"
    }
   ],
-  "trend": 0.4
+  "trend": 0.43
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
@@ -200,24 +196,20 @@
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 2,
+  "last_24h": 1,
   "previous_24h": 15,
-  "news_24h": 11,
+  "news_24h": 10,
   "examples": [
-   {
-    "title": "🔥 GTA VI BADGE DROP - GTA VI / Poznej, kdo je buzna / nemluv s dětma nahlašuje videa?🔥 !clip !shop !tt !ig !dc !tip",
-    "url": "https://kick.com/petrmich99"
-   },
    {
     "title": "lets do some car robbery",
     "url": "https://kick.com/spuddfps"
    }
   ],
-  "trend": 0.19
+  "trend": 0.12
  },
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 9,
+  "last_24h": 11,
   "previous_24h": 13,
   "news_24h": 0,
   "examples": [
@@ -230,19 +222,19 @@
     "url": "https://www.twitch.tv/whatifjulia/clip/ObedientChillySlothPogChamp-wRIjcqs-t6I468Pl"
    },
    {
-    "title": "STUNT JUMP FAILED",
-    "url": "https://www.twitch.tv/chiblee/clip/BumblingObliviousUdonFrankerZ-9I4RI0dUjH7EALuY"
-   },
-   {
     "title": "I'm not gonna crash.....out!",
     "url": "https://www.twitch.tv/nexzou/clip/BusyRamshackleChinchillaRickroll-Vc9Lxg8Wb1jxNDWS"
    },
    {
     "title": "How bad can you crash?",
     "url": "https://www.twitch.tv/lunity/clip/VivaciousEnticingLouseBudStar-ezc3rU4AIAUD7P4g"
+   },
+   {
+    "title": "le crash out",
+    "url": "https://www.twitch.tv/hortyunderscore/clip/PowerfulArborealSnailPrimeMe-kJgJeXsHw9WztyD7"
    }
   ],
-  "trend": 0.71
+  "trend": 0.86
  },
  "english_vehicles": {
   "pillar": "RACING & VEHICLES",
@@ -255,7 +247,7 @@
  "english_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 13,
-  "previous_24h": 3,
+  "previous_24h": 4,
   "news_24h": 22,
   "examples": [
    {
@@ -279,7 +271,7 @@
     "url": "https://www.twitch.tv/heyar/clip/ArborealEnthusiasticClipzStoneLightning-Pm96SqHGTZVsNHQX"
    }
   ],
-  "trend": 3.5
+  "trend": 2.8
  },
  "english_life": {
   "pillar": "LEONIDA LIFE & DETAILS",
