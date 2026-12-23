@@ -1,7 +1,7 @@
-# VICECITY INTEL — Monthly strategic review (2026-12-22)
+# VICECITY INTEL — Monthly strategic review (2026-12-23)
 
 ## Youtube
-- Videos published in the last 30 days with data: 57
+- Videos published in the last 30 days with data: 59
 - Median 24 h views: 118 (n=45)
 - Most viewed: GTA 6 Gameplay – Lucia Falls Off a Highway Overpass [60FPS] (1965)
 - Not collected: completion, rewatches
@@ -16,13 +16,13 @@
 - [youtube] category: 'RACING & VEHICLES' (n=9, median 198) is ahead of 'VIRAL MOMENTS & CHAOS' (n=25, median 117). Give it more slots and keep measuring; this is a correlation.
 - [youtube] format: 'raw' (n=13, median 339) is ahead of 'top3' (n=21, median 117). Give it more slots and keep measuring; this is a correlation.
 - [youtube] weekday: 'Tuesday' (n=6, median 652) is ahead of 'Sunday' (n=5, median 50). Give it more slots and keep measuring; this is a correlation.
-- [youtube] window: 'evening' (n=20, median 392) is ahead of 'outside windows' (n=22, median 84). Give it more slots and keep measuring; this is a correlation.
+- [youtube] window: 'evening' (n=20, median 392) is ahead of 'outside windows' (n=21, median 77). Give it more slots and keep measuring; this is a correlation.
 - [youtube] Possible audience fatigue on ALERTE LEONIDA: median of the last 5 is more than 30% below the 5 before.
 - [tiktok] 0 videos have a 24 h reading; 20 are needed before recommending changes.
 
 ## Experiments
 - tiktok-window: collecting (no data)
-- youtube-window: readable (evening n=20, outside windows n=22, lunch n=3)
+- youtube-window: readable (evening n=20, afternoon n=1, outside windows n=21, lunch n=3)
 - youtube-format: readable (top n=4, raw n=13, top5 n=1, top3 n=21, top2 n=2)
 - youtube-length: collecting (under 20 s n=34, 20-34 s n=2)
 - hook-style: collecting (no data)

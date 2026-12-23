@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T20:03+00:00",
+ "generated": "2026-12-23T09:06+00:00",
  "platforms": {
   "youtube": {
    "retention_by": {
@@ -10,11 +10,11 @@
     "length": [],
     "source_type": []
    },
-   "videos": 165,
+   "videos": 167,
    "measured_24h": 45,
    "median_24h": 118,
-   "median_latest_views": 341,
-   "median_like_rate_pct": 1.5,
+   "median_latest_views": 344.0,
+   "median_like_rate_pct": 1.49,
    "views_per_follower_median": 3.9,
    "top_share_of_views": 0.03,
    "not_collected": [
@@ -458,10 +458,17 @@
       "enough": true
      },
      {
+      "group": "afternoon",
+      "n": 1,
+      "median_24h": 207,
+      "vs_platform": 1.75,
+      "enough": false
+     },
+     {
       "group": "outside windows",
-      "n": 22,
-      "median_24h": 83.5,
-      "vs_platform": 0.71,
+      "n": 21,
+      "median_24h": 77,
+      "vs_platform": 0.65,
       "enough": true
      },
      {
@@ -530,7 +537,7 @@
   {
    "platform": "youtube",
    "level": "test",
-   "text": "window: 'evening' (n=20, median 392) is ahead of 'outside windows' (n=22, median 84). Give it more slots and keep measuring; this is a correlation."
+   "text": "window: 'evening' (n=20, median 392) is ahead of 'outside windows' (n=21, median 77). Give it more slots and keep measuring; this is a correlation."
   },
   {
    "platform": "youtube",
@@ -566,9 +573,14 @@
      "median_24h": 392.5
     },
     {
+     "group": "afternoon",
+     "n": 1,
+     "median_24h": 207
+    },
+    {
      "group": "outside windows",
-     "n": 22,
-     "median_24h": 83.5
+     "n": 21,
+     "median_24h": 77
     },
     {
      "group": "lunch",
@@ -674,9 +686,25 @@
  "recent": [
   {
    "platform": "youtube",
+   "title": "GTA 6 : cette mission ÉCRASE les 7 autres (spoilers)",
+   "published_at": "2026-12-22T20:27:28Z",
+   "views": 3,
+   "views_24h": null,
+   "item": null
+  },
+  {
+   "platform": "youtube",
+   "title": "GTA 6 Gameplay FR – Il teste un tremplin secret à moto et finit dans le mur [60FPS]",
+   "published_at": "2026-12-22T19:30:37Z",
+   "views": 985,
+   "views_24h": null,
+   "item": "vci-20261222-tremplin"
+  },
+  {
+   "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Il détruit sa voiture toute neuve en sortant du garage [60FPS]",
    "published_at": "2026-12-22T18:30:36Z",
-   "views": 66,
+   "views": 989,
    "views_24h": null,
    "item": "vci-20261222-voiture"
   },
@@ -684,7 +712,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Elle saute d'une tour en parachute et s'écrase sur un toit [60FPS]",
    "published_at": "2026-12-22T17:30:01Z",
-   "views": 517,
+   "views": 884,
    "views_24h": null,
    "item": "vci-20261222-chute"
   },
@@ -692,7 +720,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Il vole trop bas en hydravion et finit dans l'eau [60FPS]",
    "published_at": "2026-12-21T20:00:38Z",
-   "views": 923,
+   "views": 1081,
    "views_24h": 923,
    "item": "vci-20261221-hydravion"
   },
@@ -700,7 +728,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Il rate son atterrissage, puis fait exploser l'avion [60FPS]",
    "published_at": "2026-12-21T19:57:04Z",
-   "views": 513,
+   "views": 527,
    "views_24h": 513,
    "item": "vci-20261221-avion"
   },
@@ -708,7 +736,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Il fuit 3 étoiles en hélico, puis saute [60FPS]",
    "published_at": "2026-12-20T18:23:38Z",
-   "views": 111,
+   "views": 112,
    "views_24h": 50,
    "item": "vci-20261220-helico"
   },
@@ -740,7 +768,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Un ovni survole une voiture en feu [60FPS]",
    "published_at": "2026-12-20T13:05:47Z",
-   "views": 22,
+   "views": 23,
    "views_24h": 20,
    "item": "vci-20261213-223235"
   },
@@ -748,7 +776,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Une Porsche rouge dérape devant un train [60FPS]",
    "published_at": "2026-12-10T21:11:57Z",
-   "views": 1129,
+   "views": 1130,
    "views_24h": 339,
    "item": "vci-20261209-002031"
   },
@@ -855,22 +883,6 @@
    "views": 112,
    "views_24h": 39,
    "item": "vci-20261130-172219"
-  },
-  {
-   "platform": "youtube",
-   "title": "IL TAMPONNE UN PICK-UP EN PLEIN CARREFOUR 😱 GTA 6 #Shorts",
-   "published_at": "2026-12-03T09:36:16Z",
-   "views": 115,
-   "views_24h": 44,
-   "item": "vci-20261130-131850"
-  },
-  {
-   "platform": "youtube",
-   "title": "FUSILLADE DE NUIT AVEC LA POLICE 😱 GTA 6 #Shorts",
-   "published_at": "2026-12-03T09:35:28Z",
-   "views": 195,
-   "views_24h": 77,
-   "item": "vci-20261129-041721"
   }
  ]
 }
