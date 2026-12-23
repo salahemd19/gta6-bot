@@ -16246,5 +16246,203 @@
   "verdict": "reject",
   "reason": "Conduite sans incident",
   "by": "Cloud Claude review 2026-12-22"
+ },
+ "VCI-126069844e": {
+  "verdict": "reject",
+  "reason": "Pas d'événement, discussion près d'une voiture",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-7ca8f0aa44": {
+  "verdict": "reject",
+  "reason": "Braquage armé en intérieur, armes, pas de moment net",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-ce0aa407e8": {
+  "verdict": "reject",
+  "reason": "Événement peu lisible, score inférieur à 8",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-453958155f": {
+  "verdict": "reject",
+  "reason": "Conduite sans incident, petite collision",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-db3248a77d": {
+  "verdict": "reject",
+  "reason": "Chasse en forêt, pas d'événement visible",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-0e8a550504": {
+  "verdict": "reject",
+  "reason": "Éjection puis sang, score inférieur à 8",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-b4c77f607e": {
+  "verdict": "reject",
+  "reason": "Scène confuse avec personnage au sol, violence",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-08b21ddfcd": {
+  "verdict": "keep",
+  "action_fr": "Un 4x4 vert déclenche un carambolage sur une autoroute, une voiture prend feu et un véhicule bascule du pont.",
+  "hooks_fr": [
+   "LE 4X4 VERT VA ATTERRIR OÙ ?",
+   "QUI SORT VIVANT DE CE CARAMBOLAGE ?",
+   "COMBIEN DE VOITURES SUR CE PONT ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   12,
+   28
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 19,
+  "title_fr": "Un carambolage géant sur l'autoroute",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": true,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-abcd9df620": {
+  "verdict": "keep",
+  "action_fr": "Une femme court vers une station-service pendant qu'un camion fonce, puis une explosion la souffle.",
+  "hooks_fr": [
+   "ELLE COURT DEVANT CE CAMION, POURQUOI ?",
+   "LA STATION-SERVICE VA FAIRE QUOI ?",
+   "ELLE VA S'EN SORTIR OU PAS ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   14,
+   26
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 22.5,
+  "title_fr": "Une explosion souffle une joueuse près d'un camion",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": true,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-c133d6b3e7": {
+  "verdict": "reject",
+  "reason": "Marche dans des couloirs, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-a72e6a3098": {
+  "verdict": "reject",
+  "reason": "Bagarre contre un passant, violence sur personne",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-c52fea5129": {
+  "verdict": "reject",
+  "reason": "Chute de moto, événement mineur, violence sur personne",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-49e6429809": {
+  "verdict": "reject",
+  "reason": "Chute de moto sans payoff clair, score inférieur à 8",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-dfd213d076": {
+  "verdict": "reject",
+  "reason": "Accident de voiture correct mais score inférieur à 8",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-d418788340": {
+  "verdict": "reject",
+  "reason": "Accrochage mineur, score inférieur à 8",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-54a862ceef": {
+  "verdict": "keep",
+  "action_fr": "Une pelleteuse tombe sur un taxi jaune sur l'autoroute, qui part en tonneaux et provoque un accident en chaîne.",
+  "hooks_fr": [
+   "LA PELLETEUSE A FAIT QUOI AU TAXI ?",
+   "CE TAXI JAUNE VA FINIR OÙ ?",
+   "D'OÙ SORT CETTE PELLETEUSE ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   3.5,
+   17
+  ],
+  "clean": false,
+  "captions": true,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 6,
+  "title_fr": "Une pelleteuse tombe sur un taxi sur l'autoroute",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-6a5b3fb8a4": {
+  "verdict": "reject",
+  "reason": "Fusillade dans le noir, armes, trop sombre",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-6d62eb4e83": {
+  "verdict": "reject",
+  "reason": "Avatar seul, pas de gameplay",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-8a4c6927d1": {
+  "verdict": "reject",
+  "reason": "Conduite de nuit sans incident",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-bf5a5e5240": {
+  "verdict": "reject",
+  "reason": "Streamer seul, pas de gameplay",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-964d3d8761": {
+  "verdict": "reject",
+  "reason": "Clip trop court (6 s) pour une fenêtre de 8 s",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-7c76547f6e": {
+  "verdict": "reject",
+  "reason": "Voiture retournée puis carte, rien de fort",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-101a4c32be": {
+  "verdict": "reject",
+  "reason": "Fenêtre utile sous 8 s, score inférieur à 8",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-72d0353100": {
+  "verdict": "reject",
+  "reason": "Marche en trottinette, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-23"
  }
 }
