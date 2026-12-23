@@ -2,7 +2,7 @@
  "jobs": {
   "approvals": {
    "failures": 0,
-   "last_ok": "2026-12-23T19:57:24+00:00",
+   "last_ok": "2026-12-23T21:10:13+00:00",
    "result": "no new decision",
    "error": null
   },
@@ -14,44 +14,44 @@
   },
   "calendar": {
    "failures": 0,
-   "last_ok": "2026-12-23T20:00:00+00:00",
+   "last_ok": "2026-12-23T21:12:40+00:00",
    "result": "youtube 7/7 today | tiktok 6/7 today",
    "error": null
   },
   "analytics_collect": {
    "failures": 0,
-   "last_ok": "2026-12-23T19:10:58+00:00",
-   "result": "97 YouTube readings; 11 new retention readings (TikTok needs a CSV import)",
+   "last_ok": "2026-12-23T21:12:43+00:00",
+   "result": "99 YouTube readings; 11 new retention readings (TikTok needs a CSV import)",
    "error": null
   },
   "analytics_report": {
    "failures": 0,
-   "last_ok": "2026-12-23T09:06:35+00:00",
-   "result": "youtube: 167 videos, 45 with 24 h; tiktok: 20 videos, 0 with 24 h",
+   "last_ok": "2026-12-23T21:12:44+00:00",
+   "result": "youtube: 175 videos, 49 with 24 h; tiktok: 20 videos, 0 with 24 h",
    "error": null
   },
   "reviews": {
    "failures": 0,
-   "last_ok": "2026-12-23T20:00:00+00:00",
+   "last_ok": "2026-12-23T21:12:40+00:00",
    "result": "no new verdict",
    "error": null
   },
   "post_buffer": {
    "failures": 0,
-   "last_ok": "2026-12-23T20:00:21+00:00",
-   "result": "scheduled nothing; confirmed ['vci-20261223-trains tiktok reminder sent to the phone, waiting for the owner to publish', 'vci-20261223-rails tiktok reminder sent to the phone, waiting for the owner to publish', 'vci-20261223-police tiktok reminder sent to the phone, waiting for the owner to publish', 'vci-20261223-motard youtube reminder sent to the phone, waiting for the owner to publish', 'vci-20261223-rampe tiktok reminder sent to the phone, waiting for the owner to publish']",
+   "last_ok": "2026-12-23T21:12:41+00:00",
+   "result": "scheduled nothing; confirmed ['vci-20261223-jetski tiktok reminder sent to the phone, waiting for the owner to publish', 'vci-20261223-pneu tiktok reminder sent to the phone, waiting for the owner to publish', 'vci-20261223-trains tiktok reminder sent to the phone, waiting for the owner to publish', 'vci-20261223-rails tiktok reminder sent to the phone, waiting for the owner to publish', 'vci-20261223-police tiktok reminder sent to the phone, waiting for the owner to publish', 'vci-20261223-motard youtube reminder sent to the phone, waiting for the owner to publish', 'vci-20261223-rampe tiktok reminder sent to the phone, waiting for the owner to publish']",
    "error": null
   },
   "verify_youtube": {
    "failures": 0,
-   "last_ok": "2026-12-23T20:00:21+00:00",
+   "last_ok": "2026-12-23T21:12:41+00:00",
    "result": "nothing to verify",
    "error": null
   },
   "monitor": {
    "failures": 0,
-   "last_ok": "2026-12-23T20:00:23+00:00",
-   "result": "9 checks; alerts: ['vidéo 79 youtube : non publiée à 3h', 'vidéo 83 tiktok : non publiée à 3h']; unexpected state changes: 0",
+   "last_ok": "2026-12-23T21:12:44+00:00",
+   "result": "3 checks; alerts: ['vidéo 74 tiktok : non publiée à 24h']; unexpected state changes: 0",
    "error": null
   },
   "music_trends": {
@@ -65,32 +65,32 @@
   "radar.yml": {
    "name": "Discovery radar",
    "health": "ok",
-   "age_h": 0.5,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51419138710"
+   "age_h": 0.9,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51428564293"
   },
   "engine.yml": {
    "name": "Ingest and analysis",
    "health": "ok",
-   "age_h": 1.2,
+   "age_h": 0.5,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51411549113"
   },
   "backup.yml": {
    "name": "Database backup",
    "health": "ok",
-   "age_h": 16.1,
+   "age_h": 17.3,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51241958432"
   },
   "post.yml": {
    "name": "Publisher",
    "health": "ok",
-   "age_h": 0.2,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51422557637"
+   "age_h": 0.5,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51433159452"
   },
   "telegram.yml": {
    "name": "Telegram approvals",
    "health": "ok",
-   "age_h": 0.5,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51419986355"
+   "age_h": 0.3,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51436457720"
   }
  },
  "alerts": [
