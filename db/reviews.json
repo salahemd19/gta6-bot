@@ -16444,5 +16444,177 @@
   "verdict": "reject",
   "reason": "Marche en trottinette, rien ne se passe",
   "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-7a264ab8df": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran de menu/showcase, ou contenu risqué",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-6ada7d0b01": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran de menu/showcase, ou contenu risqué",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-5af0b8187c": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran de menu/showcase, ou contenu risqué",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-d8717435fe": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran de menu/showcase, ou contenu risqué",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-1ab3b27cd1": {
+  "verdict": "keep",
+  "action_fr": "Une voiture à damier vert part en tonneaux dans l'herbe au bord de la route puis finit sur le flanc.",
+  "hooks_fr": [
+   "LA COCCINELLE VERTE VA OÙ ?",
+   "COMBIEN DE TONNEAUX POUR CETTE VOITURE ?",
+   "LA ROUTE OU LE FOSSÉ : QUI GAGNE ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   3.5,
+   15.5
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 5.6,
+  "title_fr": "Une voiture part en tonneaux au bord de la route",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-0ddc3b4d23": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran de menu/showcase, ou contenu risqué",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-62fa66e046": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran de menu/showcase, ou contenu risqué",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-e2f1dacc15": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran de menu/showcase, ou contenu risqué",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-c320409979": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran de menu/showcase, ou contenu risqué",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-d63e530046": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran de menu/showcase, ou contenu risqué",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-0e62cc7774": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran de menu/showcase, ou contenu risqué",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-e51bfbfc5f": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran de menu/showcase, ou contenu risqué",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-df1c345781": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran de menu/showcase, ou contenu risqué",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-c3f08928cb": {
+  "verdict": "keep",
+  "action_fr": "Un 4x4 turquoise percute des voitures devant un train, se retourne puis le joueur sort du véhicule.",
+  "hooks_fr": [
+   "LE 4X4 FACE AU TRAIN : QUI PASSE ?",
+   "QUE S'EST-IL PASSÉ SUR CES RAILS ?",
+   "CE 4X4 TURQUOISE EN SORT COMMENT ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   13.0,
+   25.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 15.5,
+  "title_fr": "Un 4x4 se retourne après un accident près d'un train",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-84da56eddd": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran de menu/showcase, ou contenu risqué",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-f1e4ade75f": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran de menu/showcase, ou contenu risqué",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-95d89aa57b": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran de menu/showcase, ou contenu risqué",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-72a5deaf19": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran de menu/showcase, ou contenu risqué",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-6c93bbacde": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran de menu/showcase, ou contenu risqué",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-79710a24be": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran de menu/showcase, ou contenu risqué",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-7b19d94ec8": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran de menu/showcase, ou contenu risqué",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-430fbc56c1": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran de menu/showcase, ou contenu risqué",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-802ea8589b": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran de menu/showcase, ou contenu risqué",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-e1a19fc869": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), écran de menu/showcase, ou contenu risqué",
+  "by": "Cloud Claude review 2026-12-23"
  }
 }
