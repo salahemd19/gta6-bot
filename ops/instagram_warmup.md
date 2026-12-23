@@ -89,16 +89,18 @@ comments you wrote, what the Explore tab shows now, and any warning Instagram sh
 | # | Date | Short | Link | Sound | Notes |
 |---|---|---|---|---|---|
 | 1 | 22 Dec 2026 19:21 | vci-20261221-hydravion (seaplane crash, aetheogg/Kick) | https://www.instagram.com/p/DhQypAGlXHb/ | Paradise – Coldplay, Meta default level (owner approved, no volume control) | owner asked 19:00; went out 21 min late. After 1 h: 116 views, 75 viewers (100 % non-followers), avg watch 0:03 of 0:16, 0 likes / comments / saves / shares |
-| 2 | 22 Dec 2026 22:30 (moved up by owner) | vci-20261222-chute (parachute, samwitch/Twitch) | (live; link to record) | Jet Lag – Tiakola, Jorja Smith, Meta default | went out on time (Business Suite "Publié") |
-| 3 | 22 Dec 2026 22:45 (moved up by owner) | vci-20261222-voiture (new car destroyed, joe_bartolozzi/Twitch) | (live; link to record) | Good Day – Nova, Meta default | went out on time |
-| 4 | 22 Dec 2026 23:01 (moved up by owner) | vci-20261222-tremplin (motorbike "secret ramp", joblessgarrett/Twitch) | (live; link to record) | Europa – JUL, Meta default | owner approved Instagram despite the TikTok blood flag |
-| 5 | scheduled 23 Dec 2026 12:40 | vci-20261223-motard (wachinanii/Kick) | (after it goes live) | Coucher de soleil – Tiakola, Meta default | scheduled in Meta Business Suite |
+| 2 | 22 Dec 2026 22:30 (moved up by owner) | vci-20261222-chute (parachute, samwitch/Twitch) | https://www.instagram.com/vicecity_intel1/reel/DhRBa-vhw6n/ | library song LOST: shows "Audio d'origine" (only the VCI music baked in the file) | went out on time; 0 views shown on the grid the next day |
+| 3 | 22 Dec 2026 22:45 (moved up by owner) | vci-20261222-voiture (new car destroyed, joe_bartolozzi/Twitch) | https://www.instagram.com/vicecity_intel1/reel/DhRDK0EJj65/ | library song LOST ("Audio d'origine") | went out on time; 139 views next day |
+| 4 | 22 Dec 2026 23:01 (moved up by owner) | vci-20261222-tremplin (motorbike "secret ramp", joblessgarrett/Twitch) | https://www.instagram.com/vicecity_intel1/reel/DhRE8vgx6C5/ | library song LOST ("Audio d'origine") | owner approved Instagram despite the TikTok blood flag |
+| 5 | 23 Dec 2026 12:40 | vci-20261223-motard (wachinanii/Kick) | https://www.instagram.com/vicecity_intel1/reel/DhSiy4dBlGI/ | library song LOST ("Audio d'origine") | scheduled in Meta Business Suite |
 | 6 | scheduled 23 Dec 2026 13:25 | vci-20261223-rails (jeuserieux/Twitch) | (after it goes live) | Ma préférée – JUL, J Balvin, Meta default | scheduled in Meta Business Suite |
 | 7 | scheduled 23 Dec 2026 15:40 | vci-20261223-trains (amslowtw/Twitch) | (after it goes live) | Jefe – Ninho, Meta default | scheduled in Meta Business Suite |
 | 8 | scheduled 23 Dec 2026 16:40 | vci-20261223-rampe (tone/Twitch) | (after it goes live) | EUPHON – Gazo, Meta default | scheduled in Meta Business Suite |
 | 9 | scheduled 23 Dec 2026 18:40 | vci-20261223-police (kandicabri/Twitch) | (after it goes live) | ÇA CHAUFFE – SDM, Meta default | scheduled in Meta Business Suite |
-| 10 | scheduled 23 Dec 2026 19:40 | vci-20261223-pneu (yann/Twitch) | (after it goes live) | Jolie nana – Aya Nakamura, Meta default | scheduled in Meta Business Suite |
-| 11 | scheduled 23 Dec 2026 20:40 | vci-20261223-jetski (marcuszeboulet/Twitch) | (after it goes live) | Magot (feat. SCH) – Werenoi, Meta default | scheduled in Meta Business Suite |
+| 10 | scheduled 23 Dec 2026 19:40 | vci-20261223-pneu (yann/Twitch) | (after it goes live) | none from the library; re-rendered with VCI Drift baked in at 5 % (-26 dB, owner) | replaced the first schedule, which was moved to drafts |
+| 11 | scheduled 23 Dec 2026 20:40 | vci-20261223-jetski (marcuszeboulet/Twitch) | (after it goes live) | none from the library; re-rendered with VCI Drift baked in at 5 % (-26 dB, owner) | replaced the first schedule, which was moved to drafts |
+
+Found 23 Dec 2026: Meta Business Suite drops the library song from SCHEDULED Reels (only a Reel shared at once keeps it). Rows 6-9 (rails, trains, rampe, police) therefore went out with only the music baked into the file (VCI track at 15 %). Owner decision 23 Dec: music baked into the file at 5 % (-26 dB, cloud/raw.py MUSIC_MAX_DB) from now on.
 
 Since 22 Dec 2026 (owner): every approved Short also goes to Instagram as a Reel, 7 Reels per day (no ramp-up), in the windows 12:00-13:30, 15:30-17:30 and 18:30-22:00 Paris, at least 40 min apart.
 

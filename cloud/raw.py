@@ -36,7 +36,7 @@ import publisher  # noqa: E402
 
 MIN_S, MAX_S = 8.0, 20.0
 MIN_STRENGTH = 8  # reviewer's 1-10 scale. Owner, 8 Dec: "keep only the strongest ones": 8 and up, moments people share
-MUSIC_MAX_DB = -16.5          # 15% of full amplitude
+MUSIC_MAX_DB = -26.0          # 5% of full amplitude (owner, 23 Dec 2026)
 BAND = (0.29, 0.71, 0.82, 0.945)  # where GTA VI draws its subtitles: x0, x1, y0, y1 as parts of the frame
 PLATFORM_NAME = {"twitch": "Twitch", "kick": "Kick", "youtube": "YouTube"}
 
