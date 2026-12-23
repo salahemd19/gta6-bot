@@ -1,7 +1,7 @@
 {
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 10,
+  "last_24h": 11,
   "previous_24h": 18,
   "news_24h": 15,
   "examples": [
@@ -26,7 +26,7 @@
     "url": "https://www.twitch.tv/yann/clip/BraveSuaveParrotMrDestructoid-oHcWyKwKHymG28zh"
    }
   ],
-  "trend": 0.58
+  "trend": 0.63
  },
  "races": {
   "pillar": "RACING & VEHICLES",
@@ -76,7 +76,7 @@
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
-  "last_24h": 10,
+  "last_24h": 9,
   "previous_24h": 20,
   "news_24h": 3,
   "examples": [
@@ -101,12 +101,12 @@
     "url": "https://www.twitch.tv/sackzi/clip/PeacefulClearOtterNotATK-FKosUEKULXmHyyD8"
    }
   ],
-  "trend": 0.52
+  "trend": 0.48
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 21,
-  "previous_24h": 30,
+  "last_24h": 23,
+  "previous_24h": 29,
   "news_24h": 0,
   "examples": [
    {
@@ -130,7 +130,7 @@
     "url": "https://www.twitch.tv/dizzykitten/clip/AlluringDarkSalamanderBudStar-2L3f8AgVP9iNqEvf"
    }
   ],
-  "trend": 0.71
+  "trend": 0.8
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
@@ -209,8 +209,8 @@
  },
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 15,
-  "previous_24h": 17,
+  "last_24h": 13,
+  "previous_24h": 19,
   "news_24h": 0,
   "examples": [
    {
@@ -222,19 +222,19 @@
     "url": "https://www.twitch.tv/hortyunderscore/clip/PowerfulArborealSnailPrimeMe-kJgJeXsHw9WztyD7"
    },
    {
-    "title": "Silvervale crashed her truck while jamming to the music.",
-    "url": "https://www.twitch.tv/silvervale/clip/AggressiveTiredAuberginePJSugar-nS2zXoJFylX30Oty"
-   },
-   {
     "title": "le stunt de leaaaaa",
     "url": "https://www.twitch.tv/kandicabri/clip/ThankfulMoralWitchTwitchRaid-pqjJo58Nsaw6veJh"
    },
    {
     "title": "w stunts",
     "url": "https://www.twitch.tv/nolzwanted/clip/SwissRenownedWallabyBCWarrior-Sjlm3g0P7KdutxAN"
+   },
+   {
+    "title": "how did i live",
+    "url": "https://www.twitch.tv/nolzwanted/clip/CuriousEvilConsoleBlargNaut-Q5c5Nnwqxbg4SZc_"
    }
   ],
-  "trend": 0.89
+  "trend": 0.7
  },
  "english_vehicles": {
   "pillar": "RACING & VEHICLES",
@@ -246,7 +246,7 @@
  },
  "english_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 10,
+  "last_24h": 11,
   "previous_24h": 15,
   "news_24h": 15,
   "examples": [
@@ -271,7 +271,7 @@
     "url": "https://www.twitch.tv/yann/clip/BraveSuaveParrotMrDestructoid-oHcWyKwKHymG28zh"
    }
   ],
-  "trend": 0.69
+  "trend": 0.75
  },
  "english_life": {
   "pillar": "LEONIDA LIFE & DETAILS",
