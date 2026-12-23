@@ -17055,5 +17055,151 @@
   "verdict": "reject",
   "reason": "Déplacement et menu, pas d'événement fort.",
   "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-899085cf1f": {
+  "verdict": "reject",
+  "reason": "marche dans un port puis conduite sans incident, aucun événement",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-48b5074816": {
+  "verdict": "reject",
+  "reason": "conduite de nuit sans incident, puis streamer plein écran",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-defa125631": {
+  "verdict": "reject",
+  "reason": "course à checkpoints, rien de marquant",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-3a02acbaa3": {
+  "verdict": "keep",
+  "action_fr": "Une supercar bleue part en tonneaux sur l'autoroute et percute la glissière.",
+  "hooks_fr": [
+   "LA SUPERCAR BLEUE VA OÙ ?",
+   "ELLE SORT DE L'AUTOROUTE ?",
+   "LA GLISSIÈRE TIENT-ELLE ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   6.0,
+   17.5
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "none",
+  "focus_x": 0.5,
+  "impact_s": 9.0,
+  "title_fr": "Une supercar part en tonneaux sur l'autoroute",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-715ef8c65a": {
+  "verdict": "reject",
+  "reason": "bagarre, scène confuse sans payoff clair",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-44862dd177": {
+  "verdict": "reject",
+  "reason": "accrochages mineurs, événement trop faible (7 max)",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-93d13de637": {
+  "verdict": "reject",
+  "reason": "conduite de nuit puis mort, pas d'événement net, trop sombre",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-7c3f633208": {
+  "verdict": "reject",
+  "reason": "conduite sans incident, marche",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-af5f3f3f31": {
+  "verdict": "reject",
+  "reason": "marche de nuit sur un toit, aucun événement",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-bdf38c9407": {
+  "verdict": "reject",
+  "reason": "scène de nuit sombre, événement peu lisible",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-59446adfc2": {
+  "verdict": "reject",
+  "reason": "présentation de voiture, conduite sans incident",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-b51ac89e36": {
+  "verdict": "reject",
+  "reason": "chute mineure en marchant, événement faible",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-57d5b9a3e0": {
+  "verdict": "reject",
+  "reason": "cinématique de l'histoire",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-fb218d6b57": {
+  "verdict": "reject",
+  "reason": "cinématique de l'histoire",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-5a184a441b": {
+  "verdict": "reject",
+  "reason": "marche dans un parc, aucun événement",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-c6c21dd1b6": {
+  "verdict": "reject",
+  "reason": "événement mineur (voiture retournée), pas assez fort",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-72d67a56b2": {
+  "verdict": "reject",
+  "reason": "course puis menu, rien de marquant",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-d49101b568": {
+  "verdict": "reject",
+  "reason": "conduite hors route sans incident",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-2039ea4fa8": {
+  "verdict": "reject",
+  "reason": "nudité à l'écran",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-9dd314acec": {
+  "verdict": "reject",
+  "reason": "moto sans incident puis menu",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-1fd187dfcd": {
+  "verdict": "reject",
+  "reason": "menus et marche, aucun événement net",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-8b231a91e1": {
+  "verdict": "reject",
+  "reason": "conduite de nuit sans événement",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-8c016e502f": {
+  "verdict": "reject",
+  "reason": "course de moto sans incident",
+  "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-26d0e06c58": {
+  "verdict": "reject",
+  "reason": "marche dans un hangar, menus, carte",
+  "by": "Cloud Claude review 2026-12-23"
  }
 }
