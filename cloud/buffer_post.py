@@ -209,11 +209,26 @@ def ask_again(t, now):
     return age <= dt.timedelta(days=7) and age.seconds < 3600
 
 
+def verify_by_hand(now):
+    """YouTube videos scheduled by hand in Studio (link known, no Buffer id): 'posted' once the link is public, at no cost
+    in Buffer requests. YouTube only: TikTok's oembed also answers 200 for a video that is still scheduled."""
+    done = []
+    for item in P.load(P.MANIFEST, []):
+        t, link = P.when(item.get("youtube")), item.get("youtube_url")
+        if (P.kind(item.get("youtube")) == "scheduled" and link and not item.get("youtube_buffer_id")
+                and t and now > t and is_public("youtube", link)):
+            P.mark(item["id"], "youtube", "posted", url=link, at=t.isoformat(timespec="minutes"))
+            done.append(f"{item['id']} youtube posted")
+    return done
+
+
 def verify(now):
     done = []
     for item in P.load(P.MANIFEST, []):
         for p in P.PLATFORMS:
             t = P.when(item.get(p))
+            if item.get(f"{p}_url"):  # scheduled by hand on the platform: Buffer knows nothing about it
+                continue
             if not (item.get(f"{p}_buffer_id") and P.kind(item.get(p)) == "scheduled" and t and now - t > dt.timedelta(minutes=10)
                     and ask_again(t, now)):
                 continue
@@ -241,6 +256,9 @@ def run(now=None):
     if not configured():
         return "not connected (add the secret BUFFER_API_KEY)"
     now = now or dt.datetime.now(UTC)
+    by_hand = verify_by_hand(now)  # before any Buffer call, so it works while Buffer is blocked
+    if by_hand:
+        print("confirmed", by_hand)
     found = channels()
     names = ", ".join(sorted(found)) or "none"
     if P.cfg().get("poster") != "buffer":

@@ -99,6 +99,12 @@ comments you wrote, what the Explore tab shows now, and any warning Instagram sh
 | 9 | scheduled 23 Dec 2026 18:40 | vci-20261223-police (kandicabri/Twitch) | (after it goes live) | ÇA CHAUFFE – SDM, Meta default | scheduled in Meta Business Suite |
 | 10 | scheduled 23 Dec 2026 19:40 | vci-20261223-pneu (yann/Twitch) | (after it goes live) | none from the library; re-rendered with VCI Drift baked in at 5 % (-26 dB, owner) | replaced the first schedule, which was moved to drafts |
 | 11 | scheduled 23 Dec 2026 20:40 | vci-20261223-jetski (marcuszeboulet/Twitch) | (after it goes live) | none from the library; re-rendered with VCI Drift baked in at 5 % (-26 dB, owner) | replaced the first schedule, which was moved to drafts |
+| 12 | scheduled 24 Dec 2026 16:20 | vci-20261224-110013 (quad, hortyunderscore/Twitch) | (after it goes live) | none from the library; music baked in at 5 % | scheduled in Meta Business Suite, copyright check clean |
+| 13 | scheduled 24 Dec 2026 17:10 | vci-20261224-105803 (blue car, anaee/Twitch) | (after it goes live) | none from the library; music baked in at 5 % | scheduled in Meta Business Suite, copyright check clean |
+| 14 | scheduled 24 Dec 2026 18:30 | vci-20261224-104852 (white SUV, kaydop/Twitch) | (after it goes live) | none from the library; music baked in at 5 % | scheduled in Meta Business Suite, copyright check clean |
+| 15 | scheduled 24 Dec 2026 19:20 | vci-20261224-110126 (orange car, iwaiike/Twitch) | (after it goes live) | none from the library; music baked in at 5 % | scheduled in Meta Business Suite, copyright check clean |
+| 16 | scheduled 24 Dec 2026 20:40 | vci-20261224-111846 (car on its side, dragonboba_vt/Twitch) | (after it goes live) | none from the library; music baked in at 5 % | scheduled in Meta Business Suite, copyright check clean |
+| 17 | scheduled 24 Dec 2026 21:30 | vci-20261224-112042 (guardrail, shifty891/Kick) | (after it goes live) | none from the library; music baked in at 5 % | scheduled in Meta Business Suite, copyright check clean |
 
 Found 23 Dec 2026: Meta Business Suite drops the library song from SCHEDULED Reels (only a Reel shared at once keeps it). Rows 6-9 (rails, trains, rampe, police) therefore went out with only the music baked into the file (VCI track at 15 %). Owner decision 23 Dec: music baked into the file at 5 % (-26 dB, cloud/raw.py MUSIC_MAX_DB) from now on.
 

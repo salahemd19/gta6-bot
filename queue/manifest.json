@@ -5462,13 +5462,14 @@
   "render_seconds": 157,
   "slot": "2026-12-22T21:09:33+00:00",
   "youtube": "posted 2026-12-23T21:30+00:00",
-  "tiktok": "scheduled 2026-12-23T20:55+00:00",
+  "tiktok": "scheduled 2026-12-24T16:15+00:00",
   "issue": 77,
   "slot_youtube": "2026-12-23T21:30+00:00",
   "slot_tiktok": "2026-12-23T20:55+00:00",
   "tiktok_buffer_id": "6b2aee83a7f3c1758593ce98",
   "feedback_applied": "approved",
-  "youtube_url": "https://www.youtube.com/shorts/QWbmGzSL_tk"
+  "youtube_url": "https://www.youtube.com/shorts/QWbmGzSL_tk",
+  "tiktok_url": "https://www.tiktok.com/@vicecity_intel1/video/7722864652811619606"
  },
  {
   "id": "vci-20261223-pneu",
@@ -5549,13 +5550,14 @@
   "render_seconds": 143,
   "slot": "2026-12-22T21:09:36+00:00",
   "youtube": "posted 2026-12-23T20:40+00:00",
-  "tiktok": "scheduled 2026-12-23T19:55+00:00",
+  "tiktok": "scheduled 2026-12-24T15:30+00:00",
   "issue": 78,
   "slot_youtube": "2026-12-23T20:40+00:00",
   "slot_tiktok": "2026-12-23T19:55+00:00",
   "tiktok_buffer_id": "6b2aee82a30292cd832422b3",
   "feedback_applied": "approved",
-  "youtube_url": "https://www.youtube.com/shorts/W9zoCwufWM4"
+  "youtube_url": "https://www.youtube.com/shorts/W9zoCwufWM4",
+  "tiktok_url": "https://www.tiktok.com/@vicecity_intel1/video/7722864310950858007"
  },
  {
   "id": "vci-20261223-trains",
@@ -5813,14 +5815,15 @@
   "render_seconds": 71,
   "slot": "2026-12-22T21:15:42+00:00",
   "youtube": "posted 2026-12-23T19:45+00:00",
-  "tiktok": "scheduled 2026-12-23T18:55+00:00",
+  "tiktok": "scheduled 2026-12-24T14:45+00:00",
   "issue": 81,
   "tg": 282,
   "slot_youtube": "2026-12-23T19:45+00:00",
   "slot_tiktok": "2026-12-23T18:55+00:00",
   "tiktok_buffer_id": "6b2aee82e4cc67a486c051c1",
   "feedback_applied": "approved",
-  "youtube_url": "https://www.youtube.com/shorts/IIzwmexaGFo"
+  "youtube_url": "https://www.youtube.com/shorts/IIzwmexaGFo",
+  "tiktok_url": "https://www.tiktok.com/@vicecity_intel1/video/7722863854761282818"
  },
  {
   "id": "vci-20261223-motard",
@@ -5988,14 +5991,15 @@
   "render_seconds": 117,
   "slot": "2026-12-22T21:15:48+00:00",
   "youtube": "posted 2026-12-23T18:55+00:00",
-  "tiktok": "scheduled 2026-12-23T16:30+00:00",
+  "tiktok": "posted 2026-12-24T14:00+00:00",
   "issue": 83,
   "tg": 284,
   "slot_youtube": "2026-12-23T18:55+00:00",
   "slot_tiktok": "2026-12-23T16:30+00:00",
   "tiktok_buffer_id": "6b2aee8126d3a0dbe540315d",
   "feedback_applied": "approved",
-  "youtube_url": "https://www.youtube.com/shorts/HApeNyvU_Rw"
+  "youtube_url": "https://www.youtube.com/shorts/HApeNyvU_Rw",
+  "tiktok_url": "https://www.tiktok.com/@vicecity_intel1/video/7722863498006416662"
  },
  {
   "id": "vci-20261224-104852",
@@ -6075,8 +6079,8 @@
   "score": 0,
   "render_seconds": 75,
   "slot": "2026-12-24T10:48:53+00:00",
-  "youtube": "pending",
-  "tiktok": "pending",
+  "youtube": "scheduled 2026-12-24T17:40+00:00",
+  "tiktok": "scheduled 2026-12-24T18:30+00:00",
   "approved_by": "automatic QC 2026-12-24T10:50:11+00:00",
   "edits": {
    "zoom_punch": true,
@@ -6095,7 +6099,9 @@
   "issue": 85,
   "slot_youtube": "2026-12-24T19:45+00:00",
   "slot_tiktok": "2026-12-24T19:55+00:00",
-  "feedback_applied": "approved"
+  "feedback_applied": "approved",
+  "tiktok_url": "https://www.tiktok.com/@vicecity_intel1/video/7722865788629060886",
+  "youtube_url": "https://youtube.com/shorts/4JtwMztWZZ4"
  },
  {
   "id": "vci-20261224-105203",
@@ -6193,9 +6199,8 @@
    "hook_pop": true
   },
   "issue": 86,
-  "slot_youtube": "2026-12-24T18:55+00:00",
-  "slot_tiktok": "2026-12-24T18:55+00:00",
-  "feedback_applied": "approved"
+  "feedback_applied": "approved",
+  "hold": "on-screen radio shows Flash FM - Break Free (Ariana Grande ft. Zedd): possible copyright claim, owner to decide"
  },
  {
   "id": "vci-20261224-105803",
@@ -6275,8 +6280,8 @@
   "score": 0,
   "render_seconds": 70,
   "slot": "2026-12-24T10:58:04+00:00",
-  "youtube": "pending",
-  "tiktok": "pending",
+  "youtube": "scheduled 2026-12-24T16:50+00:00",
+  "tiktok": "scheduled 2026-12-24T17:45+00:00",
   "approved_by": "automatic QC 2026-12-24T10:59:13+00:00",
   "edits": {
    "zoom_punch": true,
@@ -6295,7 +6300,9 @@
   "issue": 87,
   "slot_youtube": "2026-12-24T16:30+00:00",
   "slot_tiktok": "2026-12-24T16:30+00:00",
-  "feedback_applied": "approved"
+  "feedback_applied": "approved",
+  "tiktok_url": "https://www.tiktok.com/@vicecity_intel1/video/7722865291771923734",
+  "youtube_url": "https://youtube.com/shorts/AlSMquGoS6s"
  },
  {
   "id": "vci-20261224-110013",
@@ -6375,8 +6382,8 @@
   "score": 0,
   "render_seconds": 66,
   "slot": "2026-12-24T11:00:14+00:00",
-  "youtube": "pending",
-  "tiktok": "pending",
+  "youtube": "scheduled 2026-12-24T16:00+00:00",
+  "tiktok": "scheduled 2026-12-24T17:00+00:00",
   "approved_by": "automatic QC 2026-12-24T11:01:20+00:00",
   "edits": {
    "zoom_punch": true,
@@ -6395,7 +6402,9 @@
   "issue": 88,
   "slot_youtube": "2026-12-25T13:05+00:00",
   "slot_tiktok": "2026-12-25T13:20+00:00",
-  "feedback_applied": "approved"
+  "feedback_applied": "approved",
+  "tiktok_url": "https://www.tiktok.com/@vicecity_intel1/video/7722864984937565462",
+  "youtube_url": "https://youtube.com/shorts/B0T5nSYgT5E"
  },
  {
   "id": "vci-20261224-110126",
@@ -6475,8 +6484,8 @@
   "score": 0,
   "render_seconds": 92,
   "slot": "2026-12-24T11:01:27+00:00",
-  "youtube": "pending",
-  "tiktok": "pending",
+  "youtube": "scheduled 2026-12-24T18:25+00:00",
+  "tiktok": "scheduled 2026-12-24T19:15+00:00",
   "approved_by": "automatic QC 2026-12-24T11:03:11+00:00",
   "edits": {
    "zoom_punch": true,
@@ -6495,7 +6504,9 @@
   "issue": 89,
   "slot_youtube": "2026-12-25T12:20+00:00",
   "slot_tiktok": "2026-12-25T12:20+00:00",
-  "feedback_applied": "approved"
+  "feedback_applied": "approved",
+  "tiktok_url": "https://www.tiktok.com/@vicecity_intel1/video/7722866148173270294",
+  "youtube_url": "https://youtube.com/shorts/o4AQ449zrnk"
  },
  {
   "id": "vci-20261224-111846",
@@ -6575,8 +6586,8 @@
   "score": 0,
   "render_seconds": 95,
   "slot": "2026-12-24T11:18:47+00:00",
-  "youtube": "pending",
-  "tiktok": "pending",
+  "youtube": "scheduled 2026-12-24T19:45+00:00",
+  "tiktok": "scheduled 2026-12-24T20:00+00:00",
   "approved_by": "automatic QC 2026-12-24T11:20:32+00:00",
   "edits": {
    "zoom_punch": true,
@@ -6595,7 +6606,9 @@
   "issue": 90,
   "slot_youtube": "2026-12-24T21:30+00:00",
   "slot_tiktok": "2026-12-24T21:55+00:00",
-  "feedback_applied": "approved"
+  "feedback_applied": "approved",
+  "tiktok_url": "https://www.tiktok.com/@vicecity_intel1/video/7722866493712633110",
+  "youtube_url": "https://youtube.com/shorts/TazdjGnKzs8"
  },
  {
   "id": "vci-20261224-112042",
@@ -6675,8 +6688,8 @@
   "score": 0,
   "render_seconds": 81,
   "slot": "2026-12-24T11:20:42+00:00",
-  "youtube": "pending",
-  "tiktok": "pending",
+  "youtube": "scheduled 2026-12-24T20:35+00:00",
+  "tiktok": "scheduled 2026-12-24T20:45+00:00",
   "approved_by": "automatic QC 2026-12-24T11:22:00+00:00",
   "edits": {
    "zoom_punch": true,
@@ -6695,6 +6708,8 @@
   "issue": 91,
   "slot_youtube": "2026-12-24T20:40+00:00",
   "slot_tiktok": "2026-12-24T20:55+00:00",
-  "feedback_applied": "approved"
+  "feedback_applied": "approved",
+  "tiktok_url": "https://www.tiktok.com/@vicecity_intel1/video/7722867002192235798",
+  "youtube_url": "https://youtube.com/shorts/jBstADJuVRw"
  }
 ]

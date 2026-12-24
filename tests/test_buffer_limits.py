@@ -2,6 +2,7 @@ import datetime as dt
 import sys
 import unittest
 from pathlib import Path
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "cloud"))
 import buffer_post as B  # noqa: E402
@@ -26,6 +27,16 @@ class Limits(unittest.TestCase):
         r = Resp({"errors": [{"extensions": {"window": "24h"}}]}, {"Retry-After": "7200"})
         self.assertEqual(B.limit_detail(r), " (24h window, opens again in 2.0 h)")
         self.assertEqual(B.limit_detail(Resp({}, {})), " (unknown window)")
+
+    def test_hand_scheduled_youtube_is_posted_only_when_public(self):
+        def item(n, **extra):
+            return {"id": n, "youtube": f"scheduled {T.isoformat()}", "youtube_url": f"https://youtube.com/shorts/{n}", **extra}
+        items = [item("live"), item("private"), item("buffer", youtube_buffer_id="x")]
+        with mock.patch.object(B.P, "load", return_value=items), mock.patch.object(B.P, "mark") as mark, \
+                mock.patch.object(B, "is_public", side_effect=lambda p, u: not u.endswith("private")):
+            self.assertEqual(B.verify_by_hand(T - dt.timedelta(minutes=5)), [])
+            self.assertEqual(B.verify_by_hand(T + dt.timedelta(minutes=5)), ["live youtube posted"])
+        mark.assert_called_once()
 
 
 if __name__ == "__main__":
