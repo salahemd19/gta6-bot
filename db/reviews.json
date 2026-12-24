@@ -18489,5 +18489,125 @@
    "fight_or_crime": false
   },
   "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-bcc7a358ae": {
+  "verdict": "reject",
+  "reason": "Marche en forêt, rien ne se passe; facecam plein écran.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-92a33aa71d": {
+  "verdict": "reject",
+  "reason": "Accident puis arrestation, mais événement morcelé (coupures) et violence sur personne; moins de 8.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-bbe466f6e2": {
+  "verdict": "reject",
+  "reason": "Passant à terre près d'un scooter, aucun payoff clair.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-1785cffa44": {
+  "verdict": "reject",
+  "reason": "Voiture retournée déjà à l'envers quand elle apparaît, le renversement n'est pas visible; moins de 8.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-2176c554c1": {
+  "verdict": "reject",
+  "reason": "Pas du GTA 6 (jeu de construction/stream), facecam.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-4f894532d5": {
+  "verdict": "reject",
+  "reason": "Braquage de coffre/bijouterie sans payoff, plans répétitifs, aucun événement fort.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-9b2f7e2faa": {
+  "verdict": "reject",
+  "reason": "Avion puis écran de mort, carte, téléphone, scène de lit: menus et contenu sexuel.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-808b53f3c5": {
+  "verdict": "reject",
+  "reason": "Scène cinématique avec contenu sexuel.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-820389c9b6": {
+  "verdict": "reject",
+  "reason": "Conduite de moto/marche, téléphone, rien de notable.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-bf3e3877eb": {
+  "verdict": "reject",
+  "reason": "Moto sur chantier, saut peu lisible, pas de payoff clair.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-9ea5eee02e": {
+  "verdict": "reject",
+  "reason": "Pas du GTA 6: streamer jongle avec un ballon.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-d0682639bf": {
+  "verdict": "reject",
+  "reason": "Moto qui double des camions sans incident.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-db0cf9b803": {
+  "verdict": "reject",
+  "reason": "Menu flou puis marche sur un train, pas d'événement clair.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-de5846fedc": {
+  "verdict": "reject",
+  "reason": "Pickup sur route sans incident.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-32544f7ffa": {
+  "verdict": "reject",
+  "reason": "Cinématique, saut, puis conduite de nuit sans événement.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-f95dd6c235": {
+  "verdict": "reject",
+  "reason": "Marche de nuit, trop sombre, rien ne se passe.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-b68ac0799c": {
+  "verdict": "reject",
+  "reason": "Dialogue d'histoire et marche sans payoff clair.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-c4295ab0bb": {
+  "verdict": "reject",
+  "reason": "Conduite avec téléphone, aucun incident.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-7c27e88f88": {
+  "verdict": "reject",
+  "reason": "Accident de nuit trop sombre et illisible; moins de 8.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-bad6a2cba0": {
+  "verdict": "reject",
+  "reason": "Accident mineur en arrière-plan, conduite sans incident; moins de 8.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-ec05052311": {
+  "verdict": "reject",
+  "reason": "Menus de téléphone et garage, aucun événement.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-8440dfa000": {
+  "verdict": "reject",
+  "reason": "Moto en feu puis mort, trop sombre, événement mineur.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-85af203845": {
+  "verdict": "reject",
+  "reason": "Embardée dans un chantier, événement mineur (moins de 8).",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-517c32d2b8": {
+  "verdict": "reject",
+  "reason": "Conduite sans incident.",
+  "by": "Cloud Claude review 2026-12-24"
  }
 }
