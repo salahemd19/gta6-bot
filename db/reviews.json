@@ -18077,5 +18077,151 @@
   "verdict": "reject",
   "reason": "Nightclub cutscene; no event.",
   "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-26706fa2ab": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou menu/cutscene/mort/scène sans payoff, ou fenêtre incertaine",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-13fb4dfae5": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou menu/cutscene/mort/scène sans payoff, ou fenêtre incertaine",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-4a39705c64": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou menu/cutscene/mort/scène sans payoff, ou fenêtre incertaine",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-dc6c57fea6": {
+  "verdict": "keep",
+  "action_fr": "Une voiture de sport violette dérape sur une autoroute surélevée puis part en tonneaux dans la végétation.",
+  "hooks_fr": [
+   "LA FERRARI VIOLETTE VA OÙ ?",
+   "CE VIRAGE SUR L'AUTOROUTE, ÇA PASSE ?",
+   "LA VOITURE VIOLETTE S'EN SORT ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   30.0,
+   42.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "none",
+  "focus_x": 0.4,
+  "impact_s": 37.5,
+  "title_fr": "Une voiture de sport part en tonneaux sur l'autoroute",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": true,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-4e2bc12cf2": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou menu/cutscene/mort/scène sans payoff, ou fenêtre incertaine",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-58d5398506": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou menu/cutscene/mort/scène sans payoff, ou fenêtre incertaine",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-e96751c1f3": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou menu/cutscene/mort/scène sans payoff, ou fenêtre incertaine",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-16cc466446": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou menu/cutscene/mort/scène sans payoff, ou fenêtre incertaine",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-4324f568d9": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou menu/cutscene/mort/scène sans payoff, ou fenêtre incertaine",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-ef0627e702": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou menu/cutscene/mort/scène sans payoff, ou fenêtre incertaine",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-02e014c713": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou menu/cutscene/mort/scène sans payoff, ou fenêtre incertaine",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-7d62a0a5a4": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou menu/cutscene/mort/scène sans payoff, ou fenêtre incertaine",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-f55314ada4": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou menu/cutscene/mort/scène sans payoff, ou fenêtre incertaine",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-53ba6267a8": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou menu/cutscene/mort/scène sans payoff, ou fenêtre incertaine",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-e087915bb0": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou menu/cutscene/mort/scène sans payoff, ou fenêtre incertaine",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-33e9ec646d": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou menu/cutscene/mort/scène sans payoff, ou fenêtre incertaine",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-f16cff371d": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou menu/cutscene/mort/scène sans payoff, ou fenêtre incertaine",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-5e0c53d6f8": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou menu/cutscene/mort/scène sans payoff, ou fenêtre incertaine",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-fdf4939288": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou menu/cutscene/mort/scène sans payoff, ou fenêtre incertaine",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-7c212f54d4": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou menu/cutscene/mort/scène sans payoff, ou fenêtre incertaine",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-3df96f7f43": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou menu/cutscene/mort/scène sans payoff, ou fenêtre incertaine",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-f9b8b8c810": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou menu/cutscene/mort/scène sans payoff, ou fenêtre incertaine",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-ca0ca1fa34": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou menu/cutscene/mort/scène sans payoff, ou fenêtre incertaine",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-6d52c7bb2a": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8), ou menu/cutscene/mort/scène sans payoff, ou fenêtre incertaine",
+  "by": "Cloud Claude review 2026-12-24"
  }
 }
