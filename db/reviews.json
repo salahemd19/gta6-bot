@@ -18223,5 +18223,125 @@
   "verdict": "reject",
   "reason": "pas d'événement assez fort (score < 8), ou menu/cutscene/mort/scène sans payoff, ou fenêtre incertaine",
   "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-846aed2fe9": {
+  "verdict": "reject",
+  "reason": "aucun événement d'au moins 8/10 visible avec setup et payoff dans une fenêtre continue (conduite/vol sans incident, scène de menu, mort, cutscene, webcam, ou événement mineur ou incertain)",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-271cfd7e6a": {
+  "verdict": "reject",
+  "reason": "aucun événement d'au moins 8/10 visible avec setup et payoff dans une fenêtre continue (conduite/vol sans incident, scène de menu, mort, cutscene, webcam, ou événement mineur ou incertain)",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-b5e78a01f7": {
+  "verdict": "reject",
+  "reason": "aucun événement d'au moins 8/10 visible avec setup et payoff dans une fenêtre continue (conduite/vol sans incident, scène de menu, mort, cutscene, webcam, ou événement mineur ou incertain)",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-2f6a87cee1": {
+  "verdict": "reject",
+  "reason": "aucun événement d'au moins 8/10 visible avec setup et payoff dans une fenêtre continue (conduite/vol sans incident, scène de menu, mort, cutscene, webcam, ou événement mineur ou incertain)",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-92a42b5370": {
+  "verdict": "reject",
+  "reason": "aucun événement d'au moins 8/10 visible avec setup et payoff dans une fenêtre continue (conduite/vol sans incident, scène de menu, mort, cutscene, webcam, ou événement mineur ou incertain)",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-507d4bb826": {
+  "verdict": "reject",
+  "reason": "aucun événement d'au moins 8/10 visible avec setup et payoff dans une fenêtre continue (conduite/vol sans incident, scène de menu, mort, cutscene, webcam, ou événement mineur ou incertain)",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-30abe2bf38": {
+  "verdict": "reject",
+  "reason": "aucun événement d'au moins 8/10 visible avec setup et payoff dans une fenêtre continue (conduite/vol sans incident, scène de menu, mort, cutscene, webcam, ou événement mineur ou incertain)",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-ad252b2e17": {
+  "verdict": "reject",
+  "reason": "aucun événement d'au moins 8/10 visible avec setup et payoff dans une fenêtre continue (conduite/vol sans incident, scène de menu, mort, cutscene, webcam, ou événement mineur ou incertain)",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-b1180efb2f": {
+  "verdict": "reject",
+  "reason": "aucun événement d'au moins 8/10 visible avec setup et payoff dans une fenêtre continue (conduite/vol sans incident, scène de menu, mort, cutscene, webcam, ou événement mineur ou incertain)",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-98e1c1385a": {
+  "verdict": "reject",
+  "reason": "aucun événement d'au moins 8/10 visible avec setup et payoff dans une fenêtre continue (conduite/vol sans incident, scène de menu, mort, cutscene, webcam, ou événement mineur ou incertain)",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-eae8816c56": {
+  "verdict": "reject",
+  "reason": "aucun événement d'au moins 8/10 visible avec setup et payoff dans une fenêtre continue (conduite/vol sans incident, scène de menu, mort, cutscene, webcam, ou événement mineur ou incertain)",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-b1b68ab621": {
+  "verdict": "reject",
+  "reason": "aucun événement d'au moins 8/10 visible avec setup et payoff dans une fenêtre continue (conduite/vol sans incident, scène de menu, mort, cutscene, webcam, ou événement mineur ou incertain)",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-38b3603007": {
+  "verdict": "reject",
+  "reason": "aucun événement d'au moins 8/10 visible avec setup et payoff dans une fenêtre continue (conduite/vol sans incident, scène de menu, mort, cutscene, webcam, ou événement mineur ou incertain)",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-210fa26e3e": {
+  "verdict": "reject",
+  "reason": "aucun événement d'au moins 8/10 visible avec setup et payoff dans une fenêtre continue (conduite/vol sans incident, scène de menu, mort, cutscene, webcam, ou événement mineur ou incertain)",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-c581116743": {
+  "verdict": "reject",
+  "reason": "aucun événement d'au moins 8/10 visible avec setup et payoff dans une fenêtre continue (conduite/vol sans incident, scène de menu, mort, cutscene, webcam, ou événement mineur ou incertain)",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-e0435e56e5": {
+  "verdict": "reject",
+  "reason": "aucun événement d'au moins 8/10 visible avec setup et payoff dans une fenêtre continue (conduite/vol sans incident, scène de menu, mort, cutscene, webcam, ou événement mineur ou incertain)",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-4a09d546ee": {
+  "verdict": "reject",
+  "reason": "aucun événement d'au moins 8/10 visible avec setup et payoff dans une fenêtre continue (conduite/vol sans incident, scène de menu, mort, cutscene, webcam, ou événement mineur ou incertain)",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-1acea227d9": {
+  "verdict": "reject",
+  "reason": "aucun événement d'au moins 8/10 visible avec setup et payoff dans une fenêtre continue (conduite/vol sans incident, scène de menu, mort, cutscene, webcam, ou événement mineur ou incertain)",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-6429f6e8f9": {
+  "verdict": "reject",
+  "reason": "aucun événement d'au moins 8/10 visible avec setup et payoff dans une fenêtre continue (conduite/vol sans incident, scène de menu, mort, cutscene, webcam, ou événement mineur ou incertain)",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-50a8731eee": {
+  "verdict": "reject",
+  "reason": "aucun événement d'au moins 8/10 visible avec setup et payoff dans une fenêtre continue (conduite/vol sans incident, scène de menu, mort, cutscene, webcam, ou événement mineur ou incertain)",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-79db2a3509": {
+  "verdict": "reject",
+  "reason": "aucun événement d'au moins 8/10 visible avec setup et payoff dans une fenêtre continue (conduite/vol sans incident, scène de menu, mort, cutscene, webcam, ou événement mineur ou incertain)",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-43cdd54b4d": {
+  "verdict": "reject",
+  "reason": "aucun événement d'au moins 8/10 visible avec setup et payoff dans une fenêtre continue (conduite/vol sans incident, scène de menu, mort, cutscene, webcam, ou événement mineur ou incertain)",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-6af97f26b8": {
+  "verdict": "reject",
+  "reason": "aucun événement d'au moins 8/10 visible avec setup et payoff dans une fenêtre continue (conduite/vol sans incident, scène de menu, mort, cutscene, webcam, ou événement mineur ou incertain)",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-3c8a0afde1": {
+  "verdict": "reject",
+  "reason": "aucun événement d'au moins 8/10 visible avec setup et payoff dans une fenêtre continue (conduite/vol sans incident, scène de menu, mort, cutscene, webcam, ou événement mineur ou incertain)",
+  "by": "Cloud Claude review 2026-12-24"
  }
 }

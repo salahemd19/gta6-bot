@@ -1514,3 +1514,10 @@
 {"at": "2026-12-24T15:05:22+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
 {"at": "2026-12-24T15:05:22+00:00", "job": "produce", "result": "ok", "detail": "automatic approval: the daily job makes the videos (ops.yml daily cron)"}
 {"at": "2026-12-24T15:05:26+00:00", "job": "recovery", "result": "ok", "detail": "telegram.yml was failed; started again"}
+{"at": "2026-12-24T16:00:50+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-12-24T16:00:54+00:00", "job": "reviews", "result": "ok", "detail": "24 verdicts recorded, 0 refused"}
+{"at": "2026-12-24T16:00:54+00:00", "job": "calendar", "result": "ok", "detail": "youtube 7/7 today | tiktok 13/7 today"}
+{"at": "2026-12-24T16:00:57+00:00", "job": "post_buffer", "result": "error (attempt 1/1)", "detail": "RuntimeError: Buffer rate limit reached (30d window, opens again in 94.2 h)"}
+{"at": "2026-12-24T16:00:57+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
+{"at": "2026-12-24T16:01:17+00:00", "job": "analytics_collect", "result": "ok", "detail": "91 YouTube readings; 18 new retention readings (TikTok needs a CSV import)"}
+{"at": "2026-12-24T16:01:17+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
