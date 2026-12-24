@@ -99559,3 +99559,5 @@
 {"at": "2026-12-24T15:20:59+00:00", "id": "VCI-b942a90a0c", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
 {"at": "2026-12-24T15:20:59+00:00", "id": "VCI-bd94ec78a4", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 7.0], "suggested_hook": ["", "ILS ONT FAIT ÇA SUR GTA 6"], "suggested_title": ["", "Ils ont fait ça sur gta 6 😱 (@raz404)"]}, "note": "sync"}
 {"at": "2026-12-24T15:20:59+00:00", "id": "VCI-507d4bb826", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 7.51], "suggested_hook": ["", "ILS ONT FAIT ÇA SUR GTA 6"], "suggested_title": ["", "Ils ont fait ça sur gta 6 😱 (@attachingboy)"]}, "note": "sync"}
+{"at": "2026-12-24T15:27:56+00:00", "id": "VCI-3f059ea78c", "by": "pipeline", "changes": {"created": [null, "https://kick.com/carryminati/clips/clip_01M8783B654G2CASDC7G7WWB2G"]}, "note": ""}
+{"at": "2026-12-24T15:27:56+00:00", "id": "VCI-3f059ea78c", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
