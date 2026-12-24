@@ -152,7 +152,10 @@ def job_produce(limit=None, keep_going=False, dry=False):
     # owner, 6 Dec: at most one unposted video per pillar, so one pillar never stacks up in the approval queue
     paused |= {k for k in six if waiting.get(k, 0) >= conf.get("max_waiting_per_pillar", 1)}
     tries = 0
-    while len(made) < limit and tries < limit * 2 + 3:
+    # the daily job: about 2 in 3 clips fail automatic QC (game or streamer text cut by the 9:16 crop, cinema bars),
+    # so it may try up to 5 clips per video (24 Dec dry run: 5 made in 17 tries, 51 ready clips left)
+    cap = limit * 5 + 3 if keep_going else limit * 2 + 3
+    while len(made) < limit and tries < cap:
         tries += 1
         best = None
         for cat in sorted({c["category"] for c in ready if c["category"] not in paused}, key=lambda k: (seen.get(k, 0), k or "")):

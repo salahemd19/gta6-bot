@@ -48,6 +48,12 @@ Letterbox, checked by eye on 24 Dec: some sources switch to a cinematic letterbo
 It fails 2 of the 7 dry-run Shorts (214537, 220105) and the already-made rails, pneu and rampe; night scenes
 (220753, police) pass. With it, the daily job just tries the next clip.
 
+Dry run with every rule, 24 Dec (TESTED, laptop, 22 min): 7 Shorts made (vci-20261224-105356 to -111134), each
+passing every hard check, after 20 clips were rejected (edge text or letterbox) out of 51 ready. Most rejections are
+real: game dialogue subtitles ("Jason: ...", "Vicki: ...") or streamer captions cut by the 9:16 crop. So the daily job
+may try 5 clips per video (`limit * 5 + 3`); the first try with `limit * 2 + 3` stopped at 5 of 7.
+Follow-up idea, not built: re-place the crop (or redraw game subtitles) instead of dropping those clips.
+
 ## Creative edits (raw renderer)
 
 Around the impact second (reviewer's `impact_s`, else the loudest jump in the game sound): 12% zoom punch-in, a white
