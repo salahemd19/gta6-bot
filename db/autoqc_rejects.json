@@ -58,5 +58,15 @@
   "at": "2026-12-24T11:08:03+00:00",
   "id": "vci-20261224-110645",
   "why": "edge_text: 8 frame(s) with text cut at the edge and steady on screen (35 cut boxes in all): 1.5s right 'Rappe'; 1.5s right '12notificatior'; 2.0s right 'Rappe'; 2.0s right '12notificatior'; letterbox: black bars held 1.00 s (worst 40% of the picture; limit 5% for 0.75 s)"
+ },
+ "VCI-d2c3a37805": {
+  "at": "2026-12-24T11:17:12+00:00",
+  "id": "vci-20261224-111620",
+  "why": "letterbox: black bars held 3.75 s (worst 11% of the picture; limit 5% for 0.75 s)"
+ },
+ "VCI-846eca3337": {
+  "at": "2026-12-24T11:18:44+00:00",
+  "id": "vci-20261224-111715",
+  "why": "edge_text: 24 frame(s) with text cut at the edge and steady on screen (26 cut boxes in all): 0.0s right 'Lost C'; 0.5s right 'LostC'; 1.0s right 'LostC'; 1.5s right 'LostC'"
  }
 }

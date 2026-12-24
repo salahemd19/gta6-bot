@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T11:14+00:00",
+ "generated": "2026-12-24T11:22+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -178,17 +178,67 @@
        "local": "20:40",
        "utc": "2026-12-24T20:40+00:00",
        "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261224-112042",
+       "status": "assigned",
+       "title": "GTA 6 Gameplay FR – Une voiture percute une glissière et se retourne [60FPS]",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261224-112042_youtube.mp4",
+        "title": "GTA 6 Gameplay FR – Une voiture percute une glissière et se retourne [60FPS]",
+        "description": "Une voiture dérape sur la route, percute la glissière et part en tonneau dans un nuage de fumée.\n\nGameplay : shifty891 sur Kick – https://kick.com/shifty891/clips/clip_01M96W3EH7CA4ANYBB8PZQX5RV\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
+        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-drift",
+         "title": "VCI Drift",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -26.0
+        }
+       }
       },
       {
        "local": "21:30",
        "utc": "2026-12-24T21:30+00:00",
        "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261224-111846",
+       "status": "assigned",
+       "title": "GTA 6 Gameplay FR – Une voiture roule sur le flanc sur l'autoroute [60FPS]",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261224-111846_youtube.mp4",
+        "title": "GTA 6 Gameplay FR – Une voiture roule sur le flanc sur l'autoroute [60FPS]",
+        "description": "Une voiture roule sur le flanc, se retourne sur l'autoroute et la conductrice en sort.\n\nGameplay : dragonboba_vt sur Twitch – https://www.twitch.tv/dragonboba_vt/clip/ColdTalentedDogAMPTropPunch-Ur10fxQY-mhjU3Wy\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
+        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-heist",
+         "title": "VCI Heist",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -26.0
+        }
+       }
       }
      ]
     },
@@ -319,8 +369,8 @@
    ],
    "target": 49,
    "cap": 7,
-   "filled_today": 5,
-   "empty_next_days": 16
+   "filled_today": 7,
+   "empty_next_days": 14
   },
   "tiktok": {
    "days": [
@@ -487,17 +537,63 @@
        "local": "20:55",
        "utc": "2026-12-24T20:55+00:00",
        "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261224-112042",
+       "status": "assigned",
+       "title": "GTA 6 Gameplay FR – Une voiture percute une glissière et se retourne [60FPS]",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261224-112042_tiktok.mp4",
+        "caption": "GTA 6 Gameplay FR – Une voiture percute une glissière et se retourne [60FPS] 🎥 shifty891 (Kick) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-drift",
+         "title": "VCI Drift",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -26.0
+        }
+       }
       },
       {
        "local": "21:55",
        "utc": "2026-12-24T21:55+00:00",
        "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261224-111846",
+       "status": "assigned",
+       "title": "GTA 6 Gameplay FR – Une voiture roule sur le flanc sur l'autoroute [60FPS]",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261224-111846_tiktok.mp4",
+        "caption": "GTA 6 Gameplay FR – Une voiture roule sur le flanc sur l'autoroute [60FPS] 🎥 dragonboba_vt (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-heist",
+         "title": "VCI Heist",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -26.0
+        }
+       }
       }
      ]
     },
@@ -628,8 +724,8 @@
    ],
    "target": 49,
    "cap": 7,
-   "filled_today": 5,
-   "empty_next_days": 16
+   "filled_today": 7,
+   "empty_next_days": 14
   }
  },
  "blocked": [

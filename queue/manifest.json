@@ -6489,5 +6489,203 @@
   "issue": 89,
   "slot_youtube": "2026-12-24T12:20+00:00",
   "slot_tiktok": "2026-12-24T12:20+00:00"
+ },
+ {
+  "id": "vci-20261224-111846",
+  "type": "raw",
+  "created": "2026-12-24T11:18:47+00:00",
+  "title": "GTA 6 Gameplay FR – Une voiture roule sur le flanc sur l'autoroute [60FPS]",
+  "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261224-111846_youtube.mp4",
+  "video_url_tiktok": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261224-111846_tiktok.mp4",
+  "sheet_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261224-111846_youtube_sheet.jpg",
+  "youtube_description": "Une voiture roule sur le flanc, se retourne sur l'autoroute et la conductrice en sort.\n\nGameplay : dragonboba_vt sur Twitch – https://www.twitch.tv/dragonboba_vt/clip/ColdTalentedDogAMPTropPunch-Ur10fxQY-mhjU3Wy\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
+  "tiktok_caption": "GTA 6 Gameplay FR – Une voiture roule sur le flanc sur l'autoroute [60FPS] 🎥 dragonboba_vt (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+  "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   }
+  },
+  "sources": [
+   {
+    "content_id": "VCI-7bd4bfd175",
+    "creator": "dragonboba_vt",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/dragonboba_vt/clip/ColdTalentedDogAMPTropPunch-Ur10fxQY-mhjU3Wy",
+    "rights": "credited_third_party",
+    "start": 0.0,
+    "end": 14.0,
+    "at": 0.0,
+    "len": 14.0,
+    "height": 1080,
+    "dhash": "f0e1f1696c4e9d9c",
+    "rank": null
+   }
+  ],
+  "streamer": "dragonboba_vt",
+  "rights": "credited_third_party",
+  "authenticity": "verified_by_review",
+  "category": "VIRAL MOMENTS & CHAOS",
+  "series": "",
+  "template": "raw",
+  "hook": "CETTE VOITURE ROULE COMMENT ?",
+  "duration_s": 14.6,
+  "score": 0,
+  "render_seconds": 95,
+  "slot": "2026-12-24T11:18:47+00:00",
+  "youtube": "pending",
+  "tiktok": "pending",
+  "approved_by": "automatic QC 2026-12-24T11:20:32+00:00",
+  "edits": {
+   "zoom_punch": true,
+   "speed_ramp": [
+    8.85,
+    9.45,
+    0.5
+   ],
+   "flash": true,
+   "sfx": [
+    "riser",
+    "impact"
+   ],
+   "hook_pop": true
+  },
+  "issue": 90,
+  "slot_youtube": "2026-12-24T21:30+00:00",
+  "slot_tiktok": "2026-12-24T21:55+00:00"
+ },
+ {
+  "id": "vci-20261224-112042",
+  "type": "raw",
+  "created": "2026-12-24T11:20:42+00:00",
+  "title": "GTA 6 Gameplay FR – Une voiture percute une glissière et se retourne [60FPS]",
+  "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261224-112042_youtube.mp4",
+  "video_url_tiktok": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261224-112042_tiktok.mp4",
+  "sheet_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261224-112042_youtube_sheet.jpg",
+  "youtube_description": "Une voiture dérape sur la route, percute la glissière et part en tonneau dans un nuage de fumée.\n\nGameplay : shifty891 sur Kick – https://kick.com/shifty891/clips/clip_01M96W3EH7CA4ANYBB8PZQX5RV\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
+  "tiktok_caption": "GTA 6 Gameplay FR – Une voiture percute une glissière et se retourne [60FPS] 🎥 shifty891 (Kick) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+  "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   }
+  },
+  "sources": [
+   {
+    "content_id": "VCI-bcf31d3f21",
+    "creator": "shifty891",
+    "platform": "kick",
+    "url": "https://kick.com/shifty891/clips/clip_01M96W3EH7CA4ANYBB8PZQX5RV",
+    "rights": "credited_third_party",
+    "start": 2.5,
+    "end": 14.0,
+    "at": 0.0,
+    "len": 11.5,
+    "height": 1080,
+    "dhash": "236300436368cce8",
+    "rank": null
+   }
+  ],
+  "streamer": "shifty891",
+  "rights": "credited_third_party",
+  "authenticity": "verified_by_review",
+  "category": "VIRAL MOMENTS & CHAOS",
+  "series": "",
+  "template": "raw",
+  "hook": "CETTE VOITURE FINIT OÙ ?",
+  "duration_s": 12.1,
+  "score": 0,
+  "render_seconds": 81,
+  "slot": "2026-12-24T11:20:42+00:00",
+  "youtube": "pending",
+  "tiktok": "pending",
+  "approved_by": "automatic QC 2026-12-24T11:22:00+00:00",
+  "edits": {
+   "zoom_punch": true,
+   "speed_ramp": [
+    4.85,
+    5.45,
+    0.5
+   ],
+   "flash": true,
+   "sfx": [
+    "riser",
+    "impact"
+   ],
+   "hook_pop": true
+  },
+  "issue": 91,
+  "slot_youtube": "2026-12-24T20:40+00:00",
+  "slot_tiktok": "2026-12-24T20:55+00:00"
  }
 ]
