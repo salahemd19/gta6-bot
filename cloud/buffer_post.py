@@ -29,11 +29,22 @@ def configured():
     return bool(os.environ.get("BUFFER_API_KEY"))
 
 
+def limit_detail(r):
+    """Which limit was hit (15 minutes, 24 hours or 30 days) and when it opens again, from Buffer's own answer."""
+    try:
+        window = ((r.json().get("errors") or [{}])[0].get("extensions") or {}).get("window")
+    except (ValueError, AttributeError):
+        window = None
+    wait = str(r.headers.get("Retry-After") or "")
+    hours = f", opens again in {int(wait) / 3600:.1f} h" if wait.isdigit() else ""
+    return f" ({window or 'unknown'} window{hours})"
+
+
 def gql(query, variables=None):
     r = requests.post(API, json={"query": query, "variables": variables or {}}, timeout=90,
                       headers={"Authorization": f"Bearer {os.environ['BUFFER_API_KEY'].strip()}"})
     if r.status_code == 429:
-        raise RuntimeError("Buffer rate limit reached")
+        raise RuntimeError("Buffer rate limit reached" + limit_detail(r))
     try:
         body = r.json()
     except ValueError:
@@ -189,12 +200,22 @@ def is_public(platform, link):
         return False
 
 
+def ask_again(t, now):
+    """Buffer allows few requests (free plan: 600 a day, about 1,000 per channel in 30 days). A post is checked every
+    hour for the 3 hours after its slot, then once a day for a week; asking hourly forever used up the allowance."""
+    age = now - t
+    if age <= dt.timedelta(hours=3):
+        return True
+    return age <= dt.timedelta(days=7) and age.seconds < 3600
+
+
 def verify(now):
     done = []
     for item in P.load(P.MANIFEST, []):
         for p in P.PLATFORMS:
             t = P.when(item.get(p))
-            if not (item.get(f"{p}_buffer_id") and P.kind(item.get(p)) == "scheduled" and t and now - t > dt.timedelta(minutes=10)):
+            if not (item.get(f"{p}_buffer_id") and P.kind(item.get(p)) == "scheduled" and t and now - t > dt.timedelta(minutes=10)
+                    and ask_again(t, now)):
                 continue
             post = post_status(item[f"{p}_buffer_id"])
             state = str(post.get("status", "")).lower()
