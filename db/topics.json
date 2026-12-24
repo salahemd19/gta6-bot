@@ -1,8 +1,8 @@
 {
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 14,
-  "previous_24h": 12,
+  "last_24h": 15,
+  "previous_24h": 10,
   "news_24h": 13,
   "examples": [
    {
@@ -26,7 +26,7 @@
     "url": "https://www.twitch.tv/yann/clip/BraveSuaveParrotMrDestructoid-oHcWyKwKHymG28zh"
    }
   ],
-  "trend": 1.15
+  "trend": 1.45
  },
  "races": {
   "pillar": "RACING & VEHICLES",
@@ -60,7 +60,7 @@
  "vehicles": {
   "pillar": "RACING & VEHICLES",
   "last_24h": 9,
-  "previous_24h": 14,
+  "previous_24h": 15,
   "news_24h": 3,
   "examples": [
    {
@@ -72,25 +72,25 @@
     "url": "https://www.twitch.tv/tvgnobrega/clip/SucculentTalentedMartenTooSpicy-fcv3pFMNaKCg1d3f"
    },
    {
-    "title": "leasning with the plane",
-    "url": "https://www.twitch.tv/primatepaige/clip/DiligentGiantPlumageOptimizePrime-Tzmc6ay_sKruSdow"
-   },
-   {
     "title": "j ai le permis moto pas de panique",
     "url": "https://www.twitch.tv/sackzi/clip/EphemeralTentativeGaurPoooound-4sEO3yeqqOP-2BLc"
    },
    {
     "title": "A Helicopter! Oh Boy!",
     "url": "https://www.twitch.tv/edybot/clip/BloodyDirtyPotMikeHogu-uIZll2DWhwRpglEh"
+   },
+   {
+    "title": "Drifting A Helicopter Gone Wrong",
+    "url": "https://www.twitch.tv/nolzwanted/clip/ExcitedLuckyMushroomUnSane-ON-_aiFo1CRfQOqK"
    }
   ],
-  "trend": 0.67
+  "trend": 0.62
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
-  "last_24h": 9,
+  "last_24h": 10,
   "previous_24h": 9,
-  "news_24h": 3,
+  "news_24h": 1,
   "examples": [
    {
     "title": "🦩On cherche les styles ! Toujours pas fini le jeu… On valide des défis pour le PLATINE ! 💎 !miami",
@@ -113,11 +113,11 @@
     "url": "https://www.twitch.tv/sackzi/clip/ScrumptiousPerfectVanillaKAPOW-MYkjLOux0MKW9pio"
    }
   ],
-  "trend": 1.0
+  "trend": 1.1
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 15,
+  "last_24h": 20,
   "previous_24h": 29,
   "news_24h": 0,
   "examples": [
@@ -142,12 +142,12 @@
     "url": "https://www.twitch.tv/puffthemarshmallow/clip/CrypticDignifiedBorkSwiftRage-MFlKYDCLmqQengVw"
    }
   ],
-  "trend": 0.53
+  "trend": 0.7
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 6,
-  "previous_24h": 13,
+  "last_24h": 7,
+  "previous_24h": 12,
   "news_24h": 1,
   "examples": [
    {
@@ -167,11 +167,11 @@
     "url": "https://www.twitch.tv/agbin3r/clip/ArtsySpineyPineappleJKanStyle-NdaxrCeXxb0SvVmP"
    },
    {
-    "title": "Tiktok: quangarage, GTA 6 Secret Cars And Gun Locations! Exploring Leonida, Scuf Partner! !sub !scuf",
-    "url": "https://kick.com/xlie"
+    "title": "😱 蘭托礁島血腥實錄 Part2 💀",
+    "url": "https://www.twitch.tv/luckykira/clip/ExpensiveAbnegatePartridgeMikeHogu-fqXjmfcJC7UtWYdd"
    }
   ],
-  "trend": 0.5
+  "trend": 0.62
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
@@ -188,13 +188,17 @@
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 3,
+  "last_24h": 4,
   "previous_24h": 4,
   "news_24h": 3,
   "examples": [
    {
     "title": "˚ ༘`⊹🎄 Grand Thong Arthur is...trying to be festive?🎄 TY @rockstargames for gifting GTA VI! ‧₊⭑ !pp !slap !tip",
     "url": "https://www.twitch.tv/elysa/clip/ModernSweetPorcupineDxAbomb-eAquupsWp_1SjrKk"
+   },
+   {
+    "title": "Queen stops an Armed Robbery and collects her reward.",
+    "url": "https://www.twitch.tv/queenchanleen/clip/CuriousFrigidBaguetteYouWHY-WExSEIJvciS56SOr"
    },
    {
     "title": "LAST STREAM BEFORE XMAS 🎄 GET IN HERE   | KICK PARTNER | !discord !tts !blerp !yt !code",
@@ -205,11 +209,11 @@
     "url": "https://kick.com/deeu2fly"
    }
   ],
-  "trend": 0.8
+  "trend": 1.0
  },
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 9,
+  "last_24h": 11,
   "previous_24h": 21,
   "news_24h": 0,
   "examples": [
@@ -234,7 +238,7 @@
     "url": "https://www.twitch.tv/kandicabri/clip/ZealousDirtyWasabiLitFam-8R_J3Q23YdZAJwWs"
    }
   ],
-  "trend": 0.45
+  "trend": 0.55
  },
  "english_vehicles": {
   "pillar": "RACING & VEHICLES",
@@ -267,8 +271,8 @@
  },
  "english_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 13,
-  "previous_24h": 12,
+  "last_24h": 14,
+  "previous_24h": 10,
   "news_24h": 12,
   "examples": [
    {
@@ -292,7 +296,7 @@
     "url": "https://www.twitch.tv/yann/clip/BraveSuaveParrotMrDestructoid-oHcWyKwKHymG28zh"
    }
   ],
-  "trend": 1.08
+  "trend": 1.36
  },
  "english_life": {
   "pillar": "LEONIDA LIFE & DETAILS",
