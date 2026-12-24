@@ -22,7 +22,7 @@ concurrency:
 jobs:
   ops:
     runs-on: ubuntu-latest
-    timeout-minutes: ${{ github.event.schedule == '30 5 * * *' && 170 || 60 }}
+    timeout-minutes: ${{ (github.event.schedule == '30 5 * * *' || github.event.inputs.job == 'daily') && 170 || 60 }}
     steps:
       - uses: actions/checkout@v4
         with:
