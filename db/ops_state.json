@@ -2,7 +2,7 @@
  "jobs": {
   "approvals": {
    "failures": 0,
-   "last_ok": "2026-12-24T19:06:16+00:00",
+   "last_ok": "2026-12-24T20:02:19+00:00",
    "result": "no new decision",
    "error": null
   },
@@ -14,14 +14,14 @@
   },
   "calendar": {
    "failures": 0,
-   "last_ok": "2026-12-24T19:10:06+00:00",
+   "last_ok": "2026-12-24T20:05:09+00:00",
    "result": "youtube 7/7 today | tiktok 13/7 today",
    "error": null
   },
   "analytics_collect": {
    "failures": 0,
-   "last_ok": "2026-12-24T19:10:09+00:00",
-   "result": "92 YouTube readings; 21 new retention readings (TikTok needs a CSV import)",
+   "last_ok": "2026-12-24T20:05:12+00:00",
+   "result": "92 YouTube readings; 22 new retention readings (TikTok needs a CSV import)",
    "error": null
   },
   "analytics_report": {
@@ -32,26 +32,26 @@
   },
   "reviews": {
    "failures": 0,
-   "last_ok": "2026-12-24T19:10:06+00:00",
-   "result": "24 verdicts recorded, 0 refused",
+   "last_ok": "2026-12-24T20:05:09+00:00",
+   "result": "no new verdict",
    "error": null
   },
   "post_buffer": {
-   "failures": 16,
+   "failures": 17,
    "last_ok": "2026-12-24T01:23:36+00:00",
    "result": "failed",
-   "error": "Buffer rate limit reached (30d window, opens again in 91.0 h)"
+   "error": "Buffer rate limit reached (30d window, opens again in 90.1 h)"
   },
   "verify_youtube": {
    "failures": 0,
-   "last_ok": "2026-12-24T19:10:07+00:00",
+   "last_ok": "2026-12-24T20:05:09+00:00",
    "result": "nothing to verify",
    "error": null
   },
   "monitor": {
    "failures": 0,
-   "last_ok": "2026-12-24T19:10:11+00:00",
-   "result": "6 checks; alerts: none; unexpected state changes: 0",
+   "last_ok": "2026-12-24T20:05:13+00:00",
+   "result": "6 checks; alerts: ['vidéo 88 tiktok : non publiée à 3h']; unexpected state changes: 0",
    "error": null
   },
   "music_trends": {
@@ -71,39 +71,41 @@
   "radar.yml": {
    "name": "Discovery radar",
    "health": "ok",
-   "age_h": 0.9,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51641718683"
+   "age_h": 0.7,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51652444162"
   },
   "engine.yml": {
    "name": "Ingest and analysis",
    "health": "ok",
-   "age_h": 0.4,
+   "age_h": 1.3,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51646833656"
   },
   "backup.yml": {
    "name": "Database backup",
    "health": "ok",
-   "age_h": 15.3,
+   "age_h": 16.2,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51504434812"
   },
   "post.yml": {
    "name": "Publisher",
    "health": "ok",
    "age_h": 0.4,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51646439618"
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51655120785"
   },
   "telegram.yml": {
    "name": "Telegram approvals",
    "health": "ok",
-   "age_h": 0.8,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51642646724"
+   "age_h": 0.1,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51651450381"
   }
  },
  "alerts": [
-  "Job post_buffer: Buffer rate limit reached (30d window, opens again in 91.0 h)",
+  "Job post_buffer: Buffer rate limit reached (30d window, opens again in 90.1 h)",
   "Not confirmed public: vci-20261222-chute on tiktok",
   "Not confirmed public: vci-20261222-voiture on tiktok",
+  "Not confirmed public: vci-20261223-jetski on tiktok",
   "Not confirmed public: vci-20261223-pneu on tiktok",
-  "Not confirmed public: vci-20261223-police on tiktok"
+  "Not confirmed public: vci-20261223-police on tiktok",
+  "Not confirmed public: vci-20261224-110013 on tiktok"
  ]
 }
