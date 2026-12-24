@@ -17519,5 +17519,151 @@
    "fight_or_crime": true
   },
   "by": "Cloud Claude review 2026-12-23"
+ },
+ "VCI-01412b1f9d": {
+  "verdict": "reject",
+  "reason": "Course sur des conteneurs, pas d'événement net.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-9f894f9204": {
+  "verdict": "reject",
+  "reason": "Conduite de nuit sans événement lisible, mort sans setup clair.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-749476282b": {
+  "verdict": "reject",
+  "reason": "Chute de grue probable mais résolution trop faible, fenêtre incertaine, score sous 8.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-44046bc991": {
+  "verdict": "reject",
+  "reason": "Écran de carte, pas de moment de jeu.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-6e40262b66": {
+  "verdict": "reject",
+  "reason": "Moto sur autoroute puis piéton à terre, impact peu lisible, violence sur personne possible.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-aa325c6d00": {
+  "verdict": "reject",
+  "reason": "Cinématique d'histoire.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-12f265191e": {
+  "verdict": "reject",
+  "reason": "Escalier sombre avec arme, rien de net.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-35d83e6d75": {
+  "verdict": "reject",
+  "reason": "Suites d'un accident, pas de payoff, violence sur personnes.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-96ce911591": {
+  "verdict": "reject",
+  "reason": "Conduite en ville avec dialogues PNJ, aucun événement net.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-f69cfe57b9": {
+  "verdict": "keep",
+  "action_fr": "Un biplan rose part en vrille au-dessus d'un parc et finit dans un arbre.",
+  "hooks_fr": [
+   "LE BIPLAN ROSE VA OÙ ?",
+   "L'ARBRE OU LE BIPLAN : QUI GAGNE ?",
+   "ÇA FINIT COMMENT CE VOL ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   10.5,
+   20.5
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "game",
+  "focus_x": 0.5,
+  "impact_s": 18.5,
+  "title_fr": "Un biplan en vrille s'écrase dans un arbre",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-159ff64886": {
+  "verdict": "reject",
+  "reason": "Dialogue PNJ dans un hall, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-42c7cac249": {
+  "verdict": "reject",
+  "reason": "Trottinette et téléphone, rien de marquant.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-7792e59fe4": {
+  "verdict": "reject",
+  "reason": "Trop court et sans événement.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-72e0f10470": {
+  "verdict": "reject",
+  "reason": "Exploration de ruines sans événement.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-177e41e546": {
+  "verdict": "reject",
+  "reason": "Braquage de banque, armes et crime, pas de payoff net.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-d4b49b839a": {
+  "verdict": "reject",
+  "reason": "Course de pick-up sans incident clair.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-7ba76d84a5": {
+  "verdict": "reject",
+  "reason": "Moto de nuit, trop sombre, événement illisible.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-4a42abb703": {
+  "verdict": "reject",
+  "reason": "Scooter et téléphone, événement peu lisible.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-fd38379516": {
+  "verdict": "reject",
+  "reason": "Cinématique d'histoire.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-f17ba297e6": {
+  "verdict": "reject",
+  "reason": "Avion au sol, rien de net.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-039625b0b5": {
+  "verdict": "reject",
+  "reason": "Voiturette dans l'eau, événement mineur.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-9ef611029f": {
+  "verdict": "reject",
+  "reason": "Boîte de nuit, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-f75ddbf843": {
+  "verdict": "reject",
+  "reason": "Moto sur piste, chute mineure.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-5b0104bc10": {
+  "verdict": "reject",
+  "reason": "Cinématique d'histoire et menus.",
+  "by": "Cloud Claude review 2026-12-24"
  }
 }

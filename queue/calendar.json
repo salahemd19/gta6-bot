@@ -1,72 +1,10 @@
 {
- "generated": "2026-12-23T23:54+00:00",
+ "generated": "2026-12-24T01:23+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
   "youtube": {
    "days": [
-    {
-     "date": "2026-12-23",
-     "cap": 7,
-     "slots": [
-      {
-       "local": "12:20",
-       "utc": "2026-12-23T12:20+00:00",
-       "window": "fixed",
-       "id": "vci-20261223-motard",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Un motard est projeté par-dessus une grille"
-      },
-      {
-       "local": "13:05",
-       "utc": "2026-12-23T13:05+00:00",
-       "window": "fixed",
-       "id": "vci-20261223-rails",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Une voiture tombe d'un pont levant dans l'eau [60FPS]"
-      },
-      {
-       "local": "16:30",
-       "utc": "2026-12-23T16:30+00:00",
-       "window": "fixed",
-       "id": "vci-20261223-trains",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Une voiture est écrasée par un train sur les rails [60FPS]"
-      },
-      {
-       "local": "18:55",
-       "utc": "2026-12-23T18:55+00:00",
-       "window": "fixed",
-       "id": "vci-20261223-rampe",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Une voiture se retourne après une rampe [60FPS]"
-      },
-      {
-       "local": "19:45",
-       "utc": "2026-12-23T19:45+00:00",
-       "window": "fixed",
-       "id": "vci-20261223-police",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Une voiture en fuite prend feu et explose"
-      },
-      {
-       "local": "20:40",
-       "utc": "2026-12-23T20:40+00:00",
-       "window": "fixed",
-       "id": "vci-20261223-pneu",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Une décapotable atterrit sur un toit avec un pneu géant [60FPS]"
-      },
-      {
-       "local": "21:30",
-       "utc": "2026-12-23T21:30+00:00",
-       "window": "fixed",
-       "id": "vci-20261223-jetski",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Un jet-ski percute un yacht en pleine mer [60FPS]"
-      }
-     ]
-    },
     {
      "date": "2026-12-24",
      "cap": 7,
@@ -190,69 +128,77 @@
        "title": null
       }
      ]
-    }
-   ],
-   "target": 49,
-   "cap": 7,
-   "filled_today": 7,
-   "empty_next_days": 14
-  },
-  "tiktok": {
-   "days": [
+    },
     {
-     "date": "2026-12-23",
+     "date": "2026-12-26",
      "cap": 7,
      "slots": [
       {
        "local": "12:20",
-       "utc": "2026-12-23T12:20+00:00",
-       "window": "fixed",
-       "id": "vci-20261223-rails",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Une voiture tombe d'un pont levant dans l'eau [60FPS]"
+       "utc": "2026-12-26T12:20+00:00",
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
       },
       {
-       "local": "13:20",
-       "utc": "2026-12-23T13:20+00:00",
-       "window": "fixed",
-       "id": "vci-20261223-trains",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Une voiture est écrasée par un train sur les rails [60FPS]"
+       "local": "13:05",
+       "utc": "2026-12-26T13:05+00:00",
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
       },
       {
        "local": "16:30",
-       "utc": "2026-12-23T16:30+00:00",
-       "window": "fixed",
-       "id": "vci-20261223-rampe",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Une voiture se retourne après une rampe [60FPS]"
+       "utc": "2026-12-26T16:30+00:00",
+       "window": "afternoon",
+       "id": null,
+       "status": "empty",
+       "title": null
       },
       {
        "local": "18:55",
-       "utc": "2026-12-23T18:55+00:00",
-       "window": "fixed",
-       "id": "vci-20261223-police",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Une voiture en fuite prend feu et explose"
+       "utc": "2026-12-26T18:55+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
       },
       {
-       "local": "19:55",
-       "utc": "2026-12-23T19:55+00:00",
-       "window": "fixed",
-       "id": "vci-20261223-pneu",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Une décapotable atterrit sur un toit avec un pneu géant [60FPS]"
+       "local": "19:45",
+       "utc": "2026-12-26T19:45+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
       },
       {
-       "local": "20:55",
-       "utc": "2026-12-23T20:55+00:00",
-       "window": "fixed",
-       "id": "vci-20261223-jetski",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Un jet-ski percute un yacht en pleine mer [60FPS]"
+       "local": "20:40",
+       "utc": "2026-12-26T20:40+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "21:30",
+       "utc": "2026-12-26T21:30+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
       }
      ]
-    },
+    }
+   ],
+   "target": 49,
+   "cap": 7,
+   "filled_today": 0,
+   "empty_next_days": 21
+  },
+  "tiktok": {
+   "days": [
     {
      "date": "2026-12-24",
      "cap": 7,
@@ -376,12 +322,74 @@
        "title": null
       }
      ]
+    },
+    {
+     "date": "2026-12-26",
+     "cap": 7,
+     "slots": [
+      {
+       "local": "12:20",
+       "utc": "2026-12-26T12:20+00:00",
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "13:20",
+       "utc": "2026-12-26T13:20+00:00",
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "16:30",
+       "utc": "2026-12-26T16:30+00:00",
+       "window": "afternoon",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "18:55",
+       "utc": "2026-12-26T18:55+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "19:55",
+       "utc": "2026-12-26T19:55+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "20:55",
+       "utc": "2026-12-26T20:55+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "21:55",
+       "utc": "2026-12-26T21:55+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      }
+     ]
     }
    ],
    "target": 49,
    "cap": 7,
-   "filled_today": 6,
-   "empty_next_days": 14
+   "filled_today": 0,
+   "empty_next_days": 21
   }
  },
  "blocked": [
