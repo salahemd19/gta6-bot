@@ -1,9 +1,9 @@
 {
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 13,
-  "previous_24h": 11,
-  "news_24h": 14,
+  "last_24h": 14,
+  "previous_24h": 10,
+  "news_24h": 13,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
@@ -26,7 +26,7 @@
     "url": "https://www.twitch.tv/yann/clip/TardyFaithfulStingrayDBstyle-WpnWsUiHuH_BgZlW"
    }
   ],
-  "trend": 1.17
+  "trend": 1.36
  },
  "races": {
   "pillar": "RACING & VEHICLES",
@@ -76,14 +76,10 @@
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
-  "last_24h": 9,
-  "previous_24h": 12,
+  "last_24h": 8,
+  "previous_24h": 13,
   "news_24h": 1,
   "examples": [
-   {
-    "title": "🦩On cherche les magasines ! Toujours pas fini le jeu… On valide des défis pour le PLATINE ! 💎 !miami",
-    "url": "https://www.twitch.tv/sackzi/clip/PeacefulClearOtterNotATK-FKosUEKULXmHyyD8"
-   },
    {
     "title": "📖On cherche les magasines ! Toujours pas fini le jeu… On valide des défis pour le PLATINE ! 💎 !miami",
     "url": "https://www.twitch.tv/sackzi/clip/CleverSnappyBoarDogFace-K2DpWjxyUSlig339"
@@ -99,14 +95,18 @@
    {
     "title": "🏆 ▬ DE RETOUR !!!! ▬ 🌐!site ❄️ !winterrush 🏖️!gta6",
     "url": "https://www.twitch.tv/d4ws7n/clip/GenerousSteamyDinosaurDatSheffy-eJFgtaXRG_5dmTSr"
+   },
+   {
+    "title": "🏆 ▬ DE RETOUR !!!! ▬ 🌐!site ❄️ !winterrush 🏖️!gta6",
+    "url": "https://www.twitch.tv/d4ws7n/clip/BelovedIgnorantSoybeanBabyRage-SoPmfpL9JfQLHDc0"
    }
   ],
-  "trend": 0.77
+  "trend": 0.64
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
   "last_24h": 13,
-  "previous_24h": 40,
+  "previous_24h": 38,
   "news_24h": 0,
   "examples": [
    {
@@ -130,7 +130,7 @@
     "url": "https://www.twitch.tv/primatepaige/clip/InexpensivePricklyMageAMPEnergy-7tJjdhsmyLf2PcFq"
    }
   ],
-  "trend": 0.34
+  "trend": 0.36
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
@@ -182,7 +182,7 @@
   "pillar": "CHEATS, TIPS & MONEY",
   "last_24h": 9,
   "previous_24h": 6,
-  "news_24h": 3,
+  "news_24h": 2,
   "examples": [
    {
     "title": "˚ ༘`⊹🎄 Grand Thong Arthur is...trying to be festive?🎄 TY @rockstargames for gifting GTA VI! ‧₊⭑ !pp !slap !tip",
@@ -210,7 +210,7 @@
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
   "last_24h": 14,
-  "previous_24h": 24,
+  "previous_24h": 23,
   "news_24h": 0,
   "examples": [
    {
@@ -234,7 +234,7 @@
     "url": "https://www.twitch.tv/kandicabri/clip/CautiousSpotlessGullWutFace-dGzjfBiACyarNNpM"
    }
   ],
-  "trend": 0.6
+  "trend": 0.62
  },
  "english_vehicles": {
   "pillar": "RACING & VEHICLES",
@@ -267,9 +267,9 @@
  },
  "english_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 12,
-  "previous_24h": 11,
-  "news_24h": 13,
+  "last_24h": 13,
+  "previous_24h": 10,
+  "news_24h": 12,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
@@ -292,7 +292,7 @@
     "url": "https://www.twitch.tv/yann/clip/TardyFaithfulStingrayDBstyle-WpnWsUiHuH_BgZlW"
    }
   ],
-  "trend": 1.08
+  "trend": 1.27
  },
  "english_life": {
   "pillar": "LEONIDA LIFE & DETAILS",
