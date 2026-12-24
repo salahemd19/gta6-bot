@@ -1,9 +1,9 @@
 {
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 12,
+  "last_24h": 13,
   "previous_24h": 13,
-  "news_24h": 13,
+  "news_24h": 12,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
@@ -26,11 +26,11 @@
     "url": "https://www.twitch.tv/yann/clip/BraveSuaveParrotMrDestructoid-oHcWyKwKHymG28zh"
    }
   ],
-  "trend": 0.93
+  "trend": 1.0
  },
  "races": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 2,
+  "last_24h": 3,
   "previous_24h": 5,
   "news_24h": 0,
   "examples": [
@@ -41,14 +41,18 @@
    {
     "title": "DAY 2 OF GTAVI THEN SLOTS TONIGHT !ROO !PACK !RACE",
     "url": "https://kick.com/clubchedda"
+   },
+   {
+    "title": "Drifting A Helicopter Gone Wrong",
+    "url": "https://www.twitch.tv/nolzwanted/clip/ExcitedLuckyMushroomUnSane-ON-_aiFo1CRfQOqK"
    }
   ],
-  "trend": 0.5
+  "trend": 0.67
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 6,
-  "previous_24h": 15,
+  "last_24h": 7,
+  "previous_24h": 14,
   "news_24h": 3,
   "examples": [
    {
@@ -72,7 +76,7 @@
     "url": "https://www.twitch.tv/edybot/clip/BloodyDirtyPotMikeHogu-uIZll2DWhwRpglEh"
    }
   ],
-  "trend": 0.44
+  "trend": 0.53
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
@@ -105,17 +109,13 @@
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 20,
-  "previous_24h": 23,
+  "last_24h": 19,
+  "previous_24h": 25,
   "news_24h": 0,
   "examples": [
    {
     "title": "These crash cams are funny",
     "url": "https://kick.com/levelup-ruben/clips/clip_01M8C2Q4CWYQPMQJ4ZW2ZHPP2R"
-   },
-   {
-    "title": "i have a bad idea 😂",
-    "url": "https://www.twitch.tv/dizzykitten/clip/AlluringDarkSalamanderBudStar-2L3f8AgVP9iNqEvf"
    },
    {
     "title": "wtf 😆😆😆",
@@ -128,23 +128,23 @@
    {
     "title": "Perfect landing 😂",
     "url": "https://www.twitch.tv/teawithmandy/clip/HonorableTangibleWaterCurseLit-7fBQ5K1YdKgKrLT2"
+   },
+   {
+    "title": "Vinny Shoots A Bucket Of Chicken and Fails The Mission",
+    "url": "https://www.twitch.tv/vinesauce/clip/WittyObeseKuduBloodTrail-AagJXM7-_-uSNHkc"
    }
   ],
-  "trend": 0.88
+  "trend": 0.77
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 12,
-  "previous_24h": 8,
+  "last_24h": 10,
+  "previous_24h": 10,
   "news_24h": 1,
   "examples": [
    {
     "title": "Emily reacts to Lucia in bed",
     "url": "https://www.twitch.tv/extraemily/clip/CloudyHonestParrotRiPepperonis-XnXFKL-G4Xtu7eAz"
-   },
-   {
-    "title": "omg",
-    "url": "https://www.twitch.tv/zwebackhd/clip/AffluentResoluteZebraFunRun-oZWltsq5AZTSADVX"
    },
    {
     "title": "🔴 [FR/ENG] 😱 QUOI? 🚨 MARDI CHEF BANDIT 💸 GTA 6 🌴 CHAPITRE 3 💀 |❗SUB ❗Discord ❗Socials",
@@ -157,14 +157,18 @@
    {
     "title": "🔴 [FR/ENG] 😱 QUOI? 🚨 MARDI CHEF BANDIT 💸 GTA 6 🌴 CHAPITRE 3 💀 |❗SUB ❗Discord ❗Socials",
     "url": "https://www.twitch.tv/standingwaltz/clip/UnsightlyEndearingDotterelWutFace-BEjIKFXUl56VtFmM"
+   },
+   {
+    "title": "🔴 [FR/ENG] 😱 QUOI? 🚨 MARDI CHEF BANDIT 💸 GTA 6 🌴 CHAPITRE 3 💀 |❗SUB ❗Discord ❗Socials",
+    "url": "https://www.twitch.tv/standingwaltz/clip/PowerfulCreativeIguanaNerfBlueBlaster-qCdqch6fQkDqS8sn"
    }
   ],
-  "trend": 1.44
+  "trend": 1.0
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
   "last_24h": 1,
-  "previous_24h": 7,
+  "previous_24h": 6,
   "news_24h": 2,
   "examples": [
    {
@@ -172,11 +176,11 @@
     "url": "https://kick.com/rdjohanx/clips/clip_01M8C2APVZW9E7ABRK4PD819X3"
    }
   ],
-  "trend": 0.25
+  "trend": 0.29
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 3,
+  "last_24h": 2,
   "previous_24h": 4,
   "news_24h": 3,
   "examples": [
@@ -185,20 +189,16 @@
     "url": "https://www.twitch.tv/elysa/clip/ModernSweetPorcupineDxAbomb-eAquupsWp_1SjrKk"
    },
    {
-    "title": "Sign Up Under Code kingviolence On Roobet.",
-    "url": "https://kick.com/king_violence"
-   },
-   {
     "title": "LAST STREAM BEFORE XMAS 🎄 GET IN HERE   | KICK PARTNER | !discord !tts !blerp !yt !code",
     "url": "https://kick.com/vivstreams"
    }
   ],
-  "trend": 0.8
+  "trend": 0.6
  },
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 14,
-  "previous_24h": 16,
+  "last_24h": 8,
+  "previous_24h": 20,
   "news_24h": 0,
   "examples": [
    {
@@ -206,27 +206,27 @@
     "url": "https://kick.com/levelup-ruben/clips/clip_01M8C2Q4CWYQPMQJ4ZW2ZHPP2R"
    },
    {
-    "title": "GTA 6 CHAOS AND GIRLY ADVENTURES 🌴💕🌺 sponsored by !razer #AD",
-    "url": "https://www.twitch.tv/carmen/clip/PerfectFragileDillEleGiggle-97Ipbiy1eQSZsVAy"
-   },
-   {
-    "title": "LAST STREAM OF 2026🔴STUNT JUMPS🔴LETS GET THIS PLATINUM 🔴NEW YOUTUBE VIDEOS OUT!🔴!more !socials",
-    "url": "https://www.twitch.tv/swiddynz/clip/WanderingTiredPoxYee-JezML5zwFH1wUY2C"
-   },
-   {
     "title": "yaya crash more!!",
     "url": "https://www.twitch.tv/banthony/clip/LivelyKawaiiTurtleLitFam-B9rW1PmU3-EY-VD4"
    },
    {
-    "title": "GTA Crash",
-    "url": "https://www.twitch.tv/shecarry/clip/SaltyFurrySnailKappaRoss-Iz-R5Nck_E3_2n3d"
+    "title": "✨ITS TIME FOR CHAOS IN GTA6✨ | !discord !insta !yt",
+    "url": "https://www.twitch.tv/salmmus/clip/VastDeafLEDGivePLZ-fpucwhueDOt6AMF6"
+   },
+   {
+    "title": "body stunt toujours plus long",
+    "url": "https://www.twitch.tv/kandicabri/clip/SpookySillySnoodCopyThis-UQc9EzwhOsd9ZgDn"
+   },
+   {
+    "title": "stunt en buvant de l'eau",
+    "url": "https://www.twitch.tv/kandicabri/clip/ZealousDirtyWasabiLitFam-8R_J3Q23YdZAJwWs"
    }
   ],
-  "trend": 0.88
+  "trend": 0.43
  },
  "english_vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 3,
+  "last_24h": 4,
   "previous_24h": 0,
   "news_24h": 0,
   "examples": [
@@ -241,15 +241,19 @@
    {
     "title": "Helicoptero que perigo",
     "url": "https://www.twitch.tv/tvgnobrega/clip/SucculentTalentedMartenTooSpicy-fcv3pFMNaKCg1d3f"
+   },
+   {
+    "title": "Drifting A Helicopter Gone Wrong",
+    "url": "https://www.twitch.tv/nolzwanted/clip/ExcitedLuckyMushroomUnSane-ON-_aiFo1CRfQOqK"
    }
   ],
-  "trend": 4.0
+  "trend": 5.0
  },
  "english_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 11,
+  "last_24h": 12,
   "previous_24h": 13,
-  "news_24h": 12,
+  "news_24h": 11,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
@@ -272,7 +276,7 @@
     "url": "https://www.twitch.tv/yann/clip/BraveSuaveParrotMrDestructoid-oHcWyKwKHymG28zh"
    }
   ],
-  "trend": 0.86
+  "trend": 0.93
  },
  "english_life": {
   "pillar": "LEONIDA LIFE & DETAILS",
