@@ -18343,5 +18343,151 @@
   "verdict": "reject",
   "reason": "aucun événement d'au moins 8/10 visible avec setup et payoff dans une fenêtre continue (conduite/vol sans incident, scène de menu, mort, cutscene, webcam, ou événement mineur ou incertain)",
   "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-278efe509f": {
+  "verdict": "reject",
+  "reason": "mission/dialogue avec arme braquée, crash seulement en fin, événement trop faible",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-49070f5c00": {
+  "verdict": "reject",
+  "reason": "cinématique histoire avec gore",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-0e0fada2c5": {
+  "verdict": "reject",
+  "reason": "marche, téléphone et carte, aucun événement",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-a2ed9d3037": {
+  "verdict": "reject",
+  "reason": "petit accrochage sans suite, événement mineur",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-3676cde190": {
+  "verdict": "reject",
+  "reason": "scène de mission histoire, rien de marquant",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-677e01e686": {
+  "verdict": "reject",
+  "reason": "chute de moto sur glissière, événement clair mais fenêtre incertaine, score 7 < 8",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-554810eb67": {
+  "verdict": "reject",
+  "reason": "vue nocturne de bijouterie, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-8d2f1e6ec9": {
+  "verdict": "reject",
+  "reason": "scène dans un bus, événement peu lisible",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-7964e98730": {
+  "verdict": "reject",
+  "reason": "explosion de pick-up mais clip de 6,9 s, trop court pour 8 s",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-027e55606f": {
+  "verdict": "reject",
+  "reason": "vol en avion sur la ville, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-d3986c1d55": {
+  "verdict": "reject",
+  "reason": "fusillade avec la police et écran MORTE, armes et violence",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-cd0f828a2b": {
+  "verdict": "reject",
+  "reason": "conduite sans incident",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-7ab71236a7": {
+  "verdict": "reject",
+  "reason": "cinématique histoire",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-83b1bcaf0a": {
+  "verdict": "reject",
+  "reason": "cinématique histoire",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-8e0a39bee9": {
+  "verdict": "reject",
+  "reason": "marche et exploration, aucun événement",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-f9fe701e81": {
+  "verdict": "reject",
+  "reason": "conduite à moto avec téléphone, aucun événement",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-533d0d26cc": {
+  "verdict": "reject",
+  "reason": "conduite de nuit sans incident",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-42fa9f7277": {
+  "verdict": "reject",
+  "reason": "conduite de nuit sans incident",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-94c6fca51b": {
+  "verdict": "reject",
+  "reason": "cinématique histoire",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-447feca110": {
+  "verdict": "reject",
+  "reason": "cinématique histoire",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-90ebdced66": {
+  "verdict": "reject",
+  "reason": "cinématique avec nudité",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-e6b980d4f0": {
+  "verdict": "reject",
+  "reason": "scène de lit avec nudité, cinématique",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-9d2ab4ba82": {
+  "verdict": "reject",
+  "reason": "fusillade et écran MORT, armes et violence",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-b933f78a89": {
+  "verdict": "keep",
+  "action_fr": "Un pilote de quad est éjecté et enchaîne un salto en l'air près d'un pick-up rouge.",
+  "hooks_fr": [
+   "LE QUAD A FAIT QUOI AU PILOTE ?",
+   "CE SALTO PRÈS DU PICK-UP, RÉUSSI ?",
+   "QUAD OU PICK-UP : QUI GAGNE ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   3.0,
+   12.0
+  ],
+  "clean": false,
+  "captions": true,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 6.0,
+  "title_fr": "Un pilote de quad fait un salto en l'air",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-24"
  }
 }
