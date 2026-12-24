@@ -17665,5 +17665,151 @@
   "verdict": "reject",
   "reason": "Cinématique d'histoire et menus.",
   "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-cf44b5c554": {
+  "verdict": "reject",
+  "reason": "Ascenseur et couloir, aucun événement.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-41ca27eb9c": {
+  "verdict": "reject",
+  "reason": "Moto sur route sans incident net.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-be2f277f68": {
+  "verdict": "reject",
+  "reason": "Chute de vélo confuse, événement mineur, personne au sol.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-0d2c3c169f": {
+  "verdict": "reject",
+  "reason": "Vol de voiture confus, payoff peu clair.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-a853ce01d4": {
+  "verdict": "reject",
+  "reason": "Crash suivi de mort à l'écran, rendu sombre et confus.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-cbaffe356a": {
+  "verdict": "reject",
+  "reason": "Marche vers l'avion, événement trop tardif et mineur.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-52ab839936": {
+  "verdict": "reject",
+  "reason": "Pas d'événement lisible, menu téléphone et scène confuse.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-f2e3b5cb4a": {
+  "verdict": "reject",
+  "reason": "Course à pied et voiture de police sans payoff.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-cd546bcf08": {
+  "verdict": "reject",
+  "reason": "Salon de coiffure, exploration sans événement.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-a0bfe86055": {
+  "verdict": "reject",
+  "reason": "Bateau puis écran de mort, pas de moment net.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-d79066aafd": {
+  "verdict": "reject",
+  "reason": "Menu téléphone puis course sur autoroute, rien de net.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-7dfff9a775": {
+  "verdict": "reject",
+  "reason": "Chute de moto brève puis marche, événement mineur.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-ff440c53c2": {
+  "verdict": "reject",
+  "reason": "Scène de mission dans un avion, combat confus.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-e9209c7417": {
+  "verdict": "reject",
+  "reason": "Vol de voiture confus, événement mineur.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-fd6ac6f8c9": {
+  "verdict": "reject",
+  "reason": "Mission avec véhicules militaires et armes, confus.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-4aa28225f5": {
+  "verdict": "reject",
+  "reason": "Pêche et menus, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-627186169b": {
+  "verdict": "reject",
+  "reason": "Tracteur et personne au sol, violence sur personne.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-8e1cc3cc58": {
+  "verdict": "reject",
+  "reason": "Bagarre entre personnages, violence sur personne.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-164a55aee8": {
+  "verdict": "reject",
+  "reason": "Course de nuit, accident mineur sans payoff clair.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-ff189196d9": {
+  "verdict": "reject",
+  "reason": "Sniper et armes, pas d'événement net.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-fa42388e3c": {
+  "verdict": "reject",
+  "reason": "Fusillade et vol de voiture confus, armes.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-f510709a95": {
+  "verdict": "reject",
+  "reason": "Salle de sport, exploration sans événement.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-a465d785e0": {
+  "verdict": "reject",
+  "reason": "Chute très courte puis écran de mort, événement mineur.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-eaca891d97": {
+  "verdict": "keep",
+  "action_fr": "La motarde percute une voiture à l'angle d'une rue et est projetée dans les airs.",
+  "hooks_fr": [
+   "LA MOTO A FAIT QUOI ?",
+   "LA BLONDE ET LA BMW : QUI GAGNE ?",
+   "LE CARREFOUR A TOUT CHANGÉ ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   8.5,
+   17.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 12.0,
+  "title_fr": "Une motarde percute une voiture et vole dans les airs",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-24"
  }
 }
