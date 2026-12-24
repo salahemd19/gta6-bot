@@ -34,8 +34,9 @@ class Sandbox(unittest.TestCase):
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
         d = Path(tmp.name)
-        self.keep(P, "MANIFEST", "CALENDAR", "HISTORY", "ERRORS", "cfg")
-        P.MANIFEST, P.CALENDAR, P.HISTORY, P.ERRORS = (d / n for n in ("m.json", "c.json", "h.jsonl", "e.jsonl"))
+        self.keep(P, "MANIFEST", "CALENDAR", "HISTORY", "ERRORS", "LIMITS", "cfg")
+        P.MANIFEST, P.CALENDAR, P.HISTORY, P.ERRORS, P.LIMITS = (d / n for n in ("m.json", "c.json", "h.jsonl", "e.jsonl",
+                                                                                  "l.json"))
         real = P.cfg()
         P.cfg = lambda: {**real, "poster": "buffer"}
 
@@ -69,10 +70,15 @@ class Buffer(Sandbox):
         P.save(P.MANIFEST, [item(1), item(2, youtube="awaiting approval", tiktok="awaiting approval"),
                             item(3, music={"youtube": {"mode": "add in the YouTube Studio editor"}}),
                             item(4, rights="unverified")])
+        real = P.cfg()
+        P.cfg = lambda: {**real, "platform_sound": ["youtube"], "fallback_minutes": 10}  # pinned: the live config changes
         B.run(NOW)
         self.assertEqual(sorted(s["channelId"] for s in self.sent), ["T", "Y"])
         self.assertEqual(self.sent[0]["metadata"]["youtube"]["categoryId"], "20")
-        self.assertEqual(self.sent[0]["dueAt"], "2026-11-28T11:10:00.000Z")  # slot + fallback_minutes
+        self.assertEqual(self.sent[0]["dueAt"], "2026-11-28T11:10:00.000Z")  # slot + fallback_minutes (phone notification)
+        self.assertEqual(self.sent[0]["schedulingType"], "notification")
+        self.assertEqual(self.sent[1]["dueAt"], "2026-11-28T12:00:00.000Z")  # TikTok automatic: at the slot
+        self.assertEqual(self.sent[1]["schedulingType"], "automatic")
         self.assertTrue(self.get()["youtube"].startswith("scheduled"))
         B.run(NOW)
         self.assertEqual(len(self.sent), 2)
@@ -87,8 +93,19 @@ class Buffer(Sandbox):
     def test_full_queue_waits_without_using_a_retry(self):
         B.gql = lambda q, v=None: {"createPost": {"__typename": "LimitReachedError", "message": "full"}}
         P.save(P.MANIFEST, [item(1)])
-        self.assertIn("queue full", B.run(NOW))
+        self.assertIn("day cap reached", B.run(NOW))
         self.assertEqual((self.get()["youtube"], self.get()["tiktok"]), ("pending", "pending"))
+
+    def test_buffer_day_cap_is_learned_and_the_video_moves(self):
+        msg = "You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider s"
+        B.gql = lambda q, v=None: {"createPost": {"__typename": "LimitReachedError", "message": msg}}
+        P.save(P.MANIFEST, [item(1, tiktok="rejected by owner")])
+        out = B.run(NOW)
+        self.assertIn("youtube 1/day", out)
+        self.assertEqual(P.daily_cap("youtube"), 1)
+        self.assertNotIn("slot_youtube", self.get())  # the planner gives it a day with room
+        self.assertEqual(self.get()["youtube"], "pending")
+        self.assertEqual(P.plan(days=2, now=NOW)["platforms"]["youtube"]["cap"], 1)
 
     def test_refusal_is_recorded_for_retry(self):
         B.gql = lambda q, v=None: {"createPost": {"__typename": "InvalidInputError", "message": "bad"}}

@@ -71,6 +71,11 @@
   "monitor": {
    "retries": 2,
    "every_h": 0
+  },
+  "daily": {
+   "retries": 1,
+   "every_h": 0,
+   "on_request": true
   }
  },
  "alert_after_failures": 2

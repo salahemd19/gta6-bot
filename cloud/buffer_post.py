@@ -10,6 +10,7 @@ import argparse
 import datetime as dt
 import json
 import os
+import re
 import sys
 from pathlib import Path
 
@@ -110,9 +111,21 @@ def flag(item_id, platform, value):
     P.save(P.MANIFEST, items)
 
 
+def learn_limit(platform, message):
+    """Buffer's LimitReachedError is a PER-DAY cap for the channel ("the maximum number of posts YouTube allows in a
+    day (N)"), not a full queue: it was 2 on 30 Nov, 3 on 7 Dec and refused a 2nd YouTube post for 23 Dec. Keep N so the
+    planner stops giving that platform more slots per day than Buffer takes (publisher.daily_cap)."""
+    m = re.search(r"in a day \((\d+)\)", message)
+    rows = P.load(P.LIMITS, {})
+    rows[platform] = {"per_day": int(m.group(1)) if m else rows.get(platform, {}).get("per_day"),
+                      "at": dt.datetime.now(UTC).isoformat(timespec="seconds"), "message": message[:300]}
+    P.save(P.LIMITS, rows)
+    return rows[platform]["per_day"]
+
+
 def day_full(platform, slot):
     """The poster's daily limit, counted on the Paris day, whatever the calendar assigned earlier."""
-    limit = P.cfg().get("daily_limit", {}).get(platform)
+    limit = P.daily_cap(platform)
     if not limit:
         return False
     day = P.when(slot).astimezone(P.tz()).date()
@@ -139,8 +152,12 @@ def schedule(found, now):
         except (RuntimeError, requests.RequestException) as e:
             if not isinstance(e, requests.RequestException):
                 flag(item_id, p, None)  # Buffer answered with a refusal, so nothing was created
-            if "LimitReachedError" in str(e):  # queue full: not a failure, the video waits for a free place
-                full.add(p)
+            if "LimitReachedError" in str(e):  # Buffer's per-day cap for this channel: not a failure; the planner
+                full.add(p)                     # moves the video to a day with room on its next run
+                learn_limit(p, str(e))
+                items = P.load(P.MANIFEST, [])
+                next(i for i in items if i["id"] == item_id).pop(f"slot_{p}", None)
+                P.save(P.MANIFEST, items)
                 continue
             P.mark(item_id, p, "failed", error=str(e))
             failed.append(f"{item_id} {p}: {str(e)[:80]}")
@@ -211,10 +228,11 @@ def run(now=None):
     if P.load(P.ROOT / "config" / "overrides.json", {}).get("paused"):
         return f"paused; confirmed: {checked or 'nothing'}"
     sent, failed, full = schedule(found, now)
+    caps = ", ".join(f"{p} {P.daily_cap(p) or '?'}/day" for p in full)
     if failed:
         raise RuntimeError("; ".join(failed)[:300])
     missing = [p for p in P.PLATFORMS if p not in found]
-    return f"scheduled {sent or 'nothing'}; confirmed {checked or 'nothing'}" + (f"; channel missing: {missing}" if missing else "") + (f"; Buffer queue full for {full}, waiting" if full else "")
+    return f"scheduled {sent or 'nothing'}; confirmed {checked or 'nothing'}" + (f"; channel missing: {missing}" if missing else "") + (f"; Buffer day cap reached for {full} ({caps}), moved to another day" if full else "")
 
 
 def main():

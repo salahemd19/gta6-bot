@@ -69,10 +69,14 @@
  "platform_sound": [],
  "fallback_minutes": 10,
  "poster": "buffer",
+ "approval": "auto",
  "production": {
   "enabled": true,
   "min_clips": 3,
   "max_videos_per_run": 3,
+  "daily_videos": 7,
+  "max_waiting_per_pillar": 4,
+  "creative": true,
   "max_pillar_lead": 2,
   "format": "raw"
  }

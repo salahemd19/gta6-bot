@@ -23,6 +23,7 @@ MANIFEST = ROOT / "queue" / "manifest.json"
 CALENDAR = ROOT / "queue" / "calendar.json"
 HISTORY = ROOT / "db" / "publish_history.jsonl"
 ERRORS = ROOT / "db" / "publish_errors.jsonl"
+LIMITS = ROOT / "db" / "poster_limits.json"  # per-day caps the poster (Buffer) reported, see buffer_post.learn_limit
 PLATFORMS = ("youtube", "tiktok")
 RIGHTS = {"owned", "licensed", "permission_granted", "credited_third_party"}
 DONE = ("posted", "scheduled")
@@ -52,6 +53,15 @@ def append(f, row):
 
 def cfg():
     return load(CFG_F, {})
+
+
+def daily_cap(platform):
+    """Most posts per day for a platform: config daily_limit, or the cap Buffer reported in the last 7 days (lower one)."""
+    seen = load(LIMITS, {}).get(platform) or {}
+    fresh = (t := when(seen.get("at"))) and dt.datetime.now(UTC) - t < dt.timedelta(days=7)  # Buffer may raise it later
+    caps = [cfg().get("daily_limit", {}).get(platform), seen.get("per_day") if fresh else None]
+    caps = [int(c) for c in caps if c]
+    return min(caps) if caps else None
 
 
 def tz():
@@ -163,7 +173,7 @@ def plan(days=3, dry=False, now=None):
     cal = {"generated": now.isoformat(timespec="minutes"), "level": conf["level"], "timezone": conf["timezone"],
            "platforms": {}, "blocked": [], "waiting_approval": [], "missed": []}
     for p in PLATFORMS:
-        cap = min(conf["levels"][p][conf["level"]], conf.get("daily_limit", {}).get(p, 10**6))
+        cap = min(conf["levels"][p][conf["level"]], daily_cap(p) or 10**6)
         done = [i for i in items if kind(i.get(p)) in DONE]
         ready = []
         for i in items:
