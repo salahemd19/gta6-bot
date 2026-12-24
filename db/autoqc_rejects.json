@@ -1,0 +1,62 @@
+{
+ "VCI-8803f3d8f7": {
+  "at": "2026-12-24T10:45:53+00:00",
+  "id": "vci-20261224-104444",
+  "why": "edge_text: 3 frame(s) with text cut at the edge and steady on screen (4 cut boxes in all): 8.0s left 'sive me some effing '; 8.5s left 'sive me some effing '; 9.0s left 'sive me some effing '; letterbox: black bars held 2.00 s (worst 11% of the picture; limit 5% for 0.75 s)"
+ },
+ "VCI-2ea7ace8df": {
+  "at": "2026-12-24T10:47:35+00:00",
+  "id": "vci-20261224-104555",
+  "why": "edge_text: 4 frame(s) with text cut at the edge and steady on screen (4 cut boxes in all): 8.5s left 'Jason: Ouah. C'était'; 9.0s left 'Jason: Ouah. C'était'; 9.5s left 'Jason: Ouah. C'était'; 10.0s left 'Jason: Ouah. C'était'; letterbox: black bars held 0.75 s (worst 11% of the picture; limit 5% for 0.75 s)"
+ },
+ "VCI-e1801b6119": {
+  "at": "2026-12-24T10:48:50+00:00",
+  "id": "vci-20261224-104736",
+  "why": "letterbox: black bars held 1.25 s (worst 11% of the picture; limit 5% for 0.75 s)"
+ },
+ "VCI-edd61299e0": {
+  "at": "2026-12-24T10:52:01+00:00",
+  "id": "vci-20261224-105017",
+  "why": "edge_text: 2 frame(s) with text cut at the edge and steady on screen (2 cut boxes in all): 14.5s left 'Duvriers: Qu'est-ce '; 15.0s left 'Duvriers: Qu'est-ce '; letterbox: black bars held 5.25 s (worst 11% of the picture; limit 5% for 0.75 s)"
+ },
+ "VCI-2fb40a0a19": {
+  "at": "2026-12-24T10:55:29+00:00",
+  "id": "vci-20261224-105402",
+  "why": "edge_text: 5 frame(s) with text cut at the edge and steady on screen (5 cut boxes in all): 0.5s left 'Damien: Pendant quon'; 1.0s left 'Damien:Pendant qu'on'; 4.5s left 'itante: Tu peux pas '; 5.5s left 'itante: Tu peux pas '"
+ },
+ "VCI-cb88add28b": {
+  "at": "2026-12-24T10:56:50+00:00",
+  "id": "vci-20261224-105532",
+  "why": "edge_text: 18 frame(s) with text cut at the edge and steady on screen (18 cut boxes in all): 0.0s right 'Vicki: On recommence'; 0.5s right 'Vicki: On recommence'; 1.0s right 'Vicki: On recommence'; 1.5s right 'Vicki: On recommence'"
+ },
+ "VCI-2db9868bdb": {
+  "at": "2026-12-24T10:58:01+00:00",
+  "id": "vci-20261224-105652",
+  "why": "letterbox: black bars held 1.50 s (worst 11% of the picture; limit 5% for 0.75 s)"
+ },
+ "VCI-d49f4b26eb": {
+  "at": "2026-12-24T11:00:11+00:00",
+  "id": "vci-20261224-105918",
+  "why": "edge_text: 2 frame(s) with text cut at the edge and steady on screen (2 cut boxes in all): 7.5s left 'Sans deconner ! Tu s'; 8.0s left 'Sans deconner! Tu sa'"
+ },
+ "VCI-2acae0177a": {
+  "at": "2026-12-24T11:04:30+00:00",
+  "id": "vci-20261224-110317",
+  "why": "edge_text: 3 frame(s) with text cut at the edge and steady on screen (4 cut boxes in all): 6.0s left 'Conducteur: Jai pas '; 6.5s left 'Conducteur: J'ai pas'; 7.0s left 'Conducteur: J'ai pas'"
+ },
+ "VCI-bb9f0ca50c": {
+  "at": "2026-12-24T11:05:36+00:00",
+  "id": "vci-20261224-110432",
+  "why": "edge_text: 6 frame(s) with text cut at the edge and steady on screen (6 cut boxes in all): 0.0s left 'es bientot, OK ? T'e'; 0.5s left 'es bientot, Ok ? T'e'; 1.0s left 'es bientot, OK ? T'e'; 1.5s left 'es bientot, OK ? T'e'; letterbox: black bars held 2.00 s (worst 11% of the picture; limit 5% for 0.75 s)"
+ },
+ "VCI-86b81c9a87": {
+  "at": "2026-12-24T11:06:43+00:00",
+  "id": "vci-20261224-110538",
+  "why": "edge_text: 3 frame(s) with text cut at the edge and steady on screen (3 cut boxes in all): 4.0s right 'DISTRAIRE'; 4.5s right 'DISTRAIRE'; 5.0s right 'DISTRAIRE'"
+ },
+ "VCI-f61a147a7e": {
+  "at": "2026-12-24T11:08:03+00:00",
+  "id": "vci-20261224-110645",
+  "why": "edge_text: 8 frame(s) with text cut at the edge and steady on screen (35 cut boxes in all): 1.5s right 'Rappe'; 1.5s right '12notificatior'; 2.0s right 'Rappe'; 2.0s right '12notificatior'; letterbox: black bars held 1.00 s (worst 40% of the picture; limit 5% for 0.75 s)"
+ }
+}

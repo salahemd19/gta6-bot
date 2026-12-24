@@ -5987,5 +5987,500 @@
   "slot_tiktok": "2026-12-23T16:30+00:00",
   "tiktok_buffer_id": "6b2aee8126d3a0dbe540315d",
   "feedback_applied": "approved"
+ },
+ {
+  "id": "vci-20261224-104852",
+  "type": "raw",
+  "created": "2026-12-24T10:48:53+00:00",
+  "title": "GTA 6 Gameplay FR – Un SUV blanc enchaîne les collisions en ville [60FPS]",
+  "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261224-104852_youtube.mp4",
+  "video_url_tiktok": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261224-104852_tiktok.mp4",
+  "sheet_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261224-104852_youtube_sheet.jpg",
+  "youtube_description": "Un SUV blanc enchaîne les collisions en ville et finit très abîmé.\n\nGameplay : kaydop sur Twitch – https://www.twitch.tv/kaydop/clip/DeadDarkOcelotVoteNay-AxN6x81DUvkqp8g2\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
+  "tiktok_caption": "GTA 6 Gameplay FR – Un SUV blanc enchaîne les collisions en ville [60FPS] 🎥 kaydop (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+  "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   }
+  },
+  "sources": [
+   {
+    "content_id": "VCI-8b72276cad",
+    "creator": "kaydop",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/kaydop/clip/DeadDarkOcelotVoteNay-AxN6x81DUvkqp8g2",
+    "rights": "credited_third_party",
+    "start": 13.5,
+    "end": 21.5,
+    "at": 0.0,
+    "len": 8.0,
+    "height": 1080,
+    "dhash": "f1d0e1e0d070aeb2",
+    "rank": null
+   }
+  ],
+  "streamer": "kaydop",
+  "rights": "credited_third_party",
+  "authenticity": "verified_by_review",
+  "category": "RACING & VEHICLES",
+  "series": "",
+  "template": "raw",
+  "hook": "LE SUV BLANC A FAIT QUOI ?",
+  "duration_s": 8.6,
+  "score": 0,
+  "render_seconds": 75,
+  "slot": "2026-12-24T10:48:53+00:00",
+  "youtube": "pending",
+  "tiktok": "pending",
+  "approved_by": "automatic QC 2026-12-24T10:50:11+00:00",
+  "edits": {
+   "zoom_punch": true,
+   "speed_ramp": [
+    2.35,
+    2.95,
+    0.5
+   ],
+   "flash": true,
+   "sfx": [
+    "riser",
+    "impact"
+   ],
+   "hook_pop": true
+  },
+  "issue": 85,
+  "slot_youtube": "2026-12-24T19:45+00:00",
+  "slot_tiktok": "2026-12-24T19:55+00:00"
+ },
+ {
+  "id": "vci-20261224-105203",
+  "type": "raw",
+  "created": "2026-12-24T10:52:05+00:00",
+  "title": "GTA 6 Gameplay FR – Une Corvette jaune défonce des barils de chantier [60FPS]",
+  "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261224-105203_youtube.mp4",
+  "video_url_tiktok": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261224-105203_tiktok.mp4",
+  "sheet_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261224-105203_youtube_sheet.jpg",
+  "youtube_description": "Une Corvette jaune file sur une bretelle de chantier, défonce les barils orange puis finit dans une autre voiture jaune.\n\nGameplay : gom4rt sur Twitch – https://www.twitch.tv/gom4rt/clip/ThirstyCallousPonyRuleFive-ZHolB0d7Yk5R70BL\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
+  "tiktok_caption": "GTA 6 Gameplay FR – Une Corvette jaune défonce des barils de chantier [60FPS] 🎥 gom4rt (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+  "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   }
+  },
+  "sources": [
+   {
+    "content_id": "VCI-c9a1b4f14f",
+    "creator": "gom4rt",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/gom4rt/clip/ThirstyCallousPonyRuleFive-ZHolB0d7Yk5R70BL",
+    "rights": "credited_third_party",
+    "start": 1.0,
+    "end": 15.0,
+    "at": 0.0,
+    "len": 14.0,
+    "height": 1080,
+    "dhash": "7e7f7979326e4c0c",
+    "rank": null
+   }
+  ],
+  "streamer": "gom4rt",
+  "rights": "credited_third_party",
+  "authenticity": "verified_by_review",
+  "category": "RACING & VEHICLES",
+  "series": "",
+  "template": "raw",
+  "hook": "LA CORVETTE JAUNE PASSE ? OU PAS ?",
+  "duration_s": 14.6,
+  "score": 0,
+  "render_seconds": 99,
+  "slot": "2026-12-24T10:52:05+00:00",
+  "youtube": "pending",
+  "tiktok": "pending",
+  "approved_by": "automatic QC 2026-12-24T10:53:57+00:00",
+  "edits": {
+   "zoom_punch": true,
+   "speed_ramp": [
+    12.05,
+    12.65,
+    0.5
+   ],
+   "flash": true,
+   "sfx": [
+    "riser",
+    "impact"
+   ],
+   "hook_pop": true
+  },
+  "issue": 86,
+  "slot_youtube": "2026-12-24T18:55+00:00",
+  "slot_tiktok": "2026-12-24T18:55+00:00"
+ },
+ {
+  "id": "vci-20261224-105803",
+  "type": "raw",
+  "created": "2026-12-24T10:58:04+00:00",
+  "title": "GTA 6 Gameplay FR – Une voiture bleue est percutée en pleine rue [60FPS]",
+  "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261224-105803_youtube.mp4",
+  "video_url_tiktok": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261224-105803_tiktok.mp4",
+  "sheet_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261224-105803_youtube_sheet.jpg",
+  "youtube_description": "Une voiture de sport bleue se fait percuter dans un carrefour et part en vrille, le conducteur repart ensuite.\n\nGameplay : anaee sur Twitch – https://www.twitch.tv/anaee/clip/FairSmellyDonkeyNinjaGrumpy-En3fai81ETvb21AI\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
+  "tiktok_caption": "GTA 6 Gameplay FR – Une voiture bleue est percutée en pleine rue [60FPS] 🎥 anaee (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+  "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   }
+  },
+  "sources": [
+   {
+    "content_id": "VCI-ad18c8b9cf",
+    "creator": "anaee",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/anaee/clip/FairSmellyDonkeyNinjaGrumpy-En3fai81ETvb21AI",
+    "rights": "credited_third_party",
+    "start": 5.5,
+    "end": 14.5,
+    "at": 0.0,
+    "len": 9.0,
+    "height": 1080,
+    "dhash": "c5848a923c9c9c9b",
+    "rank": null
+   }
+  ],
+  "streamer": "anaee",
+  "rights": "credited_third_party",
+  "authenticity": "verified_by_review",
+  "category": "RACING & VEHICLES",
+  "series": "",
+  "template": "raw",
+  "hook": "LA VOITURE BLEUE EST SORTIE D'OÙ ?",
+  "duration_s": 9.6,
+  "score": 0,
+  "render_seconds": 70,
+  "slot": "2026-12-24T10:58:04+00:00",
+  "youtube": "pending",
+  "tiktok": "pending",
+  "approved_by": "automatic QC 2026-12-24T10:59:13+00:00",
+  "edits": {
+   "zoom_punch": true,
+   "speed_ramp": [
+    3.25,
+    3.85,
+    0.5
+   ],
+   "flash": true,
+   "sfx": [
+    "riser",
+    "impact"
+   ],
+   "hook_pop": true
+  },
+  "issue": 87,
+  "slot_youtube": "2026-12-24T16:30+00:00",
+  "slot_tiktok": "2026-12-24T16:30+00:00"
+ },
+ {
+  "id": "vci-20261224-110013",
+  "type": "raw",
+  "created": "2026-12-24T11:00:14+00:00",
+  "title": "GTA 6 Gameplay FR – Cascade en quad qui finit en vol plané [60FPS]",
+  "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261224-110013_youtube.mp4",
+  "video_url_tiktok": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261224-110013_tiktok.mp4",
+  "sheet_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261224-110013_youtube_sheet.jpg",
+  "youtube_description": "Un pilote de quad enchaîne une cascade puis est éjecté et retombe près de plots orange.\n\nGameplay : hortyunderscore sur Twitch – https://www.twitch.tv/hortyunderscore/clip/PolishedAthleticWaterStrawBeary-VqV_dypQynENRMzq\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
+  "tiktok_caption": "GTA 6 Gameplay FR – Cascade en quad qui finit en vol plané [60FPS] 🎥 hortyunderscore (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+  "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   }
+  },
+  "sources": [
+   {
+    "content_id": "VCI-8fc68b6736",
+    "creator": "hortyunderscore",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/hortyunderscore/clip/PolishedAthleticWaterStrawBeary-VqV_dypQynENRMzq",
+    "rights": "credited_third_party",
+    "start": 12.0,
+    "end": 21.0,
+    "at": 0.0,
+    "len": 9.0,
+    "height": 1080,
+    "dhash": "ededc4cdcce0f0f3",
+    "rank": null
+   }
+  ],
+  "streamer": "hortyunderscore",
+  "rights": "credited_third_party",
+  "authenticity": "verified_by_review",
+  "category": "RACING & VEHICLES",
+  "series": "",
+  "template": "raw",
+  "hook": "LE PILOTE ATTERRIT OÙ ?",
+  "duration_s": 9.6,
+  "score": 0,
+  "render_seconds": 66,
+  "slot": "2026-12-24T11:00:14+00:00",
+  "youtube": "pending",
+  "tiktok": "pending",
+  "approved_by": "automatic QC 2026-12-24T11:01:20+00:00",
+  "edits": {
+   "zoom_punch": true,
+   "speed_ramp": [
+    5.35,
+    5.95,
+    0.5
+   ],
+   "flash": true,
+   "sfx": [
+    "riser",
+    "impact"
+   ],
+   "hook_pop": true
+  },
+  "issue": 88,
+  "slot_youtube": "2026-12-24T13:05+00:00",
+  "slot_tiktok": "2026-12-24T13:20+00:00"
+ },
+ {
+  "id": "vci-20261224-110126",
+  "type": "raw",
+  "created": "2026-12-24T11:01:27+00:00",
+  "title": "GTA 6 Gameplay FR – Une voiture orange se retourne dans le trafic de nuit [60FPS]",
+  "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261224-110126_youtube.mp4",
+  "video_url_tiktok": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261224-110126_tiktok.mp4",
+  "sheet_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261224-110126_youtube_sheet.jpg",
+  "youtube_description": "Une voiture orange percute le trafic de nuit et finit retournée sur une autre voiture.\n\nGameplay : iwaiike sur Twitch – https://www.twitch.tv/iwaiike/clip/PlacidCoweringBobaLitFam-k7M9JpHlNYTz7BT6\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
+  "tiktok_caption": "GTA 6 Gameplay FR – Une voiture orange se retourne dans le trafic de nuit [60FPS] 🎥 iwaiike (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+  "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   }
+  },
+  "sources": [
+   {
+    "content_id": "VCI-a9a44614c2",
+    "creator": "iwaiike",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/iwaiike/clip/PlacidCoweringBobaLitFam-k7M9JpHlNYTz7BT6",
+    "rights": "credited_third_party",
+    "start": 15.5,
+    "end": 29.5,
+    "at": 0.0,
+    "len": 14.0,
+    "height": 1080,
+    "dhash": "000663c41c2cc2c3",
+    "rank": null
+   }
+  ],
+  "streamer": "iwaiike",
+  "rights": "credited_third_party",
+  "authenticity": "verified_by_review",
+  "category": "RACING & VEHICLES",
+  "series": "",
+  "template": "raw",
+  "hook": "LA VOITURE ORANGE : ELLE PASSE ?",
+  "duration_s": 14.6,
+  "score": 0,
+  "render_seconds": 92,
+  "slot": "2026-12-24T11:01:27+00:00",
+  "youtube": "pending",
+  "tiktok": "pending",
+  "approved_by": "automatic QC 2026-12-24T11:03:11+00:00",
+  "edits": {
+   "zoom_punch": true,
+   "speed_ramp": [
+    7.35,
+    7.95,
+    0.5
+   ],
+   "flash": true,
+   "sfx": [
+    "riser",
+    "impact"
+   ],
+   "hook_pop": true
+  },
+  "issue": 89,
+  "slot_youtube": "2026-12-24T12:20+00:00",
+  "slot_tiktok": "2026-12-24T12:20+00:00"
  }
 ]

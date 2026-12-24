@@ -99241,3 +99241,13 @@
 {"at": "2026-12-24T10:24:04+00:00", "id": "VCI-278efe509f", "by": "pipeline", "changes": {"created": [null, "https://www.twitch.tv/minos/clip/WittyModernWitchHeyGirl-pa5LuTXWMtHRM2MW"]}, "note": ""}
 {"at": "2026-12-24T10:31:17+00:00", "id": "VCI-fc6e05128d", "by": "pipeline", "changes": {"created": [null, "https://kick.com/imlannyap/clips/clip_01M875DE0N5PRADQACPYMMJ1SJ"]}, "note": ""}
 {"at": "2026-12-24T10:31:17+00:00", "id": "VCI-fc6e05128d", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-24T10:50:14+00:00", "id": "VCI-8b72276cad", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2026-12-24T10:50:14+00:00", "id": "VCI-8b72276cad", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}
+{"at": "2026-12-24T10:53:59+00:00", "id": "VCI-c9a1b4f14f", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2026-12-24T10:53:59+00:00", "id": "VCI-c9a1b4f14f", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}
+{"at": "2026-12-24T10:59:15+00:00", "id": "VCI-ad18c8b9cf", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2026-12-24T10:59:15+00:00", "id": "VCI-ad18c8b9cf", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}
+{"at": "2026-12-24T11:01:23+00:00", "id": "VCI-8fc68b6736", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2026-12-24T11:01:23+00:00", "id": "VCI-8fc68b6736", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}
+{"at": "2026-12-24T11:03:14+00:00", "id": "VCI-a9a44614c2", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2026-12-24T11:03:14+00:00", "id": "VCI-a9a44614c2", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}

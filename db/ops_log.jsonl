@@ -1977,3 +1977,4 @@
 {"at": "2026-12-24T10:03:54+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
 {"at": "2026-12-24T10:03:56+00:00", "job": "analytics_collect", "result": "ok", "detail": "99 YouTube readings; 12 new retention readings (TikTok needs a CSV import)"}
 {"at": "2026-12-24T10:03:56+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
+{"at": "2026-12-24T11:08:03+00:00", "job": "daily", "result": "ok", "detail": "produced vci-20261224-104852, vci-20261224-105203, vci-20261224-105803, vci-20261224-110013, vci-20261224-110126; failed automatic QC: VCI-8803f3d8f7 (edge_text: 3 frame(s) with text cut at the edge and steady o), VCI-2ea7ace8df (edge_text: 4 frame(s) with text cut at the edge and steady o), VCI-e18"}

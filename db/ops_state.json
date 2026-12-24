@@ -59,6 +59,12 @@
    "last_ok": "2026-12-23T18:02:49+00:00",
    "result": "3380 songs tracked",
    "error": null
+  },
+  "daily": {
+   "failures": 0,
+   "last_ok": "2026-12-24T11:08:03+00:00",
+   "result": "produced vci-20261224-104852, vci-20261224-105203, vci-20261224-105803, vci-20261224-110013, vci-20261224-110126; failed automatic QC: VCI-8803f3d8f7 (edge_text: 3 frame(s) with text cut at the edge and steady o), VCI-2ea7ace8df (edge_text: 4 frame(s) with text cut at the edge and steady o), VCI-e1801b6119 (letterbox: black bars held 1.25 s (worst 11% of the picture;), VCI-edd61299e0 (edge_text: 2 frame(s) with text cut at the edge and steady o), VCI-2fb40a0a19 (edge_text: 5 frame(s) with text cut at the edge and steady o), VCI-cb88add28b (edge_text: 18 frame(s) with text cut at the edge and steady ), VCI-2db9868bdb (letterbox: black bars held 1.50 s (worst 11% of the picture;), VCI-d49f4b26eb (edge_text: 2 frame(s) with text cut at the edge and steady o), VCI-2acae0177a (edge_text: 3 frame(s) with text cut at the edge and steady o), VCI-bb9f0ca50c (edge_text: 6 frame(s) with text cut at the edge and steady o), VCI-86b81c9a87 (edge_text: 3 frame(s) with text cut at the edge and steady o), VCI-f61a147a7e (edge_text: 8 frame(s) with text cut at the edge and steady o) | youtube 5/7 today | tiktok 5/7 today",
+   "error": null
   }
  },
  "workflows": {
@@ -66,31 +72,31 @@
    "name": "Discovery radar",
    "health": "ok",
    "age_h": 0.6,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51555681912"
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51566016646"
   },
   "engine.yml": {
    "name": "Ingest and analysis",
    "health": "ok",
-   "age_h": 1.1,
+   "age_h": 0.2,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51550190014"
   },
   "backup.yml": {
    "name": "Database backup",
    "health": "ok",
-   "age_h": 6.2,
+   "age_h": 7.2,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51504434812"
   },
   "post.yml": {
    "name": "Publisher",
    "health": "ok",
-   "age_h": 0.2,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51559587514"
+   "age_h": 0.3,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51569662355"
   },
   "telegram.yml": {
    "name": "Telegram approvals",
    "health": "ok",
-   "age_h": 0.6,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51555309788"
+   "age_h": 0.9,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51563722503"
   }
  },
  "alerts": [
