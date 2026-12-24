@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T20:05+00:00",
+ "generated": "2026-12-24T20:59+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -7,7 +7,7 @@
    "days": [
     {
      "date": "2026-12-24",
-     "cap": 7,
+     "cap": 4,
      "slots": [
       {
        "local": "16:00",
@@ -46,7 +46,7 @@
        "utc": "2026-12-24T19:45+00:00",
        "window": "fixed",
        "id": "vci-20261224-111846",
-       "status": "scheduled",
+       "status": "posted",
        "title": "GTA 6 Gameplay FR – Une voiture roule sur le flanc sur l'autoroute [60FPS]"
       },
       {
@@ -69,19 +69,11 @@
     },
     {
      "date": "2026-12-25",
-     "cap": 7,
+     "cap": 4,
      "slots": [
       {
-       "local": "12:20",
-       "utc": "2026-12-25T12:20+00:00",
-       "window": "lunch",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "13:05",
-       "utc": "2026-12-25T13:05+00:00",
+       "local": "12:45",
+       "utc": "2026-12-25T12:45+00:00",
        "window": "lunch",
        "id": null,
        "status": "empty",
@@ -96,32 +88,16 @@
        "title": null
       },
       {
-       "local": "18:55",
-       "utc": "2026-12-25T18:55+00:00",
+       "local": "19:20",
+       "utc": "2026-12-25T19:20+00:00",
        "window": "evening",
        "id": null,
        "status": "empty",
        "title": null
       },
       {
-       "local": "19:45",
-       "utc": "2026-12-25T19:45+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "20:40",
-       "utc": "2026-12-25T20:40+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "21:30",
-       "utc": "2026-12-25T21:30+00:00",
+       "local": "21:05",
+       "utc": "2026-12-25T21:05+00:00",
        "window": "evening",
        "id": null,
        "status": "empty",
@@ -131,19 +107,11 @@
     },
     {
      "date": "2026-12-26",
-     "cap": 7,
+     "cap": 4,
      "slots": [
       {
-       "local": "12:20",
-       "utc": "2026-12-26T12:20+00:00",
-       "window": "lunch",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "13:05",
-       "utc": "2026-12-26T13:05+00:00",
+       "local": "12:45",
+       "utc": "2026-12-26T12:45+00:00",
        "window": "lunch",
        "id": null,
        "status": "empty",
@@ -158,32 +126,16 @@
        "title": null
       },
       {
-       "local": "18:55",
-       "utc": "2026-12-26T18:55+00:00",
+       "local": "19:20",
+       "utc": "2026-12-26T19:20+00:00",
        "window": "evening",
        "id": null,
        "status": "empty",
        "title": null
       },
       {
-       "local": "19:45",
-       "utc": "2026-12-26T19:45+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "20:40",
-       "utc": "2026-12-26T20:40+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "21:30",
-       "utc": "2026-12-26T21:30+00:00",
+       "local": "21:05",
+       "utc": "2026-12-26T21:05+00:00",
        "window": "evening",
        "id": null,
        "status": "empty",
@@ -192,16 +144,16 @@
      ]
     }
    ],
-   "target": 49,
-   "cap": 7,
+   "target": 28,
+   "cap": 4,
    "filled_today": 7,
-   "empty_next_days": 14
+   "empty_next_days": 8
   },
   "tiktok": {
    "days": [
     {
      "date": "2026-12-24",
-     "cap": 7,
+     "cap": 4,
      "slots": [
       {
        "local": "11:40",
@@ -311,19 +263,11 @@
     },
     {
      "date": "2026-12-25",
-     "cap": 7,
+     "cap": 4,
      "slots": [
       {
-       "local": "12:20",
-       "utc": "2026-12-25T12:20+00:00",
-       "window": "lunch",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "13:20",
-       "utc": "2026-12-25T13:20+00:00",
+       "local": "12:45",
+       "utc": "2026-12-25T12:45+00:00",
        "window": "lunch",
        "id": null,
        "status": "empty",
@@ -338,32 +282,16 @@
        "title": null
       },
       {
-       "local": "18:55",
-       "utc": "2026-12-25T18:55+00:00",
+       "local": "19:20",
+       "utc": "2026-12-25T19:20+00:00",
        "window": "evening",
        "id": null,
        "status": "empty",
        "title": null
       },
       {
-       "local": "19:55",
-       "utc": "2026-12-25T19:55+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "20:55",
-       "utc": "2026-12-25T20:55+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "21:55",
-       "utc": "2026-12-25T21:55+00:00",
+       "local": "21:05",
+       "utc": "2026-12-25T21:05+00:00",
        "window": "evening",
        "id": null,
        "status": "empty",
@@ -373,19 +301,11 @@
     },
     {
      "date": "2026-12-26",
-     "cap": 7,
+     "cap": 4,
      "slots": [
       {
-       "local": "12:20",
-       "utc": "2026-12-26T12:20+00:00",
-       "window": "lunch",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "13:20",
-       "utc": "2026-12-26T13:20+00:00",
+       "local": "12:45",
+       "utc": "2026-12-26T12:45+00:00",
        "window": "lunch",
        "id": null,
        "status": "empty",
@@ -400,32 +320,16 @@
        "title": null
       },
       {
-       "local": "18:55",
-       "utc": "2026-12-26T18:55+00:00",
+       "local": "19:20",
+       "utc": "2026-12-26T19:20+00:00",
        "window": "evening",
        "id": null,
        "status": "empty",
        "title": null
       },
       {
-       "local": "19:55",
-       "utc": "2026-12-26T19:55+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "20:55",
-       "utc": "2026-12-26T20:55+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "21:55",
-       "utc": "2026-12-26T21:55+00:00",
+       "local": "21:05",
+       "utc": "2026-12-26T21:05+00:00",
        "window": "evening",
        "id": null,
        "status": "empty",
@@ -434,10 +338,10 @@
      ]
     }
    ],
-   "target": 49,
-   "cap": 7,
+   "target": 28,
+   "cap": 4,
    "filled_today": 13,
-   "empty_next_days": 14
+   "empty_next_days": 8
   }
  },
  "blocked": [

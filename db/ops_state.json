@@ -2,56 +2,56 @@
  "jobs": {
   "approvals": {
    "failures": 0,
-   "last_ok": "2026-12-24T20:02:19+00:00",
+   "last_ok": "2026-12-24T20:56:26+00:00",
    "result": "no new decision",
    "error": null
   },
   "produce": {
    "failures": 0,
-   "last_ok": "2026-12-24T17:59:46+00:00",
+   "last_ok": "2026-12-24T20:59:16+00:00",
    "result": "automatic approval: the daily job makes the videos (ops.yml daily cron)",
    "error": null
   },
   "calendar": {
    "failures": 0,
-   "last_ok": "2026-12-24T20:05:09+00:00",
-   "result": "youtube 7/7 today | tiktok 13/7 today",
+   "last_ok": "2026-12-24T20:59:12+00:00",
+   "result": "youtube 7/4 today | tiktok 13/4 today",
    "error": null
   },
   "analytics_collect": {
    "failures": 0,
-   "last_ok": "2026-12-24T20:05:12+00:00",
-   "result": "92 YouTube readings; 22 new retention readings (TikTok needs a CSV import)",
+   "last_ok": "2026-12-24T20:59:15+00:00",
+   "result": "92 YouTube readings; 23 new retention readings (TikTok needs a CSV import)",
    "error": null
   },
   "analytics_report": {
    "failures": 0,
-   "last_ok": "2026-12-24T09:08:38+00:00",
-   "result": "youtube: 176 videos, 52 with 24 h; tiktok: 20 videos, 0 with 24 h",
+   "last_ok": "2026-12-24T20:59:15+00:00",
+   "result": "youtube: 183 videos, 58 with 24 h; tiktok: 20 videos, 0 with 24 h",
    "error": null
   },
   "reviews": {
    "failures": 0,
-   "last_ok": "2026-12-24T20:05:09+00:00",
+   "last_ok": "2026-12-24T20:59:12+00:00",
    "result": "no new verdict",
    "error": null
   },
   "post_buffer": {
-   "failures": 17,
+   "failures": 18,
    "last_ok": "2026-12-24T01:23:36+00:00",
    "result": "failed",
-   "error": "Buffer rate limit reached (30d window, opens again in 90.1 h)"
+   "error": "Buffer rate limit reached (30d window, opens again in 89.2 h)"
   },
   "verify_youtube": {
    "failures": 0,
-   "last_ok": "2026-12-24T20:05:09+00:00",
+   "last_ok": "2026-12-24T20:59:13+00:00",
    "result": "nothing to verify",
    "error": null
   },
   "monitor": {
    "failures": 0,
-   "last_ok": "2026-12-24T20:05:13+00:00",
-   "result": "6 checks; alerts: ['vidéo 88 tiktok : non publiée à 3h']; unexpected state changes: 0",
+   "last_ok": "2026-12-24T20:59:16+00:00",
+   "result": "6 checks; alerts: ['vidéo 74 tiktok : non publiée à 48h', 'vidéo 87 tiktok : non publiée à 3h']; unexpected state changes: 0",
    "error": null
   },
   "music_trends": {
@@ -72,40 +72,41 @@
    "name": "Discovery radar",
    "health": "ok",
    "age_h": 0.7,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51652444162"
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51660192330"
   },
   "engine.yml": {
    "name": "Ingest and analysis",
    "health": "ok",
-   "age_h": 1.3,
+   "age_h": 0.3,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51646833656"
   },
   "backup.yml": {
    "name": "Database backup",
    "health": "ok",
-   "age_h": 16.2,
+   "age_h": 17.1,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51504434812"
   },
   "post.yml": {
    "name": "Publisher",
    "health": "ok",
-   "age_h": 0.4,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51655120785"
+   "age_h": 0.3,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51663304332"
   },
   "telegram.yml": {
    "name": "Telegram approvals",
    "health": "ok",
-   "age_h": 0.1,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51651450381"
+   "age_h": 0.4,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51662640785"
   }
  },
  "alerts": [
-  "Job post_buffer: Buffer rate limit reached (30d window, opens again in 90.1 h)",
+  "Job post_buffer: Buffer rate limit reached (30d window, opens again in 89.2 h)",
   "Not confirmed public: vci-20261222-chute on tiktok",
   "Not confirmed public: vci-20261222-voiture on tiktok",
   "Not confirmed public: vci-20261223-jetski on tiktok",
   "Not confirmed public: vci-20261223-pneu on tiktok",
   "Not confirmed public: vci-20261223-police on tiktok",
+  "Not confirmed public: vci-20261224-105803 on tiktok",
   "Not confirmed public: vci-20261224-110013 on tiktok"
  ]
 }
