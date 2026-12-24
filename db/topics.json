@@ -31,7 +31,7 @@
  "races": {
   "pillar": "RACING & VEHICLES",
   "last_24h": 5,
-  "previous_24h": 5,
+  "previous_24h": 3,
   "news_24h": 0,
   "examples": [
    {
@@ -55,12 +55,12 @@
     "url": "https://www.twitch.tv/suko/clip/SecretiveGleamingButterSwiftRage-7_cM22kaCBHWrxyX"
    }
   ],
-  "trend": 1.0
+  "trend": 1.5
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 9,
-  "previous_24h": 11,
+  "last_24h": 10,
+  "previous_24h": 10,
   "news_24h": 3,
   "examples": [
    {
@@ -84,7 +84,7 @@
     "url": "https://www.twitch.tv/nolzwanted/clip/ExcitedLuckyMushroomUnSane-ON-_aiFo1CRfQOqK"
    }
   ],
-  "trend": 0.83
+  "trend": 1.0
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
@@ -126,10 +126,6 @@
     "url": "https://kick.com/levelup-ruben/clips/clip_01M8C2Q4CWYQPMQJ4ZW2ZHPP2R"
    },
    {
-    "title": "Perfect landing 😂",
-    "url": "https://www.twitch.tv/teawithmandy/clip/HonorableTangibleWaterCurseLit-7fBQ5K1YdKgKrLT2"
-   },
-   {
     "title": "puff wtf 😭✌️",
     "url": "https://www.twitch.tv/puffthemarshmallow/clip/CrypticDignifiedBorkSwiftRage-MFlKYDCLmqQengVw"
    },
@@ -140,14 +136,18 @@
    {
     "title": "wtf was that",
     "url": "https://www.twitch.tv/develique/clip/VenomousSeductiveCakeRalpherZ-5KBVltQLXBFfPk-b"
+   },
+   {
+    "title": "jajaja 😝😝😝",
+    "url": "https://www.twitch.tv/cartanyaaa/clip/CovertOptimisticDotterelFloof-HtyAd1RjJzbKp4Xf"
    }
   ],
   "trend": 0.38
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 5,
-  "previous_24h": 14,
+  "last_24h": 6,
+  "previous_24h": 12,
   "news_24h": 1,
   "examples": [
    {
@@ -171,7 +171,7 @@
     "url": "https://kick.com/allinalliance"
    }
   ],
-  "trend": 0.4
+  "trend": 0.54
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
@@ -188,7 +188,7 @@
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 4,
+  "last_24h": 7,
   "previous_24h": 4,
   "news_24h": 3,
   "examples": [
@@ -201,6 +201,10 @@
     "url": "https://www.twitch.tv/queenchanleen/clip/CuriousFrigidBaguetteYouWHY-WExSEIJvciS56SOr"
    },
    {
+    "title": "˚ ༘`⊹🎄 Grand Thong Arthur is...trying to be festive?🎄 TY @rockstargames for gifting GTA VI! ‧₊⭑ !pp !slap !tip",
+    "url": "https://www.twitch.tv/elysa/clip/OilySpotlessYakinikuBabyRage-Jf56W13cau3AshiP"
+   },
+   {
     "title": "LAST STREAM BEFORE XMAS 🎄 GET IN HERE   | KICK PARTNER | !discord !tts !blerp !yt !code",
     "url": "https://kick.com/vivstreams"
    },
@@ -209,11 +213,11 @@
     "url": "https://kick.com/deeu2fly"
    }
   ],
-  "trend": 1.0
+  "trend": 1.6
  },
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 10,
+  "last_24h": 13,
   "previous_24h": 23,
   "news_24h": 0,
   "examples": [
@@ -238,11 +242,11 @@
     "url": "https://www.twitch.tv/kandicabri/clip/CuteColdPeachPMSTwin-uXBMGwNobdpzCjPY"
    }
   ],
-  "trend": 0.46
+  "trend": 0.58
  },
  "english_vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 5,
+  "last_24h": 6,
   "previous_24h": 0,
   "news_24h": 0,
   "examples": [
@@ -267,7 +271,7 @@
     "url": "https://www.twitch.tv/nolzwanted/clip/ExcitedLuckyMushroomUnSane-ON-_aiFo1CRfQOqK"
    }
   ],
-  "trend": 6.0
+  "trend": 7.0
  },
  "english_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
