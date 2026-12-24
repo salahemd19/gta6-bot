@@ -1947,3 +1947,10 @@
 {"at": "2026-12-24T05:12:05+00:00", "job": "analytics_collect", "result": "ok", "detail": "99 YouTube readings; 12 new retention readings (TikTok needs a CSV import)"}
 {"at": "2026-12-24T05:12:05+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
 {"at": "2026-12-24T05:12:06+00:00", "job": "produce", "result": "ok", "detail": "nothing to make: pillars with an unposted video or too far ahead are paused (RACING & VEHICLES, VIRAL MOMENTS & CHAOS); approved footage only for paused pillars"}
+{"at": "2026-12-24T06:02:37+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-12-24T06:05:56+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
+{"at": "2026-12-24T06:05:56+00:00", "job": "calendar", "result": "ok", "detail": "youtube 0/7 today | tiktok 0/7 today"}
+{"at": "2026-12-24T06:05:56+00:00", "job": "post_buffer", "result": "error (attempt 1/1)", "detail": "RuntimeError: Buffer rate limit reached"}
+{"at": "2026-12-24T06:05:56+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
+{"at": "2026-12-24T06:05:58+00:00", "job": "analytics_collect", "result": "ok", "detail": "99 YouTube readings; 12 new retention readings (TikTok needs a CSV import)"}
+{"at": "2026-12-24T06:05:59+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
