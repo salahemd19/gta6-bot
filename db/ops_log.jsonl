@@ -1574,3 +1574,11 @@
 {"at": "2026-12-24T23:01:25+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
 {"at": "2026-12-24T23:01:28+00:00", "job": "analytics_collect", "result": "ok", "detail": "93 YouTube readings; 23 new retention readings (TikTok needs a CSV import)"}
 {"at": "2026-12-24T23:01:29+00:00", "job": "monitor", "result": "ok", "detail": "5 checks; alerts: ['vidéo 89 tiktok : non publiée à 3h', 'vidéo 90 tiktok : non publiée à 3h']; unexpected state changes: 0"}
+{"at": "2026-12-24T23:51:13+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-12-24T23:53:51+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
+{"at": "2026-12-24T23:53:51+00:00", "job": "calendar", "result": "ok", "detail": "youtube 7/4 today | tiktok 13/4 today"}
+{"at": "2026-12-24T23:53:51+00:00", "job": "post_buffer", "result": "error (attempt 1/1)", "detail": "RuntimeError: Buffer rate limit reached (30d window, opens again in 86.3 h)"}
+{"at": "2026-12-24T23:53:51+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
+{"at": "2026-12-24T23:53:53+00:00", "job": "analytics_collect", "result": "ok", "detail": "93 YouTube readings; 23 new retention readings (TikTok needs a CSV import)"}
+{"at": "2026-12-24T23:53:53+00:00", "job": "monitor", "result": "ok", "detail": "2 checks; alerts: ['vidéo 91 tiktok : non publiée à 3h']; unexpected state changes: 0"}
+{"at": "2026-12-24T23:53:53+00:00", "job": "produce", "result": "ok", "detail": "automatic approval: the daily job makes the videos (ops.yml daily cron)"}
