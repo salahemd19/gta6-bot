@@ -1,9 +1,9 @@
 {
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 11,
+  "last_24h": 12,
   "previous_24h": 13,
-  "news_24h": 9,
+  "news_24h": 7,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
@@ -26,7 +26,7 @@
     "url": "https://www.twitch.tv/yann/clip/ColorfulRacyPenguinSquadGoals-kBSlnu_9mSGGdkwu"
    }
   ],
-  "trend": 0.86
+  "trend": 0.93
  },
  "races": {
   "pillar": "RACING & VEHICLES",
@@ -51,14 +51,10 @@
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 7,
-  "previous_24h": 15,
+  "last_24h": 5,
+  "previous_24h": 17,
   "news_24h": 2,
   "examples": [
-   {
-    "title": "A Helicopter! Oh Boy!",
-    "url": "https://www.twitch.tv/edybot/clip/BloodyDirtyPotMikeHogu-uIZll2DWhwRpglEh"
-   },
    {
     "title": "Drifting A Helicopter Gone Wrong",
     "url": "https://www.twitch.tv/nolzwanted/clip/ExcitedLuckyMushroomUnSane-ON-_aiFo1CRfQOqK"
@@ -74,9 +70,13 @@
    {
     "title": "Drifting A Helicopter Gone Wrong",
     "url": "https://www.twitch.tv/nolzwanted/clip/ExcitedLuckyMushroomUnSane-ON-_aiFo1CRfQOqK"
+   },
+   {
+    "title": "Bike Fahrer machte alles kaputt",
+    "url": "https://www.twitch.tv/elquaria/clip/LitigiousTenderShrimpPeanutButterJellyTime-K3wDs9o51G2efo0b"
    }
   ],
-  "trend": 0.5
+  "trend": 0.33
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
@@ -110,7 +110,7 @@
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
   "last_24h": 16,
-  "previous_24h": 39,
+  "previous_24h": 40,
   "news_24h": 0,
   "examples": [
    {
@@ -130,17 +130,17 @@
     "url": "https://www.twitch.tv/primatepaige/clip/InexpensivePricklyMageAMPEnergy-7tJjdhsmyLf2PcFq"
    },
    {
-    "title": "🌸 Making a steak for the first time🌸Support a black womantoday! 😂🌸 gta 6 later?",
-    "url": "https://www.twitch.tv/barbieskie/clip/ViscousBashfulYogurtSmoocherZ-WMqzDy3QKy2Ke1zI"
+    "title": "WzBot CLIP | 🌸 Making a steak for the first time🌸Support a black womantoday! 😂? (by simbah__)",
+    "url": "https://www.twitch.tv/barbieskie/clip/HilariousHilariousRingOSfrog-wRINCNRPzhZ2f5jo"
    }
   ],
-  "trend": 0.42
+  "trend": 0.41
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 9,
+  "last_24h": 10,
   "previous_24h": 16,
-  "news_24h": 0,
+  "news_24h": 1,
   "examples": [
    {
     "title": "joe bart gta6 party reaction 2",
@@ -155,19 +155,19 @@
     "url": "https://www.twitch.tv/salmmus/clip/PuzzledBlithePuddingFutureMan-8LJ92YT_xxNlr4vb"
    },
    {
-    "title": "GTA VI WITH EL SATOSHI| ENGLISH & SPANISH | JUST CHATTING, REACTING",
-    "url": "https://kick.com/allinalliance"
+    "title": "Elite Ragebait",
+    "url": "https://www.twitch.tv/jesscapricorn/clip/BigSleepyOrangeCorgiDerp--_FJw_L59cpcIWC2"
    },
    {
-    "title": "[LIVE FR] [GTA5RP OMG JE SUIS PASSE OFFICIEL 1 SUR UNITY LEGACY]",
-    "url": "https://kick.com/madax750"
+    "title": "GTA VI WITH EL SATOSHI| ENGLISH & SPANISH | JUST CHATTING, REACTING",
+    "url": "https://kick.com/allinalliance"
    }
   ],
-  "trend": 0.59
+  "trend": 0.65
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 3,
+  "last_24h": 4,
   "previous_24h": 4,
   "news_24h": 4,
   "examples": [
@@ -182,15 +182,19 @@
    {
     "title": "PNJ BUGGUE",
     "url": "https://www.twitch.tv/sol_hms/clip/FrigidTameDaikonUncleNox-eq6902K8pMQK212d"
+   },
+   {
+    "title": "NPC falling trough ground",
+    "url": "https://www.twitch.tv/lydiaviolet/clip/CrispySpeedySrirachaPMSTwin-kZLYAPVs5bHlhAPA"
    }
   ],
-  "trend": 0.8
+  "trend": 1.0
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 7,
+  "last_24h": 9,
   "previous_24h": 11,
-  "news_24h": 3,
+  "news_24h": 4,
   "examples": [
    {
     "title": "\"it'll be fine... it won't be fine\" o7 robbery",
@@ -205,15 +209,15 @@
     "url": "https://www.twitch.tv/sheriffeli/clip/InventiveFairShieldBrainSlug-afP2kHxjN9CbQ-kZ"
    },
    {
-    "title": "LAST STREAM BEFORE XMAS 🎄 GET IN HERE   | KICK PARTNER | !discord !tts !blerp !yt !code",
-    "url": "https://kick.com/vivstreams"
+    "title": "Wig il veut que l’argent 😂😂😂",
+    "url": "https://www.twitch.tv/wigvi/clip/CrepuscularGracefulMangetoutANELE-fanNXqxLngOzUpv8"
    },
    {
-    "title": "100% Completion Grind 📦DROPS✅ Easter Eggs⭐ GTA VI Tips & Tricks ⭐GTA 6 Ultimate Edition Guide⚡️SUBSCRIBE⚡️!tip !merch !music",
-    "url": "https://kick.com/deeu2fly"
+    "title": "LAST STREAM BEFORE XMAS 🎄 GET IN HERE   | KICK PARTNER | !discord !tts !blerp !yt !code",
+    "url": "https://kick.com/vivstreams"
    }
   ],
-  "trend": 0.67
+  "trend": 0.83
  },
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
@@ -246,34 +250,26 @@
  },
  "english_vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 4,
-  "previous_24h": 2,
+  "last_24h": 2,
+  "previous_24h": 4,
   "news_24h": 0,
   "examples": [
    {
-    "title": "A Helicopter! Oh Boy!",
-    "url": "https://www.twitch.tv/edybot/clip/BloodyDirtyPotMikeHogu-uIZll2DWhwRpglEh"
-   },
-   {
     "title": "Drifting A Helicopter Gone Wrong",
     "url": "https://www.twitch.tv/nolzwanted/clip/ExcitedLuckyMushroomUnSane-ON-_aiFo1CRfQOqK"
    },
    {
     "title": "Drifting A Helicopter Gone Wrong",
     "url": "https://www.twitch.tv/nolzwanted/clip/ExcitedLuckyMushroomUnSane-ON-_aiFo1CRfQOqK"
-   },
-   {
-    "title": "A Helicopter! Oh Boy!",
-    "url": "https://www.twitch.tv/edybot/clip/BloodyDirtyPotMikeHogu-uIZll2DWhwRpglEh"
    }
   ],
-  "trend": 1.67
+  "trend": 0.6
  },
  "english_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 10,
+  "last_24h": 11,
   "previous_24h": 11,
-  "news_24h": 8,
+  "news_24h": 7,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
@@ -296,7 +292,7 @@
     "url": "https://www.twitch.tv/yann/clip/ColorfulRacyPenguinSquadGoals-kBSlnu_9mSGGdkwu"
    }
   ],
-  "trend": 0.92
+  "trend": 1.0
  },
  "english_life": {
   "pillar": "LEONIDA LIFE & DETAILS",
