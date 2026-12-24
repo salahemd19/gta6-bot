@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T11:22+00:00",
+ "generated": "2026-12-24T12:01+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -9,39 +9,6 @@
      "date": "2026-12-24",
      "cap": 7,
      "slots": [
-      {
-       "local": "12:20",
-       "utc": "2026-12-24T12:20+00:00",
-       "id": "vci-20261224-110126",
-       "window": "lunch",
-       "status": "assigned",
-       "title": "GTA 6 Gameplay FR – Une voiture orange se retourne dans le trafic de nuit [60FPS]",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261224-110126_youtube.mp4",
-        "title": "GTA 6 Gameplay FR – Une voiture orange se retourne dans le trafic de nuit [60FPS]",
-        "description": "Une voiture orange percute le trafic de nuit et finit retournée sur une autre voiture.\n\nGameplay : iwaiike sur Twitch – https://www.twitch.tv/iwaiike/clip/PlacidCoweringBobaLitFam-k7M9JpHlNYTz7BT6\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
-        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-drift",
-         "title": "VCI Drift",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [],
-         "volume_db": -26.0
-        }
-       }
-      },
       {
        "local": "13:05",
        "utc": "2026-12-24T13:05+00:00",
@@ -177,8 +144,8 @@
       {
        "local": "20:40",
        "utc": "2026-12-24T20:40+00:00",
-       "window": "evening",
        "id": "vci-20261224-112042",
+       "window": "evening",
        "status": "assigned",
        "title": "GTA 6 Gameplay FR – Une voiture percute une glissière et se retourne [60FPS]",
        "package": {
@@ -210,8 +177,8 @@
       {
        "local": "21:30",
        "utc": "2026-12-24T21:30+00:00",
-       "window": "evening",
        "id": "vci-20261224-111846",
+       "window": "evening",
        "status": "assigned",
        "title": "GTA 6 Gameplay FR – Une voiture roule sur le flanc sur l'autoroute [60FPS]",
        "package": {
@@ -250,9 +217,34 @@
        "local": "12:20",
        "utc": "2026-12-25T12:20+00:00",
        "window": "lunch",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261224-110126",
+       "status": "assigned",
+       "title": "GTA 6 Gameplay FR – Une voiture orange se retourne dans le trafic de nuit [60FPS]",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261224-110126_youtube.mp4",
+        "title": "GTA 6 Gameplay FR – Une voiture orange se retourne dans le trafic de nuit [60FPS]",
+        "description": "Une voiture orange percute le trafic de nuit et finit retournée sur une autre voiture.\n\nGameplay : iwaiike sur Twitch – https://www.twitch.tv/iwaiike/clip/PlacidCoweringBobaLitFam-k7M9JpHlNYTz7BT6\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
+        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-drift",
+         "title": "VCI Drift",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -26.0
+        }
+       }
       },
       {
        "local": "13:05",
@@ -369,8 +361,8 @@
    ],
    "target": 49,
    "cap": 7,
-   "filled_today": 7,
-   "empty_next_days": 14
+   "filled_today": 6,
+   "empty_next_days": 13
   },
   "tiktok": {
    "days": [
@@ -378,37 +370,6 @@
      "date": "2026-12-24",
      "cap": 7,
      "slots": [
-      {
-       "local": "12:20",
-       "utc": "2026-12-24T12:20+00:00",
-       "id": "vci-20261224-110126",
-       "window": "lunch",
-       "status": "assigned",
-       "title": "GTA 6 Gameplay FR – Une voiture orange se retourne dans le trafic de nuit [60FPS]",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261224-110126_tiktok.mp4",
-        "caption": "GTA 6 Gameplay FR – Une voiture orange se retourne dans le trafic de nuit [60FPS] 🎥 iwaiike (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-drift",
-         "title": "VCI Drift",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [],
-         "volume_db": -26.0
-        }
-       }
-      },
       {
        "local": "13:20",
        "utc": "2026-12-24T13:20+00:00",
@@ -536,8 +497,8 @@
       {
        "local": "20:55",
        "utc": "2026-12-24T20:55+00:00",
-       "window": "evening",
        "id": "vci-20261224-112042",
+       "window": "evening",
        "status": "assigned",
        "title": "GTA 6 Gameplay FR – Une voiture percute une glissière et se retourne [60FPS]",
        "package": {
@@ -567,8 +528,8 @@
       {
        "local": "21:55",
        "utc": "2026-12-24T21:55+00:00",
-       "window": "evening",
        "id": "vci-20261224-111846",
+       "window": "evening",
        "status": "assigned",
        "title": "GTA 6 Gameplay FR – Une voiture roule sur le flanc sur l'autoroute [60FPS]",
        "package": {
@@ -605,9 +566,32 @@
        "local": "12:20",
        "utc": "2026-12-25T12:20+00:00",
        "window": "lunch",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261224-110126",
+       "status": "assigned",
+       "title": "GTA 6 Gameplay FR – Une voiture orange se retourne dans le trafic de nuit [60FPS]",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261224-110126_tiktok.mp4",
+        "caption": "GTA 6 Gameplay FR – Une voiture orange se retourne dans le trafic de nuit [60FPS] 🎥 iwaiike (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-drift",
+         "title": "VCI Drift",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -26.0
+        }
+       }
       },
       {
        "local": "13:20",
@@ -724,8 +708,8 @@
    ],
    "target": 49,
    "cap": 7,
-   "filled_today": 7,
-   "empty_next_days": 14
+   "filled_today": 6,
+   "empty_next_days": 13
   }
  },
  "blocked": [

@@ -1987,3 +1987,10 @@
 {"at": "2026-12-24T11:14:59+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
 {"at": "2026-12-24T11:15:06+00:00", "job": "notify", "result": "error", "detail": "Telegram sendMessage: ConnectionError"}
 {"at": "2026-12-24T11:22:05+00:00", "job": "daily", "result": "ok", "detail": "produced vci-20261224-111846, vci-20261224-112042; failed automatic QC: VCI-d2c3a37805 (letterbox: black bars held 3.75 s (worst 11% of the picture;), VCI-846eca3337 (edge_text: 24 frame(s) with text cut at the edge and steady ) | youtube 7/7 today | tiktok 7/7 today"}
+{"at": "2026-12-24T11:58:32+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-12-24T12:01:09+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
+{"at": "2026-12-24T12:01:09+00:00", "job": "calendar", "result": "ok", "detail": "youtube 6/7 today | tiktok 6/7 today"}
+{"at": "2026-12-24T12:01:14+00:00", "job": "post_buffer", "result": "error (attempt 1/1)", "detail": "RuntimeError: Buffer rate limit reached (30d window, opens again in 98.2 h)"}
+{"at": "2026-12-24T12:01:14+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
+{"at": "2026-12-24T12:01:14+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
+{"at": "2026-12-24T12:01:14+00:00", "job": "produce", "result": "ok", "detail": "automatic approval: the daily job makes the videos (ops.yml daily cron)"}
