@@ -17811,5 +17811,151 @@
    "fight_or_crime": false
   },
   "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-26538a9286": {
+  "verdict": "reject",
+  "reason": "Mort du joueur sur un toit, facecam dominante, pas d'événement net.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-f87c9a8de0": {
+  "verdict": "reject",
+  "reason": "Salle de sport et téléphone, aucun événement.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-0c20a70a44": {
+  "verdict": "reject",
+  "reason": "Chute de moto au marché, événement mineur, clip trop court.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-78f49261d4": {
+  "verdict": "reject",
+  "reason": "Moto sur route sans incident net.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-fcbee0907c": {
+  "verdict": "reject",
+  "reason": "Panier de basket sans enjeu visible.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-8bcc8c999d": {
+  "verdict": "reject",
+  "reason": "Lance-grenades sur des corps, armes et gore, pas de payoff clair.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-f1fd49d9e9": {
+  "verdict": "reject",
+  "reason": "Embouteillage entassé de nuit, sombre et confus.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-081c55fbb2": {
+  "verdict": "reject",
+  "reason": "Conduite sur autoroute sans incident.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-7e8d55e569": {
+  "verdict": "reject",
+  "reason": "Scène sombre, mort à l'écran, rien de lisible.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-9b48d49c7b": {
+  "verdict": "reject",
+  "reason": "Cinématique d'histoire.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-dae2e8a7e6": {
+  "verdict": "reject",
+  "reason": "Conduite en pick-up sans événement net.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-caaa1c7997": {
+  "verdict": "reject",
+  "reason": "Scène de mission avec armes, pas d'événement net.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-8f800c6d1e": {
+  "verdict": "reject",
+  "reason": "Voiture en feu, fenêtre trop courte et événement flou.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-5aeb1720af": {
+  "verdict": "reject",
+  "reason": "Nudité à l'écran.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-8d8f90a8d7": {
+  "verdict": "reject",
+  "reason": "Visite d'une villa, rien ne se passe.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-3def4c4baa": {
+  "verdict": "reject",
+  "reason": "Menus et tir dans les marais, pas d'événement net.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-183c04e050": {
+  "verdict": "reject",
+  "reason": "Conduite et cinématique, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-1f77de848d": {
+  "verdict": "reject",
+  "reason": "Burnout de moto puis rien, événement mineur.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-40a361be36": {
+  "verdict": "reject",
+  "reason": "Crocodile gonflable sur la plage, payoff peu clair.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-e26606affa": {
+  "verdict": "reject",
+  "reason": "Bagarre violente avec sang.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-036eaa7457": {
+  "verdict": "reject",
+  "reason": "Bagarre générale avec violence sur personnes.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-5ce782882c": {
+  "verdict": "reject",
+  "reason": "Soirée en cinématique, puis conduite sans incident.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-f9164d0e6e": {
+  "verdict": "reject",
+  "reason": "Moto dans un parking, sans événement.",
+  "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-3db35b04f1": {
+  "verdict": "keep",
+  "action_fr": "Une voiture orange se retourne sur un pont d'autoroute de nuit.",
+  "hooks_fr": [
+   "LA SORTIE ÉTAIT OÙ, AU JUSTE ?",
+   "LA VOITURE ORANGE A FAIT QUOI ?",
+   "CE PONT, ELLE L'A EU COMMENT ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   0.0,
+   10.0
+  ],
+  "clean": false,
+  "captions": true,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 4.5,
+  "title_fr": "Une voiture se retourne sur un pont d'autoroute",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-24"
  }
 }
