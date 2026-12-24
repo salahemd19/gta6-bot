@@ -1,17 +1,13 @@
 {
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 12,
-  "previous_24h": 13,
-  "news_24h": 7,
+  "last_24h": 11,
+  "previous_24h": 17,
+  "news_24h": 8,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
     "url": "https://kick.com/f8taljay/clips/clip_01M8C286HFJG889Z9208RYTVDF"
-   },
-   {
-    "title": "GTA VI - Side Quests, Easter Eggs, and SWEET HEIST Strats! |  !Merch | https://sheriffeli-shop.fourthwall.com/",
-    "url": "https://www.twitch.tv/sheriffeli/clip/SpunkyAveragePelicanVoHiYo-_rqQD16Ypl2p9Wyz"
    },
    {
     "title": "GTA VI : Les Easter Eggs [-35% sur les subgifts] !holy !ig !altyk",
@@ -24,9 +20,13 @@
    {
     "title": "GTA VI : Les Easter Eggs [-35% sur les subgifts] !holy !ig !altyk",
     "url": "https://www.twitch.tv/yann/clip/ColorfulRacyPenguinSquadGoals-kBSlnu_9mSGGdkwu"
+   },
+   {
+    "title": "GTA VI : Les Easter Eggs [-35% sur les subgifts] !holy !ig !altyk",
+    "url": "https://www.twitch.tv/yann/clip/VivaciousCuriousEelMrDestructoid-82p2_7nVJKPQ-JBq"
    }
   ],
-  "trend": 0.93
+  "trend": 0.67
  },
  "races": {
   "pillar": "RACING & VEHICLES",
@@ -52,7 +52,7 @@
  "vehicles": {
   "pillar": "RACING & VEHICLES",
   "last_24h": 5,
-  "previous_24h": 17,
+  "previous_24h": 15,
   "news_24h": 2,
   "examples": [
    {
@@ -76,12 +76,12 @@
     "url": "https://www.twitch.tv/elquaria/clip/LitigiousTenderShrimpPeanutButterJellyTime-K3wDs9o51G2efo0b"
    }
   ],
-  "trend": 0.33
+  "trend": 0.38
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
   "last_24h": 6,
-  "previous_24h": 12,
+  "previous_24h": 10,
   "news_24h": 1,
   "examples": [
    {
@@ -105,12 +105,12 @@
     "url": "https://www.twitch.tv/eduardo_hook/clip/SeductiveMoldyCobblerPJSugar-I2hyMM3Tzj-AnhMX"
    }
   ],
-  "trend": 0.54
+  "trend": 0.64
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
   "last_24h": 16,
-  "previous_24h": 40,
+  "previous_24h": 42,
   "news_24h": 0,
   "examples": [
    {
@@ -134,7 +134,7 @@
     "url": "https://www.twitch.tv/barbieskie/clip/HilariousHilariousRingOSfrog-wRINCNRPzhZ2f5jo"
    }
   ],
-  "trend": 0.41
+  "trend": 0.4
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
@@ -168,7 +168,7 @@
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
   "last_24h": 4,
-  "previous_24h": 4,
+  "previous_24h": 3,
   "news_24h": 4,
   "examples": [
    {
@@ -188,12 +188,12 @@
     "url": "https://www.twitch.tv/lydiaviolet/clip/CrispySpeedySrirachaPMSTwin-kZLYAPVs5bHlhAPA"
    }
   ],
-  "trend": 1.0
+  "trend": 1.25
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 9,
-  "previous_24h": 11,
+  "last_24h": 4,
+  "previous_24h": 16,
   "news_24h": 4,
   "examples": [
    {
@@ -201,28 +201,24 @@
     "url": "https://www.twitch.tv/arckon/clip/PopularDelightfulPandaDatBoi-lHSKnXW7qrXhBbR5"
    },
    {
-    "title": "GTA VI - Side Quests, Easter Eggs, and SWEET HEIST Strats! |  !Merch | https://sheriffeli-shop.fourthwall.com/",
-    "url": "https://www.twitch.tv/sheriffeli/clip/SpunkyAveragePelicanVoHiYo-_rqQD16Ypl2p9Wyz"
-   },
-   {
-    "title": "GTA VI - Side Quests, Easter Eggs, and SWEET HEIST Strats! |  !Merch | https://sheriffeli-shop.fourthwall.com/",
-    "url": "https://www.twitch.tv/sheriffeli/clip/InventiveFairShieldBrainSlug-afP2kHxjN9CbQ-kZ"
-   },
-   {
-    "title": "Wig il veut que l’argent 😂😂😂",
-    "url": "https://www.twitch.tv/wigvi/clip/CrepuscularGracefulMangetoutANELE-fanNXqxLngOzUpv8"
-   },
-   {
     "title": "LAST STREAM BEFORE XMAS 🎄 GET IN HERE   | KICK PARTNER | !discord !tts !blerp !yt !code",
     "url": "https://kick.com/vivstreams"
+   },
+   {
+    "title": "🔥 VÁNOČNÍ STEAM BRÁŠKO 🔥  !clip !shop !tt !ig !dc !tip",
+    "url": "https://kick.com/petrmich99"
+   },
+   {
+    "title": "\"it'll be fine... it won't be fine\" o7 robbery",
+    "url": "https://www.twitch.tv/arckon/clip/PopularDelightfulPandaDatBoi-lHSKnXW7qrXhBbR5"
    }
   ],
-  "trend": 0.83
+  "trend": 0.29
  },
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 16,
-  "previous_24h": 23,
+  "last_24h": 14,
+  "previous_24h": 26,
   "news_24h": 0,
   "examples": [
    {
@@ -234,19 +230,19 @@
     "url": "https://www.twitch.tv/kandicabri/clip/SpookySillySnoodCopyThis-UQc9EzwhOsd9ZgDn"
    },
    {
-    "title": "stunt en buvant de l'eau",
-    "url": "https://www.twitch.tv/kandicabri/clip/ZealousDirtyWasabiLitFam-8R_J3Q23YdZAJwWs"
+    "title": "JUMPSCARE",
+    "url": "https://www.twitch.tv/primatepaige/clip/SuaveRelatedEggnogTebowing-dPNkWm4iQ9tnilWX"
    },
    {
-    "title": "body stunt",
-    "url": "https://www.twitch.tv/kandicabri/clip/CuteColdPeachPMSTwin-uXBMGwNobdpzCjPY"
+    "title": "how did we get here?",
+    "url": "https://www.twitch.tv/lydiaviolet/clip/InquisitiveOutstandingSandstormFeelsBadMan-_BT55ZLhcSVvD_1p"
    },
    {
-    "title": "bodystunt",
-    "url": "https://www.twitch.tv/kandicabri/clip/CautiousSpotlessGullWutFace-dGzjfBiACyarNNpM"
+    "title": "mar's plane stunts",
+    "url": "https://www.twitch.tv/marisoki/clip/ElatedSmilingHeronPogChamp-sUixJnSZo8dwFbdH"
    }
   ],
-  "trend": 0.71
+  "trend": 0.56
  },
  "english_vehicles": {
   "pillar": "RACING & VEHICLES",
@@ -268,16 +264,12 @@
  "english_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 11,
-  "previous_24h": 11,
-  "news_24h": 7,
+  "previous_24h": 14,
+  "news_24h": 8,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
     "url": "https://kick.com/f8taljay/clips/clip_01M8C286HFJG889Z9208RYTVDF"
-   },
-   {
-    "title": "GTA VI - Side Quests, Easter Eggs, and SWEET HEIST Strats! |  !Merch | https://sheriffeli-shop.fourthwall.com/",
-    "url": "https://www.twitch.tv/sheriffeli/clip/SpunkyAveragePelicanVoHiYo-_rqQD16Ypl2p9Wyz"
    },
    {
     "title": "GTA VI : Les Easter Eggs [-35% sur les subgifts] !holy !ig !altyk",
@@ -290,9 +282,13 @@
    {
     "title": "GTA VI : Les Easter Eggs [-35% sur les subgifts] !holy !ig !altyk",
     "url": "https://www.twitch.tv/yann/clip/ColorfulRacyPenguinSquadGoals-kBSlnu_9mSGGdkwu"
+   },
+   {
+    "title": "GTA VI : Les Easter Eggs [-35% sur les subgifts] !holy !ig !altyk",
+    "url": "https://www.twitch.tv/yann/clip/VivaciousCuriousEelMrDestructoid-82p2_7nVJKPQ-JBq"
    }
   ],
-  "trend": 1.0
+  "trend": 0.8
  },
  "english_life": {
   "pillar": "LEONIDA LIFE & DETAILS",
