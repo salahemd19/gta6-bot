@@ -1,18 +1,19 @@
 # Daily posting by hand from Chrome
 
-Owner rule (22 Dec 2026, repeated 24 Dec 2026): **7 Shorts per day on YouTube, 7 on TikTok, 7 Reels on Instagram.**
-Narrated videos count towards the 7; raw clips fill the rest. The owner needs no per-Short approval (23 Dec 2026), but
-the automatic QC stays a hard block. Never fill the count with a rejected, reused or held clip: post fewer and say so.
+Owner rule (24 Dec 2026, replaces 7 a day): **4 Shorts per day on YouTube, 4 on TikTok, 4 Reels on Instagram.**
+Narrated videos count towards the 4; raw clips fill the rest, best ones first. The owner needs no per-Short approval
+(23 Dec 2026), but the automatic QC stays a hard block. Never fill the count with a rejected, reused or held clip: post
+fewer and say so.
 
 Buffer is blocked until about 28 Dec 2026 15:15 Paris, so until then all three platforms are scheduled by hand.
 After that the cloud posts YouTube and TikTok, and only Instagram is done by hand.
 
 ## Which clips
 
-1. `git pull --ff-only`. The cloud makes 7 raw Shorts at 06:30 Paris (`ops.yml`). They are the newest entries of
+1. `git pull --ff-only`. The cloud makes 4 raw Shorts at 06:30 Paris (`ops.yml`). They are the newest entries of
    `queue/manifest.json`: use those with `approved_by`, no hold, and no `youtube` / `tiktok` posted or scheduled state.
 2. Count what is already scheduled today on each platform (YouTube Studio Shorts tab, TikTok Studio content list, Meta
-   scheduled + published posts). Post only what is missing to reach 7. This count is also the guard against duplicates.
+   scheduled + published posts). Post only what is missing to reach 4. This count is also the guard against duplicates.
 3. Look at each `sheet_url` picture before using a clip. Skip cut subtitles, black frames, Rockstar trailer footage.
 4. Download `video_url` (YouTube, Instagram) and `video_url_tiktok` (TikTok) to `work/upload/<day>/`. Chrome accepts
    about 10 MB per file: compress larger ones with two-pass ffmpeg to about 9.7 MB, 1080x1920 60 fps, and check a frame.
@@ -22,14 +23,9 @@ After that the cloud posts YouTube and TikTok, and only Instagram is done by han
 Windows 12:00-13:30, 15:30-17:30, 18:30-22:00. At least 40 min apart on YouTube and Instagram, 60 min on TikTok.
 
 25 Dec 2026, already scheduled: YouTube 12:30, 18:00, 21:00; TikTok 12:45, 18:15, 21:15; Instagram 13:00, 18:30, 21:30.
-Four raw clips to add, same clip order on each platform:
+One raw clip to add: YouTube 15:45, TikTok 16:00, Instagram 16:15. Unused raw clips stay ready for the next days.
 
-| | YouTube | TikTok | Instagram |
-|---|---|---|---|
-| Raw 1 | 13:15 | 15:40 | 15:50 |
-| Raw 2 | 15:45 | 16:50 | 16:50 |
-| Raw 3 | 17:00 | 19:45 | 19:20 |
-| Raw 4 | 19:30 | 22:20 | 20:20 |
+Usual day: YouTube 12:30, 15:45, 18:00, 21:00; TikTok 15 min later; Instagram 30 min later.
 
 If a time is less than 30 min away, move it to the next free time that respects the gaps.
 
