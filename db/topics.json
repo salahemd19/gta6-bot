@@ -2,7 +2,7 @@
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 11,
-  "previous_24h": 14,
+  "previous_24h": 13,
   "news_24h": 14,
   "examples": [
    {
@@ -26,12 +26,12 @@
     "url": "https://www.twitch.tv/yann/clip/BraveSuaveParrotMrDestructoid-oHcWyKwKHymG28zh"
    }
   ],
-  "trend": 0.8
+  "trend": 0.86
  },
  "races": {
   "pillar": "RACING & VEHICLES",
   "last_24h": 4,
-  "previous_24h": 4,
+  "previous_24h": 3,
   "news_24h": 0,
   "examples": [
    {
@@ -51,7 +51,7 @@
     "url": "https://www.twitch.tv/nexzou/clip/CoweringSingleStorkUnSane-61oRXhMEpWsBwk1X"
    }
   ],
-  "trend": 1.0
+  "trend": 1.25
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
@@ -113,8 +113,8 @@
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 26,
-  "previous_24h": 22,
+  "last_24h": 22,
+  "previous_24h": 23,
   "news_24h": 0,
   "examples": [
    {
@@ -134,16 +134,16 @@
     "url": "https://www.twitch.tv/dizzykitten/clip/AlluringDarkSalamanderBudStar-2L3f8AgVP9iNqEvf"
    },
    {
-    "title": "LOL like shiesty PD in GTA 6",
-    "url": "https://www.twitch.tv/acie/clip/BoredDependableTeaHassanChop-Fp_YbiguNRn34ooo"
+    "title": "wtf 😆😆😆",
+    "url": "https://www.twitch.tv/yourragegaming/clip/WildSpikyAmazonLitFam-tJbvuVTuU7O6yQUB"
    }
   ],
-  "trend": 1.17
+  "trend": 0.96
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
   "last_24h": 11,
-  "previous_24h": 7,
+  "previous_24h": 8,
   "news_24h": 1,
   "examples": [
    {
@@ -167,7 +167,7 @@
     "url": "https://www.twitch.tv/standingwaltz/clip/SmilingCredulousMouseOSfrog-yzRoZh5auMxxTO36"
    }
   ],
-  "trend": 1.5
+  "trend": 1.33
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
@@ -205,16 +205,16 @@
     "url": "https://kick.com/king_violence"
    },
    {
-    "title": "🔥 GTA VI BADGE DROP - GTA VI / DETEKTIVNÍ PARTA vs ADÉLA 2. DÍL / BUDE MÍT GMMA PROBLÉM?🔥 !clip !shop !tt !ig !dc !tip",
-    "url": "https://kick.com/petrmich99"
+    "title": "LAST STREAM BEFORE XMAS 🎄 GET IN HERE   | KICK PARTNER | !discord !tts !blerp !yt !code",
+    "url": "https://kick.com/vivstreams"
    }
   ],
   "trend": 1.25
  },
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 13,
-  "previous_24h": 18,
+  "last_24h": 14,
+  "previous_24h": 17,
   "news_24h": 0,
   "examples": [
    {
@@ -238,7 +238,7 @@
     "url": "https://www.twitch.tv/banthony/clip/LivelyKawaiiTurtleLitFam-B9rW1PmU3-EY-VD4"
    }
   ],
-  "trend": 0.74
+  "trend": 0.83
  },
  "english_vehicles": {
   "pillar": "RACING & VEHICLES",
@@ -260,7 +260,7 @@
  "english_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 10,
-  "previous_24h": 14,
+  "previous_24h": 13,
   "news_24h": 13,
   "examples": [
    {
@@ -284,7 +284,7 @@
     "url": "https://www.twitch.tv/yann/clip/BraveSuaveParrotMrDestructoid-oHcWyKwKHymG28zh"
    }
   ],
-  "trend": 0.73
+  "trend": 0.79
  },
  "english_life": {
   "pillar": "LEONIDA LIFE & DETAILS",
