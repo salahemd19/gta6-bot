@@ -6,6 +6,8 @@
   python cloudrun/tools.py board DIR OUT.jpg id,id   9 frames per clip, one clip per row, to compare candidates
   python cloudrun/tools.py open [ID]                 unlock the newest box (or ID's): unpublished projects, clip library, manifest
   python cloudrun/tools.py send ID                   lock everything unpublished into cloudrun/box/ID.enc, ask for a build, push
+  python cloudrun/tools.py preview ID                send the checked preview to the owner's Telegram (workflow longform-preview)
+  python cloudrun/tools.py upload ID --owner-said-yes  private YouTube upload of the version shown (workflow longform-upload)
   python cloudrun/tools.py wait WORKFLOW [MINUTES]   wait for the newest run of a workflow on this branch, print its result"""
 import fnmatch
 import io
@@ -144,6 +146,27 @@ def send(pid):
     print("build requested:", pid, "run", run)
 
 
+def ask(name, body, message):
+    f = ROOT / "cloudrun" / f"{name}.json"
+    run = json.loads(f.read_text(encoding="utf-8")).get("run", 0) + 1 if f.exists() else 1
+    f.write_text(json.dumps({**body, "run": run}) + "\n", encoding="utf-8", newline="\n")
+    git("add", f"cloudrun/{name}.json")
+    git("commit", "-m", message)
+    git("pull", "--rebase", "--autostash", "origin", BRANCH)
+    git("push", "origin", f"HEAD:{BRANCH}")
+    print(message)
+
+
+def preview(pid):
+    ask("preview", {"id": pid}, f"Preview {pid}")
+
+
+def upload(pid, how=""):
+    if how not in ("--test", "--owner-said-yes"):
+        raise SystemExit("only after the owner answered yes for this video in chat: --owner-said-yes (or --test)")
+    ask("upload", {"id": pid, "test": how == "--test"}, f"Upload {pid}{' (test)' if how == '--test' else ''}")
+
+
 def wait(workflow, minutes="9"):
     end = time.time() + float(minutes) * 60
     while True:
@@ -158,4 +181,4 @@ def wait(workflow, minutes="9"):
 
 
 if __name__ == "__main__":
-    {"list": lambda: [print(a["name"], a["size"], a["updated_at"]) for a in assets()], "get": get, "merge": merge, "board": board, "wait": wait, "open": open_box, "pack": pack, "send": send}[sys.argv[1]](*sys.argv[2:])
+    {"list": lambda: [print(a["name"], a["size"], a["updated_at"]) for a in assets()], "get": get, "merge": merge, "board": board, "wait": wait, "open": open_box, "pack": pack, "send": send, "preview": preview, "upload": upload}[sys.argv[1]](*sys.argv[2:])

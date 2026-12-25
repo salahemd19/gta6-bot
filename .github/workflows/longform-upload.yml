@@ -1,0 +1,27 @@
+name: longform-upload
+# After the owner's yes for one video: uploads exactly the version they were shown to YouTube, as PRIVATE. Never makes anything public.
+on:
+  push:
+    branches: [longform-cloud]
+    paths: ["cloudrun/upload.json"]
+permissions:
+  contents: write
+concurrency:
+  group: longform-upload
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q requests pillow numpy tzdata
+      - name: Upload as private
+        env:
+          PYTHONUTF8: "1"
+          GH_TOKEN: ${{ github.token }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python cloudrun/upload.py

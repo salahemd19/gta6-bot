@@ -1,0 +1,26 @@
+name: longform-preview
+# Sends a finished, checked long video to the owner's own Telegram chat. Publishes nothing.
+on:
+  push:
+    branches: [longform-cloud]
+    paths: ["cloudrun/preview.json"]
+permissions:
+  contents: write
+concurrency:
+  group: longform-preview
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q requests; which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Send
+        env:
+          PYTHONUTF8: "1"
+          GH_TOKEN: ${{ github.token }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python cloudrun/notify.py
