@@ -19021,5 +19021,151 @@
   "verdict": "reject",
   "reason": "Scène sombre dans un entrepôt, violence, peu lisible.",
   "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-998178ff2c": {
+  "verdict": "reject",
+  "reason": "Trop court (5 s), pas d'événement net.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-53002193be": {
+  "verdict": "reject",
+  "reason": "Cinématique de l'histoire.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-5c66c30016": {
+  "verdict": "reject",
+  "reason": "Parachute au-dessus du décor, rien de nommable.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-14171f5931": {
+  "verdict": "reject",
+  "reason": "Interview et marche, aucun événement.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-ab31bce098": {
+  "verdict": "reject",
+  "reason": "Conduite sans incident, carte affichée.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-42372bdea9": {
+  "verdict": "reject",
+  "reason": "Vol de nuit au-dessus de la ville, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-38cc314923": {
+  "verdict": "reject",
+  "reason": "Présentation de tenue, rien ne se passe.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-a2b032e2fb": {
+  "verdict": "reject",
+  "reason": "Chute de voiture possible mais coupure de caméra dans la séquence; doute.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-29827b7ea8": {
+  "verdict": "reject",
+  "reason": "Scooter, écran de trophée, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-94918a89be": {
+  "verdict": "reject",
+  "reason": "Course-poursuite coupée, voiture encerclée, événement trop mince; doute.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-0d1f3e4830": {
+  "verdict": "reject",
+  "reason": "Carambolage possible mais fondu et saut de scène; fenêtre non vérifiable; doute.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-ece4200de6": {
+  "verdict": "reject",
+  "reason": "Bagarre puis écran de mort, violence sur personnes, pas d'événement fort.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-26572dc868": {
+  "verdict": "reject",
+  "reason": "Conduite de moto puis dialogue, pas d'événement net.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-0ca72dc705": {
+  "verdict": "reject",
+  "reason": "Piétons renversés, événement mineur (7), coupe sur la webcam.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-c5cad61c08": {
+  "verdict": "reject",
+  "reason": "Trop sombre, rien de nommable.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-d51e6e4aa3": {
+  "verdict": "reject",
+  "reason": "Mission furtive de nuit, trop sombre, rien d'événementiel.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-cdc594e965": {
+  "verdict": "reject",
+  "reason": "Voiture et PNJ la nuit, rien d'événementiel.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-8179df9767": {
+  "verdict": "reject",
+  "reason": "Contenu sexuel (club) et trop court.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-ec1fa41060": {
+  "verdict": "reject",
+  "reason": "Conduite sans incident.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-781a2fdac7": {
+  "verdict": "reject",
+  "reason": "Contenu sexuel (club), puis scènes sans événement.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-cd011b1d55": {
+  "verdict": "reject",
+  "reason": "Vol d'avion de nuit, aucun événement.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-ca972d31c2": {
+  "verdict": "reject",
+  "reason": "Joueur armé près de voitures de police en feu, pas d'événement clair, armes.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-68320d83ca": {
+  "verdict": "reject",
+  "reason": "Contenu sexuel.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-14677f751f": {
+  "verdict": "keep",
+  "action_fr": "Une voiture rouge file sur un pont puis percute la rambarde et se retourne.",
+  "hooks_fr": [
+   "LA VOITURE ROUGE ARRIVE À QUOI SUR CE PONT ?",
+   "ÇA PASSE OU ÇA CASSE SUR CE PONT ?",
+   "LA RAMBARDE TIENDRA-T-ELLE ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   48.0,
+   60.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "none",
+  "focus_x": 0.5,
+  "impact_s": 55.0,
+  "title_fr": "Une voiture se retourne sur un pont",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": true,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-25"
  }
 }
