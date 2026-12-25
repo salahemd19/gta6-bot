@@ -1,0 +1,436 @@
+{
+ "queue_id": "n20261225-210556",
+ "videos": [
+  {
+   "series": "ASTUCE",
+   "title_fr": "GTA 6 : elle entre dans la banque à travers la porte vitrée",
+   "topic": "le bug du hayon de pick-up pour traverser la porte de la Sinfrontera National Bank",
+   "claim": "VISIBLE ON SCREEN",
+   "category": "CHEATS, TIPS & MONEY",
+   "facts": [],
+   "risk": {
+    "VCI-822af629b6": {
+     "weapons": false,
+     "gunfire": false,
+     "blood": false,
+     "violence_on_person": false,
+     "sexual": false,
+     "explosion": false,
+     "fight_or_crime": true
+    }
+   },
+   "lines": [
+    {
+     "text": "Elle est entrée dans cette banque sans ouvrir la porte.",
+     "caption": "Elle est entrée dans cette banque sans ouvrir la porte.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-822af629b6",
+       "start": 20.3,
+       "focus_x": 0.41
+      }
+     ]
+    },
+    {
+     "text": "Au départ, elle est dehors, debout entre son pick-up et la porte vitrée.",
+     "caption": "Au départ, elle est dehors, debout entre son pick-up et la porte vitrée.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-822af629b6",
+       "start": 2.8,
+       "focus_x": 0.42
+      }
+     ],
+     "stamp": {
+      "text": "1. PICK-UP À LA PORTE",
+      "color": "yellow"
+     }
+    },
+    {
+     "text": "Là, elle ouvre le hayon du pick-up, juste contre elle.",
+     "caption": "Là, elle ouvre le hayon du pick-up, juste contre elle.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-822af629b6",
+       "start": 8.4,
+       "focus_x": 0.42
+      }
+     ],
+     "stamp": {
+      "text": "2. OUVRE LE HAYON",
+      "color": "yellow"
+     }
+    },
+    {
+     "text": "Le hayon descend, et elle se retrouve collée à la vitre.",
+     "caption": "Le hayon descend, et elle se retrouve collée à la vitre.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-822af629b6",
+       "start": 11.4,
+       "focus_x": 0.42
+      }
+     ]
+    },
+    {
+     "text": "Et d'un coup, la voilà à l'intérieur.",
+     "caption": "Et d'un coup, la voilà à l'intérieur.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-822af629b6",
+       "start": 14.0,
+       "focus_x": 0.4
+      },
+      {
+       "clip": "VCI-822af629b6",
+       "start": 17.8,
+       "focus_x": 0.42
+      }
+     ],
+     "stamp": {
+      "text": "ELLE EST DEDANS",
+      "color": "green"
+     }
+    },
+    {
+     "text": "Le hall est désert, et il n'y a personne derrière les comptoirs.",
+     "caption": "Le hall est désert, et il n'y a personne derrière les comptoirs.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-822af629b6",
+       "start": 38.6,
+       "focus_x": 0.42
+      }
+     ]
+    },
+    {
+     "text": "Au fond, elle trouve une porte en bois et s'attaque à la serrure.",
+     "caption": "Au fond, elle trouve une porte en bois et s'attaque à la serrure.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-822af629b6",
+       "start": 49.0,
+       "focus_x": 0.42
+      },
+      {
+       "clip": "VCI-822af629b6",
+       "start": 53.0,
+       "focus_x": 0.42
+      }
+     ],
+     "stamp": {
+      "text": "3. FORCE LA PORTE",
+      "color": "yellow"
+     }
+    },
+    {
+     "text": "La porte s'ouvre, et elle passe derrière les guichets.",
+     "caption": "La porte s'ouvre, et elle passe derrière les guichets.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-822af629b6",
+       "start": 57.0,
+       "focus_x": 0.45
+      }
+     ]
+    },
+    {
+     "text": "Toi, tu fouilles quoi en premier ?",
+     "caption": "Toi, tu fouilles quoi en premier ?",
+     "basis": "question",
+     "shots": [
+      {
+       "clip": "VCI-822af629b6",
+       "start": 34.4,
+       "focus_x": 0.41
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "series": "ASTUCE",
+   "title_fr": "GTA 6 : son 4x4 est couché sur le flanc, il le redresse à la main",
+   "topic": "redresser une voiture renversée en la poussant à la main",
+   "claim": "VISIBLE ON SCREEN",
+   "category": "CHEATS, TIPS & MONEY",
+   "facts": [],
+   "risk": {
+    "VCI-c3f08928cb": {
+     "weapons": false,
+     "gunfire": false,
+     "blood": false,
+     "violence_on_person": false,
+     "sexual": false,
+     "explosion": false,
+     "fight_or_crime": false
+    }
+   },
+   "lines": [
+    {
+     "text": "Ce quatre-quatre est couché sur le flanc, et il va le redresser à la main.",
+     "caption": "Ce 4x4 est couché sur le flanc, et il va le redresser à la main.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-c3f08928cb",
+       "start": 36.9,
+       "focus_x": 0.45
+      }
+     ]
+    },
+    {
+     "text": "Juste avant, une voiture orange lui colle à l'arrière.",
+     "caption": "Juste avant, une voiture orange lui colle à l'arrière.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-c3f08928cb",
+       "start": 14.4,
+       "focus_x": 0.5
+      }
+     ]
+    },
+    {
+     "text": "Il tape une voiture blanche et part en tonneaux, tout près d'un train.",
+     "caption": "Il tape une voiture blanche et part en tonneaux, tout près d'un train.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-c3f08928cb",
+       "start": 17.0,
+       "focus_x": 0.45
+      }
+     ]
+    },
+    {
+     "text": "Le voilà sur le flanc, près des rails, avec le moteur qui fume.",
+     "caption": "Le voilà sur le flanc, près des rails, avec le moteur qui fume.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-c3f08928cb",
+       "start": 21.8,
+       "focus_x": 0.52
+      }
+     ],
+     "stamp": {
+      "text": "SUR LE FLANC",
+      "color": "red"
+     }
+    },
+    {
+     "text": "Il sort par la portière, tournée vers le ciel.",
+     "caption": "Il sort par la portière, tournée vers le ciel.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-c3f08928cb",
+       "start": 30.4,
+       "focus_x": 0.4
+      }
+     ],
+     "stamp": {
+      "text": "1. SORS",
+      "color": "yellow"
+     }
+    },
+    {
+     "text": "Le jeu lui propose un remorquage, mais il n'en veut pas.",
+     "caption": "Le jeu lui propose un remorquage, mais il n'en veut pas.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-c3f08928cb",
+       "start": 33.9,
+       "focus_x": 0.5
+      }
+     ]
+    },
+    {
+     "text": "Il se colle à la carrosserie, lève les bras et pousse.",
+     "caption": "Il se colle à la carrosserie, lève les bras et pousse.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-c3f08928cb",
+       "start": 40.4,
+       "focus_x": 0.45
+      }
+     ],
+     "stamp": {
+      "text": "2. POUSSE",
+      "color": "yellow"
+     }
+    },
+    {
+     "text": "Le quatre-quatre retombe sur ses roues, et il remonte dedans.",
+     "caption": "Le 4x4 retombe sur ses roues, et il remonte dedans.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-c3f08928cb",
+       "start": 43.4,
+       "focus_x": 0.45
+      }
+     ],
+     "stamp": {
+      "text": "DEBOUT",
+      "color": "green"
+     }
+    },
+    {
+     "text": "Toi, tu pousses ou tu appelles la dépanneuse ?",
+     "caption": "Toi, tu pousses ou tu appelles la dépanneuse ?",
+     "basis": "question",
+     "shots": [
+      {
+       "clip": "VCI-c3f08928cb",
+       "start": 47.0,
+       "focus_x": 0.45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "series": "HISTOIRE",
+   "title_fr": "GTA 6 : il lit ses messages au volant et finit dans un camion",
+   "topic": "répondre au téléphone au volant et percuter un camion",
+   "claim": "VISIBLE ON SCREEN",
+   "category": "VIRAL MOMENTS & CHAOS",
+   "facts": [],
+   "risk": {
+    "VCI-f61a147a7e": {
+     "weapons": false,
+     "gunfire": false,
+     "blood": false,
+     "violence_on_person": false,
+     "sexual": false,
+     "explosion": false,
+     "fight_or_crime": false
+    }
+   },
+   "lines": [
+    {
+     "text": "Cette voiture rose vient de perdre tout son avant contre un camion.",
+     "caption": "Cette voiture rose vient de perdre tout son avant contre un camion.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-f61a147a7e",
+       "start": 20.8,
+       "focus_x": 0.5
+      },
+      {
+       "clip": "VCI-f61a147a7e",
+       "start": 11.2,
+       "focus_x": 0.5
+      }
+     ]
+    },
+    {
+     "text": "Juste avant, il roule tranquille, puis il sort son téléphone.",
+     "caption": "Juste avant, il roule tranquille, puis il sort son téléphone.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-f61a147a7e",
+       "start": 0.0,
+       "focus_x": 0.5
+      },
+      {
+       "clip": "VCI-f61a147a7e",
+       "start": 2.3,
+       "focus_x": 0.65
+      }
+     ]
+    },
+    {
+     "text": "Il ouvre ses messages, et un camion passe juste devant lui.",
+     "caption": "Il ouvre ses messages, et un camion passe juste devant lui.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-f61a147a7e",
+       "start": 3.6,
+       "focus_x": 0.62
+      }
+     ],
+     "stamp": {
+      "text": "REGARDE LA ROUTE",
+      "color": "red"
+     }
+    },
+    {
+     "text": "La voiture reste plantée contre la remorque.",
+     "caption": "La voiture reste plantée contre la remorque.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-f61a147a7e",
+       "start": 9.3,
+       "focus_x": 0.5
+      }
+     ]
+    },
+    {
+     "text": "Et là, au lieu de sortir, il reprend son téléphone.",
+     "caption": "Et là, au lieu de sortir, il reprend son téléphone.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-f61a147a7e",
+       "start": 12.7,
+       "focus_x": 0.65
+      }
+     ]
+    },
+    {
+     "text": "Il rouvre la conversation, comme si de rien n'était.",
+     "caption": "Il rouvre la conversation, comme si de rien n'était.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-f61a147a7e",
+       "start": 15.7,
+       "focus_x": 0.66
+      }
+     ]
+    },
+    {
+     "text": "Ensuite il repart, au milieu des débris.",
+     "caption": "Ensuite il repart, au milieu des débris.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-f61a147a7e",
+       "start": 19.9,
+       "focus_x": 0.5
+      }
+     ]
+    },
+    {
+     "text": "Toi aussi, tu lis tes messages au volant dans GTA 6 ?",
+     "caption": "Toi aussi, tu lis tes messages au volant dans GTA 6 ?",
+     "basis": "question",
+     "shots": [
+      {
+       "clip": "VCI-f61a147a7e",
+       "start": 22.8,
+       "focus_x": 0.5
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
