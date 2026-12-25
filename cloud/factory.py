@@ -539,6 +539,8 @@ def statuses(meta, auto):
             out[p] = f"skipped: blocked by automatic QC ({why})"[:200]
         else:
             out[p] = "pending" if auto else "awaiting approval"
+    if "instagram" in publisher.cfg().get("levels", {}):  # owner, 22 Dec: every Short is also a Reel (the YouTube file)
+        out["instagram"] = "pending" if auto else "awaiting approval"
     return out
 
 

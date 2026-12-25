@@ -2,7 +2,8 @@
  "timezone": "Europe/London",
  "targets": {
   "youtube": 28,
-  "tiktok": 28
+  "tiktok": 28,
+  "instagram": 28
  },
  "levels": {
   "youtube": [
@@ -14,12 +15,18 @@
    4,
    4,
    4
+  ],
+  "instagram": [
+   4,
+   4,
+   4
   ]
  },
  "level": 0,
  "min_gap_minutes": {
   "youtube": 40,
-  "tiktok": 60
+  "tiktok": 60,
+  "instagram": 40
  },
  "windows": {
   "youtube": [
@@ -61,6 +68,26 @@
     "to": "22:00",
     "weight": 2.5
    }
+  ],
+  "instagram": [
+   {
+    "name": "lunch",
+    "from": "12:00",
+    "to": "13:30",
+    "weight": 1
+   },
+   {
+    "name": "afternoon",
+    "from": "15:30",
+    "to": "17:30",
+    "weight": 1
+   },
+   {
+    "name": "evening",
+    "from": "18:30",
+    "to": "22:00",
+    "weight": 2.5
+   }
   ]
  },
  "missed_after_minutes": 90,
@@ -78,6 +105,7 @@
   "max_waiting_per_pillar": 4,
   "creative": true,
   "max_pillar_lead": 2,
-  "format": "raw"
+  "format": "raw",
+  "narrated_daily": 2
  }
 }

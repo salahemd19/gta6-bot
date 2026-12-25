@@ -153,7 +153,7 @@ def send_kits(limit=4):
 
 def confirm_published(issue, letter):
     """The owner says the video is live: recorded as posted by the owner (no public link needed)."""
-    p = {"y": "youtube", "t": "tiktok"}.get(letter)
+    p = {"y": "youtube", "t": "tiktok", "i": "instagram"}.get(letter)
     item = next((i for i in P.load(P.MANIFEST, []) if i.get("issue") == issue), None)
     if not p or not item:
         return "Unknown video."
@@ -196,7 +196,7 @@ def decide(issue, approve):
         return f"❌ Vidéo {issue} rejetée."
     item = next(i for i in P.load(P.MANIFEST, []) if i.get("issue") == issue)
     slots = [f"{n} : {paris(item[f'slot_{p}'])}" if item.get(f"slot_{p}") else f"{n} : pas encore de créneau"
-             for p, n in (("youtube", "YouTube"), ("tiktok", "TikTok"))]
+             for p, n in (("youtube", "YouTube"), ("tiktok", "TikTok"), ("instagram", "Instagram")) if item.get(p)]
     stop = safety.blockers(item, "tiktok")
     warn = f"\n🔴 TikTok bloqué : {stop[0]}\nPour l'autoriser : forcer {issue}" if stop else ""
     return f"✅ Vidéo {issue} approuvée.\n" + "\n".join(slots) + warn
