@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T09:10+00:00",
+ "generated": "2026-12-25T12:42+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -7,13 +7,27 @@
    "days": [
     {
      "date": "2026-12-25",
+     "cap": 1,
+     "slots": [
+      {
+       "local": "14:45",
+       "utc": "2026-12-25T14:45+00:00",
+       "window": "fixed",
+       "id": "vci-20261225-062047",
+       "status": "scheduled",
+       "title": "GTA 6 Gameplay FR – Une voiture rouge se crashe sur l'autoroute [60FPS]"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
      "cap": 4,
      "slots": [
       {
        "local": "12:45",
-       "utc": "2026-12-25T12:45+00:00",
-       "id": "vci-20261225-062910",
+       "utc": "2026-12-26T12:45+00:00",
        "window": "lunch",
+       "id": "vci-20261225-062910",
        "status": "assigned",
        "title": "GTA 6 Gameplay FR – Un motard chute sur l'autoroute [60FPS]",
        "package": {
@@ -43,18 +57,10 @@
        }
       },
       {
-       "local": "14:45",
-       "utc": "2026-12-25T14:45+00:00",
-       "window": "fixed",
-       "id": "vci-20261225-062047",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Une voiture rouge se crashe sur l'autoroute [60FPS]"
-      },
-      {
        "local": "16:30",
-       "utc": "2026-12-25T16:30+00:00",
-       "id": "vci-20261225-062359",
+       "utc": "2026-12-26T16:30+00:00",
        "window": "afternoon",
+       "id": "vci-20261225-062359",
        "status": "assigned",
        "title": "GTA 6 Gameplay FR – Une voiture rouge percute une glissière d'autoroute [60FPS]",
        "package": {
@@ -84,10 +90,10 @@
        }
       },
       {
-       "local": "21:05",
-       "utc": "2026-12-25T21:05+00:00",
-       "id": "vci-20261225-061843",
+       "local": "19:20",
+       "utc": "2026-12-26T19:20+00:00",
        "window": "evening",
+       "id": "vci-20261225-061843",
        "status": "assigned",
        "title": "GTA 6 Gameplay FR – Un hydravion amerrit dans les arbres [60FPS]",
        "package": {
@@ -115,36 +121,6 @@
          "volume_db": -26.0
         }
        }
-      }
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "cap": 4,
-     "slots": [
-      {
-       "local": "12:45",
-       "utc": "2026-12-26T12:45+00:00",
-       "window": "lunch",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "16:30",
-       "utc": "2026-12-26T16:30+00:00",
-       "window": "afternoon",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "19:20",
-       "utc": "2026-12-26T19:20+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
       },
       {
        "local": "21:05",
@@ -197,20 +173,34 @@
    ],
    "target": 28,
    "cap": 4,
-   "filled_today": 4,
-   "empty_next_days": 8
+   "filled_today": 1,
+   "empty_next_days": 5
   },
   "tiktok": {
    "days": [
     {
      "date": "2026-12-25",
+     "cap": 1,
+     "slots": [
+      {
+       "local": "15:00",
+       "utc": "2026-12-25T15:00+00:00",
+       "window": "fixed",
+       "id": "vci-20261225-062047",
+       "status": "scheduled",
+       "title": "GTA 6 Gameplay FR – Une voiture rouge se crashe sur l'autoroute [60FPS]"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
      "cap": 4,
      "slots": [
       {
        "local": "12:45",
-       "utc": "2026-12-25T12:45+00:00",
-       "id": "vci-20261225-062910",
+       "utc": "2026-12-26T12:45+00:00",
        "window": "lunch",
+       "id": "vci-20261225-062910",
        "status": "assigned",
        "title": "GTA 6 Gameplay FR – Un motard chute sur l'autoroute [60FPS]",
        "package": {
@@ -238,18 +228,10 @@
        }
       },
       {
-       "local": "15:00",
-       "utc": "2026-12-25T15:00+00:00",
-       "window": "fixed",
-       "id": "vci-20261225-062047",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Une voiture rouge se crashe sur l'autoroute [60FPS]"
-      },
-      {
        "local": "16:30",
-       "utc": "2026-12-25T16:30+00:00",
-       "id": "vci-20261225-062359",
+       "utc": "2026-12-26T16:30+00:00",
        "window": "afternoon",
+       "id": "vci-20261225-062359",
        "status": "assigned",
        "title": "GTA 6 Gameplay FR – Une voiture rouge percute une glissière d'autoroute [60FPS]",
        "package": {
@@ -277,10 +259,10 @@
        }
       },
       {
-       "local": "21:05",
-       "utc": "2026-12-25T21:05+00:00",
-       "id": "vci-20261225-061843",
+       "local": "19:20",
+       "utc": "2026-12-26T19:20+00:00",
        "window": "evening",
+       "id": "vci-20261225-061843",
        "status": "assigned",
        "title": "GTA 6 Gameplay FR – Un hydravion amerrit dans les arbres [60FPS]",
        "package": {
@@ -306,6 +288,74 @@
          "volume_db": -26.0
         }
        }
+      },
+      {
+       "local": "21:05",
+       "utc": "2026-12-26T21:05+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "cap": 4,
+     "slots": [
+      {
+       "local": "12:45",
+       "utc": "2026-12-27T12:45+00:00",
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "16:30",
+       "utc": "2026-12-27T16:30+00:00",
+       "window": "afternoon",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "19:20",
+       "utc": "2026-12-27T19:20+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "21:05",
+       "utc": "2026-12-27T21:05+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      }
+     ]
+    }
+   ],
+   "target": 28,
+   "cap": 4,
+   "filled_today": 1,
+   "empty_next_days": 5
+  },
+  "instagram": {
+   "days": [
+    {
+     "date": "2026-12-25",
+     "cap": 1,
+     "slots": [
+      {
+       "local": "20:15",
+       "utc": "2026-12-25T20:15+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
       }
      ]
     },
@@ -388,8 +438,8 @@
    ],
    "target": 28,
    "cap": 4,
-   "filled_today": 4,
-   "empty_next_days": 8
+   "filled_today": 0,
+   "empty_next_days": 9
   }
  },
  "blocked": [

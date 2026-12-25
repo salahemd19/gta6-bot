@@ -2,26 +2,26 @@
  "jobs": {
   "approvals": {
    "failures": 0,
-   "last_ok": "2026-12-25T09:07:07+00:00",
+   "last_ok": "2026-12-25T12:39:52+00:00",
    "result": "no new decision",
    "error": null
   },
   "produce": {
    "failures": 0,
-   "last_ok": "2026-12-25T09:10:51+00:00",
+   "last_ok": "2026-12-25T12:42:11+00:00",
    "result": "automatic approval: the daily job makes the videos (ops.yml daily cron)",
    "error": null
   },
   "calendar": {
    "failures": 0,
-   "last_ok": "2026-12-25T09:10:48+00:00",
-   "result": "youtube 4/4 today | tiktok 4/4 today",
+   "last_ok": "2026-12-25T12:42:06+00:00",
+   "result": "youtube 1/4 today | tiktok 1/4 today | instagram 0/4 today",
    "error": null
   },
   "analytics_collect": {
    "failures": 0,
-   "last_ok": "2026-12-25T09:10:51+00:00",
-   "result": "92 YouTube readings; 23 new retention readings (TikTok needs a CSV import)",
+   "last_ok": "2026-12-25T12:42:11+00:00",
+   "result": "94 YouTube readings; 23 new retention readings (TikTok needs a CSV import)",
    "error": null
   },
   "analytics_report": {
@@ -32,26 +32,26 @@
   },
   "reviews": {
    "failures": 0,
-   "last_ok": "2026-12-25T09:10:48+00:00",
-   "result": "24 verdicts recorded, 0 refused",
+   "last_ok": "2026-12-25T12:42:06+00:00",
+   "result": "no new verdict",
    "error": null
   },
   "post_buffer": {
-   "failures": 23,
-   "last_ok": "2026-12-24T01:23:36+00:00",
-   "result": "failed",
-   "error": "Buffer rate limit reached (30d window, opens again in 77.0 h)"
+   "failures": 0,
+   "last_ok": "2026-12-25T12:42:09+00:00",
+   "result": "scheduled ['vci-20261225-062910 tiktok', 'vci-20261225-062910 youtube', 'vci-20261225-062359 tiktok', 'vci-20261225-061843 tiktok']; confirmed nothing; Buffer day cap reached for ['youtube'] (youtube 1/day), moved to another day",
+   "error": null
   },
   "verify_youtube": {
    "failures": 0,
-   "last_ok": "2026-12-25T09:10:48+00:00",
+   "last_ok": "2026-12-25T12:42:09+00:00",
    "result": "nothing to verify",
    "error": null
   },
   "monitor": {
    "failures": 0,
-   "last_ok": "2026-12-25T09:10:51+00:00",
-   "result": "0 checks; alerts: none; unexpected state changes: 0",
+   "last_ok": "2026-12-25T12:42:11+00:00",
+   "result": "1 checks; alerts: none; unexpected state changes: 0",
    "error": null
   },
   "music_trends": {
@@ -70,38 +70,43 @@
  "workflows": {
   "radar.yml": {
    "name": "Discovery radar",
-   "health": "stale",
-   "age_h": 7.4,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51703890338",
-   "recovered": "stale:51703890338"
+   "health": "ok",
+   "age_h": 3.2,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51763111769"
   },
   "engine.yml": {
    "name": "Ingest and analysis",
    "health": "ok",
-   "age_h": 6.3,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51712491239"
+   "age_h": 1.3,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51777707172"
   },
   "backup.yml": {
    "name": "Database backup",
    "health": "ok",
-   "age_h": 5.3,
+   "age_h": 8.8,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51720503194"
   },
   "post.yml": {
    "name": "Publisher",
    "health": "ok",
-   "age_h": 0.3,
+   "age_h": 3.8,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51758469545"
   },
   "telegram.yml": {
    "name": "Telegram approvals",
+   "health": "stale",
+   "age_h": 4.5,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51752920413",
+   "recovered": "stale:51752920413"
+  },
+  "narrated.yml": {
+   "name": "Narrated videos",
    "health": "ok",
-   "age_h": 1.0,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51752920413"
+   "age_h": 1.1,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51778953708"
   }
  },
  "alerts": [
-  "Job post_buffer: Buffer rate limit reached (30d window, opens again in 77.0 h)",
   "Not confirmed public: vci-20261222-chute on tiktok",
   "Not confirmed public: vci-20261222-voiture on tiktok",
   "Not confirmed public: vci-20261223-jetski on tiktok",
@@ -114,6 +119,6 @@
   "Not confirmed public: vci-20261224-110126 on tiktok",
   "Not confirmed public: vci-20261224-111846 on tiktok",
   "Not confirmed public: vci-20261224-112042 on tiktok",
-  "Workflow Discovery radar: stale"
+  "Workflow Telegram approvals: stale"
  ]
 }

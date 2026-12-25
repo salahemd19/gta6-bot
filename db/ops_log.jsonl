@@ -1601,3 +1601,12 @@
 {"at": "2026-12-25T09:10:51+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
 {"at": "2026-12-25T09:10:51+00:00", "job": "produce", "result": "ok", "detail": "automatic approval: the daily job makes the videos (ops.yml daily cron)"}
 {"at": "2026-12-25T09:10:54+00:00", "job": "recovery", "result": "ok", "detail": "radar.yml was stale; started again"}
+{"at": "2026-12-25T12:39:52+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-12-25T12:42:06+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
+{"at": "2026-12-25T12:42:06+00:00", "job": "calendar", "result": "ok", "detail": "youtube 1/4 today | tiktok 1/4 today | instagram 0/4 today"}
+{"at": "2026-12-25T12:42:09+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled ['vci-20261225-062910 tiktok', 'vci-20261225-062910 youtube', 'vci-20261225-062359 tiktok', 'vci-20261225-061843 tiktok']; confirmed nothing; Buffer day cap reached for ['youtube'] (youtube 1/day), moved to another day"}
+{"at": "2026-12-25T12:42:09+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
+{"at": "2026-12-25T12:42:11+00:00", "job": "analytics_collect", "result": "ok", "detail": "94 YouTube readings; 23 new retention readings (TikTok needs a CSV import)"}
+{"at": "2026-12-25T12:42:11+00:00", "job": "monitor", "result": "ok", "detail": "1 checks; alerts: none; unexpected state changes: 0"}
+{"at": "2026-12-25T12:42:11+00:00", "job": "produce", "result": "ok", "detail": "automatic approval: the daily job makes the videos (ops.yml daily cron)"}
+{"at": "2026-12-25T12:42:15+00:00", "job": "recovery", "result": "ok", "detail": "telegram.yml was stale; started again"}

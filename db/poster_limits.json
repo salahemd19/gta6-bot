@@ -1,0 +1,7 @@
+{
+ "youtube": {
+  "per_day": 1,
+  "at": "2026-12-25T12:42:08+00:00",
+  "message": "LimitReachedError: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
+ }
+}
