@@ -1,9 +1,9 @@
-# VICECITY INTEL — Weekly report (2026-12-24)
+# VICECITY INTEL — Weekly report (2026-12-25)
 
 ## Youtube
-- Videos published in the last 7 days with data: 27
+- Videos published in the last 7 days with data: 28
 - Median 24 h views: 865 (n=20)
-- Most viewed: GTA 6 Gameplay FR – Une décapotable atterrit sur un toit avec un pneu géant [60FPS] (2633)
+- Most viewed: GTA 6 Gameplay FR – Une décapotable atterrit sur un toit avec un pneu géant [60FPS] (3300)
 - Not collected: completion, rewatches
 
 ## Tiktok

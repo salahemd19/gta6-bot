@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T20:59+00:00",
+ "generated": "2026-12-25T09:10+00:00",
  "platforms": {
   "youtube": {
    "retention_by": {
@@ -10,13 +10,13 @@
     "length": [],
     "source_type": []
    },
-   "videos": 183,
+   "videos": 184,
    "measured_24h": 58,
    "median_24h": 166.0,
-   "median_latest_views": 265.0,
-   "median_like_rate_pct": 1.35,
+   "median_latest_views": 266.5,
+   "median_like_rate_pct": 1.31,
    "views_per_follower_median": 5.35,
-   "top_share_of_views": 0.03,
+   "top_share_of_views": 0.04,
    "not_collected": [
     "completion",
     "rewatches"
@@ -756,9 +756,17 @@
  "recent": [
   {
    "platform": "youtube",
+   "title": "GTA 6 Gameplay FR – Une Corvette jaune défonce des barils de chantier [60FPS]",
+   "published_at": "2026-12-24T21:25:08Z",
+   "views": 894,
+   "views_24h": null,
+   "item": "vci-20261224-105203"
+  },
+  {
+   "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Une voiture percute une glissière et se retourne [60FPS]",
    "published_at": "2026-12-24T20:35:10Z",
-   "views": 101,
+   "views": 796,
    "views_24h": null,
    "item": "vci-20261224-112042"
   },
@@ -766,7 +774,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Une voiture roule sur le flanc sur l'autoroute [60FPS]",
    "published_at": "2026-12-24T19:45:23Z",
-   "views": 327,
+   "views": 711,
    "views_24h": null,
    "item": "vci-20261224-111846"
   },
@@ -782,7 +790,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Une voiture orange se retourne dans le trafic de nuit [60FPS]",
    "published_at": "2026-12-24T18:25:25Z",
-   "views": 216,
+   "views": 455,
    "views_24h": null,
    "item": "vci-20261224-110126"
   },
@@ -790,7 +798,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Un SUV blanc enchaîne les collisions en ville [60FPS]",
    "published_at": "2026-12-24T17:40:36Z",
-   "views": 578,
+   "views": 831,
    "views_24h": null,
    "item": "vci-20261224-104852"
   },
@@ -798,7 +806,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Une voiture bleue est percutée en pleine rue [60FPS]",
    "published_at": "2026-12-24T16:50:17Z",
-   "views": 752,
+   "views": 825,
    "views_24h": null,
    "item": "vci-20261224-105803"
   },
@@ -806,7 +814,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Cascade en quad qui finit en vol plané [60FPS]",
    "published_at": "2026-12-24T16:00:11Z",
-   "views": 825,
+   "views": 867,
    "views_24h": null,
    "item": "vci-20261224-110013"
   },
@@ -814,7 +822,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Un jet-ski percute un yacht en pleine mer [60FPS]",
    "published_at": "2026-12-23T21:30:07Z",
-   "views": 993,
+   "views": 1073,
    "views_24h": 993,
    "item": "vci-20261223-jetski"
   },
@@ -822,7 +830,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Une décapotable atterrit sur un toit avec un pneu géant [60FPS]",
    "published_at": "2026-12-23T20:40:38Z",
-   "views": 2633,
+   "views": 3300,
    "views_24h": 2633,
    "item": "vci-20261223-pneu"
   },
@@ -830,7 +838,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Une voiture en fuite prend feu et explose",
    "published_at": "2026-12-23T19:45:06Z",
-   "views": 858,
+   "views": 864,
    "views_24h": 856,
    "item": "vci-20261223-police"
   },
@@ -846,7 +854,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Une voiture se retourne après une rampe [60FPS]",
    "published_at": "2026-12-23T18:55:15Z",
-   "views": 1181,
+   "views": 1226,
    "views_24h": 1147,
    "item": "vci-20261223-rampe"
   },
@@ -854,7 +862,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Une voiture est écrasée par un train sur les rails [60FPS]",
    "published_at": "2026-12-23T16:30:37Z",
-   "views": 976,
+   "views": 1010,
    "views_24h": 972,
    "item": "vci-20261223-trains"
   },
@@ -862,7 +870,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Une voiture tombe d'un pont levant dans l'eau [60FPS]",
    "published_at": "2026-12-23T13:05:16Z",
-   "views": 1288,
+   "views": 1309,
    "views_24h": 1227,
    "item": "vci-20261223-rails"
   },
@@ -870,7 +878,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Un motard est projeté par-dessus une grille",
    "published_at": "2026-12-23T12:20:20Z",
-   "views": 875,
+   "views": 879,
    "views_24h": 874,
    "item": "vci-20261223-motard"
   },
@@ -894,7 +902,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Il teste un tremplin secret à moto et finit dans le mur [60FPS]",
    "published_at": "2026-12-22T19:30:37Z",
-   "views": 1219,
+   "views": 1230,
    "views_24h": 1038,
    "item": "vci-20261222-tremplin"
   },
@@ -902,7 +910,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Il détruit sa voiture toute neuve en sortant du garage [60FPS]",
    "published_at": "2026-12-22T18:30:36Z",
-   "views": 1247,
+   "views": 1253,
    "views_24h": 1068,
    "item": "vci-20261222-voiture"
   },
@@ -910,7 +918,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Elle saute d'une tour en parachute et s'écrase sur un toit [60FPS]",
    "published_at": "2026-12-22T17:30:01Z",
-   "views": 1156,
+   "views": 1157,
    "views_24h": 898,
    "item": "vci-20261222-chute"
   },
@@ -918,7 +926,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Il vole trop bas en hydravion et finit dans l'eau [60FPS]",
    "published_at": "2026-12-21T20:00:38Z",
-   "views": 1154,
+   "views": 1151,
    "views_24h": 923,
    "item": "vci-20261221-hydravion"
   },
@@ -945,14 +953,6 @@
    "views": 154,
    "views_24h": 75,
    "item": "vci-20261220-blinde"
-  },
-  {
-   "platform": "youtube",
-   "title": "GTA 6 Gameplay FR – Un parachute rate sa cible contre une tour [60FPS]",
-   "published_at": "2026-12-20T13:08:51Z",
-   "views": 21,
-   "views_24h": 9,
-   "item": "vci-20261211-204734"
   }
  ]
 }
