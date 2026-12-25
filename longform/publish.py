@@ -64,14 +64,14 @@ def description(meta, chs, s):
     L = LABELS.get(s.get("language", "en"), LABELS["en"])
     first_two = meta["description_lead"]
     lines = [*first_two, ""]
-    lines += [L["labels"], ""]
+    lines += [meta.get("labels_line") or L["labels"], ""]  # its own line when the video shows no labels on screen
     lines += [L["chapters"]] + [f"{S.mmss(c['start_s'])} {c['title']}" for c in chs] + [""]
     tested = any(c["label"] == "TESTED" for c in s["claims"])
     lines += [L["protocol"] if tested else L["method"], s["protocol"], ""]
     if meta.get("timestamps"):
         lines += [L["timestamps"]] + [f"- {t}" for t in meta["timestamps"]] + [""]
     lines += [L["sources"]]
-    for c in s["claims"]:
+    for c in ([] if meta.get("clips_only") else s["claims"]):  # clips_only: the credited clips are the sources
         for src in c["sources"]:
             lines.append(f"- {c['id']}: {src}")
     seen = set()

@@ -1,0 +1,1004 @@
+{
+ "id": "lf004",
+ "working_title": "Top 7 des infiltrations les plus folles de GTA 6",
+ "pillar": "E",
+ "format": "ranked",
+ "target_duration": "compact",
+ "language": "fr",
+ "montage": true,
+ "spoilers": "none: free-roam places only, no story scene",
+ "thesis": "Seven guarded places in GTA 6 ranked by the views of the most-watched source video shown for each, with what really happens on screen, including the times the player is spotted.",
+ "chosen_hook": "A",
+ "hooks": [
+  {
+   "id": "A",
+   "text": "Dans GTA 6, un joueur entre dans la prison d'État à pied, devant les gardes. C'est notre numéro un. Et il y a trois façons d'essayer.",
+   "score": 37,
+   "band": "WEAK",
+   "formula": "Unclassified",
+   "panel": {
+    "SPECIFICITY": 74,
+    "ADDRESS": 26,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 72
+   }
+  },
+  {
+   "id": "B",
+   "text": "Sept lieux interdits de GTA 6. Une prison, une centrale nucléaire, une base militaire. Et des joueurs qui entrent quand même.",
+   "score": 41,
+   "band": "WEAK",
+   "formula": "Unclassified",
+   "panel": {
+    "SPECIFICITY": 74,
+    "ADDRESS": 26,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "id": "C",
+   "text": "Regardez les gardes : dans GTA 6, ce joueur entre dans la prison d'État, et personne ne bouge.",
+   "score": 39,
+   "band": "WEAK",
+   "formula": "Unclassified",
+   "panel": {
+    "SPECIFICITY": 62,
+    "ADDRESS": 26,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  }
+ ],
+ "protocol": "Vues publiques relevées le 22 décembre 2026. Chaque lieu prend les vues de la vidéo la plus regardée parmi celles qu'on montre. Extraits courts et crédités ; leur son est coupé quand l'auteur parle.",
+ "claims": [
+  {
+   "id": "V1",
+   "label": "UNVERIFIED",
+   "text": "Classement VICECITY INTEL : vues publiques de la vidéo la plus regardée parmi celles montrées pour chaque lieu, relevées le 22 décembre 2026. Ce n'est pas un classement officiel, ni la liste des vidéos d'infiltration les plus vues.",
+   "sources": [
+    "1. Prison d'État: 4931783 vues",
+    "2. Banque: 1964125 vues",
+    "3. Commissariat: 1340929 vues",
+    "4. Centrale nucléaire: 1332895 vues",
+    "5. Planque de gang: 875545 vues",
+    "6. Base militaire: 314784 vues",
+    "7. Avion de ligne: 135530 vues"
+   ],
+   "protocol": "max(views) of the source videos shown per place",
+   "result": null
+  },
+  {
+   "id": "A1",
+   "label": "CONFIRMED",
+   "text": "Traversée du terminal, garde près de la passerelle, avion vide ; l'auteur montre qu'on peut déposer son pistolet avant le contrôle.",
+   "sources": [
+    "https://www.youtube.com/watch?v=y__B7kpgd1Q&t=106s (Double S Gaming)",
+    "https://www.youtube.com/watch?v=y__B7kpgd1Q&t=146s (Double S Gaming)",
+    "seen in the credited excerpt, frame by frame, 22 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "A2",
+   "label": "COMMUNITY DISCOVERY",
+   "text": "Au décollage, avis de recherche : selon la légende de l'auteur, non vérifié par nous.",
+   "sources": [
+    "https://www.youtube.com/watch?v=y__B7kpgd1Q&t=244s (Double S Gaming)",
+    "seen in the credited excerpt, frame by frame, 22 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "M1",
+   "label": "CONFIRMED",
+   "text": "Poste de garde, ascension du pylône, une étoile de recherche et un appel radio pour intrusion.",
+   "sources": [
+    "https://www.youtube.com/watch?v=j7tXcwcpOhQ&t=692s (LunarGaming)",
+    "https://www.youtube.com/watch?v=j7tXcwcpOhQ&t=764s (LunarGaming)",
+    "seen in the credited excerpt, frame by frame, 22 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "G1",
+   "label": "CONFIRMED",
+   "text": "Motel en ruine (La Cascara Motel dans le titre de l'auteur), garde neutralisé devant une porte marquée KEEP OUT.",
+   "sources": [
+    "https://www.youtube.com/watch?v=XEX-oXRl4GU&t=205s (Gravezz)",
+    "seen in the credited excerpt, frame by frame, 22 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "N1",
+   "label": "CONFIRMED",
+   "text": "Entrée en gilet jaune par une grille ouverte ; dans un autre essai, porte rouge à symbole radioactif avec étoiles affichées.",
+   "sources": [
+    "https://www.youtube.com/watch?v=WXo35q3HAPw&t=688s (HJDoogan)",
+    "https://www.youtube.com/watch?v=WXo35q3HAPw&t=742s (HJDoogan)",
+    "seen in the credited excerpt, frame by frame, 22 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "C1",
+   "label": "CONFIRMED",
+   "text": "Porte marquée ARMORY, armes et armoire à pharmacie, départ en blindé de police.",
+   "sources": [
+    "https://www.youtube.com/watch?v=3mGdR3nKDZI&t=1182s (Cbass 2.0)",
+    "https://www.youtube.com/watch?v=3mGdR3nKDZI&t=1640s (Cbass 2.0)",
+    "seen in the credited excerpt, frame by frame, 22 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "B1",
+   "label": "CONFIRMED",
+   "text": "Guichet Lombank braqué, le total augmente à droite de l'écran.",
+   "sources": [
+    "https://www.youtube.com/watch?v=zajYEN7NlGE&t=186s (Nemsk)",
+    "seen in the credited excerpt, frame by frame, 22 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "B2",
+   "label": "CONFIRMED",
+   "text": "Lucia vide un coffre de bureau puis la salle des coffres.",
+   "sources": [
+    "https://www.youtube.com/watch?v=cRhg1H7C38w&t=1196s (Perfect Score)",
+    "seen in the credited excerpt, frame by frame, 22 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "P1",
+   "label": "CONFIRMED",
+   "text": "À pied : accueil, gardes, puis grille haute tension verrouillée.",
+   "sources": [
+    "https://www.youtube.com/watch?v=ENVC5G6A4mY&t=608s (HJDoogan)",
+    "seen in the credited excerpt, frame by frame, 22 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "P2",
+   "label": "CONFIRMED",
+   "text": "Voiture de police devant la grille fermée ; plus tard, recherché, il atteint le bâtiment Leonida State Prison.",
+   "sources": [
+    "https://www.youtube.com/watch?v=JMh638ZApk4&t=268s (Scrood)",
+    "https://www.youtube.com/watch?v=JMh638ZApk4&t=426s (Scrood)",
+    "seen in the credited excerpt, frame by frame, 22 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "P3",
+   "label": "COMMUNITY DISCOVERY",
+   "text": "HJDoogan annonce une entrée réussie sans être repéré (titre et chapitre « Successful undetected breach ») ; non montrée ici car trop sombre.",
+   "sources": [
+    "https://www.youtube.com/watch?v=ENVC5G6A4mY&t=608s (HJDoogan)",
+    "seen in the credited excerpt, frame by frame, 22 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  }
+ ],
+ "beats": [
+  {
+   "id": 1,
+   "chapter": "La règle du classement",
+   "kind": "hook",
+   "claims": [
+    "P1"
+   ],
+   "on_screen": "Prison only: he walks in past the guard, watches the guards over his shoulder, then the three attempts teased.",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "yt-ENVC5G6A4mY-608",
+     "in": 3.8,
+     "out": 6.8,
+     "gain": -90
+    },
+    {
+     "id": "yt-ENVC5G6A4mY-608",
+     "in": 21.2,
+     "out": 23.9,
+     "gain": -90,
+     "gamma": 1.1
+    },
+    {
+     "id": "yt-JMh638ZApk4-268",
+     "in": 2.0,
+     "out": 3.0,
+     "gain": -90,
+     "gamma": 1.1
+    },
+    {
+     "id": "yt-ENVC5G6A4mY-608",
+     "in": 18.8,
+     "out": 19.7,
+     "gain": -90,
+     "gamma": 1.1
+    },
+    {
+     "id": "yt-JMh638ZApk4-426",
+     "in": 6.2,
+     "out": 7.1,
+     "gain": -90,
+     "gamma": 1.1
+    }
+   ],
+   "narration": "Dans GTA 6, un joueur entre dans la prison d'État à pied, devant les gardes. C'est notre numéro un. Et il y a trois façons d'essayer.",
+   "est_s": 8.5,
+   "music": "tension-low",
+   "library": [
+    {
+     "id": "yt-ENVC5G6A4mY-608"
+    },
+    {
+     "id": "yt-JMh638ZApk4-268"
+    },
+    {
+     "id": "yt-JMh638ZApk4-426"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "chapter": "La règle du classement",
+   "kind": "rule",
+   "claims": [
+    "V1"
+   ],
+   "on_screen": "Stolen airliner, military checkpoint through a scope, bank robbery.",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "yt-y__B7kpgd1Q-244",
+     "in": 7,
+     "out": 9
+    },
+    {
+     "id": "yt-j7tXcwcpOhQ-692",
+     "in": 4.8,
+     "out": 6.8
+    },
+    {
+     "id": "yt-zajYEN7NlGE-186",
+     "in": 4,
+     "out": 6.2
+    }
+   ],
+   "narration": "La règle ? On classe chaque lieu selon les vues de sa vidéo la plus regardée ici. Et attention, tout n'est pas discret !",
+   "est_s": 6.2,
+   "music": "tension-low",
+   "library": [
+    {
+     "id": "yt-y__B7kpgd1Q-244"
+    },
+    {
+     "id": "yt-j7tXcwcpOhQ-692"
+    },
+    {
+     "id": "yt-zajYEN7NlGE-186"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "chapter": "7. Avion de ligne",
+   "kind": "place",
+   "claims": [
+    "V1",
+    "A1"
+   ],
+   "on_screen": "Jason crosses the terminal among travellers",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "yt-y__B7kpgd1Q-106",
+     "in": 0,
+     "out": 7
+    }
+   ],
+   "narration": "Numéro sept : l'avion de ligne. Il a laissé son pistolet avant le contrôle, et il marche comme un passager.",
+   "rank": {
+    "n": 7,
+    "name": "Avion de ligne",
+    "sub": "136 000 vues  |  vidéo source"
+   },
+   "est_s": 7,
+   "music": "chase",
+   "library": [
+    {
+     "id": "yt-y__B7kpgd1Q-106"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "chapter": "7. Avion de ligne",
+   "kind": "place",
+   "claims": [
+    "A1"
+   ],
+   "on_screen": "Down to the jet bridge, past a guard on the left",
+   "text": "",
+   "voice_at": 3.6,
+   "cuts": [
+    {
+     "id": "yt-y__B7kpgd1Q-106",
+     "in": 19.5,
+     "out": 26
+    }
+   ],
+   "narration": "Et là, regardez le garde, à gauche. Il le laisse passer.",
+   "est_s": 6.5,
+   "music": "chase",
+   "library": [
+    {
+     "id": "yt-y__B7kpgd1Q-106"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "chapter": "7. Avion de ligne",
+   "kind": "place",
+   "claims": [
+    "A1"
+   ],
+   "on_screen": "Bar and staircase, then the empty rows",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "yt-y__B7kpgd1Q-146",
+     "in": 4,
+     "out": 7.5,
+     "gamma": 1.15
+    },
+    {
+     "id": "yt-y__B7kpgd1Q-146",
+     "in": 14,
+     "out": 17
+    }
+   ],
+   "narration": "À bord, il a tout pour lui : un bar, un escalier, et des rangées vides.",
+   "est_s": 6.5,
+   "music": "chase",
+   "library": [
+    {
+     "id": "yt-y__B7kpgd1Q-146"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "chapter": "7. Avion de ligne",
+   "kind": "place",
+   "claims": [
+    "A2"
+   ],
+   "on_screen": "The jet leaves the terminal",
+   "text": "",
+   "voice_at": 1.0,
+   "cuts": [
+    {
+     "id": "yt-y__B7kpgd1Q-244",
+     "in": 15,
+     "out": 24
+    }
+   ],
+   "narration": "Et il part avec ! Par contre, l'auteur prévient : dès le décollage, vous êtes recherché.",
+   "est_s": 9,
+   "music": "chase",
+   "library": [
+    {
+     "id": "yt-y__B7kpgd1Q-244"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "chapter": "6. Base militaire",
+   "kind": "place",
+   "claims": [
+    "V1",
+    "M1"
+   ],
+   "on_screen": "Camouflaged behind a concrete block, then the checkpoint",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "yt-j7tXcwcpOhQ-692",
+     "in": 8.5,
+     "out": 16
+    }
+   ],
+   "narration": "Numéro six : la base militaire. À l'entrée, des blindés, une barrière, et un seul homme en camouflage.",
+   "rank": {
+    "n": 6,
+    "name": "Base militaire",
+    "sub": "315 000 vues  |  vidéo source"
+   },
+   "est_s": 7.5,
+   "music": "chase",
+   "library": [
+    {
+     "id": "yt-j7tXcwcpOhQ-692"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "chapter": "6. Base militaire",
+   "kind": "place",
+   "claims": [
+    "M1"
+   ],
+   "on_screen": "He walks to the gate, then climbs the mast",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "yt-j7tXcwcpOhQ-692",
+     "in": 24,
+     "out": 27
+    },
+    {
+     "id": "yt-j7tXcwcpOhQ-764",
+     "in": 9,
+     "out": 14
+    }
+   ],
+   "narration": "Il avance vers le poste, à pied. Et plus tard, il grimpe.",
+   "est_s": 8,
+   "music": "chase",
+   "library": [
+    {
+     "id": "yt-j7tXcwcpOhQ-692"
+    },
+    {
+     "id": "yt-j7tXcwcpOhQ-764"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "chapter": "6. Base militaire",
+   "kind": "place",
+   "claims": [
+    "M1"
+   ],
+   "on_screen": "Radio call, then jets and hangars from the top of the mast, one wanted star",
+   "text": "",
+   "voice_at": 5.4,
+   "cuts": [
+    {
+     "id": "yt-j7tXcwcpOhQ-764",
+     "in": 14,
+     "out": 26
+    }
+   ],
+   "narration": "Vous voyez l'étoile, en haut à droite ? Il est repéré. Mais quelle vue !",
+   "est_s": 12,
+   "music": "chase",
+   "library": [
+    {
+     "id": "yt-j7tXcwcpOhQ-764"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "chapter": "5. Planque de gang",
+   "kind": "place",
+   "claims": [
+    "V1",
+    "G1"
+   ],
+   "on_screen": "Ruined rooms, blue barrels, a guard at the orange door",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "yt-XEX-oXRl4GU-205",
+     "in": 10,
+     "out": 18.5
+    }
+   ],
+   "narration": "Numéro cinq : la planque de gang. Un motel en ruine, des barils partout, et un garde devant la porte.",
+   "rank": {
+    "n": 5,
+    "name": "Planque de gang",
+    "sub": "876 000 vues  |  vidéo source"
+   },
+   "est_s": 8.5,
+   "music": "chase",
+   "library": [
+    {
+     "id": "yt-XEX-oXRl4GU-205"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "chapter": "5. Planque de gang",
+   "kind": "place",
+   "claims": [
+    "G1"
+   ],
+   "on_screen": "He closes in on the guard at the KEEP OUT door",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "yt-XEX-oXRl4GU-205",
+     "in": 18.5,
+     "out": 26
+    }
+   ],
+   "narration": "« Défense d'entrer », c'est écrit dessus. Et le garde ne voit rien venir.",
+   "est_s": 7.5,
+   "music": "chase",
+   "library": [
+    {
+     "id": "yt-XEX-oXRl4GU-205"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "chapter": "4. Centrale nucléaire",
+   "kind": "place",
+   "claims": [
+    "V1",
+    "N1"
+   ],
+   "on_screen": "High-vis vest, then the open security gate",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "yt-WXo35q3HAPw-688",
+     "in": 12,
+     "out": 13.8,
+     "gain": -90
+    },
+    {
+     "id": "yt-WXo35q3HAPw-688",
+     "in": 22.5,
+     "out": 27.0,
+     "gain": -90
+    }
+   ],
+   "narration": "Numéro quatre : la centrale nucléaire. L'astuce ? Un gilet jaune. Et il entre à pied.",
+   "rank": {
+    "n": 4,
+    "name": "Centrale nucléaire",
+    "sub": "1,33 M vues  |  vidéo source"
+   },
+   "est_s": 6.3,
+   "music": "chase",
+   "library": [
+    {
+     "id": "yt-WXo35q3HAPw-688"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "chapter": "4. Centrale nucléaire",
+   "kind": "place",
+   "claims": [
+    "N1"
+   ],
+   "on_screen": "Runs to the giant red round door; search stars",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "yt-WXo35q3HAPw-742",
+     "in": 11.5,
+     "out": 19.5,
+     "gain": -90
+    }
+   ],
+   "narration": "Et au fond, il y a ça : une porte rouge géante, avec le symbole radioactif. Par contre, regardez les étoiles. Cette fois, on le cherche.",
+   "est_s": 8.0,
+   "music": "chase",
+   "library": [
+    {
+     "id": "yt-WXo35q3HAPw-742"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "chapter": "3. Commissariat",
+   "kind": "place",
+   "claims": [
+    "V1",
+    "C1"
+   ],
+   "on_screen": "He opens the door marked ARMORY",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "yt-3mGdR3nKDZI-1182",
+     "in": 9,
+     "out": 15.5,
+     "gain": -90,
+     "gamma": 1.25
+    }
+   ],
+   "narration": "Numéro trois : le commissariat. Sur la porte, un mot : armurerie. Et elle est pleine.",
+   "rank": {
+    "n": 3,
+    "name": "Commissariat",
+    "sub": "1,34 M vues  |  vidéo source"
+   },
+   "est_s": 6.5,
+   "music": "chase",
+   "library": [
+    {
+     "id": "yt-3mGdR3nKDZI-1182"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "chapter": "3. Commissariat",
+   "kind": "place",
+   "claims": [
+    "C1"
+   ],
+   "on_screen": "Rifles on the bench, medicine cabinet",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "yt-3mGdR3nKDZI-1182",
+     "in": 17,
+     "out": 18.5,
+     "gain": -90,
+     "gamma": 1.25
+    },
+    {
+     "id": "yt-3mGdR3nKDZI-1182",
+     "in": 20,
+     "out": 23,
+     "gain": -90,
+     "gamma": 1.25
+    }
+   ],
+   "narration": "Des fusils, des munitions, et même une armoire à pharmacie.",
+   "est_s": 4.5,
+   "music": "chase",
+   "library": [
+    {
+     "id": "yt-3mGdR3nKDZI-1182"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "chapter": "3. Commissariat",
+   "kind": "place",
+   "claims": [
+    "C1"
+   ],
+   "on_screen": "Unlocks the armoured truck and drives out of the garage",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "yt-3mGdR3nKDZI-1640",
+     "in": 11,
+     "out": 15,
+     "gain": -90,
+     "gamma": 1.2
+    },
+    {
+     "id": "yt-3mGdR3nKDZI-1640",
+     "in": 22,
+     "out": 26,
+     "gain": -90
+    }
+   ],
+   "narration": "Et pour repartir ? Il prend le blindé de la police, au garage. Et il sort par la grande porte !",
+   "est_s": 8,
+   "music": "chase",
+   "library": [
+    {
+     "id": "yt-3mGdR3nKDZI-1640"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "chapter": "2. Banque",
+   "kind": "place",
+   "claims": [
+    "V1",
+    "B1"
+   ],
+   "on_screen": "Lombank counter, hands up",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "yt-zajYEN7NlGE-186",
+     "in": 10,
+     "out": 17.5
+    }
+   ],
+   "narration": "Numéro deux : la banque. Cheveux gris, gilet noir, et tout le monde lève les mains.",
+   "rank": {
+    "n": 2,
+    "name": "Banque",
+    "sub": "1,96 M vues  |  vidéo source"
+   },
+   "est_s": 7.5,
+   "music": "chase",
+   "library": [
+    {
+     "id": "yt-zajYEN7NlGE-186"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "chapter": "2. Banque",
+   "kind": "place",
+   "claims": [
+    "B1"
+   ],
+   "on_screen": "Bills handed over, the total climbs",
+   "text": "",
+   "voice_at": 0.2,
+   "cuts": [
+    {
+     "id": "yt-zajYEN7NlGE-186",
+     "in": 17.5,
+     "out": 22.5
+    }
+   ],
+   "narration": "À chaque liasse, le total grimpe, à droite.",
+   "est_s": 5.0,
+   "music": "chase",
+   "library": [
+    {
+     "id": "yt-zajYEN7NlGE-186"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "chapter": "2. Banque",
+   "kind": "place",
+   "claims": [
+    "B2"
+   ],
+   "on_screen": "Lucia: office safe, then the vault",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "yt-cRhg1H7C38w-1196",
+     "in": 8,
+     "out": 11.5
+    },
+    {
+     "id": "yt-cRhg1H7C38w-1196",
+     "in": 19.5,
+     "out": 26
+    }
+   ],
+   "narration": "L'autre méthode, c'est Lucia. D'abord le coffre du bureau. Ensuite, la salle des coffres. Et là, elle remplit son sac.",
+   "est_s": 10.0,
+   "music": "chase",
+   "library": [
+    {
+     "id": "yt-cRhg1H7C38w-1196"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "chapter": "1. Prison d'État",
+   "kind": "place",
+   "claims": [
+    "V1",
+    "P2"
+   ],
+   "on_screen": "Patrol car at the closed gate",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "yt-JMh638ZApk4-268",
+     "in": 9.5,
+     "out": 16.5,
+     "gain": -90,
+     "gamma": 1.4
+    }
+   ],
+   "narration": "Numéro un : la prison d'État. Premier essai, en voiture de police. Et la grille reste fermée.",
+   "rank": {
+    "n": 1,
+    "name": "Prison d'État",
+    "sub": "4,93 M vues  |  vidéo source"
+   },
+   "est_s": 7.0,
+   "music": "chase",
+   "library": [
+    {
+     "id": "yt-JMh638ZApk4-268"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "chapter": "1. Prison d'État",
+   "kind": "place",
+   "claims": [
+    "P1"
+   ],
+   "on_screen": "Reception, guards outside, first fence",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "yt-ENVC5G6A4mY-608",
+     "in": 6.8,
+     "out": 14,
+     "gain": -90
+    }
+   ],
+   "narration": "Deuxième essai : un autre joueur, à pied. Il traverse l'accueil. Les gardes sont là, et personne ne bouge.",
+   "est_s": 7.2,
+   "music": "chase",
+   "library": [
+    {
+     "id": "yt-ENVC5G6A4mY-608"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "chapter": "1. Prison d'État",
+   "kind": "place",
+   "claims": [
+    "P1"
+   ],
+   "on_screen": "Locked gate: high voltage, no trespassing",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "yt-ENVC5G6A4mY-608",
+     "in": 14,
+     "out": 18,
+     "gain": -90,
+     "gamma": 1.15
+    }
+   ],
+   "narration": "Et puis cette grille. Haute tension, accès interdit.",
+   "est_s": 4,
+   "music": "chase",
+   "library": [
+    {
+     "id": "yt-ENVC5G6A4mY-608"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "chapter": "1. Prison d'État",
+   "kind": "place",
+   "claims": [
+    "P2"
+   ],
+   "on_screen": "Through the fence gate, up the steps, LEONIDA STATE PRISON",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "yt-JMh638ZApk4-426",
+     "in": 14.5,
+     "out": 17.5,
+     "gain": -90,
+     "gamma": 1.2
+    },
+    {
+     "id": "yt-JMh638ZApk4-426",
+     "in": 20.5,
+     "out": 25.5,
+     "gain": -90,
+     "gamma": 1.25
+    }
+   ],
+   "narration": "Troisième essai : la force. Tout le monde le cherche. Et le voilà, devant la prison d'État de Leonida !",
+   "est_s": 8.0,
+   "music": "chase",
+   "library": [
+    {
+     "id": "yt-JMh638ZApk4-426"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "chapter": "Et vous ?",
+   "kind": "outro",
+   "claims": [
+    "P3"
+   ],
+   "on_screen": "Jet at the terminal, camouflage at the checkpoint",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "yt-y__B7kpgd1Q-244",
+     "in": 0,
+     "out": 5.5
+    },
+    {
+     "id": "yt-j7tXcwcpOhQ-692",
+     "in": 0,
+     "out": 3
+    }
+   ],
+   "narration": "Au fait, le joueur à pied a fini par réussir sans se faire repérer, d'après sa vidéo. Le lien est en description. Et vous, vous commencez par où ?",
+   "est_s": 8.5,
+   "music": "tension-low",
+   "library": [
+    {
+     "id": "yt-y__B7kpgd1Q-244"
+    },
+    {
+     "id": "yt-j7tXcwcpOhQ-692"
+    }
+   ]
+  }
+ ],
+ "dialogue": {
+  "yt-j7tXcwcpOhQ-764": [
+   [
+    15.0,
+    19.0,
+    "À toutes les unités : intrusion signalée sur les pistes."
+   ]
+  ]
+ },
+ "ending_cta": "Et vous, vous commencez par où ?",
+ "platform_sound": {
+  "file": "music/files/ytlib/hitman.mp3",
+  "track": "Hitman - Kevin MacLeod",
+  "source": "YouTube Audio Library (Creative Commons Attribution 4.0)",
+  "volume_pct": 20
+ }
+}

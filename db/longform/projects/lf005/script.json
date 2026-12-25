@@ -1,0 +1,848 @@
+{
+ "id": "lf005",
+ "working_title": "Top 10 des pires ratés de GTA 6",
+ "pillar": "E",
+ "format": "ranked",
+ "target_duration": "compact",
+ "language": "fr",
+ "montage": true,
+ "spoilers": "none: free-roam accidents only, no story scene",
+ "thesis": "Ten real player disasters in GTA 6, from a clumsy landing to a car driven into a painted tunnel, each shown in full and credited.",
+ "chosen_hook": "A",
+ "hooks": [
+  {
+   "id": "A",
+   "text": "Poursuivi par la police, il fonce dans ce tunnel. Sauf que ce n'est pas un tunnel. C'est notre numéro un !"
+  },
+  {
+   "id": "B",
+   "text": "Dix ratés de GTA 6, et le numéro un fonce à pleine vitesse dans un mur peint."
+  },
+  {
+   "id": "C",
+   "text": "Regardez ce tunnel : dans GTA 6, ce joueur va le regretter dans deux secondes."
+  }
+ ],
+ "protocol": "Classement de la rédaction, du petit raté au désastre. Clips courts de streamers, crédités à l'écran. Les ralentis sont annoncés.",
+ "claims": [
+  {
+   "id": "V1",
+   "label": "UNVERIFIED",
+   "text": "Classement VICECITY INTEL : l'avis de la rédaction, pas un classement officiel.",
+   "sources": [
+    "avis de la rédaction, 23 Dec 2026"
+   ],
+   "protocol": "editorial order, mildest to worst",
+   "result": null
+  },
+  {
+   "id": "F10",
+   "label": "CONFIRMED",
+   "text": "Saut à moto sur une rampe de gravier, chute à l'atterrissage.",
+   "sources": [
+    "https://www.twitch.tv/yaritaiji/clip/AdventurousAltruisticWebAMPEnergy-5NoLMsnHXlw13azO (@yaritaiji (Twitch))",
+    "seen in the credited clip, frame by frame, 23 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "F9",
+   "label": "CONFIRMED",
+   "text": "Voiture qui quitte une bretelle d'autoroute, vole, puis atterrit dans un buisson.",
+   "sources": [
+    "https://www.twitch.tv/baupenner/clip/GleamingObliviousMonkeyTheThing-fdUiWSxpVxNNK3Si (@baupenner (Twitch))",
+    "seen in the credited clip, frame by frame, 23 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "F8",
+   "label": "CONFIRMED",
+   "text": "Voiture de course touchée par un rival, sortie de route, chute dans l'eau.",
+   "sources": [
+    "https://www.twitch.tv/mertabimula/clip/DreamyFantasticUdonOpieOP-bcyATQ_csu60aMPK (@mertabimula (Twitch))",
+    "seen in the credited clip, frame by frame, 23 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "F7",
+   "label": "CONFIRMED",
+   "text": "Camion-citerne dans une base militaire ; un véhicule blindé arrive et la citerne explose. La cause exacte n'est pas affirmée.",
+   "sources": [
+    "https://www.twitch.tv/baupenner/clip/AltruisticFunWaffleKAPOW-tiLeAbS0LF-SJsxv (@baupenner (Twitch))",
+    "seen in the credited clip, frame by frame, 23 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "F6",
+   "label": "CONFIRMED",
+   "text": "Voiture qui glisse à la verticale sur l'autoroute puis se couche.",
+   "sources": [
+    "https://www.twitch.tv/dragonboba_vt/clip/ColdTalentedDogAMPTropPunch-Ur10fxQY-mhjU3Wy (@dragonboba_vt (Twitch))",
+    "seen in the credited clip, frame by frame, 23 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "F5",
+   "label": "CONFIRMED",
+   "text": "Accident de moto à deux : elle tombe dans l'herbe, lui dans un tas de feuilles.",
+   "sources": [
+    "https://www.twitch.tv/strippin/clip/AgreeableSolidAmazonSquadGoals-h3EwkzeUjlVCvkdy (@strippin (Twitch))",
+    "seen in the credited clip, frame by frame, 23 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "F4",
+   "label": "CONFIRMED",
+   "text": "Avion de chasse sur la tranche, altimètre du jeu à 3 m, explosion.",
+   "sources": [
+    "https://www.twitch.tv/baupenner/clip/ArtsyFamousWoodcockSquadGoals-SkQ46ITjyzqTGraR (@baupenner (Twitch))",
+    "seen in the credited clip, frame by frame, 23 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "F3",
+   "label": "CONFIRMED",
+   "text": "Pick-up sur un pont ferroviaire, tour complet, coincé.",
+   "sources": [
+    "https://www.twitch.tv/baupenner/clip/MushyIntelligentRhinocerosDoubleRainbow-O4nC8GnXl_LxPOjV (@baupenner (Twitch))",
+    "seen in the credited clip, frame by frame, 23 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "F2",
+   "label": "CONFIRMED",
+   "text": "Cinq étoiles, pont levé, saut, choc contre un panneau d'autoroute.",
+   "sources": [
+    "https://kick.com/primetime/clips/clip_01M8YSCSCHG8KW9B111FP4CM3K (@primetime (Kick))",
+    "seen in the credited clip, frame by frame, 23 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "F1",
+   "label": "CONFIRMED",
+   "text": "Voiture qui percute une fresque peinte sous un pont ; le GPS du jeu affichait « Turn Left ».",
+   "sources": [
+    "https://www.twitch.tv/kaicenat/clip/BraveConfidentWoodpeckerNotLikeThis-qnwT3ZHX9SpgKTZb (@kaicenat (Twitch))",
+    "seen in the credited clip, frame by frame, 23 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  }
+ ],
+ "beats": [
+  {
+   "id": 1,
+   "chapter": "Le faux tunnel",
+   "kind": "hook",
+   "claims": [
+    "F1"
+   ],
+   "on_screen": "Police chase, the bridge ahead, then three disasters teased",
+   "text": "",
+   "voice_at": 0.25,
+   "cuts": [
+    {
+     "id": "tw-BraveConfidentWoodpeckerNotLikeThis-qnwT3ZHX9SpgKTZb",
+     "in": 0,
+     "out": 2.2,
+     "crop": [
+      332,
+      300,
+      1266,
+      712
+     ]
+    },
+    {
+     "id": "tw-BraveConfidentWoodpeckerNotLikeThis-qnwT3ZHX9SpgKTZb",
+     "in": 8.35,
+     "out": 9.95,
+     "crop": [
+      332,
+      300,
+      1266,
+      712
+     ]
+    },
+    {
+     "id": "clip_01M8YSCSCHG8KW9B111FP4CM3K",
+     "in": 4.0,
+     "out": 5.3,
+     "gain": -90
+    },
+    {
+     "id": "tw-ColdTalentedDogAMPTropPunch-Ur10fxQY-mhjU3Wy",
+     "in": 0.2,
+     "out": 1.6,
+     "gain": -90,
+     "crop": [
+      320,
+      235,
+      1330,
+      748
+     ]
+    },
+    {
+     "id": "tw-BlatantRelatedClamCclamChamp-yUQUvnZggR58gqek",
+     "in": 6.0,
+     "out": 7.6,
+     "gain": -90,
+     "crop": [
+      0,
+      170,
+      1364,
+      766
+     ]
+    }
+   ],
+   "narration": "Poursuivi par la police, il fonce dans ce tunnel. Sauf que ce n'est pas un tunnel. C'est notre numéro un !",
+   "est_s": 8.1,
+   "music": "chase",
+   "library": [
+    {
+     "id": "tw-BraveConfidentWoodpeckerNotLikeThis-qnwT3ZHX9SpgKTZb"
+    },
+    {
+     "id": "clip_01M8YSCSCHG8KW9B111FP4CM3K"
+    },
+    {
+     "id": "tw-ColdTalentedDogAMPTropPunch-Ur10fxQY-mhjU3Wy"
+    },
+    {
+     "id": "tw-BlatantRelatedClamCclamChamp-yUQUvnZggR58gqek"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "chapter": "Le faux tunnel",
+   "kind": "rule",
+   "claims": [
+    "V1"
+   ],
+   "on_screen": "A man looks away and a pickup hits him",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "tw-IgnorantIgnorantCrocodileDAESuppy-Yjlca7aICOp8LGc4",
+     "in": 6.0,
+     "out": 11.2,
+     "crop": [
+      0,
+      170,
+      1364,
+      766
+     ]
+    }
+   ],
+   "narration": "Voici dix ratés de GTA 6, classés par nous, du bobo au désastre.",
+   "est_s": 5.2,
+   "music": "chase",
+   "library": [
+    {
+     "id": "tw-IgnorantIgnorantCrocodileDAESuppy-Yjlca7aICOp8LGc4"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "chapter": "10. Le saut à moto",
+   "kind": "fail",
+   "claims": [
+    "F10"
+   ],
+   "on_screen": "Dirt bike off a gravel ramp, bad landing",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "tw-AdventurousAltruisticWebAMPEnergy-5NoLMsnHXlw13azO",
+     "in": 3.2,
+     "out": 14.2
+    }
+   ],
+   "narration": "Numéro dix : le saut à moto. La rampe est parfaite, le vol aussi. L'atterrissage, beaucoup moins.",
+   "rank": {
+    "n": 10,
+    "name": "Le saut à moto",
+    "sub": "@yaritaiji"
+   },
+   "est_s": 11.0,
+   "music": "chase",
+   "library": [
+    {
+     "id": "tw-AdventurousAltruisticWebAMPEnergy-5NoLMsnHXlw13azO"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "chapter": "9. Le raccourci",
+   "kind": "fail",
+   "claims": [
+    "F9"
+   ],
+   "on_screen": "Car leaves the highway ramp",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "tw-GleamingObliviousMonkeyTheThing-fdUiWSxpVxNNK3Si",
+     "in": 0.3,
+     "out": 6.3,
+     "crop": [
+      0,
+      170,
+      1364,
+      766
+     ]
+    }
+   ],
+   "narration": "Numéro neuf : il quitte l'autoroute par les airs. Et là, il vole. Longtemps.",
+   "rank": {
+    "n": 9,
+    "name": "Le raccourci",
+    "sub": "@baupenner"
+   },
+   "est_s": 6.0,
+   "music": "chase",
+   "library": [
+    {
+     "id": "tw-GleamingObliviousMonkeyTheThing-fdUiWSxpVxNNK3Si"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "chapter": "9. Le raccourci",
+   "kind": "fail",
+   "claims": [
+    "F9"
+   ],
+   "on_screen": "Still flying, then the bush",
+   "text": "",
+   "voice_at": 5.3,
+   "cuts": [
+    {
+     "id": "tw-GleamingObliviousMonkeyTheThing-fdUiWSxpVxNNK3Si",
+     "in": 6.3,
+     "out": 14.5,
+     "crop": [
+      0,
+      170,
+      1364,
+      766
+     ]
+    }
+   ],
+   "narration": "Et voilà, bien garé. Dans un buisson.",
+   "est_s": 8.2,
+   "music": "chase",
+   "library": [
+    {
+     "id": "tw-GleamingObliviousMonkeyTheThing-fdUiWSxpVxNNK3Si"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "chapter": "8. La course",
+   "kind": "fail",
+   "claims": [
+    "F8"
+   ],
+   "on_screen": "Rival sticks to the car, it leaves the road and sinks",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "tw-DreamyFantasticUdonOpieOP-bcyATQ_csu60aMPK",
+     "in": 4.8,
+     "out": 15.0
+    }
+   ],
+   "narration": "Numéro huit : la course. Un rival vient le coller, il quitte la route, et il finit au fond de l'eau.",
+   "rank": {
+    "n": 8,
+    "name": "La course",
+    "sub": "@mertabimula"
+   },
+   "est_s": 10.2,
+   "music": "chase",
+   "library": [
+    {
+     "id": "tw-DreamyFantasticUdonOpieOP-bcyATQ_csu60aMPK"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "chapter": "7. Le camion-citerne",
+   "kind": "fail",
+   "claims": [
+    "F7"
+   ],
+   "on_screen": "Tanker in the base, armoured car, explosion",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "tw-AltruisticFunWaffleKAPOW-tiLeAbS0LF-SJsxv",
+     "in": 10.0,
+     "out": 20.9
+    }
+   ],
+   "narration": "Numéro sept : un camion-citerne dans une base militaire. Quelle bonne idée. Et voilà un blindé, droit devant.",
+   "rank": {
+    "n": 7,
+    "name": "Le camion-citerne",
+    "sub": "@baupenner"
+   },
+   "est_s": 10.9,
+   "music": "chase",
+   "library": [
+    {
+     "id": "tw-AltruisticFunWaffleKAPOW-tiLeAbS0LF-SJsxv"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "chapter": "6. La voiture debout",
+   "kind": "fail",
+   "claims": [
+    "F6"
+   ],
+   "on_screen": "Car sliding upright on the highway",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "tw-ColdTalentedDogAMPTropPunch-Ur10fxQY-mhjU3Wy",
+     "in": 1.7,
+     "out": 12.9,
+     "crop": [
+      320,
+      235,
+      1330,
+      748
+     ]
+    }
+   ],
+   "narration": "Numéro six : la voiture debout. Elle glisse à la verticale, elle refuse de tomber, et elle finit enfin par se coucher.",
+   "rank": {
+    "n": 6,
+    "name": "La voiture debout",
+    "sub": "@dragonboba_vt"
+   },
+   "est_s": 11.2,
+   "music": "chase",
+   "library": [
+    {
+     "id": "tw-ColdTalentedDogAMPTropPunch-Ur10fxQY-mhjU3Wy"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "chapter": "5. Le tas de feuilles",
+   "kind": "fail",
+   "claims": [
+    "F5"
+   ],
+   "on_screen": "Two on a motorbike, crash",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "tw-AgreeableSolidAmazonSquadGoals-h3EwkzeUjlVCvkdy",
+     "in": 5.0,
+     "out": 9.9
+    }
+   ],
+   "narration": "Numéro cinq : à deux sur une moto, à fond.",
+   "rank": {
+    "n": 5,
+    "name": "Le tas de feuilles",
+    "sub": "@strippin"
+   },
+   "est_s": 4.9,
+   "music": "chase",
+   "library": [
+    {
+     "id": "tw-AgreeableSolidAmazonSquadGoals-h3EwkzeUjlVCvkdy"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "chapter": "5. Le tas de feuilles",
+   "kind": "fail",
+   "claims": [
+    "F5"
+   ],
+   "on_screen": "She lands on the grass, he lands in the leaves",
+   "text": "",
+   "voice_at": 0.8,
+   "cuts": [
+    {
+     "id": "tw-AgreeableSolidAmazonSquadGoals-h3EwkzeUjlVCvkdy",
+     "in": 9.9,
+     "out": 16.0
+    },
+    {
+     "id": "tw-AgreeableSolidAmazonSquadGoals-h3EwkzeUjlVCvkdy",
+     "in": 18.6,
+     "out": 21.4
+    }
+   ],
+   "narration": "Elle, par terre. Lui, dans un tas de feuilles. Même accident, pas la même chance.",
+   "est_s": 8.9,
+   "music": "chase",
+   "library": [
+    {
+     "id": "tw-AgreeableSolidAmazonSquadGoals-h3EwkzeUjlVCvkdy"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "chapter": "4. L'avion de chasse",
+   "kind": "fail",
+   "claims": [
+    "F4"
+   ],
+   "on_screen": "Jet on its side, altimeter at 3 m, explosion",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "tw-ArtsyFamousWoodcockSquadGoals-SkQ46ITjyzqTGraR",
+     "in": 0.3,
+     "out": 8.9
+    },
+    {
+     "id": "tw-ArtsyFamousWoodcockSquadGoals-SkQ46ITjyzqTGraR",
+     "in": 6.7,
+     "out": 7.7,
+     "slow": 2,
+     "replay": true,
+     "gain": -90
+    }
+   ],
+   "narration": "Numéro quatre : l'avion de chasse, sur la tranche, au ras du sol. L'altimètre affiche trois mètres.",
+   "rank": {
+    "n": 4,
+    "name": "L'avion de chasse",
+    "sub": "@baupenner"
+   },
+   "est_s": 10.6,
+   "music": "chase",
+   "library": [
+    {
+     "id": "tw-ArtsyFamousWoodcockSquadGoals-SkQ46ITjyzqTGraR"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "chapter": "3. Le pick-up sur les rails",
+   "kind": "fail",
+   "claims": [
+    "F3"
+   ],
+   "on_screen": "Pickup on the railway bridge",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "tw-MushyIntelligentRhinocerosDoubleRainbow-O4nC8GnXl_LxPOjV",
+     "in": 0.2,
+     "out": 6.0
+    }
+   ],
+   "narration": "Numéro trois : le pick-up sur les rails. Première erreur.",
+   "rank": {
+    "n": 3,
+    "name": "Le pick-up sur les rails",
+    "sub": "@baupenner"
+   },
+   "est_s": 5.8,
+   "music": "chase",
+   "library": [
+    {
+     "id": "tw-MushyIntelligentRhinocerosDoubleRainbow-O4nC8GnXl_LxPOjV"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "chapter": "3. Le pick-up sur les rails",
+   "kind": "fail",
+   "claims": [
+    "F3"
+   ],
+   "on_screen": "Full flip, stuck nose down",
+   "text": "",
+   "voice_at": 3.0,
+   "cuts": [
+    {
+     "id": "tw-MushyIntelligentRhinocerosDoubleRainbow-O4nC8GnXl_LxPOjV",
+     "in": 6.0,
+     "out": 12.6
+    }
+   ],
+   "narration": "Un tour complet, et il reste coincé là.",
+   "est_s": 6.6,
+   "music": "chase",
+   "library": [
+    {
+     "id": "tw-MushyIntelligentRhinocerosDoubleRainbow-O4nC8GnXl_LxPOjV"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "chapter": "2. Le grand saut",
+   "kind": "fail",
+   "claims": [
+    "F2"
+   ],
+   "on_screen": "Five stars, raised bridge, the jump, the sign",
+   "text": "",
+   "voice_at": 1.4,
+   "cuts": [
+    {
+     "id": "clip_01M8YSCSCHG8KW9B111FP4CM3K",
+     "in": 19.0,
+     "out": 30.1
+    }
+   ],
+   "narration": "Numéro deux : cinq étoiles, et devant lui, le pont est levé. Il accélère, il saute... et il passe !",
+   "rank": {
+    "n": 2,
+    "name": "Le grand saut",
+    "sub": "@primetime"
+   },
+   "est_s": 11.1,
+   "music": "chase",
+   "library": [
+    {
+     "id": "clip_01M8YSCSCHG8KW9B111FP4CM3K"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "chapter": "2. Le grand saut",
+   "kind": "replay",
+   "claims": [
+    "F2"
+   ],
+   "on_screen": "Slow-motion replay of the sign",
+   "text": "",
+   "voice_at": 0.7,
+   "cuts": [
+    {
+     "id": "clip_01M8YSCSCHG8KW9B111FP4CM3K",
+     "in": 28.3,
+     "out": 30.0,
+     "slow": 2,
+     "replay": true,
+     "gain": -90
+    }
+   ],
+   "narration": "Enfin... presque.",
+   "est_s": 3.4,
+   "music": "chase",
+   "library": [
+    {
+     "id": "clip_01M8YSCSCHG8KW9B111FP4CM3K"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "chapter": "1. Le faux tunnel",
+   "kind": "fail",
+   "claims": [
+    "F1"
+   ],
+   "on_screen": "Police crash, he leaves again towards the bridge",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "tw-BraveConfidentWoodpeckerNotLikeThis-qnwT3ZHX9SpgKTZb",
+     "in": 2.9,
+     "out": 8.3,
+     "crop": [
+      332,
+      250,
+      1266,
+      712
+     ]
+    }
+   ],
+   "narration": "Et le numéro un. La police l'arrête, il repart. Regardez bien, sous le pont.",
+   "rank": {
+    "n": 1,
+    "name": "Le faux tunnel",
+    "sub": "@kaicenat"
+   },
+   "est_s": 5.4,
+   "music": "tension-low",
+   "library": [
+    {
+     "id": "tw-BraveConfidentWoodpeckerNotLikeThis-qnwT3ZHX9SpgKTZb"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "chapter": "1. Le faux tunnel",
+   "kind": "fail",
+   "claims": [
+    "F1"
+   ],
+   "on_screen": "Impact, then slow replay",
+   "text": "",
+   "voice_at": 3.3,
+   "cuts": [
+    {
+     "id": "tw-BraveConfidentWoodpeckerNotLikeThis-qnwT3ZHX9SpgKTZb",
+     "in": 9.95,
+     "out": 12.0,
+     "crop": [
+      332,
+      300,
+      1266,
+      712
+     ]
+    },
+    {
+     "id": "tw-BraveConfidentWoodpeckerNotLikeThis-qnwT3ZHX9SpgKTZb",
+     "in": 10.4,
+     "out": 12.4,
+     "slow": 2.5,
+     "replay": true,
+     "gain": -90,
+     "crop": [
+      332,
+      300,
+      1266,
+      712
+     ]
+    }
+   ],
+   "narration": "Ce n'est pas un tunnel. C'est une peinture sur un mur !",
+   "est_s": 7.1,
+   "music": "chase",
+   "library": [
+    {
+     "id": "tw-BraveConfidentWoodpeckerNotLikeThis-qnwT3ZHX9SpgKTZb"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "chapter": "1. Le faux tunnel",
+   "kind": "replay",
+   "claims": [
+    "F1"
+   ],
+   "on_screen": "Zoom on the game's GPS: Turn Left, 18 ft",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "tw-BraveConfidentWoodpeckerNotLikeThis-qnwT3ZHX9SpgKTZb",
+     "in": 9.55,
+     "out": 10.5,
+     "slow": 3.2,
+     "replay": true,
+     "gain": -90,
+     "crop": [
+      0,
+      690,
+      692,
+      390
+     ]
+    }
+   ],
+   "narration": "Et le GPS disait : tournez à gauche.",
+   "est_s": 3.0,
+   "music": "chase",
+   "library": [
+    {
+     "id": "tw-BraveConfidentWoodpeckerNotLikeThis-qnwT3ZHX9SpgKTZb"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "chapter": "Votre pire raté ?",
+   "kind": "outro",
+   "claims": [
+    "V1"
+   ],
+   "on_screen": "She walks away from the wreck",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "tw-ColdTalentedDogAMPTropPunch-Ur10fxQY-mhjU3Wy",
+     "in": 17.9,
+     "out": 24.4,
+     "crop": [
+      320,
+      235,
+      1330,
+      748
+     ]
+    }
+   ],
+   "narration": "Et vous, votre pire raté dans GTA 6 ? Dites-nous aussi quel numéro vous a fait le plus rire.",
+   "est_s": 6.5,
+   "music": "tension-low",
+   "library": [
+    {
+     "id": "tw-ColdTalentedDogAMPTropPunch-Ur10fxQY-mhjU3Wy"
+    }
+   ]
+  }
+ ],
+ "dialogue": {
+  "tw-AgreeableSolidAmazonSquadGoals-h3EwkzeUjlVCvkdy": [
+   [
+    19.0,
+    21.2,
+    "Chéri, tu essaies de te faire tuer ?"
+   ]
+  ]
+ },
+ "ending_cta": "Quel numéro vous a fait le plus rire ?",
+ "platform_sound": {
+  "file": "music/files/ytal-monster-freak-party.mp3",
+  "track": "Monster Freak Party - Bare Bones Mtl",
+  "source": "YouTube Audio Library, standard licence seen in Studio 26 Nov 2026",
+  "volume_pct": 20
+ }
+}

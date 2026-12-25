@@ -60,7 +60,9 @@ def footage_for(pid, beat):
 def used_elsewhere(pid):
     """{clip id: [other projects]} for every library clip this project shares with another project."""
     me = {r["id"] for b in S.load(pid)["beats"] for r in b.get("library", [])}
-    out = {}
+    # used_clips.json: clips of videos whose script is not in this checkout
+    out = {k: [q for q in v if q != pid] for k, v in C.read(C.DB / "used_clips.json", {}).items() if k in me}
+    out = {k: v for k, v in out.items() if v}
     for sp in sorted((C.ROOT / "db" / "longform" / "projects").glob("*/script.json")):
         other = sp.parent.name
         if other == pid:
@@ -419,10 +421,10 @@ def render(pid, quality="final"):
 
 
 def finish_audio(r):
-    """Loudness, then a limiter 1 dB under the peak target, because AAC raises the peaks it is given. The limiter runs
+    """Loudness, then a limiter 2 dB under the peak target, because AAC raises the peaks it is given. The limiter runs
     at loudnorm's own 192 kHz, before the 48 kHz resample: at 48 kHz it misses the peaks between samples."""
     return (f"loudnorm=I={r['loudness_i']}:TP={r['loudness_tp']}:LRA=11,"
-            f"alimiter=limit={10 ** ((r['loudness_tp'] - 1) / 20):.4f}:attack=2:release=60:level=false,aresample=48000")
+            f"alimiter=limit={10 ** ((r['loudness_tp'] - 2) / 20):.4f}:attack=2:release=60:level=false,aresample=48000")
 
 
 def finish_capclip(pid, export):

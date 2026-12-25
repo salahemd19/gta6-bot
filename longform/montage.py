@@ -8,6 +8,7 @@ subtitled in the video's language wherever our own narration is not speaking.
 "lowpass" removes a car radio's song (licensed music) from a cut and keeps the engine rumble.
 """
 
+from concurrent.futures import ThreadPoolExecutor
 import re
 
 from PIL import Image, ImageDraw
@@ -28,11 +29,23 @@ def frames(x):
     return int(round(x * FPS))
 
 
+def cut_frames(c):
+    """Length of a cut on the timeline. "slow": 2 stretches the footage (an instant replay), nothing else changes length."""
+    return frames(c["out"]) - frames(c["in"]) if not c.get("slow") else frames((c["out"] - c["in"]) * c["slow"])
+
+
+def picture(c, e):
+    """Filter prefix of a cut: slow motion, then the crop that keeps the streamer's camera out ([x, y, w, h] in pixels)."""
+    cr = c.get("crop") or FT.crop_px(e)
+    return ((f"setpts={c['slow']}*PTS," if c.get("slow") else "") + f"fps={FPS},"
+            + ("crop={2}:{3}:{0}:{1},".format(*cr) if cr else "") + "scale=1920:1080:flags=lanczos")
+
+
 def layout(s):
     """Beat start and length on the final timeline, from the cuts alone (whole frames)."""
     out, t = [], 0
     for b in s["beats"]:
-        n = sum(frames(c["out"]) - frames(c["in"]) for c in b["cuts"])
+        n = sum(cut_frames(c) for c in b["cuts"])
         out.append({"beat": b["id"], "start": t / FPS, "dur": n / FPS})
         t += n
     return out
@@ -53,6 +66,8 @@ def problems(s, voices=None, clips=None):
                 out.append(f"beat {b['id']}: {c['id']} missing from the beat's library list (it would go uncredited)")
             if not 0 <= c["in"] < c["out"] <= e["metrics"]["seconds"]:
                 out.append(f"beat {b['id']}: cut {c['in']}-{c['out']} outside {c['id']}")
+            if c.get("replay"):  # an announced replay ("RALENTI" on screen) is the one way to show a moment again
+                continue
             for a, z in spans.get(c["id"], []):
                 if c["in"] < z - 0.01 and a < c["out"] - 0.01:
                     out.append(f"beat {b['id']}: {c['id']} shows {c['in']}-{c['out']} twice")
@@ -76,7 +91,7 @@ def dialogue_cues(s, voice_spans):
                 hidden = any(x < en and st < y for x, y in voice_spans)
                 if z2 - a2 >= 0.6 and not hidden:
                     out.append((st, en, txt))
-            t += (frames(c["out"]) - frames(c["in"])) / FPS
+            t += cut_frames(c) / FPS
     return out
 
 
@@ -167,27 +182,27 @@ def render(pid):
         raise ValueError("montage refused:\n  " + "\n  ".join(bad))
     lib, lay = FT.load()["clips"], layout(s)
     total = lay[-1]["start"] + lay[-1]["dur"]
-    vids, auds, k = [], [], 0
-    for b in s["beats"]:
-        for c in b["cuts"]:
-            e = lib[c["id"]]
-            n = frames(c["out"]) - frames(c["in"])
-            cr, seg, wav = out / f"cr{k:02d}.png", out / f"m{k:02d}.mp4", out / f"m{k:02d}.wav"
-            R.credit_png(e["attribution"], cr)
-            g = f",eq=gamma={c['gamma']}" if c.get("gamma") else ""
-            src = FT.media_for(c["id"])
-            N.ffmpeg("-ss", f"{c['in']:.3f}", "-i", src, "-i", cr, "-an", "-filter_complex",
-                     f"[0:v]fps={FPS},scale=1920:1080:flags=lanczos{g}[v];[v][1:v]overlay=0:0,format=yuv420p", "-frames:v", n,
-                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-r", FPS, seg)
-            gain = max(-12.0, min(12.0, GAME_DB - e["metrics"]["mean_db"])) + c.get("gain", 0)
-            lp = f"lowpass=f={c['lowpass']},lowpass=f={c['lowpass']}," if c.get("lowpass") else ""
-            d = n / FPS
-            N.ffmpeg("-ss", f"{c['in']:.3f}", "-t", f"{d:.4f}", "-i", src, "-vn", "-af",
-                     f"aresample=48000,{lp}volume={gain:.1f}dB,afade=t=in:d=0.04,afade=t=out:st={d - 0.06:.3f}:d=0.06,apad=whole_len={int(n * 48000 / FPS)}",
-                     "-ac", "2", "-ar", "48000", wav)
-            vids.append(seg)
-            auds.append(wav)
-            k += 1
+    def segment(job):
+        k, c = job
+        e, n = lib[c["id"]], cut_frames(c)
+        cr, seg, wav = out / f"cr{k:02d}.png", out / f"m{k:02d}.mp4", out / f"m{k:02d}.wav"
+        R.credit_png(e["attribution"], cr)
+        g = f",eq=gamma={c['gamma']}" if c.get("gamma") else ""
+        src = FT.media_for(c["id"])
+        N.ffmpeg("-ss", f"{c['in']:.3f}", "-i", src, "-i", cr, "-an", "-filter_complex",
+                 f"[0:v]{picture(c, e)}{g}[v];[v][1:v]overlay=0:0,format=yuv420p", "-frames:v", n,
+                 "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-r", FPS, seg)
+        gain = max(-12.0, min(12.0, GAME_DB - e["metrics"]["mean_db"])) + c.get("gain", 0)
+        lp = f"lowpass=f={c['lowpass']},lowpass=f={c['lowpass']}," if c.get("lowpass") else ""
+        d = n / FPS
+        N.ffmpeg("-ss", f"{c['in']:.3f}", "-t", f"{d:.4f}", "-i", src, "-vn", "-af",
+                 f"aresample=48000,{lp}volume={gain:.1f}dB,afade=t=in:d=0.04,afade=t=out:st={d - 0.06:.3f}:d=0.06,apad=whole_len={int(n * 48000 / FPS)}",
+                 "-ac", "2", "-ar", "48000", wav)
+        return seg, wav
+
+    cuts = [c for b in s["beats"] for c in b["cuts"]]
+    with ThreadPoolExecutor(5) as pool:  # each cut is independent: five at a time
+        vids, auds = map(list, zip(*pool.map(segment, enumerate(cuts))))
     (out / "montage_v.txt").write_text("".join(f"file '{p.name}'\n" for p in vids), encoding="utf-8")
     (out / "montage_a.txt").write_text("".join(f"file '{p.name}'\n" for p in auds), encoding="utf-8")
     N.ffmpeg("-f", "concat", "-safe", "0", "-i", "montage_a.txt", "-c", "pcm_s16le", "game.wav", cwd=out)

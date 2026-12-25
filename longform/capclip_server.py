@@ -4,18 +4,20 @@ GET  /                 -> C:\\Users\\salah\\CapClip (capclip.html)
 GET  /media/<file>     -> the project's render folder (read-only), e.g. /media/lf002_final.mp4
 GET  /loader.js        -> longform/capclip_load.js, which loads r/cc_project.json into the open editor
 POST /save?name=x.mp4  -> writes the CapClip export to long-form/exports/<name> (plain file name only);
-                          &part=0, 1, 2... saves a large file in pieces, in order
+                          &part=0, 1, 2... saves a large file in pieces, in order;
+                          sheet_<n>.jpg (contact sheets) goes to the render folder
 
 Run:  python longform/capclip_server.py <project-id> [port]
 """
 import http.server
+import os
 import re
 import sys
 from pathlib import Path
 from urllib.parse import parse_qs, unquote, urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
-CAPCLIP = Path(r"C:\Users\salah\CapClip")
+CAPCLIP = Path(os.environ.get("CAPCLIP_DIR", r"C:\Users\salah\CapClip"))
 PID = sys.argv[1] if len(sys.argv) > 1 else "lf002"
 PORT = int(sys.argv[2]) if len(sys.argv) > 2 else 8790
 MEDIA = ROOT / "db" / "longform" / "projects" / PID / "r"
@@ -37,12 +39,12 @@ class H(http.server.SimpleHTTPRequestHandler):
     def do_POST(self):
         q = parse_qs(urlparse(self.path).query)
         name = (q.get("name") or ["capclip_export.mp4"])[0]
-        if urlparse(self.path).path != "/save" or not re.fullmatch(r"[\w\- .]+\.(mp4|webm)", name):
+        if urlparse(self.path).path != "/save" or not re.fullmatch(r"[\w\- .]+\.(mp4|webm)|sheet_\d+\.jpg", name):
             self.send_error(400)
             return
         n = int(self.headers.get("Content-Length", 0))
         EXPORTS.mkdir(parents=True, exist_ok=True)
-        out = EXPORTS / name
+        out = (MEDIA if name.endswith(".jpg") else EXPORTS) / name   # sheets go next to the project
         part = int((q.get("part") or ["0"])[0])   # a browser refuses one very large POST: parts 1, 2... are appended
         with open(out, "ab" if part else "wb") as f:
             left = n

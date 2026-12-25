@@ -11,7 +11,8 @@ edit.json is written by the editor, one entry per cut, every time in seconds of 
   "hold":   [[from, to, scale, fx, fy], ...]     zoom held on what the narrator is describing
   "push":   [scale_from, scale_to, fx, fy]       slow camera push over the whole cut
   "trans", "look"                                transition into the cut, colour settings
-"text" and "sfx" are in seconds of the final video. Nothing here changes which footage is shown or what is said.
+"text", "fx" (see montage_fx.py) and "sfx" are in seconds of the final video. "badges": true opens each place with an
+access card scanned and refused, and adds the countdown strip; "choices": [at, dur] is the numbered end card. Nothing here changes which footage is shown or what is said.
 """
 import json
 import re
@@ -25,6 +26,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from longform import common as C      # noqa: E402
 from longform import footage as FT    # noqa: E402
 from longform import montage as MT    # noqa: E402
+from longform import montage_fx as FX  # noqa: E402
 from longform import narrate as N     # noqa: E402
 from longform import render as R      # noqa: E402
 from longform import script as S      # noqa: E402
@@ -190,6 +192,52 @@ def duck_curve(narr):
     return np.convolve(np.pad(g, 10, "edge"), k / k.sum(), "valid")
 
 
+def keys(*pts):
+    return [{"t": round(t, 3), "v": round(v, 3)} for t, v in pts]
+
+
+def access(clip, asset, sfx, out, rank, st, words):
+    """1.4 s opening of a place: the badge drops in, is scanned, refused, and flies off. The footage keeps playing behind."""
+    n = rank["n"]
+    FX.dim(out / "cc_dim.png"); FX.denied(out / "cc_denied.png", words[1]); FX.access_card(out / f"cc_card{n}.png", n, rank["name"], words[0])
+    clip(type="image", lane="overlay", asset=asset("cc_dim.png", "image/png"), name="Fond", start=st, dur=1.45, inn=0,
+         kf={"opacity": keys((0, 0), (.15, .5), (1.15, .5), (1.45, 0))})
+    clip(type="image", lane="overlay", asset=asset(f"cc_card{n}.png", "image/png"), name=f"Badge {n}", start=st + .01, dur=1.43, inn=0,
+         kf={"y": keys((0, -100), (.22, 3), (.32, 0), (1.12, 0), (1.42, 0)), "x": keys((0, -12), (.25, 0), (1.12, 0), (1.42, 110)),
+             "rot": keys((0, -22), (.25, 2), (.34, -2), (1.12, -2), (1.42, 18)), "scale": keys((.3, 1), (.5, 1.05), (1.12, 1.08))})
+    clip(type="image", lane="overlay", asset=asset("cc_denied.png", "image/png"), name="Accès interdit", start=st + .66, dur=.56, inn=0,
+         kf={"scale": keys((0, 1.7), (.1, .98), (.16, 1)), "rot": keys((0, -9), (.1, -4)), "opacity": keys((0, 0), (.05, 1), (.46, 1), (.56, 0))})
+    for k, off, v in (("riser", -1.9, .16), ("whoosh", -.35, .3), ("hit", .12, .5), ("scan", .42, .2), ("deny", .68, .16), ("whoosh", .95, .22)):
+        sfx.append([k, st + off, v])
+
+
+def graphic(clip, asset, sfx, out, i, q):
+    """One "fx" entry of edit.json: a viewfinder following a target, a verdict stamp or a label."""
+    f, at, dur, col = out / f"cc_fx{i}.png", q["at"], q["dur"], q.get("color", "red")
+    x, y = (q.get("x", .5) - .5) * 100, (q.get("y", .42) - .5) * 100
+    base = dict(type="image", lane="overlay", name=q.get("text") or q.get("label"), start=at, dur=dur, inn=0)
+    if q["fx"] == "track":
+        FX.viewfinder(f, q["label"], col)
+        ks = q["keys"]
+        sc = [k[3] * FX.H / FX.BOX for k in ks]
+        clip(**base, asset=asset(f.name, "image/png"), p={"fadeOut": .12},
+             kf={"x": keys(*[(k[0], (k[1] - .5) * 100) for k in ks]), "y": keys(*[(k[0], (k[2] - .5) * 100) for k in ks]),
+                 "scale": keys((0, sc[0] * 2.2), (.2, sc[0] * .92), (.28, sc[0]), *[(k[0], z) for k, z in zip(ks, sc) if k[0] > .3]),
+                 "opacity": keys((0, 0), (.1, 1))})
+        sfx.append(["lock", at + .05, .2])
+    elif q["fx"] == "stamp":
+        FX.stamp(f, q["text"], col)
+        clip(**base, asset=asset(f.name, "image/png"), p={"x": x, "y": y, "fadeOut": .12},
+             kf={"scale": keys((0, 2.6), (.13, .94), (.2, 1), (dur, 1.03)), "rot": keys((0, -16), (.13, -6)), "opacity": keys((0, 0), (.08, 1))})
+        sfx.append(["stamp", at + .1, .7])
+    elif q["fx"] == "chip":
+        FX.chip(f, q["text"], col)
+        clip(**base, asset=asset(f.name, "image/png"), p={"y": y, "fadeOut": .15}, kf={"x": keys((0, x - 45), (.24, x + 1), (.34, x))})
+        sfx.append(["pop", at + .05, .28])
+    else:
+        raise ValueError(q["fx"])
+
+
 def build(pid):
     s, out = S.load(pid), R.rdir(pid)
     e = C.read(C.folder(pid) / "edit.json")
@@ -216,14 +264,14 @@ def build(pid):
     spans = [(a, b) for a, b, _ in cues]
     for b, tl in zip(s["beats"], lay):
         for c in b["cuts"]:
-            n = MT.frames(c["out"]) - MT.frames(c["in"])
+            n = MT.cut_frames(c)
             dur, ed = n / FPS, e["cuts"].get(str(k), {})
             r = ramp(ed["speed"], dur) if ed.get("speed") else None
             vid, wav = out / f"cc_{k:02d}.mp4", out / f"cc_{k:02d}.wav"
             g = f",eq=gamma={c['gamma']}" if c.get("gamma") else ""
             if not vid.exists() or "--fresh" in sys.argv:
                 N.ffmpeg("-ss", f"{c['in']:.3f}", "-i", FT.media_for(c["id"]), "-an", "-vf",
-                         f"fps={FPS},scale=1920:1080:flags=lanczos{g},format=yuv420p", "-frames:v", n, "-c:v", "libx264",
+                         f"{MT.picture(c, lib[c['id']])}{g},format=yuv420p", "-frames:v", n, "-c:v", "libx264",
                          "-preset", "fast", "-crf", "15", "-g", "8", "-bf", "0", "-r", FPS, "-movflags", "+faststart", vid)
             x = read_wav(out / f"m{k:02d}.wav").copy()
             at = np.arange(len(x)) / SR                    # footage time -> where it lands -> how far it is ducked
@@ -254,11 +302,19 @@ def build(pid):
     clip(type="audio", lane="audio", asset=asset("cc_music.wav", "audio/wav"), name=f"{ps['track']} ({ps['volume_pct']} %)", start=0, dur=total, inn=0,
          p={"volume": MASTER * ps["volume_pct"] / 100, "fadeOut": 2})
 
-    credits = {lib[c["id"]]["attribution"] for b in s["beats"] for c in b["cuts"]}
-    if len(credits) != 1:
-        raise ValueError("more than one source: the credit overlay must follow each cut")
-    R.credit_png(credits.pop(), out / "cc_credit.png")
-    clip(type="image", lane="overlay", asset=asset("cc_credit.png", "image/png"), name="Source", start=0, dur=total, inn=0)
+    runs, at = [], 0.0                                   # the credit follows the source on screen
+    for c in (c for b in s["beats"] for c in b["cuts"]):
+        who, d = lib[c["id"]]["attribution"], MT.cut_frames(c) / FPS
+        if runs and runs[-1][0] == who:
+            runs[-1][2] += d
+        else:
+            runs.append([who, at, d])
+        at += d
+    whos = sorted({r[0] for r in runs})
+    for i, who in enumerate(whos):
+        R.credit_png(who, out / f"cc_credit{i}.png")
+    for who, a, d in runs:
+        clip(type="image", lane="overlay", asset=asset(f"cc_credit{whos.index(who)}.png", "image/png"), name=f"Source : {who}", start=a, dur=d, inn=0)
     if s.get("spoiler_banner"):
         MT.banner_png(s["spoiler_banner"], out / "cc_banner.png")
         clip(type="image", lane="overlay", asset=asset("cc_banner.png", "image/png"), name="Spoilers", start=0, dur=7, inn=0, p={"fadeOut": .25})
@@ -267,6 +323,12 @@ def build(pid):
             continue
         n, st = b["rank"]["n"], tl["start"]
         MT.badge_png(b["rank"], out / f"cc_rank{n}.png")
+        if e.get("badges"):
+            access(clip, asset, e["sfx"], out, b["rank"], st, e.get("card", ["BADGE D'ACCÈS", "ACCÈS INTERDIT"]))
+            a, d = st + 1.42, min(e.get("panel", 4.2), tl["dur"]) - 1.42
+            clip(type="image", lane="overlay", asset=asset(f"cc_rank{n}.png", "image/png"), name=b["rank"]["name"], start=a, dur=d, inn=0,
+                 kf={"x": [{"t": 0, "v": 48}, {"t": .26, "v": -1.2}, {"t": .38, "v": 0}]}, p={"fadeOut": .22, "y": e.get("panel_y", {}).get(str(n), 0)})
+            continue
         clip(type="text", lane="text", name=f"N{n}", start=st + .02, dur=.62, inn=0,
              p={**BIG, "text": str(n), "size": 430, "color": "#ff2bd6", "stroke": "#ffffff", "strokeW": 16, "anim": "pop", "fadeOut": .14, "y": -4})
         a, d = st + .55, min(5.2, tl["dur"]) - .55
@@ -274,6 +336,19 @@ def build(pid):
              kf={"x": [{"t": 0, "v": 48}, {"t": .26, "v": -1.2}, {"t": .38, "v": 0}]}, p={"fadeOut": .22})
         for kind, off, vol in (("whoosh", -.5, .30), ("hit", .0, .62), ("whoosh", .42, .16)):
             e["sfx"].append([kind, st + off, vol])
+
+    ranks = [(b["rank"], tl["start"]) for b, tl in zip(s["beats"], lay) if b.get("rank")]
+    if e.get("badges"):
+        for i, (rk, st) in enumerate(ranks):
+            end = ranks[i + 1][1] if i + 1 < len(ranks) else total
+            FX.progress(out / f"cc_prog{i}.png", i + 1, len(ranks))
+            clip(type="image", lane="overlay", asset=asset(f"cc_prog{i}.png", "image/png"), name=f"Progression {i + 1}", start=st, dur=end - st, inn=0)
+    if e.get("choices"):
+        FX.choices(out / "cc_choices.png", [(rk["n"], rk["name"]) for rk, _ in reversed(ranks)])
+        clip(type="image", lane="overlay", asset=asset("cc_choices.png", "image/png"), name="Votre numéro ?", start=e["choices"][0], dur=e["choices"][1], inn=0,
+             kf={"x": [{"t": 0, "v": -48}, {"t": .3, "v": 1}, {"t": .42, "v": 0}]})
+    for i, q in enumerate(e.get("fx", [])):
+        graphic(clip, asset, e["sfx"], out, i, q)
 
     names = {b["rank"]["name"].lower() for b in s["beats"] if b.get("rank")} | {w.lower() for w in e.get("highlight", [])}
     for a, b_, x in regroup(cues):
@@ -286,6 +361,13 @@ def build(pid):
         q = dict(q)
         clip(type="text", lane="text", name=q["text"], start=q.pop("at"), dur=q.pop("dur"), inn=0, p={**BIG, **q})
     for kind, at, vol in e["sfx"]:
+        if kind in FX.SOUNDS:
+            w = out / f"cc_s_{kind}.wav"
+            if str(w.name) not in assets:
+                write_wav(w, FX.sound(kind))
+            clip(type="audio", lane="audio", asset=asset(w.name, "audio/wav"), name=f"SFX {kind}", start=max(0, round(at, 3)),
+                 dur=round(N._dur(w), 3), inn=0, p={"volume": round(MASTER * vol, 3)})
+            continue
         clip(type="audio", lane="audio", sfx=kind, name=f"SFX {kind}", start=max(0, round(at, 3)), dur=0, inn=0, p={"volume": round(MASTER * vol, 3)})
     C.save(out / "cc_project.json", {"name": f"{pid} montage", "aspect": "16:9", "total": total, "assets": assets, "clips": clips})
     return {"cuts": k, "clips": len(clips), "seconds": round(total, 2), "game_lines": len(game_lines),

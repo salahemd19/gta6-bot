@@ -334,7 +334,7 @@ class RenderPieces(Sandbox):
 
     def test_finish_limits_peaks_before_the_resample(self):
         a = R.finish_audio({"loudness_i": -14, "loudness_tp": -1.5})
-        self.assertLess(a.index("loudnorm"), a.index("alimiter=limit=0.7499"))
+        self.assertLess(a.index("loudnorm"), a.index("alimiter=limit=0.6683"))
         self.assertLess(a.index("alimiter"), a.index("aresample=48000"))
 
     def test_azure_without_a_key_voices_nothing(self):
@@ -582,6 +582,18 @@ class Montage(unittest.TestCase):
         self.assertIn("twice", MT.problems(twice, clips=self.CLIPS)[0])
         self.assertIn("not a kept", MT.problems(self.script({"id": "bad", "in": 0, "out": 5}), clips=self.CLIPS)[0])
         self.assertIn("uncredited", MT.problems(self.script({"id": "a", "in": 0, "out": 5}, library=[]), clips=self.CLIPS)[0])
+
+    def test_slow_replay_and_crop(self):
+        from longform import montage as MT
+        first, again = {"id": "a", "in": 0, "out": 5}, {"id": "a", "in": 3, "out": 5, "slow": 2}
+        self.assertIn("twice", MT.problems(self.script(first, again), clips=self.CLIPS)[0])
+        replay = {**again, "replay": True}
+        self.assertEqual(MT.problems(self.script(first, replay), clips=self.CLIPS), [])
+        self.assertEqual(MT.cut_frames(replay), MT.frames(4))
+        e = {"metrics": {"facecam": {"crop": [10, 20, 1280, 720]}}}
+        self.assertIn("crop=1280:720:10:20,", MT.picture(first, e))
+        self.assertIn("crop=1266:712:332:300,", MT.picture({**first, "crop": [332, 300, 1266, 712]}, e))
+        self.assertNotIn("crop=", MT.picture(first, {"metrics": {}}))
 
     def test_dialogue_follows_the_cut_and_yields_to_the_narration(self):
         from longform import montage as MT

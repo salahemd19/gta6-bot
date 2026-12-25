@@ -53,3 +53,30 @@ export async function exportTo(name, quality = 14) {
   }
   return {name, bytes: buf.byteLength};
 }
+
+// Contact sheets of the loaded montage, one frame every `step` seconds, straight from the editor: every graphic is
+// checked BEFORE the export, so a video is exported once. Saved to the project's render folder as sheet_<n>.jpg.
+export async function sheets(total, step = 1, perSheet = 60) {
+  const cols = 6, w = 320, h = 180, n = Math.ceil(total / step), made = [];
+  const cv = document.createElement('canvas'), g = cv.getContext('2d');
+  EXPORTING = true; OFFLINE = true;
+  try {
+    for (let i = 0; i < n; i++) {
+      const k = i % perSheet;
+      if (k === 0) { cv.width = cols * w; cv.height = Math.ceil(Math.min(perSheet, n - i) / cols) * h; }
+      const t = Math.min(total - 0.05, i * step + step / 2);
+      window.capclip.S.t = t; await seekAll(t); render();
+      const x = k % cols * w, y = Math.floor(k / cols) * h;
+      g.drawImage(stage, x, y, w, h);
+      g.font = 'bold 18px Arial'; g.lineWidth = 4; g.strokeStyle = '#000'; g.fillStyle = '#ff0';
+      g.strokeText(t.toFixed(1), x + 4, y + 18); g.fillText(t.toFixed(1), x + 4, y + 18);
+      if (k === perSheet - 1 || i === n - 1) {
+        const name = `sheet_${made.length}.jpg`, b = await new Promise(r => cv.toBlob(r, 'image/jpeg', 0.85));
+        const r = await fetch('/save?name=' + name, {method: 'POST', body: b});
+        if (!r.ok) throw new Error('sheet not saved');
+        made.push(name);
+      }
+    }
+  } finally { EXPORTING = false; OFFLINE = false; window.capclip.S.t = 0; }
+  return made;
+}

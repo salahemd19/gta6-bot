@@ -1,0 +1,926 @@
+{
+ "id": "lf006",
+ "working_title": "Top 8 des animaux de GTA 6",
+ "pillar": "E",
+ "format": "ranked",
+ "target_duration": "compact",
+ "language": "fr",
+ "montage": true,
+ "spoilers": "two story scenes (Clive the chimpanzee, the orca), announced in the voice-over",
+ "thesis": "Eight animal encounters in GTA 6, from a cat you can stroke to a dog on a jet ski, each credited.",
+ "chosen_hook": "A",
+ "hooks": [
+  {
+   "id": "A",
+   "text": "Oui, c'est un chien. Oui, il est sur un jet-ski. Et c'est notre numéro un !",
+   "score": 35,
+   "band": "WEAK",
+   "formula": "Unclassified",
+   "panel": {
+    "SPECIFICITY": 46,
+    "ADDRESS": 26,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "id": "B",
+   "text": "Huit animaux de GTA 6, et le numéro un attend sur un jet-ski.",
+   "score": 39,
+   "band": "WEAK",
+   "formula": "Unclassified",
+   "panel": {
+    "SPECIFICITY": 62,
+    "ADDRESS": 26,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "id": "C",
+   "text": "Dans GTA 6, ce joueur a voulu devenir ami avec un alligator.",
+   "score": 39,
+   "band": "WEAK",
+   "formula": "Unclassified",
+   "panel": {
+    "SPECIFICITY": 62,
+    "ADDRESS": 26,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  }
+ ],
+ "protocol": "Classement de la rédaction. Clips courts de streamers, crédités à l'écran. Les ralentis sont annoncés.",
+ "claims": [
+  {
+   "id": "V1",
+   "label": "UNVERIFIED",
+   "text": "Classement VICECITY INTEL : l'avis de la rédaction, pas un classement officiel.",
+   "sources": [
+    "avis de la rédaction, 23 Dec 2026"
+   ],
+   "protocol": "editorial order",
+   "result": null
+  },
+  {
+   "id": "F8",
+   "label": "CONFIRMED",
+   "text": "On peut caresser un chat (vu dans l'extrait).",
+   "sources": [
+    "https://kick.com/saudijaetv/clips/clip_01M94T27EQNDCJ4RQBA8HW80P9 (@saudijaetv (Kick))",
+    "seen in the credited clip, frame by frame, 23 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "F7",
+   "label": "CONFIRMED",
+   "text": "Clive, chimpanzé avec un bob à son nom, sorti d'une cage : scène de l'histoire.",
+   "sources": [
+    "https://kick.com/pepy2701/clips/clip_01M8EVQAF3ZV97ZAFFTKJXV7FE (@pepy2701 (Kick))",
+    "seen in the credited clip, frame by frame, 23 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "F6",
+   "label": "CONFIRMED",
+   "text": "Tir de lance-roquettes, un sanglier projeté dans le ciel.",
+   "sources": [
+    "https://www.twitch.tv/flats/clip/GiantDependableSquidDatBoi-mXva8DIYYDbSksa0 (@flats (Twitch))",
+    "seen in the credited clip, frame by frame, 23 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "F5",
+   "label": "CONFIRMED",
+   "text": "Un alligator s'approche d'un joueur puis l'attaque.",
+   "sources": [
+    "https://www.twitch.tv/agent00/clip/GleamingShyGazellePJSalt-2fbchcJPDnE64Bd2 (@agent00 (Twitch))",
+    "seen in the credited clip, frame by frame, 23 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "F4",
+   "label": "CONFIRMED",
+   "text": "Un crocodile surgit au-dessus d'un nageur, qui s'en sort.",
+   "sources": [
+    "https://www.twitch.tv/rubius/clip/OnerousRealAppleDeIlluminati-3n7nZ9ct6CuFxlGL (@rubius (Twitch))",
+    "seen in the credited clip, frame by frame, 23 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "F3",
+   "label": "CONFIRMED",
+   "text": "Un ours polaire libéré d'un camion attaque une personne, puis marche près du joueur sans l'attaquer dans l'extrait.",
+   "sources": [
+    "https://kick.com/dasgasd3m/clips/clip_01M80WTFWXD5MJJDFNYSWCTAZN (@dasgasd3m (Kick))",
+    "seen in the credited clip, frame by frame, 23 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "F2",
+   "label": "CONFIRMED",
+   "text": "Une orque projette une personne en l'air d'un coup de queue, puis saute hors de l'eau avec elle dans la gueule : scène de l'histoire.",
+   "sources": [
+    "https://www.twitch.tv/ranzratte/clip/StylishAdventurousManateeCclamChamp-xGDJLD6foQK47ae2 (@ranzratte (Twitch))",
+    "seen in the credited clip, frame by frame, 23 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  },
+  {
+   "id": "F1",
+   "label": "CONFIRMED",
+   "text": "Un chien avec un gilet de sauvetage est sur un jet-ski ; le joueur monte derrière lui.",
+   "sources": [
+    "https://www.twitch.tv/sweet_anita/clip/BlatantSavoryPancakeThunBeast-y3ROmsSTpebXOJec (@sweet_anita (Twitch))",
+    "seen in the credited clip, frame by frame, 23 Dec 2026"
+   ],
+   "protocol": null,
+   "result": null
+  }
+ ],
+ "beats": [
+  {
+   "id": 1,
+   "chapter": "Un chien en jet-ski",
+   "kind": "hook",
+   "claims": [
+    "F1"
+   ],
+   "on_screen": "Dog with goggles on a jet ski, then bear and orca teased",
+   "text": "",
+   "voice_at": 0.2,
+   "cuts": [
+    {
+     "id": "clip_01M90R4HFXA6GZJ95MPM39EE39",
+     "in": 8.0,
+     "out": 12.2,
+     "crop": [
+      170,
+      150,
+      1194,
+      672
+     ],
+     "gain": -90
+    },
+    {
+     "id": "clip_01M80WTFWXD5MJJDFNYSWCTAZN",
+     "in": 104.5,
+     "out": 105.9,
+     "crop": [
+      582,
+      164,
+      1336,
+      750
+     ],
+     "gain": -90
+    },
+    {
+     "id": "tw-StylishAdventurousManateeCclamChamp-xGDJLD6foQK47ae2",
+     "in": 1.9,
+     "out": 3.5,
+     "crop": [
+      648,
+      181,
+      1909,
+      1075
+     ],
+     "gain": -90
+    }
+   ],
+   "narration": "Oui, c'est un chien. Oui, il est sur un jet-ski. Et c'est notre numéro un !",
+   "est_s": 7.2,
+   "music": "chase",
+   "library": [
+    {
+     "id": "clip_01M90R4HFXA6GZJ95MPM39EE39"
+    },
+    {
+     "id": "clip_01M80WTFWXD5MJJDFNYSWCTAZN"
+    },
+    {
+     "id": "tw-StylishAdventurousManateeCclamChamp-xGDJLD6foQK47ae2"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "chapter": "Un chien en jet-ski",
+   "kind": "rule",
+   "claims": [
+    "V1"
+   ],
+   "on_screen": "White cat walking in a garden",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "clip_01M94T27EQNDCJ4RQBA8HW80P9",
+     "in": 28.6,
+     "out": 36.4,
+     "crop": [
+      20,
+      296,
+      1386,
+      780
+     ]
+    }
+   ],
+   "narration": "Voici huit animaux de GTA 6, classés par nous. Attention, deux scènes viennent de l'histoire.",
+   "est_s": 7.8,
+   "music": "chase",
+   "library": [
+    {
+     "id": "clip_01M94T27EQNDCJ4RQBA8HW80P9"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "chapter": "8. Le chat",
+   "kind": "animal",
+   "claims": [
+    "F8"
+   ],
+   "on_screen": "Jason strokes the cat",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "clip_01M94T27EQNDCJ4RQBA8HW80P9",
+     "in": 40.0,
+     "out": 46.6,
+     "crop": [
+      20,
+      296,
+      1386,
+      780
+     ]
+    },
+    {
+     "id": "clip_01M94T27EQNDCJ4RQBA8HW80P9",
+     "in": 54.0,
+     "out": 59.4,
+     "crop": [
+      20,
+      296,
+      1386,
+      780
+     ]
+    }
+   ],
+   "narration": "Numéro huit : le chat. On peut s'arrêter pour le caresser. C'est mignon, c'est doux. Et c'est le dernier moment calme de cette vidéo.",
+   "rank": {
+    "n": 8,
+    "name": "Le chat",
+    "sub": "@saudijaetv"
+   },
+   "est_s": 12.0,
+   "music": "chase",
+   "library": [
+    {
+     "id": "clip_01M94T27EQNDCJ4RQBA8HW80P9"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "chapter": "7. Clive le chimpanzé",
+   "kind": "animal",
+   "claims": [
+    "F7"
+   ],
+   "on_screen": "Clive in the cage, then out, holding a hand",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "clip_01M8EVQAF3ZV97ZAFFTKJXV7FE",
+     "in": 7.0,
+     "out": 19.2,
+     "crop": [
+      192,
+      60,
+      1560,
+      878
+     ]
+    }
+   ],
+   "narration": "Numéro sept : Clive, un chimpanzé. Il a même un chapeau à son nom. On ouvre la cage, et il sort en donnant la main.",
+   "rank": {
+    "n": 7,
+    "name": "Clive le chimpanzé",
+    "sub": "@pepy2701"
+   },
+   "est_s": 12.2,
+   "music": "chase",
+   "library": [
+    {
+     "id": "clip_01M8EVQAF3ZV97ZAFFTKJXV7FE"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "chapter": "7. Clive le chimpanzé",
+   "kind": "animal",
+   "claims": [
+    "F7"
+   ],
+   "on_screen": "Clive looks at the man, who taps his head",
+   "text": "",
+   "voice_at": 3.6,
+   "cuts": [
+    {
+     "id": "clip_01M8EVQAF3ZV97ZAFFTKJXV7FE",
+     "in": 35.0,
+     "out": 41.0,
+     "crop": [
+      192,
+      60,
+      1560,
+      878
+     ]
+    }
+   ],
+   "narration": "Regardez-le réfléchir.",
+   "est_s": 6.0,
+   "music": "chase",
+   "library": [
+    {
+     "id": "clip_01M8EVQAF3ZV97ZAFFTKJXV7FE"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "chapter": "6. Le sanglier volant",
+   "kind": "animal",
+   "claims": [
+    "F6"
+   ],
+   "on_screen": "Rocket launcher, explosion, boar in the sky",
+   "text": "",
+   "voice_at": 0.2,
+   "cuts": [
+    {
+     "id": "tw-GiantDependableSquidDatBoi-mXva8DIYYDbSksa0",
+     "in": 0,
+     "out": 8.8,
+     "crop": [
+      0,
+      216,
+      1789,
+      1005
+     ],
+     "gain": -90
+    }
+   ],
+   "narration": "Numéro six : le sanglier. Elle sort le lance-roquettes... et le sanglier décolle !",
+   "rank": {
+    "n": 6,
+    "name": "Le sanglier volant",
+    "sub": "@flats"
+   },
+   "est_s": 8.8,
+   "music": "chase",
+   "library": [
+    {
+     "id": "tw-GiantDependableSquidDatBoi-mXva8DIYYDbSksa0"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "chapter": "6. Le sanglier volant",
+   "kind": "replay",
+   "claims": [
+    "F6"
+   ],
+   "on_screen": "Slow replay of the flying boar",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "tw-GiantDependableSquidDatBoi-mXva8DIYYDbSksa0",
+     "in": 5.0,
+     "out": 7.8,
+     "crop": [
+      0,
+      216,
+      1789,
+      1005
+     ],
+     "slow": 2,
+     "replay": true,
+     "gain": -90
+    }
+   ],
+   "narration": "Au ralenti, c'est encore mieux. Il vole vraiment très haut.",
+   "est_s": 5.6,
+   "music": "chase",
+   "library": [
+    {
+     "id": "tw-GiantDependableSquidDatBoi-mXva8DIYYDbSksa0"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "chapter": "5. L'alligator",
+   "kind": "animal",
+   "claims": [
+    "F5"
+   ],
+   "on_screen": "Man and alligator get closer",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "tw-GleamingShyGazellePJSalt-2fbchcJPDnE64Bd2",
+     "in": 14.2,
+     "out": 23.3,
+     "crop": [
+      0,
+      230,
+      1290,
+      726
+     ]
+    }
+   ],
+   "narration": "Numéro cinq : l'alligator. Ce joueur veut devenir son ami. Il s'approche. L'alligator aussi.",
+   "rank": {
+    "n": 5,
+    "name": "L'alligator",
+    "sub": "@agent00"
+   },
+   "est_s": 9.1,
+   "music": "chase",
+   "library": [
+    {
+     "id": "tw-GleamingShyGazellePJSalt-2fbchcJPDnE64Bd2"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "chapter": "5. L'alligator",
+   "kind": "animal",
+   "claims": [
+    "F5"
+   ],
+   "on_screen": "The alligator attacks",
+   "text": "",
+   "voice_at": 2.9,
+   "cuts": [
+    {
+     "id": "tw-GleamingShyGazellePJSalt-2fbchcJPDnE64Bd2",
+     "in": 23.3,
+     "out": 28.4,
+     "crop": [
+      0,
+      230,
+      1290,
+      726
+     ]
+    }
+   ],
+   "narration": "Bon. Ce n'était pas son ami.",
+   "est_s": 5.1,
+   "music": "chase",
+   "library": [
+    {
+     "id": "tw-GleamingShyGazellePJSalt-2fbchcJPDnE64Bd2"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "chapter": "4. Le crocodile",
+   "kind": "animal",
+   "claims": [
+    "F4"
+   ],
+   "on_screen": "Swimming in murky water",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "tw-OnerousRealAppleDeIlluminati-3n7nZ9ct6CuFxlGL",
+     "in": 1.2,
+     "out": 9.35,
+     "crop": [
+      564,
+      250,
+      1990,
+      1119
+     ]
+    }
+   ],
+   "narration": "Numéro quatre : le crocodile. Le joueur nage, l'eau est trouble, il ne voit rien arriver.",
+   "rank": {
+    "n": 4,
+    "name": "Le crocodile",
+    "sub": "@rubius"
+   },
+   "est_s": 8.2,
+   "music": "chase",
+   "library": [
+    {
+     "id": "tw-OnerousRealAppleDeIlluminati-3n7nZ9ct6CuFxlGL"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "chapter": "4. Le crocodile",
+   "kind": "animal",
+   "claims": [
+    "F4"
+   ],
+   "on_screen": "The jaws appear, fight, he gets out",
+   "text": "",
+   "voice_at": 4.9,
+   "cuts": [
+    {
+     "id": "tw-OnerousRealAppleDeIlluminati-3n7nZ9ct6CuFxlGL",
+     "in": 9.35,
+     "out": 17.6,
+     "crop": [
+      564,
+      250,
+      1990,
+      1119
+     ]
+    }
+   ],
+   "narration": "Et pourtant, il s'en sort !",
+   "est_s": 8.3,
+   "music": "chase",
+   "library": [
+    {
+     "id": "tw-OnerousRealAppleDeIlluminati-3n7nZ9ct6CuFxlGL"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "chapter": "4. Le crocodile",
+   "kind": "replay",
+   "claims": [
+    "F4"
+   ],
+   "on_screen": "Slow replay of the jaws",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "tw-OnerousRealAppleDeIlluminati-3n7nZ9ct6CuFxlGL",
+     "in": 9.3,
+     "out": 10.5,
+     "crop": [
+      564,
+      250,
+      1990,
+      1119
+     ],
+     "slow": 3,
+     "replay": true,
+     "gain": -90
+    }
+   ],
+   "narration": "Il était juste au-dessus de lui.",
+   "est_s": 3.6,
+   "music": "chase",
+   "library": [
+    {
+     "id": "tw-OnerousRealAppleDeIlluminati-3n7nZ9ct6CuFxlGL"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "chapter": "3. L'ours polaire",
+   "kind": "animal",
+   "claims": [
+    "F3"
+   ],
+   "on_screen": "Truck opened, polar bear walks out",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "clip_01M80WTFWXD5MJJDFNYSWCTAZN",
+     "in": 56.6,
+     "out": 66.6,
+     "crop": [
+      582,
+      164,
+      1336,
+      750
+     ],
+     "gain": -90
+    }
+   ],
+   "narration": "Numéro trois : l'ours polaire. Sous une autoroute, en plein soleil. Des gens viennent de le libérer d'un camion.",
+   "rank": {
+    "n": 3,
+    "name": "L'ours polaire",
+    "sub": "@dasgasd3m"
+   },
+   "est_s": 10.0,
+   "music": "chase",
+   "library": [
+    {
+     "id": "clip_01M80WTFWXD5MJJDFNYSWCTAZN"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "chapter": "3. L'ours polaire",
+   "kind": "animal",
+   "claims": [
+    "F3"
+   ],
+   "on_screen": "The bear attacks one of them",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "clip_01M80WTFWXD5MJJDFNYSWCTAZN",
+     "in": 76.0,
+     "out": 80.8,
+     "crop": [
+      582,
+      164,
+      1336,
+      750
+     ],
+     "gain": -90
+    }
+   ],
+   "narration": "Et il les remercie à sa façon.",
+   "est_s": 4.8,
+   "music": "chase",
+   "library": [
+    {
+     "id": "clip_01M80WTFWXD5MJJDFNYSWCTAZN"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "chapter": "3. L'ours polaire",
+   "kind": "animal",
+   "claims": [
+    "F3"
+   ],
+   "on_screen": "Player walks beside the bear",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "clip_01M80WTFWXD5MJJDFNYSWCTAZN",
+     "in": 106.2,
+     "out": 116.8,
+     "crop": [
+      582,
+      164,
+      1336,
+      750
+     ],
+     "gain": -12
+    }
+   ],
+   "narration": "Le plus fou, c'est la suite. Le joueur marche juste à côté de l'ours, et l'ours l'ignore complètement.",
+   "est_s": 10.6,
+   "music": "chase",
+   "library": [
+    {
+     "id": "clip_01M80WTFWXD5MJJDFNYSWCTAZN"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "chapter": "2. L'orque (histoire)",
+   "kind": "animal",
+   "claims": [
+    "F2"
+   ],
+   "on_screen": "Orca and swimmer, thrown in the air",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "tw-StylishAdventurousManateeCclamChamp-xGDJLD6foQK47ae2",
+     "in": 4.0,
+     "out": 13.6,
+     "crop": [
+      648,
+      181,
+      1909,
+      1075
+     ]
+    }
+   ],
+   "narration": "Numéro deux : l'orque, dans l'histoire. D'un coup de queue, elle envoie quelqu'un dans les airs. Et ce n'est pas fini.",
+   "rank": {
+    "n": 2,
+    "name": "L'orque",
+    "sub": "@ranzratte"
+   },
+   "est_s": 9.6,
+   "music": "chase",
+   "library": [
+    {
+     "id": "tw-StylishAdventurousManateeCclamChamp-xGDJLD6foQK47ae2"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "chapter": "2. L'orque (histoire)",
+   "kind": "animal",
+   "claims": [
+    "F2"
+   ],
+   "on_screen": "The orca leaps, then slow replay",
+   "text": "",
+   "voice_at": 0.5,
+   "cuts": [
+    {
+     "id": "tw-StylishAdventurousManateeCclamChamp-xGDJLD6foQK47ae2",
+     "in": 18.3,
+     "out": 22.6,
+     "crop": [
+      648,
+      181,
+      1909,
+      1075
+     ]
+    },
+    {
+     "id": "tw-StylishAdventurousManateeCclamChamp-xGDJLD6foQK47ae2",
+     "in": 19.2,
+     "out": 21.2,
+     "crop": [
+      648,
+      181,
+      1909,
+      1075
+     ],
+     "slow": 2.2,
+     "replay": true,
+     "gain": -90
+    }
+   ],
+   "narration": "Et maintenant, le grand saut. Regardez bien ce qu'elle tient dans sa gueule.",
+   "est_s": 8.7,
+   "music": "chase",
+   "library": [
+    {
+     "id": "tw-StylishAdventurousManateeCclamChamp-xGDJLD6foQK47ae2"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "chapter": "1. Le chien en jet-ski",
+   "kind": "animal",
+   "claims": [
+    "F1"
+   ],
+   "on_screen": "Swimming to the jet ski, the dog on it",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "tw-BlatantSavoryPancakeThunBeast-y3ROmsSTpebXOJec",
+     "in": 0.1,
+     "out": 8.0,
+     "crop": [
+      0,
+      154,
+      1368,
+      770
+     ]
+    }
+   ],
+   "narration": "Et le numéro un. En pleine mer, un jet-ski. Et dessus, un chien, avec son gilet de sauvetage.",
+   "rank": {
+    "n": 1,
+    "name": "Le chien en jet-ski",
+    "sub": "@sweet_anita"
+   },
+   "est_s": 7.9,
+   "music": "tension-low",
+   "library": [
+    {
+     "id": "tw-BlatantSavoryPancakeThunBeast-y3ROmsSTpebXOJec"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "chapter": "1. Le chien en jet-ski",
+   "kind": "animal",
+   "claims": [
+    "F1"
+   ],
+   "on_screen": "Jason rides behind the dog",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "tw-BlatantSavoryPancakeThunBeast-y3ROmsSTpebXOJec",
+     "in": 8.0,
+     "out": 18.4,
+     "crop": [
+      0,
+      154,
+      1368,
+      770
+     ]
+    }
+   ],
+   "narration": "On monte derrière lui, on démarre, et il reste là, tranquille, comme s'il faisait ça tous les jours.",
+   "est_s": 10.4,
+   "music": "chase",
+   "library": [
+    {
+     "id": "tw-BlatantSavoryPancakeThunBeast-y3ROmsSTpebXOJec"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "chapter": "Votre animal préféré ?",
+   "kind": "outro",
+   "claims": [
+    "V1"
+   ],
+   "on_screen": "Still riding with the dog",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "tw-BlatantSavoryPancakeThunBeast-y3ROmsSTpebXOJec",
+     "in": 34.8,
+     "out": 43.8,
+     "crop": [
+      0,
+      154,
+      1368,
+      770
+     ]
+    }
+   ],
+   "narration": "Et vous, quel animal avez-vous croisé dans GTA 6 ? Dites-nous lequel mérite la première place.",
+   "est_s": 9.0,
+   "music": "tension-low",
+   "library": [
+    {
+     "id": "tw-BlatantSavoryPancakeThunBeast-y3ROmsSTpebXOJec"
+    }
+   ]
+  }
+ ],
+ "dialogue": {
+  "clip_01M8EVQAF3ZV97ZAFFTKJXV7FE": [
+   [
+    35.2,
+    36.7,
+    "Malin."
+   ],
+   [
+    37.2,
+    39.0,
+    "Comme moi."
+   ]
+  ]
+ },
+ "ending_cta": "Quel animal mérite la première place ?",
+ "platform_sound": {
+  "file": "music/files/ytlib/fire_in_the_sky.mp3",
+  "track": "Fire In The Sky - Alex Jones / Xander Jones",
+  "source": "YouTube Audio Library (YouTube Audio Library licence)",
+  "volume_pct": 20
+ }
+}

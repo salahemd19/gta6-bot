@@ -171,7 +171,7 @@
    "pillar": "E",
    "format": "ranked",
    "source_idea": "missions-pilot (owner: 'Yes, build Top 8')",
-   "status": "SCHEDULED",
+   "status": "PUBLISHED",
    "history": [
     {
      "at": "2026-12-20T13:03:52+00:00",
@@ -272,9 +272,594 @@
      "at": "2026-12-21T20:58:40+00:00",
      "status": "SCHEDULED",
      "note": "uploaded PRIVATE; owner sets the public time in Studio"
+    },
+    {
+     "at": "2026-12-22T20:30:22+00:00",
+     "status": "PUBLISHED",
+     "note": "confirmed public through the Data API"
     }
    ],
    "youtube_id": "CxkWKBW6yMo"
+  },
+  {
+   "id": "lf004",
+   "title": "Top 7 des infiltrations les plus folles de GTA 6",
+   "pillar": "E",
+   "format": "ranked",
+   "source_idea": "owner: 'Start infiltrations', 22 Dec 2026",
+   "status": "PUBLISHED",
+   "history": [
+    {
+     "at": "2026-12-22T17:50:25+00:00",
+     "status": "IDEA",
+     "note": "created"
+    },
+    {
+     "at": "2026-12-22T17:50:25+00:00",
+     "status": "RESEARCHED",
+     "note": "YouTube trend pull 22 Dec 2026; 21 excerpts reviewed"
+    },
+    {
+     "at": "2026-12-22T17:50:25+00:00",
+     "status": "SCORED",
+     "note": "owner chose this topic in chat, not the backlog scorer"
+    },
+    {
+     "at": "2026-12-22T17:51:59+00:00",
+     "status": "SCRIPTED",
+     "note": "script.json validated, French, compact band; owner reading it"
+    },
+    {
+     "at": "2026-12-22T20:36:21+00:00",
+     "status": "PACKAGED",
+     "note": "package.json checks passed"
+    },
+    {
+     "at": "2026-12-22T21:14:08+00:00",
+     "status": "EDITING",
+     "note": "CapClip montage with Hitman (owner choice, 22 Dec)"
+    },
+    {
+     "at": "2026-12-22T21:14:08+00:00",
+     "status": "RENDERED",
+     "note": "db\\longform\\projects\\lf004\\r\\lf004_final_capclip.mp4"
+    },
+    {
+     "at": "2026-12-22T21:14:08+00:00",
+     "status": "QC_PASSED",
+     "note": "{\"resolution_1920x1080\": true, \"fps_30\": true, \"audio_present\": true, \"duration_matches_timeline\": true, \"loudness_within_1.5_LU\": true, \"true_peak_ok\": true, \"no_black_over_1.5s\": true, \"chapters_valid\": true, \"real_gameplay_only\": true, \"edited_in_capclip\": true}"
+    },
+    {
+     "at": "2026-12-22T21:20:30+00:00",
+     "status": "AWAITING_APPROVAL",
+     "note": "owner reviewing"
+    },
+    {
+     "at": "2026-12-22T21:20:30+00:00",
+     "status": "APPROVED",
+     "note": "approved by the owner on the command line"
+    },
+    {
+     "at": "2026-12-22T21:31:34+00:00",
+     "status": "SCHEDULED",
+     "note": "uploaded PRIVATE; owner sets the public time in Studio"
+    },
+    {
+     "at": "2026-12-23T21:19:44+00:00",
+     "status": "PUBLISHED",
+     "note": "confirmed public through the Data API"
+    }
+   ],
+   "youtube_id": "iUWGqHnmG-o",
+   "publish_at": "2026-12-23T19:00:00Z"
+  },
+  {
+   "id": "lf005",
+   "title": "Top 10 des pires ratés de GTA 6",
+   "pillar": "E",
+   "format": "ranked",
+   "source_idea": "daily 20:00 calendar approved by the owner, 22 Dec 2026",
+   "status": "PUBLISHED",
+   "history": [
+    {
+     "at": "2026-12-23T09:44:34+00:00",
+     "status": "IDEA",
+     "note": "created"
+    },
+    {
+     "at": "2026-12-23T09:44:34+00:00",
+     "status": "RESEARCHED",
+     "note": "32 clips reviewed frame by frame"
+    },
+    {
+     "at": "2026-12-23T09:44:34+00:00",
+     "status": "SCORED",
+     "note": "owner approved the calendar in chat"
+    },
+    {
+     "at": "2026-12-23T09:50:25+00:00",
+     "status": "SCRIPTED",
+     "note": "lf005 script and packaging validated, 23 Dec 2026"
+    },
+    {
+     "at": "2026-12-23T09:50:25+00:00",
+     "status": "PACKAGED",
+     "note": "lf005 script and packaging validated, 23 Dec 2026"
+    },
+    {
+     "at": "2026-12-23T10:07:11+00:00",
+     "status": "EDITING",
+     "note": "render requested"
+    },
+    {
+     "at": "2026-12-23T10:07:11+00:00",
+     "status": "RENDERED",
+     "note": "db\\longform\\projects\\lf005\\r\\lf005_final.mp4"
+    },
+    {
+     "at": "2026-12-23T10:07:11+00:00",
+     "status": "QC_FAILED",
+     "note": "{\"resolution_1920x1080\": true, \"fps_30\": true, \"audio_present\": true, \"duration_matches_timeline\": true, \"loudness_within_1.5_LU\": true, \"true_peak_ok\": true, \"no_black_over_1.5s\": true, \"chapters_valid\": true, \"real_gameplay_only\": true, \"edited_in_capclip\": false}"
+    },
+    {
+     "at": "2026-12-23T10:15:09+00:00",
+     "status": "EDITING",
+     "note": "CapClip montage exported, 23 Dec 2026"
+    },
+    {
+     "at": "2026-12-23T10:18:15+00:00",
+     "status": "RENDERED",
+     "note": "db\\longform\\projects\\lf005\\r\\lf005_final_capclip.mp4"
+    },
+    {
+     "at": "2026-12-23T10:18:15+00:00",
+     "status": "QC_PASSED",
+     "note": "{\"resolution_1920x1080\": true, \"fps_30\": true, \"audio_present\": true, \"duration_matches_timeline\": true, \"loudness_within_1.5_LU\": true, \"true_peak_ok\": true, \"no_black_over_1.5s\": true, \"chapters_valid\": true, \"real_gameplay_only\": true, \"edited_in_capclip\": true}"
+    },
+    {
+     "at": "2026-12-23T10:20:32+00:00",
+     "status": "AWAITING_APPROVAL",
+     "note": "final sent to the owner, 23 Dec 2026"
+    },
+    {
+     "at": "2026-12-23T11:19:33+00:00",
+     "status": "APPROVED",
+     "note": "approved by the owner in chat, 23 Dec 2026: \"publish it now\""
+    },
+    {
+     "at": "2026-12-23T11:24:04+00:00",
+     "status": "SCHEDULED",
+     "note": "uploaded PRIVATE; owner sets the public time in Studio"
+    },
+    {
+     "at": "2026-12-23T11:28:48+00:00",
+     "status": "PUBLISHED",
+     "note": "confirmed public through the Data API"
+    }
+   ],
+   "youtube_id": "YEpNYqPRYQs"
+  },
+  {
+   "id": "lf006",
+   "title": "Top 8 des animaux de GTA 6",
+   "pillar": "E",
+   "format": "ranked",
+   "source_idea": "daily 20:00 calendar; owner: 'Start animals video', 23 Dec 2026",
+   "status": "PUBLISHED",
+   "history": [
+    {
+     "at": "2026-12-23T12:12:16+00:00",
+     "status": "IDEA",
+     "note": "created"
+    },
+    {
+     "at": "2026-12-23T12:12:16+00:00",
+     "status": "RESEARCHED",
+     "note": "46 animal clips reviewed frame by frame"
+    },
+    {
+     "at": "2026-12-23T12:12:16+00:00",
+     "status": "SCORED",
+     "note": "owner asked for this video in chat"
+    },
+    {
+     "at": "2026-12-23T12:13:01+00:00",
+     "status": "SCRIPTED",
+     "note": "studio script ok, 23 Dec 2026"
+    },
+    {
+     "at": "2026-12-23T12:13:17+00:00",
+     "status": "PACKAGED",
+     "note": "package.json checks passed"
+    },
+    {
+     "at": "2026-12-23T17:25:17+00:00",
+     "status": "EDITING",
+     "note": "render requested"
+    },
+    {
+     "at": "2026-12-23T17:25:17+00:00",
+     "status": "RENDERED",
+     "note": "db\\longform\\projects\\lf006\\r\\lf006_final.mp4"
+    },
+    {
+     "at": "2026-12-23T17:25:17+00:00",
+     "status": "QC_FAILED",
+     "note": "{\"resolution_1920x1080\": true, \"fps_30\": true, \"audio_present\": true, \"duration_matches_timeline\": true, \"loudness_within_1.5_LU\": true, \"true_peak_ok\": true, \"no_black_over_1.5s\": true, \"chapters_valid\": true, \"real_gameplay_only\": true, \"edited_in_capclip\": false}"
+    },
+    {
+     "at": "2026-12-23T17:35:02+00:00",
+     "status": "RENDERED",
+     "note": "db\\longform\\projects\\lf006\\r\\lf006_final.mp4"
+    },
+    {
+     "at": "2026-12-23T17:35:02+00:00",
+     "status": "QC_FAILED",
+     "note": "{\"resolution_1920x1080\": true, \"fps_30\": true, \"audio_present\": true, \"duration_matches_timeline\": true, \"loudness_within_1.5_LU\": true, \"true_peak_ok\": true, \"no_black_over_1.5s\": true, \"chapters_valid\": true, \"real_gameplay_only\": true, \"edited_in_capclip\": false}"
+    },
+    {
+     "at": "2026-12-23T17:40:27+00:00",
+     "status": "RENDERED",
+     "note": "db\\longform\\projects\\lf006\\r\\lf006_final.mp4"
+    },
+    {
+     "at": "2026-12-23T17:40:27+00:00",
+     "status": "QC_FAILED",
+     "note": "{\"resolution_1920x1080\": true, \"fps_30\": true, \"audio_present\": true, \"duration_matches_timeline\": true, \"loudness_within_1.5_LU\": true, \"true_peak_ok\": true, \"no_black_over_1.5s\": true, \"chapters_valid\": true, \"real_gameplay_only\": true, \"edited_in_capclip\": false}"
+    },
+    {
+     "at": "2026-12-23T17:51:20+00:00",
+     "status": "EDITING",
+     "note": "CapClip montage exported (v3), 23 Dec 2026"
+    },
+    {
+     "at": "2026-12-23T17:54:33+00:00",
+     "status": "RENDERED",
+     "note": "db\\longform\\projects\\lf006\\r\\lf006_final_capclip.mp4"
+    },
+    {
+     "at": "2026-12-23T17:54:33+00:00",
+     "status": "QC_PASSED",
+     "note": "{\"resolution_1920x1080\": true, \"fps_30\": true, \"audio_present\": true, \"duration_matches_timeline\": true, \"loudness_within_1.5_LU\": true, \"true_peak_ok\": true, \"no_black_over_1.5s\": true, \"chapters_valid\": true, \"real_gameplay_only\": true, \"edited_in_capclip\": true}"
+    },
+    {
+     "at": "2026-12-23T17:55:39+00:00",
+     "status": "AWAITING_APPROVAL",
+     "note": "final sent to the owner, 23 Dec 2026"
+    },
+    {
+     "at": "2026-12-23T21:17:43+00:00",
+     "status": "APPROVED",
+     "note": "owner in chat, 23 Dec 2026: \"Oui, programme-la\" (Thu 24 Dec 20:00 Paris)"
+    },
+    {
+     "at": "2026-12-23T21:19:33+00:00",
+     "status": "SCHEDULED",
+     "note": "uploaded PRIVATE; owner sets the public time in Studio"
+    },
+    {
+     "at": "2026-12-24T19:06:05+00:00",
+     "status": "PUBLISHED",
+     "note": "confirmed public through the Data API"
+    }
+   ],
+   "youtube_id": "vgMsHvnt4-Q"
+  },
+  {
+   "id": "lf007",
+   "title": "Top 7 des braquages de GTA 6",
+   "pillar": "E",
+   "format": "ranked",
+   "source_idea": "daily 20:00 calendar; owner: '7 braquages', 24 Dec 2026",
+   "status": "SCHEDULED",
+   "history": [
+    {
+     "at": "2026-12-23T23:23:03+00:00",
+     "status": "IDEA",
+     "note": "created"
+    },
+    {
+     "at": "2026-12-23T23:23:03+00:00",
+     "status": "RESEARCHED",
+     "note": "40 robbery clips reviewed frame by frame"
+    },
+    {
+     "at": "2026-12-23T23:23:03+00:00",
+     "status": "SCORED",
+     "note": "owner chose this topic in chat"
+    },
+    {
+     "at": "2026-12-23T23:23:24+00:00",
+     "status": "SCRIPTED",
+     "note": "script validated, 22 beats, loot figures read on screen"
+    },
+    {
+     "at": "2026-12-23T23:23:46+00:00",
+     "status": "PACKAGED",
+     "note": "package.json checks passed"
+    },
+    {
+     "at": "2026-12-23T23:48:07+00:00",
+     "status": "EDITING",
+     "note": "render requested"
+    },
+    {
+     "at": "2026-12-23T23:48:07+00:00",
+     "status": "RENDERED",
+     "note": "db\\longform\\projects\\lf007\\r\\lf007_final.mp4"
+    },
+    {
+     "at": "2026-12-23T23:48:07+00:00",
+     "status": "QC_FAILED",
+     "note": "{\"resolution_1920x1080\": true, \"fps_30\": true, \"audio_present\": true, \"duration_matches_timeline\": true, \"loudness_within_1.5_LU\": true, \"true_peak_ok\": false, \"no_black_over_1.5s\": true, \"chapters_valid\": true, \"real_gameplay_only\": true, \"edited_in_capclip\": false}"
+    },
+    {
+     "at": "2026-12-23T23:59:27+00:00",
+     "status": "RENDERED",
+     "note": "db\\longform\\projects\\lf007\\r\\lf007_final_capclip.mp4"
+    },
+    {
+     "at": "2026-12-23T23:59:27+00:00",
+     "status": "QC_PASSED",
+     "note": "{\"resolution_1920x1080\": true, \"fps_30\": true, \"audio_present\": true, \"duration_matches_timeline\": true, \"loudness_within_1.5_LU\": true, \"true_peak_ok\": true, \"no_black_over_1.5s\": true, \"chapters_valid\": true, \"real_gameplay_only\": true, \"edited_in_capclip\": true}"
+    },
+    {
+     "at": "2026-12-24T00:06:29+00:00",
+     "status": "EDITING",
+     "note": "new CapClip export"
+    },
+    {
+     "at": "2026-12-24T00:06:29+00:00",
+     "status": "RENDERED",
+     "note": "db\\longform\\projects\\lf007\\r\\lf007_final_capclip.mp4"
+    },
+    {
+     "at": "2026-12-24T00:06:29+00:00",
+     "status": "QC_PASSED",
+     "note": "{\"resolution_1920x1080\": true, \"fps_30\": true, \"audio_present\": true, \"duration_matches_timeline\": true, \"loudness_within_1.5_LU\": true, \"true_peak_ok\": true, \"no_black_over_1.5s\": true, \"chapters_valid\": true, \"real_gameplay_only\": true, \"edited_in_capclip\": true}"
+    },
+    {
+     "at": "2026-12-24T00:07:11+00:00",
+     "status": "AWAITING_APPROVAL",
+     "note": "final v3 passed QC, sent to owner"
+    },
+    {
+     "at": "2026-12-24T10:28:18+00:00",
+     "status": "APPROVED",
+     "note": "owner approved in chat 24 Dec 2026: \"Oui, programme-la\" (Fri 25 Dec 20:00 Paris)"
+    },
+    {
+     "at": "2026-12-24T10:32:50+00:00",
+     "status": "SCHEDULED",
+     "note": "uploaded PRIVATE; owner sets the public time in Studio"
+    }
+   ],
+   "youtube_id": "mNuN9yQqKAI"
+  },
+  {
+   "id": "lf008",
+   "title": "Top 7 des cascades de GTA 6",
+   "pillar": "E",
+   "format": "ranked",
+   "source_idea": "daily 20:00 calendar; owner: '7 cascades', 24 Dec 2026",
+   "status": "SCHEDULED",
+   "history": [
+    {
+     "at": "2026-12-24T10:54:14+00:00",
+     "status": "IDEA",
+     "note": "created"
+    },
+    {
+     "at": "2026-12-24T10:54:14+00:00",
+     "status": "RESEARCHED",
+     "note": "27 stunt clips reviewed frame by frame"
+    },
+    {
+     "at": "2026-12-24T10:54:14+00:00",
+     "status": "SCORED",
+     "note": "owner chose this topic in chat"
+    },
+    {
+     "at": "2026-12-24T10:54:45+00:00",
+     "status": "SCRIPTED",
+     "note": "script validated, 19 beats"
+    },
+    {
+     "at": "2026-12-24T10:55:30+00:00",
+     "status": "PACKAGED",
+     "note": "package.json checks passed"
+    },
+    {
+     "at": "2026-12-24T13:37:15+00:00",
+     "status": "EDITING",
+     "note": "render requested"
+    },
+    {
+     "at": "2026-12-24T13:37:15+00:00",
+     "status": "RENDERED",
+     "note": "db\\longform\\projects\\lf008\\r\\lf008_final.mp4"
+    },
+    {
+     "at": "2026-12-24T13:37:15+00:00",
+     "status": "QC_FAILED",
+     "note": "{\"resolution_1920x1080\": true, \"fps_30\": true, \"audio_present\": true, \"duration_matches_timeline\": true, \"loudness_within_1.5_LU\": true, \"true_peak_ok\": true, \"no_black_over_1.5s\": true, \"chapters_valid\": true, \"real_gameplay_only\": true, \"edited_in_capclip\": false}"
+    },
+    {
+     "at": "2026-12-24T13:42:34+00:00",
+     "status": "RENDERED",
+     "note": "db\\longform\\projects\\lf008\\r\\lf008_final.mp4"
+    },
+    {
+     "at": "2026-12-24T13:42:34+00:00",
+     "status": "QC_FAILED",
+     "note": "{\"resolution_1920x1080\": true, \"fps_30\": true, \"audio_present\": true, \"duration_matches_timeline\": true, \"loudness_within_1.5_LU\": true, \"true_peak_ok\": true, \"no_black_over_1.5s\": true, \"chapters_valid\": true, \"real_gameplay_only\": true, \"edited_in_capclip\": false}"
+    },
+    {
+     "at": "2026-12-24T13:48:34+00:00",
+     "status": "RENDERED",
+     "note": "db\\longform\\projects\\lf008\\r\\lf008_final_capclip.mp4"
+    },
+    {
+     "at": "2026-12-24T13:48:34+00:00",
+     "status": "QC_PASSED",
+     "note": "{\"resolution_1920x1080\": true, \"fps_30\": true, \"audio_present\": true, \"duration_matches_timeline\": true, \"loudness_within_1.5_LU\": true, \"true_peak_ok\": true, \"no_black_over_1.5s\": true, \"chapters_valid\": true, \"real_gameplay_only\": true, \"edited_in_capclip\": true}"
+    },
+    {
+     "at": "2026-12-24T13:50:05+00:00",
+     "status": "AWAITING_APPROVAL",
+     "note": "QC passed; 720p preview and thumbnail sent to the owner"
+    },
+    {
+     "at": "2026-12-24T13:53:59+00:00",
+     "status": "APPROVED",
+     "note": "owner approved in chat, 24 Dec 2026: \"Oui, programme-la\" (Sat 26 Dec 20:00 Paris)"
+    },
+    {
+     "at": "2026-12-24T13:59:38+00:00",
+     "status": "SCHEDULED",
+     "note": "uploaded PRIVATE (call interrupted after the file was fully received, id recovered through the API, size checked); owner changed the slot in chat: \"pour demain a midi\" = Fri 25 Dec 2026 12:00 Paris"
+    },
+    {
+     "at": "2026-12-24T18:19:07+00:00",
+     "status": "SCHEDULED",
+     "note": "uploaded PRIVATE; owner sets the public time in Studio"
+    }
+   ],
+   "youtube_id": "3O10FVkVLGY",
+   "replaced_youtube_ids": [
+    "sk3zBJAcySY"
+   ]
+  },
+  {
+   "id": "lf009",
+   "title": "Top 7 des courses-poursuites de GTA 6",
+   "pillar": "E",
+   "format": "ranked",
+   "source_idea": "two a day calendar, Sat 26 Dec 12:00; owner: 'Yes, start both', 24 Dec 2026",
+   "status": "SCHEDULED",
+   "history": [
+    {
+     "at": "2026-12-24T19:34:55+00:00",
+     "status": "IDEA",
+     "note": "created"
+    },
+    {
+     "at": "2026-12-24T19:34:55+00:00",
+     "status": "RESEARCHED",
+     "note": "14 police chase clips reviewed frame by frame"
+    },
+    {
+     "at": "2026-12-24T19:34:55+00:00",
+     "status": "SCORED",
+     "note": "owner chose this topic in chat"
+    },
+    {
+     "at": "2026-12-24T19:35:09+00:00",
+     "status": "SCRIPTED",
+     "note": "script checked: no problems, 30 beats"
+    },
+    {
+     "at": "2026-12-24T19:56:50+00:00",
+     "status": "PACKAGED",
+     "note": "package.json checks passed"
+    },
+    {
+     "at": "2026-12-24T20:10:00+00:00",
+     "status": "EDITING",
+     "note": "render requested"
+    },
+    {
+     "at": "2026-12-24T20:10:00+00:00",
+     "status": "RENDERED",
+     "note": "db\\longform\\projects\\lf009\\r\\lf009_final.mp4"
+    },
+    {
+     "at": "2026-12-24T20:10:00+00:00",
+     "status": "QC_FAILED",
+     "note": "{\"resolution_1920x1080\": true, \"fps_30\": true, \"audio_present\": true, \"duration_matches_timeline\": true, \"loudness_within_1.5_LU\": true, \"true_peak_ok\": false, \"no_black_over_1.5s\": true, \"chapters_valid\": true, \"real_gameplay_only\": true, \"edited_in_capclip\": false}"
+    },
+    {
+     "at": "2026-12-24T20:35:45+00:00",
+     "status": "RENDERED",
+     "note": "db\\longform\\projects\\lf009\\r\\lf009_final_capclip.mp4"
+    },
+    {
+     "at": "2026-12-24T20:35:45+00:00",
+     "status": "QC_PASSED",
+     "note": "{\"resolution_1920x1080\": true, \"fps_30\": true, \"audio_present\": true, \"duration_matches_timeline\": true, \"loudness_within_1.5_LU\": true, \"true_peak_ok\": true, \"no_black_over_1.5s\": true, \"chapters_valid\": true, \"real_gameplay_only\": true, \"edited_in_capclip\": true}"
+    },
+    {
+     "at": "2026-12-24T20:37:53+00:00",
+     "status": "AWAITING_APPROVAL",
+     "note": "CapClip montage finished, QC passed, 53 tests OK; sent to the owner 24 Dec 2026"
+    },
+    {
+     "at": "2026-12-24T20:39:41+00:00",
+     "status": "APPROVED",
+     "note": "owner: Yes, schedule it (Sat 26 Dec 2026 12:00 Paris), 24 Dec 2026"
+    },
+    {
+     "at": "2026-12-24T20:45:35+00:00",
+     "status": "SCHEDULED",
+     "note": "uploaded PRIVATE; owner sets the public time in Studio"
+    }
+   ],
+   "youtube_id": "WLaamNUX1WQ"
+  },
+  {
+   "id": "lf010",
+   "title": "8 secrets cachés de GTA 6",
+   "pillar": "E",
+   "format": "ranked",
+   "source_idea": "two a day calendar, Sat 26 Dec 20:00; owner: 'Yes, start both', 24 Dec 2026",
+   "status": "AWAITING_APPROVAL",
+   "history": [
+    {
+     "at": "2026-12-24T19:40:53+00:00",
+     "status": "IDEA",
+     "note": "created"
+    },
+    {
+     "at": "2026-12-24T19:40:53+00:00",
+     "status": "RESEARCHED",
+     "note": "16 secret clips reviewed frame by frame"
+    },
+    {
+     "at": "2026-12-24T19:40:53+00:00",
+     "status": "SCORED",
+     "note": "owner chose this topic in chat"
+    },
+    {
+     "at": "2026-12-24T19:41:04+00:00",
+     "status": "SCRIPTED",
+     "note": "script checked: no problems, 28 beats"
+    },
+    {
+     "at": "2026-12-25T08:41:27+00:00",
+     "status": "PACKAGED",
+     "note": "package.json checks passed"
+    },
+    {
+     "at": "2026-12-25T08:42:29+00:00",
+     "status": "EDITING",
+     "note": "CapClip montage"
+    },
+    {
+     "at": "2026-12-25T08:42:29+00:00",
+     "status": "RENDERED",
+     "note": "db\\longform\\projects\\lf010\\r\\lf010_final_capclip.mp4"
+    },
+    {
+     "at": "2026-12-25T08:42:29+00:00",
+     "status": "QC_PASSED",
+     "note": "{\"resolution_1920x1080\": true, \"fps_30\": true, \"audio_present\": true, \"duration_matches_timeline\": true, \"loudness_within_1.5_LU\": true, \"true_peak_ok\": true, \"no_black_over_1.5s\": true, \"chapters_valid\": true, \"real_gameplay_only\": true, \"edited_in_capclip\": true}"
+    },
+    {
+     "at": "2026-12-25T08:42:29+00:00",
+     "status": "AWAITING_APPROVAL",
+     "note": "QC passed, 53 tests OK; sent to the owner 25 Dec 2026"
+    }
+   ]
   }
  ]
 }
