@@ -297,7 +297,7 @@ def level(src, dst, pace):
                  "-ar", "48000", "-ac", "1", "-c:a", "pcm_s16le", dst])
 
 
-def speak(lines, work):
+def speak(lines, work, spare_last=False):
     """One wav per line: read, checked by whisper against the text, read again while unclear; the best take wins."""
     win = sys.platform == "win32"
     py = VOICE_DIR / ".venv-voxcpm" / ("Scripts/python.exe" if win else "bin/python")
@@ -332,6 +332,8 @@ def speak(lines, work):
                 best[i] = (round(score, 3), j["out"], heard)
         print(f"take {take}: {[best.get(i, (0,))[0] for i in range(len(lines))]}", flush=True)
     weak = [i + 1 for i in range(len(lines)) if best.get(i, (0,))[0] < VOICE["accept"]]
+    if spare_last and weak == [len(lines)]:  # only the closing question is unclear: the video ends without it
+        lines, weak = lines[:-1], []
     if weak:
         raise SystemExit(f"voice unclear on line(s) {weak}: {[best.get(i - 1, (0, '', ''))[2] for i in weak]}")
     wavs = []
@@ -429,24 +431,30 @@ def subtitles(path, v, wavs, starts, lengths, credits, total):
 
 
 # ------------------------------------------------------------------ 5. picture and sound
-LAYOUTS = ("tall", "close", "whole")
+LAYOUTS = ("tall", "close", "inner", "whole")
 
 
 def segment(src, start, frames, focus, out, layout="tall", sound=True):
     """One shot. tall: full height. close: 1.32 x closer on the top of the picture, so that the bottom quarter (game subtitles,
-    streamer captions) is outside. whole: the whole 16:9 picture over a blurred copy."""
+    streamer captions) is outside. inner: as close, on the middle (the game's cinematic black bars are outside). whole: the whole 16:9 picture over a blurred copy."""
     dur = frames / FPS
     if layout == "whole":
         vf = (f"fps={FPS},split[a][b];[a]scale=270:480:force_original_aspect_ratio=increase,crop=270:480,gblur=sigma=14,"
               f"eq=brightness=-0.12,scale={W}:{H}[bg];[b]scale={W}:-2:flags=lanczos[fg];[bg][fg]overlay=0:660,setsar=1,format=yuv420p")
     else:
-        zoom, top = (1.32, 0.02) if layout == "close" else (1.0, 0.35)
+        zoom, top = {"tall": (1.0, 0.35), "close": (1.32, 0.02), "inner": (1.32, 0.5)}[layout]
         vf = (f"fps={FPS},scale=w=-2:h='trunc({H}*{zoom}*(1+0.05*n/{frames})/2)*2':eval=frame:flags=lanczos,"
               f"crop={W}:{H}:'min(max(iw*{focus:.3f}-{W // 2},0),iw-{W})':'(ih-{H})*{top}',setsar=1,format=yuv420p")
     af = f"aresample=48000,apad=whole_dur={dur + 0.1:.3f}" + ("" if sound else ",volume=0")
     factory.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{start:.3f}", "-i", src, "-filter_complex", f"[0:v]{vf}[v]", "-map", "[v]",
                  "-map", "0:a", "-frames:v", frames, "-af", af, "-ac", "2", "-t", f"{dur:.4f}", "-c:v", "libx264", "-crf", "17",
                  "-preset", "fast", "-c:a", "pcm_s16le", out])
+
+
+def clean(f):
+    """No text cut at the edge and no black bars, on more than one frame of this shot."""
+    return (len(autoqc.edge_hits(f, fps=4)) < 2
+            and sum(share >= autoqc.BAR_SHARE for _, share in autoqc.bars(f)[0]) < 2)
 
 
 def place(shots, d, dur_of, busy):
@@ -487,7 +495,8 @@ def produce(v, name, dry=False):
         if not files[c]:
             raise SystemExit(f"{c}: the clip cannot be downloaded any more")
         info[c] = raw.probe(files[c])
-    wavs, scores = speak([x["text"] for x in v["lines"]], work)
+    wavs, scores = speak([x["text"] for x in v["lines"]], work, spare_last=v["lines"][-1]["basis"] == "question")
+    v = {**v, "lines": v["lines"][:len(wavs)]}
     starts, lengths, t = [], [], 0.0
     for i, w in enumerate(wavs):
         d = seconds(w) + GAP + (TAIL if i == len(wavs) - 1 else 0)
@@ -503,9 +512,9 @@ def produce(v, name, dry=False):
             out = work / f"seg_{len(parts):02d}.mov"
             song, _ = autoqc.song_share(files[c], max(0, start - 1), min(info[c][3], start + max(length, 5)))
             quiet = song >= autoqc.SONG_SHARE or (revs.get(c) or {}).get("radio") is True
-            for layout in LAYOUTS:  # the first layout that cuts no text on screen
+            for layout in LAYOUTS:  # the first layout with no cut text and no black bars
                 segment(files[c], start, n, focus, out, layout, sound=not quiet)
-                if layout == LAYOUTS[-1] or len(autoqc.edge_hits(out, fps=4)) < 2:
+                if layout == LAYOUTS[-1] or clean(out):
                     break
             layouts.append({"clip": c, "start": round(start, 2), "len": round(length, 2), "layout": layout, "muted_song": quiet})
             credits.append((clock, clock + length, by[c]["creator"]))
