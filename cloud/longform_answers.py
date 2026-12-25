@@ -1,7 +1,7 @@
 """The owner's Telegram answer about a long video, passed on to the Long-Form Studio (branch longform-cloud).
 
 The preview is sent there with buttons "lf:ok:<id>:<version>" and "lf:no:<id>:<version>". telegram_bot.handle has already checked that the
-answer comes from the owner's own chat. Yes = private YouTube upload of the version shown; nothing becomes public here."""
+answer comes from the owner's own chat. Yes = the version shown is uploaded and scheduled for the slot written in that preview."""
 import os
 import re
 
@@ -27,5 +27,5 @@ def answer(data):
         return None
     pid, yes, version = got
     dispatch({"id": pid, "yes": yes, "version": version})
-    return (f"✅ {pid} : oui reçu. Je la mets sur YouTube en privé, confirmation dans quelques minutes." if yes
+    return (f"✅ {pid} : oui reçu. Je la programme sur YouTube, confirmation avec l'heure dans quelques minutes." if yes
             else f"❌ {pid} : non reçu. Elle ne sera pas mise en ligne.")
