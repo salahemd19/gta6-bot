@@ -32,7 +32,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install requests tzdata
+      - run: pip install requests tzdata yt-dlp curl_cffi
       - name: Cancel (owner decision)
         if: github.event.inputs.cancel_tiktok != ''
         env:
@@ -69,6 +69,9 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           python cloud/save.py "owner: cancel waiting high-risk TikTok posts" queue db
+      - run: python cloud/social_stats.py
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
       - run: python cloud/buffer_audit.py
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
