@@ -141,8 +141,8 @@ def _local_credentials():
             os.environ.setdefault(env, d[key])
 
 
-def upload(pid, video, i_am_the_owner=False, replace=False):
-    """Gated upload. Never called by any scheduled job."""
+def upload(pid, video, i_am_the_owner=False, replace=False, publish_at=None):
+    """Gated upload, private. publish_at (UTC, ISO): the owner approved this moment too, YouTube makes it public then."""
     p = C.project(pid)
     pkg = C.read(C.folder(pid) / "package.json")
     qc = C.read(C.folder(pid) / "r" / "qc.json", {})
@@ -168,7 +168,7 @@ def upload(pid, video, i_am_the_owner=False, replace=False):
     meta = {"snippet": {"title": pkg["title"], "description": pkg["description"], "tags": pkg["tags"],
                         "categoryId": pkg["category_id"], "defaultLanguage": C.language(pid),
                         "defaultAudioLanguage": C.language(pid)},
-            "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False}}
+            "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False, **({"publishAt": publish_at} if publish_at else {})}}
     size = os.path.getsize(video)
     init = requests.post(yt.UPLOAD_URL + "?uploadType=resumable&part=snippet,status", json=meta, timeout=60, headers={
         "Authorization": f"Bearer {token}", "X-Upload-Content-Length": str(size), "X-Upload-Content-Type": "video/mp4"})
@@ -180,7 +180,7 @@ def upload(pid, video, i_am_the_owner=False, replace=False):
     if replace and p.get("youtube_id"):  # a fixed re-render of an approved video; the owner deletes the old one in Studio
         C.upsert({"id": pid, "replaced_youtube_ids": p.get("replaced_youtube_ids", []) + [p["youtube_id"]]})
     C.upsert({"id": pid, "youtube_id": vid})  # saved first: a later failure must not lead to a second upload
-    C.move(pid, "SCHEDULED", "uploaded PRIVATE; owner sets the public time in Studio")
+    C.move(pid, "SCHEDULED", f"uploaded PRIVATE; public at {publish_at}" if publish_at else "uploaded PRIVATE; owner sets the public time in Studio")
     thumb = None
     if pkg.get("thumbnail"):
         with open(C.ROOT / pkg["thumbnail"], "rb") as f:

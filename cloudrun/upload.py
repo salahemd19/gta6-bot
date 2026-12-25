@@ -1,4 +1,5 @@
-"""Uploads one video the owner approved to YouTube, always as PRIVATE. cloudrun/upload.json: {"id": "lf012", "test": true|false}.
+"""Uploads one video the owner approved to YouTube: private, and public at the slot the owner was shown (or the next free one if it has passed).
+cloudrun/upload.json: {"id": "lf012", "test": true|false}.
 Refuses unless the final is exactly the one shown to the owner, its checks passed and it was never uploaded. test = every step except
 the upload. LONGFORM_ANSWER (set when the owner pressed a Telegram button) replaces upload.json. Details go to the private storage; the public log only says what happened."""
 import base64
@@ -12,6 +13,7 @@ import traceback
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import slots  # noqa: E402
 import tools as T  # noqa: E402
 
 CHANNEL = "UCEomwlv9XMvzft7aEuWUJtQ"  # VICECITY INTEL
@@ -91,30 +93,36 @@ def main():
         raise SystemExit("the checks have not passed")
     sys.path.insert(0, str(T.ROOT / "bot"))
     import yt
+    token = yt.access_token()
     mine = requests.get("https://www.googleapis.com/youtube/v3/channels?part=id&mine=true", timeout=60,
-                        headers={"Authorization": f"Bearer {yt.access_token()}"}).json()
+                        headers={"Authorization": f"Bearer {token}"}).json()
     if [c["id"] for c in mine.get("items", [])] != [CHANNEL]:
         raise SystemExit("the YouTube access is not for the VICECITY INTEL channel")
+    when = slots.choose(token, shown.get("slot"))
     if test:
-        print("test: everything is ready, nothing uploaded")
+        print("test: everything is ready, nothing uploaded; slot", when.isoformat())
         return
     C.move(pid, "AWAITING_APPROVAL", "preview sent on Telegram")
     C.move(pid, "APPROVED", ("the owner's yes, button on Telegram" if os.environ.get("LONGFORM_ANSWER") else
                               "the owner's yes in chat, passed on by the Claude session that asked for this upload"))
     try:
-        res = P.upload(pid, video, True)
+        res = P.upload(pid, video, True, publish_at=when.strftime("%Y-%m-%dT%H:%M:%SZ"))
     finally:  # whatever happens next, a video that exists on YouTube is recorded: never a second upload
         p = C.project(pid)
         if p.get("youtube_id"):
             f = T.ROOT / f"keep/{pid}_upload.json"
-            f.write_text(json.dumps({"video_id": p["youtube_id"], "final": digest, "project": p}, ensure_ascii=False, indent=1), encoding="utf-8")
+            f.write_text(json.dumps({"video_id": p["youtube_id"], "final": digest, "publish_at": when.isoformat(), "project": p,
+                                     "pinned_comment": C.read(C.folder(pid) / "package_meta.json", {}).get("pinned_comment")}, ensure_ascii=False, indent=1), encoding="utf-8")
             subprocess.run(["gh", "release", "upload", T.STORE, str(f), "--clobber"], check=True)
     if not res.get("uploaded"):
         raise RuntimeError(json.dumps(res))
-    decided(pid, "uploaded")
-    tell(f"✅ {pid} est sur YouTube en privé : https://youtu.be/{res['video_id']}\n"
-         + ("" if res["thumbnail"] == "set" else "⚠️ La miniature n'a pas pu être ajoutée.\n") + "Il reste à fixer l'heure de publication.")
-    print("uploaded as private; thumbnail", "set" if res["thumbnail"] == "set" else "NOT set")
+    decided(pid, "scheduled")
+    ok = slots.check(yt.access_token(), res["video_id"], when)
+    late = shown.get("slot") and slots.moment(shown["slot"]) != when
+    tell(f"✅ {pid} est sur YouTube, encore privée : https://youtu.be/{res['video_id']}\n"
+         + ("" if res["thumbnail"] == "set" else "⚠️ La miniature n'a pas pu être ajoutée.\n") + (f"Elle sera publique {slots.say(when)}." if ok else "⚠️ YouTube n'a pas confirmé l'heure de publication : dites-le à Claude.")
+         + (" (Le créneau prévu n'était plus possible.)" if late else ""))
+    print("uploaded, private until its slot; schedule", "confirmed" if ok else "NOT confirmed", "; thumbnail", "set" if res["thumbnail"] == "set" else "NOT set")
 
 
 if __name__ == "__main__":

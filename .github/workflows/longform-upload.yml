@@ -1,5 +1,5 @@
 name: longform-upload
-# After the owner's yes for one video: uploads exactly the version they were shown to YouTube, as PRIVATE. Never makes anything public.
+# After the owner's yes for one video: uploads exactly the version they were shown to YouTube, private until the slot written in that preview.
 on:
   push:
     branches: [longform-cloud]
