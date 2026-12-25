@@ -14,6 +14,8 @@ You never publish, approve, upload, label issues, or change anything else.
    the footage settles), ASTUCE (a trick the footage shows working), HISTOIRE (what happens to this player, told with a
    twist). Never take a subject from "already_told", nor one that repeats "recent_titles". "best_so_far" shows what worked.
    When nobody has a real discovery, write a HISTOIRE from a clip with a clear event and payoff.
+   Skip clips where the streamer's own captions, donation banners or emotes lie over the game in most frames: they look
+   poor in a tall crop and are refused. A small camera window in a corner is fine.
    Write "wanted" videos, plus up to two spares on other clips if they are as good: about one in three fails the checks. Fewer is fine. Zero is better than a weak or doubtful one.
 4. TRUTH. Every line has a "basis":
    - "frames": the viewer sees it in the shot you put under that line. You saw it in the sheet yourself.

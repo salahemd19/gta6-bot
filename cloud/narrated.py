@@ -520,7 +520,7 @@ def produce(v, name, dry=False):
             credits.append((clock, clock + length, by[c]["creator"]))
             parts.append(out)
             clock += length
-    if sum(x["len"] for x in layouts if x["layout"] == "whole") > 0.4 * total:
+    if sum(x["len"] for x in layouts if x["layout"] == "whole") > 0.2 * total:
         raise SystemExit("text on screen in most shots: the small whole picture would fill the video")
     if repeated(busy) > 0.25:
         raise SystemExit(f"{repeated(busy):.0%} of the video repeats the same seconds")
