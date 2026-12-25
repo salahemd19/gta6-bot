@@ -88,5 +88,6 @@
    "on_request": true
   }
  },
- "alert_after_failures": 2
+ "alert_after_failures": 2,
+ "buffer_key_expires": "2027-01-24"
 }
