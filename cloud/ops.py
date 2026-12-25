@@ -363,6 +363,10 @@ def alerts(state):
     out += monitor.open_alerts()
     out += [f"Upload without an answer, check before sending again: {i['id']} on {p}" for i in items for p in P.PLATFORMS
             if i.get(f"{p}_uploading")]
+    ends = CFG.get("buffer_key_expires")  # Buffer keys last 30 days and only the owner can make a new one
+    if ends and (dt.date.fromisoformat(ends) - now().date()).days <= 5:
+        out.append(f"The Buffer key expires on {ends}: make a new one in Buffer (Settings, API) and replace BUFFER_API_KEY, "
+                   "then change buffer_key_expires in config/ops.json")
     return sorted(set(out))
 
 
