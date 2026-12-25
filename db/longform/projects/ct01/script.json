@@ -1,0 +1,100 @@
+{
+ "id": "ct01",
+ "working_title": "Cloud test (never published)",
+ "format": "ranked",
+ "language": "fr",
+ "montage": true,
+ "claims": [],
+ "hooks": [],
+ "beats": [
+  {
+   "id": 1,
+   "chapter": "Le mur",
+   "kind": "gameplay",
+   "claims": [],
+   "on_screen": "Le mur",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "tw-BraveConfidentWoodpeckerNotLikeThis-qnwT3ZHX9SpgKTZb",
+     "in": 0.5,
+     "out": 8.5,
+     "gain": -90
+    }
+   ],
+   "narration": "La police est juste derrière lui. Et il fonce... droit dans un mur peint !",
+   "library": [
+    {
+     "id": "tw-BraveConfidentWoodpeckerNotLikeThis-qnwT3ZHX9SpgKTZb"
+    }
+   ],
+   "music": "chase"
+  },
+  {
+   "id": 2,
+   "chapter": "2. La rampe",
+   "kind": "gameplay",
+   "claims": [],
+   "on_screen": "2. La rampe",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "tw-GleamingObliviousMonkeyTheThing-fdUiWSxpVxNNK3Si",
+     "in": 1.0,
+     "out": 12.0,
+     "gain": -90
+    }
+   ],
+   "narration": "Numéro deux : la rampe. Il quitte la route, il s'envole... et il finit dans un buisson.",
+   "library": [
+    {
+     "id": "tw-GleamingObliviousMonkeyTheThing-fdUiWSxpVxNNK3Si"
+    }
+   ],
+   "music": "chase",
+   "rank": {
+    "n": 2,
+    "name": "La rampe",
+    "sub": "@baupenner"
+   }
+  },
+  {
+   "id": 3,
+   "chapter": "1. Le pont",
+   "kind": "gameplay",
+   "claims": [],
+   "on_screen": "1. Le pont",
+   "text": "",
+   "voice_at": 0.3,
+   "cuts": [
+    {
+     "id": "tw-MushyIntelligentRhinocerosDoubleRainbow-O4nC8GnXl_LxPOjV",
+     "in": 1.0,
+     "out": 12.0,
+     "gain": -90
+    }
+   ],
+   "narration": "Numéro un : le pont. Il défonce la barrière, et son pick-up reste coincé... à la verticale !",
+   "library": [
+    {
+     "id": "tw-MushyIntelligentRhinocerosDoubleRainbow-O4nC8GnXl_LxPOjV"
+    }
+   ],
+   "music": "chase",
+   "rank": {
+    "n": 1,
+    "name": "Le pont",
+    "sub": "@baupenner"
+   }
+  }
+ ],
+ "dialogue": {},
+ "platform_sound": {
+  "file": "music/original/vci-night-drive.mp3",
+  "track": "VCI Night Drive",
+  "source": "channel original",
+  "volume_pct": 20
+ }
+}

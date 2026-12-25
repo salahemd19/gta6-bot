@@ -1,0 +1,122 @@
+{
+ "badges": true,
+ "panel": 4.0,
+ "card": [
+  "FICHE TEST",
+  "CLOUD"
+ ],
+ "cuts": {
+  "0": {
+   "push": [
+    1,
+    1.12,
+    0.5,
+    0.5
+   ],
+   "punch": [
+    [
+     3.0,
+     1.15,
+     0.5,
+     0.5
+    ]
+   ],
+   "fx": [
+    "shake"
+   ]
+  },
+  "1": {
+   "trans": [
+    "wipe",
+    0.3
+   ],
+   "push": [
+    1,
+    1.1,
+    0.5,
+    0.5
+   ]
+  },
+  "2": {
+   "trans": [
+    "zoom",
+    0.22
+   ],
+   "push": [
+    1,
+    1.12,
+    0.5,
+    0.5
+   ]
+  }
+ },
+ "highlight": [
+  "un mur peint",
+  "un buisson",
+  "la verticale"
+ ],
+ "fx": [
+  {
+   "fx": "stamp",
+   "at": 6.0,
+   "dur": 1.6,
+   "text": "RATÉ",
+   "color": "red",
+   "x": 0.3,
+   "y": 0.28
+  },
+  {
+   "fx": "chip",
+   "at": 10.4,
+   "dur": 2.4,
+   "text": "LA RAMPE",
+   "color": "cyan",
+   "x": 0.75,
+   "y": 0.2
+  },
+  {
+   "fx": "stamp",
+   "at": 27.0,
+   "dur": 2.0,
+   "text": "COINCÉ",
+   "color": "green",
+   "x": 0.3,
+   "y": 0.28
+  }
+ ],
+ "text": [
+  {
+   "at": 2.6,
+   "dur": 2.4,
+   "text": "TEST CLOUD",
+   "size": 100,
+   "color": "#ff2bd6",
+   "stroke": "#ffffff",
+   "anim": "pop",
+   "fadeOut": 0.12,
+   "y": -6
+  }
+ ],
+ "sfx": [
+  [
+   "hit",
+   0,
+   0.5
+  ],
+  [
+   "whoosh",
+   7.9,
+   0.3
+  ],
+  [
+   "whoosh",
+   18.9,
+   0.35
+  ],
+  [
+   "hit",
+   27.0,
+   0.6
+  ]
+ ]
+}

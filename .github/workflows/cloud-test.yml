@@ -1,0 +1,84 @@
+name: cloud-test
+# One 30-second long-form video made entirely on GitHub. Publishes nothing: no channel secret is used, and the private
+# inputs and the result live in a DRAFT release that only the repository owner can open.
+on:
+  push:
+    branches: [cloud-test]
+permissions:
+  contents: write
+concurrency:
+  group: cloud-test
+  cancel-in-progress: true
+jobs:
+  clips:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions: {contents: read}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q yt-dlp
+      - run: python cloudtest/clips.py probe
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env: {PYTHONUTF8: "1", PYTHONUNBUFFERED: "1", GH_TOKEN: "${{ github.token }}", CAPCLIP_DIR: "/home/runner/capclip", HF_HUB_OFFLINE: "0"}
+    defaults: {run: {shell: bash}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: nproc; free -g | head -2; df -h / | tail -1; google-chrome --version
+      - name: Install
+        run: |
+          . cloudtest/timer.sh
+          step "apt" bash -c "sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg"
+          step "python tools" pip install -q yt-dlp numpy pillow faster-whisper playwright requests tzdata
+          mkdir -p cloud/fonts ~/.fonts ~/.config/fontconfig
+          curl -sfL -o ~/.fonts/Anton.ttf https://github.com/google/fonts/raw/main/ofl/anton/Anton-Regular.ttf
+          curl -sfL -o ~/.fonts/Barlow.ttf https://github.com/google/fonts/raw/main/ofl/barlowsemicondensed/BarlowSemiCondensed-Bold.ttf
+          cp ~/.fonts/Anton.ttf cloud/fonts/Anton-Regular.ttf
+          echo '<?xml version="1.0"?><!DOCTYPE fontconfig SYSTEM "fonts.dtd"><fontconfig><alias binding="same"><family>Impact</family><prefer><family>Anton</family></prefer></alias><alias binding="same"><family>Bahnschrift</family><prefer><family>Barlow Semi Condensed</family></prefer></alias></fontconfig>' > ~/.config/fontconfig/fonts.conf
+          fc-cache -f; fc-match Impact; fc-match Bahnschrift
+      - name: Private inputs
+        run: |
+          V=$(realpath ..)/shared/voices; mkdir -p "$CAPCLIP_DIR" "$V/refs"
+          gh release download cloud-test-private -p capclip.html -D "$CAPCLIP_DIR"
+          gh release download cloud-test-private -p voxcpm_fr_grave.wav -D "$V/refs"
+      - name: Voice engine
+        run: |
+          . cloudtest/timer.sh
+          V=$(realpath ..)/shared/voices
+          python -m venv "$V/.venv-voxcpm"
+          step "voice engine install" bash -c "'$V/.venv-voxcpm/bin/pip' install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu && '$V/.venv-voxcpm/bin/pip' install -q voxcpm==2.0.3 soundfile"
+          step "voice model download" "$V/.venv-voxcpm/bin/python" -c "import sys; from huggingface_hub import snapshot_download as d; d('openbmb/VoxCPM2', local_dir=sys.argv[1])" "$V/voxcpm2"
+          ls "$V/voxcpm2"; df -h / | tail -1
+      - name: Clips
+        run: |
+          . cloudtest/timer.sh
+          step "3 Twitch clips" python cloudtest/clips.py fetch
+      - name: Voice
+        run: |
+          . cloudtest/timer.sh
+          step "voice, 3 lines" python -c "from longform import narrate as N; r=N.voice_beats('ct01'); print([(x['beat'],x['seconds'],x['source']) for x in r]); assert all(x['source']=='voxcpm' for x in r)"
+          python -c "import json; [print(x['best'],[(t[0],t[3]) for t in x['takes']]) for x in json.load(open('db/longform/projects/ct01/r/vo/voxcpm_takes.json'))]"
+      - name: Rough cut and CapClip project
+        run: |
+          . cloudtest/timer.sh
+          step "rough cut" python -m longform.studio render ct01
+          step "CapClip project" python longform/capclip_project.py ct01 --fresh
+      - name: CapClip export
+        run: |
+          . cloudtest/timer.sh
+          python longform/capclip_server.py ct01 8790 > server.log 2>&1 &
+          sleep 2
+          step "CapClip export" python cloudtest/export.py 8790 ct01_capclip.mp4
+      - name: Finish and quality checks
+        run: |
+          . cloudtest/timer.sh
+          step "finish and checks" python -m longform.studio finish ct01 --export "$(realpath ..)/long-form/exports/ct01_capclip.mp4"
+      - name: Keep the result private
+        if: always()
+        run: |
+          cat ~/times.txt || true
+          R=db/longform/projects/ct01/r; mkdir -p keep; cp $R/ct01_final_capclip.mp4 $R/sheet_*.jpg $R/qc.json ~/times.txt keep/ 2>/dev/null || true
+          ls keep | grep -q . && gh release upload cloud-test-private keep/* --clobber || true

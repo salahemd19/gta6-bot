@@ -1,0 +1,19 @@
+{
+ "_note": "Long-form production queue. Separate from queue/manifest.json (Shorts).",
+ "projects": [
+  {
+   "id": "ct01",
+   "title": "Cloud test",
+   "status": "EDITING",
+   "pillar": "E",
+   "format": "ranked",
+   "history": [
+    {
+     "status": "EDITING",
+     "at": "2026-12-25",
+     "note": "cloud test"
+    }
+   ]
+  }
+ ]
+}

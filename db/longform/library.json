@@ -1,0 +1,191 @@
+{
+ "clips": {
+  "tw-BraveConfidentWoodpeckerNotLikeThis-qnwT3ZHX9SpgKTZb": {
+   "source": "twitch",
+   "creator": "kaicenat",
+   "title": "He Really Thought It Was a Tunnel 💀",
+   "url": "https://www.twitch.tv/kaicenat/clip/BraveConfidentWoodpeckerNotLikeThis-qnwT3ZHX9SpgKTZb",
+   "content_id": "VCI-5dc5821119",
+   "views": 460,
+   "rights": "credited_third_party",
+   "attribution": "@kaicenat (Twitch)",
+   "value": 8.71,
+   "short_form_review": "keep",
+   "at": "2026-12-10T22:17:58+00:00",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 13.01,
+    "kbps": 6419,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -21.1,
+    "static_share": 0.011,
+    "facecam": {
+     "box": [
+      1543,
+      257,
+      377,
+      348
+     ],
+     "crop": [
+      0,
+      106,
+      1542,
+      866
+     ],
+     "crop_share": 0.803
+    },
+    "pass": true,
+    "reasons": []
+   },
+   "status": "kept",
+   "review": {
+    "verdict": "keep",
+    "shows": "Blue car flees police, hits a patrol car, then drives into a street mural painted under a bridge",
+    "tags": [
+     "chase",
+     "police",
+     "crash",
+     "fail",
+     "funny"
+    ],
+    "window": [
+     0,
+     13
+    ],
+    "strength": 10,
+    "crop": [
+     0.125,
+     0.18056,
+     0.69792,
+     0.69792
+    ],
+    "by": "dense frame-sheet review, 23 Dec 2026",
+    "at": "2026-12-23T09:44:34+00:00"
+   }
+  },
+  "tw-GleamingObliviousMonkeyTheThing-fdUiWSxpVxNNK3Si": {
+   "source": "twitch",
+   "creator": "baupenner",
+   "title": "Kein sprung klappt 😅",
+   "url": "https://www.twitch.tv/baupenner/clip/GleamingObliviousMonkeyTheThing-fdUiWSxpVxNNK3Si",
+   "content_id": "VCI-ce8655182f",
+   "views": 10048,
+   "rights": "credited_third_party",
+   "attribution": "@baupenner (Twitch)",
+   "value": 9.23,
+   "short_form_review": null,
+   "at": "2026-12-10T22:15:07+00:00",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 15.02,
+    "kbps": 5636,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -16.2,
+    "static_share": 0.004,
+    "facecam": {
+     "box": [
+      1472,
+      144,
+      448,
+      532
+     ],
+     "crop": [
+      0,
+      126,
+      1470,
+      826
+     ],
+     "crop_share": 0.766
+    },
+    "pass": true,
+    "reasons": []
+   },
+   "status": "kept",
+   "review": {
+    "verdict": "keep",
+    "shows": "Car leaves an elevated highway ramp, flies a long way and lands in a bush beside a road",
+    "tags": [
+     "vehicle",
+     "stunt",
+     "crash",
+     "fail"
+    ],
+    "window": [
+     0,
+     15
+    ],
+    "strength": 9,
+    "by": "dense frame-sheet review, 23 Dec 2026",
+    "at": "2026-12-23T09:44:34+00:00"
+   }
+  },
+  "tw-MushyIntelligentRhinocerosDoubleRainbow-O4nC8GnXl_LxPOjV": {
+   "source": "twitch",
+   "creator": "baupenner",
+   "title": "Sowas können Autos auch ? 🤣",
+   "url": "https://www.twitch.tv/baupenner/clip/MushyIntelligentRhinocerosDoubleRainbow-O4nC8GnXl_LxPOjV",
+   "content_id": "VCI-7ceb47c93a",
+   "views": 14008,
+   "rights": "credited_third_party",
+   "attribution": "@baupenner (Twitch)",
+   "value": 11.24,
+   "short_form_review": "keep",
+   "at": "2026-12-10T22:04:03+00:00",
+   "metrics": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "seconds": 13.42,
+    "kbps": 4956,
+    "audio": true,
+    "black_share": 0.0,
+    "frozen_share": 0.0,
+    "mean_db": -15.4,
+    "static_share": 0.038,
+    "facecam": {
+     "box": [
+      1321,
+      111,
+      599,
+      444
+     ],
+     "crop": [
+      0,
+      168,
+      1320,
+      742
+     ],
+     "crop_share": 0.688
+    },
+    "pass": true,
+    "reasons": []
+   },
+   "status": "kept",
+   "review": {
+    "verdict": "keep",
+    "strength": 7,
+    "tags": [
+     "vehicle",
+     "crash",
+     "physics",
+     "stunt"
+    ],
+    "window": [
+     0,
+     13
+    ],
+    "shows": "A white pickup drives onto a railway bridge, smashes through the steel truss and ends up wedged vertically between the girders",
+    "by": "claude",
+    "at": "2026-12-10T22:13:15+00:00"
+   }
+  }
+ }
+}
