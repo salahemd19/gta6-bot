@@ -18875,5 +18875,151 @@
   "verdict": "reject",
   "reason": "Marche sur un bateau, aucun événement.",
   "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-7044b7cda5": {
+  "verdict": "reject",
+  "reason": "Escalade puis écran de mort, pas d'événement net; coupe dans la séquence.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-dcfdd1f9e4": {
+  "verdict": "reject",
+  "reason": "Décollage d'avion et vol, événement trop mince sur 60 s, coupures; doute.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-741e3b8993": {
+  "verdict": "reject",
+  "reason": "Nage vers un hélico, rien de marquant.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-795ecd2982": {
+  "verdict": "reject",
+  "reason": "Soirée / club, rien de nommable.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-f239303b7a": {
+  "verdict": "reject",
+  "reason": "Course à pied puis écran de mort, pas d'événement fort.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-eea5a2d3c3": {
+  "verdict": "reject",
+  "reason": "Terrasse, exploration, aucun événement.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-e355a2896a": {
+  "verdict": "reject",
+  "reason": "Marche dans une boutique et carte, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-0ee60dae01": {
+  "verdict": "reject",
+  "reason": "Scène confuse avec violence sur personne, impact illisible (moins de 8).",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-9515b53231": {
+  "verdict": "keep",
+  "action_fr": "Un 4x4 turquoise est percuté sur l'autoroute, part en tonneaux puis retombe sur la glissière.",
+  "hooks_fr": [
+   "LE 4X4 TURQUOISE VA OÙ APRÈS ÇA ?",
+   "L'AUTOROUTE OU LE 4X4 : QUI GAGNE ?",
+   "LE CAMION A FAIT QUOI AU 4X4 ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   5.0,
+   19.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 9.0,
+  "title_fr": "Un 4x4 part en tonneaux sur l'autoroute",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-5e8f5ba8d4": {
+  "verdict": "reject",
+  "reason": "Course sur un ponton, aucun événement lisible.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-7a63c7b2c9": {
+  "verdict": "reject",
+  "reason": "Carte puis sortie de voiture, aucun événement.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-ec132fdeee": {
+  "verdict": "reject",
+  "reason": "Dialogue dans une tour de contrôle, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-5bf634c310": {
+  "verdict": "reject",
+  "reason": "Coupes entre facecam plein écran et jeu, accident peu lisible, pas continu.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-00e64b97b9": {
+  "verdict": "reject",
+  "reason": "Fusillade sombre avec sang, séquence de mission, trop de risque.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-d2cb513f18": {
+  "verdict": "reject",
+  "reason": "Scène de nuit sombre, peu lisible, mission.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-b52fe444f6": {
+  "verdict": "reject",
+  "reason": "Générique de fin, pas un moment de gameplay.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-b4a4865e8d": {
+  "verdict": "reject",
+  "reason": "Voiture qui roule dans une pente, événement mineur (moins de 8).",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-c01ca74a45": {
+  "verdict": "reject",
+  "reason": "Fusillade dans un garage sombre, rien de net.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-1e608d9f94": {
+  "verdict": "reject",
+  "reason": "Pelleteuse sur route, aucun événement fort.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-56190cf059": {
+  "verdict": "reject",
+  "reason": "Conduite de nuit sans incident.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-5682552090": {
+  "verdict": "reject",
+  "reason": "Moto à l'arrêt, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-aa76b06e49": {
+  "verdict": "reject",
+  "reason": "Vue aérienne sombre d'un carrefour, pas d'événement; jeu non GTA 6 probable.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-35a1d681a2": {
+  "verdict": "reject",
+  "reason": "Bagarre avec pioche, violence sur personne, rien de net.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-cbd43179c8": {
+  "verdict": "reject",
+  "reason": "Scène sombre dans un entrepôt, violence, peu lisible.",
+  "by": "Cloud Claude review 2026-12-25"
  }
 }
