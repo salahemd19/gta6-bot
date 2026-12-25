@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T13:00+00:00",
+ "generated": "2026-12-25T15:58+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -34,68 +34,18 @@
       {
        "local": "16:30",
        "utc": "2026-12-26T16:30+00:00",
-       "window": "afternoon",
+       "window": "fixed",
        "id": "vci-20261225-062359",
-       "status": "assigned",
-       "title": "GTA 6 Gameplay FR – Une voiture rouge percute une glissière d'autoroute [60FPS]",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261225-062359_youtube.mp4",
-        "title": "GTA 6 Gameplay FR – Une voiture rouge percute une glissière d'autoroute [60FPS]",
-        "description": "Une voiture rouge fumante percute une glissière sur l'autoroute puis le conducteur en sort.\n\nGameplay : sackzi sur Twitch – https://www.twitch.tv/sackzi/clip/ToughCarelessToothItsBoshyTime-4JsrzTudsYxtaWfC\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
-        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-heist",
-         "title": "VCI Heist",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [],
-         "volume_db": -26.0
-        }
-       }
+       "status": "scheduled",
+       "title": "GTA 6 Gameplay FR – Une voiture rouge percute une glissière d'autoroute [60FPS]"
       },
       {
        "local": "19:20",
        "utc": "2026-12-26T19:20+00:00",
+       "window": "fixed",
        "id": "vci-20261225-061843",
-       "window": "evening",
-       "status": "assigned",
-       "title": "GTA 6 Gameplay FR – Un hydravion amerrit dans les arbres [60FPS]",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261225-061843_youtube.mp4",
-        "title": "GTA 6 Gameplay FR – Un hydravion amerrit dans les arbres [60FPS]",
-        "description": "Un hydravion amerrit de travers et finit dans les arbres au bord de l'eau.\n\nGameplay : cissouryne sur Twitch – https://www.twitch.tv/cissouryne/clip/ThankfulColorfulGarlicAllenHuhu-0HfepXR-szW8mvMa\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
-        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-heist",
-         "title": "VCI Heist",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [],
-         "volume_db": -26.0
-        }
-       }
+       "status": "scheduled",
+       "title": "GTA 6 Gameplay FR – Un hydravion amerrit dans les arbres [60FPS]"
       },
       {
        "local": "21:05",
@@ -256,12 +206,12 @@
      "cap": 1,
      "slots": [
       {
-       "local": "20:15",
-       "utc": "2026-12-25T20:15+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "local": "15:15",
+       "utc": "2026-12-25T15:15+00:00",
+       "window": "fixed",
+       "id": "vci-20261225-062047",
+       "status": "scheduled",
+       "title": "GTA 6 Gameplay FR – Une voiture rouge se crashe sur l'autoroute [60FPS]"
       }
      ]
     },
@@ -270,28 +220,97 @@
      "cap": 4,
      "slots": [
       {
-       "local": "12:45",
-       "utc": "2026-12-26T12:45+00:00",
+       "local": "13:15",
+       "utc": "2026-12-26T13:15+00:00",
+       "id": "vci-20261225-062910",
        "window": "lunch",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "status": "assigned",
+       "title": "GTA 6 Gameplay FR – Un motard chute sur l'autoroute [60FPS]",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261225-062910_youtube.mp4",
+        "caption": "GTA 6 Gameplay FR – Un motard chute sur l'autoroute [60FPS] 🎥 hortyunderscore (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-drift",
+         "title": "VCI Drift",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -26.0
+        }
+       }
       },
       {
-       "local": "16:30",
-       "utc": "2026-12-26T16:30+00:00",
+       "local": "17:00",
+       "utc": "2026-12-26T17:00+00:00",
+       "id": "vci-20261225-062359",
        "window": "afternoon",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "status": "assigned",
+       "title": "GTA 6 Gameplay FR – Une voiture rouge percute une glissière d'autoroute [60FPS]",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261225-062359_youtube.mp4",
+        "caption": "GTA 6 Gameplay FR – Une voiture rouge percute une glissière d'autoroute [60FPS] 🎥 sackzi (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-heist",
+         "title": "VCI Heist",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -26.0
+        }
+       }
       },
       {
-       "local": "19:20",
-       "utc": "2026-12-26T19:20+00:00",
+       "local": "19:50",
+       "utc": "2026-12-26T19:50+00:00",
+       "id": "vci-20261225-061843",
        "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "status": "assigned",
+       "title": "GTA 6 Gameplay FR – Un hydravion amerrit dans les arbres [60FPS]",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261225-061843_youtube.mp4",
+        "caption": "GTA 6 Gameplay FR – Un hydravion amerrit dans les arbres [60FPS] 🎥 cissouryne (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-heist",
+         "title": "VCI Heist",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -26.0
+        }
+       }
       },
       {
        "local": "21:05",
@@ -344,8 +363,8 @@
    ],
    "target": 28,
    "cap": 4,
-   "filled_today": 0,
-   "empty_next_days": 9
+   "filled_today": 1,
+   "empty_next_days": 5
   }
  },
  "blocked": [

@@ -2,26 +2,26 @@
  "jobs": {
   "approvals": {
    "failures": 0,
-   "last_ok": "2026-12-25T12:56:43+00:00",
+   "last_ok": "2026-12-25T15:55:13+00:00",
    "result": "no new decision",
    "error": null
   },
   "produce": {
    "failures": 0,
-   "last_ok": "2026-12-25T12:42:11+00:00",
+   "last_ok": "2026-12-25T15:58:59+00:00",
    "result": "automatic approval: the daily job makes the videos (ops.yml daily cron)",
    "error": null
   },
   "calendar": {
    "failures": 0,
-   "last_ok": "2026-12-25T13:00:23+00:00",
-   "result": "youtube 1/4 today | tiktok 1/4 today | instagram 0/4 today",
+   "last_ok": "2026-12-25T15:58:49+00:00",
+   "result": "youtube 1/4 today | tiktok 1/4 today | instagram 1/4 today",
    "error": null
   },
   "analytics_collect": {
    "failures": 0,
-   "last_ok": "2026-12-25T12:42:11+00:00",
-   "result": "94 YouTube readings; 23 new retention readings (TikTok needs a CSV import)",
+   "last_ok": "2026-12-25T15:58:54+00:00",
+   "result": "32 YouTube readings; 75 new retention readings",
    "error": null
   },
   "analytics_report": {
@@ -32,26 +32,26 @@
   },
   "reviews": {
    "failures": 0,
-   "last_ok": "2026-12-25T13:00:23+00:00",
-   "result": "24 verdicts recorded, 0 refused",
+   "last_ok": "2026-12-25T15:58:49+00:00",
+   "result": "no new verdict",
    "error": null
   },
   "post_buffer": {
    "failures": 0,
-   "last_ok": "2026-12-25T13:00:28+00:00",
-   "result": "scheduled nothing; confirmed nothing",
+   "last_ok": "2026-12-25T15:58:52+00:00",
+   "result": "scheduled ['vci-20261225-062910 instagram', 'vci-20261225-062359 instagram', 'vci-20261225-061843 instagram']; confirmed nothing",
    "error": null
   },
   "verify_youtube": {
    "failures": 0,
-   "last_ok": "2026-12-25T13:00:28+00:00",
+   "last_ok": "2026-12-25T15:58:52+00:00",
    "result": "nothing to verify",
    "error": null
   },
   "monitor": {
    "failures": 0,
-   "last_ok": "2026-12-25T13:00:28+00:00",
-   "result": "1 checks; alerts: none; unexpected state changes: 0",
+   "last_ok": "2026-12-25T15:58:59+00:00",
+   "result": "6 checks; alerts: none; unexpected state changes: 0",
    "error": null
   },
   "music_trends": {
@@ -68,61 +68,63 @@
   },
   "post_youtube": {
    "failures": 0,
-   "last_ok": "2026-12-25T13:00:28+00:00",
-   "result": "uploaded ['vci-20261225-062359 2026-12-26T16:30 dWe2lPE6dkI', 'vci-20261225-061843 2026-12-26T19:20 IUc9C-JrZKY']",
+   "last_ok": "2026-12-25T15:58:49+00:00",
+   "result": "nothing to upload",
+   "error": null
+  },
+  "social_stats": {
+   "failures": 0,
+   "last_ok": "2026-12-25T15:58:57+00:00",
+   "result": "TikTok: 40 readings, confirmed public: ['vci-20261222-voiture', 'vci-20261222-chute', 'vci-20261223-jetski', 'vci-20261223-pneu', 'vci-20261223-police', 'vci-20261224-104852', 'vci-20261224-105203', 'vci-20261224-105803', 'vci-20261224-110126', 'vci-20261224-111846', 'vci-20261224-112042', 'vci-20261225-062047']; Buffer: 18 readings (18 Reels), Reels confirmed: none new",
    "error": null
   }
  },
  "workflows": {
   "radar.yml": {
    "name": "Discovery radar",
-   "health": "ok",
-   "age_h": 3.5,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51763111769"
+   "health": "stale",
+   "age_h": 6.5,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51763111769",
+   "recovered": "stale:51763111769"
   },
   "engine.yml": {
    "name": "Ingest and analysis",
    "health": "ok",
-   "age_h": 1.6,
+   "age_h": 4.5,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51777707172"
   },
   "backup.yml": {
    "name": "Database backup",
    "health": "ok",
-   "age_h": 9.1,
+   "age_h": 12.1,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51720503194"
   },
   "post.yml": {
    "name": "Publisher",
-   "health": "ok",
-   "age_h": 4.1,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51758469545"
+   "health": "stale",
+   "age_h": 7.1,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51758469545",
+   "recovered": "stale:51758469545"
   },
   "telegram.yml": {
    "name": "Telegram approvals",
    "health": "ok",
    "age_h": 0.3,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51786794735"
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51808959679"
   },
   "narrated.yml": {
    "name": "Narrated videos",
    "health": "ok",
-   "age_h": 1.4,
+   "age_h": 4.4,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51778953708"
   }
  },
  "alerts": [
-  "Not confirmed public: vci-20261222-chute on tiktok",
-  "Not confirmed public: vci-20261222-voiture on tiktok",
-  "Not confirmed public: vci-20261223-jetski on tiktok",
-  "Not confirmed public: vci-20261223-pneu on tiktok",
-  "Not confirmed public: vci-20261223-police on tiktok",
-  "Not confirmed public: vci-20261224-104852 on tiktok",
-  "Not confirmed public: vci-20261224-105203 on tiktok",
-  "Not confirmed public: vci-20261224-105803 on tiktok",
+  "1 instagram video(s) public but not shown to anyone (0 to 2 views): Saut en parachute depuis une tour… elle rate le checkpo (22/12 21:30)",
+  "1 youtube video(s) public but not shown to anyone (0 to 2 views): GTA 6 : ce chien fait du jet-ski (top 8 des animaux) (24/12 19:00)",
+  "5 tiktok video(s) public but not shown to anyone (0 to 2 views): GTA 6 Gameplay FR – Un SUV blanc enchaîne les collision (24/12 18:30); GTA 6 Gameplay FR – Une voiture orange se retourne dans (24/12 19:15); GTA 6 Gameplay FR – Une voiture roule sur le flanc sur  (24/12 20:00); GTA 6 Gameplay FR – Une voiture percute une glissière e (24/12 20:45); GTA 6 Gameplay FR – Une Corvette jaune défonce des bari (24/12 21:30)",
   "Not confirmed public: vci-20261224-110013 on tiktok",
-  "Not confirmed public: vci-20261224-110126 on tiktok",
-  "Not confirmed public: vci-20261224-111846 on tiktok",
-  "Not confirmed public: vci-20261224-112042 on tiktok"
+  "Workflow Discovery radar: stale",
+  "Workflow Publisher: stale"
  ]
 }
