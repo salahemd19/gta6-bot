@@ -1,9 +1,9 @@
 {
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 10,
-  "previous_24h": 19,
-  "news_24h": 5,
+  "last_24h": 9,
+  "previous_24h": 18,
+  "news_24h": 9,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
@@ -26,7 +26,7 @@
     "url": "https://www.twitch.tv/yann/clip/VivaciousCuriousEelMrDestructoid-82p2_7nVJKPQ-JBq"
    }
   ],
-  "trend": 0.55
+  "trend": 0.53
  },
  "races": {
   "pillar": "RACING & VEHICLES",
@@ -47,14 +47,10 @@
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 7,
+  "last_24h": 6,
   "previous_24h": 14,
-  "news_24h": 2,
+  "news_24h": 3,
   "examples": [
-   {
-    "title": "Bike Fahrer machte alles kaputt",
-    "url": "https://www.twitch.tv/elquaria/clip/LitigiousTenderShrimpPeanutButterJellyTime-K3wDs9o51G2efo0b"
-   },
    {
     "title": "EL COCHE ES UNA LOCURA",
     "url": "https://www.twitch.tv/carola/clip/FairAwkwardAsteriskGingerPower-bxrY1ifGCLjXEXSz"
@@ -68,50 +64,38 @@
     "url": "https://www.twitch.tv/milo_under/clip/DreamyCharmingStapleMingLee-EotWU6mmDdWzbBId"
    },
    {
-    "title": "\"I almost stole his bike\"",
-    "url": "https://www.twitch.tv/alyek/clip/OpenCourteousAsparagusChefFrank-xmO6y2EOTUXUQSLH"
+    "title": "EL COCHE ES UNA LOCURA",
+    "url": "https://www.twitch.tv/carola/clip/FairAwkwardAsteriskGingerPower-bxrY1ifGCLjXEXSz"
+   },
+   {
+    "title": "Mes deux choix de voitures gratuites !",
+    "url": "https://www.twitch.tv/ravusssss/clip/PricklyPowerfulPeppermintRiPepperonis-Od6ykICa3jUAzd95"
    }
   ],
-  "trend": 0.53
+  "trend": 0.47
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
-  "last_24h": 4,
-  "previous_24h": 12,
+  "last_24h": 1,
+  "previous_24h": 16,
   "news_24h": 1,
   "examples": [
    {
-    "title": "je vous retourne le message ☺️🍷",
-    "url": "https://www.twitch.tv/yavanah__/clip/UninterestedBlindingVampireNotLikeThis-xQvJAmBfWScN9jkN"
-   },
-   {
-    "title": "Can I get 2 flips?",
-    "url": "https://www.twitch.tv/eduardo_hook/clip/SeductiveMoldyCobblerPJSugar-I2hyMM3Tzj-AnhMX"
-   },
-   {
     "title": "THURS VIBES + GTA AND FIFA RUNS 1V1 DEMON..",
     "url": "https://kick.com/jahtv"
-   },
-   {
-    "title": "Can I get 2 flips?",
-    "url": "https://www.twitch.tv/eduardo_hook/clip/SeductiveMoldyCobblerPJSugar-I2hyMM3Tzj-AnhMX"
    }
   ],
-  "trend": 0.38
+  "trend": 0.12
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
   "last_24h": 26,
-  "previous_24h": 39,
+  "previous_24h": 31,
   "news_24h": 0,
   "examples": [
    {
     "title": "These crash cams are funny",
     "url": "https://kick.com/levelup-ruben/clips/clip_01M8C2Q4CWYQPMQJ4ZW2ZHPP2R"
-   },
-   {
-    "title": "LOL",
-    "url": "https://www.twitch.tv/primatepaige/clip/InexpensivePricklyMageAMPEnergy-7tJjdhsmyLf2PcFq"
    },
    {
     "title": "lol",
@@ -124,20 +108,20 @@
    {
     "title": "il viens a peine de lancer le jeu et il fais ça😂😂😂😂",
     "url": "https://www.twitch.tv/attachingboy/clip/ColorfulSweetMonitorANELE-L0tp0MiuDCRzw435"
+   },
+   {
+    "title": "lol",
+    "url": "https://www.twitch.tv/freebanddity/clip/SassySaltyTildeDxCat-SNkMEV3w6WB8044a"
    }
   ],
-  "trend": 0.68
+  "trend": 0.84
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 13,
-  "previous_24h": 19,
+  "last_24h": 11,
+  "previous_24h": 12,
   "news_24h": 1,
   "examples": [
-   {
-    "title": "joe bart gta6 party reaction 2",
-    "url": "https://www.twitch.tv/joe_bartolozzi/clip/AstuteDeafBananaVoHiYo-sK9co71oocEgEiP8"
-   },
    {
     "title": "this GTA 6 moment is insane 😭",
     "url": "https://www.twitch.tv/salmmus/clip/PuzzledBlithePuddingFutureMan-8LJ92YT_xxNlr4vb"
@@ -147,19 +131,23 @@
     "url": "https://www.twitch.tv/patstaresat/clip/ImportantEndearingDinosaurKeyboardCat-WdetaYtrULV4vSI8"
    },
    {
-    "title": "🏳️‍⚧️Woman & LGBTQ+ Space🌈-🎁Christmas Subathon Day 19/27🎅-👄💬Hot Topics, Pop News, Reacts🔥-🍪Making Gingerbread🍪-🌴GTGAY🌴",
-    "url": "https://www.twitch.tv/kacey/clip/ShortInquisitiveClipzHassanChop-mUwxR8dzJJFKBLgu"
-   },
-   {
     "title": "[LIVE FR] [GTA5RP OMG JE SUIS PASSE OFFICIEL 1 SUR UNITY LEGACY]",
     "url": "https://kick.com/madax750"
+   },
+   {
+    "title": "🔴 GTA 6 LIVE 🔥 INSANE GAMEPLAY | Exploring Vice City 🌴 | No Commentary",
+    "url": "https://kick.com/mdazad9888"
+   },
+   {
+    "title": "🔴 GTA 6 LIVE 🔥 INSANE GAMEPLAY | Exploring Vice City 🌴 | No Commentary",
+    "url": "https://kick.com/mdazad9888"
    }
   ],
-  "trend": 0.7
+  "trend": 0.92
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 4,
+  "last_24h": 6,
   "previous_24h": 3,
   "news_24h": 3,
   "examples": [
@@ -178,14 +166,18 @@
    {
     "title": "Feliz navidad inmundo animal y feliz año nuevo",
     "url": "https://kick.com/epichitsdc"
+   },
+   {
+    "title": "Feliz navidad inmundo animal y feliz año nuevo",
+    "url": "https://kick.com/epichitsdc"
    }
   ],
-  "trend": 1.25
+  "trend": 1.75
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
   "last_24h": 3,
-  "previous_24h": 19,
+  "previous_24h": 20,
   "news_24h": 3,
   "examples": [
    {
@@ -193,29 +185,25 @@
     "url": "https://www.twitch.tv/carola/clip/TastyNastyPidgeonBCWarrior-WhuteDJsT01x7hV_"
    },
    {
-    "title": "🌴GTA VI🌴|!redes !discord !reglas !tips",
-    "url": "https://www.twitch.tv/valentinavtt/clip/PhilanthropicOutstandingSkunkKappaRoss-1EUmxLgGvr6XEtmd"
-   },
-   {
     "title": "estuve con una argentina",
     "url": "https://www.twitch.tv/carola/clip/TastyNastyPidgeonBCWarrior-WhuteDJsT01x7hV_"
+   },
+   {
+    "title": "🔥 24/7 STREAM GTA 6 VI DROPS FREE NEW BADGE 🔥 SUNSET DROP DROPS ACTIVE BADGE !clip !shop !tt !ig !dc !tip",
+    "url": "https://kick.com/petrmich99"
    }
   ],
-  "trend": 0.2
+  "trend": 0.19
  },
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 9,
-  "previous_24h": 23,
+  "last_24h": 6,
+  "previous_24h": 17,
   "news_24h": 0,
   "examples": [
    {
     "title": "These crash cams are funny",
     "url": "https://kick.com/levelup-ruben/clips/clip_01M8C2Q4CWYQPMQJ4ZW2ZHPP2R"
-   },
-   {
-    "title": "JUMPSCARE",
-    "url": "https://www.twitch.tv/primatepaige/clip/SuaveRelatedEggnogTebowing-dPNkWm4iQ9tnilWX"
    },
    {
     "title": "jump scare shark part 1",
@@ -226,25 +214,38 @@
     "url": "https://www.twitch.tv/attachingboy/clip/OnerousSuaveSnailChefFrank-b-X31Vv-Hc3a-Lcs"
    },
    {
-    "title": "Vice City Is Jumping Tonight!! - GTA 6 - More",
-    "url": "https://kick.com/jackknifefinnegan"
+    "title": "jump scare shark part 1",
+    "url": "https://www.twitch.tv/lunity/clip/CleverSmokyMangoKlappa-fA7-9EOzjZkeKtqd"
+   },
+   {
+    "title": "pas de stunt mais il arrache les gens 🤣",
+    "url": "https://www.twitch.tv/attachingboy/clip/OnerousSuaveSnailChefFrank-b-X31Vv-Hc3a-Lcs"
    }
   ],
-  "trend": 0.42
+  "trend": 0.39
  },
  "english_vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 0,
+  "last_24h": 2,
   "previous_24h": 6,
   "news_24h": 0,
-  "examples": [],
-  "trend": 0.14
+  "examples": [
+   {
+    "title": "new motorcycle",
+    "url": "https://www.twitch.tv/joe_bartolozzi/clip/SnappyPlacidChickenPanicBasket-TjnMnBC6IOoqZQAr"
+   },
+   {
+    "title": "new motorcycle",
+    "url": "https://www.twitch.tv/joe_bartolozzi/clip/SnappyPlacidChickenPanicBasket-TjnMnBC6IOoqZQAr"
+   }
+  ],
+  "trend": 0.43
  },
  "english_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 10,
-  "previous_24h": 16,
-  "news_24h": 5,
+  "last_24h": 9,
+  "previous_24h": 15,
+  "news_24h": 9,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
@@ -267,19 +268,23 @@
     "url": "https://www.twitch.tv/yann/clip/VivaciousCuriousEelMrDestructoid-82p2_7nVJKPQ-JBq"
    }
   ],
-  "trend": 0.65
+  "trend": 0.62
  },
  "english_life": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 1,
+  "last_24h": 2,
   "previous_24h": 1,
   "news_24h": 3,
   "examples": [
    {
     "title": "Feliz navidad inmundo animal y feliz año nuevo",
     "url": "https://kick.com/epichitsdc"
+   },
+   {
+    "title": "Feliz navidad inmundo animal y feliz año nuevo",
+    "url": "https://kick.com/epichitsdc"
    }
   ],
-  "trend": 1.0
+  "trend": 1.5
  }
 }
