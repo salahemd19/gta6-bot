@@ -88,7 +88,7 @@ def crypt(data, *mode):
     if not KEY.exists():
         a = next(a for a in assets() if a["name"] == "box.key")
         KEY.touch(0o600)
-        KEY.write_bytes(api(f"releases/assets/{a['id']}", "-H", "Accept: application/octet-stream", raw=True))
+        KEY.write_bytes(api(f"releases/assets/{a['id']}", "-H", "Accept: application/octet-stream", raw=True).strip())
     return subprocess.run(["openssl", "enc", *mode, "-aes-256-cbc", "-pbkdf2", "-iter", "200000", "-pass", f"file:{KEY}"],
                           input=data, capture_output=True, check=True).stdout
 
