@@ -44,6 +44,10 @@ Publishing is blocked for: no approval, unpublishable rights, unresolved authent
 ## Analytics
 YouTube readings come from the channel's own API token. TikTok views come from the public profile page (hourly) and Instagram views from Buffer (twice a day), both in `cloud/social_stats.py`; a public video still at 0 to 2 views after 6 h (Instagram 36 h) raises an alert on Telegram. TikTok watch time needs an export: `python cloud/analytics.py import file.csv --platform tiktok`. Checkpoints 1 h, 3 h, 24 h, 7 d. Recommendations need 20 videos with a 24 h reading and 5 per group; medians only; correlations, not causes. Score weights are not changed automatically. Not built: automatic discovery of new creators or topics from results, hook rewriting, pacing changes.
 
+## Backup clock
+GitHub starts scheduled runs late (gaps of 6 h on 25 Dec 2026). `clock.yml` (`cloud/clock.py`) runs three times an hour, after
+other workflows and on every push of a Claude cloud task, and starts `operations`, the daily job or `narrated` when overdue.
+
 ## Manual control
 ```
 python cloud/ops.py pause            stop everything, including cloud posting (commit and push config/overrides.json)

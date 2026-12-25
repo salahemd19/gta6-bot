@@ -304,6 +304,7 @@ def run_jobs(state, over, only=None):
         last = st.get("last_ok")
         if not only and last and conf["every_h"] and (now() - dt.datetime.fromisoformat(last)).total_seconds() < conf["every_h"] * 3600 - 600:
             continue
+        st["last_try"] = now().isoformat(timespec="seconds")
         for attempt in range(1, conf["retries"] + 1):
             try:
                 result = fn()
