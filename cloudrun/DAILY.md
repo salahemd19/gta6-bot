@@ -45,7 +45,7 @@ after the owner answers yes, in this conversation, for that exact video: a yes f
 8. Only when step 7 is clean: `python cloudrun/tools.py preview <id>`, `wait longform-preview`. It sends the video to the owner's Telegram.
    A rebuild after that needs a new preview.
 9. Finish with a short message in simple French: the title, the length, what is in it, what you checked, any doubt, and the question
-   "Je la mets en ligne en privé ?". Say whether the preview reached Telegram. Then stop.
+   "Je la mets en ligne en privé ?". Say whether the preview reached Telegram; its buttons do the same thing as an answer here. Then stop.
 10. If the owner answers yes here: `python cloudrun/tools.py upload <id> --owner-said-yes`, `wait longform-upload`, and say that it is on YouTube
    as private and that the Long-Form session on the computer sets the public time.
 

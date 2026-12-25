@@ -1,8 +1,11 @@
 """Uploads one video the owner approved to YouTube, always as PRIVATE. cloudrun/upload.json: {"id": "lf012", "test": true|false}.
 Refuses unless the final is exactly the one shown to the owner, its checks passed and it was never uploaded. test = every step except
-the upload. Details go to the private storage; the public log only says what happened."""
+the upload. LONGFORM_ANSWER (set when the owner pressed a Telegram button) replaces upload.json. Details go to the private storage; the public log only says what happened."""
+import base64
 import hashlib
 import json
+import os
+import re
 import subprocess
 import sys
 import traceback
@@ -23,17 +26,55 @@ def refuse(have, pid, shown, digest):
     return None
 
 
+def tell(text):
+    """One line on the owner's Telegram, when this run answers a button."""
+    import requests
+    token, chat = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip(), os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+    if token and chat:
+        try:
+            requests.post(f"https://api.telegram.org/bot{token}/sendMessage", data={"chat_id": chat, "text": text}, timeout=60)
+        except requests.RequestException:
+            print("Telegram message not sent")  # never print the address: it holds the token
+
+
+def decided(pid, what):
+    """cloudrun/approved.json: the nightly session stops when two videos wait for an answer."""
+    path = "contents/cloudrun/approved.json"
+    now = T.api(f"{path}?ref={T.BRANCH}")
+    d = {**json.loads(base64.b64decode(now["content"])), pid: what}
+    T.api(path, "-X", "PUT", "-f", f"message={pid}: {what}", "-f", f"branch={T.BRANCH}", "-f", f"sha={now['sha']}",
+          "-f", "content=" + base64.b64encode((json.dumps(d) + "\n").encode()).decode())
+
+
+def asked():
+    """(id, test, yes, version): from the owner's Telegram button, else from cloudrun/upload.json."""
+    if os.environ.get("LONGFORM_ANSWER"):
+        a = json.loads(os.environ["LONGFORM_ANSWER"])
+        if not re.fullmatch(r"lf\d{3,4}", a["id"]) or a["yes"] not in (True, False):
+            raise SystemExit("not a valid answer")
+        return a["id"], False, a["yes"], a.get("version", "")
+    a = json.loads((T.ROOT / "cloudrun/upload.json").read_text(encoding="utf-8"))
+    return a["id"], a.get("test", True), True, ""
+
+
 def main():
     import requests
     from longform import common as C
     from longform import publish as P
-    ask = json.loads((T.ROOT / "cloudrun/upload.json").read_text(encoding="utf-8"))
-    pid, test = ask["id"], ask.get("test", True)
+    pid, test, yes, version = asked()
     have = {a["name"] for a in T.assets()}
     if f"{pid}_shown.json" not in have:
         raise SystemExit("never shown to the owner")
     T.get(f"{pid}_shown.json", T.ROOT / "keep")
     shown = json.loads((T.ROOT / f"keep/{pid}_shown.json").read_text(encoding="utf-8"))
+    if version and shown["final"].split(":")[1][:12] != version:
+        raise SystemExit("a newer version was sent since: answer under the newest preview")
+    if not yes:
+        if f"{pid}_upload.json" in have:
+            raise SystemExit("already uploaded (private)")
+        decided(pid, "rejected")
+        print("recorded: rejected")
+        return
     T.open_box(pid)
     T.get(f"{pid}_review.tgz", T.ROOT)  # checks, thumbnails and status as the build left them
     out = C.folder(pid) / "r"
@@ -58,7 +99,8 @@ def main():
         print("test: everything is ready, nothing uploaded")
         return
     C.move(pid, "AWAITING_APPROVAL", "preview sent on Telegram")
-    C.move(pid, "APPROVED", "the owner's yes in chat, passed on by the Claude session that asked for this upload")
+    C.move(pid, "APPROVED", ("the owner's yes, button on Telegram" if os.environ.get("LONGFORM_ANSWER") else
+                              "the owner's yes in chat, passed on by the Claude session that asked for this upload"))
     try:
         res = P.upload(pid, video, True)
     finally:  # whatever happens next, a video that exists on YouTube is recorded: never a second upload
@@ -69,15 +111,24 @@ def main():
             subprocess.run(["gh", "release", "upload", T.STORE, str(f), "--clobber"], check=True)
     if not res.get("uploaded"):
         raise RuntimeError(json.dumps(res))
+    decided(pid, "uploaded")
+    tell(f"✅ {pid} est sur YouTube en privé : https://youtu.be/{res['video_id']}\n"
+         + ("" if res["thumbnail"] == "set" else "⚠️ La miniature n'a pas pu être ajoutée.\n") + "Il reste à fixer l'heure de publication.")
     print("uploaded as private; thumbnail", "set" if res["thumbnail"] == "set" else "NOT set")
 
 
 if __name__ == "__main__":
     try:
         main()
+    except SystemExit as e:
+        if e.code and os.environ.get("LONGFORM_ANSWER"):
+            tell(f"⚠️ Vidéo longue : rien n'a été fait ({e.code}).")
+        raise
     except Exception:  # noqa: BLE001  the public log must not show titles or addresses
         (T.ROOT / "keep").mkdir(exist_ok=True)
         log = T.ROOT / "keep/upload_error.log"
         log.write_text(traceback.format_exc(), encoding="utf-8")
         subprocess.run(["gh", "release", "upload", T.STORE, str(log), "--clobber"], check=False)
+        if os.environ.get("LONGFORM_ANSWER"):
+            tell("⚠️ Vidéo longue : la mise en ligne a échoué. Dites-le à Claude dans l'application.")
         raise SystemExit("failed: see upload_error.log in the private storage") from None
