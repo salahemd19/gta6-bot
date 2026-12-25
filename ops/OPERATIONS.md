@@ -71,11 +71,11 @@ python cloud/ops.py run --job calendar
 
 ## Remaining manual work
 0. **Renew the YouTube authorisation** and update the secret `YT_REFRESH_TOKEN` (until then, readings come from the laptop log).
-1. **Watching footage** and writing the keep/reject review. The automatic score cannot do it.
-2. **Approving** each video (label `approved`).
-3. **Posting**: the laptop task posts through the browser until the YouTube API audit and TikTok app review pass; then set the repository variable `CLOUD_PLATFORMS`.
-4. **Music files**: only one licensed track is on the laptop. Download more from YouTube Audio Library and check each attribution flag. The cloud has none, so cloud production waits.
-5. **French narration** works only where Piper is installed (cloud test workflow). Not installed on the laptop.
+1. Footage review, approval (automatic QC since 23 Dec 2026), French narration and music: automatic, in the cloud.
+2. **Connect Instagram as a channel in Buffer**; until then Reels are scheduled by the laptop task.
+3. **Posting until about 28 Dec 2026** (Buffer request limit): the laptop task `gta6-daily-7-posts`, runbook `ops/daily_posting.md`. Pause it once Buffer posts all three platforms.
+4. **Writer network access**: its cloud environment blocks guide websites, so scripts only say what the footage shows.
+5. **Instagram warm-up** (follows, likes, comments): by hand from Chrome, no cloud route.
 6. **TikTok analytics** export and import.
 7. Speech in other languages is not translated into French subtitles.
 8. The control centre page in Claude is a snapshot; it updates when republished.
