@@ -4,9 +4,13 @@
   python cloudrun/tools.py get "scout_*.tgz" DIR     download assets (and unpack .tgz) into DIR
   python cloudrun/tools.py merge DIR                 add the clips of a search to db/longform/library.json, write DIR/all.json, print them
   python cloudrun/tools.py board DIR OUT.jpg id,id   9 frames per clip, one clip per row, to compare candidates
+  python cloudrun/tools.py open [ID]                 unlock the newest box (or ID's): unpublished projects, clip library, manifest
+  python cloudrun/tools.py send ID                   lock everything unpublished into cloudrun/box/ID.enc, ask for a build, push
   python cloudrun/tools.py wait WORKFLOW [MINUTES]   wait for the newest run of a workflow on this branch, print its result"""
 import fnmatch
+import io
 import json
+import re
 import subprocess
 import sys
 import tarfile
@@ -74,6 +78,71 @@ def board(src, out, ids, n=9):
     cv2.imwrite(out, np.vstack(rows), [cv2.IMWRITE_JPEG_QUALITY, 82])
 
 
+ROOT = Path(__file__).resolve().parents[1]
+KEY, BOX = Path.home() / ".longform_box.key", ROOT / "cloudrun" / "box"
+STATE = ["db/longform/library.json", "queue/longform_manifest.json"]
+
+
+def crypt(data, *mode):
+    """AES-256; the key is only in the private draft release, never in the repository."""
+    if not KEY.exists():
+        a = next(a for a in assets() if a["name"] == "box.key")
+        KEY.touch(0o600)
+        KEY.write_bytes(api(f"releases/assets/{a['id']}", "-H", "Accept: application/octet-stream", raw=True))
+    return subprocess.run(["openssl", "enc", *mode, "-aes-256-cbc", "-pbkdf2", "-iter", "200000", "-pass", f"file:{KEY}"],
+                          input=data, capture_output=True, check=True).stdout
+
+
+def git(*a):
+    return subprocess.run(["git", "-C", str(ROOT), *a], capture_output=True, text=True, encoding="utf-8", check=True).stdout
+
+
+def guard():
+    """Nothing but cloudrun/ can be committed from a folder where a box was opened: the repository is public."""
+    h = ROOT / git("rev-parse", "--git-path", "hooks/pre-commit").strip()
+    h.parent.mkdir(parents=True, exist_ok=True)
+    h.write_text("#!/bin/sh\nif git diff --cached --name-only | grep -qv '^cloudrun/'; then echo 'refused: unpublished work stays out of the public repository'; exit 1; fi\n",
+                 encoding="utf-8", newline="\n")
+    h.chmod(0o755)
+
+
+def open_box(pid=None):
+    boxes = sorted(BOX.glob("lf*.enc"), key=lambda f: int(re.sub(r"\D", "", f.stem)))
+    f = BOX / f"{pid}.enc" if pid else boxes[-1]
+    with tarfile.open(fileobj=io.BytesIO(crypt(f.read_bytes(), "-d")), mode="r:gz") as t:
+        t.extractall(ROOT, filter="data")
+        print(f.name, "opened,", len(t.getnames()), "files")
+    guard()
+
+
+def pack(pid):
+    done, files = set(git("ls-files", "db/longform/projects").split()), [ROOT / s for s in STATE]
+    for d in sorted((ROOT / "db/longform/projects").glob("lf*")):
+        if f"db/longform/projects/{d.name}/script.json" not in done:
+            files += [f for f in sorted(d.rglob("*")) if f.suffix in (".json", ".py", ".md") and "r" not in f.relative_to(d).parts]
+    if not (ROOT / f"db/longform/projects/{pid}/script.json").exists():
+        raise SystemExit(f"{pid} has no script.json")
+    out = io.BytesIO()
+    with tarfile.open(fileobj=out, mode="w:gz") as t:
+        for f in files:
+            t.add(f, f.relative_to(ROOT).as_posix())
+    BOX.mkdir(exist_ok=True)
+    (BOX / f"{pid}.enc").write_bytes(crypt(out.getvalue(), "-e", "-salt"))
+    print(f"{pid}.enc", len(files), "files locked")
+
+
+def send(pid):
+    guard()
+    pack(pid)
+    b = ROOT / "cloudrun" / "build.json"
+    run = json.loads(b.read_text(encoding="utf-8"))["run"] + 1
+    b.write_text(json.dumps({"id": pid, "run": run}) + "\n", encoding="utf-8", newline="\n")
+    git("add", f"cloudrun/box/{pid}.enc", "cloudrun/build.json")
+    git("commit", "-m", f"Cloud build {pid}, run {run}")
+    git("push", "origin", f"HEAD:{BRANCH}")
+    print("build requested:", pid, "run", run)
+
+
 def wait(workflow, minutes="9"):
     end = time.time() + float(minutes) * 60
     while True:
@@ -88,4 +157,4 @@ def wait(workflow, minutes="9"):
 
 
 if __name__ == "__main__":
-    {"list": lambda: [print(a["name"], a["size"], a["updated_at"]) for a in assets()], "get": get, "merge": merge, "board": board, "wait": wait}[sys.argv[1]](*sys.argv[2:])
+    {"list": lambda: [print(a["name"], a["size"], a["updated_at"]) for a in assets()], "get": get, "merge": merge, "board": board, "wait": wait, "open": open_box, "pack": pack, "send": send}[sys.argv[1]](*sys.argv[2:])

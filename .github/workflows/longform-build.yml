@@ -25,9 +25,9 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - name: The project (script, edit, texts) from the private storage
+      - name: The project (script, edit, texts) from its locked box
         run: |
-          ID=$(jq -r .id cloudrun/build.json); test -f db/longform/projects/$ID/script.json || { gh release download longform-private -p "${ID}_project.tgz" && tar xzf ${ID}_project.tgz; }
+          ID=$(jq -r .id cloudrun/build.json); python cloudrun/tools.py open $ID
       - name: Voice engine
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
@@ -42,7 +42,8 @@ jobs:
         run: |
           ID=$(jq -r .id cloudrun/build.json); D=db/longform/projects/$ID/r/vo; mkdir -p $D
           gh release download longform-private -p "${ID}_voice.tgz" && tar xzf ${ID}_voice.tgz || echo "first run"
-          python cloudrun/build.py voice ${{ matrix.shard }} 10
+          LOG=${ID}_voicelog_${{ matrix.shard }}.txt  # private: a public repository has public logs
+          python cloudrun/build.py voice ${{ matrix.shard }} 10 > $LOG 2>&1 || { gh release upload longform-private $LOG --clobber; echo "failed, see $LOG in the private storage"; exit 1; }
           tar czf ${ID}_vo_${{ matrix.shard }}.tgz $D/b*.wav $D/b*.key $D/takes_*.json
           gh release upload longform-private ${ID}_vo_${{ matrix.shard }}.tgz --clobber
   video:
@@ -53,9 +54,9 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - name: The project (script, edit, texts) from the private storage
+      - name: The project (script, edit, texts) from its locked box
         run: |
-          ID=$(jq -r .id cloudrun/build.json); test -f db/longform/projects/$ID/script.json || { gh release download longform-private -p "${ID}_project.tgz" && tar xzf ${ID}_project.tgz; }
+          ID=$(jq -r .id cloudrun/build.json); python cloudrun/tools.py open $ID
       - name: Install
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
@@ -96,7 +97,7 @@ jobs:
         run: |
           . cloudrun/timer.sh; ID=$(jq -r .id cloudrun/build.json)
           step finish python -m longform.studio finish $ID --export "$(realpath ..)/long-form/exports/${ID}_capclip.mp4"
-          python -m longform.studio sound $ID --track "Fire In The Sky - Alex Jones / Xander Jones" --volume 20
+          step sound python -m longform.studio sound $ID --track "Fire In The Sky - Alex Jones / Xander Jones" --volume 20
           step package python -m longform.studio package $ID
           step report python cloudrun/build.py report
       - name: Keep the result private
@@ -105,5 +106,6 @@ jobs:
           ID=$(jq -r .id cloudrun/build.json); P=db/longform/projects/$ID; mkdir -p keep
           cp $P/r/${ID}_final_capclip.mp4 $P/package.json keep/ 2>/dev/null || true
           tar czf keep/${ID}_review.tgz $P/r/sheet_*.jpg $P/r/qc*.png $P/r/qc.json $P/r/render.json $P/r/narration.srt $P/r/voice.json $P/th queue/longform_manifest.json $P/package.json $P/platform_sound.json keep/report.json ~/times.txt 2>/dev/null || true
+          mv keep/build.log keep/${ID}_build.log 2>/dev/null || true
           mv keep/report.json keep/${ID}_report.json 2>/dev/null || true; mv keep/package.json keep/${ID}_package.json 2>/dev/null || true
           ls -la keep; gh release upload longform-private keep/* --clobber

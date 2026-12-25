@@ -12,6 +12,7 @@ the repository is public, a draft release is not. Never commit them, never publi
 YouTube refuses downloads from cloud computers: do not work around it, use Twitch and Kick clips.
 Nothing is uploaded or published by these workflows. Each video needs the owner's approval in chat.
 
-A project is never committed before its video is public: pack `db/longform/projects/<id>` (script.json, edit.json, package_meta.json,
-th/make.py, th/frames.json), `db/longform/library.json` and `queue/longform_manifest.json` as `<id>_project.tgz` in the private release,
-then push `cloudrun/build.json` with the id and a new run number.
+The repository is public, so unpublished projects never enter it in clear. `python cloudrun/tools.py send <id>` packs them with the clip
+library and the manifest into `cloudrun/box/<id>.enc` (AES-256; the key is only in the private draft release) and asks for a build;
+`tools.py open` unlocks them. Build output goes to `<id>_build.log` in the private release, because public repositories have public logs.
+`cloudrun/approved.json` lists the ids the owner has decided on.
