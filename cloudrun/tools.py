@@ -139,6 +139,7 @@ def send(pid):
     b.write_text(json.dumps({"id": pid, "run": run}) + "\n", encoding="utf-8", newline="\n")
     git("add", f"cloudrun/box/{pid}.enc", "cloudrun/build.json")
     git("commit", "-m", f"Cloud build {pid}, run {run}")
+    git("pull", "--rebase", "--autostash", "origin", BRANCH)  # the pipeline may have been fixed meanwhile
     git("push", "origin", f"HEAD:{BRANCH}")
     print("build requested:", pid, "run", run)
 

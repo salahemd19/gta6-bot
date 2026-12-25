@@ -9,6 +9,7 @@ subtitled in the video's language wherever our own narration is not speaking.
 """
 
 from concurrent.futures import ThreadPoolExecutor
+import os
 import re
 
 from PIL import Image, ImageDraw
@@ -266,9 +267,13 @@ def render(pid):
         last = f"[p{i}]"
     vf.append(f"{last}ass=captions.ass,format=yuv420p[v]")
     name = f"{pid}_final.mp4"
-    N.ffmpeg(*vin, "-i", "mix.wav", "-filter_complex", ";".join(vf), "-map", "[v]", "-map", f"{len(overlays) + 1}:a",
-             "-t", f"{total:.3f}", "-r", FPS, "-c:v", "libx264", "-preset", r["preset"], "-crf", r["crf"], "-maxrate", r["maxrate"],
-             "-bufsize", r["bufsize"], "-c:a", "aac", "-b:a", "320k", "-ar", "48000", "-movflags", "+faststart", name, cwd=out)
+    if os.environ.get("LONGFORM_ROUGH") == "plain":  # cloud: CapClip draws the badges and captions again, so this file is only the timing
+        N.ffmpeg("-f", "concat", "-safe", "0", "-i", "montage_v.txt", "-i", "mix.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy",
+                 "-t", f"{total:.3f}", "-c:a", "aac", "-b:a", "320k", "-ar", "48000", name, cwd=out)
+    else:
+        N.ffmpeg(*vin, "-i", "mix.wav", "-filter_complex", ";".join(vf), "-map", "[v]", "-map", f"{len(overlays) + 1}:a",
+                 "-t", f"{total:.3f}", "-r", FPS, "-c:v", "libx264", "-preset", r["preset"], "-crf", r["crf"], "-maxrate", r["maxrate"],
+                 "-bufsize", r["bufsize"], "-c:a", "aac", "-b:a", "320k", "-ar", "48000", "-movflags", "+faststart", name, cwd=out)
     info = {"id": pid, "at": C.now(), "file": str((out / name).relative_to(C.ROOT)), "animatic": False, "montage": True,
             "duration_s": round(total, 2), "voice_sources": sorted({x["source"] for x in timeline}), "captions": how,
             "music_bed": ps["track"] if ps else None, "platform_sound": ps, "timeline": timeline, "chapters": chapters,
