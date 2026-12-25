@@ -51,7 +51,7 @@ def merge(base, ours, theirs, key=None):
         old = base if isinstance(base, list) else []
         gone = [x for x in old if x not in ours or x not in theirs]
         return [x for x in ours if x not in gone] + [x for x in theirs if x not in ours and x not in gone]
-    if key in ("youtube", "tiktok") and isinstance(ours, str) and isinstance(theirs, str) and rank(ours) != rank(theirs):
+    if key in ("youtube", "tiktok", "instagram") and isinstance(ours, str) and isinstance(theirs, str) and rank(ours) != rank(theirs):
         return ours if rank(ours) > rank(theirs) else theirs
     return theirs if theirs is not MISSING else ours
 

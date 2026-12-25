@@ -1,0 +1,80 @@
+name: narrated
+# Narrated Shorts with no laptop (cloud/narrated.py). 20:40 UTC: frame sheets for the cloud writer (a Claude cloud task reads
+# them at 22:30 UTC and pushes scripts). 02:10 UTC: voice, edit, automatic QC, queue. The hourly operations run posts them.
+on:
+  schedule:
+    - cron: "40 20 * * *"
+    - cron: "10 2 * * *"
+  workflow_dispatch:
+    inputs:
+      job:
+        description: "queue (sheets) or make (videos)"
+        default: "make"
+      dry:
+        description: "true: make and check the videos, queue nothing (they are kept as a run artifact for 5 days)"
+        default: "true"
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: narrated
+env:
+  GH_TOKEN: ${{ github.token }}
+  PYTHONUTF8: "1"
+  PYTHONUNBUFFERED: "1"
+jobs:
+  queue:
+    if: github.event.schedule == '40 20 * * *' || github.event.inputs.job == 'queue'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q yt-dlp requests numpy scipy tzdata && sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: python cloud/narrated.py publish --n 16
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python cloud/save.py "narrated: clips shown to the writer" db/narrated_topics.json
+  make:
+    if: github.event.schedule == '10 2 * * *' || github.event.inputs.job == 'make'
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    env:
+      VCI_VOICE_DIR: ${{ github.workspace }}/../voices
+      DRY: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.dry == 'true' && '--dry' || '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q yt-dlp requests numpy scipy tzdata faster-whisper rapidocr-onnxruntime
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-liberation
+      - run: mkdir -p cloud/fonts && curl -sfL -o cloud/fonts/Anton-Regular.ttf https://github.com/google/fonts/raw/main/ofl/anton/Anton-Regular.ttf
+      - name: Voice (VoxCPM2, Apache-2.0; the reference is a synthetic voice kept in a private draft release)
+        run: |
+          mkdir -p "$VCI_VOICE_DIR/refs"
+          gh release download shorts-private -p voxcpm_fr_grave.wav -D "$VCI_VOICE_DIR/refs"
+          python -m venv "$VCI_VOICE_DIR/.venv-voxcpm"
+          "$VCI_VOICE_DIR/.venv-voxcpm/bin/pip" install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          "$VCI_VOICE_DIR/.venv-voxcpm/bin/pip" install -q voxcpm==2.0.3 soundfile
+          "$VCI_VOICE_DIR/.venv-voxcpm/bin/python" -c "import sys; from huggingface_hub import snapshot_download as d; d('openbmb/VoxCPM2', local_dir=sys.argv[1])" "$VCI_VOICE_DIR/voxcpm2"
+      - name: Make the videos
+        run: python cloud/narrated.py daily $DRY
+      - name: Save
+        if: always() && env.DRY == ''
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python cloud/save.py "narrated: videos made and queued" db queue music/usage_log.json
+      - name: Keep a dry run for the owner to watch
+        if: always() && env.DRY != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: narrated-dry
+          retention-days: 5
+          if-no-files-found: ignore
+          path: |
+            work/factory/*/*.mp4
+            work/factory/*/*.jpg
+            work/factory/*/meta.json

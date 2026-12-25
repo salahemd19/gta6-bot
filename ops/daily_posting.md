@@ -5,8 +5,14 @@ Narrated videos count towards the 4; raw clips fill the rest, best ones first. T
 (23 Dec 2026), but the automatic QC stays a hard block. Never fill the count with a rejected, reused or held clip: post
 fewer and say so.
 
-Buffer is blocked until about 28 Dec 2026 15:15 Paris, so until then all three platforms are scheduled by hand.
-After that the cloud posts YouTube and TikTok, and only Instagram is done by hand.
+**This is the fallback.** Since 25 Dec 2026 the cloud makes the videos (`narrated.yml` up to 2 narrated, `ops.yml` the rest) and
+posts them through Buffer on every platform listed in `db/buffer_channels.json`. Buffer is blocked until about 28 Dec 2026
+15:15 Paris: until then schedule all three by hand. After that, first look at the manifest: post by hand ONLY on a platform
+that Buffer does not reach, and never an item that has `<platform>_buffer_id`, `scheduled` or `posted` for that platform.
+Narrated videos (`"type": "narrated"`) go first, in the evening slots.
+
+**Record Instagram too**, or the cloud will post the same Reel again once Instagram is connected in Buffer:
+`P.mark(id, "instagram", "scheduled", at="...+00:00")` right after scheduling it.
 
 ## Which clips
 

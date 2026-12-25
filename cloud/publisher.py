@@ -24,7 +24,7 @@ CALENDAR = ROOT / "queue" / "calendar.json"
 HISTORY = ROOT / "db" / "publish_history.jsonl"
 ERRORS = ROOT / "db" / "publish_errors.jsonl"
 LIMITS = ROOT / "db" / "poster_limits.json"  # per-day caps the poster (Buffer) reported, see buffer_post.learn_limit
-PLATFORMS = ("youtube", "tiktok")
+PLATFORMS = ("youtube", "tiktok", "instagram")  # an item without a status for a platform is simply not sent there
 RIGHTS = {"owned", "licensed", "permission_granted", "credited_third_party"}
 DONE = ("posted", "scheduled")
 UTC = dt.timezone.utc
@@ -85,6 +85,16 @@ def when(status):
     return t if t.tzinfo else t.replace(tzinfo=UTC)
 
 
+def music_of(item, platform):
+    """The music record of the file sent to a platform (Instagram receives the YouTube file)."""
+    return (item.get("music") or {}).get("youtube" if platform == "instagram" else platform)
+
+
+def reachable(platform):
+    """Instagram gets slots only once Buffer reports the channel (db/buffer_channels.json, written by buffer_post)."""
+    return platform != "instagram" or platform in (load(ROOT / "db" / "buffer_channels.json", {}).get("found") or {})
+
+
 def gate(item, platform=None):
     """Why this item may not be published (empty list = allowed once the owner approved it). With a platform, the
     content safety rules for sending it there apply too."""
@@ -93,7 +103,7 @@ def gate(item, platform=None):
         import safety
         why += safety.blockers(item, platform)
         # owner rule: never publish a video without music (the platforms' algorithms favour it)
-        if ((item.get("music") or {}).get(platform) or {}).get("mode") != "mixed into file":
+        if (music_of(item, platform) or {}).get("mode") != "mixed into file":
             why.append("no music in the video file")
     if item.get("rights", "unverified") not in RIGHTS:
         why.append(f"rights {item.get('rights', 'unverified')}")
@@ -158,10 +168,13 @@ def priority(item, previous, day_counts):
 
 
 def package(item, platform):
-    music = (item.get("music") or {}).get(platform)
+    music = music_of(item, platform)
     if platform == "youtube":
         return {"video_url": item.get("video_url"), "title": item.get("title", "")[:100],
                 "description": item.get("youtube_description", ""), "tags": item.get("tags", ""), "music": music}
+    if platform == "instagram":
+        return {"video_url": item.get("video_url"), "caption": item.get("instagram_caption") or item.get("tiktok_caption", ""),
+                "music": music}
     return {"video_url": item.get("video_url_tiktok") or item.get("video_url"), "caption": item.get("tiktok_caption", ""),
             "music": music}
 
@@ -190,6 +203,11 @@ def plan(days=3, dry=False, now=None):
                 if old and now - old > dt.timedelta(minutes=conf["missed_after_minutes"]):
                     cal["missed"].append({"id": i["id"], "platform": p, "slot": old.isoformat()})
                 ready.append(i)
+        if ready and not reachable(p):
+            cal["blocked"] += [{"id": i["id"], "platform": p, "why": f"{p} is not connected in Buffer yet"} for i in ready]
+            for i in ready:
+                i.pop(f"slot_{p}", None)
+            ready, cal["missed"] = [], [m for m in cal["missed"] if m["platform"] != p]
         placed, schedule = list(done), []
         for d in range(days):
             day = local_now.date() + dt.timedelta(days=d)

@@ -79,3 +79,16 @@ python cloud/ops.py run --job calendar
 6. **TikTok analytics** export and import.
 7. Speech in other languages is not translated into French subtitles.
 8. The control centre page in Claude is a snapshot; it updates when republished.
+
+## Narrated Shorts in the cloud (25 Dec 2026)
+
+| When (UTC) | Where | What |
+|---|---|---|
+| 20:40 | `narrated.yml` job `queue` | `cloud/narrated.py publish`: 16 clips and their frame sheets on the branch `narration-queue` |
+| 22:30 | Claude cloud task "VCI narration writer" | follows `ops/cloud_narration_prompt.md`, pushes `scripts/latest.json` on `claude/narration-scripts` |
+| 02:10 | `narrated.yml` job `make` | checks every field, VoxCPM2 voice, edit, automatic QC, queue (`production.narrated_daily`, 2) |
+| 05:30 | `ops.yml` daily | raw Shorts for the rest of `production.daily_videos` (4) |
+| hourly | `ops.yml` | Buffer posts YouTube, TikTok and Instagram (Instagram once its channel is connected in Buffer) |
+
+Try it without publishing: `gh workflow run narrated.yml -f job=make -f dry=true`, then watch the artifact `narrated-dry`.
+Stop it: `production.narrated_daily: 0`, or pause everything (`/pause` on Telegram).

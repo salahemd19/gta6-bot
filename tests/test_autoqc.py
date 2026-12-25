@@ -90,9 +90,10 @@ class AutoApproval(unittest.TestCase):
         return {"exports": {"youtube": {"qc": "pass", "checks": {}}, "tiktok": {"qc": tiktok_qc, "checks": fail}}}
 
     def test_statuses(self):
-        self.assertEqual(factory.statuses(self.meta(), auto=True), {"youtube": "pending", "tiktok": "pending"})
+        self.assertEqual(factory.statuses(self.meta(), auto=True),
+                         {"youtube": "pending", "tiktok": "pending", "instagram": "pending"})
         self.assertEqual(factory.statuses(self.meta(), auto=False),
-                         {"youtube": "awaiting approval", "tiktok": "awaiting approval"})
+                         {p: "awaiting approval" for p in ("youtube", "tiktok", "instagram")})
         st = factory.statuses(self.meta("blocked"), auto=True)
         self.assertEqual(st["youtube"], "pending")
         self.assertTrue(st["tiktok"].startswith("skipped: blocked by automatic QC (HIGH_RISK"))

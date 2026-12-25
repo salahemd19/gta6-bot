@@ -29,6 +29,12 @@
    "name": "Telegram approvals",
    "max_age_h": 4,
    "recover": true
+  },
+  {
+   "file": "narrated.yml",
+   "name": "Narrated videos",
+   "max_age_h": 30,
+   "recover": false
   }
  ],
  "jobs": {

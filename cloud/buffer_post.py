@@ -54,8 +54,23 @@ def gql(query, variables=None):
     return body["data"]
 
 
-def channels():
-    """{platform: channel id} for the connected YouTube and TikTok channels."""
+CHANNELS = P.ROOT / "db" / "buffer_channels.json"
+
+
+def channels(now=None):
+    """{platform: channel id} for the connected channels. Kept for a day: Buffer counts every request (about 1,000 per
+    channel in 30 days) and asking each hour used half of that. A missing platform is asked for again every 6 hours."""
+    now = now or dt.datetime.now(UTC)
+    kept = P.load(CHANNELS, {})
+    age = now - P.when(kept["at"]) if kept.get("at") else dt.timedelta(days=9)
+    if kept.get("found") and dt.timedelta(0) <= age < dt.timedelta(hours=24 if set(P.PLATFORMS) <= set(kept["found"]) else 6):
+        return kept["found"]
+    found = read_channels()
+    P.save(CHANNELS, {"at": now.isoformat(timespec="seconds"), "found": found})
+    return found
+
+
+def read_channels():
     found = {}
     for org in gql("query { account { organizations { id } } }")["account"]["organizations"]:
         data = gql("query { channels(input: { organizationId: %s }) { id name service isDisconnected } }" % json.dumps(org["id"]))
@@ -67,7 +82,7 @@ def channels():
 
 
 def baked(item, platform):
-    return ((item.get("music") or {}).get(platform) or {}).get("mode") == "mixed into file"
+    return (P.music_of(item, platform) or {}).get("mode") == "mixed into file"
 
 
 def eligible(item, platform, done, now):
@@ -91,6 +106,8 @@ def post_input(item, platform, channel):
             "assets": [{"video": {"url": pack["video_url"]}}]}
     if platform == "youtube":
         data["metadata"] = {"youtube": {"title": pack["title"][:100], "categoryId": "20", "madeForKids": False}}
+    if platform == "instagram":  # developers.buffer.com, InstagramPostMetadataInput: both fields are required
+        data["metadata"] = {"instagram": {"type": "reel", "shouldShareToFeed": True}}
     return data
 
 
@@ -191,7 +208,7 @@ def post_status(post_id):
 
 def is_public(platform, link):
     """Asks the platform itself, without signing in, whether the page can be seen."""
-    if not str(link or "").startswith("https://"):
+    if not str(link or "").startswith("https://") or platform == "instagram":
         return False
     base = "https://www.youtube.com/oembed" if platform == "youtube" else "https://www.tiktok.com/oembed"
     try:
@@ -234,7 +251,8 @@ def verify(now):
                 continue
             post = post_status(item[f"{p}_buffer_id"])
             state = str(post.get("status", "")).lower()
-            if state == "sent" and not is_public(p, post.get("externalLink")):
+            if state == "sent" and not (is_public(p, post.get("externalLink")) or (
+                    p == "instagram" and str(post.get("externalLink") or "").startswith("https://"))):  # Instagram has no public check
                 if p in P.cfg().get("platform_sound", []) and not item.get(f"{p}_phone"):
                     items = P.load(P.MANIFEST, [])  # Buffer only reminded the owner's phone: the owner publishes by hand
                     next(i for i in items if i["id"] == item["id"])[f"{p}_phone"] = post.get("sentAt") or now.isoformat(timespec="seconds")
@@ -278,7 +296,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("cmd", choices=["check", "run"])
     a = ap.parse_args()
-    print(channels() if a.cmd == "check" else run())
+    print(read_channels() if a.cmd == "check" else run())
 
 
 if __name__ == "__main__":

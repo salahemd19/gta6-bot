@@ -89,11 +89,11 @@ def candidates():
 
 
 def made_today():
-    """Raw videos created today (Paris day) that were not rejected or retired."""
+    """Raw and narrated videos created today (Paris day) that were not rejected or retired."""
     day = now().astimezone(P.tz()).date()
-    return sum(1 for i in P.load(P.MANIFEST, []) if i.get("type") == "raw" and (t := P.when(i.get("created")))
+    return sum(1 for i in P.load(P.MANIFEST, []) if i.get("type") in ("raw", "narrated") and (t := P.when(i.get("created")))
                and t.astimezone(P.tz()).date() == day
-               and not all(str(i.get(p, "")).startswith(("rejected", "retired", "deleted")) for p in P.PLATFORMS))
+               and not all(str(i[p]).startswith(("rejected", "retired", "deleted")) for p in P.PLATFORMS if i.get(p)))
 
 
 def reject_clip(cid, meta_id, why):
@@ -130,7 +130,7 @@ def job_produce(limit=None, keep_going=False, dry=False):
     # (posted, queued or just produced) goes first, so no pillar takes over the channel
     seen, waiting = {}, {}
     for i in P.load(P.MANIFEST, []):  # only videos that went out or are waiting: rejected/retired ones do not count
-        st = [str(i.get(p, "")) for p in P.PLATFORMS]
+        st = [str(i[p]) for p in P.PLATFORMS if i.get(p)]
         if all(x.startswith(("rejected", "retired", "deleted")) for x in st):
             continue
         # owner, 7 Dec: the pillar count restarts with the raw style; older formats no longer pause or balance anything
