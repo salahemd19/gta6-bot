@@ -18,6 +18,7 @@ from pathlib import Path
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import longform_answers as LF  # noqa: E402
 import publisher as P  # noqa: E402
 import safety  # noqa: E402
 
@@ -236,6 +237,10 @@ def handle(update):
             if not issue.isdigit():
                 return None
             answer = confirm_published(int(issue), letter)
+        elif action == "lf":  # a long video: the answer goes to the Long-Form Studio
+            answer = LF.answer(number)
+            if not answer:
+                return None
         elif action not in ("ok", "no") or not number.isdigit():
             return None
         else:
@@ -257,6 +262,8 @@ def handle(update):
         return None
     if words[0] in ("ok", "non") and len(words) == 2 and words[1].isdigit():
         answer = decide(int(words[1]), words[0] == "ok")
+    elif words[0] in ("ok", "non") and len(words) == 2 and LF.parse(f"ok:{words[1]}:"):
+        answer = LF.answer(f"{'ok' if words[0] == 'ok' else 'no'}:{words[1]}:")
     elif words[0] == "forcer" and len(words) == 2 and words[1].isdigit():
         try:
             safety.override(int(words[1]), "accepté par le propriétaire sur Telegram")

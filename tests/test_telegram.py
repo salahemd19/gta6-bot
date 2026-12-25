@@ -66,6 +66,19 @@ class Bot(unittest.TestCase):
         self.assertEqual(self.item()["youtube"], "awaiting approval")
         self.assertFalse(T.OVERRIDES.exists())
 
+    def test_long_video_answers_go_to_the_long_form_studio(self):
+        got, old = [], T.LF.dispatch
+        self.addCleanup(lambda: setattr(T.LF, "dispatch", old))
+        T.LF.dispatch = got.append
+        T.handle(self.press("lf:ok:lf012:0123456789ab"))
+        T.handle(self.press("lf:no:lf013:0123456789ab"))
+        T.handle({"update_id": 3, "message": {"chat": {"id": int(OWNER)}, "text": "OK lf014"}})
+        self.assertEqual(got, [{"id": "lf012", "yes": True, "version": "0123456789ab"}, {"id": "lf013", "yes": False, "version": "0123456789ab"},
+                               {"id": "lf014", "yes": True, "version": ""}])
+        for data, who in (("lf:ok:lf012:0123456789ab", "999"), ("lf:ok:lf012;x:0123456789ab", OWNER), ("lf:maybe:lf012:", OWNER)):
+            self.assertIsNone(T.handle(self.press(data, who=who)))
+        self.assertEqual((len(got), self.labels, self.item()["youtube"]), (3, [], "awaiting approval"))
+
     def test_failed_decision_stays_unconfirmed(self):
         def broken(issue, approve):
             raise RuntimeError("github down")

@@ -1,0 +1,33 @@
+name: longform-answer
+# The owner pressed a button under a long video on Telegram (sent on by telegram-approvals). Runs the Long-Form Studio's own code, on its branch.
+# Yes: that exact version goes to YouTube as PRIVATE. No: it is recorded as rejected. Nothing becomes public.
+on:
+  repository_dispatch:
+    types: [longform-answer]
+permissions:
+  contents: write
+concurrency:
+  group: longform-upload
+jobs:
+  answer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: longform-cloud
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests pillow numpy tzdata
+      - name: Apply the answer
+        env:
+          PYTHONUTF8: "1"
+          GH_TOKEN: ${{ github.token }}
+          LONGFORM_ANSWER: ${{ toJSON(github.event.client_payload) }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python cloudrun/upload.py
