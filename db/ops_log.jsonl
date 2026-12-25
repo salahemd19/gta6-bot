@@ -1649,3 +1649,13 @@
 {"at": "2026-12-25T19:31:36+00:00", "job": "monitor", "result": "ok", "detail": "12 checks; alerts: ['vidéo 88 tiktok : non publiée à 24h', 'vidéo 93 instagram : non publiée à 3h']; unexpected state changes: 0"}
 {"at": "2026-12-25T19:31:36+00:00", "job": "produce", "result": "ok", "detail": "automatic approval: the daily job makes the videos (ops.yml daily cron)"}
 {"at": "2026-12-25T19:31:41+00:00", "job": "notify", "result": "error", "detail": "Telegram sendMessage: ConnectionError"}
+{"at": "2026-12-25T21:04:03+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-12-25T21:07:40+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
+{"at": "2026-12-25T21:07:40+00:00", "job": "calendar", "result": "ok", "detail": "youtube 1/4 today | tiktok 1/4 today | instagram 1/4 today"}
+{"at": "2026-12-25T21:07:40+00:00", "job": "post_youtube", "result": "ok", "detail": "nothing to upload"}
+{"at": "2026-12-25T21:07:40+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled nothing; confirmed nothing"}
+{"at": "2026-12-25T21:07:40+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
+{"at": "2026-12-25T21:07:43+00:00", "job": "analytics_collect", "result": "ok", "detail": "34 YouTube readings; 76 new retention readings"}
+{"at": "2026-12-25T21:07:45+00:00", "job": "social_stats", "result": "ok", "detail": "TikTok: 24 readings, confirmed public: none new"}
+{"at": "2026-12-25T21:07:46+00:00", "job": "analytics_report", "result": "ok", "detail": "youtube: 190 videos, 66 with 24 h; tiktok: 62 videos, 12 with 24 h; instagram: 18 videos, 3 with 24 h"}
+{"at": "2026-12-25T21:07:47+00:00", "job": "monitor", "result": "ok", "detail": "4 checks; alerts: none; unexpected state changes: 0"}
