@@ -2,8 +2,8 @@
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 2,
-  "previous_24h": 17,
-  "news_24h": 13,
+  "previous_24h": 11,
+  "news_24h": 12,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
@@ -14,62 +14,68 @@
     "url": "https://kick.com/ssparkon"
    }
   ],
-  "trend": 0.17
+  "trend": 0.25
  },
  "races": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 0,
+  "last_24h": 1,
   "previous_24h": 4,
   "news_24h": 2,
-  "examples": [],
-  "trend": 0.2
+  "examples": [
+   {
+    "title": "Course qui fini mal",
+    "url": "https://www.twitch.tv/attachingboy/clip/PoorCrepuscularSowAsianGlow-FPUx4A3FLgU6W_f4"
+   }
+  ],
+  "trend": 0.4
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
   "last_24h": 3,
-  "previous_24h": 15,
-  "news_24h": 2,
+  "previous_24h": 13,
+  "news_24h": 3,
   "examples": [
-   {
-    "title": "EL COCHE ES UNA LOCURA",
-    "url": "https://www.twitch.tv/carola/clip/FairAwkwardAsteriskGingerPower-bxrY1ifGCLjXEXSz"
-   },
    {
     "title": "Bike Date",
     "url": "https://www.twitch.tv/assistmedoom/clip/FaintMoralFalconUWot-RdI1P69qgMnjI83D"
    },
    {
-    "title": "EL COCHE ES UNA LOCURA",
-    "url": "https://www.twitch.tv/carola/clip/FairAwkwardAsteriskGingerPower-bxrY1ifGCLjXEXSz"
+    "title": "les voitures ca vole ? 🌚🤣",
+    "url": "https://www.twitch.tv/mrlev12/clip/TangentialRockyChinchillaCharlieBitMe-Ci4O5LnvBdRgUymE"
+   },
+   {
+    "title": "Bike Date",
+    "url": "https://www.twitch.tv/assistmedoom/clip/FaintMoralFalconUWot-RdI1P69qgMnjI83D"
    }
   ],
-  "trend": 0.25
+  "trend": 0.29
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
-  "last_24h": 0,
-  "previous_24h": 9,
+  "last_24h": 2,
+  "previous_24h": 7,
   "news_24h": 2,
-  "examples": [],
-  "trend": 0.1
+  "examples": [
+   {
+    "title": "Can I Finish GTA before Christmas? 🎄 |  $50 WHEEL SPINS 35 OFF GIFTED SUBS 🎁",
+    "url": "https://www.twitch.tv/grrrcedes/clip/RamshackleSmokyDootDatBoi-DsqIaT1PzFXyNOlG"
+   },
+   {
+    "title": "✅ MERRY CHRISTMAS  |  60FPS + DLSS5  |  CHAPTER 3  |  !ChallengeMerp !Blerp",
+    "url": "https://kick.com/merptv"
+   }
+  ],
+  "trend": 0.38
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 18,
-  "previous_24h": 42,
+  "last_24h": 20,
+  "previous_24h": 39,
   "news_24h": 0,
   "examples": [
    {
     "title": "These crash cams are funny",
     "url": "https://kick.com/levelup-ruben/clips/clip_01M8C2Q4CWYQPMQJ4ZW2ZHPP2R"
-   },
-   {
-    "title": "GTA funny moments",
-    "url": "https://www.twitch.tv/curly/clip/ClumsyTardyScorpionResidentSleeper-Ax_a5_rU0XUEnIQt"
-   },
-   {
-    "title": "weight reduction fails",
-    "url": "https://www.twitch.tv/ar12gaming/clip/LivelyHotAntelopeAMPEnergy-IJe3pLjwZOifPDDD"
    },
    {
     "title": "bahaha",
@@ -78,44 +84,52 @@
    {
     "title": "merry hogmas shack lol",
     "url": "https://www.twitch.tv/chrismelberger/clip/PiercingOutstandingButterJonCarnage-AvNsCnvI3SZnJIwQ"
+   },
+   {
+    "title": "LOL",
+    "url": "https://www.twitch.tv/joshseki/clip/SeductiveAntsyAntelopeShadyLulu-m88tyA2bvMBF2L-b"
+   },
+   {
+    "title": "lol",
+    "url": "https://www.twitch.tv/mistressmayhemmm/clip/GloriousKnottyCougarCharlieBitMe-u63DVlAxtB7EpMOo"
    }
   ],
-  "trend": 0.44
+  "trend": 0.53
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 8,
-  "previous_24h": 12,
+  "last_24h": 5,
+  "previous_24h": 15,
   "news_24h": 1,
   "examples": [
-   {
-    "title": "Crazy Talk claims another victim",
-    "url": "https://www.twitch.tv/patstaresat/clip/ImportantEndearingDinosaurKeyboardCat-WdetaYtrULV4vSI8"
-   },
    {
     "title": "⭐ MERRY CHRISTMAS EVE ⭐ CHATTING ⭐ REACTING ⭐ TECHNOLOGICALLY EVOLVING ⭐ GAMING ⭐ WINNING ⭐ LEARNING ⭐",
     "url": "https://www.twitch.tv/misterarther/clip/FaintOutstandingRutabagaArgieB8--OUiOx_yI6VTLujW"
    },
    {
-    "title": "🔴 GTA 6 LIVE 🔥 INSANE GAMEPLAY | Exploring Vice City 🌴 | No Commentary",
-    "url": "https://kick.com/mdazad9888"
+    "title": "XMAS EVE - GAMES - REACTS - BANS ENFORCED",
+    "url": "https://www.twitch.tv/lowtiergod/clip/PoliteMagnificentDiamondYouWHY-dq3e2Hv0hB4POFyV"
    },
    {
-    "title": "Crazy Talk claims another victim",
-    "url": "https://www.twitch.tv/patstaresat/clip/ImportantEndearingDinosaurKeyboardCat-WdetaYtrULV4vSI8"
+    "title": "Daaaaamn...Thats Crazy! How He Gonna die tho?",
+    "url": "https://www.twitch.tv/stefjustkilledu/clip/TubularBadMulePMSTwin-9BbTDmtQo5spefOm"
+   },
+   {
+    "title": "FELIZ NATAL  ▪︎ !react !amazon !social",
+    "url": "https://kick.com/sinxplays"
    },
    {
     "title": "⭐ MERRY CHRISTMAS EVE ⭐ CHATTING ⭐ REACTING ⭐ TECHNOLOGICALLY EVOLVING ⭐ GAMING ⭐ WINNING ⭐ LEARNING ⭐",
-    "url": "https://kick.com/misterarther"
+    "url": "https://www.twitch.tv/misterarther/clip/FaintOutstandingRutabagaArgieB8--OUiOx_yI6VTLujW"
    }
   ],
-  "trend": 0.69
+  "trend": 0.38
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
   "last_24h": 3,
   "previous_24h": 6,
-  "news_24h": 2,
+  "news_24h": 1,
   "examples": [
    {
     "title": "los NPC de GTA 6 te tienden trampas. ",
@@ -135,7 +149,7 @@
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
   "last_24h": 1,
-  "previous_24h": 13,
+  "previous_24h": 7,
   "news_24h": 3,
   "examples": [
    {
@@ -143,12 +157,12 @@
     "url": "https://kick.com/petrmich99"
    }
   ],
-  "trend": 0.14
+  "trend": 0.25
  },
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 3,
-  "previous_24h": 17,
+  "last_24h": 5,
+  "previous_24h": 13,
   "news_24h": 0,
   "examples": [
    {
@@ -160,25 +174,38 @@
     "url": "https://www.twitch.tv/yebshow/clip/TsundereOpenPeachPoooound-piaFMQHC1P9Jfl9m"
    },
    {
-    "title": "🎅 GTA 6 CHRISTMAS CHAOS 🎄 | Santa Is Not Behaving! 🇺🇸🇩🇪",
-    "url": "https://kick.com/timmeycrew"
+    "title": "Not a crash but Renn nearly did",
+    "url": "https://www.twitch.tv/renn/clip/GloriousRichSardinePJSalt-137PigvuA-Z0636g"
+   },
+   {
+    "title": "GTA 6 Koragi JUMPSCARE!!",
+    "url": "https://www.twitch.tv/koragi_ch/clip/EncouragingShortWallabyPunchTrees-8OoNg3jIkDS9s0s_"
+   },
+   {
+    "title": "Not a crash but Renn nearly did",
+    "url": "https://www.twitch.tv/renn/clip/GloriousRichSardinePJSalt-137PigvuA-Z0636g"
    }
   ],
-  "trend": 0.22
+  "trend": 0.43
  },
  "english_vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 0,
-  "previous_24h": 6,
+  "last_24h": 1,
+  "previous_24h": 4,
   "news_24h": 0,
-  "examples": [],
-  "trend": 0.14
+  "examples": [
+   {
+    "title": "motorcycles are dangerous",
+    "url": "https://www.twitch.tv/ghouly/clip/ColdFantasticLionMcaT-OGSofFClzJbQ7E58"
+   }
+  ],
+  "trend": 0.4
  },
  "english_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 2,
-  "previous_24h": 15,
-  "news_24h": 14,
+  "previous_24h": 11,
+  "news_24h": 12,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
@@ -189,13 +216,13 @@
     "url": "https://kick.com/ssparkon"
    }
   ],
-  "trend": 0.19
+  "trend": 0.25
  },
  "english_life": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 2,
+  "last_24h": 3,
   "previous_24h": 1,
-  "news_24h": 2,
+  "news_24h": 1,
   "examples": [
    {
     "title": "Feliz navidad inmundo animal y feliz año nuevo",
@@ -204,8 +231,12 @@
    {
     "title": "Feliz navidad inmundo animal y feliz año nuevo",
     "url": "https://kick.com/epichitsdc"
+   },
+   {
+    "title": "Massive jiggle physics",
+    "url": "https://www.twitch.tv/aryssa614/clip/CovertSaltyRuffNerfBlueBlaster-tjc8HPVxtPwr9X0g"
    }
   ],
-  "trend": 1.5
+  "trend": 2.0
  }
 }
