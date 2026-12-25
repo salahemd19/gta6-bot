@@ -18609,5 +18609,151 @@
   "verdict": "reject",
   "reason": "Conduite sans incident.",
   "by": "Cloud Claude review 2026-12-24"
+ },
+ "VCI-8a822ac4f0": {
+  "verdict": "reject",
+  "reason": "Conduite en ville sans incident, aucun événement.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-1fac27dd31": {
+  "verdict": "reject",
+  "reason": "Cinématique d'histoire.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-77ca13b23a": {
+  "verdict": "reject",
+  "reason": "Sombre, explosion d'hélico morcelée par un menu de pause, pas de moment continu.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-7ef604f30a": {
+  "verdict": "reject",
+  "reason": "Camion de pompiers qui roule, aucun payoff clair.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-1efb1a3f33": {
+  "verdict": "reject",
+  "reason": "Avion qui vole puis écran de mort, coupure dans la fenêtre; moins de 8.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-bd94ec78a4": {
+  "verdict": "reject",
+  "reason": "Voiture qui renverse un piéton, violence sur personne, pas de payoff clair.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-1e04bfa25f": {
+  "verdict": "reject",
+  "reason": "Moto de nuit, sombre, rien de lisible.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-bb4653f1c0": {
+  "verdict": "reject",
+  "reason": "Chute de moto contre une voiture mais coupure de caméra et violence sur personne; moins de 8.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-4c5d297b40": {
+  "verdict": "reject",
+  "reason": "Fusillade, armes et violence, scène d'histoire.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-015d542a2b": {
+  "verdict": "reject",
+  "reason": "Nuit sombre, rien d'identifiable.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-64e1cfe7b7": {
+  "verdict": "reject",
+  "reason": "Moto sur parking puis facecam plein écran, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-ad0e80c453": {
+  "verdict": "reject",
+  "reason": "Piéton percuté par un camion, violence sur personne; événement peu lisible.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-e1f379a465": {
+  "verdict": "reject",
+  "reason": "Parapente sans événement, sombre.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-5c5c96fb4e": {
+  "verdict": "reject",
+  "reason": "Moto en ville sans incident.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-1c9f10fc65": {
+  "verdict": "reject",
+  "reason": "Chute de moto mineure, pas de payoff; moins de 8.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-2715e3f908": {
+  "verdict": "reject",
+  "reason": "Camion qui roule, aucun accident visible.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-383c15a5e2": {
+  "verdict": "reject",
+  "reason": "Stations-service de nuit, sombre et pas d'événement clair.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-14544e232a": {
+  "verdict": "reject",
+  "reason": "Dispute de rue, pas de payoff visuel clair.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-c1674a798c": {
+  "verdict": "reject",
+  "reason": "Moto de nuit, sombre, rien de lisible.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-331f52781f": {
+  "verdict": "reject",
+  "reason": "Clip de 7 s seulement, moins de 8 s de fenêtre.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-33eab5ac68": {
+  "verdict": "reject",
+  "reason": "Petit accrochage entre deux voitures, événement minime; moins de 8.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-6f498574f3": {
+  "verdict": "reject",
+  "reason": "Conduite de nuit puis carte, pas de moment continu.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-f6306b3bbb": {
+  "verdict": "reject",
+  "reason": "Générique de fin et facecam, pas de gameplay.",
+  "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-b39260b05c": {
+  "verdict": "keep",
+  "action_fr": "Une berline noire roule sur une route de campagne quand deux voitures se percutent et l'une se retourne.",
+  "hooks_fr": [
+   "LA BERLINE NOIRE A FAIT QUOI ?",
+   "QUI A TOUCHÉ L'AUTRE SUR CETTE ROUTE ?",
+   "LE CAMPING-CAR A VU QUOI SUR LA ROUTE ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   15.5,
+   23.5
+  ],
+  "clean": false,
+  "captions": true,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 20.5,
+  "title_fr": "Un carambolage retourne une voiture sur la route",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-25"
  }
 }

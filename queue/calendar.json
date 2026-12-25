@@ -1,73 +1,11 @@
 {
- "generated": "2026-12-24T23:53+00:00",
+ "generated": "2026-12-25T01:25+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
   "youtube": {
    "days": [
     {
-     "date": "2026-12-24",
-     "cap": 4,
-     "slots": [
-      {
-       "local": "16:00",
-       "utc": "2026-12-24T16:00+00:00",
-       "window": "fixed",
-       "id": "vci-20261224-110013",
-       "status": "posted",
-       "title": "GTA 6 Gameplay FR – Cascade en quad qui finit en vol plané [60FPS]"
-      },
-      {
-       "local": "16:50",
-       "utc": "2026-12-24T16:50+00:00",
-       "window": "fixed",
-       "id": "vci-20261224-105803",
-       "status": "posted",
-       "title": "GTA 6 Gameplay FR – Une voiture bleue est percutée en pleine rue [60FPS]"
-      },
-      {
-       "local": "17:40",
-       "utc": "2026-12-24T17:40+00:00",
-       "window": "fixed",
-       "id": "vci-20261224-104852",
-       "status": "posted",
-       "title": "GTA 6 Gameplay FR – Un SUV blanc enchaîne les collisions en ville [60FPS]"
-      },
-      {
-       "local": "18:25",
-       "utc": "2026-12-24T18:25+00:00",
-       "window": "fixed",
-       "id": "vci-20261224-110126",
-       "status": "posted",
-       "title": "GTA 6 Gameplay FR – Une voiture orange se retourne dans le trafic de nuit [60FPS]"
-      },
-      {
-       "local": "19:45",
-       "utc": "2026-12-24T19:45+00:00",
-       "window": "fixed",
-       "id": "vci-20261224-111846",
-       "status": "posted",
-       "title": "GTA 6 Gameplay FR – Une voiture roule sur le flanc sur l'autoroute [60FPS]"
-      },
-      {
-       "local": "20:35",
-       "utc": "2026-12-24T20:35+00:00",
-       "window": "fixed",
-       "id": "vci-20261224-112042",
-       "status": "posted",
-       "title": "GTA 6 Gameplay FR – Une voiture percute une glissière et se retourne [60FPS]"
-      },
-      {
-       "local": "21:25",
-       "utc": "2026-12-24T21:25+00:00",
-       "window": "fixed",
-       "id": "vci-20261224-105203",
-       "status": "posted",
-       "title": "GTA 6 Gameplay FR – Une Corvette jaune défonce des barils de chantier [60FPS]"
-      }
-     ]
-    },
-    {
      "date": "2026-12-25",
      "cap": 4,
      "slots": [
@@ -142,126 +80,54 @@
        "title": null
       }
      ]
+    },
+    {
+     "date": "2026-12-27",
+     "cap": 4,
+     "slots": [
+      {
+       "local": "12:45",
+       "utc": "2026-12-27T12:45+00:00",
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "16:30",
+       "utc": "2026-12-27T16:30+00:00",
+       "window": "afternoon",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "19:20",
+       "utc": "2026-12-27T19:20+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "21:05",
+       "utc": "2026-12-27T21:05+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      }
+     ]
     }
    ],
    "target": 28,
    "cap": 4,
-   "filled_today": 7,
-   "empty_next_days": 8
+   "filled_today": 0,
+   "empty_next_days": 12
   },
   "tiktok": {
    "days": [
     {
-     "date": "2026-12-24",
-     "cap": 4,
-     "slots": [
-      {
-       "local": "11:40",
-       "utc": "2026-12-24T11:40+00:00",
-       "window": "fixed",
-       "id": "vci-20261223-rails",
-       "status": "posted",
-       "title": "GTA 6 Gameplay FR – Une voiture tombe d'un pont levant dans l'eau [60FPS]"
-      },
-      {
-       "local": "12:25",
-       "utc": "2026-12-24T12:25+00:00",
-       "window": "fixed",
-       "id": "vci-20261223-trains",
-       "status": "posted",
-       "title": "GTA 6 Gameplay FR – Une voiture est écrasée par un train sur les rails [60FPS]"
-      },
-      {
-       "local": "14:00",
-       "utc": "2026-12-24T14:00+00:00",
-       "window": "fixed",
-       "id": "vci-20261223-rampe",
-       "status": "posted",
-       "title": "GTA 6 Gameplay FR – Une voiture se retourne après une rampe [60FPS]"
-      },
-      {
-       "local": "14:45",
-       "utc": "2026-12-24T14:45+00:00",
-       "window": "fixed",
-       "id": "vci-20261223-police",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Une voiture en fuite prend feu et explose"
-      },
-      {
-       "local": "15:30",
-       "utc": "2026-12-24T15:30+00:00",
-       "window": "fixed",
-       "id": "vci-20261223-pneu",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Une décapotable atterrit sur un toit avec un pneu géant [60FPS]"
-      },
-      {
-       "local": "16:15",
-       "utc": "2026-12-24T16:15+00:00",
-       "window": "fixed",
-       "id": "vci-20261223-jetski",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Un jet-ski percute un yacht en pleine mer [60FPS]"
-      },
-      {
-       "local": "17:00",
-       "utc": "2026-12-24T17:00+00:00",
-       "window": "fixed",
-       "id": "vci-20261224-110013",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Cascade en quad qui finit en vol plané [60FPS]"
-      },
-      {
-       "local": "17:45",
-       "utc": "2026-12-24T17:45+00:00",
-       "window": "fixed",
-       "id": "vci-20261224-105803",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Une voiture bleue est percutée en pleine rue [60FPS]"
-      },
-      {
-       "local": "18:30",
-       "utc": "2026-12-24T18:30+00:00",
-       "window": "fixed",
-       "id": "vci-20261224-104852",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Un SUV blanc enchaîne les collisions en ville [60FPS]"
-      },
-      {
-       "local": "19:15",
-       "utc": "2026-12-24T19:15+00:00",
-       "window": "fixed",
-       "id": "vci-20261224-110126",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Une voiture orange se retourne dans le trafic de nuit [60FPS]"
-      },
-      {
-       "local": "20:00",
-       "utc": "2026-12-24T20:00+00:00",
-       "window": "fixed",
-       "id": "vci-20261224-111846",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Une voiture roule sur le flanc sur l'autoroute [60FPS]"
-      },
-      {
-       "local": "20:45",
-       "utc": "2026-12-24T20:45+00:00",
-       "window": "fixed",
-       "id": "vci-20261224-112042",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Une voiture percute une glissière et se retourne [60FPS]"
-      },
-      {
-       "local": "21:30",
-       "utc": "2026-12-24T21:30+00:00",
-       "window": "fixed",
-       "id": "vci-20261224-105203",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Une Corvette jaune défonce des barils de chantier [60FPS]"
-      }
-     ]
-    },
-    {
      "date": "2026-12-25",
      "cap": 4,
      "slots": [
@@ -336,12 +202,50 @@
        "title": null
       }
      ]
+    },
+    {
+     "date": "2026-12-27",
+     "cap": 4,
+     "slots": [
+      {
+       "local": "12:45",
+       "utc": "2026-12-27T12:45+00:00",
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "16:30",
+       "utc": "2026-12-27T16:30+00:00",
+       "window": "afternoon",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "19:20",
+       "utc": "2026-12-27T19:20+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "21:05",
+       "utc": "2026-12-27T21:05+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      }
+     ]
     }
    ],
    "target": 28,
    "cap": 4,
-   "filled_today": 13,
-   "empty_next_days": 8
+   "filled_today": 0,
+   "empty_next_days": 12
   }
  },
  "blocked": [
