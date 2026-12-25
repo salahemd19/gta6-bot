@@ -229,7 +229,12 @@ def job_analytics_collect():
         extra = analytics.collect_youtube_analytics()
     except Exception as e:  # noqa: BLE001 - retention is a bonus; never break the job
         extra = f"retention unavailable: {str(e)[:100]}"
-    return f"{n} YouTube readings; {extra} (TikTok needs a CSV import)"
+    return f"{n} YouTube readings; {extra}"
+
+
+def job_social_stats():
+    import social_stats
+    return social_stats.collect()
 
 
 def job_analytics_report():
@@ -281,7 +286,7 @@ def job_produce_hourly():
 
 JOBS = {"approvals": job_approvals, "reviews": job_reviews, "calendar": job_calendar,
         "post_youtube": job_post_youtube, "post_buffer": job_post_buffer, "verify_youtube": job_verify_youtube,
-        "analytics_collect": job_analytics_collect, "analytics_report": job_analytics_report,
+        "analytics_collect": job_analytics_collect, "social_stats": job_social_stats, "analytics_report": job_analytics_report,
         "music_trends": job_music_trends, "monitor": job_monitor, "produce": job_produce_hourly,
         "daily": job_daily}  # last: rendering is slow and must never hold back approvals or posting
 
@@ -353,12 +358,8 @@ def alerts(state):
     items = P.load(P.MANIFEST, [])
     out += [f"Publishing failed: {i['id']} on {p}" for i in items for p in P.PLATFORMS if str(i.get(p, "")).startswith("failed:")]
     out += [f"Not confirmed public: {i} on {p}" for i, p in P.unconfirmed(items)]
-    views = {}
-    for r in P.lines(analytics.METRICS):
-        views[(r["platform"], r["key"])] = r
-    out += [f"Public for over 24 h with {r['views']:.0f} view(s): {r['key']} ({p})" for (p, _), r in views.items()
-            if r["views"] <= 1 and r.get("published_at") and r.get("source") == "youtube_api"
-            and 24 <= (now() - analytics.parse(r["published_at"])).total_seconds() / 3600 <= 96]
+    import social_stats
+    out += social_stats.low_view_alerts(P.lines(analytics.METRICS), now())
     import monitor
     out += monitor.open_alerts()
     out += [f"Upload without an answer, check before sending again: {i['id']} on {p}" for i in items for p in P.PLATFORMS

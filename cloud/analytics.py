@@ -51,9 +51,15 @@ def ZONE():
 
 
 def store(rows):
-    have = {(r["platform"], r["key"], r["at"]) for r in P.lines(METRICS)}
+    old = P.lines(METRICS)
+    have = {(r["platform"], r["key"], r["at"]) for r in old}
+    last = {(r["platform"], r["key"], r.get("source")): r.get("views") for r in old}
     n = 0
     for r in rows:
+        # a video older than 9 days whose views did not move adds nothing (the 7 d checkpoint is behind it)
+        if (r.get("published_at") and r.get("source") != "csv" and last.get((r["platform"], r["key"], r.get("source"))) == r.get("views")
+                and (parse(r["at"]) - parse(r["published_at"])).days > 9):
+            continue
         if (r["platform"], r["key"], r["at"]) not in have:
             P.append(METRICS, r)
             have.add((r["platform"], r["key"], r["at"]))
