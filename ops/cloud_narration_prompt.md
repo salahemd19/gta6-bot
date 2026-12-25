@@ -14,7 +14,7 @@ You never publish, approve, upload, label issues, or change anything else.
    the footage settles), ASTUCE (a trick the footage shows working), HISTOIRE (what happens to this player, told with a
    twist). Never take a subject from "already_told", nor one that repeats "recent_titles". "best_so_far" shows what worked.
    When nobody has a real discovery, write a HISTOIRE from a clip with a clear event and payoff.
-   Write "wanted" videos, plus one spare if a third subject is good. Fewer is fine. Zero is better than a weak or doubtful one.
+   Write "wanted" videos, plus up to two spares on other clips if they are as good: about one in three fails the checks. Fewer is fine. Zero is better than a weak or doubtful one.
 4. TRUTH. Every line has a "basis":
    - "frames": the viewer sees it in the shot you put under that line. You saw it in the sheet yourself.
    - a number: the index in "facts" of something you researched. Use WebSearch, and open the pages. A fact needs two links
