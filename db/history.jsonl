@@ -100256,3 +100256,7 @@
 {"at": "2026-12-24T23:27:11+00:00", "id": "VCI-ddde758b31", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
 {"at": "2026-12-24T23:27:11+00:00", "id": "VCI-7649cd31c2", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
 {"at": "2026-12-24T23:27:11+00:00", "id": "VCI-6365540dc4", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
+{"at": "2026-12-25T00:12:33+00:00", "id": "VCI-71ad1d08aa", "by": "pipeline", "changes": {"created": [null, "https://kick.com/erlizzy/clips/clip_01M89XSK8AX29D1QY70DCKVF41"]}, "note": ""}
+{"at": "2026-12-25T00:12:33+00:00", "id": "VCI-71ad1d08aa", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-25T00:12:33+00:00", "id": "VCI-dbc06399a6", "by": "pipeline", "changes": {"created": [null, "https://kick.com/erlizzy/clips/clip_01M88JWFFMQX789D9B0NSHND74"]}, "note": ""}
+{"at": "2026-12-25T00:12:33+00:00", "id": "VCI-dbc06399a6", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
