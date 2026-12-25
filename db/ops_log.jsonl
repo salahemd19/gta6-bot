@@ -1630,3 +1630,10 @@
 {"at": "2026-12-25T15:59:01+00:00", "job": "recovery", "result": "ok", "detail": "radar.yml was stale; started again"}
 {"at": "2026-12-25T15:59:04+00:00", "job": "recovery", "result": "ok", "detail": "post.yml was stale; started again"}
 {"at": "2026-12-25T16:30:49+00:00", "job": "daily", "result": "ok", "detail": "already 4 made today | youtube 1/4 today | tiktok 1/4 today | instagram 1/4 today"}
+{"at": "2026-12-25T16:39:26+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-12-25T16:42:23+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
+{"at": "2026-12-25T16:42:23+00:00", "job": "calendar", "result": "ok", "detail": "youtube 1/4 today | tiktok 1/4 today | instagram 1/4 today"}
+{"at": "2026-12-25T16:42:23+00:00", "job": "post_youtube", "result": "ok", "detail": "nothing to upload"}
+{"at": "2026-12-25T16:42:23+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled nothing; confirmed nothing"}
+{"at": "2026-12-25T16:42:23+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
+{"at": "2026-12-25T16:42:24+00:00", "job": "monitor", "result": "ok", "detail": "4 checks; alerts: none; unexpected state changes: 0"}
