@@ -186,7 +186,7 @@ def plan(days=3, dry=False, now=None):
     cal = {"generated": now.isoformat(timespec="minutes"), "level": conf["level"], "timezone": conf["timezone"],
            "platforms": {}, "blocked": [], "waiting_approval": [], "missed": []}
     for p in PLATFORMS:
-        cap = min(conf["levels"][p][conf["level"]], daily_cap(p) or 10**6)
+        full_cap = min(conf["levels"][p][conf["level"]], daily_cap(p) or 10**6)
         done = [i for i in items if kind(i.get(p)) in DONE]
         ready = []
         for i in items:
@@ -211,6 +211,8 @@ def plan(days=3, dry=False, now=None):
         placed, schedule = list(done), []
         for d in range(days):
             day = local_now.date() + dt.timedelta(days=d)
+            # posts made by hand that are not in the manifest (config "posted_outside") take a place too
+            cap = max(0, full_cap - int((conf.get("posted_outside") or {}).get(day.isoformat(), 0)))
             fixed = [(t.astimezone(local_now.tzinfo), i) for i in done if (t := when(i.get(p)))
                      and t.astimezone(local_now.tzinfo).date() == day]
             counts, previous, rows = {}, None, []
@@ -256,7 +258,7 @@ def plan(days=3, dry=False, now=None):
             i.pop(f"slot_{p}", None)
             cal["blocked"].append({"id": i["id"], "platform": p, "why": "no free slot or same footage already planned"})
         today = schedule[0]["slots"]
-        cal["platforms"][p] = {"days": schedule, "target": conf["targets"][p], "cap": cap,
+        cal["platforms"][p] = {"days": schedule, "target": conf["targets"][p], "cap": full_cap,
                                "filled_today": sum(r["status"] != "empty" for r in today),
                                "empty_next_days": sum(r["status"] == "empty" for s in schedule for r in s["slots"])}
     if not dry:
