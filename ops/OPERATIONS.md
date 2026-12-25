@@ -42,7 +42,7 @@ python cloud/publisher.py hold <id> "reason"      (release <id> to undo)
 Publishing is blocked for: no approval, unpublishable rights, unresolved authenticity, `factual_issue`, hold, same footage or title. Failed uploads retry 3 times; missed slots are logged and re-assigned. History: `db/publish_history.jsonl`. Errors: `db/publish_errors.jsonl`.
 
 ## Analytics
-YouTube readings come from the channel's own API token. TikTok and watch-time metrics need an export: `python cloud/analytics.py import file.csv --platform tiktok`. Checkpoints 1 h, 3 h, 24 h, 7 d. Recommendations need 20 videos with a 24 h reading and 5 per group; medians only; correlations, not causes. Score weights are not changed automatically. Not built: automatic discovery of new creators or topics from results, hook rewriting, pacing changes.
+YouTube readings come from the channel's own API token. TikTok views come from the public profile page (hourly) and Instagram views from Buffer (twice a day), both in `cloud/social_stats.py`; a public video still at 0 to 2 views after 6 h (Instagram 36 h) raises an alert on Telegram. TikTok watch time needs an export: `python cloud/analytics.py import file.csv --platform tiktok`. Checkpoints 1 h, 3 h, 24 h, 7 d. Recommendations need 20 videos with a 24 h reading and 5 per group; medians only; correlations, not causes. Score weights are not changed automatically. Not built: automatic discovery of new creators or topics from results, hook rewriting, pacing changes.
 
 ## Manual control
 ```
@@ -70,13 +70,12 @@ python cloud/ops.py run --job calendar
 - If the laptop sleeps, posting and footage review stop until it wakes.
 
 ## Remaining manual work
-0. **Renew the YouTube authorisation** and update the secret `YT_REFRESH_TOKEN` (until then, readings come from the laptop log).
-1. Footage review, approval (automatic QC since 23 Dec 2026), French narration and music: automatic, in the cloud.
-2. **Connect Instagram as a channel in Buffer**; until then Reels are scheduled by the laptop task.
-3. **Posting until about 28 Dec 2026** (Buffer request limit): the laptop task `gta6-daily-7-posts`, runbook `ops/daily_posting.md`. Pause it once Buffer posts all three platforms.
+1. **Renew the Buffer key** every 30 days (alert 5 days before; `buffer_key_expires` in `config/ops.json`).
+2. **Approve long videos.** Shorts need nothing: footage review, narration, music, QC and posting run in the cloud.
+3. The laptop posting task `gta6-daily-7-posts` is off since 25 Dec 2026; `ops/daily_posting.md` is the emergency runbook.
 4. **Writer network access**: its cloud environment blocks guide websites, so scripts only say what the footage shows.
 5. **Instagram warm-up** (follows, likes, comments): by hand from Chrome, no cloud route.
-6. **TikTok analytics** export and import.
+6. TikTok watch time and retention (views, likes and comments are automatic, job `social_stats`).
 7. Speech in other languages is not translated into French subtitles.
 8. The control centre page in Claude is a snapshot; it updates when republished.
 

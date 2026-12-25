@@ -37,7 +37,7 @@ class LowViews(unittest.TestCase):
 class Confirm(unittest.TestCase):
     def go(self, items, rows):
         with mock.patch.object(P, "load", return_value=items), mock.patch.object(P, "mark") as mark:
-            return S.confirm_tiktok(rows, NOW), mark
+            return S.confirm(rows, NOW, rows[0]["platform"]), mark
 
     def test_by_link_or_title(self):
         items = [{"id": "x", "title": "T", "tiktok": "scheduled 2026-12-25T09:00+00:00", "tiktok_url": "https://t/video/a"},
@@ -45,6 +45,11 @@ class Confirm(unittest.TestCase):
         done, mark = self.go(items, [row("a", 3, 5), row("b", 3, 5)])
         self.assertEqual(done, ["x", "y"])
         self.assertTrue(mark.call_args.kwargs["url"].endswith("/video/b"))
+
+    def test_reel(self):
+        items = [{"id": "x", "title": "Titre r", "instagram": "scheduled 2026-12-25T09:00+00:00"}]
+        done, mark = self.go(items, [row("r", 3, 5, "instagram", url="https://i/reel/r/")])
+        self.assertEqual((done, mark.call_args.kwargs["url"]), (["x"], "https://i/reel/r/"))
 
     def test_not_listed_or_not_due(self):
         items = [{"id": "x", "title": "T", "tiktok": "scheduled 2026-12-25T09:00+00:00", "tiktok_url": "https://t/video/zz"},

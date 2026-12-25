@@ -2,8 +2,8 @@
 
   python cloud/social_stats.py            show what each source gives, store nothing
 TikTok: the channel's own public profile page (yt-dlp, no sign-in), read every hour. A video listed there is public, so
-this also confirms the scheduled TikToks. Instagram: Buffer's post metrics, refreshed by Buffer once a day and only for
-Reels sent through Buffer. Buffer's TikTok numbers are the fallback when TikTok refuses the cloud machine.
+this also confirms the scheduled TikToks. Instagram: Buffer's post metrics, refreshed by Buffer once a day, for every
+Reel on the account. Buffer's TikTok numbers are the fallback when TikTok refuses the cloud machine.
 """
 import datetime as dt
 import json
@@ -37,21 +37,22 @@ def tiktok_rows(now, limit=40):
     return rows
 
 
-def confirm_tiktok(rows, now):
-    """Marks as posted the scheduled TikToks that the public profile shows."""
+def confirm(rows, now, platform="tiktok"):
+    """Marks as posted the scheduled videos that the platform lists: by link, else by title and time."""
     done = []
+    rows = [r for r in rows if r["platform"] == platform]
     listed = {r["key"]: r for r in rows}
     for i in P.load(P.MANIFEST, []):
-        t = P.when(i.get("tiktok"))
-        if P.kind(i.get("tiktok")) != "scheduled" or not t or t > now:
+        t, link = P.when(i.get(platform)), i.get(f"{platform}_url")
+        if P.kind(i.get(platform)) != "scheduled" or not t or t > now:
             continue
-        r = listed.get((i.get("tiktok_url") or "").rstrip("/").split("/")[-1])
-        if not r and not i.get("tiktok_url"):
+        r = listed.get((link or "").rstrip("/").split("/")[-1])
+        if not r and not link:
             name = A.norm(i.get("title", ""))[:60]
             r = next((x for x in rows if name and A.norm(x["title"]).startswith(name)
                       and abs((A.parse(x["published_at"]) - t).total_seconds()) < 3 * 3600), None)
         if r:
-            P.mark(i["id"], "tiktok", "posted", url=f"{PROFILE}/video/{r['key']}", at=t.isoformat(timespec="minutes"))
+            P.mark(i["id"], platform, "posted", url=r.get("url") or link or f"{PROFILE}/video/{r['key']}", at=t.isoformat(timespec="minutes"))
             done.append(i["id"])
     return done
 
@@ -72,7 +73,7 @@ def buffer_rows(now):
             if "views" in got:
                 rows.append({"platform": platform, "key": link.split("?")[0].rstrip("/").split("/")[-1],
                              "title": (n.get("text") or "").split("\n")[0][:120], "at": P.when(n["metricsUpdatedAt"]).isoformat(timespec="minutes"),
-                             "published_at": n.get("sentAt"), **got, "source": "buffer"})
+                             "published_at": n.get("sentAt"), **got, "url": link, "source": "buffer"})
     return rows
 
 
@@ -89,14 +90,15 @@ def collect(now=None):
     try:
         rows = tiktok_rows(now)
         tiktok = True
-        said.append(f"TikTok: {A.store(rows)} readings, confirmed public: {confirm_tiktok(rows, now) or 'none new'}")
+        said.append(f"TikTok: {A.store(rows)} readings, confirmed public: {confirm(rows, now) or 'none new'}")
     except Exception as e:  # noqa: BLE001 - yt-dlp raises many kinds; Buffer is tried before giving up
         error = f"TikTok profile: {str(e)[:150]}"
     if B.configured() and buffer_due(now):
         try:
             rows = buffer_rows(now)
             kept = [r for r in rows if r["platform"] == "instagram" or not tiktok]
-            said.append(f"Buffer: {A.store(kept)} readings ({sum(r['platform'] == 'instagram' for r in rows)} Reels)")
+            said.append(f"Buffer: {A.store(kept)} readings ({sum(r['platform'] == 'instagram' for r in rows)} Reels), "
+                        f"Reels confirmed: {confirm(rows, now, 'instagram') or 'none new'}")
             tiktok = tiktok or any(r["platform"] == "tiktok" for r in kept)
             P.save(BUFFER, {"at": now.isoformat(timespec="seconds"), "ok": True, "tiktok_fallback": bool(error and tiktok)})
         except Exception as e:  # noqa: BLE001
