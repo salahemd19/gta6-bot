@@ -20,14 +20,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 90
     strategy:
-      matrix: {shard: [0, 1, 2, 3, 4]}
+      matrix: {shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - name: The project (script, edit, texts) from the private storage
         run: |
-          ID=$(jq -r .id cloudrun/build.json); gh release download longform-private -p "${ID}_project.tgz" && tar xzf ${ID}_project.tgz
+          ID=$(jq -r .id cloudrun/build.json); test -f db/longform/projects/$ID/script.json || { gh release download longform-private -p "${ID}_project.tgz" && tar xzf ${ID}_project.tgz; }
       - name: Voice engine
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
@@ -42,7 +42,7 @@ jobs:
         run: |
           ID=$(jq -r .id cloudrun/build.json); D=db/longform/projects/$ID/r/vo; mkdir -p $D
           gh release download longform-private -p "${ID}_voice.tgz" && tar xzf ${ID}_voice.tgz || echo "first run"
-          python cloudrun/build.py voice ${{ matrix.shard }} 5
+          python cloudrun/build.py voice ${{ matrix.shard }} 10
           tar czf ${ID}_vo_${{ matrix.shard }}.tgz $D/b*.wav $D/b*.key $D/takes_*.json
           gh release upload longform-private ${ID}_vo_${{ matrix.shard }}.tgz --clobber
   video:
@@ -55,7 +55,7 @@ jobs:
         with: {python-version: "3.12"}
       - name: The project (script, edit, texts) from the private storage
         run: |
-          ID=$(jq -r .id cloudrun/build.json); gh release download longform-private -p "${ID}_project.tgz" && tar xzf ${ID}_project.tgz
+          ID=$(jq -r .id cloudrun/build.json); test -f db/longform/projects/$ID/script.json || { gh release download longform-private -p "${ID}_project.tgz" && tar xzf ${ID}_project.tgz; }
       - name: Install
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
