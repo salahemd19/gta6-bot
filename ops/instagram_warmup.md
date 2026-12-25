@@ -109,6 +109,7 @@ comments you wrote, what the Explore tab shows now, and any warning Instagram sh
 | 19 | scheduled 25 Dec 2026 13:00 | narrated "vrai ou faux" OVNI (julien, samwitch, edusanti01, taskrac) | (after it goes live) | none from the library; music baked in at 5 % | new narrated format, AI voice stated in the caption; scheduled in Meta Business Suite, copyright check clean |
 | 20 | scheduled 25 Dec 2026 18:30 | narrated "argent" dog on jet ski (nataliecuomo, emilymarie, illojuan) | (after it goes live) | none from the library; music baked in at 5 % | new narrated format, AI voice stated in the caption; scheduled in Meta Business Suite, copyright check clean |
 | 21 | scheduled 25 Dec 2026 21:30 | narrated "secret" Satan (zodatwitch, runebee, soystilus) | (after it goes live) | none from the library; music baked in at 5 % | new narrated format, AI voice stated in the caption; scheduled in Meta Business Suite, copyright check clean |
+| 22 | scheduled 25 Dec 2026 16:15 | vci-20261225-062047 (red car crash, sol_hms/Twitch) | (after it goes live) | none from the library; music baked in at 5 % | scheduled in Meta Business Suite, copyright check clean |
 
 Found 23 Dec 2026: Meta Business Suite drops the library song from SCHEDULED Reels (only a Reel shared at once keeps it). Rows 6-9 (rails, trains, rampe, police) therefore went out with only the music baked into the file (VCI track at 15 %). Owner decision 23 Dec: music baked into the file at 5 % (-26 dB, cloud/raw.py MUSIC_MAX_DB) from now on.
 
