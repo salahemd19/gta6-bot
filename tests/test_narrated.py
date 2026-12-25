@@ -74,6 +74,14 @@ class Instagram(unittest.TestCase):
         self.assertEqual(data["metadata"], {"instagram": {"type": "reel", "shouldShareToFeed": True}})
         self.assertEqual((data["schedulingType"], data["text"]), ("automatic", "c"))
 
+    def test_no_slot_before_the_channel_is_connected(self):
+        self.assertTrue(P.reachable("tiktok"))
+        real, P.load = P.load, lambda f, d: {"found": {"youtube": "Y"}}
+        try:
+            self.assertFalse(P.reachable("instagram"))
+        finally:
+            P.load = real
+
     def test_older_videos_are_never_sent_to_instagram(self):
         old = copy.deepcopy(self.ITEM)
         old.pop("instagram")

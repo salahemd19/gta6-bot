@@ -90,6 +90,11 @@ def music_of(item, platform):
     return (item.get("music") or {}).get("youtube" if platform == "instagram" else platform)
 
 
+def reachable(platform):
+    """Instagram gets slots only once Buffer reports the channel (db/buffer_channels.json, written by buffer_post)."""
+    return platform != "instagram" or platform in (load(ROOT / "db" / "buffer_channels.json", {}).get("found") or {})
+
+
 def gate(item, platform=None):
     """Why this item may not be published (empty list = allowed once the owner approved it). With a platform, the
     content safety rules for sending it there apply too."""
@@ -198,6 +203,11 @@ def plan(days=3, dry=False, now=None):
                 if old and now - old > dt.timedelta(minutes=conf["missed_after_minutes"]):
                     cal["missed"].append({"id": i["id"], "platform": p, "slot": old.isoformat()})
                 ready.append(i)
+        if ready and not reachable(p):
+            cal["blocked"] += [{"id": i["id"], "platform": p, "why": f"{p} is not connected in Buffer yet"} for i in ready]
+            for i in ready:
+                i.pop(f"slot_{p}", None)
+            ready, cal["missed"] = [], [m for m in cal["missed"] if m["platform"] != p]
         placed, schedule = list(done), []
         for d in range(days):
             day = local_now.date() + dt.timedelta(days=d)
