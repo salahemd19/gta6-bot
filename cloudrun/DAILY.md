@@ -18,11 +18,12 @@ approval. You prepare and check; GitHub does the heavy work. Never publish, uplo
 
 ## Steps
 1. `git checkout longform-cloud && git pull`, `python cloudrun/tools.py open` (unlocks earlier projects, the clip library and the manifest).
+   `pip install opencv-python-headless==4.14.0.94 numpy pillow requests tzdata`, `python cloudrun/tools.py get yt_tools.tgz ~/.claude` (title check).
    Projects from lf011 on that are missing from `cloudrun/approved.json` still wait for the owner. If two are waiting, stop and say so.
    Else take the next free id (lf012, ...).
 2. Clips: raise `run` in `cloudrun/scout.json` (`n` 320, `pattern` always null: it is public), commit as "Clip search", push,
    `python cloudrun/tools.py wait longform-scout` (repeat until completed, 20 to 40 min), `get "scout_*.tgz" /tmp/scout`,
-   `merge /tmp/scout`. pip install opencv-python-headless==4.14.0.94 numpy pillow first.
+   `merge /tmp/scout`.
 3. Look at the clips: `board` for groups of about 14, then READ the full dense sheet (every half second) of each clip you want.
    Pick ONE topic from what is really strong, different from the last three videos, that a French player would click on.
 4. Model to copy: `db/longform/projects/lf011` from the opened box (mk.py = clip reviews, crops, script; mkedit.py = edit; package_meta.json;
