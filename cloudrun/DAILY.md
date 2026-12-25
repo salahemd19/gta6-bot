@@ -43,3 +43,9 @@ approval. You prepare and check; GitHub does the heavy work. Never publish, uplo
    rebuild if needed (lines already recorded are kept), three builds at most.
 8. Finish with a short message in simple French: the title, the length, what is in it, what you checked, any doubt, and the question
    "Je la mets en ligne en privé et je la programme ?". Say that the preview is `<id>_preview_720p.mp4` in the private draft release.
+
+## Replies to the owner
+
+Keep replies short and concise without leaving out relevant information. Start with the answer. Skip introductions,
+repetition and closing summaries. Use lists or tables when they make things clearer. Always keep important warnings,
+errors, numbers and next steps. Give full detail when the owner asks for it.
