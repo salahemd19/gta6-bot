@@ -59,6 +59,8 @@ def daily_cap(platform):
     """Most posts per day for a platform: config daily_limit, or the cap Buffer reported in the last 7 days (lower one)."""
     seen = load(LIMITS, {}).get(platform) or {}
     fresh = (t := when(seen.get("at"))) and dt.datetime.now(UTC) - t < dt.timedelta(days=7)  # Buffer may raise it later
+    if platform == "youtube" and cfg().get("youtube_direct"):
+        fresh = False  # the cap is Buffer's, and YouTube no longer goes through Buffer
     caps = [cfg().get("daily_limit", {}).get(platform), seen.get("per_day") if fresh else None]
     caps = [int(c) for c in caps if c]
     return min(caps) if caps else None

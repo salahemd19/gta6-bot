@@ -38,7 +38,7 @@ class Sandbox(unittest.TestCase):
         P.MANIFEST, P.CALENDAR, P.HISTORY, P.ERRORS, P.LIMITS = (d / n for n in ("m.json", "c.json", "h.jsonl", "e.jsonl",
                                                                                   "l.json"))
         real = P.cfg()
-        P.cfg = lambda: {**real, "poster": "buffer"}
+        P.cfg = lambda: {**real, "poster": "buffer", "youtube_direct": False}
 
     def keep(self, module, *names):
         for n in names:

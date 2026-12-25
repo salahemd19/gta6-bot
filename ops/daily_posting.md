@@ -6,13 +6,11 @@ Narrated videos count towards the 4; raw clips fill the rest, best ones first. T
 fewer and say so.
 
 **This is the fallback.** Since 25 Dec 2026 the cloud makes the videos (`narrated.yml` up to 2 narrated, `ops.yml` the rest) and
-posts them through Buffer on every platform listed in `db/buffer_channels.json`. Buffer works again since
-25 Dec 2026 and reaches YouTube, TikTok and Instagram, but takes only a few YouTube posts per day (`db/poster_limits.json`:
-1 on 25 Dec). So each morning: pull, count per platform what the manifest already has `scheduled` or `posted` for today
-(Buffer's own posts included), and add by hand only what is missing to reach 4, which is mostly YouTube. Never post an item
-that has `<platform>_buffer_id`, `<platform>_uploading`, `scheduled` or `posted` for that platform, and `P.mark` each post at once.
-On TikTok and Instagram leave alone a video whose slot is later today: the cloud sends it. Add one there only if the
-cloud has nothing planned for the place.
+posts them through Buffer on every platform listed in `db/buffer_channels.json`. Since 25 Dec 2026 YouTube is
+uploaded directly by `cloud/youtube_post.py`, and Buffer posts TikTok and Instagram. So each morning: pull, count per platform
+what the manifest has `scheduled`, `posted` or slotted for today, and add by hand only a place that the cloud cannot fill.
+Usually that is nothing: then only report. Never post an item that has `<platform>_buffer_id`, `<platform>_uploading`,
+`youtube_api_id`, `scheduled` or `posted` for that platform, and `P.mark` each post made by hand at once.
 Narrated videos (`"type": "narrated"`) go first, in the evening slots.
 
 **Record Instagram too**, or the cloud will post the same Reel again once Instagram is connected in Buffer:
