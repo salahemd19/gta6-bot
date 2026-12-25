@@ -6712,5 +6712,401 @@
   "feedback_applied": "approved",
   "tiktok_url": "https://www.tiktok.com/@vicecity_intel1/video/7722867002192235798",
   "youtube_url": "https://youtube.com/shorts/jBstADJuVRw"
+ },
+ {
+  "id": "vci-20261225-061843",
+  "type": "raw",
+  "created": "2026-12-25T06:18:43+00:00",
+  "title": "GTA 6 Gameplay FR – Un hydravion amerrit dans les arbres [60FPS]",
+  "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261225-061843_youtube.mp4",
+  "video_url_tiktok": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261225-061843_tiktok.mp4",
+  "sheet_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261225-061843_youtube_sheet.jpg",
+  "youtube_description": "Un hydravion amerrit de travers et finit dans les arbres au bord de l'eau.\n\nGameplay : cissouryne sur Twitch – https://www.twitch.tv/cissouryne/clip/ThankfulColorfulGarlicAllenHuhu-0HfepXR-szW8mvMa\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
+  "tiktok_caption": "GTA 6 Gameplay FR – Un hydravion amerrit dans les arbres [60FPS] 🎥 cissouryne (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+  "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   }
+  },
+  "sources": [
+   {
+    "content_id": "VCI-07f487cb15",
+    "creator": "cissouryne",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/cissouryne/clip/ThankfulColorfulGarlicAllenHuhu-0HfepXR-szW8mvMa",
+    "rights": "credited_third_party",
+    "start": 0.0,
+    "end": 10.5,
+    "at": 0.0,
+    "len": 10.5,
+    "height": 1080,
+    "dhash": "b0d9d8f87070b130",
+    "rank": null
+   }
+  ],
+  "streamer": "cissouryne",
+  "rights": "credited_third_party",
+  "authenticity": "verified_by_review",
+  "category": "RACING & VEHICLES",
+  "series": "",
+  "template": "raw",
+  "hook": "CET AMERRISSAGE FINIT COMMENT ?",
+  "duration_s": 11.1,
+  "score": 0,
+  "render_seconds": 118,
+  "slot": "2026-12-25T06:18:43+00:00",
+  "youtube": "pending",
+  "tiktok": "pending",
+  "approved_by": "automatic QC 2026-12-25T06:20:40+00:00",
+  "edits": {
+   "zoom_punch": true,
+   "speed_ramp": [
+    6.35,
+    6.95,
+    0.5
+   ],
+   "flash": true,
+   "sfx": [
+    "riser",
+    "impact"
+   ],
+   "hook_pop": true
+  },
+  "issue": 92,
+  "slot_youtube": "2026-12-25T21:05+00:00",
+  "slot_tiktok": "2026-12-25T21:05+00:00"
+ },
+ {
+  "id": "vci-20261225-062047",
+  "type": "raw",
+  "created": "2026-12-25T06:20:47+00:00",
+  "title": "GTA 6 Gameplay FR – Une voiture rouge se crashe sur l'autoroute [60FPS]",
+  "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261225-062047_youtube.mp4",
+  "video_url_tiktok": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261225-062047_tiktok.mp4",
+  "sheet_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261225-062047_youtube_sheet.jpg",
+  "youtube_description": "Une voiture rouge percute une autre voiture sur l'autoroute et finit en vrac.\n\nGameplay : sol_hms sur Twitch – https://www.twitch.tv/sol_hms/clip/NurturingScrumptiousVelociraptorBleedPurple-AztBJla8C5fL4Ed8\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
+  "tiktok_caption": "GTA 6 Gameplay FR – Une voiture rouge se crashe sur l'autoroute [60FPS] 🎥 sol_hms (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+  "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   }
+  },
+  "sources": [
+   {
+    "content_id": "VCI-8813b5e3b6",
+    "creator": "sol_hms",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/sol_hms/clip/NurturingScrumptiousVelociraptorBleedPurple-AztBJla8C5fL4Ed8",
+    "rights": "credited_third_party",
+    "start": 4.5,
+    "end": 13.5,
+    "at": 0.0,
+    "len": 9.0,
+    "height": 1080,
+    "dhash": "1103e0c88c0f9d8d",
+    "rank": null
+   }
+  ],
+  "streamer": "sol_hms",
+  "rights": "credited_third_party",
+  "authenticity": "verified_by_review",
+  "category": "RACING & VEHICLES",
+  "series": "",
+  "template": "raw",
+  "hook": "LA VOITURE ROUGE A FAIT QUOI ?",
+  "duration_s": 9.6,
+  "score": 0,
+  "render_seconds": 87,
+  "slot": "2026-12-25T06:20:47+00:00",
+  "youtube": "pending",
+  "tiktok": "pending",
+  "approved_by": "automatic QC 2026-12-25T06:22:26+00:00",
+  "edits": {
+   "zoom_punch": true,
+   "speed_ramp": [
+    3.35,
+    3.95,
+    0.5
+   ],
+   "flash": true,
+   "sfx": [
+    "riser",
+    "impact"
+   ],
+   "hook_pop": true
+  },
+  "issue": 93,
+  "slot_youtube": "2026-12-25T19:20+00:00",
+  "slot_tiktok": "2026-12-25T19:20+00:00"
+ },
+ {
+  "id": "vci-20261225-062359",
+  "type": "raw",
+  "created": "2026-12-25T06:24:00+00:00",
+  "title": "GTA 6 Gameplay FR – Une voiture rouge percute une glissière d'autoroute [60FPS]",
+  "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261225-062359_youtube.mp4",
+  "video_url_tiktok": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261225-062359_tiktok.mp4",
+  "sheet_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261225-062359_youtube_sheet.jpg",
+  "youtube_description": "Une voiture rouge fumante percute une glissière sur l'autoroute puis le conducteur en sort.\n\nGameplay : sackzi sur Twitch – https://www.twitch.tv/sackzi/clip/ToughCarelessToothItsBoshyTime-4JsrzTudsYxtaWfC\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
+  "tiktok_caption": "GTA 6 Gameplay FR – Une voiture rouge percute une glissière d'autoroute [60FPS] 🎥 sackzi (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+  "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   }
+  },
+  "sources": [
+   {
+    "content_id": "VCI-33c75b3004",
+    "creator": "sackzi",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/sackzi/clip/ToughCarelessToothItsBoshyTime-4JsrzTudsYxtaWfC",
+    "rights": "credited_third_party",
+    "start": 22.5,
+    "end": 33.0,
+    "at": 0.0,
+    "len": 10.5,
+    "height": 1080,
+    "dhash": "6565e8b80b4f0332",
+    "rank": null
+   }
+  ],
+  "streamer": "sackzi",
+  "rights": "credited_third_party",
+  "authenticity": "verified_by_review",
+  "category": "RACING & VEHICLES",
+  "series": "",
+  "template": "raw",
+  "hook": "CETTE ROUGE FUMANTE VA OÙ ?",
+  "duration_s": 11.1,
+  "score": 0,
+  "render_seconds": 96,
+  "slot": "2026-12-25T06:24:00+00:00",
+  "youtube": "pending",
+  "tiktok": "pending",
+  "approved_by": "automatic QC 2026-12-25T06:25:48+00:00",
+  "edits": {
+   "zoom_punch": true,
+   "speed_ramp": [
+    2.85,
+    3.45,
+    0.5
+   ],
+   "flash": true,
+   "sfx": [
+    "riser",
+    "impact"
+   ],
+   "hook_pop": true
+  },
+  "issue": 94,
+  "slot_youtube": "2026-12-25T16:30+00:00",
+  "slot_tiktok": "2026-12-25T16:30+00:00"
+ },
+ {
+  "id": "vci-20261225-062910",
+  "type": "raw",
+  "created": "2026-12-25T06:29:15+00:00",
+  "title": "GTA 6 Gameplay FR – Un motard chute sur l'autoroute [60FPS]",
+  "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261225-062910_youtube.mp4",
+  "video_url_tiktok": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261225-062910_tiktok.mp4",
+  "sheet_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261225-062910_youtube_sheet.jpg",
+  "youtube_description": "Un motard perd le contrôle sur l'autoroute et chute lourdement sur la chaussée.\n\nGameplay : hortyunderscore sur Twitch – https://www.twitch.tv/hortyunderscore/clip/HeadstrongPoisedMeerkatSoonerLater-rgh_aU27lhyGFZlx\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
+  "tiktok_caption": "GTA 6 Gameplay FR – Un motard chute sur l'autoroute [60FPS] 🎥 hortyunderscore (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+  "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   }
+  },
+  "sources": [
+   {
+    "content_id": "VCI-0c247ee78b",
+    "creator": "hortyunderscore",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/hortyunderscore/clip/HeadstrongPoisedMeerkatSoonerLater-rgh_aU27lhyGFZlx",
+    "rights": "credited_third_party",
+    "start": 6.5,
+    "end": 14.5,
+    "at": 0.0,
+    "len": 8.0,
+    "height": 1080,
+    "dhash": "0faf29484d1c9c10",
+    "rank": null
+   }
+  ],
+  "streamer": "hortyunderscore",
+  "rights": "credited_third_party",
+  "authenticity": "verified_by_review",
+  "category": "RACING & VEHICLES",
+  "series": "",
+  "template": "raw",
+  "hook": "LE MOTARD VA FINIR OÙ ?",
+  "duration_s": 8.6,
+  "score": 0,
+  "render_seconds": 91,
+  "slot": "2026-12-25T06:29:15+00:00",
+  "youtube": "pending",
+  "tiktok": "pending",
+  "approved_by": "automatic QC 2026-12-25T06:30:41+00:00",
+  "edits": {
+   "zoom_punch": true,
+   "speed_ramp": [
+    1.85,
+    2.45,
+    0.5
+   ],
+   "flash": true,
+   "sfx": [
+    "riser",
+    "impact"
+   ],
+   "hook_pop": true
+  },
+  "issue": 95,
+  "slot_youtube": "2026-12-25T12:45+00:00",
+  "slot_tiktok": "2026-12-25T12:45+00:00"
  }
 ]

@@ -68,5 +68,20 @@
   "at": "2026-12-24T11:18:44+00:00",
   "id": "vci-20261224-111715",
   "why": "edge_text: 24 frame(s) with text cut at the edge and steady on screen (26 cut boxes in all): 0.0s right 'Lost C'; 0.5s right 'LostC'; 1.0s right 'LostC'; 1.5s right 'LostC'"
+ },
+ "VCI-9d23af7e17": {
+  "at": "2026-12-25T06:23:57+00:00",
+  "id": "vci-20261225-062234",
+  "why": "edge_text: 18 frame(s) with text cut at the edge and steady on screen (33 cut boxes in all): 0.0s left 'ctibet'; 0.0s right 'kaokar'; 0.5s left 'criber'; 0.5s right 'kaokar'"
+ },
+ "VCI-b9a66f647e": {
+  "at": "2026-12-25T06:27:35+00:00",
+  "id": "vci-20261225-062555",
+  "why": "letterbox: black bars held 2.00 s (worst 11% of the picture; limit 5% for 0.75 s)"
+ },
+ "VCI-af3cb9127c": {
+  "at": "2026-12-25T06:29:08+00:00",
+  "id": "vci-20261225-062738",
+  "why": "edge_text: 3 frame(s) with text cut at the edge and steady on screen (3 cut boxes in all): 7.5s right 'Attendez!Alors'; 8.0s right 'Attendez! Alors'; 10.5s right '!Comment'"
  }
 }

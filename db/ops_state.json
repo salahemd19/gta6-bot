@@ -62,8 +62,8 @@
   },
   "daily": {
    "failures": 0,
-   "last_ok": "2026-12-24T11:22:05+00:00",
-   "result": "produced vci-20261224-111846, vci-20261224-112042; failed automatic QC: VCI-d2c3a37805 (letterbox: black bars held 3.75 s (worst 11% of the picture;), VCI-846eca3337 (edge_text: 24 frame(s) with text cut at the edge and steady ) | youtube 7/7 today | tiktok 7/7 today",
+   "last_ok": "2026-12-25T06:30:46+00:00",
+   "result": "produced vci-20261225-061843, vci-20261225-062047, vci-20261225-062359, vci-20261225-062910; failed automatic QC: VCI-9d23af7e17 (edge_text: 18 frame(s) with text cut at the edge and steady ), VCI-b9a66f647e (letterbox: black bars held 2.00 s (worst 11% of the picture;), VCI-af3cb9127c (edge_text: 3 frame(s) with text cut at the edge and steady o) | youtube 4/4 today | tiktok 4/4 today",
    "error": null
   }
  },
@@ -71,32 +71,33 @@
   "radar.yml": {
    "name": "Discovery radar",
    "health": "ok",
-   "age_h": 1.2,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51691918257"
+   "age_h": 4.8,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51703890338"
   },
   "engine.yml": {
    "name": "Ingest and analysis",
    "health": "ok",
-   "age_h": 0.4,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51680554698"
+   "age_h": 3.7,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51712491239"
   },
   "backup.yml": {
    "name": "Database backup",
    "health": "ok",
-   "age_h": 21.5,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51504434812"
+   "age_h": 2.6,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51720503194"
   },
   "post.yml": {
    "name": "Publisher",
    "health": "ok",
-   "age_h": 0.4,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51698629185"
+   "age_h": 4.5,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51705879597"
   },
   "telegram.yml": {
    "name": "Telegram approvals",
-   "health": "ok",
-   "age_h": 0.8,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51695332866"
+   "health": "stale",
+   "age_h": 4.8,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51703955363",
+   "recovered": "stale:51703955363"
   }
  },
  "alerts": [
@@ -112,6 +113,7 @@
   "Not confirmed public: vci-20261224-110013 on tiktok",
   "Not confirmed public: vci-20261224-110126 on tiktok",
   "Not confirmed public: vci-20261224-111846 on tiktok",
-  "Not confirmed public: vci-20261224-112042 on tiktok"
+  "Not confirmed public: vci-20261224-112042 on tiktok",
+  "Workflow Telegram approvals: stale"
  ]
 }

@@ -1589,3 +1589,5 @@
 {"at": "2026-12-25T01:25:03+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
 {"at": "2026-12-25T01:25:05+00:00", "job": "analytics_collect", "result": "ok", "detail": "93 YouTube readings; 22 new retention readings (TikTok needs a CSV import)"}
 {"at": "2026-12-25T01:25:06+00:00", "job": "monitor", "result": "ok", "detail": "2 checks; alerts: ['vidéo 86 tiktok : non publiée à 3h']; unexpected state changes: 0"}
+{"at": "2026-12-25T06:30:46+00:00", "job": "daily", "result": "ok", "detail": "produced vci-20261225-061843, vci-20261225-062047, vci-20261225-062359, vci-20261225-062910; failed automatic QC: VCI-9d23af7e17 (edge_text: 18 frame(s) with text cut at the edge and steady ), VCI-b9a66f647e (letterbox: black bars held 2.00 s (worst 11% of the picture;), VCI-af3cb9127c (edge_text: 3"}
+{"at": "2026-12-25T06:30:50+00:00", "job": "recovery", "result": "ok", "detail": "telegram.yml was stale; started again"}
