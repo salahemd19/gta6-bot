@@ -1,0 +1,33 @@
+name: longform-watch
+# Around the two daily slots (12:00 and 20:00 Paris): did the scheduled long video really become public? Tells the owner on Telegram.
+# Runs the Long-Form Studio's own code, on its branch. Changes nothing on YouTube.
+on:
+  schedule:
+    - cron: "10,40 10-13,18-21 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: longform-watch
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: longform-cloud
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests tzdata
+      - name: Look
+        env:
+          PYTHONUTF8: "1"
+          GH_TOKEN: ${{ github.token }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python cloudrun/watch.py

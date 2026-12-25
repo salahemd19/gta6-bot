@@ -1,6 +1,6 @@
 name: longform-answer
 # The owner pressed a button under a long video on Telegram (sent on by telegram-approvals). Runs the Long-Form Studio's own code, on its branch.
-# Yes: that exact version goes to YouTube as PRIVATE. No: it is recorded as rejected. Nothing becomes public.
+# Yes: that exact version is uploaded and scheduled for the slot written in its preview. No: it is recorded as rejected.
 on:
   repository_dispatch:
     types: [longform-answer]
