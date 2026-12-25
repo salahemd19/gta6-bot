@@ -6,8 +6,8 @@ Narrated videos count towards the 4; raw clips fill the rest, best ones first. T
 fewer and say so.
 
 **This is the fallback.** Since 25 Dec 2026 the cloud makes the videos (`narrated.yml` up to 2 narrated, `ops.yml` the rest) and
-posts them through Buffer on every platform listed in `db/buffer_channels.json`. Buffer is blocked until about 28 Dec 2026
-15:15 Paris: until then schedule all three by hand. After that, first look at the manifest: post by hand ONLY on a platform
+posts them through Buffer on every platform listed in `db/buffer_channels.json`. Buffer may work again since 25 Dec 2026
+(third channel, 3,000 requests a month); if not, about 28 Dec 15:15 Paris. Always look at the manifest first: post by hand ONLY on a platform
 that Buffer does not reach, and never an item that has `<platform>_buffer_id`, `scheduled` or `posted` for that platform.
 Narrated videos (`"type": "narrated"`) go first, in the evening slots.
 
