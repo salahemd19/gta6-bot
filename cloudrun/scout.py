@@ -38,7 +38,7 @@ def dense(path, cid, seconds):
 
 def one(row):
     value, rec, rv, local = row
-    e = {"source": rec["source"], "creator": rec.get("creator"), "title": rec.get("title"), "url": rec.get("url"),
+    e = {"source": rec["source"], "creator": rec.get("creator"), "title": rec.get("title"), "url": rec.get("url"), "media_url": rec.get("media_url"),
          "content_id": rec.get("content_id"), "views": rec.get("views"), "rights": rec.get("rights"),
          "attribution": rec.get("attribution") or f"{rec.get('creator')} on {str(rec.get('source')).title()}",
          "value": round(value, 2), "short_form_review": rv.get("verdict"), "at": C.now()}
@@ -74,6 +74,8 @@ if __name__ == "__main__":
     with ThreadPoolExecutor(4) as ex:
         got = list(ex.map(one, rows))
     from faster_whisper import WhisperModel  # noqa: E402
+    if all("no attribute" in (e.get("why") or "") for _, e, _ in got):
+        raise SystemExit(got[0][1]["why"])
     ears = WhisperModel("base", device="cpu", compute_type="int8")
     res = {}
     for cid, e, path in got:

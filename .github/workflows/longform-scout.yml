@@ -15,18 +15,18 @@ jobs:
     timeout-minutes: 60
     strategy:
       fail-fast: false
-      matrix: {shard: [0, 1, 2, 3]}
+      matrix: {shard: [0, 1, 2, 3, 4, 5, 6, 7]}
     env: {PYTHONUTF8: "1", PYTHONUNBUFFERED: "1", GH_TOKEN: "${{ github.token }}"}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q yt-dlp numpy pillow opencv-python-headless faster-whisper requests tzdata curl_cffi
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q yt-dlp numpy pillow opencv-python-headless==4.14.0.94 faster-whisper requests tzdata curl_cffi
       - name: Latest clip list (read only)
         run: |
           git fetch -q --depth 1 origin main
           for f in clips reviews; do git show FETCH_HEAD:db/$f.json > db/$f.json; done
-      - run: python cloudrun/scout.py ${{ matrix.shard }} 4
+      - run: python cloudrun/scout.py ${{ matrix.shard }} 8
       - run: |
           tar czf scout_${{ matrix.shard }}.tgz scout_out
           gh release upload longform-private scout_${{ matrix.shard }}.tgz --clobber

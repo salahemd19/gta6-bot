@@ -1,0 +1,103 @@
+name: longform-build
+# One long video, made entirely on GitHub (branch longform-cloud). Uploads and publishes nothing: no channel secret is used.
+# Private inputs and results stay in the draft release longform-private, which only the owner can open.
+on:
+  push:
+    branches: [longform-cloud]
+    paths: ["cloudrun/build.json"]
+permissions:
+  contents: write
+concurrency:
+  group: longform-build
+env:
+  PYTHONUTF8: "1"
+  PYTHONUNBUFFERED: "1"
+  GH_TOKEN: ${{ github.token }}
+  HF_HUB_OFFLINE: "0"
+defaults: {run: {shell: bash}}
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      matrix: {shard: [0, 1, 2, 3, 4]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Voice engine
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q numpy faster-whisper pillow requests tzdata
+          V=$(realpath ..)/shared/voices; mkdir -p "$V/refs"
+          gh release download longform-private -p voxcpm_fr_grave.wav -D "$V/refs"
+          python -m venv "$V/.venv-voxcpm"
+          "$V/.venv-voxcpm/bin/pip" install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          "$V/.venv-voxcpm/bin/pip" install -q voxcpm==2.0.3 soundfile
+          "$V/.venv-voxcpm/bin/python" -c "import sys; from huggingface_hub import snapshot_download as d; d('openbmb/VoxCPM2', local_dir=sys.argv[1])" "$V/voxcpm2"
+      - name: Read the lines (lines already read in an earlier run are kept)
+        run: |
+          ID=$(jq -r .id cloudrun/build.json); D=db/longform/projects/$ID/r/vo; mkdir -p $D
+          gh release download longform-private -p "${ID}_voice.tgz" && tar xzf ${ID}_voice.tgz || echo "first run"
+          python cloudrun/build.py voice ${{ matrix.shard }} 5
+          tar czf ${ID}_vo_${{ matrix.shard }}.tgz $D/b*.wav $D/b*.key $D/takes_*.json
+          gh release upload longform-private ${ID}_vo_${{ matrix.shard }}.tgz --clobber
+  video:
+    needs: voice
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q yt-dlp curl_cffi numpy pillow opencv-python-headless==4.14.0.94 faster-whisper playwright requests tzdata
+          mkdir -p cloud/fonts ~/.fonts ~/.config/fontconfig music/files/ytlib ~/capclip
+          curl -sfL -o ~/.fonts/Anton.ttf https://github.com/google/fonts/raw/main/ofl/anton/Anton-Regular.ttf
+          curl -sfL -o ~/.fonts/Barlow.ttf https://github.com/google/fonts/raw/main/ofl/barlowsemicondensed/BarlowSemiCondensed-Bold.ttf
+          cp ~/.fonts/Anton.ttf cloud/fonts/Anton-Regular.ttf
+          echo '<?xml version="1.0"?><!DOCTYPE fontconfig SYSTEM "fonts.dtd"><fontconfig><alias binding="same"><family>Impact</family><prefer><family>Anton</family></prefer></alias><alias binding="same"><family>Bahnschrift</family><prefer><family>Barlow Semi Condensed</family></prefer></alias></fontconfig>' > ~/.config/fontconfig/fonts.conf
+          fc-cache -f
+      - name: Private inputs
+        run: |
+          ID=$(jq -r .id cloudrun/build.json)
+          gh release download longform-private -p capclip.html -D ~/capclip
+          gh release download longform-private -p fire_in_the_sky.mp3 -D music/files/ytlib
+          gh release download longform-private -p yt_tools.tgz && mkdir -p ~/.claude && tar xzf yt_tools.tgz -C ~/.claude
+          gh release download longform-private -p "${ID}_vo_*.tgz" && for f in ${ID}_vo_*.tgz; do tar xzf $f; done
+          tar czf ${ID}_voice.tgz db/longform/projects/$ID/r/vo && gh release upload longform-private ${ID}_voice.tgz --clobber
+      - name: Clips, voice check, thumbnails, texts
+        run: |
+          . cloudrun/timer.sh; ID=$(jq -r .id cloudrun/build.json)
+          step clips python cloudrun/build.py clips
+          step "voice check" python cloudrun/build.py voicecheck
+          step thumbnails python cloudrun/build.py thumbs
+          step package python -m longform.studio package $ID
+      - name: Rough cut
+        run: |
+          . cloudrun/timer.sh; ID=$(jq -r .id cloudrun/build.json)
+          step "rough cut" python -m longform.studio render $ID
+          step "CapClip project" python longform/capclip_project.py $ID --fresh
+      - name: CapClip export
+        env: {CAPCLIP_DIR: /home/runner/capclip}
+        run: |
+          . cloudrun/timer.sh; ID=$(jq -r .id cloudrun/build.json)
+          python longform/capclip_server.py $ID 8790 > server.log 2>&1 &
+          sleep 2; step "CapClip export" python cloudrun/export.py 8790 ${ID}_capclip.mp4
+      - name: Finish and checks
+        run: |
+          . cloudrun/timer.sh; ID=$(jq -r .id cloudrun/build.json)
+          step finish python -m longform.studio finish $ID --export "$(realpath ..)/long-form/exports/${ID}_capclip.mp4"
+          python -m longform.studio sound $ID --track "Fire In The Sky - Alex Jones / Xander Jones" --volume 20
+          step package python -m longform.studio package $ID
+          step report python cloudrun/build.py report
+      - name: Keep the result private
+        if: always()
+        run: |
+          ID=$(jq -r .id cloudrun/build.json); P=db/longform/projects/$ID; mkdir -p keep
+          cp $P/r/${ID}_final_capclip.mp4 $P/package.json keep/ 2>/dev/null || true
+          tar czf keep/${ID}_review.tgz $P/r/sheet_*.jpg $P/r/qc*.png $P/r/qc.json $P/r/render.json $P/r/narration.srt $P/r/voice.json $P/th queue/longform_manifest.json keep/report.json ~/times.txt 2>/dev/null || true
+          mv keep/report.json keep/${ID}_report.json 2>/dev/null || true; mv keep/package.json keep/${ID}_package.json 2>/dev/null || true
+          ls -la keep; gh release upload longform-private keep/* --clobber
