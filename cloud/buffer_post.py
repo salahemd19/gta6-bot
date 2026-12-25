@@ -284,7 +284,8 @@ def run(now=None):
     checked = verify(now)
     if P.load(P.ROOT / "config" / "overrides.json", {}).get("paused"):
         return f"paused; confirmed: {checked or 'nothing'}"
-    sent, failed, full = schedule(found, now)
+    direct = P.cfg().get("youtube_direct")  # YouTube is uploaded by youtube_post.py, Buffer takes about 1 a day
+    sent, failed, full = schedule({p: c for p, c in found.items() if not (direct and p == "youtube")}, now)
     caps = ", ".join(f"{p} {P.daily_cap(p) or '?'}/day" for p in full)
     if failed:
         raise RuntimeError("; ".join(failed)[:300])

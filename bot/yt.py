@@ -1,7 +1,7 @@
 """YouTube upload through the official Data API v3 using a stored refresh token (no browser, no laptop).
 
 Env: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
-Note: until Google's API Services audit approves the project, videos uploaded through the API are locked private.
+Note: since 2 Nov 2026 uploads from unverified API projects are no longer locked private (YouTube Data API revision history).
 """
 import os
 import requests

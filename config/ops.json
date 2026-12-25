@@ -62,6 +62,10 @@
    "retries": 2,
    "every_h": 0
   },
+  "post_youtube": {
+   "retries": 1,
+   "every_h": 0
+  },
   "post_buffer": {
    "retries": 1,
    "every_h": 0

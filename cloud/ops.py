@@ -262,6 +262,11 @@ def job_post_buffer():
     return buffer_post.run()
 
 
+def job_post_youtube():
+    import youtube_post
+    return youtube_post.run()
+
+
 def job_verify_youtube():
     if not os.environ.get("YT_REFRESH_TOKEN") and not analytics.laptop_token():
         return "skipped: no YouTube authorisation here"
@@ -275,7 +280,7 @@ def job_produce_hourly():
 
 
 JOBS = {"approvals": job_approvals, "reviews": job_reviews, "calendar": job_calendar,
-        "post_buffer": job_post_buffer, "verify_youtube": job_verify_youtube,
+        "post_youtube": job_post_youtube, "post_buffer": job_post_buffer, "verify_youtube": job_verify_youtube,
         "analytics_collect": job_analytics_collect, "analytics_report": job_analytics_report,
         "music_trends": job_music_trends, "monitor": job_monitor, "produce": job_produce_hourly,
         "daily": job_daily}  # last: rendering is slow and must never hold back approvals or posting

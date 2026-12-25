@@ -18,8 +18,8 @@ Do not edit the other studio's files. The long-form code may only READ Short-For
 ## Short-Form: do not change without the owner
 
 `queue/manifest.json` (only through its own pipeline), the approval gate, `cloud/states.py`,
-`config/publishing.json`, `cloud/save.py`, `.gitattributes`, the `YT_*` secrets. API uploads stay private until
-Google's audit passes.
+`config/publishing.json`, `cloud/save.py`, `.gitattributes`, the `YT_*` secrets. Shorts go to YouTube through
+`cloud/youtube_post.py` (owner, 25 Dec 2026): private with a publish time, only on the VICECITY INTEL channel.
 
 ## Long-Form gates
 
