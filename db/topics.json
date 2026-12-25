@@ -1,8 +1,8 @@
 {
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 11,
-  "previous_24h": 17,
+  "last_24h": 10,
+  "previous_24h": 19,
   "news_24h": 5,
   "examples": [
    {
@@ -26,43 +26,31 @@
     "url": "https://www.twitch.tv/yann/clip/VivaciousCuriousEelMrDestructoid-82p2_7nVJKPQ-JBq"
    }
   ],
-  "trend": 0.67
+  "trend": 0.55
  },
  "races": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 4,
+  "last_24h": 2,
   "previous_24h": 5,
   "news_24h": 0,
   "examples": [
    {
-    "title": "Drifting A Helicopter Gone Wrong",
-    "url": "https://www.twitch.tv/nolzwanted/clip/ExcitedLuckyMushroomUnSane-ON-_aiFo1CRfQOqK"
-   },
-   {
     "title": "course truqué 😂😂😂",
     "url": "https://www.twitch.tv/attachingboy/clip/ResourcefulRelentlessKittenDancingBanana-nrav1UBXBfPebZeb"
-   },
-   {
-    "title": "Drifting A Helicopter Gone Wrong",
-    "url": "https://www.twitch.tv/nolzwanted/clip/ExcitedLuckyMushroomUnSane-ON-_aiFo1CRfQOqK"
    },
    {
     "title": "FELIZ NATAL! 86% DO PÓS-GAME! CORRIDAS EM GELHORN!",
     "url": "https://kick.com/tiopedrojoga"
    }
   ],
-  "trend": 0.83
+  "trend": 0.5
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 10,
-  "previous_24h": 16,
+  "last_24h": 7,
+  "previous_24h": 14,
   "news_24h": 2,
   "examples": [
-   {
-    "title": "Drifting A Helicopter Gone Wrong",
-    "url": "https://www.twitch.tv/nolzwanted/clip/ExcitedLuckyMushroomUnSane-ON-_aiFo1CRfQOqK"
-   },
    {
     "title": "Bike Fahrer machte alles kaputt",
     "url": "https://www.twitch.tv/elquaria/clip/LitigiousTenderShrimpPeanutButterJellyTime-K3wDs9o51G2efo0b"
@@ -72,15 +60,19 @@
     "url": "https://www.twitch.tv/carola/clip/FairAwkwardAsteriskGingerPower-bxrY1ifGCLjXEXSz"
    },
    {
-    "title": "BUEN GOLPE AL COCHE",
-    "url": "https://www.twitch.tv/illojuan/clip/AstuteDreamyWheelDogFace-hzRF9V7uuYcDWzt6"
-   },
-   {
     "title": "Mes deux choix de voitures gratuites !",
     "url": "https://www.twitch.tv/ravusssss/clip/PricklyPowerfulPeppermintRiPepperonis-Od6ykICa3jUAzd95"
+   },
+   {
+    "title": "helico",
+    "url": "https://www.twitch.tv/milo_under/clip/DreamyCharmingStapleMingLee-EotWU6mmDdWzbBId"
+   },
+   {
+    "title": "\"I almost stole his bike\"",
+    "url": "https://www.twitch.tv/alyek/clip/OpenCourteousAsparagusChefFrank-xmO6y2EOTUXUQSLH"
    }
   ],
-  "trend": 0.65
+  "trend": 0.53
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
@@ -109,8 +101,8 @@
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 23,
-  "previous_24h": 41,
+  "last_24h": 26,
+  "previous_24h": 39,
   "news_24h": 0,
   "examples": [
    {
@@ -134,11 +126,11 @@
     "url": "https://www.twitch.tv/attachingboy/clip/ColorfulSweetMonitorANELE-L0tp0MiuDCRzw435"
    }
   ],
-  "trend": 0.57
+  "trend": 0.68
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 10,
+  "last_24h": 13,
   "previous_24h": 19,
   "news_24h": 1,
   "examples": [
@@ -151,24 +143,24 @@
     "url": "https://www.twitch.tv/salmmus/clip/PuzzledBlithePuddingFutureMan-8LJ92YT_xxNlr4vb"
    },
    {
-    "title": "Elite Ragebait",
-    "url": "https://www.twitch.tv/jesscapricorn/clip/BigSleepyOrangeCorgiDerp--_FJw_L59cpcIWC2"
-   },
-   {
     "title": "Crazy Talk claims another victim",
     "url": "https://www.twitch.tv/patstaresat/clip/ImportantEndearingDinosaurKeyboardCat-WdetaYtrULV4vSI8"
+   },
+   {
+    "title": "🏳️‍⚧️Woman & LGBTQ+ Space🌈-🎁Christmas Subathon Day 19/27🎅-👄💬Hot Topics, Pop News, Reacts🔥-🍪Making Gingerbread🍪-🌴GTGAY🌴",
+    "url": "https://www.twitch.tv/kacey/clip/ShortInquisitiveClipzHassanChop-mUwxR8dzJJFKBLgu"
    },
    {
     "title": "[LIVE FR] [GTA5RP OMG JE SUIS PASSE OFFICIEL 1 SUR UNITY LEGACY]",
     "url": "https://kick.com/madax750"
    }
   ],
-  "trend": 0.55
+  "trend": 0.7
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 3,
-  "previous_24h": 4,
+  "last_24h": 4,
+  "previous_24h": 3,
   "news_24h": 3,
   "examples": [
    {
@@ -182,9 +174,13 @@
    {
     "title": "【12/4 GTA6爽玩 634 NPC覺醒彩蛋】知曉自己不是真的",
     "url": "https://www.twitch.tv/kr1stw/clip/ProductiveRelatedPorcupineCoolStoryBob-Kt3BXZPbuxySTpUT"
+   },
+   {
+    "title": "Feliz navidad inmundo animal y feliz año nuevo",
+    "url": "https://kick.com/epichitsdc"
    }
   ],
-  "trend": 0.8
+  "trend": 1.25
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
@@ -210,7 +206,7 @@
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
   "last_24h": 9,
-  "previous_24h": 24,
+  "previous_24h": 23,
   "news_24h": 0,
   "examples": [
    {
@@ -234,29 +230,20 @@
     "url": "https://kick.com/jackknifefinnegan"
    }
   ],
-  "trend": 0.4
+  "trend": 0.42
  },
  "english_vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 2,
-  "previous_24h": 4,
+  "last_24h": 0,
+  "previous_24h": 6,
   "news_24h": 0,
-  "examples": [
-   {
-    "title": "Drifting A Helicopter Gone Wrong",
-    "url": "https://www.twitch.tv/nolzwanted/clip/ExcitedLuckyMushroomUnSane-ON-_aiFo1CRfQOqK"
-   },
-   {
-    "title": "Drifting A Helicopter Gone Wrong",
-    "url": "https://www.twitch.tv/nolzwanted/clip/ExcitedLuckyMushroomUnSane-ON-_aiFo1CRfQOqK"
-   }
-  ],
-  "trend": 0.6
+  "examples": [],
+  "trend": 0.14
  },
  "english_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 11,
-  "previous_24h": 14,
+  "last_24h": 10,
+  "previous_24h": 16,
   "news_24h": 5,
   "examples": [
    {
@@ -280,14 +267,19 @@
     "url": "https://www.twitch.tv/yann/clip/VivaciousCuriousEelMrDestructoid-82p2_7nVJKPQ-JBq"
    }
   ],
-  "trend": 0.8
+  "trend": 0.65
  },
  "english_life": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 0,
+  "last_24h": 1,
   "previous_24h": 1,
   "news_24h": 3,
-  "examples": [],
-  "trend": 0.5
+  "examples": [
+   {
+    "title": "Feliz navidad inmundo animal y feliz año nuevo",
+    "url": "https://kick.com/epichitsdc"
+   }
+  ],
+  "trend": 1.0
  }
 }
