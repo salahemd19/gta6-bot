@@ -89,7 +89,7 @@ def report():
     ff("-i", final, "-vf", "scale=1280:720", "-c:v", "libx264", "-preset", "medium", "-crf", 25, "-maxrate", "1500k", "-bufsize", "3000k",
        "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", keep / f"{PID}_preview_720p.mp4")
     pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", str(final), "-f", "s16le", "-ac", "1", "-ar", "16000", "-"], capture_output=True).stdout
-    segs, _ = WhisperModel("base", device="cpu", compute_type="int8").transcribe(np.frombuffer(pcm, np.int16).astype("f4") / 32768, language="fr", beam_size=5)
+    segs, _ = WhisperModel("medium", device="cpu", compute_type="int8").transcribe(np.frombuffer(pcm, np.int16).astype("f4") / 32768, language="fr", beam_size=5)
     heard = [[round(s.start, 1), round(s.end, 1), s.text.strip()] for s in segs]
     said = " ".join(b["narration"] for b in S.load(PID)["beats"])
     a, b = N.plain_words(said), N.plain_words(" ".join(h[2] for h in heard))
