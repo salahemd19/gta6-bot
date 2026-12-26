@@ -1730,3 +1730,13 @@
 {"at": "2026-12-26T10:13:59+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
 {"at": "2026-12-26T11:51:21+00:00", "job": "daily", "result": "ok", "detail": "already 4 made today | youtube 4/4 today | tiktok 4/4 today | instagram 4/4 today"}
 {"at": "2026-12-26T11:51:24+00:00", "job": "recovery", "result": "ok", "detail": "telegram.yml was stale; started again"}
+{"at": "2026-12-26T13:33:32+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-12-26T13:36:41+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
+{"at": "2026-12-26T13:36:41+00:00", "job": "calendar", "result": "ok", "detail": "youtube 4/4 today | tiktok 4/4 today | instagram 4/4 today"}
+{"at": "2026-12-26T13:36:41+00:00", "job": "post_youtube", "result": "ok", "detail": "nothing to upload"}
+{"at": "2026-12-26T13:36:43+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled nothing; confirmed ['vci-20261225-062910 youtube posted', 'vci-20261225-062910 tiktok reminder sent to the phone, waiting for the owner to publish', 'vci-20261225-062910 instagram posted']"}
+{"at": "2026-12-26T13:36:43+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
+{"at": "2026-12-26T13:36:45+00:00", "job": "analytics_collect", "result": "ok", "detail": "36 YouTube readings; 70 new retention readings"}
+{"at": "2026-12-26T13:36:48+00:00", "job": "social_stats", "result": "ok", "detail": "TikTok: 25 readings, confirmed public: ['vci-20261225-062910']"}
+{"at": "2026-12-26T13:36:49+00:00", "job": "monitor", "result": "ok", "detail": "4 checks; alerts: none; unexpected state changes: 0"}
+{"at": "2026-12-26T13:36:49+00:00", "job": "produce", "result": "ok", "detail": "automatic approval: the daily job makes the videos (ops.yml daily cron)"}
