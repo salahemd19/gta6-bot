@@ -1728,3 +1728,5 @@
 {"at": "2026-12-26T10:13:56+00:00", "job": "analytics_collect", "result": "ok", "detail": "34 YouTube readings; 70 new retention readings"}
 {"at": "2026-12-26T10:13:59+00:00", "job": "social_stats", "result": "ok", "detail": "TikTok: 23 readings, confirmed public: none new"}
 {"at": "2026-12-26T10:13:59+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
+{"at": "2026-12-26T11:51:21+00:00", "job": "daily", "result": "ok", "detail": "already 4 made today | youtube 4/4 today | tiktok 4/4 today | instagram 4/4 today"}
+{"at": "2026-12-26T11:51:24+00:00", "job": "recovery", "result": "ok", "detail": "telegram.yml was stale; started again"}
