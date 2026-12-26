@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T20:33+00:00",
+ "generated": "2026-12-26T21:01+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -30,7 +30,7 @@
        "utc": "2026-12-26T19:20+00:00",
        "window": "fixed",
        "id": "vci-20261225-061843",
-       "status": "scheduled",
+       "status": "posted",
        "title": "GTA 6 Gameplay FR – Un hydravion amerrit dans les arbres [60FPS]"
       },
       {
@@ -148,14 +148,6 @@
        "title": "GTA 6 Gameplay FR – Une voiture rouge percute une glissière d'autoroute [60FPS]"
       },
       {
-       "local": "19:20",
-       "utc": "2026-12-26T19:20+00:00",
-       "window": "fixed",
-       "id": "vci-20261225-061843",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Un hydravion amerrit dans les arbres [60FPS]"
-      },
-      {
        "local": "21:05",
        "utc": "2026-12-26T21:05+00:00",
        "window": "fixed",
@@ -197,9 +189,32 @@
        "local": "21:05",
        "utc": "2026-12-27T21:05+00:00",
        "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261225-061843",
+       "status": "assigned",
+       "title": "GTA 6 Gameplay FR – Un hydravion amerrit dans les arbres [60FPS]",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261225-061843_tiktok.mp4",
+        "caption": "GTA 6 Gameplay FR – Un hydravion amerrit dans les arbres [60FPS] 🎥 cissouryne (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-heist",
+         "title": "VCI Heist",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -26.0
+        }
+       }
       }
      ]
     },
@@ -244,8 +259,8 @@
    ],
    "target": 28,
    "cap": 4,
-   "filled_today": 4,
-   "empty_next_days": 5
+   "filled_today": 3,
+   "empty_next_days": 4
   },
   "instagram": {
    "days": [
@@ -274,7 +289,7 @@
        "utc": "2026-12-26T19:50+00:00",
        "window": "fixed",
        "id": "vci-20261225-061843",
-       "status": "scheduled",
+       "status": "posted",
        "title": "GTA 6 Gameplay FR – Un hydravion amerrit dans les arbres [60FPS]"
       },
       {
@@ -378,5 +393,11 @@
   }
  ],
  "waiting_approval": [],
- "missed": []
+ "missed": [
+  {
+   "id": "vci-20261225-061843",
+   "platform": "tiktok",
+   "slot": "2026-12-26T19:20:00+00:00"
+  }
+ ]
 }

@@ -1780,3 +1780,10 @@
 {"at": "2026-12-26T20:36:39+00:00", "job": "music_trends", "result": "ok", "detail": "3619 songs tracked"}
 {"at": "2026-12-26T20:36:45+00:00", "job": "monitor", "result": "ok", "detail": "10 checks; alerts: none; unexpected state changes: 0"}
 {"at": "2026-12-26T20:36:45+00:00", "job": "produce", "result": "ok", "detail": "automatic approval: the daily job makes the videos (ops.yml daily cron)"}
+{"at": "2026-12-26T20:57:23+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-12-26T21:01:06+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
+{"at": "2026-12-26T21:01:06+00:00", "job": "calendar", "result": "ok", "detail": "youtube 4/4 today | tiktok 3/4 today | instagram 4/4 today"}
+{"at": "2026-12-26T21:01:06+00:00", "job": "post_youtube", "result": "ok", "detail": "nothing to upload"}
+{"at": "2026-12-26T21:01:10+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled ['vci-20261225-061843 tiktok']; confirmed nothing"}
+{"at": "2026-12-26T21:01:10+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
+{"at": "2026-12-26T21:01:10+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
