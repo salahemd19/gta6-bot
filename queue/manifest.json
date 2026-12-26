@@ -7213,9 +7213,9 @@
   "score": 0,
   "render_seconds": 76,
   "slot": "2026-12-26T06:41:22+00:00",
-  "youtube": "pending",
-  "tiktok": "pending",
-  "instagram": "pending",
+  "youtube": "scheduled 2026-12-27T16:30+00:00",
+  "tiktok": "scheduled 2026-12-27T16:30+00:00",
+  "instagram": "scheduled 2026-12-27T16:30+00:00",
   "approved_by": "automatic QC 2026-12-26T06:42:49+00:00",
   "edits": {
    "zoom_punch": true,
@@ -7234,7 +7234,11 @@
   "issue": 109,
   "slot_youtube": "2026-12-27T16:30+00:00",
   "slot_tiktok": "2026-12-27T16:30+00:00",
-  "slot_instagram": "2026-12-27T16:30+00:00"
+  "slot_instagram": "2026-12-27T16:30+00:00",
+  "youtube_api_id": "BEXNtL0Lt7U",
+  "youtube_url": "https://www.youtube.com/shorts/BEXNtL0Lt7U",
+  "instagram_buffer_id": "6b2f73c373b72b98a404a200",
+  "tiktok_buffer_id": "6b2f73c32b0a871074290eaf"
  },
  {
   "id": "vci-20261226-064615",
@@ -7314,9 +7318,9 @@
   "score": 0,
   "render_seconds": 71,
   "slot": "2026-12-26T06:46:15+00:00",
-  "youtube": "pending",
-  "tiktok": "pending",
-  "instagram": "pending",
+  "youtube": "scheduled 2026-12-27T19:20+00:00",
+  "tiktok": "scheduled 2026-12-27T19:20+00:00",
+  "instagram": "scheduled 2026-12-27T19:20+00:00",
   "approved_by": "automatic QC 2026-12-26T06:47:28+00:00",
   "edits": {
    "zoom_punch": true,
@@ -7335,7 +7339,11 @@
   "issue": 110,
   "slot_youtube": "2026-12-27T19:20+00:00",
   "slot_tiktok": "2026-12-27T19:20+00:00",
-  "slot_instagram": "2026-12-27T19:20+00:00"
+  "slot_instagram": "2026-12-27T19:20+00:00",
+  "youtube_api_id": "c2R0hK33Xco",
+  "youtube_url": "https://www.youtube.com/shorts/c2R0hK33Xco",
+  "instagram_buffer_id": "6b2f73c59150bd720a961423",
+  "tiktok_buffer_id": "6b2f73c56a8dfd2bf71efe80"
  },
  {
   "id": "vci-20261226-064735",
@@ -7415,9 +7423,9 @@
   "score": 0,
   "render_seconds": 78,
   "slot": "2026-12-26T06:47:35+00:00",
-  "youtube": "pending",
-  "tiktok": "pending",
-  "instagram": "pending",
+  "youtube": "scheduled 2026-12-26T21:05+00:00",
+  "tiktok": "scheduled 2026-12-26T21:05+00:00",
+  "instagram": "scheduled 2026-12-26T21:05+00:00",
   "approved_by": "automatic QC 2026-12-26T06:48:54+00:00",
   "edits": {
    "zoom_punch": true,
@@ -7436,7 +7444,11 @@
   "issue": 111,
   "slot_youtube": "2026-12-26T21:05+00:00",
   "slot_tiktok": "2026-12-26T21:05+00:00",
-  "slot_instagram": "2026-12-26T21:05+00:00"
+  "slot_instagram": "2026-12-26T21:05+00:00",
+  "youtube_api_id": "_BbvbjFyrww",
+  "youtube_url": "https://www.youtube.com/shorts/_BbvbjFyrww",
+  "instagram_buffer_id": "6b2f73c020526577bbb06d31",
+  "tiktok_buffer_id": "6b2f73c16a8dfd2bf71efe63"
  },
  {
   "id": "vci-20261226-065107",
@@ -7516,9 +7528,9 @@
   "score": 0,
   "render_seconds": 69,
   "slot": "2026-12-26T06:51:07+00:00",
-  "youtube": "pending",
-  "tiktok": "pending",
-  "instagram": "pending",
+  "youtube": "scheduled 2026-12-27T12:45+00:00",
+  "tiktok": "scheduled 2026-12-27T12:45+00:00",
+  "instagram": "scheduled 2026-12-27T12:45+00:00",
   "approved_by": "automatic QC 2026-12-26T06:52:26+00:00",
   "edits": {
    "zoom_punch": true,
@@ -7537,6 +7549,10 @@
   "issue": 112,
   "slot_youtube": "2026-12-27T12:45+00:00",
   "slot_tiktok": "2026-12-27T12:45+00:00",
-  "slot_instagram": "2026-12-27T12:45+00:00"
+  "slot_instagram": "2026-12-27T12:45+00:00",
+  "youtube_api_id": "cODcwOpwn-k",
+  "youtube_url": "https://www.youtube.com/shorts/cODcwOpwn-k",
+  "instagram_buffer_id": "6b2f73c16a8dfd2bf71efe64",
+  "tiktok_buffer_id": "6b2f73c29150bd720a9613dc"
  }
 ]

@@ -19313,5 +19313,151 @@
    "fight_or_crime": false
   },
   "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-064d8247b8": {
+  "verdict": "reject",
+  "reason": "Marche dans une ruelle avant un braquage, rien ne se passe.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-7543d43edc": {
+  "verdict": "reject",
+  "reason": "Pillage de coffres de banque, pas de vrai événement ni payoff.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-b1669b0fa5": {
+  "verdict": "reject",
+  "reason": "Marche sur la plage, aucun événement net.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-1a28013715": {
+  "verdict": "reject",
+  "reason": "Marche, téléphone et parking, rien de nommable.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-2b4f07e7fd": {
+  "verdict": "reject",
+  "reason": "Moto en ville puis carte, aucun événement.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-7374e8bd15": {
+  "verdict": "reject",
+  "reason": "Marche dans l'herbe, rien ne se passe.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-9e01b653fd": {
+  "verdict": "reject",
+  "reason": "Bagarre à mains nues sur des personnes, payoff flou.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-866edb69a4": {
+  "verdict": "reject",
+  "reason": "Marche de nuit dans des décors de Noël, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-1ea06b8ac3": {
+  "verdict": "reject",
+  "reason": "Moto de nuit puis carte et menus, aucun événement.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-1935cd2a40": {
+  "verdict": "reject",
+  "reason": "Scènes en intérieur sombre, contenu sexuel suggéré, menus.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-108defa131": {
+  "verdict": "reject",
+  "reason": "Course de nuit, accrochage peu lisible, trop sombre, événement incertain.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-5eb4e7a069": {
+  "verdict": "reject",
+  "reason": "Vol en avion sur le décor, crash trop incertain et coupure sombre dans la fenêtre.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-f5d2342103": {
+  "verdict": "reject",
+  "reason": "Trophée et moto de nuit, pas d'événement de gameplay.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-bbb77f541b": {
+  "verdict": "reject",
+  "reason": "Carjacking avec piétons percutés, violence sur personne, trop incertain.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-c04bd01b31": {
+  "verdict": "reject",
+  "reason": "Bagarre puis mort, violence sur personne, pas de payoff net.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-75ba51be33": {
+  "verdict": "reject",
+  "reason": "Cinématique de l'histoire (cours de yoga).",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-faa96360f5": {
+  "verdict": "reject",
+  "reason": "Marche dans l'herbe puis facecam seule, aucun événement.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-1d26501bdd": {
+  "verdict": "reject",
+  "reason": "Moto de nuit dans la ville, rien ne se passe.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-4e6b7b8173": {
+  "verdict": "reject",
+  "reason": "Scène sombre vue du dessus, explosion peu lisible, trop sombre.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-a0c0c8a734": {
+  "verdict": "reject",
+  "reason": "Scène rouge sombre peu lisible, aucun événement net.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-67a2c89cb1": {
+  "verdict": "reject",
+  "reason": "Conduite sur autoroute de nuit sans incident.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-570b140e22": {
+  "verdict": "reject",
+  "reason": "Marche dans la rue, rien de nommable.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-1633b91859": {
+  "verdict": "reject",
+  "reason": "Marche puis camionnette, événement incertain et peu lisible.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-5bc22cab31": {
+  "verdict": "keep",
+  "action_fr": "Une voiture violette est percutée par un camion sur l'autoroute, puis une autre voiture finit sur le muret.",
+  "hooks_fr": [
+   "LA VOITURE VIOLETTE VA FINIR OÙ ?",
+   "CAMION OU MURET : QUI GAGNE ?",
+   "L'AUTOROUTE A FAIT QUOI À LA VIOLETTE ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   3.0,
+   15.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.45,
+  "impact_s": 5.6,
+  "title_fr": "Un carambolage sur l'autoroute avec une voiture violette",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-26"
  }
 }
