@@ -2,10 +2,10 @@
  "jobs": {
   "approvals": {
    "failures": 0,
-   "last_ok": "2026-12-26T07:54:56+00:00",
+   "last_ok": "2026-12-26T09:09:48+00:00",
    "result": "no new decision",
    "error": null,
-   "last_try": "2026-12-26T07:54:55+00:00"
+   "last_try": "2026-12-26T09:09:46+00:00"
   },
   "produce": {
    "failures": 0,
@@ -16,52 +16,52 @@
   },
   "calendar": {
    "failures": 0,
-   "last_ok": "2026-12-26T07:58:47+00:00",
+   "last_ok": "2026-12-26T09:12:36+00:00",
    "result": "youtube 4/4 today | tiktok 4/4 today | instagram 4/4 today",
    "error": null,
-   "last_try": "2026-12-26T07:58:46+00:00"
+   "last_try": "2026-12-26T09:12:36+00:00"
   },
   "analytics_collect": {
    "failures": 0,
-   "last_ok": "2026-12-26T07:59:03+00:00",
-   "result": "35 YouTube readings; 70 new retention readings",
+   "last_ok": "2026-12-26T09:12:38+00:00",
+   "result": "34 YouTube readings; 71 new retention readings",
    "error": null,
-   "last_try": "2026-12-26T07:59:01+00:00"
+   "last_try": "2026-12-26T09:12:36+00:00"
   },
   "analytics_report": {
    "failures": 0,
-   "last_ok": "2026-12-25T21:07:46+00:00",
-   "result": "youtube: 190 videos, 66 with 24 h; tiktok: 62 videos, 12 with 24 h; instagram: 18 videos, 3 with 24 h",
+   "last_ok": "2026-12-26T09:12:41+00:00",
+   "result": "youtube: 190 videos, 68 with 24 h; tiktok: 62 videos, 13 with 24 h; instagram: 18 videos, 3 with 24 h",
    "error": null,
-   "last_try": "2026-12-25T21:07:45+00:00"
+   "last_try": "2026-12-26T09:12:40+00:00"
   },
   "reviews": {
    "failures": 0,
-   "last_ok": "2026-12-26T07:58:46+00:00",
-   "result": "24 verdicts recorded, 0 refused",
+   "last_ok": "2026-12-26T09:12:36+00:00",
+   "result": "no new verdict",
    "error": null,
-   "last_try": "2026-12-26T07:54:56+00:00"
+   "last_try": "2026-12-26T09:09:48+00:00"
   },
   "post_buffer": {
    "failures": 0,
-   "last_ok": "2026-12-26T07:59:01+00:00",
-   "result": "scheduled ['vci-20261226-064735 instagram', 'vci-20261226-064735 tiktok', 'vci-20261226-065107 instagram', 'vci-20261226-065107 tiktok', 'vci-20261226-064118 instagram', 'vci-20261226-064118 tiktok', 'vci-20261226-064615 instagram', 'vci-20261226-064615 tiktok']; confirmed nothing",
+   "last_ok": "2026-12-26T09:12:36+00:00",
+   "result": "scheduled nothing; confirmed nothing",
    "error": null,
-   "last_try": "2026-12-26T07:58:56+00:00"
+   "last_try": "2026-12-26T09:12:36+00:00"
   },
   "verify_youtube": {
    "failures": 0,
-   "last_ok": "2026-12-26T07:59:01+00:00",
+   "last_ok": "2026-12-26T09:12:36+00:00",
    "result": "nothing to verify",
    "error": null,
-   "last_try": "2026-12-26T07:59:01+00:00"
+   "last_try": "2026-12-26T09:12:36+00:00"
   },
   "monitor": {
    "failures": 0,
-   "last_ok": "2026-12-26T07:59:07+00:00",
+   "last_ok": "2026-12-26T09:12:41+00:00",
    "result": "0 checks; alerts: none; unexpected state changes: 0",
    "error": null,
-   "last_try": "2026-12-26T07:59:07+00:00"
+   "last_try": "2026-12-26T09:12:41+00:00"
   },
   "music_trends": {
    "failures": 0,
@@ -79,57 +79,55 @@
   },
   "post_youtube": {
    "failures": 0,
-   "last_ok": "2026-12-26T07:58:56+00:00",
-   "result": "uploaded ['vci-20261226-064735 2026-12-26T21:05 _BbvbjFyrww', 'vci-20261226-065107 2026-12-27T12:45 cODcwOpwn-k', 'vci-20261226-064118 2026-12-27T16:30 BEXNtL0Lt7U', 'vci-20261226-064615 2026-12-27T19:20 c2R0hK33Xco']",
+   "last_ok": "2026-12-26T09:12:36+00:00",
+   "result": "nothing to upload",
    "error": null,
-   "last_try": "2026-12-26T07:58:47+00:00"
+   "last_try": "2026-12-26T09:12:36+00:00"
   },
   "social_stats": {
    "failures": 0,
-   "last_ok": "2026-12-26T07:59:07+00:00",
-   "result": "TikTok: 23 readings, confirmed public: none new; Buffer: 0 readings (18 Reels), Reels confirmed: none new",
+   "last_ok": "2026-12-26T09:12:40+00:00",
+   "result": "TikTok: 23 readings, confirmed public: none new",
    "error": null,
-   "last_try": "2026-12-26T07:59:03+00:00"
+   "last_try": "2026-12-26T09:12:38+00:00"
   }
  },
  "workflows": {
   "radar.yml": {
    "name": "Discovery radar",
-   "health": "stale",
-   "age_h": 5.4,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51885045875",
-   "recovered": "stale:51885045875"
+   "health": "ok",
+   "age_h": 0.1,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51925687812"
   },
   "engine.yml": {
    "name": "Ingest and analysis",
    "health": "ok",
-   "age_h": 2.3,
+   "age_h": 3.5,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51904229318"
   },
   "backup.yml": {
    "name": "Database backup",
    "health": "ok",
-   "age_h": 28.1,
+   "age_h": 29.3,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51720503194"
   },
   "post.yml": {
    "name": "Publisher",
-   "health": "stale",
-   "age_h": 6.4,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51878561648",
-   "recovered": "stale:51878561648"
+   "health": "ok",
+   "age_h": 0.7,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51922003553"
   },
   "telegram.yml": {
    "name": "Telegram approvals",
    "health": "ok",
-   "age_h": 1.0,
+   "age_h": 2.2,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51912323717"
   },
   "narrated.yml": {
    "name": "Narrated videos",
    "health": "ok",
-   "age_h": 5.3,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51885462065"
+   "age_h": 0.7,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51922201872"
   }
  },
  "alerts": [
@@ -137,8 +135,6 @@
   "3 youtube video(s) public but not shown to anyone (0 to 2 views): GTA 6 : ce chien fait du jet-ski (top 8 des animaux) (24/12 19:00); GTA 6 : elle saute d'un avion et vise ce trou (top 7) (25/12 11:00); GTA 6 : il arrête un train pour le braquer (top 7) (25/12 19:00)",
   "7 tiktok video(s) public but not shown to anyone (0 to 2 views): GTA 6 Gameplay FR – Un SUV blanc enchaîne les collision (24/12 18:30); GTA 6 Gameplay FR – Une voiture orange se retourne dans (24/12 19:15); GTA 6 Gameplay FR – Une voiture roule sur le flanc sur  (24/12 20:00); GTA 6 Gameplay FR – Une voiture percute une glissière e (24/12 20:45); GTA 6 Gameplay FR – Une Corvette jaune défonce des bari (24/12 21:30); GTA 6 Gameplay FR – Une voiture rouge se crashe sur l'a (25/12 15:00); GTA 6 : ce chien en jet-ski te rapporte 1 218 $. Découv (25/12 17:15)",
   "Not confirmed public: vci-20261224-110013 on tiktok",
-  "Not confirmed public: vci-20261225-062047 on instagram",
-  "Workflow Discovery radar: stale",
-  "Workflow Publisher: stale"
+  "Not confirmed public: vci-20261225-062047 on instagram"
  ]
 }

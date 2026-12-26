@@ -1,15 +1,15 @@
-# VICECITY INTEL — Weekly report (2026-12-25)
+# VICECITY INTEL — Weekly report (2026-12-26)
 
 ## Youtube
 - Videos published in the last 7 days with data: 34
-- Median 24 h views: 849 (n=28)
-- Most viewed: GTA 6 Gameplay FR – Une décapotable atterrit sur un toit avec un pneu géant [60FPS] (4319)
+- Median 24 h views: 849 (n=30)
+- Most viewed: GTA 6 Gameplay FR – Une décapotable atterrit sur un toit avec un pneu géant [60FPS] (4653)
 - Not collected: completion, rewatches
 
 ## Tiktok
 - Videos published in the last 7 days with data: 23
-- Median 24 h views: 467 (n=12)
-- Most viewed: GTA 6 Gameplay FR – Un jet-ski percute un yacht en pleine mer [60FPS]... (773)
+- Median 24 h views: 228 (n=13)
+- Most viewed: GTA 6 Gameplay FR – Une voiture tombe d'un pont levant dans l'eau [60... (774)
 - Not collected: impressions, avg_watch_s, retention, completion, rewatches, followers_gained, followers
 
 ## Instagram
@@ -25,12 +25,12 @@
 - [youtube] weekday: 'Wednesday' (n=11, median 972) is ahead of 'Sunday' (n=5, median 50). Give it more slots and keep measuring; this is a correlation.
 - [youtube] window: 'evening' (n=32, median 657) is ahead of 'lunch' (n=5, median 80). Give it more slots and keep measuring; this is a correlation.
 - [youtube] Possible audience fatigue on ALERTE LEONIDA: median of the last 5 is more than 30% below the 5 before.
-- [tiktok] 12 videos have a 24 h reading; 20 are needed before recommending changes.
+- [tiktok] 13 videos have a 24 h reading; 20 are needed before recommending changes.
 - [instagram] 3 videos have a 24 h reading; 20 are needed before recommending changes.
 
 ## Experiments
-- tiktok-window: collecting (afternoon n=2, lunch n=1, outside windows n=4, evening n=5)
-- youtube-window: readable (afternoon n=4, evening n=32, outside windows n=25, lunch n=5)
+- tiktok-window: readable (afternoon n=2, lunch n=1, outside windows n=5, evening n=5)
+- youtube-window: readable (afternoon n=4, evening n=32, outside windows n=27, lunch n=5)
 - youtube-format: readable (raw n=30, top n=4, top5 n=1, top3 n=21, top2 n=2)
 - youtube-length: collecting (under 20 s n=51, 20-34 s n=2)
 - hook-style: collecting (no data)
