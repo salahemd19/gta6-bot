@@ -19167,5 +19167,151 @@
    "fight_or_crime": false
   },
   "by": "Cloud Claude review 2026-12-25"
+ },
+ "VCI-43cada3f2d": {
+  "verdict": "reject",
+  "reason": "Intérieur de maison, personne ne fait rien de nommable, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-6c30391df8": {
+  "verdict": "reject",
+  "reason": "Mort puis carte, menus, aucun événement net.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-c4f0329fd5": {
+  "verdict": "reject",
+  "reason": "Braquage de magasin, violence sur personne, pas de payoff clair.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-eb04eb16e9": {
+  "verdict": "reject",
+  "reason": "Marche discrète dans des couloirs sombres, rien ne se passe.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-c61455284c": {
+  "verdict": "reject",
+  "reason": "Marche dans le décor, aucun événement.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-c0422314c8": {
+  "verdict": "reject",
+  "reason": "Course de nuit, accrochage mineur, événement trop faible.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-d1d42d9098": {
+  "verdict": "reject",
+  "reason": "Marche, carte de collection et carte ouverte, aucun événement.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-a09cae8dd7": {
+  "verdict": "reject",
+  "reason": "Scène sombre, course à pied, pas d'événement lisible.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-a784fee72e": {
+  "verdict": "reject",
+  "reason": "Marche et nage dans le marais, rien de nommable.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-cfe274efb3": {
+  "verdict": "reject",
+  "reason": "Petit accrochage entre voitures, événement mineur, pas de payoff.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-36b64953cd": {
+  "verdict": "reject",
+  "reason": "Moto en ville puis trophée à l'écran, pas d'événement dans la fenêtre.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-dee8ed7379": {
+  "verdict": "reject",
+  "reason": "Image figée sur la cascade de moto, fenêtre incertaine, rejeté par prudence.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-8f1e73373c": {
+  "verdict": "reject",
+  "reason": "Boîte de nuit sombre, aucun événement.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-2147594a12": {
+  "verdict": "reject",
+  "reason": "Conduite sans incident, seul le dernier cadre montre un choc.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-c650df0ec5": {
+  "verdict": "reject",
+  "reason": "Marche dans un parc, téléphone et menu, rien de net.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-984821acf6": {
+  "verdict": "reject",
+  "reason": "Vue aérienne de la circulation, aucun événement.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-550972b93d": {
+  "verdict": "reject",
+  "reason": "Voiture sans incident, drift anodin.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-d2a3b2a4c4": {
+  "verdict": "reject",
+  "reason": "Cinématique de l'histoire.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-8ccd9fa471": {
+  "verdict": "reject",
+  "reason": "Générique de fin.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-8557ae0351": {
+  "verdict": "reject",
+  "reason": "Trop sombre, illisible.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-7b8f16eda1": {
+  "verdict": "reject",
+  "reason": "Scène sombre de dépôt, marche, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-f7b18b80c1": {
+  "verdict": "reject",
+  "reason": "Scène d'histoire avec armes, trop sombre et violente.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-bafb1c408d": {
+  "verdict": "reject",
+  "reason": "Conduite sans incident, menu affiché.",
+  "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-b4320fe232": {
+  "verdict": "keep",
+  "action_fr": "Un 4x4 se retourne sur l'autoroute et un passant est projeté devant un camion.",
+  "hooks_fr": [
+   "LE 4X4 A FAIT QUOI SUR L'AUTOROUTE ?",
+   "LE PASSANT S'EN SORT-IL ?",
+   "CE CAMION A VU QUOI ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   0.0,
+   8.9
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 3.9,
+  "title_fr": "Un 4x4 se retourne sur l'autoroute",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-26"
  }
 }
