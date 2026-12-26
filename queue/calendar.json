@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T03:16+00:00",
+ "generated": "2026-12-26T06:52+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -37,9 +37,34 @@
        "local": "21:05",
        "utc": "2026-12-26T21:05+00:00",
        "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261226-064735",
+       "status": "assigned",
+       "title": "GTA 6 Gameplay FR – Un van se retourne sur l'autoroute [60FPS]",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261226-064735_youtube.mp4",
+        "title": "GTA 6 Gameplay FR – Un van se retourne sur l'autoroute [60FPS]",
+        "description": "Une décapotable rouge file sur l'autoroute pendant qu'un van se retourne et qu'un camion arrive à côté.\n\nGameplay : gom4rt sur Twitch – https://www.twitch.tv/gom4rt/clip/StrongDeadWren4Head-SjeLXUMTYNn9exem\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
+        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-heist",
+         "title": "VCI Heist",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -26.0
+        }
+       }
       }
      ]
     },
@@ -51,25 +76,100 @@
        "local": "12:45",
        "utc": "2026-12-27T12:45+00:00",
        "window": "lunch",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261226-065107",
+       "status": "assigned",
+       "title": "GTA 6 Gameplay FR – Une voiture se retourne sur un pont [60FPS]",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261226-065107_youtube.mp4",
+        "title": "GTA 6 Gameplay FR – Une voiture se retourne sur un pont [60FPS]",
+        "description": "Une voiture rouge file sur un pont puis percute la rambarde et se retourne.\n\nGameplay : keola sur Twitch – https://www.twitch.tv/keola/clip/PeacefulSplendidHummingbirdBCWarrior-FS9CIYGXM6_xUk1W\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
+        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-drift",
+         "title": "VCI Drift",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -26.0
+        }
+       }
       },
       {
        "local": "16:30",
        "utc": "2026-12-27T16:30+00:00",
        "window": "afternoon",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261226-064118",
+       "status": "assigned",
+       "title": "GTA 6 Gameplay FR – Un cabriolet rouge se retourne sur l'autoroute [60FPS]",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261226-064118_youtube.mp4",
+        "title": "GTA 6 Gameplay FR – Un cabriolet rouge se retourne sur l'autoroute [60FPS]",
+        "description": "Un cabriolet rouge qui roule sur l'autoroute se retourne et finit sur le toit.\n\nGameplay : gom4rt sur Twitch – https://www.twitch.tv/gom4rt/clip/ImpartialTenaciousVanillaItsBoshyTime-hQXEgGXpU1ygpx1F\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
+        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-heist",
+         "title": "VCI Heist",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -26.0
+        }
+       }
       },
       {
        "local": "19:20",
        "utc": "2026-12-27T19:20+00:00",
        "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261226-064615",
+       "status": "assigned",
+       "title": "GTA 6 Gameplay FR – Une voiture se retourne sur un pont d'autoroute [60FPS]",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261226-064615_youtube.mp4",
+        "title": "GTA 6 Gameplay FR – Une voiture se retourne sur un pont d'autoroute [60FPS]",
+        "description": "Une voiture orange se retourne sur un pont d'autoroute de nuit.\n\nGameplay : lu_k sur Twitch – https://www.twitch.tv/lu_k/clip/HappySeductiveBorkCurseLit-e60r9ridDAE9u51Q\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
+        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-drift",
+         "title": "VCI Drift",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -26.0
+        }
+       }
       },
       {
        "local": "21:05",
@@ -122,8 +222,8 @@
    ],
    "target": 28,
    "cap": 4,
-   "filled_today": 3,
-   "empty_next_days": 9
+   "filled_today": 4,
+   "empty_next_days": 5
   },
   "tiktok": {
    "days": [
@@ -159,9 +259,32 @@
        "local": "21:05",
        "utc": "2026-12-26T21:05+00:00",
        "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261226-064735",
+       "status": "assigned",
+       "title": "GTA 6 Gameplay FR – Un van se retourne sur l'autoroute [60FPS]",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261226-064735_tiktok.mp4",
+        "caption": "GTA 6 Gameplay FR – Un van se retourne sur l'autoroute [60FPS] 🎥 gom4rt (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-heist",
+         "title": "VCI Heist",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -26.0
+        }
+       }
       }
      ]
     },
@@ -173,25 +296,94 @@
        "local": "12:45",
        "utc": "2026-12-27T12:45+00:00",
        "window": "lunch",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261226-065107",
+       "status": "assigned",
+       "title": "GTA 6 Gameplay FR – Une voiture se retourne sur un pont [60FPS]",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261226-065107_tiktok.mp4",
+        "caption": "GTA 6 Gameplay FR – Une voiture se retourne sur un pont [60FPS] 🎥 keola (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-drift",
+         "title": "VCI Drift",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -26.0
+        }
+       }
       },
       {
        "local": "16:30",
        "utc": "2026-12-27T16:30+00:00",
        "window": "afternoon",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261226-064118",
+       "status": "assigned",
+       "title": "GTA 6 Gameplay FR – Un cabriolet rouge se retourne sur l'autoroute [60FPS]",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261226-064118_tiktok.mp4",
+        "caption": "GTA 6 Gameplay FR – Un cabriolet rouge se retourne sur l'autoroute [60FPS] 🎥 gom4rt (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-heist",
+         "title": "VCI Heist",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -26.0
+        }
+       }
       },
       {
        "local": "19:20",
        "utc": "2026-12-27T19:20+00:00",
        "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261226-064615",
+       "status": "assigned",
+       "title": "GTA 6 Gameplay FR – Une voiture se retourne sur un pont d'autoroute [60FPS]",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261226-064615_tiktok.mp4",
+        "caption": "GTA 6 Gameplay FR – Une voiture se retourne sur un pont d'autoroute [60FPS] 🎥 lu_k (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-drift",
+         "title": "VCI Drift",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -26.0
+        }
+       }
       },
       {
        "local": "21:05",
@@ -244,8 +436,8 @@
    ],
    "target": 28,
    "cap": 4,
-   "filled_today": 3,
-   "empty_next_days": 9
+   "filled_today": 4,
+   "empty_next_days": 5
   },
   "instagram": {
    "days": [
@@ -281,9 +473,32 @@
        "local": "21:05",
        "utc": "2026-12-26T21:05+00:00",
        "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261226-064735",
+       "status": "assigned",
+       "title": "GTA 6 Gameplay FR – Un van se retourne sur l'autoroute [60FPS]",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261226-064735_youtube.mp4",
+        "caption": "GTA 6 Gameplay FR – Un van se retourne sur l'autoroute [60FPS] 🎥 gom4rt (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-heist",
+         "title": "VCI Heist",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -26.0
+        }
+       }
       }
      ]
     },
@@ -295,25 +510,94 @@
        "local": "12:45",
        "utc": "2026-12-27T12:45+00:00",
        "window": "lunch",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261226-065107",
+       "status": "assigned",
+       "title": "GTA 6 Gameplay FR – Une voiture se retourne sur un pont [60FPS]",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261226-065107_youtube.mp4",
+        "caption": "GTA 6 Gameplay FR – Une voiture se retourne sur un pont [60FPS] 🎥 keola (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-drift",
+         "title": "VCI Drift",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -26.0
+        }
+       }
       },
       {
        "local": "16:30",
        "utc": "2026-12-27T16:30+00:00",
        "window": "afternoon",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261226-064118",
+       "status": "assigned",
+       "title": "GTA 6 Gameplay FR – Un cabriolet rouge se retourne sur l'autoroute [60FPS]",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261226-064118_youtube.mp4",
+        "caption": "GTA 6 Gameplay FR – Un cabriolet rouge se retourne sur l'autoroute [60FPS] 🎥 gom4rt (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-heist",
+         "title": "VCI Heist",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -26.0
+        }
+       }
       },
       {
        "local": "19:20",
        "utc": "2026-12-27T19:20+00:00",
        "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261226-064615",
+       "status": "assigned",
+       "title": "GTA 6 Gameplay FR – Une voiture se retourne sur un pont d'autoroute [60FPS]",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261226-064615_youtube.mp4",
+        "caption": "GTA 6 Gameplay FR – Une voiture se retourne sur un pont d'autoroute [60FPS] 🎥 lu_k (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-drift",
+         "title": "VCI Drift",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -26.0
+        }
+       }
       },
       {
        "local": "21:05",
@@ -366,8 +650,8 @@
    ],
    "target": 28,
    "cap": 4,
-   "filled_today": 3,
-   "empty_next_days": 9
+   "filled_today": 4,
+   "empty_next_days": 5
   }
  },
  "blocked": [

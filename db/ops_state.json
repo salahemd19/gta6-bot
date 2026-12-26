@@ -72,10 +72,10 @@
   },
   "daily": {
    "failures": 0,
-   "last_ok": "2026-12-25T16:30:49+00:00",
-   "result": "already 4 made today | youtube 1/4 today | tiktok 1/4 today | instagram 1/4 today",
+   "last_ok": "2026-12-26T06:52:31+00:00",
+   "result": "produced vci-20261226-064118, vci-20261226-064615, vci-20261226-064735, vci-20261226-065107; failed automatic QC: VCI-2bc9f498da (letterbox: black bars held 4.00 s (worst 11% of the picture;), VCI-1ab3b27cd1 (letterbox: black bars held 1.50 s (worst 11% of the picture;), VCI-c3cb93c9b7 (letterbox: black bars held 3.25 s (worst 10% of the picture;), VCI-3a02acbaa3 (edge_text: 3 frame(s) with text cut at the edge and steady o), VCI-dc6c57fea6 (letterbox: black bars held 1.50 s (worst 11% of the picture;), VCI-b39260b05c (letterbox: black bars held 0.75 s (worst 8% of the picture; ) | youtube 4/4 today | tiktok 4/4 today | instagram 4/4 today",
    "error": null,
-   "last_try": "2026-12-25T16:30:49+00:00"
+   "last_try": "2026-12-26T06:40:05+00:00"
   },
   "post_youtube": {
    "failures": 0,
@@ -96,44 +96,46 @@
   "radar.yml": {
    "name": "Discovery radar",
    "health": "ok",
-   "age_h": 4.3,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51855462968"
+   "age_h": 4.2,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51885045875"
   },
   "engine.yml": {
    "name": "Ingest and analysis",
    "health": "ok",
-   "age_h": 2.6,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51866938044"
+   "age_h": 1.2,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51904229318"
   },
   "backup.yml": {
    "name": "Database backup",
    "health": "ok",
-   "age_h": 22.5,
+   "age_h": 26.9,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51720503194"
   },
   "post.yml": {
    "name": "Publisher",
    "health": "ok",
-   "age_h": 0.8,
+   "age_h": 5.2,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51878561648"
   },
   "telegram.yml": {
    "name": "Telegram approvals",
-   "health": "ok",
-   "age_h": 1.5,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51873814901"
+   "health": "stale",
+   "age_h": 6.0,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51873814901",
+   "recovered": "stale:51873814901"
   },
   "narrated.yml": {
    "name": "Narrated videos",
    "health": "ok",
-   "age_h": 1.9,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51871621094"
+   "age_h": 4.2,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/51885462065"
   }
  },
  "alerts": [
   "3 youtube video(s) public but not shown to anyone (0 to 2 views): GTA 6 : ce chien fait du jet-ski (top 8 des animaux) (24/12 19:00); GTA 6 : elle saute d'un avion et vise ce trou (top 7) (25/12 11:00); GTA 6 : il arrête un train pour le braquer (top 7) (25/12 19:00)",
   "7 tiktok video(s) public but not shown to anyone (0 to 2 views): GTA 6 Gameplay FR – Un SUV blanc enchaîne les collision (24/12 18:30); GTA 6 Gameplay FR – Une voiture orange se retourne dans (24/12 19:15); GTA 6 Gameplay FR – Une voiture roule sur le flanc sur  (24/12 20:00); GTA 6 Gameplay FR – Une voiture percute une glissière e (24/12 20:45); GTA 6 Gameplay FR – Une Corvette jaune défonce des bari (24/12 21:30); GTA 6 Gameplay FR – Une voiture rouge se crashe sur l'a (25/12 15:00); GTA 6 : ce chien en jet-ski te rapporte 1 218 $. Découv (25/12 17:15)",
   "Not confirmed public: vci-20261224-110013 on tiktok",
-  "Not confirmed public: vci-20261225-062047 on instagram"
+  "Not confirmed public: vci-20261225-062047 on instagram",
+  "Workflow Telegram approvals: stale"
  ]
 }

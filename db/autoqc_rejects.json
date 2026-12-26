@@ -83,5 +83,35 @@
   "at": "2026-12-25T06:29:08+00:00",
   "id": "vci-20261225-062738",
   "why": "edge_text: 3 frame(s) with text cut at the edge and steady on screen (3 cut boxes in all): 7.5s right 'Attendez!Alors'; 8.0s right 'Attendez! Alors'; 10.5s right '!Comment'"
+ },
+ "VCI-2bc9f498da": {
+  "at": "2026-12-26T06:41:16+00:00",
+  "id": "vci-20261226-064009",
+  "why": "letterbox: black bars held 4.00 s (worst 11% of the picture; limit 5% for 0.75 s)"
+ },
+ "VCI-1ab3b27cd1": {
+  "at": "2026-12-26T06:43:47+00:00",
+  "id": "vci-20261226-064256",
+  "why": "letterbox: black bars held 1.50 s (worst 11% of the picture; limit 5% for 0.75 s)"
+ },
+ "VCI-c3cb93c9b7": {
+  "at": "2026-12-26T06:44:53+00:00",
+  "id": "vci-20261226-064349",
+  "why": "letterbox: black bars held 3.25 s (worst 10% of the picture; limit 5% for 0.75 s)"
+ },
+ "VCI-3a02acbaa3": {
+  "at": "2026-12-26T06:46:13+00:00",
+  "id": "vci-20261226-064455",
+  "why": "edge_text: 3 frame(s) with text cut at the edge and steady on screen (3 cut boxes in all): 0.5s left 'abitante: Allez donc'; 1.0s left 'abitante: Allez donc'; 1.5s left 'abitante: Allez donc'"
+ },
+ "VCI-dc6c57fea6": {
+  "at": "2026-12-26T06:50:13+00:00",
+  "id": "vci-20261226-064901",
+  "why": "letterbox: black bars held 1.50 s (worst 11% of the picture; limit 5% for 0.75 s)"
+ },
+ "VCI-b39260b05c": {
+  "at": "2026-12-26T06:51:05+00:00",
+  "id": "vci-20261226-065015",
+  "why": "letterbox: black bars held 0.75 s (worst 8% of the picture; limit 5% for 0.75 s)"
  }
 }

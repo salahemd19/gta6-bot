@@ -1695,3 +1695,5 @@
 {"at": "2026-12-26T02:26:12+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled nothing; confirmed nothing"}
 {"at": "2026-12-26T02:26:12+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
 {"at": "2026-12-26T02:26:13+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
+{"at": "2026-12-26T06:52:31+00:00", "job": "daily", "result": "ok", "detail": "produced vci-20261226-064118, vci-20261226-064615, vci-20261226-064735, vci-20261226-065107; failed automatic QC: VCI-2bc9f498da (letterbox: black bars held 4.00 s (worst 11% of the picture;), VCI-1ab3b27cd1 (letterbox: black bars held 1.50 s (worst 11% of the picture;), VCI-c3cb93c9b7 (letterbox: b"}
+{"at": "2026-12-26T06:52:36+00:00", "job": "recovery", "result": "ok", "detail": "telegram.yml was stale; started again"}
