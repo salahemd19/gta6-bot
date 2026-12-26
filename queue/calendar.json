@@ -1,25 +1,11 @@
 {
- "generated": "2026-12-25T21:58+00:00",
+ "generated": "2026-12-26T00:38+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
   "youtube": {
    "days": [
     {
-     "date": "2026-12-25",
-     "cap": 1,
-     "slots": [
-      {
-       "local": "14:45",
-       "utc": "2026-12-25T14:45+00:00",
-       "window": "fixed",
-       "id": "vci-20261225-062047",
-       "status": "posted",
-       "title": "GTA 6 Gameplay FR – Une voiture rouge se crashe sur l'autoroute [60FPS]"
-      }
-     ]
-    },
-    {
      "date": "2026-12-26",
      "cap": 4,
      "slots": [
@@ -94,30 +80,54 @@
        "title": null
       }
      ]
+    },
+    {
+     "date": "2026-12-28",
+     "cap": 4,
+     "slots": [
+      {
+       "local": "12:45",
+       "utc": "2026-12-28T12:45+00:00",
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "16:30",
+       "utc": "2026-12-28T16:30+00:00",
+       "window": "afternoon",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "19:20",
+       "utc": "2026-12-28T19:20+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "21:05",
+       "utc": "2026-12-28T21:05+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      }
+     ]
     }
    ],
    "target": 28,
    "cap": 4,
-   "filled_today": 1,
-   "empty_next_days": 5
+   "filled_today": 3,
+   "empty_next_days": 9
   },
   "tiktok": {
    "days": [
     {
-     "date": "2026-12-25",
-     "cap": 1,
-     "slots": [
-      {
-       "local": "15:00",
-       "utc": "2026-12-25T15:00+00:00",
-       "window": "fixed",
-       "id": "vci-20261225-062047",
-       "status": "posted",
-       "title": "GTA 6 Gameplay FR – Une voiture rouge se crashe sur l'autoroute [60FPS]"
-      }
-     ]
-    },
-    {
      "date": "2026-12-26",
      "cap": 4,
      "slots": [
@@ -192,29 +202,53 @@
        "title": null
       }
      ]
+    },
+    {
+     "date": "2026-12-28",
+     "cap": 4,
+     "slots": [
+      {
+       "local": "12:45",
+       "utc": "2026-12-28T12:45+00:00",
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "16:30",
+       "utc": "2026-12-28T16:30+00:00",
+       "window": "afternoon",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "19:20",
+       "utc": "2026-12-28T19:20+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "21:05",
+       "utc": "2026-12-28T21:05+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      }
+     ]
     }
    ],
    "target": 28,
    "cap": 4,
-   "filled_today": 1,
-   "empty_next_days": 5
+   "filled_today": 3,
+   "empty_next_days": 9
   },
   "instagram": {
    "days": [
-    {
-     "date": "2026-12-25",
-     "cap": 1,
-     "slots": [
-      {
-       "local": "15:15",
-       "utc": "2026-12-25T15:15+00:00",
-       "window": "fixed",
-       "id": "vci-20261225-062047",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Une voiture rouge se crashe sur l'autoroute [60FPS]"
-      }
-     ]
-    },
     {
      "date": "2026-12-26",
      "cap": 4,
@@ -290,12 +324,50 @@
        "title": null
       }
      ]
+    },
+    {
+     "date": "2026-12-28",
+     "cap": 4,
+     "slots": [
+      {
+       "local": "12:45",
+       "utc": "2026-12-28T12:45+00:00",
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "16:30",
+       "utc": "2026-12-28T16:30+00:00",
+       "window": "afternoon",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "19:20",
+       "utc": "2026-12-28T19:20+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "21:05",
+       "utc": "2026-12-28T21:05+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      }
+     ]
     }
    ],
    "target": 28,
    "cap": 4,
-   "filled_today": 1,
-   "empty_next_days": 5
+   "filled_today": 3,
+   "empty_next_days": 9
   }
  },
  "blocked": [
