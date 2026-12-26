@@ -1,0 +1,124 @@
+{
+ "VCI-c1306aad60": {
+  "verdict": "reject",
+  "reason": "Couloirs sombres puis balade en ville à moto, aucun événement net."
+ },
+ "VCI-8529cfd781": {
+  "verdict": "reject",
+  "reason": "Escaliers et couloirs sombres, exploration sans événement."
+ },
+ "VCI-e43fb6033e": {
+  "verdict": "reject",
+  "reason": "Nage dans une rivière, pas d'événement lisible."
+ },
+ "VCI-7c56c5d76d": {
+  "verdict": "reject",
+  "reason": "Parachute puis nage dans l'eau, rien de marquant."
+ },
+ "VCI-e265618b57": {
+  "verdict": "reject",
+  "reason": "Moto sous un pont, rien ne se passe."
+ },
+ "VCI-63f1702a5d": {
+  "verdict": "reject",
+  "reason": "Cutscene de l'histoire, puis plan sombre sans payoff."
+ },
+ "VCI-8aeada8714": {
+  "verdict": "reject",
+  "reason": "Décorations de Noël, carte et ouverture de cartes Pokémon : pas d'événement GTA."
+ },
+ "VCI-33ebe6619a": {
+  "verdict": "reject",
+  "reason": "Lampe torche dans le noir, trop sombre, rien de clair."
+ },
+ "VCI-be147a7242": {
+  "verdict": "reject",
+  "reason": "Parachute au-dessus de la ville, rien ne change."
+ },
+ "VCI-008b44e59a": {
+  "verdict": "reject",
+  "reason": "Voiture en ville puis braquage de bijouterie, pas d'événement net."
+ },
+ "VCI-5649ae386b": {
+  "verdict": "reject",
+  "reason": "Caméra du streamer puis cutscene, pas de gameplay."
+ },
+ "VCI-ddc38d7230": {
+  "verdict": "reject",
+  "reason": "Marche en ville, rien de nommable."
+ },
+ "VCI-d0a0c9c08b": {
+  "verdict": "reject",
+  "reason": "Ascenseur et toit, cutscene de mission sans événement net."
+ },
+ "VCI-07b573620f": {
+  "verdict": "reject",
+  "reason": "Voiture dans une carrière, aucun événement clair."
+ },
+ "VCI-5fcbb8f337": {
+  "verdict": "reject",
+  "reason": "Moto sur route sans incident."
+ },
+ "VCI-4479b8ca7d": {
+  "verdict": "reject",
+  "reason": "Mauvais événement identifié, aucun moment clair et fort."
+ },
+ "VCI-62be8c6bad": {
+  "verdict": "reject",
+  "reason": "Facecam du streamer seulement, pas de jeu."
+ },
+ "VCI-9a216ff26b": {
+  "verdict": "reject",
+  "reason": "Supérette, pillage sans payoff clair."
+ },
+ "VCI-7fe85b41ee": {
+  "verdict": "reject",
+  "reason": "Piscine et personnages en maillot, contenu sexualisé."
+ },
+ "VCI-d6ac547a52": {
+  "verdict": "reject",
+  "reason": "Menu de personnalisation d'une voiture, showcase."
+ },
+ "VCI-e602853be0": {
+  "verdict": "reject",
+  "reason": "Camion qui se couche, coupure probable dans la fenêtre, score 7."
+ },
+ "VCI-255f553706": {
+  "verdict": "reject",
+  "reason": "Showcase de voiture dans un garage."
+ },
+ "VCI-0c03ea5e52": {
+  "verdict": "reject",
+  "reason": "Camion qui percute un panneau, coupure probable, score 7."
+ },
+ "VCI-de14547093": {
+  "verdict": "keep",
+  "action_fr": "Un alligator attaque un personnage sur la berge du marais, qui tente de s'échapper.",
+  "hooks_fr": [
+   "L'ALLIGATOR A FAIT QUOI ENSUITE ?",
+   "IL S'EN SORT OU PAS, SUR CETTE BERGE ?",
+   "LE MARAIS OU L'ALLIGATOR : QUI GAGNE ?"
+  ],
+  "category": "LEONIDA LIFE & DETAILS",
+  "strength": 8,
+  "window": [
+   10.5,
+   24.5
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 16.0,
+  "title_fr": "Un alligator attaque un joueur dans le marais",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": true,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  }
+ }
+}
