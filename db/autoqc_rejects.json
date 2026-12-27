@@ -113,5 +113,85 @@
   "at": "2026-12-26T06:51:05+00:00",
   "id": "vci-20261226-065015",
   "why": "letterbox: black bars held 0.75 s (worst 8% of the picture; limit 5% for 0.75 s)"
+ },
+ "VCI-58a2c12132": {
+  "at": "2026-12-27T06:26:44+00:00",
+  "id": "vci-20261227-062454",
+  "why": "letterbox: black bars held 0.75 s (worst 11% of the picture; limit 5% for 0.75 s)"
+ },
+ "VCI-d7653eb42e": {
+  "at": "2026-12-27T06:28:31+00:00",
+  "id": "vci-20261227-062647",
+  "why": "edge_text: 19 frame(s) with text cut at the edge and steady on screen (29 cut boxes in all): 0.0s right 'Ca t'amuse,hein ? Ca'; 0.5s right 'Ca t'amuse,hein ? Ca'; 1.0s right 'Ca t'amuse,hein ? Ca'; 1.5s right 'Ca t'amuse, hein ? C'"
+ },
+ "VCI-c0e0020733": {
+  "at": "2026-12-27T06:30:22+00:00",
+  "id": "vci-20261227-062833",
+  "why": "edge_text: 15 frame(s) with text cut at the edge and steady on screen (17 cut boxes in all): 0.0s right 'faireletou'; 1.0s right 'delaJaso'; 1.5s right 'delaJaso'; 2.0s right 'delaJaso'"
+ },
+ "VCI-3f0fb567d6": {
+  "at": "2026-12-27T06:32:31+00:00",
+  "id": "vci-20261227-063024",
+  "why": "edge_text: 32 frame(s) with text cut at the edge and steady on screen (37 cut boxes in all): 0.0s right 'DONDE2026(LEVEL2'; 0.5s right 'DONDE2026(LEVEL2'; 1.0s right 'DONDE2026(LEVEL2'; 1.5s right 'DONDE2026(LEVEL2'"
+ },
+ "VCI-1a586ff018": {
+  "at": "2026-12-27T06:34:14+00:00",
+  "id": "vci-20261227-063234",
+  "why": "edge_text: 10 frame(s) with text cut at the edge and steady on screen (10 cut boxes in all): 0.0s left 'ASTSUB'; 0.5s left 'ASTSUB'; 1.0s left 'ASTSUB'; 1.5s left 'ASTSUB'"
+ },
+ "VCI-71f1eece0f": {
+  "at": "2026-12-27T06:36:05+00:00",
+  "id": "vci-20261227-063416",
+  "why": "edge_text: 10 frame(s) with text cut at the edge and steady on screen (13 cut boxes in all): 0.0s right 'tu te degonfles,seri'; 0.5s right 'tu te degonfles,seri'; 1.0s right 'tu te degonfles,seri'; 1.5s right 'tu te degonfles,seri'; letterbox: black bars held 3.50 s (worst 11% of the picture; limit 5% for 0.75 s)"
+ },
+ "VCI-b33ac45ae5": {
+  "at": "2026-12-27T06:37:46+00:00",
+  "id": "vci-20261227-063608",
+  "why": "edge_text: 2 frame(s) with text cut at the edge and steady on screen (22 cut boxes in all): 1.0s right 'C'estla me'; 1.0s right 'vais del'aut'; 1.0s right 'Dans quelque'; 1.0s right 'J'aireussi!T'"
+ },
+ "VCI-bfece885a2": {
+  "at": "2026-12-27T06:40:35+00:00",
+  "id": "vci-20261227-063921",
+  "why": "letterbox: black bars held 1.00 s (worst 11% of the picture; limit 5% for 0.75 s)"
+ },
+ "VCI-f60c15c0e3": {
+  "at": "2026-12-27T06:43:51+00:00",
+  "id": "vci-20261227-064233",
+  "why": "letterbox: black bars held 2.50 s (worst 11% of the picture; limit 5% for 0.75 s)"
+ },
+ "VCI-08b21ddfcd": {
+  "at": "2026-12-27T06:46:29+00:00",
+  "id": "vci-20261227-064354",
+  "why": "edge_text: 3 frame(s) with text cut at the edge and steady on screen (6 cut boxes in all): 0.0s left 'Habitante: Oh putain'; 0.5s left 'Touriste: Putain! Fa'; 10.0s left 'u leurs fantomess'il'"
+ },
+ "VCI-abcd9df620": {
+  "at": "2026-12-27T06:47:45+00:00",
+  "id": "vci-20261227-064631",
+  "why": "true_peak: -0.1 dBTP"
+ },
+ "VCI-54a862ceef": {
+  "at": "2026-12-27T06:49:47+00:00",
+  "id": "vci-20261227-064747",
+  "why": "edge_text: 28 frame(s) with text cut at the edge and steady on screen (33 cut boxes in all): 0.0s right 'Mangas'; 0.5s left 'cribez'; 0.5s right 'Mangas'; 1.0s left 'cribez'"
+ },
+ "VCI-c3f08928cb": {
+  "at": "2026-12-27T06:51:40+00:00",
+  "id": "vci-20261227-064950",
+  "why": "edge_text: 7 frame(s) with text cut at the edge and steady on screen (10 cut boxes in all): 5.0s left 'est ta mere qui t'a '; 5.5s left 'est ta mere qui t'a '; 6.0s left 'est ta mere qui t'a '; 6.5s left 'est ta mere qui t'a '"
+ },
+ "VCI-6359b56fb6": {
+  "at": "2026-12-27T06:53:15+00:00",
+  "id": "vci-20261227-065143",
+  "why": "letterbox: black bars held 3.00 s (worst 11% of the picture; limit 5% for 0.75 s)"
+ },
+ "VCI-f69cfe57b9": {
+  "at": "2026-12-27T06:57:28+00:00",
+  "id": "vci-20261227-065537",
+  "why": "edge_text: 16 frame(s) with text cut at the edge and steady on screen (25 cut boxes in all): 1.5s left 'dacity: lls vont étr'; 1.5s left 'st toxique ? C'est p'; 2.0s left 'dacity: lls vont étr'; 2.0s left 'st toxique ? C'est p'; true_peak: -0.2 dBTP"
+ },
+ "VCI-b933f78a89": {
+  "at": "2026-12-27T06:59:00+00:00",
+  "id": "vci-20261227-065730",
+  "why": "letterbox: black bars held 3.00 s (worst 11% of the picture; limit 5% for 0.75 s)"
  }
 }

@@ -6016,5 +6016,325 @@
     "volume_db": -26.0
    }
   }
+ },
+ {
+  "id": "vci-20261227-063749",
+  "created": "2026-12-27T06:37:49+00:00",
+  "template": "raw",
+  "format": "raw",
+  "category": "VIRAL MOMENTS & CHAOS",
+  "duration_s": 9.1,
+  "hook": "CETTE VOITURE VA ATTERRIR OÙ ?",
+  "sources": [
+   {
+    "content_id": "VCI-09641ae8c2",
+    "creator": "aurelienpreveaux",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/aurelienpreveaux/clip/ObservantDependableBeanNerfBlueBlaster-TMdgoQdGgcKOwNim",
+    "rights": "credited_third_party",
+    "start": 2.5,
+    "end": 11.0,
+    "at": 0.0,
+    "len": 8.5,
+    "height": 1080,
+    "dhash": "0cc4e0c044c01030",
+    "rank": null
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 85,
+  "qc": {
+   "youtube": "warn",
+   "tiktok": "warn"
+  },
+  "copy": {
+   "youtube": {
+    "title": "GTA 6 Gameplay FR – Une voiture fait un salto dans la campagne [60FPS]",
+    "description": "Une voiture bleue décolle sur un talus et fait un salto en l'air.\n\nGameplay : aurelienpreveaux sur Twitch – https://www.twitch.tv/aurelienpreveaux/clip/ObservantDependableBeanNerfBlueBlaster-TMdgoQdGgcKOwNim\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts"
+   },
+   "tiktok": {
+    "caption": "GTA 6 Gameplay FR – Une voiture fait un salto dans la campagne [60FPS] 🎥 aurelienpreveaux (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   }
+  }
+ },
+ {
+  "id": "vci-20261227-064037",
+  "created": "2026-12-27T06:40:38+00:00",
+  "template": "raw",
+  "format": "raw",
+  "category": "VIRAL MOMENTS & CHAOS",
+  "duration_s": 13.1,
+  "hook": "LE TAS DE FERRAILLE, ÇA PASSE ?",
+  "sources": [
+   {
+    "content_id": "VCI-d2c3ea3b0b",
+    "creator": "clara_doxal",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/clara_doxal/clip/AverageNastyBeefWow-CH7jNCjyhjuQ92Jg",
+    "rights": "credited_third_party",
+    "start": 2.0,
+    "end": 14.5,
+    "at": 0.0,
+    "len": 12.5,
+    "height": 1080,
+    "dhash": "33e32380c6060733",
+    "rank": null
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 108,
+  "qc": {
+   "youtube": "warn",
+   "tiktok": "warn"
+  },
+  "copy": {
+   "youtube": {
+    "title": "GTA 6 Gameplay FR – Lucia s'écrase dans un tas de ferraille [60FPS]",
+    "description": "Une voiture verte fonce dans un tas de ferraille et finit retournée, puis Lucia sort de l'épave.\n\nGameplay : clara_doxal sur Twitch – https://www.twitch.tv/clara_doxal/clip/AverageNastyBeefWow-CH7jNCjyhjuQ92Jg\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts"
+   },
+   "tiktok": {
+    "caption": "GTA 6 Gameplay FR – Lucia s'écrase dans un tas de ferraille [60FPS] 🎥 clara_doxal (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   }
+  }
+ },
+ {
+  "id": "vci-20261227-065317",
+  "created": "2026-12-27T06:53:18+00:00",
+  "template": "raw",
+  "format": "raw",
+  "category": "VIRAL MOMENTS & CHAOS",
+  "duration_s": 12.4,
+  "hook": "LE JET PRIVÉ : ILS S'EN SORTENT ?",
+  "sources": [
+   {
+    "content_id": "VCI-bd870225b3",
+    "creator": "lu_k",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/lu_k/clip/TenaciousMistyMulePhilosoraptor-TanIetNyKOodVQgi",
+    "rights": "credited_third_party",
+    "start": 10.0,
+    "end": 22.4,
+    "at": 0.0,
+    "len": 12.4,
+    "height": 1080,
+    "dhash": "d89898d830103060",
+    "rank": null
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 120,
+  "qc": {
+   "youtube": "warn",
+   "tiktok": "warn"
+  },
+  "copy": {
+   "youtube": {
+    "title": "GTA 6 Gameplay FR – Un jet privé s'écrase et les passagers tombent à la mer [60FPS]",
+    "description": "Le jet privé part en vrille dans les nuages, puis les passagers tombent vers la mer.\n\nGameplay : lu_k sur Twitch – https://www.twitch.tv/lu_k/clip/TenaciousMistyMulePhilosoraptor-TanIetNyKOodVQgi\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts"
+   },
+   "tiktok": {
+    "caption": "GTA 6 Gameplay FR – Un jet privé s'écrase et les passagers tombent à la mer [60FPS] 🎥 lu_k (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   }
+  }
+ },
+ {
+  "id": "vci-20261227-065903",
+  "created": "2026-12-27T06:59:04+00:00",
+  "template": "raw",
+  "format": "raw",
+  "category": "VIRAL MOMENTS & CHAOS",
+  "duration_s": 14.6,
+  "hook": "LE 4X4 TURQUOISE VA OÙ APRÈS ÇA ?",
+  "sources": [
+   {
+    "content_id": "VCI-9515b53231",
+    "creator": "sackzi",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/sackzi/clip/ConsiderateKnottyDeerCmonBruh-y1wD2YiNl2V6KjUq",
+    "rights": "credited_third_party",
+    "start": 5.0,
+    "end": 19.0,
+    "at": 0.0,
+    "len": 14.0,
+    "height": 1080,
+    "dhash": "f0e0bac0e6cecdc8",
+    "rank": null
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 127,
+  "qc": {
+   "youtube": "warn",
+   "tiktok": "warn"
+  },
+  "copy": {
+   "youtube": {
+    "title": "GTA 6 Gameplay FR – Un 4x4 part en tonneaux sur l'autoroute [60FPS]",
+    "description": "Un 4x4 turquoise est percuté sur l'autoroute, part en tonneaux puis retombe sur la glissière.\n\nGameplay : sackzi sur Twitch – https://www.twitch.tv/sackzi/clip/ConsiderateKnottyDeerCmonBruh-y1wD2YiNl2V6KjUq\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts"
+   },
+   "tiktok": {
+    "caption": "GTA 6 Gameplay FR – Un 4x4 part en tonneaux sur l'autoroute [60FPS] 🎥 sackzi (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   }
+  }
  }
 ]
