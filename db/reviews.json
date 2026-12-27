@@ -19605,5 +19605,125 @@
    "fight_or_crime": false
   },
   "by": "Cloud Claude review 2026-12-26"
+ },
+ "VCI-374c5b5f58": {
+  "verdict": "reject",
+  "reason": "Hélicoptère au-dessus d'un paysage puis écran de mort: pas d'événement net.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-3fec02ba8d": {
+  "verdict": "reject",
+  "reason": "Conduite de nuit sombre, illisible, pas d'événement clair.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-8abdf0cc10": {
+  "verdict": "reject",
+  "reason": "Fusillade dans un labo sombre, armes et illisible, pas de payoff net.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-65f4948e63": {
+  "verdict": "reject",
+  "reason": "Convoi de motos, accident trop bref et incertain; strict: rejet.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-869848d41e": {
+  "verdict": "reject",
+  "reason": "Trajet en moto sans événement clair.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-ee450b33f5": {
+  "verdict": "reject",
+  "reason": "Marche dans un skatepark, rien ne se passe.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-8a85e7d892": {
+  "verdict": "reject",
+  "reason": "Marche, menus et téléphone, bagarre peu lisible.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-ec198d4c21": {
+  "verdict": "reject",
+  "reason": "Mission scénarisée / cinématique avec armes, écran d'échec.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-595adfbec8": {
+  "verdict": "reject",
+  "reason": "Saut mineur de toit sur des matelas, événement faible (<8).",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-5cf1ff6334": {
+  "verdict": "reject",
+  "reason": "Course sous la pluie, léger contact, événement mineur.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-a52481b575": {
+  "verdict": "reject",
+  "reason": "Marche, carte et menu, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-fcfb14c13e": {
+  "verdict": "reject",
+  "reason": "Personnage près d'un mur, rien de notable.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-c1ef246699": {
+  "verdict": "reject",
+  "reason": "Coffre de banque et fusillade SWAT, pas de moment clair.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-bce9efc4f1": {
+  "verdict": "reject",
+  "reason": "Trop court (8 s) et mort d'un personnage, violence.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-d2501a9881": {
+  "verdict": "reject",
+  "reason": "Vol d'avion sans payoff clair, atterrissage confus.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-6818806169": {
+  "verdict": "reject",
+  "reason": "Bagarre de rue de nuit, violence sur personne, illisible.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-74929d3e25": {
+  "verdict": "reject",
+  "reason": "Conduite de moto sans incident.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-820a3a2350": {
+  "verdict": "reject",
+  "reason": "Camion dans le marais et alligator lointain, pas de payoff net.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-614ec5acda": {
+  "verdict": "reject",
+  "reason": "Trop court (5 s) et bagarre avec vigiles.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-8258ca15eb": {
+  "verdict": "reject",
+  "reason": "Visée et code de porte, pas d'événement visible.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-cc10d4aad7": {
+  "verdict": "reject",
+  "reason": "Voiture de nuit sans événement.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-b44f5e145b": {
+  "verdict": "reject",
+  "reason": "Dérapage et collision peu clairs, événement mineur.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-2ba169bdde": {
+  "verdict": "reject",
+  "reason": "Carambolage lointain dans la ville, peu lisible, pas de payoff net.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-884256585d": {
+  "verdict": "reject",
+  "reason": "Cycliste renversé, violence sur personne, scène confuse.",
+  "by": "Cloud Claude review 2026-12-27"
  }
 }
