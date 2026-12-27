@@ -1845,3 +1845,6 @@
 {"at": "2026-12-27T09:52:56+00:00", "job": "social_stats", "result": "ok", "detail": "TikTok: 27 readings, confirmed public: none new; Buffer: 0 readings (14 Reels), Reels confirmed: none new"}
 {"at": "2026-12-27T09:52:56+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
 {"at": "2026-12-27T09:53:02+00:00", "job": "recovery", "result": "ok", "detail": "post.yml was stale; started again"}
+{"at": "2026-12-27T11:58:40+00:00", "job": "daily", "result": "ok", "detail": "already 4 made today | youtube 4/4 today | tiktok 4/4 today | instagram 4/4 today"}
+{"at": "2026-12-27T11:58:43+00:00", "job": "recovery", "result": "ok", "detail": "radar.yml was stale; started again"}
+{"at": "2026-12-27T11:58:46+00:00", "job": "recovery", "result": "ok", "detail": "telegram.yml was stale; started again"}
