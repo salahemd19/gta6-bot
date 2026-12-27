@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T19:53+00:00",
+ "generated": "2026-12-27T21:28+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -32,39 +32,6 @@
        "id": "vci-20261226-064615",
        "status": "scheduled",
        "title": "GTA 6 Gameplay FR – Une voiture se retourne sur un pont d'autoroute [60FPS]"
-      },
-      {
-       "local": "21:05",
-       "utc": "2026-12-27T21:05+00:00",
-       "id": "vci-20261227-065903",
-       "window": "evening",
-       "status": "assigned",
-       "title": "GTA 6 Gameplay FR – Un 4x4 part en tonneaux sur l'autoroute [60FPS]",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261227-065903_youtube.mp4",
-        "title": "GTA 6 Gameplay FR – Un 4x4 part en tonneaux sur l'autoroute [60FPS]",
-        "description": "Un 4x4 turquoise est percuté sur l'autoroute, part en tonneaux puis retombe sur la glissière.\n\nGameplay : sackzi sur Twitch – https://www.twitch.tv/sackzi/clip/ConsiderateKnottyDeerCmonBruh-y1wD2YiNl2V6KjUq\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
-        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-drift",
-         "title": "VCI Drift",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [],
-         "volume_db": -26.0
-        }
-       }
       }
      ]
     },
@@ -175,9 +142,34 @@
        "local": "21:05",
        "utc": "2026-12-28T21:05+00:00",
        "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261227-065903",
+       "status": "assigned",
+       "title": "GTA 6 Gameplay FR – Un 4x4 part en tonneaux sur l'autoroute [60FPS]",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261227-065903_youtube.mp4",
+        "title": "GTA 6 Gameplay FR – Un 4x4 part en tonneaux sur l'autoroute [60FPS]",
+        "description": "Un 4x4 turquoise est percuté sur l'autoroute, part en tonneaux puis retombe sur la glissière.\n\nGameplay : sackzi sur Twitch – https://www.twitch.tv/sackzi/clip/ConsiderateKnottyDeerCmonBruh-y1wD2YiNl2V6KjUq\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
+        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-drift",
+         "title": "VCI Drift",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -26.0
+        }
+       }
       }
      ]
     },
@@ -222,8 +214,8 @@
    ],
    "target": 28,
    "cap": 4,
-   "filled_today": 4,
-   "empty_next_days": 5
+   "filled_today": 3,
+   "empty_next_days": 4
   },
   "tiktok": {
    "days": [
@@ -374,7 +366,7 @@
        "utc": "2026-12-27T19:20+00:00",
        "window": "fixed",
        "id": "vci-20261226-064615",
-       "status": "scheduled",
+       "status": "posted",
        "title": "GTA 6 Gameplay FR – Une voiture se retourne sur un pont d'autoroute [60FPS]"
       },
       {
