@@ -19725,5 +19725,151 @@
   "verdict": "reject",
   "reason": "Cycliste renversé, violence sur personne, scène confuse.",
   "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-0f92f7400e": {
+  "verdict": "reject",
+  "reason": "Pick-up sur un chemin de terre, conduite sans événement net.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-21a6f7e364": {
+  "verdict": "reject",
+  "reason": "Intérieur d'avion de nuit puis vue de l'aéroport, rien de précis ne se passe.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-555a9894a5": {
+  "verdict": "reject",
+  "reason": "Fête sur un toit, personnes en maillot, menu ouvert: pas d'événement, contenu limite.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-90afdafcba": {
+  "verdict": "reject",
+  "reason": "Voiture qui renverse un passant, événement bref et violence sur personne; strict: rejet.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-8241b37cbb": {
+  "verdict": "reject",
+  "reason": "Plongeon depuis un bateau, événement mineur.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-6b988b3393": {
+  "verdict": "reject",
+  "reason": "Moto en ville puis carte, pas d'événement clair.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-ba38481afc": {
+  "verdict": "reject",
+  "reason": "Accident puis piétons au sol, violence sur personnes, payoff peu net.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-a5b6ab46c9": {
+  "verdict": "reject",
+  "reason": "Escalade d'une grue, pas de payoff net.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-51fb3944b0": {
+  "verdict": "reject",
+  "reason": "Tir au fusil de précision puis moto, armes et événement flou.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-309bd59ed2": {
+  "verdict": "reject",
+  "reason": "Caméra de joueur uniquement, pas d'image de jeu.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-bb27e16664": {
+  "verdict": "reject",
+  "reason": "Trajet en moto puis escaliers, aucun événement.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-73f0e4b762": {
+  "verdict": "reject",
+  "reason": "Conduite sur autoroute sans incident.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-75c0eaac69": {
+  "verdict": "reject",
+  "reason": "Marche près d'un hélicoptère, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-10fe6ffbc8": {
+  "verdict": "reject",
+  "reason": "Tigre tué puis écran de mort, violence animale et gore léger.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-0553ad9882": {
+  "verdict": "reject",
+  "reason": "Avion contre un poteau puis écran de mort, setup trop long.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-fd3ecd2ef8": {
+  "verdict": "reject",
+  "reason": "Avion qui s'écrase puis écran de mort, peu lisible.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-dc307cf077": {
+  "verdict": "reject",
+  "reason": "Pick-up rose sur la route, aucun événement.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-adbad2d9c6": {
+  "verdict": "reject",
+  "reason": "Moto de nuit, trop sombre puis écran de mort.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-8abd97dd0f": {
+  "verdict": "reject",
+  "reason": "Course dans le noir puis carte, aucun événement.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-1c5c6e35d1": {
+  "verdict": "reject",
+  "reason": "Saut de moto puis possible collision avec ambulance, continuité incertaine; strict: rejet.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-d8729cac4b": {
+  "verdict": "reject",
+  "reason": "Course à pied en forêt sombre, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-100c578405": {
+  "verdict": "reject",
+  "reason": "Voiture à l'arrêt, rien ne se passe.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-91be0cf808": {
+  "verdict": "reject",
+  "reason": "Braquage de coffres, intérieur, rien de clair, risque d'armes.",
+  "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-6396e7803e": {
+  "verdict": "keep",
+  "action_fr": "Un pick-up lancé sur une autoroute en travaux part en tonneau et finit sur le toit.",
+  "hooks_fr": [
+   "LE PICK-UP VA FAIRE QUOI ?",
+   "AUTOROUTE EN TRAVAUX : ÇA PASSE ?",
+   "CE PICK-UP ARRIVE À TOUT ÉVITER ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   1.0,
+   10.5
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 4.0,
+  "title_fr": "Un pick-up se retourne sur une autoroute en travaux",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-27"
  }
 }
