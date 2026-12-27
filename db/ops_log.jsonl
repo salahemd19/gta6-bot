@@ -1875,3 +1875,13 @@
 {"at": "2026-12-27T15:53:17+00:00", "job": "analytics_collect", "result": "ok", "detail": "38 YouTube readings; 67 new retention readings"}
 {"at": "2026-12-27T15:53:19+00:00", "job": "social_stats", "result": "ok", "detail": "TikTok: 29 readings, confirmed public: none new"}
 {"at": "2026-12-27T15:53:21+00:00", "job": "monitor", "result": "ok", "detail": "5 checks; alerts: ['vidéo 112 youtube : non publiée à 3h']; unexpected state changes: 0"}
+{"at": "2026-12-27T17:09:55+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-12-27T17:13:00+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
+{"at": "2026-12-27T17:13:00+00:00", "job": "calendar", "result": "ok", "detail": "youtube 4/4 today | tiktok 4/4 today | instagram 4/4 today"}
+{"at": "2026-12-27T17:13:01+00:00", "job": "post_youtube", "result": "error (attempt 1/1)", "detail": "RuntimeError: not public 45 min after the slot: ['vci-20261226-064735', 'vci-20261226-065107']; no further uploads until this is solved"}
+{"at": "2026-12-27T17:13:02+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled nothing; confirmed ['vci-20261226-064118 tiktok reminder sent to the phone, waiting for the owner to publish', 'vci-20261226-064118 instagram posted']"}
+{"at": "2026-12-27T17:13:03+00:00", "job": "verify_youtube", "result": "ok", "detail": "0 confirmed public; still not public after 2 h: vci-20261226-064735, vci-20261226-065107"}
+{"at": "2026-12-27T17:13:09+00:00", "job": "analytics_collect", "result": "ok", "detail": "38 YouTube readings; 66 new retention readings"}
+{"at": "2026-12-27T17:13:12+00:00", "job": "social_stats", "result": "ok", "detail": "TikTok: 30 readings, confirmed public: ['vci-20261226-064118']"}
+{"at": "2026-12-27T17:13:14+00:00", "job": "monitor", "result": "ok", "detail": "3 checks; alerts: none; unexpected state changes: 0"}
+{"at": "2026-12-27T17:13:14+00:00", "job": "produce", "result": "ok", "detail": "automatic approval: the daily job makes the videos (ops.yml daily cron)"}
