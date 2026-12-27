@@ -1825,3 +1825,13 @@
 {"at": "2026-12-27T02:54:21+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
 {"at": "2026-12-27T07:01:29+00:00", "job": "daily", "result": "ok", "detail": "produced vci-20261227-063749, vci-20261227-064037, vci-20261227-065317, vci-20261227-065903; failed automatic QC: VCI-58a2c12132 (letterbox: black bars held 0.75 s (worst 11% of the picture;), VCI-d7653eb42e (edge_text: 19 frame(s) with text cut at the edge and steady ), VCI-c0e0020733 (edge_text: 1"}
 {"at": "2026-12-27T07:01:33+00:00", "job": "recovery", "result": "ok", "detail": "telegram.yml was stale; started again"}
+{"at": "2026-12-27T07:20:19+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-12-27T07:23:31+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
+{"at": "2026-12-27T07:23:31+00:00", "job": "calendar", "result": "ok", "detail": "youtube 4/4 today | tiktok 4/4 today | instagram 4/4 today"}
+{"at": "2026-12-27T07:23:31+00:00", "job": "post_youtube", "result": "error (attempt 1/1)", "detail": "RuntimeError: not public 45 min after the slot: ['vci-20261226-064735']; no further uploads until this is solved"}
+{"at": "2026-12-27T07:23:36+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled ['vci-20261227-065903 instagram', 'vci-20261227-065317 instagram', 'vci-20261227-065903 tiktok', 'vci-20261227-064037 instagram', 'vci-20261227-065317 tiktok', 'vci-20261227-063749 instagram', 'vci-20261227-064037 tiktok', 'vci-20261227-063749 tiktok']; confirmed nothing"}
+{"at": "2026-12-27T07:23:37+00:00", "job": "verify_youtube", "result": "ok", "detail": "0 confirmed public; still not public after 2 h: vci-20261226-064735"}
+{"at": "2026-12-27T07:23:39+00:00", "job": "analytics_collect", "result": "ok", "detail": "38 YouTube readings; 66 new retention readings"}
+{"at": "2026-12-27T07:23:41+00:00", "job": "social_stats", "result": "ok", "detail": "TikTok: 27 readings, confirmed public: none new"}
+{"at": "2026-12-27T07:23:41+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
+{"at": "2026-12-27T07:23:41+00:00", "job": "produce", "result": "ok", "detail": "automatic approval: the daily job makes the videos (ops.yml daily cron)"}
