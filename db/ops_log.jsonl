@@ -1859,3 +1859,10 @@
 {"at": "2026-12-27T14:07:17+00:00", "job": "analytics_report", "result": "ok", "detail": "youtube: 195 videos, 76 with 24 h; tiktok: 67 videos, 18 with 24 h; instagram: 21 videos, 5 with 24 h"}
 {"at": "2026-12-27T14:07:19+00:00", "job": "monitor", "result": "ok", "detail": "8 checks; alerts: none; unexpected state changes: 0"}
 {"at": "2026-12-27T14:07:19+00:00", "job": "produce", "result": "ok", "detail": "automatic approval: the daily job makes the videos (ops.yml daily cron)"}
+{"at": "2026-12-27T14:42:26+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-12-27T14:46:12+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
+{"at": "2026-12-27T14:46:12+00:00", "job": "calendar", "result": "ok", "detail": "youtube 4/4 today | tiktok 4/4 today | instagram 4/4 today"}
+{"at": "2026-12-27T14:46:13+00:00", "job": "post_youtube", "result": "error (attempt 1/1)", "detail": "RuntimeError: not public 45 min after the slot: ['vci-20261226-064735', 'vci-20261226-065107']; no further uploads until this is solved"}
+{"at": "2026-12-27T14:46:13+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled nothing; confirmed nothing"}
+{"at": "2026-12-27T14:46:13+00:00", "job": "verify_youtube", "result": "ok", "detail": "0 confirmed public; still not public after 2 h: vci-20261226-064735, vci-20261226-065107"}
+{"at": "2026-12-27T14:46:14+00:00", "job": "monitor", "result": "ok", "detail": "2 checks; alerts: none; unexpected state changes: 0"}
