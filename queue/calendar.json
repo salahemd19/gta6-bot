@@ -1,49 +1,11 @@
 {
- "generated": "2026-12-26T22:39+00:00",
+ "generated": "2026-12-27T00:07+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
   "youtube": {
    "days": [
     {
-     "date": "2026-12-26",
-     "cap": 4,
-     "slots": [
-      {
-       "local": "12:45",
-       "utc": "2026-12-26T12:45+00:00",
-       "window": "fixed",
-       "id": "vci-20261225-062910",
-       "status": "posted",
-       "title": "GTA 6 Gameplay FR – Un motard chute sur l'autoroute [60FPS]"
-      },
-      {
-       "local": "16:30",
-       "utc": "2026-12-26T16:30+00:00",
-       "window": "fixed",
-       "id": "vci-20261225-062359",
-       "status": "posted",
-       "title": "GTA 6 Gameplay FR – Une voiture rouge percute une glissière d'autoroute [60FPS]"
-      },
-      {
-       "local": "19:20",
-       "utc": "2026-12-26T19:20+00:00",
-       "window": "fixed",
-       "id": "vci-20261225-061843",
-       "status": "posted",
-       "title": "GTA 6 Gameplay FR – Un hydravion amerrit dans les arbres [60FPS]"
-      },
-      {
-       "local": "21:05",
-       "utc": "2026-12-26T21:05+00:00",
-       "window": "fixed",
-       "id": "vci-20261226-064735",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Un van se retourne sur l'autoroute [60FPS]"
-      }
-     ]
-    },
-    {
      "date": "2026-12-27",
      "cap": 4,
      "slots": [
@@ -118,90 +80,14 @@
        "title": null
       }
      ]
-    }
-   ],
-   "target": 28,
-   "cap": 4,
-   "filled_today": 4,
-   "empty_next_days": 5
-  },
-  "tiktok": {
-   "days": [
-    {
-     "date": "2026-12-26",
-     "cap": 4,
-     "slots": [
-      {
-       "local": "12:45",
-       "utc": "2026-12-26T12:45+00:00",
-       "window": "fixed",
-       "id": "vci-20261225-062910",
-       "status": "posted",
-       "title": "GTA 6 Gameplay FR – Un motard chute sur l'autoroute [60FPS]"
-      },
-      {
-       "local": "16:30",
-       "utc": "2026-12-26T16:30+00:00",
-       "window": "fixed",
-       "id": "vci-20261225-062359",
-       "status": "posted",
-       "title": "GTA 6 Gameplay FR – Une voiture rouge percute une glissière d'autoroute [60FPS]"
-      },
-      {
-       "local": "21:05",
-       "utc": "2026-12-26T21:05+00:00",
-       "window": "fixed",
-       "id": "vci-20261226-064735",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Un van se retourne sur l'autoroute [60FPS]"
-      }
-     ]
     },
     {
-     "date": "2026-12-27",
+     "date": "2026-12-29",
      "cap": 4,
      "slots": [
       {
        "local": "12:45",
-       "utc": "2026-12-27T12:45+00:00",
-       "window": "fixed",
-       "id": "vci-20261226-065107",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Une voiture se retourne sur un pont [60FPS]"
-      },
-      {
-       "local": "16:30",
-       "utc": "2026-12-27T16:30+00:00",
-       "window": "fixed",
-       "id": "vci-20261226-064118",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Un cabriolet rouge se retourne sur l'autoroute [60FPS]"
-      },
-      {
-       "local": "19:20",
-       "utc": "2026-12-27T19:20+00:00",
-       "window": "fixed",
-       "id": "vci-20261226-064615",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Une voiture se retourne sur un pont d'autoroute [60FPS]"
-      },
-      {
-       "local": "21:05",
-       "utc": "2026-12-27T21:05+00:00",
-       "window": "fixed",
-       "id": "vci-20261225-061843",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Un hydravion amerrit dans les arbres [60FPS]"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "cap": 4,
-     "slots": [
-      {
-       "local": "12:45",
-       "utc": "2026-12-28T12:45+00:00",
+       "utc": "2026-12-29T12:45+00:00",
        "window": "lunch",
        "id": null,
        "status": "empty",
@@ -209,7 +95,7 @@
       },
       {
        "local": "16:30",
-       "utc": "2026-12-28T16:30+00:00",
+       "utc": "2026-12-29T16:30+00:00",
        "window": "afternoon",
        "id": null,
        "status": "empty",
@@ -217,7 +103,7 @@
       },
       {
        "local": "19:20",
-       "utc": "2026-12-28T19:20+00:00",
+       "utc": "2026-12-29T19:20+00:00",
        "window": "evening",
        "id": null,
        "status": "empty",
@@ -225,7 +111,7 @@
       },
       {
        "local": "21:05",
-       "utc": "2026-12-28T21:05+00:00",
+       "utc": "2026-12-29T21:05+00:00",
        "window": "evening",
        "id": null,
        "status": "empty",
@@ -237,48 +123,132 @@
    "target": 28,
    "cap": 4,
    "filled_today": 3,
-   "empty_next_days": 4
+   "empty_next_days": 9
   },
-  "instagram": {
+  "tiktok": {
    "days": [
     {
-     "date": "2026-12-26",
+     "date": "2026-12-27",
      "cap": 4,
      "slots": [
       {
-       "local": "13:15",
-       "utc": "2026-12-26T13:15+00:00",
+       "local": "12:45",
+       "utc": "2026-12-27T12:45+00:00",
        "window": "fixed",
-       "id": "vci-20261225-062910",
-       "status": "posted",
-       "title": "GTA 6 Gameplay FR – Un motard chute sur l'autoroute [60FPS]"
+       "id": "vci-20261226-065107",
+       "status": "scheduled",
+       "title": "GTA 6 Gameplay FR – Une voiture se retourne sur un pont [60FPS]"
       },
       {
-       "local": "17:00",
-       "utc": "2026-12-26T17:00+00:00",
+       "local": "16:30",
+       "utc": "2026-12-27T16:30+00:00",
        "window": "fixed",
-       "id": "vci-20261225-062359",
-       "status": "posted",
-       "title": "GTA 6 Gameplay FR – Une voiture rouge percute une glissière d'autoroute [60FPS]"
+       "id": "vci-20261226-064118",
+       "status": "scheduled",
+       "title": "GTA 6 Gameplay FR – Un cabriolet rouge se retourne sur l'autoroute [60FPS]"
       },
       {
-       "local": "19:50",
-       "utc": "2026-12-26T19:50+00:00",
+       "local": "19:20",
+       "utc": "2026-12-27T19:20+00:00",
        "window": "fixed",
-       "id": "vci-20261225-061843",
-       "status": "posted",
-       "title": "GTA 6 Gameplay FR – Un hydravion amerrit dans les arbres [60FPS]"
+       "id": "vci-20261226-064615",
+       "status": "scheduled",
+       "title": "GTA 6 Gameplay FR – Une voiture se retourne sur un pont d'autoroute [60FPS]"
       },
       {
        "local": "21:05",
-       "utc": "2026-12-26T21:05+00:00",
+       "utc": "2026-12-27T21:05+00:00",
        "window": "fixed",
-       "id": "vci-20261226-064735",
+       "id": "vci-20261225-061843",
        "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Un van se retourne sur l'autoroute [60FPS]"
+       "title": "GTA 6 Gameplay FR – Un hydravion amerrit dans les arbres [60FPS]"
       }
      ]
     },
+    {
+     "date": "2026-12-28",
+     "cap": 4,
+     "slots": [
+      {
+       "local": "12:45",
+       "utc": "2026-12-28T12:45+00:00",
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "16:30",
+       "utc": "2026-12-28T16:30+00:00",
+       "window": "afternoon",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "19:20",
+       "utc": "2026-12-28T19:20+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "21:05",
+       "utc": "2026-12-28T21:05+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "cap": 4,
+     "slots": [
+      {
+       "local": "12:45",
+       "utc": "2026-12-29T12:45+00:00",
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "16:30",
+       "utc": "2026-12-29T16:30+00:00",
+       "window": "afternoon",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "19:20",
+       "utc": "2026-12-29T19:20+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "21:05",
+       "utc": "2026-12-29T21:05+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      }
+     ]
+    }
+   ],
+   "target": 28,
+   "cap": 4,
+   "filled_today": 4,
+   "empty_next_days": 8
+  },
+  "instagram": {
+   "days": [
     {
      "date": "2026-12-27",
      "cap": 4,
@@ -354,12 +324,50 @@
        "title": null
       }
      ]
+    },
+    {
+     "date": "2026-12-29",
+     "cap": 4,
+     "slots": [
+      {
+       "local": "12:45",
+       "utc": "2026-12-29T12:45+00:00",
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "16:30",
+       "utc": "2026-12-29T16:30+00:00",
+       "window": "afternoon",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "19:20",
+       "utc": "2026-12-29T19:20+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "21:05",
+       "utc": "2026-12-29T21:05+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      }
+     ]
     }
    ],
    "target": 28,
    "cap": 4,
-   "filled_today": 4,
-   "empty_next_days": 5
+   "filled_today": 3,
+   "empty_next_days": 9
   }
  },
  "blocked": [
