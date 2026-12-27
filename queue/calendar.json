@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T21:28+00:00",
+ "generated": "2026-12-27T22:39+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -141,8 +141,8 @@
       {
        "local": "21:05",
        "utc": "2026-12-28T21:05+00:00",
-       "window": "evening",
        "id": "vci-20261227-065903",
+       "window": "evening",
        "status": "assigned",
        "title": "GTA 6 Gameplay FR – Un 4x4 part en tonneaux sur l'autoroute [60FPS]",
        "package": {
@@ -244,7 +244,7 @@
        "utc": "2026-12-27T19:20+00:00",
        "window": "fixed",
        "id": "vci-20261226-064615",
-       "status": "scheduled",
+       "status": "posted",
        "title": "GTA 6 Gameplay FR – Une voiture se retourne sur un pont d'autoroute [60FPS]"
       },
       {
@@ -252,7 +252,7 @@
        "utc": "2026-12-27T21:05+00:00",
        "window": "fixed",
        "id": "vci-20261225-061843",
-       "status": "scheduled",
+       "status": "posted",
        "title": "GTA 6 Gameplay FR – Un hydravion amerrit dans les arbres [60FPS]"
       }
      ]
@@ -374,7 +374,7 @@
        "utc": "2026-12-27T21:05+00:00",
        "window": "fixed",
        "id": "vci-20261227-065903",
-       "status": "scheduled",
+       "status": "posted",
        "title": "GTA 6 Gameplay FR – Un 4x4 part en tonneaux sur l'autoroute [60FPS]"
       }
      ]
