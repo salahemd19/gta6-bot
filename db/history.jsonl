@@ -103722,3 +103722,8 @@
 {"at": "2026-12-27T15:53:10+00:00", "id": "VCI-91be0cf808", "by": "review", "changes": {"status": ["analysed", "rejected_review"], "state": ["active", "rejected"], "manual_state": [null, true]}, "note": "Braquage de coffres, intérieur, rien de clair, risque d'armes."}
 {"at": "2026-12-27T15:53:10+00:00", "id": "VCI-6396e7803e", "by": "review", "changes": {"authenticity": ["unchecked", "verified_by_review"], "authenticity_evidence": [[], ["Frame sheet reviewed 2026-12-27"]]}, "note": "kept after frame review"}
 {"at": "2026-12-27T15:53:12+00:00", "id": "VCI-6396e7803e", "by": "review", "changes": {"viral_potential": [6.47, 6.42]}, "note": "sync"}
+{"at": "2026-12-27T19:08:52+00:00", "id": "VCI-92022e43ea", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-27T19:08:52+00:00", "id": "VCI-89bf2a6b0c", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-27T19:08:52+00:00", "id": "VCI-0163e39456", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-27T19:08:52+00:00", "id": "VCI-07f58eaf12", "by": "pipeline", "changes": {"created": [null, "https://kick.com/blowketing/clips/clip_01M8HSRJMGFNC7MY55Y7253S3D"]}, "note": ""}
+{"at": "2026-12-27T19:08:52+00:00", "id": "VCI-07f58eaf12", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
