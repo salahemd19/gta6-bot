@@ -7988,5 +7988,106 @@
   "tiktok_buffer_id": "6b30bcf5eecc05c0d3db9b13",
   "feedback_applied": "approved",
   "instagram_url": "https://www.instagram.com/reel/Dhd2x_Hp1N2/"
+ },
+ {
+  "id": "vci-20261228-070605",
+  "type": "raw",
+  "created": "2026-12-28T07:06:08+00:00",
+  "title": "GTA 6 Gameplay FR – Un pick-up se retourne sur une autoroute en travaux [60FPS]",
+  "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261228-070605_youtube.mp4",
+  "video_url_tiktok": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261228-070605_tiktok.mp4",
+  "sheet_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261228-070605_youtube_sheet.jpg",
+  "youtube_description": "Un pick-up lancé sur une autoroute en travaux part en tonneau et finit sur le toit.\n\nGameplay : yavanah__ sur Twitch – https://www.twitch.tv/yavanah__/clip/SpikyRoundDaikonShadyLulu-V1f7Nsm_Fzxl1XYN\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
+  "tiktok_caption": "GTA 6 Gameplay FR – Un pick-up se retourne sur une autoroute en travaux [60FPS] 🎥 yavanah__ (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+  "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   }
+  },
+  "sources": [
+   {
+    "content_id": "VCI-6396e7803e",
+    "creator": "yavanah__",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/yavanah__/clip/SpikyRoundDaikonShadyLulu-V1f7Nsm_Fzxl1XYN",
+    "rights": "credited_third_party",
+    "start": 1.0,
+    "end": 10.5,
+    "at": 0.0,
+    "len": 9.5,
+    "height": 1080,
+    "dhash": "060e0908650dcc4c",
+    "rank": null
+   }
+  ],
+  "streamer": "yavanah__",
+  "rights": "credited_third_party",
+  "authenticity": "verified_by_review",
+  "category": "RACING & VEHICLES",
+  "series": "",
+  "template": "raw",
+  "hook": "LE PICK-UP VA FAIRE QUOI ?",
+  "duration_s": 10.1,
+  "score": 0,
+  "render_seconds": 65,
+  "slot": "2026-12-28T07:06:08+00:00",
+  "youtube": "pending",
+  "tiktok": "pending",
+  "instagram": "pending",
+  "approved_by": "automatic QC 2026-12-28T07:07:09+00:00",
+  "edits": {
+   "zoom_punch": true,
+   "speed_ramp": [
+    2.85,
+    3.45,
+    0.5
+   ],
+   "flash": true,
+   "sfx": [
+    "riser",
+    "impact"
+   ],
+   "hook_pop": true
+  },
+  "issue": 117,
+  "slot_youtube": "2026-12-29T12:45+00:00",
+  "slot_tiktok": "2026-12-29T12:45+00:00",
+  "slot_instagram": "2026-12-28T21:05+00:00"
  }
 ]
