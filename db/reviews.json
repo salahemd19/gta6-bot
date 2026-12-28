@@ -20137,5 +20137,18 @@
    "fight_or_crime": true
   },
   "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-6a1e9fd041": {
+  "verdict": "narrated",
+  "by": "cloud narration writer 2026-12-28",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  }
  }
 }
