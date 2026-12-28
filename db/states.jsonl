@@ -495,3 +495,6 @@
 {"at": "2026-12-27T21:32:01+00:00", "item": "vci-20261226-064615", "issue": 110, "platform": "tiktok", "state": "ANALYTICS_PENDING", "evidence": "public link, no statistics yet: https://www.tiktok.com/@vicecity_intel1/video/7724065844602408231", "from": "PROCESSING"}
 {"at": "2026-12-27T21:32:01+00:00", "item": "vci-20261226-064735", "issue": 111, "platform": "youtube", "state": "ZERO_VIEWS_UNEXPLAINED", "evidence": "public, 0 view at 24h: https://www.youtube.com/shorts/_BbvbjFyrww", "from": "PROCESSING", "anomaly": true}
 {"at": "2026-12-27T21:32:01+00:00", "item": "vci-20261227-065903", "issue": 116, "platform": "instagram", "state": "ANALYTICS_PENDING", "evidence": "public link, no statistics yet: https://www.instagram.com/reel/Dhd2x_Hp1N2/", "from": "SCHEDULED"}
+{"at": "2026-12-28T08:56:46+00:00", "item": "vci-20261228-070605", "issue": 117, "platform": "youtube", "state": "APPROVED", "evidence": "owner approved", "from": null}
+{"at": "2026-12-28T08:56:46+00:00", "item": "vci-20261228-070605", "issue": 117, "platform": "tiktok", "state": "SCHEDULED", "evidence": "scheduled 2026-12-29T12:45+00:00", "from": null}
+{"at": "2026-12-28T08:56:46+00:00", "item": "vci-20261228-070605", "issue": 117, "platform": "instagram", "state": "SCHEDULED", "evidence": "scheduled 2026-12-28T21:05+00:00", "from": null}

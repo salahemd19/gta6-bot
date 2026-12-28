@@ -8068,8 +8068,8 @@
   "render_seconds": 65,
   "slot": "2026-12-28T07:06:08+00:00",
   "youtube": "pending",
-  "tiktok": "pending",
-  "instagram": "pending",
+  "tiktok": "scheduled 2026-12-29T12:45+00:00",
+  "instagram": "scheduled 2026-12-28T21:05+00:00",
   "approved_by": "automatic QC 2026-12-28T07:07:09+00:00",
   "edits": {
    "zoom_punch": true,
@@ -8088,6 +8088,8 @@
   "issue": 117,
   "slot_youtube": "2026-12-29T12:45+00:00",
   "slot_tiktok": "2026-12-29T12:45+00:00",
-  "slot_instagram": "2026-12-28T21:05+00:00"
+  "slot_instagram": "2026-12-28T21:05+00:00",
+  "instagram_buffer_id": "6b322448c62895d0de5bef1b",
+  "tiktok_buffer_id": "6b322448c62895d0de5bef25"
  }
 ]
