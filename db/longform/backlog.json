@@ -1,65 +1,6 @@
 {
- "at": "2026-12-21T06:08:23+00:00",
+ "at": "2026-12-28T06:08:35+00:00",
  "ideas": [
-  {
-   "id": "lf001",
-   "title_working": "Leonida's wildlife, tested",
-   "pillar": "B",
-   "format": "investigation",
-   "duration": "standard",
-   "topic_words": [
-    "wildlife",
-    "behaviour",
-    "tests",
-    "alligator",
-    "animals"
-   ],
-   "angle": "Seven claims the internet makes about GTA VI's animals, each labelled and tested on camera under a stated protocol. Verdicts only from our own footage.",
-   "new_value": "Nobody has tested wildlife behaviour at scale: the only alligator myth-test found had 83 views, while animal videos pull 210k-2.5M.",
-   "ratings": {
-    "audience_interest": {
-     "value": 8,
-     "why": "animal videos: 2.5M, 425k, 236k, 210k in two weeks"
-    },
-    "novelty": {
-     "value": 9,
-     "why": "behaviour TESTS essentially absent"
-    },
-    "search_demand": {
-     "value": 6,
-     "why": "'gta 6 animals' / 'alligator' searched; not as big as police"
-    },
-    "saturation_inverse": {
-     "value": 10.0,
-     "why": "research says OPEN: Demand: Maya 'we need to talk about animals' 2.5M, Kramer '100 Different Animals' 210k, Dan Allen Bigfoot 425k, Insite '"
-    },
-    "entertainment": {
-     "value": 8,
-     "why": "escalating tests, animal chaos is inherently watchable"
-    },
-    "visual": {
-     "value": 9,
-     "why": "gators, panthers, swamp at night"
-    },
-    "genuine_value": {
-     "value": 8,
-     "why": "tells players what actually works: where, when, how animals react"
-    },
-    "evidence": {
-     "value": 7,
-     "why": "Rockstar 170+ species figure; spawn claims checkable by playing"
-    },
-    "production_ease": {
-     "value": 5,
-     "why": "needs ~6-10 h of capture in the swamp and park"
-    }
-   },
-   "saturation_topic": "wildlife behaviour TESTS",
-   "score": 81.0,
-   "verdict": "PRIORITY",
-   "reject_reasons": [],
-   "saturation": "OPEN"
-  },
   {
    "id": "lf-004-leonida-real-florida",
    "title_working": "Leonida vs real Florida wildlife: what Rockstar got right",
@@ -116,6 +57,65 @@
    "verdict": "BACKLOG",
    "reject_reasons": [],
    "saturation": "NO EVIDENCE"
+  },
+  {
+   "id": "lf001",
+   "title_working": "Leonida's wildlife, tested",
+   "pillar": "B",
+   "format": "investigation",
+   "duration": "standard",
+   "topic_words": [
+    "wildlife",
+    "behaviour",
+    "tests",
+    "alligator",
+    "animals"
+   ],
+   "angle": "Seven claims the internet makes about GTA VI's animals, each labelled and tested on camera under a stated protocol. Verdicts only from our own footage.",
+   "new_value": "Nobody has tested wildlife behaviour at scale: the only alligator myth-test found had 83 views, while animal videos pull 210k-2.5M.",
+   "ratings": {
+    "audience_interest": {
+     "value": 8,
+     "why": "animal videos: 2.5M, 425k, 236k, 210k in two weeks"
+    },
+    "novelty": {
+     "value": 9,
+     "why": "behaviour TESTS essentially absent"
+    },
+    "search_demand": {
+     "value": 6,
+     "why": "'gta 6 animals' / 'alligator' searched; not as big as police"
+    },
+    "saturation_inverse": {
+     "value": 1.5,
+     "why": "research says SATURATED: 9 long videos above 100,000 views in 14 days (API search 'gta 6 animals tested', 2026-12-28): Any Austin 5,456,020, Cayl"
+    },
+    "entertainment": {
+     "value": 8,
+     "why": "escalating tests, animal chaos is inherently watchable"
+    },
+    "visual": {
+     "value": 9,
+     "why": "gators, panthers, swamp at night"
+    },
+    "genuine_value": {
+     "value": 8,
+     "why": "tells players what actually works: where, when, how animals react"
+    },
+    "evidence": {
+     "value": 7,
+     "why": "Rockstar 170+ species figure; spawn claims checkable by playing"
+    },
+    "production_ease": {
+     "value": 5,
+     "why": "needs ~6-10 h of capture in the swamp and park"
+    }
+   },
+   "saturation_topic": "wildlife behaviour TESTS",
+   "score": 68.2,
+   "verdict": "BACKLOG",
+   "reject_reasons": [],
+   "saturation": "SATURATED"
   },
   {
    "id": "lf-002-undocumented-patch",
@@ -257,8 +257,8 @@
      "why": "'gta 6 bigfoot' searched"
     },
     "saturation_inverse": {
-     "value": 5,
-     "why": "no research evidence yet: rated by hand"
+     "value": 5.0,
+     "why": "research says CROWDED: 3 long videos above 100,000 views in 14 days (API search 'gta 6 skunk ape bigfoot', 2026-12-28): KhrazeGaming 537,129, L"
     },
     "entertainment": {
      "value": 8,
@@ -284,7 +284,7 @@
    "score": 62.5,
    "verdict": "BACKLOG",
    "reject_reasons": [],
-   "saturation": "NO EVIDENCE"
+   "saturation": "CROWDED"
   },
   {
    "id": "lf-007-story-missables",
@@ -314,8 +314,8 @@
      "why": ""
     },
     "saturation_inverse": {
-     "value": 5,
-     "why": "no research evidence yet: rated by hand"
+     "value": 5.0,
+     "why": "research says CROWDED: 2 long videos above 100,000 views in 14 days (API search 'gta 6 missable story moments', 2026-12-28): Legacy Gaming 351,"
     },
     "entertainment": {
      "value": 6,
@@ -341,7 +341,7 @@
    "score": 62.0,
    "verdict": "BACKLOG",
    "reject_reasons": [],
-   "saturation": "NO EVIDENCE"
+   "saturation": "CROWDED"
   },
   {
    "id": "lf-005-wanted-system-explained",
@@ -372,7 +372,7 @@
     },
     "saturation_inverse": {
      "value": 1.5,
-     "why": "research says SATURATED: 8+ videos above 100k in 14 days: NextGenPlayz 2.40M, GameV tank 1.53M, Camodo 1.40M, IGN 784k, Cynic 183k+176k, Unchaine"
+     "why": "research says SATURATED: 5 long videos above 100,000 views in 14 days (API search 'gta 6 wanted system police', 2026-12-28): G6U 603,801, Justdaz"
     },
     "entertainment": {
      "value": 6,

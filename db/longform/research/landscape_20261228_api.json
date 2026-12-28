@@ -1,0 +1,163 @@
+{
+ "at": "2026-12-28",
+ "method": "YouTube Data API search (public, API key), long videos only; levels from config research thresholds. Facts carried over unchanged from the previous landscape.",
+ "facts": [
+  {
+   "claim": "GTA VI released on 19 November 2026 on PS5 and Xbox Series X|S; no PC date.",
+   "status": "CONFIRMED",
+   "sources": [
+    "https://mixed-news.com/en/gta-6-launch-day-sales-379-billion-325-million-preorders/",
+    "https://www.pcgamesn.com/gta-6-release-date"
+   ]
+  },
+  {
+   "claim": "Title Update 930.087.001 (PS5 01.003.000) released 30 Nov 2026 with 117 listed fixes and no new content (story blockers, crashes, weather that would not change, stunt jumps).",
+   "status": "CONFIRMED",
+   "note": "Reported by Forbes and others quoting Rockstar's support notes; read the Rockstar notes directly before quoting wording.",
+   "sources": [
+    "https://www.forbes.com/sites/brianmazique/2026/12/01/rockstars-new-gta-6-update-doesnt-add-anything-it-tries-to-unstick-the-story-the-weather-and-the-crashes/",
+    "https://www.talkesport.com/gta-6/gta-6-title-update-930-087-001-patch-notes/"
+   ]
+  },
+  {
+   "claim": "More than 170 animal species in Leonida, including more than 60 birds and over 30 land mammals.",
+   "status": "CONFIRMED",
+   "note": "Rockstar figures from the Game Informer cover story exclusive (28 Sep 2026); primary source linked first.",
+   "sources": [
+    "https://gameinformer.com/exclusive/2026/09/28/exclusive-grand-theft-auto-vi-includes-over170-animal-species",
+    "https://www.gfinityesports.com/article/gta-6-wildlife-guide-all-confirmed-animals-pets",
+    "https://vacancybee.com/gta-6-animals-guide/"
+   ]
+  },
+  {
+   "claim": "Hunting is centred on Mount Kalaga National Park; Bret Vogel gives hunting target decks; legendary/unique animals exist.",
+   "status": "COMMUNITY DISCOVERY",
+   "note": "Guide sites agree on Bret and the decks; counts (15 decks, 8 legendary) differ between sites.",
+   "sources": [
+    "https://gtaculture.com/guides/gta-6-animals-wildlife",
+    "https://www.gta6heistguide.com/animals"
+   ]
+  },
+  {
+   "claim": "A Unique Swamp Alligator spawns in Buckskin Swamp.",
+   "status": "UNVERIFIED",
+   "note": "Listed by GameSpot's spawn list and a guide that itself marks it unconfirmed.",
+   "sources": [
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/"
+   ]
+  },
+  {
+   "claim": "Invasive species are in the game: green iguanas, cane (Aga) toads, rhesus macaques.",
+   "status": "COMMUNITY DISCOVERY",
+   "sources": [
+    "https://www.gta6heistguide.com/animals"
+   ]
+  },
+  {
+   "claim": "Skunk Ape encounter around Cottonmouth Lake: feeds on a deer, vanishes when chased, a tree structure triggers a knockout cutscene.",
+   "status": "UNVERIFIED",
+   "note": "Single guide source about 10 days old. Real-world skunk ape is Florida folklore.",
+   "sources": [
+    "https://gtaviceguides.com/guides/gta-6-easter-eggs/",
+    "https://en.wikipedia.org/wiki/Skunk_ape"
+   ]
+  },
+  {
+   "claim": "A 'Leonida black panther' can be hunted.",
+   "status": "UNVERIFIED",
+   "note": "YouTube guides show it (GuidingLight 47k, MonkeyKingHero 35k); one wiki says unverified in footage. Must be seen in our own capture.",
+   "sources": [
+    "https://www.youtube.com/results?search_query=gta+6+leonida+black+panther"
+   ]
+  },
+  {
+   "claim": "Police search by description; changing outfit or car can end a search ('heat' icons).",
+   "status": "UNVERIFIED",
+   "note": "Guides contradict each other. Saturated on YouTube - not our topic.",
+   "sources": [
+    "https://www.leonidahub.co.uk/guides/gta-6-wanted-system-guide",
+    "https://gta6index.com/guides/gta-6-wanted-system/"
+   ]
+  }
+ ],
+ "saturation": [
+  {
+   "topic": "police / wanted system",
+   "level": "SATURATED",
+   "query": "gta 6 wanted system police",
+   "evidence": "5 long videos above 100,000 views in 14 days (API search 'gta 6 wanted system police', 2026-12-28): G6U 603,801, Justdazaa 449,935, G6U 388,333, Braderz 231,457, OutrunBoss 105,167",
+   "demand_max_views": 603801
+  },
+  {
+   "topic": "secrets / things you missed lists",
+   "level": "SATURATED",
+   "query": "gta 6 secrets things you missed",
+   "evidence": "13 long videos above 100,000 views in 14 days (API search 'gta 6 secrets things you missed', 2026-12-28): Any Austin 5,456,020, TGG 1,434,602, T5G 1,320,602, Caylus   1,149,129, Sofyan 976,766, Beyondonyt 970,379",
+   "demand_max_views": 5456020
+  },
+  {
+   "topic": "patch 1.003 rundown",
+   "level": "SATURATED",
+   "query": "gta 6 patch update changes",
+   "evidence": "10 long videos above 100,000 views in 14 days (API search 'gta 6 patch update changes', 2026-12-28): TGG 1,434,602, VeyronGTA 510,513, Hazard 363,440, WhosImmortal 285,137, MrBossFTW 203,263, WhosImmortal 158,641",
+   "demand_max_views": 1434602
+  },
+  {
+   "topic": "Tommy Vercetti / Vice City portal egg",
+   "level": "SATURATED",
+   "query": "gta 6 tommy vercetti easter egg",
+   "evidence": "15 long videos above 100,000 views in 14 days (API search 'gta 6 tommy vercetti easter egg', 2026-12-28): Any Austin 5,456,020, TGG 1,434,602, IlloJuan 1,040,433, Dattrax Plays 957,319, Sally Plays 796,594, TJRH 278,737",
+   "demand_max_views": 5456020
+  },
+  {
+   "topic": "NPC lives / following NPCs",
+   "level": "SATURATED",
+   "query": "gta 6 following npcs",
+   "evidence": "8 long videos above 100,000 views in 14 days (API search 'gta 6 following npcs', 2026-12-28): FoltynGaming 831,949, HJDoogan 780,452, Caylus   749,099, FoltynGaming Movies 290,647, HJDoogan 283,689, FoltynGaming Movies 169,722",
+   "demand_max_views": 831949
+  },
+  {
+   "topic": "myth busting (general)",
+   "level": "SATURATED",
+   "query": "gta 6 myths busted",
+   "evidence": "22 long videos above 100,000 views in 14 days (API search 'gta 6 myths busted', 2026-12-28): Any Austin 5,456,020, Dattrax Plays 957,319, Dattrax Plays 784,728, Caylus   759,248, Dattrax Plays 613,388, Dattrax Plays 558,880",
+   "demand_max_views": 5456020
+  },
+  {
+   "topic": "wildlife behaviour TESTS",
+   "level": "SATURATED",
+   "query": "gta 6 animals tested",
+   "evidence": "9 long videos above 100,000 views in 14 days (API search 'gta 6 animals tested', 2026-12-28): Any Austin 5,456,020, Caylus   1,149,129, Caylus   946,750, Dattrax Plays 784,728, Hazard 221,100, Caylus Games 220,762",
+   "demand_max_views": 5456020
+  },
+  {
+   "topic": "real Florida vs Leonida",
+   "level": "OPEN",
+   "query": "gta 6 leonida vs real florida",
+   "evidence": "0 long videos above 100,000 views in 14 days (API search 'gta 6 leonida vs real florida', 2026-12-28): ",
+   "demand_max_views": 82926
+  },
+  {
+   "topic": "Skunk Ape / cryptids",
+   "level": "CROWDED",
+   "query": "gta 6 skunk ape bigfoot",
+   "evidence": "3 long videos above 100,000 views in 14 days (API search 'gta 6 skunk ape bigfoot', 2026-12-28): KhrazeGaming 537,129, Leonida Choices 148,633, Sally Plays 140,275",
+   "demand_max_views": 537129
+  },
+  {
+   "topic": "weather / hurricane behaviour",
+   "level": "SATURATED",
+   "query": "gta 6 hurricane weather",
+   "evidence": "12 long videos above 100,000 views in 14 days (API search 'gta 6 hurricane weather', 2026-12-28): Any Austin 5,456,020, TGG 1,434,602, UncleMumble 801,785, TGG 666,365, BlkOrca  343,328, More Immortal 292,366",
+   "demand_max_views": 5456020
+  },
+  {
+   "topic": "missable story moments",
+   "level": "CROWDED",
+   "query": "gta 6 missable story moments",
+   "evidence": "2 long videos above 100,000 views in 14 days (API search 'gta 6 missable story moments', 2026-12-28): Legacy Gaming 351,221, IGN 143,104",
+   "demand_max_views": 351221
+  }
+ ],
+ "quota_units": 1131
+}
