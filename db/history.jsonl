@@ -105189,3 +105189,4 @@
 {"at": "2026-12-28T17:07:05+00:00", "id": "VCI-af661f1bfb", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 7.39], "suggested_hook": ["", "ILS ONT FAIT ÇA SUR GTA 6"], "suggested_title": ["", "Ils ont fait ça sur gta 6 😱 (@muvaellaivy)"]}, "note": "sync"}
 {"at": "2026-12-28T17:07:05+00:00", "id": "VCI-c8186e68fc", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
 {"at": "2026-12-28T17:07:05+00:00", "id": "VCI-26b9bbe5e8", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 7.07], "suggested_hook": ["", "ILS ONT FAIT ÇA SUR GTA 6"], "suggested_title": ["", "Ils ont fait ça sur gta 6 😱 (@blukitsune9)"]}, "note": "sync"}
+{"at": "2026-12-28T17:58:24+00:00", "id": "VCI-7489c227ba", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
