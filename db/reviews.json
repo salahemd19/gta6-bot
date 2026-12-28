@@ -19991,5 +19991,151 @@
   "verdict": "reject",
   "reason": "Fourgon qui force un péage: événement mineur (force 7), seuil 8 non atteint; fenêtre sans action.",
   "by": "Cloud Claude review 2026-12-27"
+ },
+ "VCI-fe70d0ff78": {
+  "verdict": "reject",
+  "reason": "Conduite sans événement, le streamer explique une théorie.",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-db2f7a1118": {
+  "verdict": "reject",
+  "reason": "Trajet à moto sans événement dans la fenêtre; la chute arrive plus tard et reste confuse.",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-8e1383d4c4": {
+  "verdict": "reject",
+  "reason": "Cinématique et combat de boss, pas du GTA 6.",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-c991a4137a": {
+  "verdict": "reject",
+  "reason": "Pas GTA 6 (jeu de course) ; pas de gameplay GTA 6.",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-b11e29d198": {
+  "verdict": "reject",
+  "reason": "Couloirs avec armes, course à pied, aucun événement net.",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-83ce220cea": {
+  "verdict": "reject",
+  "reason": "Course automobile d'un autre jeu, pas GTA 6.",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-f9f728a1d5": {
+  "verdict": "reject",
+  "reason": "Voyage en voiture et cinématique, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-19154f2c02": {
+  "verdict": "reject",
+  "reason": "Infiltration de nuit avec armes, sombre, pas de payoff clair.",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-41fc2fb0d0": {
+  "verdict": "reject",
+  "reason": "Parachutisme au-dessus de la ville, aucun événement.",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-d786b74668": {
+  "verdict": "reject",
+  "reason": "Course à pied sur une autoroute, aucun événement.",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-42f3ab865e": {
+  "verdict": "reject",
+  "reason": "Pas GTA 6 (boxe réelle).",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-0c5a17ef13": {
+  "verdict": "reject",
+  "reason": "Marche et carte, aucun événement.",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-361ca5da1f": {
+  "verdict": "reject",
+  "reason": "Facecam d'un streamer qui danse, pas de gameplay.",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-30136c1561": {
+  "verdict": "reject",
+  "reason": "PNJ qui marchent devant un bâtiment, rien ne se passe.",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-e965abcca5": {
+  "verdict": "reject",
+  "reason": "Facecam seule, pas de gameplay.",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-0d265c77b4": {
+  "verdict": "reject",
+  "reason": "Bagarre à mains nues entre PNJ, violence sur personnes, confus.",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-47cad9ad63": {
+  "verdict": "reject",
+  "reason": "Marche et poursuite à pied de nuit sans payoff clair.",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-cf42e45c39": {
+  "verdict": "reject",
+  "reason": "Démolition lente d'une maison, pas de payoff clair dans la fenêtre.",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-ed2bee3c3c": {
+  "verdict": "reject",
+  "reason": "Facecam seule, pas de gameplay.",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-9e57e473cf": {
+  "verdict": "reject",
+  "reason": "Marche et vol de voiture sans événement net.",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-df17e4e552": {
+  "verdict": "reject",
+  "reason": "Clip de 6 s, trop court pour une fenêtre de 8 s.",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-485de86da3": {
+  "verdict": "reject",
+  "reason": "Braquage confus, sortie de voiture, pas d'événement clair.",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-26543b3c0b": {
+  "verdict": "reject",
+  "reason": "Plage, pas d'événement net; tenues très légères.",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-1a2be79170": {
+  "verdict": "keep",
+  "action_fr": "Un pick-up se retrouve projeté en l'air devant la voiture sur un chantier d'autoroute.",
+  "hooks_fr": [
+   "LE PICK-UP A FAIT QUOI AU CHANTIER ?",
+   "CETTE VOITURE VA-T-ELLE PASSER ?",
+   "LE CHANTIER OU LE PICK-UP : QUI GAGNE ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   3.0,
+   11.5
+  ],
+  "clean": false,
+  "captions": true,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 6.0,
+  "title_fr": "Un pick-up est projeté en l'air sur un chantier",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-28"
  }
 }
