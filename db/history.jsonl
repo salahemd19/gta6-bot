@@ -104847,3 +104847,5 @@
 {"at": "2026-12-28T12:22:07+00:00", "id": "VCI-8d3107d575", "by": "pipeline", "changes": {"created": [null, "https://www.twitch.tv/sackzi/clip/ObeseEndearingBeanPJSalt-NjXI9nluLY0eX1eo"]}, "note": ""}
 {"at": "2026-12-28T12:22:07+00:00", "id": "VCI-0fe701d8f2", "by": "pipeline", "changes": {"created": [null, "https://www.twitch.tv/attachingboy/clip/ChillyPunchyLlamaTakeNRG-55oHD0yLEtIcsx_S"]}, "note": ""}
 {"at": "2026-12-28T12:22:07+00:00", "id": "VCI-33975a9d3a", "by": "pipeline", "changes": {"created": [null, "https://www.twitch.tv/fakemonster/clip/SparklingHyperDootCharlieBitMe-0OO8eW_Bqlo8ai5_"]}, "note": ""}
+{"at": "2026-12-28T14:45:35+00:00", "id": "VCI-1faa169b63", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2026-12-28T14:45:36+00:00", "id": "VCI-1faa169b63", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}

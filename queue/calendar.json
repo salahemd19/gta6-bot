@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T12:33+00:00",
+ "generated": "2026-12-28T14:49+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -150,8 +150,8 @@
       {
        "local": "16:30",
        "utc": "2026-12-29T16:30+00:00",
-       "window": "afternoon",
        "id": "vci-20261227-065317",
+       "window": "afternoon",
        "status": "assigned",
        "title": "GTA 6 Gameplay FR – Un jet privé s'écrase et les passagers tombent à la mer [60FPS]",
        "package": {
@@ -165,6 +165,176 @@
          "title": "VCI Heist",
          "artist": "VICECITY INTEL (original)",
          "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -26.0
+        }
+       }
+      },
+      {
+       "local": "19:20",
+       "utc": "2026-12-29T19:20+00:00",
+       "window": "evening",
+       "id": "vci-20261228-144314",
+       "status": "assigned",
+       "title": "GTA 6 Gameplay FR – Une voiture est percutée par un camion sur la route [60FPS]",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261228-144314_youtube.mp4",
+        "title": "GTA 6 Gameplay FR – Une voiture est percutée par un camion sur la route [60FPS]",
+        "description": "Une voiture bleue se fait percuter par un camion sur une route et part en tonneau.\n\nGameplay : hellfrank sur Twitch – https://www.twitch.tv/hellfrank/clip/CulturedJazzyMouseDogFace-HUP8HgWP3I-rEYYc\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
+        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-drift",
+         "title": "VCI Drift",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -26.0
+        }
+       }
+      },
+      {
+       "local": "21:05",
+       "utc": "2026-12-29T21:05+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "cap": 4,
+     "slots": [
+      {
+       "local": "12:45",
+       "utc": "2026-12-30T12:45+00:00",
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "16:30",
+       "utc": "2026-12-30T16:30+00:00",
+       "window": "afternoon",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "19:20",
+       "utc": "2026-12-30T19:20+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "21:05",
+       "utc": "2026-12-30T21:05+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      }
+     ]
+    }
+   ],
+   "target": 28,
+   "cap": 4,
+   "filled_today": 3,
+   "empty_next_days": 5
+  },
+  "tiktok": {
+   "days": [
+    {
+     "date": "2026-12-28",
+     "cap": 4,
+     "slots": [
+      {
+       "local": "12:45",
+       "utc": "2026-12-28T12:45+00:00",
+       "window": "fixed",
+       "id": "vci-20261227-065903",
+       "status": "scheduled",
+       "title": "GTA 6 Gameplay FR – Un 4x4 part en tonneaux sur l'autoroute [60FPS]"
+      },
+      {
+       "local": "16:30",
+       "utc": "2026-12-28T16:30+00:00",
+       "window": "fixed",
+       "id": "vci-20261227-065317",
+       "status": "scheduled",
+       "title": "GTA 6 Gameplay FR – Un jet privé s'écrase et les passagers tombent à la mer [60FPS]"
+      },
+      {
+       "local": "19:20",
+       "utc": "2026-12-28T19:20+00:00",
+       "window": "fixed",
+       "id": "vci-20261227-064037",
+       "status": "scheduled",
+       "title": "GTA 6 Gameplay FR – Lucia s'écrase dans un tas de ferraille [60FPS]"
+      },
+      {
+       "local": "21:05",
+       "utc": "2026-12-28T21:05+00:00",
+       "window": "fixed",
+       "id": "vci-20261227-063749",
+       "status": "scheduled",
+       "title": "GTA 6 Gameplay FR – Une voiture fait un salto dans la campagne [60FPS]"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "cap": 4,
+     "slots": [
+      {
+       "local": "12:45",
+       "utc": "2026-12-29T12:45+00:00",
+       "window": "fixed",
+       "id": "vci-20261228-070605",
+       "status": "scheduled",
+       "title": "GTA 6 Gameplay FR – Un pick-up se retourne sur une autoroute en travaux [60FPS]"
+      },
+      {
+       "local": "16:30",
+       "utc": "2026-12-29T16:30+00:00",
+       "window": "afternoon",
+       "id": "vci-20261228-144314",
+       "status": "assigned",
+       "title": "GTA 6 Gameplay FR – Une voiture est percutée par un camion sur la route [60FPS]",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261228-144314_tiktok.mp4",
+        "caption": "GTA 6 Gameplay FR – Une voiture est percutée par un camion sur la route [60FPS] 🎥 hellfrank (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-drift",
+         "title": "VCI Drift",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
          "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
          "permitted": "APPROVED",
          "platforms": {
@@ -239,10 +409,10 @@
    ],
    "target": 28,
    "cap": 4,
-   "filled_today": 3,
+   "filled_today": 4,
    "empty_next_days": 6
   },
-  "tiktok": {
+  "instagram": {
    "days": [
     {
      "date": "2026-12-28",
@@ -252,33 +422,33 @@
        "local": "12:45",
        "utc": "2026-12-28T12:45+00:00",
        "window": "fixed",
-       "id": "vci-20261227-065903",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Un 4x4 part en tonneaux sur l'autoroute [60FPS]"
-      },
-      {
-       "local": "16:30",
-       "utc": "2026-12-28T16:30+00:00",
-       "window": "fixed",
        "id": "vci-20261227-065317",
        "status": "scheduled",
        "title": "GTA 6 Gameplay FR – Un jet privé s'écrase et les passagers tombent à la mer [60FPS]"
       },
       {
-       "local": "19:20",
-       "utc": "2026-12-28T19:20+00:00",
+       "local": "16:30",
+       "utc": "2026-12-28T16:30+00:00",
        "window": "fixed",
        "id": "vci-20261227-064037",
        "status": "scheduled",
        "title": "GTA 6 Gameplay FR – Lucia s'écrase dans un tas de ferraille [60FPS]"
       },
       {
-       "local": "21:05",
-       "utc": "2026-12-28T21:05+00:00",
+       "local": "19:20",
+       "utc": "2026-12-28T19:20+00:00",
        "window": "fixed",
        "id": "vci-20261227-063749",
        "status": "scheduled",
        "title": "GTA 6 Gameplay FR – Une voiture fait un salto dans la campagne [60FPS]"
+      },
+      {
+       "local": "21:05",
+       "utc": "2026-12-28T21:05+00:00",
+       "window": "fixed",
+       "id": "vci-20261228-070605",
+       "status": "scheduled",
+       "title": "GTA 6 Gameplay FR – Un pick-up se retourne sur une autoroute en travaux [60FPS]"
       }
      ]
     },
@@ -289,10 +459,33 @@
       {
        "local": "12:45",
        "utc": "2026-12-29T12:45+00:00",
-       "window": "fixed",
-       "id": "vci-20261228-070605",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Un pick-up se retourne sur une autoroute en travaux [60FPS]"
+       "window": "lunch",
+       "id": "vci-20261228-144314",
+       "status": "assigned",
+       "title": "GTA 6 Gameplay FR – Une voiture est percutée par un camion sur la route [60FPS]",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261228-144314_youtube.mp4",
+        "caption": "GTA 6 Gameplay FR – Une voiture est percutée par un camion sur la route [60FPS] 🎥 hellfrank (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-drift",
+         "title": "VCI Drift",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -26.0
+        }
+       }
       },
       {
        "local": "16:30",
@@ -363,128 +556,6 @@
    "cap": 4,
    "filled_today": 4,
    "empty_next_days": 7
-  },
-  "instagram": {
-   "days": [
-    {
-     "date": "2026-12-28",
-     "cap": 4,
-     "slots": [
-      {
-       "local": "12:45",
-       "utc": "2026-12-28T12:45+00:00",
-       "window": "fixed",
-       "id": "vci-20261227-065317",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Un jet privé s'écrase et les passagers tombent à la mer [60FPS]"
-      },
-      {
-       "local": "16:30",
-       "utc": "2026-12-28T16:30+00:00",
-       "window": "fixed",
-       "id": "vci-20261227-064037",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Lucia s'écrase dans un tas de ferraille [60FPS]"
-      },
-      {
-       "local": "19:20",
-       "utc": "2026-12-28T19:20+00:00",
-       "window": "fixed",
-       "id": "vci-20261227-063749",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Une voiture fait un salto dans la campagne [60FPS]"
-      },
-      {
-       "local": "21:05",
-       "utc": "2026-12-28T21:05+00:00",
-       "window": "fixed",
-       "id": "vci-20261228-070605",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Un pick-up se retourne sur une autoroute en travaux [60FPS]"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "cap": 4,
-     "slots": [
-      {
-       "local": "12:45",
-       "utc": "2026-12-29T12:45+00:00",
-       "window": "lunch",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "16:30",
-       "utc": "2026-12-29T16:30+00:00",
-       "window": "afternoon",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "19:20",
-       "utc": "2026-12-29T19:20+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "21:05",
-       "utc": "2026-12-29T21:05+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "cap": 4,
-     "slots": [
-      {
-       "local": "12:45",
-       "utc": "2026-12-30T12:45+00:00",
-       "window": "lunch",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "16:30",
-       "utc": "2026-12-30T16:30+00:00",
-       "window": "afternoon",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "19:20",
-       "utc": "2026-12-30T19:20+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "21:05",
-       "utc": "2026-12-30T21:05+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
-      }
-     ]
-    }
-   ],
-   "target": 28,
-   "cap": 4,
-   "filled_today": 4,
-   "empty_next_days": 8
   }
  },
  "blocked": [

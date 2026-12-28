@@ -193,5 +193,15 @@
   "at": "2026-12-27T06:59:00+00:00",
   "id": "vci-20261227-065730",
   "why": "letterbox: black bars held 3.00 s (worst 11% of the picture; limit 5% for 0.75 s)"
+ },
+ "VCI-5bc22cab31": {
+  "at": "2026-12-28T14:47:44+00:00",
+  "id": "vci-20261228-144540",
+  "why": "edge_text: 8 frame(s) with text cut at the edge and steady on screen (8 cut boxes in all): 7.5s left 'itant:Putain de coui'; 8.0s left 'itant:Putain de coui'; 8.5s left 'itant:Putain de coui'; 9.0s left 'itant:Putain de coui'"
+ },
+ "VCI-1a2be79170": {
+  "at": "2026-12-28T14:49:24+00:00",
+  "id": "vci-20261228-144747",
+  "why": "edge_text: 18 frame(s) with text cut at the edge and steady on screen (32 cut boxes in all): 0.0s left 'criber'; 0.0s right 'Mangas'; 0.5s left 'criber'; 0.5s right 'Mangas'"
  }
 }

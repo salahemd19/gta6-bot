@@ -1992,3 +1992,6 @@
 {"at": "2026-12-28T12:33:57+00:00", "job": "analytics_collect", "result": "ok", "detail": "43 YouTube readings; 64 new retention readings"}
 {"at": "2026-12-28T12:34:00+00:00", "job": "social_stats", "result": "ok", "detail": "TikTok: 31 readings, confirmed public: none new"}
 {"at": "2026-12-28T12:34:02+00:00", "job": "monitor", "result": "ok", "detail": "5 checks; alerts: none; unexpected state changes: 0"}
+{"at": "2026-12-28T14:49:24+00:00", "job": "daily", "result": "ok", "detail": "produced vci-20261228-144314; failed automatic QC: VCI-5bc22cab31 (edge_text: 8 frame(s) with text cut at the edge and steady o), VCI-1a2be79170 (edge_text: 18 frame(s) with text cut at the edge and steady ) | youtube 3/4 today | tiktok 4/4 today | instagram 4/4 today"}
+{"at": "2026-12-28T14:49:27+00:00", "job": "recovery", "result": "ok", "detail": "engine.yml was stale; started again"}
+{"at": "2026-12-28T14:49:31+00:00", "job": "recovery", "result": "ok", "detail": "post.yml was stale; started again"}

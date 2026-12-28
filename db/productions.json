@@ -6416,5 +6416,85 @@
     "volume_db": -26.0
    }
   }
+ },
+ {
+  "id": "vci-20261228-144314",
+  "created": "2026-12-28T14:43:18+00:00",
+  "template": "raw",
+  "format": "raw",
+  "category": "RACING & VEHICLES",
+  "duration_s": 12.6,
+  "hook": "LE CAMION A FAIT QUOI ?",
+  "sources": [
+   {
+    "content_id": "VCI-1faa169b63",
+    "creator": "hellfrank",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/hellfrank/clip/CulturedJazzyMouseDogFace-HUP8HgWP3I-rEYYc",
+    "rights": "credited_third_party",
+    "start": 6.0,
+    "end": 18.0,
+    "at": 0.0,
+    "len": 12.0,
+    "height": 1080,
+    "dhash": "e2a4a4b19a8dd4de",
+    "rank": null
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 127,
+  "qc": {
+   "youtube": "warn",
+   "tiktok": "warn"
+  },
+  "copy": {
+   "youtube": {
+    "title": "GTA 6 Gameplay FR – Une voiture est percutée par un camion sur la route [60FPS]",
+    "description": "Une voiture bleue se fait percuter par un camion sur une route et part en tonneau.\n\nGameplay : hellfrank sur Twitch – https://www.twitch.tv/hellfrank/clip/CulturedJazzyMouseDogFace-HUP8HgWP3I-rEYYc\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts"
+   },
+   "tiktok": {
+    "caption": "GTA 6 Gameplay FR – Une voiture est percutée par un camion sur la route [60FPS] 🎥 hellfrank (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   }
+  }
  }
 ]
