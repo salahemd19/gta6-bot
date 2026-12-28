@@ -20150,5 +20150,151 @@
    "explosion": false,
    "fight_or_crime": false
   }
+ },
+ "VCI-5e73639a45": {
+  "verdict": "reject",
+  "reason": "excavatrice qui bouge, aucun événement",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-e3b65cff62": {
+  "verdict": "reject",
+  "reason": "pas GTA 6 (boxe réelle)",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-83ba612988": {
+  "verdict": "reject",
+  "reason": "braquage de banque, pas d'événement fort, armes",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-b2077ed8ce": {
+  "verdict": "reject",
+  "reason": "marche en forêt puis mort, pas de moment clair",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-f36feb6540": {
+  "verdict": "reject",
+  "reason": "jet-ski sortie de quai, rien de marquant",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-ea58baca59": {
+  "verdict": "reject",
+  "reason": "poursuite à pied, événement mineur et confus",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-23d048c032": {
+  "verdict": "reject",
+  "reason": "avion en vol au-dessus du paysage",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-f7ef87c87a": {
+  "verdict": "reject",
+  "reason": "magasin, rien de marquant",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-c19a1de9c5": {
+  "verdict": "reject",
+  "reason": "wheeling sans incident",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-dd0b4338c9": {
+  "verdict": "reject",
+  "reason": "hélicoptère qui survole, pas d'événement",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-1321969f48": {
+  "verdict": "reject",
+  "reason": "scooter percute un piéton puis coupure vers course à pied, événement mineur",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-15b6229293": {
+  "verdict": "reject",
+  "reason": "fusillade dans une armurerie, armes, pas d'événement clair",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-7af330c224": {
+  "verdict": "reject",
+  "reason": "marche, carte et téléphone",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-401098abce": {
+  "verdict": "reject",
+  "reason": "escalade de pylône puis mort, rien de partageable",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-40ce7a892d": {
+  "verdict": "reject",
+  "reason": "pas GTA 6 (autre jeu)",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-e319f2f8f7": {
+  "verdict": "reject",
+  "reason": "coffre de banque, pas d'événement",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-6cb5c1a168": {
+  "verdict": "reject",
+  "reason": "infiltration de nuit, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-cc5592c99c": {
+  "verdict": "reject",
+  "reason": "cinématique / dialogue d'histoire",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-3a0f56b15c": {
+  "verdict": "reject",
+  "reason": "moto de nuit sans incident, écran de victoire",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-a4be60f1df": {
+  "verdict": "reject",
+  "reason": "voiture de nuit, rien de marquant",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-79c928c817": {
+  "verdict": "reject",
+  "reason": "course de moto sans événement net",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-9329f94ab3": {
+  "verdict": "reject",
+  "reason": "promenade puis carte, menu",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-cf8f7dc1c9": {
+  "verdict": "reject",
+  "reason": "vaches observées, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-1faa169b63": {
+  "verdict": "keep",
+  "action_fr": "Une voiture bleue se fait percuter par un camion sur une route et part en tonneau.",
+  "hooks_fr": [
+   "LE CAMION A FAIT QUOI ?",
+   "LA BERLINE BLEUE S'EN SORT ?",
+   "QUI A CÉDÉ : LA VOITURE OU LE CAMION ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   6.0,
+   18.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 11.0,
+  "title_fr": "Une voiture est percutée par un camion sur la route",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-28"
  }
 }
