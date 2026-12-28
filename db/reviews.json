@@ -20296,5 +20296,151 @@
    "fight_or_crime": false
   },
   "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-86a6502990": {
+  "verdict": "reject",
+  "reason": "pas d'événement clair, scène brouillonne",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-9c0ebea96c": {
+  "verdict": "reject",
+  "reason": "escalade de grue, pas d'événement net",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-202497ad0e": {
+  "verdict": "reject",
+  "reason": "course de moto sans événement marquant",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-7ae90c1c01": {
+  "verdict": "reject",
+  "reason": "plongeur dans l'eau, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-a8c000191e": {
+  "verdict": "reject",
+  "reason": "PNJ dans une piscine, événement confus",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-8d3107d575": {
+  "verdict": "reject",
+  "reason": "chute de moto au tout début, pas de mise en place",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-1f2737f7e2": {
+  "verdict": "reject",
+  "reason": "vol de voiture banal, pas de payoff fort",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-5dc5b96354": {
+  "verdict": "reject",
+  "reason": "camion sur la plage qui percute des passants, violence sur personnes",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-3c6e308e48": {
+  "verdict": "reject",
+  "reason": "course en terre, accident mineur",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-fc59c26b0c": {
+  "verdict": "reject",
+  "reason": "course à pied puis nage, aucun événement",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-2bb395ed90": {
+  "verdict": "reject",
+  "reason": "buggy en conduite sans incident",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-23b61998a7": {
+  "verdict": "reject",
+  "reason": "avion qui roule en ville, rien ne se passe vraiment",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-21a9692ae4": {
+  "verdict": "reject",
+  "reason": "bateau et plongée, aucun événement",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-33975a9d3a": {
+  "verdict": "reject",
+  "reason": "course de moto, menu et temps mort",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-ac7713ff00": {
+  "verdict": "reject",
+  "reason": "armes et sang, scène violente",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-746003843e": {
+  "verdict": "reject",
+  "reason": "conduite de nuit sans incident, trop sombre",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-49601e4a1c": {
+  "verdict": "reject",
+  "reason": "marche de nuit, trop sombre, pas d'événement",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-8c5756fd8d": {
+  "verdict": "reject",
+  "reason": "boîte de nuit, contenu sexuel possible, pas d'événement",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-09fee65b10": {
+  "verdict": "reject",
+  "reason": "conduite de nuit, trop sombre",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-5ef840aae9": {
+  "verdict": "reject",
+  "reason": "infiltration, aucun événement net, armes",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-a3284d78ba": {
+  "verdict": "reject",
+  "reason": "drone dans un site industriel, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-1ef29847d8": {
+  "verdict": "reject",
+  "reason": "PNJ porté, événement peu lisible",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-65fb4478e8": {
+  "verdict": "reject",
+  "reason": "jet-ski, carte et discussion, aucun événement net",
+  "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-697346e83c": {
+  "verdict": "keep",
+  "action_fr": "Un pick-up roule sur une route de campagne puis se retourne en l'air près d'une voie ferrée.",
+  "hooks_fr": [
+   "LE PICK-UP A FAIT QUOI ?",
+   "CE PICK-UP VA OÙ ?",
+   "LA ROUTE OU LE PICK-UP ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   20.5,
+   29.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 24.5,
+  "title_fr": "Un pick-up se retourne près d'une voie ferrée",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-28"
  }
 }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T14:49+00:00",
+ "generated": "2026-12-28T16:10+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -9,39 +9,6 @@
      "date": "2026-12-28",
      "cap": 4,
      "slots": [
-      {
-       "local": "16:30",
-       "utc": "2026-12-28T16:30+00:00",
-       "id": "vci-20261227-064037",
-       "window": "afternoon",
-       "status": "assigned",
-       "title": "GTA 6 Gameplay FR – Lucia s'écrase dans un tas de ferraille [60FPS]",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261227-064037_youtube.mp4",
-        "title": "GTA 6 Gameplay FR – Lucia s'écrase dans un tas de ferraille [60FPS]",
-        "description": "Une voiture verte fonce dans un tas de ferraille et finit retournée, puis Lucia sort de l'épave.\n\nGameplay : clara_doxal sur Twitch – https://www.twitch.tv/clara_doxal/clip/AverageNastyBeefWow-CH7jNCjyhjuQ92Jg\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
-        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-drift",
-         "title": "VCI Drift",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [],
-         "volume_db": -26.0
-        }
-       }
-      },
       {
        "local": "19:20",
        "utc": "2026-12-28T19:20+00:00",
@@ -183,8 +150,8 @@
       {
        "local": "19:20",
        "utc": "2026-12-29T19:20+00:00",
-       "window": "evening",
        "id": "vci-20261228-144314",
+       "window": "evening",
        "status": "assigned",
        "title": "GTA 6 Gameplay FR – Une voiture est percutée par un camion sur la route [60FPS]",
        "package": {
@@ -217,9 +184,34 @@
        "local": "21:05",
        "utc": "2026-12-29T21:05+00:00",
        "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261227-064037",
+       "status": "assigned",
+       "title": "GTA 6 Gameplay FR – Lucia s'écrase dans un tas de ferraille [60FPS]",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261227-064037_youtube.mp4",
+        "title": "GTA 6 Gameplay FR – Lucia s'écrase dans un tas de ferraille [60FPS]",
+        "description": "Une voiture verte fonce dans un tas de ferraille et finit retournée, puis Lucia sort de l'épave.\n\nGameplay : clara_doxal sur Twitch – https://www.twitch.tv/clara_doxal/clip/AverageNastyBeefWow-CH7jNCjyhjuQ92Jg\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
+        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-drift",
+         "title": "VCI Drift",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -26.0
+        }
+       }
       }
      ]
     },
@@ -264,8 +256,8 @@
    ],
    "target": 28,
    "cap": 4,
-   "filled_today": 3,
-   "empty_next_days": 5
+   "filled_today": 2,
+   "empty_next_days": 4
   },
   "tiktok": {
    "days": [
@@ -322,8 +314,8 @@
       {
        "local": "16:30",
        "utc": "2026-12-29T16:30+00:00",
-       "window": "afternoon",
        "id": "vci-20261228-144314",
+       "window": "afternoon",
        "status": "assigned",
        "title": "GTA 6 Gameplay FR – Une voiture est percutée par un camion sur la route [60FPS]",
        "package": {
@@ -459,8 +451,8 @@
       {
        "local": "12:45",
        "utc": "2026-12-29T12:45+00:00",
-       "window": "lunch",
        "id": "vci-20261228-144314",
+       "window": "lunch",
        "status": "assigned",
        "title": "GTA 6 Gameplay FR – Une voiture est percutée par un camion sur la route [60FPS]",
        "package": {
