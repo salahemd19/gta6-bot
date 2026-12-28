@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T11:03+00:00",
+ "generated": "2026-12-28T12:33+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -9,39 +9,6 @@
      "date": "2026-12-28",
      "cap": 4,
      "slots": [
-      {
-       "local": "12:45",
-       "utc": "2026-12-28T12:45+00:00",
-       "id": "vci-20261227-065317",
-       "window": "lunch",
-       "status": "assigned",
-       "title": "GTA 6 Gameplay FR – Un jet privé s'écrase et les passagers tombent à la mer [60FPS]",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261227-065317_youtube.mp4",
-        "title": "GTA 6 Gameplay FR – Un jet privé s'écrase et les passagers tombent à la mer [60FPS]",
-        "description": "Le jet privé part en vrille dans les nuages, puis les passagers tombent vers la mer.\n\nGameplay : lu_k sur Twitch – https://www.twitch.tv/lu_k/clip/TenaciousMistyMulePhilosoraptor-TanIetNyKOodVQgi\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
-        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-heist",
-         "title": "VCI Heist",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [],
-         "volume_db": -26.0
-        }
-       }
-      },
       {
        "local": "16:30",
        "utc": "2026-12-28T16:30+00:00",
@@ -184,9 +151,34 @@
        "local": "16:30",
        "utc": "2026-12-29T16:30+00:00",
        "window": "afternoon",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-20261227-065317",
+       "status": "assigned",
+       "title": "GTA 6 Gameplay FR – Un jet privé s'écrase et les passagers tombent à la mer [60FPS]",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261227-065317_youtube.mp4",
+        "title": "GTA 6 Gameplay FR – Un jet privé s'écrase et les passagers tombent à la mer [60FPS]",
+        "description": "Le jet privé part en vrille dans les nuages, puis les passagers tombent vers la mer.\n\nGameplay : lu_k sur Twitch – https://www.twitch.tv/lu_k/clip/TenaciousMistyMulePhilosoraptor-TanIetNyKOodVQgi\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
+        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-heist",
+         "title": "VCI Heist",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -26.0
+        }
+       }
       },
       {
        "local": "19:20",
@@ -247,8 +239,8 @@
    ],
    "target": 28,
    "cap": 4,
-   "filled_today": 4,
-   "empty_next_days": 7
+   "filled_today": 3,
+   "empty_next_days": 6
   },
   "tiktok": {
    "days": [
