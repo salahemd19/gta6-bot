@@ -20562,5 +20562,18 @@
   "verdict": "reject",
   "reason": "pas d'événement assez fort (score < 8) ou clip non conforme",
   "by": "Cloud Claude review 2026-12-28"
+ },
+ "VCI-092b4171bc": {
+  "verdict": "narrated",
+  "by": "cloud narration writer 2026-12-29",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  }
  }
 }
