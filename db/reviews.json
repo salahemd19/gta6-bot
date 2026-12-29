@@ -20575,5 +20575,151 @@
    "explosion": false,
    "fight_or_crime": false
   }
+ },
+ "VCI-33c2254ebc": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8) ou clip non conforme",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-93422aa671": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8) ou clip non conforme",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-73ead3afd7": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8) ou clip non conforme",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-f096f48036": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8) ou clip non conforme",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-efd356a125": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8) ou clip non conforme",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-3ee9920971": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8) ou clip non conforme",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-a74c1eafe4": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8) ou clip non conforme",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-a15e927e61": {
+  "verdict": "keep",
+  "action_fr": "Une voiture verte enchaîne les collisions en ville : panneau, camion, bus et mur.",
+  "hooks_fr": [
+   "LA VOITURE VERTE SURVIVRA À COMBIEN ?",
+   "LE CAMION OU LE BUS : QUI GAGNE ?",
+   "ELLE VA S'ARRÊTER OÙ, CETTE VERTE ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   3.5,
+   16.5
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "none",
+  "focus_x": 0.5,
+  "impact_s": 9.4,
+  "title_fr": "Une voiture verte enchaîne les collisions en ville",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": true
+  },
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-039f15ff5c": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8) ou clip non conforme",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-64064c65fd": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8) ou clip non conforme",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-cb6c1fca6e": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8) ou clip non conforme",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-1db78408d6": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8) ou clip non conforme",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-8fa7afb1cb": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8) ou clip non conforme",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-e881a4e1b2": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8) ou clip non conforme",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-a3ae8ba620": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8) ou clip non conforme",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-44878769ce": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8) ou clip non conforme",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-d48dd1d305": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8) ou clip non conforme",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-a7f3f5a05d": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8) ou clip non conforme",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-08e2e2143f": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8) ou clip non conforme",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-5dcdf1ae85": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8) ou clip non conforme",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-620ac647b4": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8) ou clip non conforme",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-c5d47ddfcf": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8) ou clip non conforme",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-bf689e3705": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8) ou clip non conforme",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-3aea5c9943": {
+  "verdict": "reject",
+  "reason": "pas d'événement assez fort (score < 8) ou clip non conforme",
+  "by": "Cloud Claude review 2026-12-29"
  }
 }

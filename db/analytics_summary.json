@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T16:10+00:00",
+ "generated": "2026-12-29T05:05+00:00",
  "platforms": {
   "youtube": {
    "retention_by": {
@@ -12,14 +12,14 @@
      {
       "group": "VIRAL MOMENTS & CHAOS",
       "n": 8,
-      "median_retention_pct": 64.1
+      "median_retention_pct": 64.2
      }
     ],
     "series": [
      {
       "group": "LE BANC D'ESSAI",
       "n": 2,
-      "median_retention_pct": 92.1
+      "median_retention_pct": 94.0
      },
      {
       "group": "THE TEST DRIVE",
@@ -41,7 +41,7 @@
      {
       "group": "BRAQUAGE DE SUPÉRETTE EN PLEIN JOUR",
       "n": 1,
-      "median_retention_pct": 114.6
+      "median_retention_pct": 118.4
      },
      {
       "group": "Pickup Flips Beside a Yellow Building",
@@ -76,7 +76,7 @@
      {
       "group": "UNE VOITURE PREND FEU EN PLEINE RUE",
       "n": 1,
-      "median_retention_pct": 64.3
+      "median_retention_pct": 64.5
      },
      {
       "group": "FUSILLADE DANS UNE CASSE AUTO",
@@ -91,7 +91,7 @@
      {
       "group": "LA VOITURE FAIT UN TONNEAU",
       "n": 1,
-      "median_retention_pct": 61.4
+      "median_retention_pct": 60.0
      },
      {
       "group": "UN CAMION ÉCRASE SA VOITURE",
@@ -132,15 +132,15 @@
      {
       "group": "compilation of several creators",
       "n": 8,
-      "median_retention_pct": 64.1
+      "median_retention_pct": 64.2
      }
     ]
    },
-   "videos": 198,
+   "videos": 202,
    "measured_24h": 79,
    "median_24h": 169,
-   "median_latest_views": 128.5,
-   "median_like_rate_pct": 1.09,
+   "median_latest_views": 115.0,
+   "median_like_rate_pct": 1.11,
    "views_per_follower_median": 5.45,
    "top_share_of_views": 0.07,
    "not_collected": [
@@ -588,14 +588,14 @@
       "enough": false
      },
      {
-      "group": "L'HÉLICO FINIT DANS LES ARBRES",
+      "group": "LA DÉCAPOTABLE ROUGE S'EN SORT ?",
       "n": 1,
-      "median_24h": 22,
-      "vs_platform": 0.13,
+      "median_24h": 26,
+      "vs_platform": 0.15,
       "enough": false
      },
      {
-      "group": "LA DÉCAPOTABLE ROUGE S'EN SORT ?",
+      "group": "L'HÉLICO FINIT DANS LES ARBRES",
       "n": 1,
       "median_24h": 22,
       "vs_platform": 0.13,
@@ -784,11 +784,11 @@
     "length": [],
     "source_type": []
    },
-   "videos": 71,
+   "videos": 74,
    "measured_24h": 24,
    "median_24h": 722.5,
-   "median_latest_views": 686,
-   "median_like_rate_pct": 1.11,
+   "median_latest_views": 693.5,
+   "median_like_rate_pct": 1.09,
    "views_per_follower_median": null,
    "top_share_of_views": 0.02,
    "not_collected": [
@@ -829,8 +829,8 @@
      {
       "group": "LA SORTIE ÉTAIT OÙ, AU JUSTE ?",
       "n": 1,
-      "median_24h": 798,
-      "vs_platform": 1.1,
+      "median_24h": 801,
+      "vs_platform": 1.11,
       "enough": false
      },
      {
@@ -864,7 +864,7 @@
      {
       "group": "CET AMERRISSAGE FINIT COMMENT ?",
       "n": 2,
-      "median_24h": 761.5,
+      "median_24h": 762.0,
       "vs_platform": 1.05,
       "enough": false
      },
@@ -991,8 +991,8 @@
      {
       "group": "Sunday",
       "n": 4,
-      "median_24h": 783.0,
-      "vs_platform": 1.08,
+      "median_24h": 785.0,
+      "vs_platform": 1.09,
       "enough": false
      },
      {
@@ -1059,8 +1059,8 @@
     "source_type": []
    },
    "videos": 29,
-   "measured_24h": 7,
-   "median_24h": 154,
+   "measured_24h": 8,
+   "median_24h": 155.0,
    "median_latest_views": 138,
    "median_like_rate_pct": 0.58,
    "views_per_follower_median": null,
@@ -1077,10 +1077,17 @@
    "dimensions": {
     "category": [
      {
+      "group": "VIRAL MOMENTS & CHAOS",
+      "n": 1,
+      "median_24h": 167,
+      "vs_platform": 1.08,
+      "enough": false
+     },
+     {
       "group": "RACING & VEHICLES",
       "n": 6,
       "median_24h": 155.0,
-      "vs_platform": 1.01,
+      "vs_platform": 1.0,
       "enough": true
      }
     ],
@@ -1090,7 +1097,14 @@
       "group": "LE PILOTE ATTERRIT OÙ ?",
       "n": 1,
       "median_24h": 195,
-      "vs_platform": 1.27,
+      "vs_platform": 1.26,
+      "enough": false
+     },
+     {
+      "group": "LE CABRIOLET ROUGE A FAIT QUOI ?",
+      "n": 1,
+      "median_24h": 167,
+      "vs_platform": 1.08,
       "enough": false
      },
      {
@@ -1111,14 +1125,14 @@
       "group": "LA VOITURE ROUGE A FAIT QUOI ?",
       "n": 1,
       "median_24h": 154,
-      "vs_platform": 1.0,
+      "vs_platform": 0.99,
       "enough": false
      },
      {
       "group": "LA VOITURE BLEUE EST SORTIE D'OÙ ?",
       "n": 1,
       "median_24h": 144,
-      "vs_platform": 0.94,
+      "vs_platform": 0.93,
       "enough": false
      },
      {
@@ -1132,8 +1146,8 @@
     "format": [
      {
       "group": "raw",
-      "n": 6,
-      "median_24h": 155.0,
+      "n": 7,
+      "median_24h": 156,
       "vs_platform": 1.01,
       "enough": true
      }
@@ -1141,8 +1155,8 @@
     "length": [
      {
       "group": "under 20 s",
-      "n": 6,
-      "median_24h": 155.0,
+      "n": 7,
+      "median_24h": 156,
       "vs_platform": 1.01,
       "enough": true
      }
@@ -1150,8 +1164,8 @@
     "source_type": [
      {
       "group": "single creator",
-      "n": 6,
-      "median_24h": 155.0,
+      "n": 7,
+      "median_24h": 156,
       "vs_platform": 1.01,
       "enough": true
      }
@@ -1172,17 +1186,17 @@
       "enough": false
      },
      {
-      "group": "Friday",
+      "group": "Sunday",
       "n": 2,
-      "median_24h": 140.0,
-      "vs_platform": 0.91,
+      "median_24h": 150.0,
+      "vs_platform": 0.97,
       "enough": false
      },
      {
-      "group": "Sunday",
-      "n": 1,
-      "median_24h": 133,
-      "vs_platform": 0.86,
+      "group": "Friday",
+      "n": 2,
+      "median_24h": 140.0,
+      "vs_platform": 0.9,
       "enough": false
      }
     ],
@@ -1196,9 +1210,9 @@
      },
      {
       "group": "afternoon",
-      "n": 1,
-      "median_24h": 144,
-      "vs_platform": 0.94,
+      "n": 2,
+      "median_24h": 155.5,
+      "vs_platform": 1.0,
       "enough": false
      },
      {
@@ -1251,7 +1265,7 @@
   {
    "platform": "instagram",
    "level": "wait",
-   "text": "7 videos have a 24 h reading; 20 are needed before recommending changes."
+   "text": "8 videos have a 24 h reading; 20 are needed before recommending changes."
   }
  ],
  "experiments": [
@@ -1411,9 +1425,65 @@
  "recent": [
   {
    "platform": "tiktok",
+   "title": "GTA 6 Gameplay FR – Une voiture fait un salto dans la campagne [60FPS...",
+   "published_at": "2026-12-28T21:06:18+00:00",
+   "views": 698,
+   "views_24h": null,
+   "item": "vci-20261227-063749"
+  },
+  {
+   "platform": "youtube",
+   "title": "GTA 6 Gameplay FR – Un 4x4 part en tonneaux sur l'autoroute [60FPS]",
+   "published_at": "2026-12-28T21:05:24Z",
+   "views": 87,
+   "views_24h": null,
+   "item": "vci-20261227-065903"
+  },
+  {
+   "platform": "youtube",
+   "title": "GTA 6 Gameplay FR – Une voiture se retourne sur un pont d'autoroute [60FPS]",
+   "published_at": "2026-12-28T19:20:23Z",
+   "views": 40,
+   "views_24h": null,
+   "item": "vci-20261226-064615"
+  },
+  {
+   "platform": "tiktok",
+   "title": "GTA 6 Gameplay FR – Lucia s'écrase dans un tas de ferraille [60FPS] 🎥...",
+   "published_at": "2026-12-28T19:20:10+00:00",
+   "views": 703,
+   "views_24h": null,
+   "item": "vci-20261227-064037"
+  },
+  {
+   "platform": "youtube",
+   "title": "GTA 6 : les 10 pires vols (le n°1 finit en explosion)",
+   "published_at": "2026-12-28T19:00:39Z",
+   "views": 0,
+   "views_24h": null,
+   "item": null
+  },
+  {
+   "platform": "tiktok",
+   "title": "GTA 6 Gameplay FR – Un jet privé s'écrase et les passagers tombent à ...",
+   "published_at": "2026-12-28T16:30:57+00:00",
+   "views": 706,
+   "views_24h": null,
+   "item": "vci-20261227-065317"
+  },
+  {
+   "platform": "youtube",
+   "title": "GTA 6 Gameplay FR – Un cabriolet rouge se retourne sur l'autoroute [60FPS]",
+   "published_at": "2026-12-28T16:30:21Z",
+   "views": 35,
+   "views_24h": null,
+   "item": "vci-20261226-064118"
+  },
+  {
+   "platform": "tiktok",
    "title": "GTA 6 Gameplay FR – Un 4x4 part en tonneaux sur l'autoroute [60FPS] 🎥...",
    "published_at": "2026-12-28T12:45:14+00:00",
-   "views": 733,
+   "views": 740,
    "views_24h": null,
    "item": "vci-20261227-065903"
   },
@@ -1437,16 +1507,16 @@
    "platform": "tiktok",
    "title": "GTA 6 Gameplay FR – Un hydravion amerrit dans les arbres [60FPS] 🎥 ci...",
    "published_at": "2026-12-27T21:05:07+00:00",
-   "views": 768,
-   "views_24h": 768,
+   "views": 769,
+   "views_24h": 769,
    "item": "vci-20261225-061843"
   },
   {
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Un van se retourne sur l'autoroute [60FPS]",
    "published_at": "2026-12-27T21:05:04Z",
-   "views": 22,
-   "views_24h": 22,
+   "views": 26,
+   "views_24h": 26,
    "item": "vci-20261226-064735"
   },
   {
@@ -1461,15 +1531,15 @@
    "platform": "tiktok",
    "title": "GTA 6 Gameplay FR – Une voiture se retourne sur un pont d'autoroute [...",
    "published_at": "2026-12-27T19:20:09+00:00",
-   "views": 798,
-   "views_24h": 798,
+   "views": 801,
+   "views_24h": 801,
    "item": "vci-20261226-064615"
   },
   {
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Une voiture se retourne sur un pont [60FPS]",
    "published_at": "2026-12-27T19:00:35Z",
-   "views": 33,
+   "views": 36,
    "views_24h": 33,
    "item": "vci-20261226-065107"
   },
@@ -1478,14 +1548,14 @@
    "title": "GTA 6 Gameplay FR – Un cabriolet rouge se retourne sur l'autoroute [60FPS] 🎥 gom4rt (Twitch) #GTA6 #GTA6FR #GTA6Gameplay",
    "published_at": "2026-12-27T16:32:56.702Z",
    "views": 167,
-   "views_24h": null,
+   "views_24h": 167,
    "item": "vci-20261226-064118"
   },
   {
    "platform": "tiktok",
    "title": "GTA 6 Gameplay FR – Un cabriolet rouge se retourne sur l'autoroute [6...",
    "published_at": "2026-12-27T16:31:12+00:00",
-   "views": 806,
+   "views": 809,
    "views_24h": 806,
    "item": "vci-20261226-064118"
   },
@@ -1501,7 +1571,7 @@
    "platform": "tiktok",
    "title": "GTA 6 Gameplay FR – Une voiture se retourne sur un pont [60FPS] 🎥 keo...",
    "published_at": "2026-12-27T12:45:14+00:00",
-   "views": 738,
+   "views": 740,
    "views_24h": 738,
    "item": "vci-20261226-065107"
   },
@@ -1517,7 +1587,7 @@
    "platform": "tiktok",
    "title": "GTA 6 Gameplay FR – Un van se retourne sur l'autoroute [60FPS] 🎥 gom4...",
    "published_at": "2026-12-26T21:05:08+00:00",
-   "views": 764,
+   "views": 765,
    "views_24h": 763,
    "item": "vci-20261226-064735"
   },
@@ -1533,7 +1603,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Un hydravion amerrit dans les arbres [60FPS]",
    "published_at": "2026-12-26T19:20:07Z",
-   "views": 147,
+   "views": 148,
    "views_24h": 138,
    "item": "vci-20261225-061843"
   },
@@ -1541,7 +1611,7 @@
    "platform": "tiktok",
    "title": "GTA 6 Gameplay FR – Un hydravion amerrit dans les arbres [60FPS] 🎥 ci...",
    "published_at": "2026-12-26T19:20:04+00:00",
-   "views": 756,
+   "views": 757,
    "views_24h": 755,
    "item": "vci-20261225-061843"
   },
@@ -1549,63 +1619,7 @@
    "platform": "youtube",
    "title": "GTA 6 : ce portail mène au Vice City de 2002 (8 secrets)",
    "published_at": "2026-12-26T19:00:16Z",
-   "views": 1,
-   "views_24h": 0,
-   "item": null
-  },
-  {
-   "platform": "instagram",
-   "title": "GTA 6 Gameplay FR – Une voiture rouge percute une glissière d'autoroute [60FPS] 🎥 sackzi (Twitch) #GTA6 #GTA6FR #GTA6Gam",
-   "published_at": "2026-12-26T17:07:23.118Z",
-   "views": 127,
-   "views_24h": null,
-   "item": "vci-20261225-062359"
-  },
-  {
-   "platform": "tiktok",
-   "title": "GTA 6 Gameplay FR – Une voiture rouge percute une glissière d'autorou...",
-   "published_at": "2026-12-26T16:31:07+00:00",
-   "views": 770,
-   "views_24h": 768,
-   "item": "vci-20261225-062359"
-  },
-  {
-   "platform": "youtube",
-   "title": "GTA 6 Gameplay FR – Une voiture rouge percute une glissière d'autoroute [60FPS]",
-   "published_at": "2026-12-26T16:30:14Z",
-   "views": 95,
-   "views_24h": 77,
-   "item": "vci-20261225-062359"
-  },
-  {
-   "platform": "instagram",
-   "title": "GTA 6 Gameplay FR – Un motard chute sur l'autoroute [60FPS] 🎥 hortyunderscore (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pour",
-   "published_at": "2026-12-26T13:15:53.826Z",
-   "views": 156,
-   "views_24h": 156,
-   "item": "vci-20261225-062910"
-  },
-  {
-   "platform": "youtube",
-   "title": "GTA 6 Gameplay FR – Un motard chute sur l'autoroute [60FPS]",
-   "published_at": "2026-12-26T12:45:32Z",
-   "views": 79,
-   "views_24h": 66,
-   "item": "vci-20261225-062910"
-  },
-  {
-   "platform": "tiktok",
-   "title": "GTA 6 Gameplay FR – Un motard chute sur l'autoroute [60FPS] 🎥 hortyun...",
-   "published_at": "2026-12-26T12:45:10+00:00",
-   "views": 747,
-   "views_24h": 746,
-   "item": "vci-20261225-062910"
-  },
-  {
-   "platform": "youtube",
-   "title": "GTA 6 : 6 étoiles, et toute la police derrière lui (top 7)",
-   "published_at": "2026-12-26T11:00:30Z",
-   "views": 0,
+   "views": 2,
    "views_24h": 0,
    "item": null
   }

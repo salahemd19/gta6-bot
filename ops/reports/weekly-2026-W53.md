@@ -1,20 +1,20 @@
-# VICECITY INTEL — Weekly report (2026-12-28)
+# VICECITY INTEL — Weekly report (2026-12-29)
 
 ## Youtube
-- Videos published in the last 7 days with data: 37
-- Median 24 h views: 816 (n=36)
-- Most viewed: GTA 6 Gameplay FR – Une décapotable atterrit sur un toit avec un pneu géant [60FPS] (5004)
+- Videos published in the last 7 days with data: 39
+- Median 24 h views: 816 (n=34)
+- Most viewed: GTA 6 Gameplay FR – Une décapotable atterrit sur un toit avec un pneu géant [60FPS] (5028)
 - Not collected: completion, rewatches
 
 ## Tiktok
-- Videos published in the last 7 days with data: 29
+- Videos published in the last 7 days with data: 30
 - Median 24 h views: 722 (n=24)
-- Most viewed: GTA 6 Gameplay FR – Un cabriolet rouge se retourne sur l'autoroute [6... (806)
+- Most viewed: GTA 6 Gameplay FR – Un cabriolet rouge se retourne sur l'autoroute [6... (809)
 - Not collected: impressions, avg_watch_s, retention, completion, rewatches, followers_gained, followers
 
 ## Instagram
 - Videos published in the last 7 days with data: 29
-- Median 24 h views: 154 (n=7)
+- Median 24 h views: 155 (n=8)
 - Most viewed: GTA 6 Gameplay FR – Un 4x4 part en tonneaux sur l'autoroute [60FPS] 🎥 sackzi (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourt (213)
 - Not collected: impressions, avg_watch_s, retention, completion, rewatches, followers_gained, followers
 
@@ -26,7 +26,7 @@
 - [youtube] Possible audience fatigue on ALERTE LEONIDA: median of the last 5 is more than 30% below the 5 before.
 - [youtube] Possible audience fatigue on RACING & VEHICLES: median of the last 5 is more than 30% below the 5 before.
 - [tiktok] window: 'afternoon' (n=5, median 768) is ahead of 'evening' (n=10, median 378). Give it more slots and keep measuring; this is a correlation.
-- [instagram] 7 videos have a 24 h reading; 20 are needed before recommending changes.
+- [instagram] 8 videos have a 24 h reading; 20 are needed before recommending changes.
 
 ## Experiments
 - tiktok-window: readable (afternoon n=5, lunch n=3, outside windows n=6, evening n=10)
