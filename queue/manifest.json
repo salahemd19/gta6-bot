@@ -8215,5 +8215,106 @@
   "feedback_applied": "approved",
   "youtube_api_id": "Yq680xgcT-s",
   "youtube_url": "https://www.youtube.com/shorts/Yq680xgcT-s"
+ },
+ {
+  "id": "vci-20261229-103013",
+  "type": "raw",
+  "created": "2026-12-29T10:30:18+00:00",
+  "title": "GTA 6 Gameplay FR – Un pick-up se retourne près d'une voie ferrée [60FPS]",
+  "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261229-103013_youtube.mp4",
+  "video_url_tiktok": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261229-103013_tiktok.mp4",
+  "sheet_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261229-103013_youtube_sheet.jpg",
+  "youtube_description": "Un pick-up roule sur une route de campagne puis se retourne en l'air près d'une voie ferrée.\n\nGameplay : hailtotheking_r sur Twitch – https://www.twitch.tv/hailtotheking_r/clip/SolidNurturingWitchDogFace-zDZc7quQOUD5CJyk\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
+  "tiktok_caption": "GTA 6 Gameplay FR – Un pick-up se retourne près d'une voie ferrée [60FPS] 🎥 hailtotheking_r (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+  "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   }
+  },
+  "sources": [
+   {
+    "content_id": "VCI-697346e83c",
+    "creator": "hailtotheking_r",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/hailtotheking_r/clip/SolidNurturingWitchDogFace-zDZc7quQOUD5CJyk",
+    "rights": "credited_third_party",
+    "start": 20.5,
+    "end": 29.0,
+    "at": 0.0,
+    "len": 8.5,
+    "height": 1080,
+    "dhash": "00818969484d8849",
+    "rank": null
+   }
+  ],
+  "streamer": "hailtotheking_r",
+  "rights": "credited_third_party",
+  "authenticity": "verified_by_review",
+  "category": "RACING & VEHICLES",
+  "series": "",
+  "template": "raw",
+  "hook": "LE PICK-UP A FAIT QUOI ?",
+  "duration_s": 9.1,
+  "score": 0,
+  "render_seconds": 107,
+  "slot": "2026-12-29T10:30:18+00:00",
+  "youtube": "pending",
+  "tiktok": "pending",
+  "instagram": "pending",
+  "approved_by": "automatic QC 2026-12-29T10:32:01+00:00",
+  "edits": {
+   "zoom_punch": true,
+   "speed_ramp": [
+    3.85,
+    4.45,
+    0.5
+   ],
+   "flash": true,
+   "sfx": [
+    "riser",
+    "impact"
+   ],
+   "hook_pop": true
+  },
+  "issue": 119,
+  "slot_youtube": "2026-12-30T16:30+00:00",
+  "slot_tiktok": "2026-12-29T19:20+00:00",
+  "slot_instagram": "2026-12-29T16:30+00:00"
  }
 ]

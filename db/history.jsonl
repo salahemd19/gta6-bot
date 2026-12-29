@@ -106042,3 +106042,5 @@
 {"at": "2026-12-29T10:22:01+00:00", "id": "VCI-bd61b32920", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 6.95], "suggested_hook": ["", "REGARDE BIEN CETTE TECHNIQUE"], "suggested_title": ["", "Regarde bien cette technique 😱 (@teawithmandy)"]}, "note": "sync"}
 {"at": "2026-12-29T10:22:01+00:00", "id": "VCI-734740070c", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
 {"at": "2026-12-29T10:22:01+00:00", "id": "VCI-0c745d096f", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
+{"at": "2026-12-29T10:32:04+00:00", "id": "VCI-697346e83c", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2026-12-29T10:32:04+00:00", "id": "VCI-697346e83c", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}
