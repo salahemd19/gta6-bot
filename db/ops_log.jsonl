@@ -1609,3 +1609,4 @@
 {"at": "2026-12-29T12:53:25+00:00", "job": "social_stats", "result": "ok", "detail": "TikTok: 36 readings, confirmed public: ['vci-20261228-070605']"}
 {"at": "2026-12-29T12:53:26+00:00", "job": "monitor", "result": "ok", "detail": "5 checks; alerts: none; unexpected state changes: 0"}
 {"at": "2026-12-29T12:53:26+00:00", "job": "produce", "result": "ok", "detail": "automatic approval: the daily job makes the videos (ops.yml daily cron)"}
+{"at": "2026-12-29T13:51:07+00:00", "job": "daily", "result": "ok", "detail": "nothing to make: pillars with an unposted video or too far ahead are paused (); approved footage only for paused pillars | youtube 4/4 today | tiktok 3/4 today | instagram 2/4 today"}
