@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T20:29+00:00",
+ "generated": "2026-12-29T21:41+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -30,7 +30,7 @@
        "utc": "2026-12-29T19:20+00:00",
        "window": "fixed",
        "id": "vci-20261228-144314",
-       "status": "scheduled",
+       "status": "posted",
        "title": "GTA 6 Gameplay FR – Une voiture est percutée par un camion sur la route [60FPS]"
       },
       {
@@ -152,16 +152,8 @@
        "utc": "2026-12-29T19:20+00:00",
        "window": "fixed",
        "id": "vci-20261229-103013",
-       "status": "scheduled",
+       "status": "posted",
        "title": "GTA 6 Gameplay FR – Un pick-up se retourne près d'une voie ferrée [60FPS]"
-      },
-      {
-       "local": "21:05",
-       "utc": "2026-12-29T21:05+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
       }
      ]
     },
@@ -245,7 +237,7 @@
    "target": 28,
    "cap": 4,
    "filled_today": 3,
-   "empty_next_days": 9
+   "empty_next_days": 8
   },
   "instagram": {
    "days": [
@@ -268,14 +260,6 @@
        "id": "vci-20261229-103013",
        "status": "posted",
        "title": "GTA 6 Gameplay FR – Un pick-up se retourne près d'une voie ferrée [60FPS]"
-      },
-      {
-       "local": "21:05",
-       "utc": "2026-12-29T21:05+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
       }
      ]
     },
@@ -359,7 +343,7 @@
    "target": 28,
    "cap": 4,
    "filled_today": 2,
-   "empty_next_days": 9
+   "empty_next_days": 8
   }
  },
  "blocked": [
