@@ -20721,5 +20721,126 @@
   "verdict": "reject",
   "reason": "pas d'événement assez fort (score < 8) ou clip non conforme",
   "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-0d8b26ae9f": {
+  "verdict": "reject",
+  "reason": "Club de nuit, aucun événement; la 2e moitié est de la conduite sans incident.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-c2a8126851": {
+  "verdict": "reject",
+  "reason": "Course de nuit sans incident, rien de nommable.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-a0ebaa1d72": {
+  "verdict": "reject",
+  "reason": "Séquence avec moto puis écran noir et zone chantier; pas d'événement clair, coupures.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-eac24b402d": {
+  "verdict": "reject",
+  "reason": "Selfie / téléphone / menu, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-dff689a242": {
+  "verdict": "reject",
+  "reason": "Salon de coiffure (menus) puis fusillade avec police; pas de moment net.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-f5342c47b0": {
+  "verdict": "reject",
+  "reason": "Pas d'événement net: exploration/chute de toit sur plusieurs plans, rien de clair.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-1a1c9fca40": {
+  "verdict": "reject",
+  "reason": "Violence sur personnes, armes, sang: risque trop élevé et pas de payoff clair.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-50d833990d": {
+  "verdict": "reject",
+  "reason": "Nudité visible.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-7dd1116cc3": {
+  "verdict": "reject",
+  "reason": "Exploration d'intérieurs, rien ne se passe.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-b202037455": {
+  "verdict": "reject",
+  "reason": "Carte puis conduite de moto, événement mineur sans payoff clair.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-4ecd164c6b": {
+  "verdict": "reject",
+  "reason": "Crash prometteur mais changements de plan (vue du dessus) donc moment non continu; incertain, rejeté.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-4b65a51323": {
+  "verdict": "reject",
+  "reason": "Embourbement dans le marais, événement mineur, force < 8.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-d1aaed6f08": {
+  "verdict": "reject",
+  "reason": "Dialogues et conduite, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-d1580ccce3": {
+  "verdict": "reject",
+  "reason": "Chariot élévateur qui soulève une voiture, événement mineur (force ~6).",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-32975af445": {
+  "verdict": "reject",
+  "reason": "Conduite en voiture, aucun événement clair.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-4621ca94f9": {
+  "verdict": "reject",
+  "reason": "Conduite sans incident, chat dans l'habitacle mineur.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-ed49d6c3ff": {
+  "verdict": "reject",
+  "reason": "Cinématique d'histoire dans un pick-up.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-81ac6784dc": {
+  "verdict": "reject",
+  "reason": "Selfie / téléphone en jeu, pas d'événement.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-ca9cb1a10a": {
+  "verdict": "reject",
+  "reason": "Visite de garage de voiture de luxe, showcase.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-2e70ceabce": {
+  "verdict": "reject",
+  "reason": "Pas du jeu GTA 6 (personne filmée avec un téléphone).",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-f60b45c0d0": {
+  "verdict": "reject",
+  "reason": "Fusillade avec armes et effets visuels saturés, risque élevé, pas de moment clair.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-bd61b32920": {
+  "verdict": "reject",
+  "reason": "Braquage avec armes, sombre, pas d'événement net.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-ad76e3f572": {
+  "verdict": "reject",
+  "reason": "Forêt sombre puis mort (wasted), pas de payoff regardable.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-4b24b1a758": {
+  "verdict": "reject",
+  "reason": "Nudité visible.",
+  "by": "Cloud Claude review 2026-12-29"
  }
 }

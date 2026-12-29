@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T11:49+00:00",
+ "generated": "2026-12-29T12:53+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -58,35 +58,10 @@
       {
        "local": "16:30",
        "utc": "2026-12-30T16:30+00:00",
+       "window": "fixed",
        "id": "vci-20261229-103013",
-       "window": "afternoon",
-       "status": "assigned",
-       "title": "GTA 6 Gameplay FR – Un pick-up se retourne près d'une voie ferrée [60FPS]",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261229-103013_youtube.mp4",
-        "title": "GTA 6 Gameplay FR – Un pick-up se retourne près d'une voie ferrée [60FPS]",
-        "description": "Un pick-up roule sur une route de campagne puis se retourne en l'air près d'une voie ferrée.\n\nGameplay : hailtotheking_r sur Twitch – https://www.twitch.tv/hailtotheking_r/clip/SolidNurturingWitchDogFace-zDZc7quQOUD5CJyk\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
-        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-heist",
-         "title": "VCI Heist",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [],
-         "volume_db": -26.0
-        }
-       }
+       "status": "scheduled",
+       "title": "GTA 6 Gameplay FR – Un pick-up se retourne près d'une voie ferrée [60FPS]"
       },
       {
        "local": "19:20",
@@ -175,33 +150,10 @@
       {
        "local": "19:20",
        "utc": "2026-12-29T19:20+00:00",
+       "window": "fixed",
        "id": "vci-20261229-103013",
-       "window": "evening",
-       "status": "assigned",
-       "title": "GTA 6 Gameplay FR – Un pick-up se retourne près d'une voie ferrée [60FPS]",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261229-103013_tiktok.mp4",
-        "caption": "GTA 6 Gameplay FR – Un pick-up se retourne près d'une voie ferrée [60FPS] 🎥 hailtotheking_r (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-heist",
-         "title": "VCI Heist",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [],
-         "volume_db": -26.0
-        }
-       }
+       "status": "scheduled",
+       "title": "GTA 6 Gameplay FR – Un pick-up se retourne près d'une voie ferrée [60FPS]"
       },
       {
        "local": "21:05",
@@ -312,33 +264,10 @@
       {
        "local": "16:30",
        "utc": "2026-12-29T16:30+00:00",
+       "window": "fixed",
        "id": "vci-20261229-103013",
-       "window": "afternoon",
-       "status": "assigned",
-       "title": "GTA 6 Gameplay FR – Un pick-up se retourne près d'une voie ferrée [60FPS]",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261229-103013_youtube.mp4",
-        "caption": "GTA 6 Gameplay FR – Un pick-up se retourne près d'une voie ferrée [60FPS] 🎥 hailtotheking_r (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-heist",
-         "title": "VCI Heist",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [],
-         "volume_db": -26.0
-        }
-       }
+       "status": "scheduled",
+       "title": "GTA 6 Gameplay FR – Un pick-up se retourne près d'une voie ferrée [60FPS]"
       },
       {
        "local": "19:20",
