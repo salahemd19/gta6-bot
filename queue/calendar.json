@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T18:11+00:00",
+ "generated": "2026-12-29T19:19+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -22,7 +22,7 @@
        "utc": "2026-12-29T16:30+00:00",
        "window": "fixed",
        "id": "vci-20261227-065317",
-       "status": "scheduled",
+       "status": "posted",
        "title": "GTA 6 Gameplay FR – Un jet privé s'écrase et les passagers tombent à la mer [60FPS]"
       },
       {
@@ -144,7 +144,7 @@
        "utc": "2026-12-29T16:30+00:00",
        "window": "fixed",
        "id": "vci-20261228-144314",
-       "status": "scheduled",
+       "status": "posted",
        "title": "GTA 6 Gameplay FR – Une voiture est percutée par un camion sur la route [60FPS]"
       },
       {
@@ -266,16 +266,8 @@
        "utc": "2026-12-29T16:30+00:00",
        "window": "fixed",
        "id": "vci-20261229-103013",
-       "status": "scheduled",
+       "status": "posted",
        "title": "GTA 6 Gameplay FR – Un pick-up se retourne près d'une voie ferrée [60FPS]"
-      },
-      {
-       "local": "19:20",
-       "utc": "2026-12-29T19:20+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
       },
       {
        "local": "21:05",
@@ -367,7 +359,7 @@
    "target": 28,
    "cap": 4,
    "filled_today": 2,
-   "empty_next_days": 10
+   "empty_next_days": 9
   }
  },
  "blocked": [
