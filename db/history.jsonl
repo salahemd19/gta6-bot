@@ -106044,3 +106044,7 @@
 {"at": "2026-12-29T10:22:01+00:00", "id": "VCI-0c745d096f", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
 {"at": "2026-12-29T10:32:04+00:00", "id": "VCI-697346e83c", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
 {"at": "2026-12-29T10:32:04+00:00", "id": "VCI-697346e83c", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}
+{"at": "2026-12-29T10:32:55+00:00", "id": "VCI-63a3c76902", "by": "pipeline", "changes": {"created": [null, "https://kick.com/badmancils/clips/clip_01M8P20E9C7K574EA6HXH9ASS0"]}, "note": ""}
+{"at": "2026-12-29T10:32:55+00:00", "id": "VCI-63a3c76902", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-29T10:32:55+00:00", "id": "VCI-1bbe44632d", "by": "pipeline", "changes": {"created": [null, "https://kick.com/soner/clips/clip_01M8MGR9EWXJNZ7YJEPT2WSV3Y"]}, "note": ""}
+{"at": "2026-12-29T10:32:55+00:00", "id": "VCI-1bbe44632d", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
