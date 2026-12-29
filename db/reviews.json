@@ -20842,5 +20842,126 @@
   "verdict": "reject",
   "reason": "Nudité visible.",
   "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-5b4731a288": {
+  "verdict": "reject",
+  "reason": "Cinématique dans l'avion puis conduite sans incident.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-5c3cb41ac0": {
+  "verdict": "reject",
+  "reason": "Conduite de nuit sans événement, interface de mission.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-43b7d811e0": {
+  "verdict": "reject",
+  "reason": "Voiture qui finit dans l'eau, événement correct mais faible (7 max), pas assez fort.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-3b4f6a6652": {
+  "verdict": "reject",
+  "reason": "Moto sur un toit, rien ne se passe, écran noir et coupure.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-befb1a766c": {
+  "verdict": "reject",
+  "reason": "Cinématique de l'histoire.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-3f4d9b075f": {
+  "verdict": "reject",
+  "reason": "Bagarre de rue mineure, violence sur personne, événement faible.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-de98f48e62": {
+  "verdict": "reject",
+  "reason": "Chute d'un PNJ, événement mineur et confus.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-b7886f4088": {
+  "verdict": "reject",
+  "reason": "Car-jacking banal puis conduite, événement faible.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-6a6babcedf": {
+  "verdict": "reject",
+  "reason": "Scène de magasin, aucun événement.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-1192133a75": {
+  "verdict": "reject",
+  "reason": "Marche et exploration, aucun événement.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-64161a856b": {
+  "verdict": "reject",
+  "reason": "Conduite en dérapage sans incident.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-827212efaf": {
+  "verdict": "reject",
+  "reason": "Conduite sans incident.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-eec97f91db": {
+  "verdict": "reject",
+  "reason": "Course de nuit sans incident clair.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-a63e907fe0": {
+  "verdict": "reject",
+  "reason": "Moto en ville sans événement.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-61267f8c71": {
+  "verdict": "reject",
+  "reason": "Voiture renverse un piéton puis Wasted; violence sur personne, faible.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-d777201c14": {
+  "verdict": "reject",
+  "reason": "Voiture de police en conduite, accident mineur, pas assez fort.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-19e4b1de65": {
+  "verdict": "reject",
+  "reason": "Moto en ville, aucun événement.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-5d5175689a": {
+  "verdict": "reject",
+  "reason": "Apparence d'un autre jeu / mod, pas GTA 6.",
+  "not_gta6": true,
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-383a79a9ad": {
+  "verdict": "reject",
+  "reason": "Décor sans événement.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-822af629b6": {
+  "verdict": "reject",
+  "reason": "Marche dans une banque, aucun événement.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-0ce3a86908": {
+  "verdict": "reject",
+  "reason": "Garage / inventaire, aucun événement.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-8e817a9188": {
+  "verdict": "reject",
+  "reason": "Écran de carte / vue globe, pas d'action.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-1b6f355bf8": {
+  "verdict": "reject",
+  "reason": "Menus et pièce sombre, pas d'événement clair.",
+  "by": "Cloud Claude review 2026-12-29"
+ },
+ "VCI-993011fd19": {
+  "verdict": "reject",
+  "reason": "Fusillade de nuit sombre, illisible et armes.",
+  "by": "Cloud Claude review 2026-12-29"
  }
 }
