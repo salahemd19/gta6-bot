@@ -1718,3 +1718,15 @@
 {"at": "2026-12-30T10:00:31+00:00", "job": "produce", "result": "ok", "detail": "automatic approval: the daily job makes the videos (ops.yml daily cron)"}
 {"at": "2026-12-30T13:02:40+00:00", "job": "daily", "result": "ok", "detail": "nothing to make: pillars with an unposted video or too far ahead are paused (); approved footage only for paused pillars | youtube 2/4 today | tiktok 0/4 today | instagram 0/4 today"}
 {"at": "2026-12-30T13:02:46+00:00", "job": "recovery", "result": "ok", "detail": "telegram.yml was stale; started again"}
+{"at": "2026-12-30T14:51:46+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-12-30T14:55:13+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
+{"at": "2026-12-30T14:55:13+00:00", "job": "calendar", "result": "ok", "detail": "youtube 2/4 today | tiktok 0/4 today | instagram 0/4 today"}
+{"at": "2026-12-30T14:55:14+00:00", "job": "post_youtube", "result": "ok", "detail": "nothing to upload"}
+{"at": "2026-12-30T14:55:14+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled nothing; confirmed nothing"}
+{"at": "2026-12-30T14:55:14+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
+{"at": "2026-12-30T14:55:16+00:00", "job": "analytics_collect", "result": "ok", "detail": "49 YouTube readings; 64 new retention readings"}
+{"at": "2026-12-30T14:55:19+00:00", "job": "social_stats", "result": "ok", "detail": "TikTok: 37 readings, confirmed public: none new"}
+{"at": "2026-12-30T14:55:21+00:00", "job": "monitor", "result": "ok", "detail": "8 checks; alerts: ['vidéo 118 instagram : non publiée à 24h']; unexpected state changes: 0"}
+{"at": "2026-12-30T14:55:21+00:00", "job": "produce", "result": "ok", "detail": "automatic approval: the daily job makes the videos (ops.yml daily cron)"}
+{"at": "2026-12-30T14:55:24+00:00", "job": "recovery", "result": "ok", "detail": "radar.yml was stale; started again"}
+{"at": "2026-12-30T14:55:28+00:00", "job": "recovery", "result": "ok", "detail": "post.yml was stale; started again"}
