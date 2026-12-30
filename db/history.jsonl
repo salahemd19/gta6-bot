@@ -107399,3 +107399,4 @@
 {"at": "2026-12-30T08:12:07+00:00", "id": "VCI-04e08982cf", "by": "review", "changes": {"authenticity": ["unchecked", "verified_by_review"], "authenticity_evidence": [[], ["Frame sheet reviewed 2026-12-30"]]}, "note": "kept after frame review"}
 {"at": "2026-12-30T08:12:09+00:00", "id": "VCI-2ba1517e00", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
 {"at": "2026-12-30T08:13:04+00:00", "id": "VCI-2ba1517e00", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-30T09:53:06+00:00", "id": "VCI-bd2e50d635", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}

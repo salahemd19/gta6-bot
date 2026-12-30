@@ -2,8 +2,8 @@
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 4,
-  "previous_24h": 15,
-  "news_24h": 17,
+  "previous_24h": 13,
+  "news_24h": 23,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
@@ -22,30 +22,21 @@
     "url": "https://www.twitch.tv/nikos/clip/GracefulYummyLionOneHand-grgz4NBqnDk7xPzY"
    }
   ],
-  "trend": 0.31
+  "trend": 0.36
  },
  "races": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 2,
-  "previous_24h": 2,
+  "last_24h": 0,
+  "previous_24h": 3,
   "news_24h": 0,
-  "examples": [
-   {
-    "title": "Unc won the race",
-    "url": "https://www.twitch.tv/cashnastygaming/clip/BumblingEmpathicDragonfruitPartyTime-zWJZQYCg_KNmAkqs"
-   },
-   {
-    "title": "Unc won the race",
-    "url": "https://www.twitch.tv/cashnastygaming/clip/BumblingEmpathicDragonfruitPartyTime-zWJZQYCg_KNmAkqs"
-   }
-  ],
-  "trend": 1.0
+  "examples": [],
+  "trend": 0.25
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
   "last_24h": 7,
   "previous_24h": 12,
-  "news_24h": 3,
+  "news_24h": 2,
   "examples": [
    {
     "title": "whys my helicoper over here?",
@@ -73,7 +64,7 @@
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
   "last_24h": 3,
-  "previous_24h": 4,
+  "previous_24h": 3,
   "news_24h": 0,
   "examples": [
    {
@@ -89,12 +80,12 @@
     "url": "https://www.twitch.tv/kruzadar/clip/ChillyFaithfulTildePoooound-bQb9xN-glqC8jC9o"
    }
   ],
-  "trend": 0.8
+  "trend": 1.0
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 18,
-  "previous_24h": 30,
+  "last_24h": 17,
+  "previous_24h": 27,
   "news_24h": 0,
   "examples": [
    {
@@ -118,18 +109,14 @@
     "url": "https://www.twitch.tv/vegetta777/clip/KathishComfortableToothDxAbomb-1xsSXCtqOdpCQXS_"
    }
   ],
-  "trend": 0.61
+  "trend": 0.64
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 16,
-  "previous_24h": 10,
+  "last_24h": 14,
+  "previous_24h": 12,
   "news_24h": 5,
   "examples": [
-   {
-    "title": "it's so crazy to me",
-    "url": "https://www.twitch.tv/luckychamu/clip/ElegantDarlingDogeKreygasm-OY_nPuCdcs5M4lYS"
-   },
    {
     "title": "omg jason fell",
     "url": "https://www.twitch.tv/patstaresat/clip/GentleCoyAniseSpicyBoy-oQccjkO9kVmNyOHM"
@@ -145,69 +132,57 @@
    {
     "title": "this man is insane guys",
     "url": "https://www.twitch.tv/pryta_/clip/HonorableTacitSushiThunBeast-duDWxVLxBRzQg6TU"
+   },
+   {
+    "title": "Insane Arnold kill",
+    "url": "https://www.twitch.tv/churpsr/clip/GlamorousVibrantBunnyDatSheffy-vBzrciwoakEsyQVD"
    }
   ],
-  "trend": 1.55
+  "trend": 1.15
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 5,
-  "previous_24h": 6,
-  "news_24h": 1,
+  "last_24h": 3,
+  "previous_24h": 8,
+  "news_24h": 0,
   "examples": [
    {
     "title": "los NPC de GTA 6 te tienden trampas. ",
     "url": "https://kick.com/rdjohanx/clips/clip_01M8C2APVZW9E7ABRK4PD819X3"
    },
    {
-    "title": "Just a bunch of weirdos, bro",
-    "url": "https://www.twitch.tv/luckychamu/clip/InnocentThoughtfulRadishCopyThis-EExKvBTzsgdUx-wO"
-   },
-   {
     "title": "🥶IT ALL ENDS THIS WEEK🥶IT'S ALMOST TIME🥶ARE YOU PREPARED🥶 !merch !supps !nyanpc",
     "url": "https://www.twitch.tv/nyanners/clip/CreativeEvilMushroomFailFish-CtyqPhaaBrC_NBoh"
-   },
-   {
-    "title": "Just a bunch of weirdos, bro",
-    "url": "https://www.twitch.tv/luckychamu/clip/InnocentThoughtfulRadishCopyThis-EExKvBTzsgdUx-wO"
    },
    {
     "title": "🥶IT ALL ENDS THIS WEEK🥶IT'S ALMOST TIME🥶ARE YOU PREPARED🥶 !merch !supps !nyanpc",
     "url": "https://www.twitch.tv/nyanners/clip/CreativeEvilMushroomFailFish-CtyqPhaaBrC_NBoh"
    }
   ],
-  "trend": 0.86
+  "trend": 0.44
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 4,
-  "previous_24h": 7,
-  "news_24h": 5,
+  "last_24h": 2,
+  "previous_24h": 8,
+  "news_24h": 8,
   "examples": [
    {
     "title": "More GTA 6 TODAY! Close to the end!! 😯 | 🌴 !merch 🌴 !asmr 🌴 !socials 🌴 !code 🌴",
     "url": "https://www.twitch.tv/itssky/clip/HomelyDeafDaikonResidentSleeper-Voo603af576lZi_5"
    },
    {
-    "title": "when you dont know what to do after getting the money",
-    "url": "https://www.twitch.tv/ppopper0330/clip/TangibleMoralSwordAliens-A05HIT3VrTnqPlfN"
-   },
-   {
     "title": "WzBot CLIP | 🔥[-35% SUBS] BRAQUAGES DE PRO sur GTA 6 !hellofresh !holy !prime (by laure_ou_largent)",
     "url": "https://www.twitch.tv/phyzikk/clip/StylishFlirtySwordDoggo-8haNzRo9nn2Gym7G"
-   },
-   {
-    "title": "Lets Earn Some Money",
-    "url": "https://kick.com/mohaktheplayer"
    }
   ],
-  "trend": 0.62
+  "trend": 0.33
  },
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
   "last_24h": 9,
-  "previous_24h": 14,
-  "news_24h": 1,
+  "previous_24h": 12,
+  "news_24h": 0,
   "examples": [
    {
     "title": "These crash cams are funny",
@@ -230,7 +205,7 @@
     "url": "https://www.twitch.tv/raz404/clip/ViscousObliviousCakeKappaWealth-Uf3Tk9tGr7O73QNk"
    }
   ],
-  "trend": 0.67
+  "trend": 0.77
  },
  "english_vehicles": {
   "pillar": "RACING & VEHICLES",
@@ -243,21 +218,21 @@
  "english_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 1,
-  "previous_24h": 14,
-  "news_24h": 16,
+  "previous_24h": 12,
+  "news_24h": 21,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
     "url": "https://kick.com/f8taljay/clips/clip_01M8C286HFJG889Z9208RYTVDF"
    }
   ],
-  "trend": 0.13
+  "trend": 0.15
  },
  "english_life": {
   "pillar": "LEONIDA LIFE & DETAILS",
   "last_24h": 0,
   "previous_24h": 0,
-  "news_24h": 1,
+  "news_24h": 0,
   "examples": [],
   "trend": 1.0
  }
