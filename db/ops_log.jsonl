@@ -1695,3 +1695,4 @@
 {"at": "2026-12-30T06:43:40+00:00", "job": "produce", "result": "ok", "detail": "automatic approval: the daily job makes the videos (ops.yml daily cron)"}
 {"at": "2026-12-30T06:43:43+00:00", "job": "recovery", "result": "ok", "detail": "post.yml was stale; started again"}
 {"at": "2026-12-30T06:43:45+00:00", "job": "recovery", "result": "ok", "detail": "telegram.yml was stale; started again"}
+{"at": "2026-12-30T06:54:17+00:00", "job": "daily", "result": "ok", "detail": "nothing to make: pillars with an unposted video or too far ahead are paused (); approved footage only for paused pillars | youtube 2/4 today | tiktok 0/4 today | instagram 0/4 today"}
