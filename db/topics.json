@@ -1,9 +1,9 @@
 {
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 4,
-  "previous_24h": 13,
-  "news_24h": 23,
+  "last_24h": 9,
+  "previous_24h": 12,
+  "news_24h": 26,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
@@ -20,23 +20,27 @@
    {
     "title": "GTA VI | 150 H 82 % | SOMMES-NOUS AU DÉBUT DE LA FIN !? 💵 LA DÉCOUVERTE N'EST PAS FINIE 🗺️ ! HOLY",
     "url": "https://www.twitch.tv/nikos/clip/GracefulYummyLionOneHand-grgz4NBqnDk7xPzY"
+   },
+   {
+    "title": "GTA VI | 150 H 82 % | SOMMES-NOUS AU DÉBUT DE LA FIN !? 💵 LA DÉCOUVERTE N'EST PAS FINIE 🗺️ ! HOLY",
+    "url": "https://www.twitch.tv/nikos/clip/GorgeousDignifiedKimchiKappaWealth-O9EACTwg1pyjz4iA"
    }
   ],
-  "trend": 0.36
+  "trend": 0.77
  },
  "races": {
   "pillar": "RACING & VEHICLES",
   "last_24h": 0,
-  "previous_24h": 3,
+  "previous_24h": 2,
   "news_24h": 0,
   "examples": [],
-  "trend": 0.25
+  "trend": 0.33
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 7,
+  "last_24h": 11,
   "previous_24h": 12,
-  "news_24h": 2,
+  "news_24h": 3,
   "examples": [
    {
     "title": "whys my helicoper over here?",
@@ -59,17 +63,21 @@
     "url": "https://www.twitch.tv/maisterious/clip/SparklyAmusedWolfPermaSmug-lWs27rigbY8pxcfB"
    }
   ],
-  "trend": 0.62
+  "trend": 0.92
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
-  "last_24h": 3,
+  "last_24h": 4,
   "previous_24h": 3,
   "news_24h": 0,
   "examples": [
    {
     "title": "Kruz's F&F experience",
     "url": "https://www.twitch.tv/kruzadar/clip/ChillyFaithfulTildePoooound-bQb9xN-glqC8jC9o"
+   },
+   {
+    "title": "Jason tourne et retourne MDR",
+    "url": "https://www.twitch.tv/sackzi/clip/GeniusAffluentMetalBibleThump-18-XvWi2LzO_RDi1"
    },
    {
     "title": "EXPERIMENTO DE GALLETAS | MAS TARDE GAMING",
@@ -80,25 +88,17 @@
     "url": "https://www.twitch.tv/kruzadar/clip/ChillyFaithfulTildePoooound-bQb9xN-glqC8jC9o"
    }
   ],
-  "trend": 1.0
+  "trend": 1.25
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
   "last_24h": 17,
-  "previous_24h": 27,
+  "previous_24h": 30,
   "news_24h": 0,
   "examples": [
    {
     "title": "These crash cams are funny",
     "url": "https://kick.com/levelup-ruben/clips/clip_01M8C2Q4CWYQPMQJ4ZW2ZHPP2R"
-   },
-   {
-    "title": "lol",
-    "url": "https://www.twitch.tv/dojacattington/clip/SuccessfulHungryElephantDendiFace-ghchp6MgDnQtIPSC"
-   },
-   {
-    "title": "histoire compliqué mdr",
-    "url": "https://www.twitch.tv/yann/clip/SavageBlatantTardigradeHeyGuys-F9G9pARCvO1duceG"
    },
    {
     "title": "mdr elle a pas aprecier je croit",
@@ -107,15 +107,23 @@
    {
     "title": "JAJAJAJAJAJ",
     "url": "https://www.twitch.tv/vegetta777/clip/KathishComfortableToothDxAbomb-1xsSXCtqOdpCQXS_"
+   },
+   {
+    "title": "mdrrr😂😂😂",
+    "url": "https://www.twitch.tv/lauraxluiz/clip/PeppyGoldenSardineWow-VxHLvzqlxk04CTmC"
+   },
+   {
+    "title": "that turned crazy😂😂🤷🏽🤷🏽",
+    "url": "https://www.twitch.tv/tfive29/clip/SilkySpinelessCroquetteDancingBanana-NUd-A6VzHCDUHf7m"
    }
   ],
-  "trend": 0.64
+  "trend": 0.58
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 14,
-  "previous_24h": 12,
-  "news_24h": 5,
+  "last_24h": 15,
+  "previous_24h": 13,
+  "news_24h": 4,
   "examples": [
    {
     "title": "omg jason fell",
@@ -130,20 +138,20 @@
     "url": "https://www.twitch.tv/justcallme_vixx/clip/ZanyRefinedPenguinRedCoat-MtIzXF7-KxG2LA-I"
    },
    {
-    "title": "this man is insane guys",
-    "url": "https://www.twitch.tv/pryta_/clip/HonorableTacitSushiThunBeast-duDWxVLxBRzQg6TU"
-   },
-   {
     "title": "Insane Arnold kill",
     "url": "https://www.twitch.tv/churpsr/clip/GlamorousVibrantBunnyDatSheffy-vBzrciwoakEsyQVD"
+   },
+   {
+    "title": "that turned crazy😂😂🤷🏽🤷🏽",
+    "url": "https://www.twitch.tv/tfive29/clip/SilkySpinelessCroquetteDancingBanana-NUd-A6VzHCDUHf7m"
    }
   ],
-  "trend": 1.15
+  "trend": 1.14
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 3,
-  "previous_24h": 8,
+  "last_24h": 4,
+  "previous_24h": 4,
   "news_24h": 0,
   "examples": [
    {
@@ -155,17 +163,21 @@
     "url": "https://www.twitch.tv/nyanners/clip/CreativeEvilMushroomFailFish-CtyqPhaaBrC_NBoh"
    },
    {
+    "title": "Peak NPC Moment",
+    "url": "https://www.twitch.tv/okisebi/clip/ImpossibleWittyPartridgeMoreCowbell-c0lYvzEOBltHMz9q"
+   },
+   {
     "title": "🥶IT ALL ENDS THIS WEEK🥶IT'S ALMOST TIME🥶ARE YOU PREPARED🥶 !merch !supps !nyanpc",
     "url": "https://www.twitch.tv/nyanners/clip/CreativeEvilMushroomFailFish-CtyqPhaaBrC_NBoh"
    }
   ],
-  "trend": 0.44
+  "trend": 1.0
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 2,
+  "last_24h": 3,
   "previous_24h": 8,
-  "news_24h": 8,
+  "news_24h": 11,
   "examples": [
    {
     "title": "More GTA 6 TODAY! Close to the end!! 😯 | 🌴 !merch 🌴 !asmr 🌴 !socials 🌴 !code 🌴",
@@ -174,13 +186,17 @@
    {
     "title": "WzBot CLIP | 🔥[-35% SUBS] BRAQUAGES DE PRO sur GTA 6 !hellofresh !holy !prime (by laure_ou_largent)",
     "url": "https://www.twitch.tv/phyzikk/clip/StylishFlirtySwordDoggo-8haNzRo9nn2Gym7G"
+   },
+   {
+    "title": "BANK HEIST BABY❄️ Chapter 3 --> Chapter 4❄️ ❄️",
+    "url": "https://www.twitch.tv/peter/clip/FuriousSparklingNarwhalKappaPride-0vwD8d2-sthQI9IZ"
    }
   ],
-  "trend": 0.33
+  "trend": 0.44
  },
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 9,
+  "last_24h": 13,
   "previous_24h": 12,
   "news_24h": 0,
   "examples": [
@@ -205,7 +221,7 @@
     "url": "https://www.twitch.tv/raz404/clip/ViscousObliviousCakeKappaWealth-Uf3Tk9tGr7O73QNk"
    }
   ],
-  "trend": 0.77
+  "trend": 1.08
  },
  "english_vehicles": {
   "pillar": "RACING & VEHICLES",
@@ -217,16 +233,32 @@
  },
  "english_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 1,
-  "previous_24h": 12,
-  "news_24h": 21,
+  "last_24h": 5,
+  "previous_24h": 11,
+  "news_24h": 22,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
     "url": "https://kick.com/f8taljay/clips/clip_01M8C286HFJG889Z9208RYTVDF"
+   },
+   {
+    "title": "EVENTS & SECRETS CACHÉS 🚗💥!miami",
+    "url": "https://www.twitch.tv/sackzi/clip/CrepuscularBashfulHerdDAESuppy-twq69eHV74ubDAZ_"
+   },
+   {
+    "title": "EVENTS & SECRETS CACHÉS 🚗💥!miami",
+    "url": "https://www.twitch.tv/sackzi/clip/StormyIgnorantRabbitOptimizePrime-NRIc0vJ_NsVGlbL-"
+   },
+   {
+    "title": "EVENTS & SECRETS CACHÉS 🚗💥!miami",
+    "url": "https://www.twitch.tv/sackzi/clip/HotSneakyAirGuitarBuddhaBar-4EZrZJ8iCCJkGWEh"
+   },
+   {
+    "title": "EVENTS & SECRETS CACHÉS 🚗💥!miami",
+    "url": "https://www.twitch.tv/sackzi/clip/CloudyPlainSquirrelSwiftRage-Tsm6TcfRAi0u9Wsa"
    }
   ],
-  "trend": 0.15
+  "trend": 0.5
  },
  "english_life": {
   "pillar": "LEONIDA LIFE & DETAILS",
