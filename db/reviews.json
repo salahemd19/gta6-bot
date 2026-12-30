@@ -21096,5 +21096,151 @@
    "explosion": false,
    "fight_or_crime": false
   }
+ },
+ "VCI-84864d75f9": {
+  "verdict": "reject",
+  "reason": "Moto sur route sans événement lisible, mort peu claire, frames trop espacées",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-7beac8d216": {
+  "verdict": "reject",
+  "reason": "Conduite sans incident la plupart du temps, menu/carte, accrochage final trop flou",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-1e3d99e2b1": {
+  "verdict": "reject",
+  "reason": "Chute de moto mineure puis police, scène décousue, force < 8",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-b9d9563cc0": {
+  "verdict": "reject",
+  "reason": "Personnage quasi nu, scène confuse, risque sexuel; refusé",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-8f3fb50e15": {
+  "verdict": "reject",
+  "reason": "Boîte de nuit, contenu sexuel/danse suggestive",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-547727e658": {
+  "verdict": "reject",
+  "reason": "Chute de vélo contre un poteau, événement mineur (force 6-7)",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-10c2d703e3": {
+  "verdict": "reject",
+  "reason": "Marche et dialogue, aucun événement",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-b04ca05b3a": {
+  "verdict": "reject",
+  "reason": "Moto en sortie de parking, aucun événement clair, sombre",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-181e32e5a4": {
+  "verdict": "reject",
+  "reason": "Marche, menus et carte, cutscene, pas d'événement net",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-4c0b598bb7": {
+  "verdict": "reject",
+  "reason": "Cutscene d'histoire en grande partie, pas du gameplay brut",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-88d8480c3d": {
+  "verdict": "reject",
+  "reason": "Bagarre dans un cours de yoga, violence sur personne, nudité suggérée, pas assez clair",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-a24f2fe901": {
+  "verdict": "reject",
+  "reason": "Marche/moto sans événement lisible, écrans noirs et blancs, jump cuts",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-9333338712": {
+  "verdict": "reject",
+  "reason": "Scène sexuelle / contenu explicite",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-5b020d7358": {
+  "verdict": "reject",
+  "reason": "Moto sur autoroute sans incident",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-0e003bb9a5": {
+  "verdict": "reject",
+  "reason": "Pas clairement GTA 6 (mode derby modifié), non vérifiable",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-b68e2b7d61": {
+  "verdict": "reject",
+  "reason": "Marche dans un hôtel, aucun événement",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-d56c835814": {
+  "verdict": "reject",
+  "reason": "Chute de trottinette nette mais mineure, force 7 < 8",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-7400c46e62": {
+  "verdict": "reject",
+  "reason": "Dialogue/cutscene et personnage statique, pas d'événement",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-ba0b181843": {
+  "verdict": "reject",
+  "reason": "Marche dans un parc, aucun événement net",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-5b934f8cbc": {
+  "verdict": "reject",
+  "reason": "Camion qui se retourne mais frames espacées, force 7, suite sans payoff",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-3940f260d8": {
+  "verdict": "reject",
+  "reason": "Cambriolage/marche, pas d'événement fort",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-bee10b7beb": {
+  "verdict": "reject",
+  "reason": "Cutscene de mission en voiture, pas de gameplay brut",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-9a73f6bc6b": {
+  "verdict": "reject",
+  "reason": "Scène de métro puis saut flou, événement peu lisible",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-04e08982cf": {
+  "verdict": "keep",
+  "action_fr": "Un motard est percuté par un SUV et projeté sur la route.",
+  "hooks_fr": [
+   "LE MOTARD A FAIT QUOI AVEC CE SUV ?",
+   "LE SUV OU LA MOTO : QUI A TORT ?",
+   "CETTE MOTO VA ATTERRIR OÙ ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   0.0,
+   10.0
+  ],
+  "clean": false,
+  "captions": true,
+  "voice": "streamer",
+  "focus_x": 0.55,
+  "impact_s": 2.0,
+  "title_fr": "Un motard est percuté par un SUV sur la route",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": true,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-30"
  }
 }
