@@ -1,9 +1,9 @@
-# VICECITY INTEL — Weekly report (2026-12-29)
+# VICECITY INTEL — Weekly report (2026-12-30)
 
 ## Youtube
-- Videos published in the last 7 days with data: 40
-- Median 24 h views: 590 (n=38)
-- Most viewed: GTA 6 Gameplay FR – Une décapotable atterrit sur un toit avec un pneu géant [60FPS] (5028)
+- Videos published in the last 7 days with data: 39
+- Median 24 h views: 474 (n=35)
+- Most viewed: GTA 6 Gameplay FR – Une décapotable atterrit sur un toit avec un pneu géant [60FPS] (5034)
 - Not collected: completion, rewatches
 
 ## Tiktok
@@ -13,13 +13,12 @@
 - Not collected: impressions, avg_watch_s, retention, completion, rewatches, followers_gained, followers
 
 ## Instagram
-- Videos published in the last 7 days with data: 33
+- Videos published in the last 7 days with data: 30
 - Median 24 h views: 155 (n=10)
 - Most viewed: GTA 6 Gameplay FR – Un 4x4 part en tonneaux sur l'autoroute [60FPS] 🎥 sackzi (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourt (219)
 - Not collected: impressions, avg_watch_s, retention, completion, rewatches, followers_gained, followers
 
 ## Recommendations
-- [youtube] category: 'RACING & VEHICLES' (n=23, median 339) is ahead of 'VIRAL MOMENTS & CHAOS' (n=36, median 242). Give it more slots and keep measuring; this is a correlation.
 - [youtube] format: 'raw' (n=39, median 789) is ahead of 'top3' (n=21, median 117). Give it more slots and keep measuring; this is a correlation.
 - [youtube] source_type: 'single creator' (n=46, median 657) is ahead of 'compilation of several creators' (n=24, median 129). Give it more slots and keep measuring; this is a correlation.
 - [youtube] weekday: 'Wednesday' (n=11, median 972) is ahead of 'Sunday' (n=7, median 33). Give it more slots and keep measuring; this is a correlation.

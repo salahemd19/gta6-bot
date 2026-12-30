@@ -1,35 +1,35 @@
 {
- "generated": "2026-12-29T18:11+00:00",
+ "generated": "2026-12-30T06:43+00:00",
  "platforms": {
   "youtube": {
    "retention_by": {
     "category": [
      {
       "group": "RACING & VEHICLES",
-      "n": 5,
-      "median_retention_pct": 98.7
+      "n": 4,
+      "median_retention_pct": 87.1
      },
      {
       "group": "VIRAL MOMENTS & CHAOS",
-      "n": 7,
-      "median_retention_pct": 63.8
+      "n": 5,
+      "median_retention_pct": 79.5
      }
     ],
     "series": [
-     {
-      "group": "LE BANC D'ESSAI",
-      "n": 2,
-      "median_retention_pct": 94.0
-     },
      {
       "group": "THE TEST DRIVE",
       "n": 1,
       "median_retention_pct": 75.4
      },
      {
+      "group": "LE BANC D'ESSAI",
+      "n": 1,
+      "median_retention_pct": 69.5
+     },
+     {
       "group": "ALERTE LEONIDA",
-      "n": 5,
-      "median_retention_pct": 63.2
+      "n": 2,
+      "median_retention_pct": 63.5
      }
     ],
     "hook": [
@@ -37,11 +37,6 @@
       "group": "Blue Sports Car Crashes Into a Candybox Truck",
       "n": 1,
       "median_retention_pct": 136.0
-     },
-     {
-      "group": "BRAQUAGE DE SUPÉRETTE EN PLEIN JOUR",
-      "n": 1,
-      "median_retention_pct": 118.4
      },
      {
       "group": "Pickup Flips Beside a Yellow Building",
@@ -59,6 +54,11 @@
       "median_retention_pct": 97.7
      },
      {
+      "group": "CE PICK-UP VA-T-IL TRAVERSER LE PONT ?",
+      "n": 1,
+      "median_retention_pct": 79.5
+     },
+     {
       "group": "THIS RACE CRASH IS WILD",
       "n": 1,
       "median_retention_pct": 75.4
@@ -69,11 +69,6 @@
       "median_retention_pct": 69.5
      },
      {
-      "group": "UNE VOITURE PREND FEU EN PLEINE RUE",
-      "n": 1,
-      "median_retention_pct": 64.5
-     },
-     {
       "group": "FUSILLADE DANS UNE CASSE AUTO",
       "n": 1,
       "median_retention_pct": 63.8
@@ -82,23 +77,13 @@
       "group": "LA MOTO SLALOME ENTRE LES VOITURES",
       "n": 1,
       "median_retention_pct": 63.2
-     },
-     {
-      "group": "LA VOITURE FAIT UN TONNEAU",
-      "n": 1,
-      "median_retention_pct": 60.0
-     },
-     {
-      "group": "UN CAMION ÉCRASE SA VOITURE",
-      "n": 1,
-      "median_retention_pct": 34.6
      }
     ],
     "format": [
      {
       "group": "raw",
-      "n": 4,
-      "median_retention_pct": 102.7
+      "n": 5,
+      "median_retention_pct": 98.7
      },
      {
       "group": "top2",
@@ -107,36 +92,36 @@
      },
      {
       "group": "top3",
-      "n": 7,
+      "n": 3,
       "median_retention_pct": 63.8
      }
     ],
     "length": [
      {
       "group": "under 20 s",
-      "n": 12,
-      "median_retention_pct": 72.5
+      "n": 9,
+      "median_retention_pct": 79.5
      }
     ],
     "source_type": [
      {
       "group": "single creator",
-      "n": 4,
-      "median_retention_pct": 102.7
+      "n": 5,
+      "median_retention_pct": 98.7
      },
      {
       "group": "compilation of several creators",
-      "n": 8,
-      "median_retention_pct": 64.2
+      "n": 4,
+      "median_retention_pct": 66.7
      }
     ]
    },
-   "videos": 204,
+   "videos": 206,
    "measured_24h": 84,
    "median_24h": 159.0,
-   "median_latest_views": 116.5,
-   "median_like_rate_pct": 1.09,
-   "views_per_follower_median": 4.93,
+   "median_latest_views": 100.0,
+   "median_like_rate_pct": 1.16,
+   "views_per_follower_median": 5.21,
    "top_share_of_views": 0.07,
    "not_collected": [
     "completion",
@@ -161,8 +146,8 @@
      {
       "group": "VIRAL MOMENTS & CHAOS",
       "n": 36,
-      "median_24h": 242.0,
-      "vs_platform": 1.52,
+      "median_24h": 269.0,
+      "vs_platform": 1.69,
       "enough": true
      },
      {
@@ -431,8 +416,8 @@
      {
       "group": "LE 4X4 TURQUOISE VA OÙ APRÈS ÇA ?",
       "n": 1,
-      "median_24h": 200,
-      "vs_platform": 1.26,
+      "median_24h": 254,
+      "vs_platform": 1.6,
       "enough": false
      },
      {
@@ -800,11 +785,11 @@
     "length": [],
     "source_type": []
    },
-   "videos": 76,
+   "videos": 77,
    "measured_24h": 28,
    "median_24h": 716.5,
-   "median_latest_views": 687.5,
-   "median_like_rate_pct": 1.09,
+   "median_latest_views": 699,
+   "median_like_rate_pct": 1.04,
    "views_per_follower_median": null,
    "top_share_of_views": 0.02,
    "not_collected": [
@@ -1302,11 +1287,6 @@
   {
    "platform": "youtube",
    "level": "test",
-   "text": "category: 'RACING & VEHICLES' (n=23, median 339) is ahead of 'VIRAL MOMENTS & CHAOS' (n=36, median 242). Give it more slots and keep measuring; this is a correlation."
-  },
-  {
-   "platform": "youtube",
-   "level": "test",
    "text": "format: 'raw' (n=39, median 789) is ahead of 'top3' (n=21, median 117). Give it more slots and keep measuring; this is a correlation."
   },
   {
@@ -1506,10 +1486,34 @@
  "scoring": "Score weights are not changed automatically: needs at least 30 published factory videos with 24 h views.",
  "recent": [
   {
+   "platform": "youtube",
+   "title": "GTA 6 Gameplay FR – Lucia s'écrase dans un tas de ferraille [60FPS]",
+   "published_at": "2026-12-29T21:05:18Z",
+   "views": 23,
+   "views_24h": null,
+   "item": "vci-20261227-064037"
+  },
+  {
+   "platform": "youtube",
+   "title": "GTA 6 Gameplay FR – Une voiture est percutée par un camion sur la route [60FPS]",
+   "published_at": "2026-12-29T19:20:39Z",
+   "views": 51,
+   "views_24h": null,
+   "item": "vci-20261228-144314"
+  },
+  {
+   "platform": "tiktok",
+   "title": "GTA 6 Gameplay FR – Un pick-up se retourne près d'une voie ferrée [60...",
+   "published_at": "2026-12-29T19:20:13+00:00",
+   "views": 716,
+   "views_24h": null,
+   "item": "vci-20261229-103013"
+  },
+  {
    "platform": "tiktok",
    "title": "GTA 6 Gameplay FR – Une voiture est percutée par un camion sur la rou...",
    "published_at": "2026-12-29T16:31:12+00:00",
-   "views": 370,
+   "views": 732,
    "views_24h": null,
    "item": "vci-20261228-144314"
   },
@@ -1517,7 +1521,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Un jet privé s'écrase et les passagers tombent à la mer [60FPS]",
    "published_at": "2026-12-29T16:30:36Z",
-   "views": 0,
+   "views": 13,
    "views_24h": null,
    "item": "vci-20261227-065317"
   },
@@ -1525,7 +1529,7 @@
    "platform": "tiktok",
    "title": "GTA 6 Gameplay FR – Un pick-up se retourne sur une autoroute en trava...",
    "published_at": "2026-12-29T12:45:29+00:00",
-   "views": 679,
+   "views": 680,
    "views_24h": null,
    "item": "vci-20261228-070605"
   },
@@ -1533,7 +1537,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Un pick-up se retourne sur une autoroute en travaux [60FPS]",
    "published_at": "2026-12-29T12:45:14Z",
-   "views": 54,
+   "views": 66,
    "views_24h": null,
    "item": "vci-20261228-070605"
   },
@@ -1557,8 +1561,8 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Un 4x4 part en tonneaux sur l'autoroute [60FPS]",
    "published_at": "2026-12-28T21:05:24Z",
-   "views": 200,
-   "views_24h": 200,
+   "views": 291,
+   "views_24h": 254,
    "item": "vci-20261227-065903"
   },
   {
@@ -1573,7 +1577,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Une voiture se retourne sur un pont d'autoroute [60FPS]",
    "published_at": "2026-12-28T19:20:23Z",
-   "views": 41,
+   "views": 42,
    "views_24h": 41,
    "item": "vci-20261226-064615"
   },
@@ -1613,7 +1617,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Un cabriolet rouge se retourne sur l'autoroute [60FPS]",
    "published_at": "2026-12-28T16:30:21Z",
-   "views": 61,
+   "views": 73,
    "views_24h": 61,
    "item": "vci-20261226-064118"
   },
@@ -1661,7 +1665,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Un van se retourne sur l'autoroute [60FPS]",
    "published_at": "2026-12-27T21:05:04Z",
-   "views": 25,
+   "views": 26,
    "views_24h": 26,
    "item": "vci-20261226-064735"
   },
@@ -1680,30 +1684,6 @@
    "views": 802,
    "views_24h": 801,
    "item": "vci-20261226-064615"
-  },
-  {
-   "platform": "youtube",
-   "title": "GTA 6 Gameplay FR – Une voiture se retourne sur un pont [60FPS]",
-   "published_at": "2026-12-27T19:00:35Z",
-   "views": 41,
-   "views_24h": 33,
-   "item": "vci-20261226-065107"
-  },
-  {
-   "platform": "instagram",
-   "title": "GTA 6 Gameplay FR – Un cabriolet rouge se retourne sur l'autoroute [60FPS] 🎥 gom4rt (Twitch) #GTA6 #GTA6FR #GTA6Gameplay",
-   "published_at": "2026-12-27T16:32:56.702Z",
-   "views": 169,
-   "views_24h": 167,
-   "item": "vci-20261226-064118"
-  },
-  {
-   "platform": "tiktok",
-   "title": "GTA 6 Gameplay FR – Un cabriolet rouge se retourne sur l'autoroute [6...",
-   "published_at": "2026-12-27T16:31:12+00:00",
-   "views": 809,
-   "views_24h": 806,
-   "item": "vci-20261226-064118"
   }
  ]
 }
