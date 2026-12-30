@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T18:10+00:00",
+ "generated": "2026-12-30T21:31+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -24,22 +24,6 @@
        "id": "vci-20261229-103013",
        "status": "posted",
        "title": "GTA 6 Gameplay FR – Un pick-up se retourne près d'une voie ferrée [60FPS]"
-      },
-      {
-       "local": "19:20",
-       "utc": "2026-12-30T19:20+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "21:05",
-       "utc": "2026-12-30T21:05+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
       }
      ]
     },
@@ -123,31 +107,14 @@
    "target": 28,
    "cap": 4,
    "filled_today": 2,
-   "empty_next_days": 10
+   "empty_next_days": 8
   },
   "tiktok": {
    "days": [
     {
      "date": "2026-12-30",
      "cap": 4,
-     "slots": [
-      {
-       "local": "19:20",
-       "utc": "2026-12-30T19:20+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "21:05",
-       "utc": "2026-12-30T21:05+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
-      }
-     ]
+     "slots": []
     },
     {
      "date": "2026-12-31",
@@ -229,31 +196,14 @@
    "target": 28,
    "cap": 4,
    "filled_today": 0,
-   "empty_next_days": 10
+   "empty_next_days": 8
   },
   "instagram": {
    "days": [
     {
      "date": "2026-12-30",
      "cap": 4,
-     "slots": [
-      {
-       "local": "19:20",
-       "utc": "2026-12-30T19:20+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "21:05",
-       "utc": "2026-12-30T21:05+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
-      }
-     ]
+     "slots": []
     },
     {
      "date": "2026-12-31",
@@ -335,7 +285,7 @@
    "target": 28,
    "cap": 4,
    "filled_today": 0,
-   "empty_next_days": 10
+   "empty_next_days": 8
   }
  },
  "blocked": [

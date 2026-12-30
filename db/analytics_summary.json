@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T06:43+00:00",
+ "generated": "2026-12-30T21:31+00:00",
  "platforms": {
   "youtube": {
    "retention_by": {
@@ -116,12 +116,12 @@
      }
     ]
    },
-   "videos": 206,
-   "measured_24h": 84,
-   "median_24h": 159.0,
-   "median_latest_views": 100.0,
-   "median_like_rate_pct": 1.16,
-   "views_per_follower_median": 5.21,
+   "videos": 208,
+   "measured_24h": 88,
+   "median_24h": 139.5,
+   "median_latest_views": 95.0,
+   "median_like_rate_pct": 1.09,
+   "views_per_follower_median": 4.3,
    "top_share_of_views": 0.07,
    "not_collected": [
     "completion",
@@ -133,28 +133,28 @@
       "group": "MAP & SECRET DISCOVERIES",
       "n": 2,
       "median_24h": 529.0,
-      "vs_platform": 3.33,
+      "vs_platform": 3.79,
       "enough": false
      },
      {
       "group": "RACING & VEHICLES",
-      "n": 23,
-      "median_24h": 339,
-      "vs_platform": 2.13,
+      "n": 25,
+      "median_24h": 288,
+      "vs_platform": 2.06,
       "enough": true
      },
      {
       "group": "VIRAL MOMENTS & CHAOS",
-      "n": 36,
-      "median_24h": 269.0,
-      "vs_platform": 1.69,
+      "n": 38,
+      "median_24h": 208.5,
+      "vs_platform": 1.49,
       "enough": true
      },
      {
       "group": "CHALLENGES & EXPERIMENTS",
       "n": 1,
       "median_24h": 118,
-      "vs_platform": 0.74,
+      "vs_platform": 0.85,
       "enough": false
      }
     ],
@@ -163,28 +163,28 @@
       "group": "THE TEST DRIVE",
       "n": 1,
       "median_24h": 169,
-      "vs_platform": 1.06,
+      "vs_platform": 1.21,
       "enough": false
      },
      {
       "group": "ALERTE LEONIDA",
       "n": 15,
       "median_24h": 155,
-      "vs_platform": 0.97,
+      "vs_platform": 1.11,
       "enough": true
      },
      {
       "group": "LE BANC D'ESSAI",
       "n": 4,
       "median_24h": 121.0,
-      "vs_platform": 0.76,
+      "vs_platform": 0.87,
       "enough": false
      },
      {
       "group": "LEONIDA ALERT",
       "n": 3,
       "median_24h": 51,
-      "vs_platform": 0.32,
+      "vs_platform": 0.37,
       "enough": false
      }
     ],
@@ -193,420 +193,448 @@
       "group": "CETTE DÉCAPOTABLE ATTERRIT OÙ ?",
       "n": 1,
       "median_24h": 2633,
-      "vs_platform": 16.56,
+      "vs_platform": 18.87,
       "enough": false
      },
      {
       "group": "Lucia Falls Off a Highway Overpass",
       "n": 1,
       "median_24h": 1614,
-      "vs_platform": 10.15,
+      "vs_platform": 11.57,
       "enough": false
      },
      {
       "group": "LE PONT LEVANT : LA VOITURE PASSE ?",
       "n": 1,
       "median_24h": 1227,
-      "vs_platform": 7.72,
+      "vs_platform": 8.8,
       "enough": false
      },
      {
       "group": "Pickup Flips Beside a Yellow Building",
       "n": 1,
       "median_24h": 1148,
-      "vs_platform": 7.22,
+      "vs_platform": 8.23,
       "enough": false
      },
      {
       "group": "LA RAMPE, ELLE L'ENVOIE OÙ ?",
       "n": 1,
       "median_24h": 1147,
-      "vs_platform": 7.21,
+      "vs_platform": 8.22,
       "enough": false
      },
      {
       "group": "VOITURE TOUTE NEUVE",
       "n": 1,
       "median_24h": 1068,
-      "vs_platform": 6.72,
+      "vs_platform": 7.66,
       "enough": false
      },
      {
       "group": "TREMPLIN SECRET DANS GTA 6 ?",
       "n": 1,
       "median_24h": 1038,
-      "vs_platform": 6.53,
+      "vs_platform": 7.44,
       "enough": false
      },
      {
       "group": "LE JET-SKI VA OÙ AVEC CE YACHT ?",
       "n": 1,
       "median_24h": 993,
-      "vs_platform": 6.25,
+      "vs_platform": 7.12,
       "enough": false
      },
      {
       "group": "CE PICK-UP VA-T-IL TRAVERSER LE PONT ?",
       "n": 1,
       "median_24h": 979,
-      "vs_platform": 6.16,
+      "vs_platform": 7.02,
       "enough": false
      },
      {
       "group": "LA LAMBO PASSE ENTRE LES TRAINS ?",
       "n": 1,
       "median_24h": 972,
-      "vs_platform": 6.11,
+      "vs_platform": 6.97,
       "enough": false
      },
      {
       "group": "REJOINDRE LA MARINA",
       "n": 1,
       "median_24h": 923,
-      "vs_platform": 5.81,
+      "vs_platform": 6.62,
       "enough": false
      },
      {
       "group": "SAUT EN PARACHUTE DEPUIS UNE TOUR",
       "n": 1,
       "median_24h": 898,
-      "vs_platform": 5.65,
+      "vs_platform": 6.44,
       "enough": false
      },
      {
       "group": "LE BRAQUAGE DE LA BIJOUTERIE",
       "n": 1,
       "median_24h": 890,
-      "vs_platform": 5.6,
+      "vs_platform": 6.38,
       "enough": false
      },
      {
       "group": "LA CORVETTE JAUNE PASSE ? OU PAS ?",
       "n": 1,
       "median_24h": 890,
-      "vs_platform": 5.6,
+      "vs_platform": 6.38,
       "enough": false
      },
      {
       "group": "LE PILOTE ATTERRIT OÙ ?",
       "n": 1,
       "median_24h": 883,
-      "vs_platform": 5.55,
+      "vs_platform": 6.33,
       "enough": false
      },
      {
       "group": "LA CAMIONNETTE A FAIT QUOI ?",
       "n": 1,
       "median_24h": 874,
-      "vs_platform": 5.5,
+      "vs_platform": 6.27,
       "enough": false
      },
      {
       "group": "LA VOITURE BLEUE EST SORTIE D'OÙ ?",
       "n": 1,
       "median_24h": 863,
-      "vs_platform": 5.43,
+      "vs_platform": 6.19,
       "enough": false
      },
      {
       "group": "CETTE POURSUITE FINIT COMMENT ?",
       "n": 1,
       "median_24h": 856,
-      "vs_platform": 5.38,
+      "vs_platform": 6.14,
       "enough": false
      },
      {
       "group": "LE SUV BLANC A FAIT QUOI ?",
       "n": 1,
       "median_24h": 842,
-      "vs_platform": 5.3,
+      "vs_platform": 6.04,
       "enough": false
      },
      {
       "group": "Blue Sports Car Crashes Into a Candybox Truck",
       "n": 1,
       "median_24h": 835,
-      "vs_platform": 5.25,
+      "vs_platform": 5.99,
       "enough": false
      },
      {
       "group": "CETTE VOITURE FINIT OÙ ?",
       "n": 1,
       "median_24h": 789,
-      "vs_platform": 4.96,
+      "vs_platform": 5.66,
       "enough": false
      },
      {
       "group": "LA VOITURE ROUGE A FAIT QUOI ?",
       "n": 1,
       "median_24h": 773,
-      "vs_platform": 4.86,
+      "vs_platform": 5.54,
       "enough": false
      },
      {
       "group": "CETTE VOITURE ROULE COMMENT ?",
       "n": 1,
       "median_24h": 706,
-      "vs_platform": 4.44,
+      "vs_platform": 5.06,
       "enough": false
      },
      {
       "group": "FUSILLADE DANS UNE CASSE AUTO",
       "n": 1,
       "median_24h": 530,
-      "vs_platform": 3.33,
+      "vs_platform": 3.8,
       "enough": false
      },
      {
       "group": "POSER L'AVION",
       "n": 1,
       "median_24h": 513,
-      "vs_platform": 3.23,
+      "vs_platform": 3.68,
       "enough": false
      },
      {
       "group": "LA VOITURE ORANGE : ELLE PASSE ?",
       "n": 1,
       "median_24h": 474,
-      "vs_platform": 2.98,
+      "vs_platform": 3.4,
       "enough": false
      },
      {
       "group": "UN CAMION ÉCRASE SA VOITURE",
       "n": 1,
       "median_24h": 469,
-      "vs_platform": 2.95,
+      "vs_platform": 3.36,
       "enough": false
      },
      {
       "group": "LA SUPERCAR EXPLOSE SON AVANT",
       "n": 1,
       "median_24h": 456,
-      "vs_platform": 2.87,
+      "vs_platform": 3.27,
       "enough": false
      },
      {
       "group": "LA VOITURE FAIT UN TONNEAU",
       "n": 1,
       "median_24h": 446,
-      "vs_platform": 2.81,
+      "vs_platform": 3.2,
       "enough": false
      },
      {
       "group": "LA PORSCHE ROUGE PASSE AVANT LE TRAIN ?",
       "n": 1,
       "median_24h": 339,
-      "vs_platform": 2.13,
+      "vs_platform": 2.43,
       "enough": false
      },
      {
       "group": "BRAQUAGE DE SUPÉRETTE EN PLEIN JOUR",
       "n": 1,
       "median_24h": 288,
-      "vs_platform": 1.81,
+      "vs_platform": 2.06,
       "enough": false
      },
      {
       "group": "IL FONCE DROIT SUR LA POLICE",
       "n": 1,
       "median_24h": 284,
-      "vs_platform": 1.79,
+      "vs_platform": 2.04,
       "enough": false
      },
      {
       "group": "LE 4X4 TURQUOISE VA OÙ APRÈS ÇA ?",
       "n": 1,
       "median_24h": 254,
-      "vs_platform": 1.6,
+      "vs_platform": 1.82,
       "enough": false
      },
      {
       "group": "ELLE SE CRASHE SUR L'AUTOROUTE !",
       "n": 1,
       "median_24h": 198,
-      "vs_platform": 1.25,
+      "vs_platform": 1.42,
       "enough": false
      },
      {
       "group": "THIS RACE CRASH IS WILD",
       "n": 1,
       "median_24h": 169,
-      "vs_platform": 1.06,
+      "vs_platform": 1.21,
       "enough": false
      },
      {
       "group": "CARAMBOLAGE MONSTRE SUR L'AUTOROUTE",
       "n": 1,
       "median_24h": 163,
-      "vs_platform": 1.03,
+      "vs_platform": 1.17,
       "enough": false
      },
      {
       "group": "L'AVION S'ÉCRASE EN PLEIN CHAMP",
       "n": 1,
       "median_24h": 155,
-      "vs_platform": 0.97,
+      "vs_platform": 1.11,
       "enough": false
      },
      {
       "group": "CET AMERRISSAGE FINIT COMMENT ?",
       "n": 1,
       "median_24h": 138,
-      "vs_platform": 0.87,
+      "vs_platform": 0.99,
       "enough": false
      },
      {
       "group": "Buggy Leaves a Fire Trail Across a Park",
       "n": 1,
       "median_24h": 118,
-      "vs_platform": 0.74,
+      "vs_platform": 0.85,
       "enough": false
      },
      {
       "group": "LE PICK-UP DÉCOLLE SUR L'AUTOROUTE",
       "n": 1,
       "median_24h": 117,
-      "vs_platform": 0.74,
+      "vs_platform": 0.84,
       "enough": false
      },
      {
       "group": "HE FLEW OFF THE BIKE",
       "n": 1,
       "median_24h": 109,
-      "vs_platform": 0.69,
+      "vs_platform": 0.78,
       "enough": false
      },
      {
       "group": "UNE VOITURE PREND FEU EN PLEINE RUE",
       "n": 1,
       "median_24h": 90,
-      "vs_platform": 0.57,
+      "vs_platform": 0.65,
       "enough": false
      },
      {
       "group": "LE CABRIOLET ROSE, IL ATTERRIT DEDANS ?",
       "n": 1,
       "median_24h": 80,
-      "vs_platform": 0.5,
+      "vs_platform": 0.57,
       "enough": false
      },
      {
       "group": "BRAQUAGE : ÇA EXPLOSE !",
       "n": 1,
       "median_24h": 79,
-      "vs_platform": 0.5,
+      "vs_platform": 0.57,
       "enough": false
      },
      {
       "group": "FUSILLADE DE NUIT AVEC LA POLICE",
       "n": 1,
       "median_24h": 77,
-      "vs_platform": 0.48,
+      "vs_platform": 0.55,
       "enough": false
      },
      {
       "group": "CETTE ROUGE FUMANTE VA OÙ ?",
       "n": 1,
       "median_24h": 77,
-      "vs_platform": 0.48,
+      "vs_platform": 0.55,
       "enough": false
      },
      {
       "group": "SURVIVRE À 6 ÉTOILES",
       "n": 1,
       "median_24h": 75,
-      "vs_platform": 0.47,
+      "vs_platform": 0.54,
       "enough": false
      },
      {
       "group": "LA MOTO SLALOME ENTRE LES VOITURES",
       "n": 1,
       "median_24h": 73,
-      "vs_platform": 0.46,
+      "vs_platform": 0.52,
+      "enough": false
+     },
+     {
+      "group": "LE TAS DE FERRAILLE, ÇA PASSE ?",
+      "n": 1,
+      "median_24h": 72,
+      "vs_platform": 0.52,
+      "enough": false
+     },
+     {
+      "group": "LE PICK-UP VA FAIRE QUOI ?",
+      "n": 1,
+      "median_24h": 68,
+      "vs_platform": 0.49,
       "enough": false
      },
      {
       "group": "LE MOTARD VA FINIR OÙ ?",
       "n": 1,
       "median_24h": 66,
-      "vs_platform": 0.42,
+      "vs_platform": 0.47,
+      "enough": false
+     },
+     {
+      "group": "LE CAMION A FAIT QUOI ?",
+      "n": 1,
+      "median_24h": 65,
+      "vs_platform": 0.47,
       "enough": false
      },
      {
       "group": "LE CABRIOLET ROUGE A FAIT QUOI ?",
       "n": 1,
       "median_24h": 61,
-      "vs_platform": 0.38,
+      "vs_platform": 0.44,
       "enough": false
      },
      {
       "group": "LA VOITURE ROSE PERCUTE UNE AUTRE",
       "n": 1,
       "median_24h": 57,
-      "vs_platform": 0.36,
+      "vs_platform": 0.41,
       "enough": false
      },
      {
       "group": "WHAT HAPPENED TO THIS FISHING BOAT?",
       "n": 1,
       "median_24h": 51,
-      "vs_platform": 0.32,
+      "vs_platform": 0.37,
       "enough": false
      },
      {
       "group": "SEMER 3 ÉTOILES",
       "n": 1,
       "median_24h": 50,
-      "vs_platform": 0.31,
+      "vs_platform": 0.36,
       "enough": false
      },
      {
       "group": "IL TAMPONNE UN PICK-UP EN PLEIN CARREFOUR",
       "n": 1,
       "median_24h": 44,
-      "vs_platform": 0.28,
+      "vs_platform": 0.32,
       "enough": false
      },
      {
       "group": "LA SORTIE ÉTAIT OÙ, AU JUSTE ?",
       "n": 1,
       "median_24h": 41,
-      "vs_platform": 0.26,
+      "vs_platform": 0.29,
       "enough": false
      },
      {
       "group": "LA VOITURE PREND FEU EN PLEINE COURSE",
       "n": 1,
       "median_24h": 39,
-      "vs_platform": 0.25,
+      "vs_platform": 0.28,
       "enough": false
      },
      {
       "group": "LA RAMBARDE TIENDRA-T-ELLE ?",
       "n": 1,
       "median_24h": 33,
-      "vs_platform": 0.21,
+      "vs_platform": 0.24,
       "enough": false
      },
      {
       "group": "LA DÉCAPOTABLE ROUGE S'EN SORT ?",
       "n": 1,
       "median_24h": 26,
-      "vs_platform": 0.16,
+      "vs_platform": 0.19,
       "enough": false
      },
      {
       "group": "L'HÉLICO FINIT DANS LES ARBRES",
       "n": 1,
       "median_24h": 22,
-      "vs_platform": 0.14,
+      "vs_platform": 0.16,
       "enough": false
      },
      {
       "group": "QUE FAIT CETTE LUMIÈRE AU-DESSUS DE LUCIA ?",
       "n": 1,
       "median_24h": 20,
-      "vs_platform": 0.13,
+      "vs_platform": 0.14,
+      "enough": false
+     },
+     {
+      "group": "LE JET PRIVÉ : ILS S'EN SORTENT ?",
+      "n": 1,
+      "median_24h": 13,
+      "vs_platform": 0.09,
       "enough": false
      },
      {
@@ -627,69 +655,69 @@
     "format": [
      {
       "group": "raw",
-      "n": 39,
-      "median_24h": 789,
-      "vs_platform": 4.96,
+      "n": 43,
+      "median_24h": 706,
+      "vs_platform": 5.06,
       "enough": true
      },
      {
       "group": "top",
       "n": 4,
       "median_24h": 407.5,
-      "vs_platform": 2.56,
+      "vs_platform": 2.92,
       "enough": false
      },
      {
       "group": "top5",
       "n": 1,
       "median_24h": 141,
-      "vs_platform": 0.89,
+      "vs_platform": 1.01,
       "enough": false
      },
      {
       "group": "top3",
       "n": 21,
       "median_24h": 117,
-      "vs_platform": 0.74,
+      "vs_platform": 0.84,
       "enough": true
      },
      {
       "group": "top2",
       "n": 2,
       "median_24h": 110.0,
-      "vs_platform": 0.69,
+      "vs_platform": 0.79,
       "enough": false
      }
     ],
     "length": [
      {
       "group": "under 20 s",
-      "n": 60,
-      "median_24h": 313.5,
-      "vs_platform": 1.97,
+      "n": 64,
+      "median_24h": 269.0,
+      "vs_platform": 1.93,
       "enough": true
      },
      {
       "group": "20-34 s",
       "n": 2,
       "median_24h": 62.5,
-      "vs_platform": 0.39,
+      "vs_platform": 0.45,
       "enough": false
      }
     ],
     "source_type": [
      {
       "group": "single creator",
-      "n": 46,
-      "median_24h": 657.0,
-      "vs_platform": 4.13,
+      "n": 50,
+      "median_24h": 493.5,
+      "vs_platform": 3.54,
       "enough": true
      },
      {
       "group": "compilation of several creators",
       "n": 24,
       "median_24h": 129.0,
-      "vs_platform": 0.81,
+      "vs_platform": 0.92,
       "enough": true
      }
     ],
@@ -698,79 +726,79 @@
       "group": "Wednesday",
       "n": 11,
       "median_24h": 972,
-      "vs_platform": 6.11,
-      "enough": true
-     },
-     {
-      "group": "Tuesday",
-      "n": 10,
-      "median_24h": 866.5,
-      "vs_platform": 5.45,
+      "vs_platform": 6.97,
       "enough": true
      },
      {
       "group": "Friday",
       "n": 12,
       "median_24h": 370.0,
-      "vs_platform": 2.33,
+      "vs_platform": 2.65,
+      "enough": true
+     },
+     {
+      "group": "Tuesday",
+      "n": 14,
+      "median_24h": 316.0,
+      "vs_platform": 2.27,
       "enough": true
      },
      {
       "group": "Thursday",
       "n": 25,
       "median_24h": 169,
-      "vs_platform": 1.06,
+      "vs_platform": 1.21,
       "enough": true
      },
      {
       "group": "Monday",
       "n": 14,
       "median_24h": 84.5,
-      "vs_platform": 0.53,
+      "vs_platform": 0.61,
       "enough": true
      },
      {
       "group": "Saturday",
       "n": 5,
       "median_24h": 66,
-      "vs_platform": 0.42,
+      "vs_platform": 0.47,
       "enough": true
      },
      {
       "group": "Sunday",
       "n": 7,
       "median_24h": 33,
-      "vs_platform": 0.21,
+      "vs_platform": 0.24,
       "enough": true
      }
     ],
     "window": [
      {
       "group": "afternoon",
-      "n": 7,
-      "median_24h": 863,
-      "vs_platform": 5.43,
+      "n": 8,
+      "median_24h": 535.0,
+      "vs_platform": 3.84,
       "enough": true
      },
      {
       "group": "evening",
-      "n": 41,
-      "median_24h": 339,
-      "vs_platform": 2.13,
+      "n": 43,
+      "median_24h": 288,
+      "vs_platform": 2.06,
       "enough": true
      },
      {
       "group": "outside windows",
       "n": 30,
       "median_24h": 83.5,
-      "vs_platform": 0.53,
+      "vs_platform": 0.6,
       "enough": true
      },
      {
       "group": "lunch",
-      "n": 6,
-      "median_24h": 73.0,
-      "vs_platform": 0.46,
+      "n": 7,
+      "median_24h": 68,
+      "vs_platform": 0.49,
       "enough": true
      }
     ]
@@ -786,8 +814,8 @@
     "source_type": []
    },
    "videos": 77,
-   "measured_24h": 28,
-   "median_24h": 716.5,
+   "measured_24h": 31,
+   "median_24h": 718,
    "median_latest_views": 699,
    "median_like_rate_pct": 1.04,
    "views_per_follower_median": null,
@@ -805,9 +833,9 @@
     "category": [
      {
       "group": "RACING & VEHICLES",
-      "n": 12,
-      "median_24h": 728.0,
-      "vs_platform": 1.02,
+      "n": 15,
+      "median_24h": 719,
+      "vs_platform": 1.0,
       "enough": true
      },
      {
@@ -891,10 +919,24 @@
       "enough": false
      },
      {
+      "group": "LE CAMION A FAIT QUOI ?",
+      "n": 1,
+      "median_24h": 737,
+      "vs_platform": 1.03,
+      "enough": false
+     },
+     {
       "group": "CETTE DÉCAPOTABLE ATTERRIT OÙ ?",
       "n": 1,
       "median_24h": 727,
       "vs_platform": 1.01,
+      "enough": false
+     },
+     {
+      "group": "LE PICK-UP A FAIT QUOI ?",
+      "n": 1,
+      "median_24h": 719,
+      "vs_platform": 1.0,
       "enough": false
      },
      {
@@ -915,7 +957,7 @@
       "group": "CETTE POURSUITE FINIT COMMENT ?",
       "n": 1,
       "median_24h": 714,
-      "vs_platform": 1.0,
+      "vs_platform": 0.99,
       "enough": false
      },
      {
@@ -929,14 +971,21 @@
       "group": "LE TAS DE FERRAILLE, ÇA PASSE ?",
       "n": 1,
       "median_24h": 707,
-      "vs_platform": 0.99,
+      "vs_platform": 0.98,
       "enough": false
      },
      {
       "group": "CETTE VOITURE VA ATTERRIR OÙ ?",
       "n": 1,
       "median_24h": 700,
-      "vs_platform": 0.98,
+      "vs_platform": 0.97,
+      "enough": false
+     },
+     {
+      "group": "LE PICK-UP VA FAIRE QUOI ?",
+      "n": 1,
+      "median_24h": 680,
+      "vs_platform": 0.95,
       "enough": false
      },
      {
@@ -992,8 +1041,8 @@
     "format": [
      {
       "group": "raw",
-      "n": 25,
-      "median_24h": 718,
+      "n": 28,
+      "median_24h": 718.5,
       "vs_platform": 1.0,
       "enough": true
      }
@@ -1001,8 +1050,8 @@
     "length": [
      {
       "group": "under 20 s",
-      "n": 25,
-      "median_24h": 718,
+      "n": 28,
+      "median_24h": 718.5,
       "vs_platform": 1.0,
       "enough": true
      }
@@ -1010,8 +1059,8 @@
     "source_type": [
      {
       "group": "single creator",
-      "n": 25,
-      "median_24h": 718,
+      "n": 28,
+      "median_24h": 718.5,
       "vs_platform": 1.0,
       "enough": true
      }
@@ -1021,7 +1070,7 @@
       "group": "Sunday",
       "n": 4,
       "median_24h": 785.0,
-      "vs_platform": 1.1,
+      "vs_platform": 1.09,
       "enough": false
      },
      {
@@ -1029,6 +1078,13 @@
       "n": 4,
       "median_24h": 759.0,
       "vs_platform": 1.06,
+      "enough": false
+     },
+     {
+      "group": "Tuesday",
+      "n": 3,
+      "median_24h": 719,
+      "vs_platform": 1.0,
       "enough": false
      },
      {
@@ -1055,23 +1111,23 @@
     ],
     "window": [
      {
-      "group": "afternoon",
-      "n": 6,
-      "median_24h": 747.5,
-      "vs_platform": 1.04,
+      "group": "lunch",
+      "n": 5,
+      "median_24h": 738,
+      "vs_platform": 1.03,
       "enough": true
      },
      {
-      "group": "lunch",
-      "n": 4,
-      "median_24h": 739.0,
+      "group": "afternoon",
+      "n": 7,
+      "median_24h": 737,
       "vs_platform": 1.03,
-      "enough": false
+      "enough": true
      },
      {
       "group": "evening",
-      "n": 12,
-      "median_24h": 703.5,
+      "n": 13,
+      "median_24h": 707,
       "vs_platform": 0.98,
       "enough": true
      },
@@ -1094,13 +1150,13 @@
     "length": [],
     "source_type": []
    },
-   "videos": 33,
-   "measured_24h": 10,
-   "median_24h": 155.0,
+   "videos": 35,
+   "measured_24h": 12,
+   "median_24h": 156.0,
    "median_latest_views": 142,
-   "median_like_rate_pct": 0.56,
+   "median_like_rate_pct": 0.0,
    "views_per_follower_median": null,
-   "top_share_of_views": 0.05,
+   "top_share_of_views": 0.04,
    "not_collected": [
     "impressions",
     "avg_watch_s",
@@ -1116,13 +1172,13 @@
       "group": "VIRAL MOMENTS & CHAOS",
       "n": 3,
       "median_24h": 167,
-      "vs_platform": 1.08,
+      "vs_platform": 1.07,
       "enough": false
      },
      {
       "group": "RACING & VEHICLES",
-      "n": 6,
-      "median_24h": 155.0,
+      "n": 8,
+      "median_24h": 156.0,
       "vs_platform": 1.0,
       "enough": true
      }
@@ -1133,35 +1189,49 @@
       "group": "LE PILOTE ATTERRIT OÙ ?",
       "n": 1,
       "median_24h": 195,
-      "vs_platform": 1.26,
+      "vs_platform": 1.25,
       "enough": false
      },
      {
       "group": "LE CABRIOLET ROUGE A FAIT QUOI ?",
       "n": 1,
       "median_24h": 167,
-      "vs_platform": 1.08,
+      "vs_platform": 1.07,
       "enough": false
      },
      {
       "group": "LE JET PRIVÉ : ILS S'EN SORTENT ?",
       "n": 1,
       "median_24h": 167,
-      "vs_platform": 1.08,
+      "vs_platform": 1.07,
       "enough": false
      },
      {
       "group": "LE SUV BLANC A FAIT QUOI ?",
       "n": 1,
       "median_24h": 159,
-      "vs_platform": 1.03,
+      "vs_platform": 1.02,
+      "enough": false
+     },
+     {
+      "group": "LE PICK-UP A FAIT QUOI ?",
+      "n": 1,
+      "median_24h": 159,
+      "vs_platform": 1.02,
       "enough": false
      },
      {
       "group": "LE MOTARD VA FINIR OÙ ?",
       "n": 1,
       "median_24h": 156,
-      "vs_platform": 1.01,
+      "vs_platform": 1.0,
+      "enough": false
+     },
+     {
+      "group": "LE CAMION A FAIT QUOI ?",
+      "n": 1,
+      "median_24h": 156,
+      "vs_platform": 1.0,
       "enough": false
      },
      {
@@ -1175,48 +1245,48 @@
       "group": "LA VOITURE BLEUE EST SORTIE D'OÙ ?",
       "n": 1,
       "median_24h": 144,
-      "vs_platform": 0.93,
+      "vs_platform": 0.92,
       "enough": false
      },
      {
       "group": "LE TAS DE FERRAILLE, ÇA PASSE ?",
       "n": 1,
       "median_24h": 138,
-      "vs_platform": 0.89,
+      "vs_platform": 0.88,
       "enough": false
      },
      {
       "group": "LA RAMBARDE TIENDRA-T-ELLE ?",
       "n": 1,
       "median_24h": 133,
-      "vs_platform": 0.86,
+      "vs_platform": 0.85,
       "enough": false
      }
     ],
     "format": [
      {
       "group": "raw",
-      "n": 9,
+      "n": 11,
       "median_24h": 156,
-      "vs_platform": 1.01,
+      "vs_platform": 1.0,
       "enough": true
      }
     ],
     "length": [
      {
       "group": "under 20 s",
-      "n": 9,
+      "n": 11,
       "median_24h": 156,
-      "vs_platform": 1.01,
+      "vs_platform": 1.0,
       "enough": true
      }
     ],
     "source_type": [
      {
       "group": "single creator",
-      "n": 9,
+      "n": 11,
       "median_24h": 156,
-      "vs_platform": 1.01,
+      "vs_platform": 1.0,
       "enough": true
      }
     ],
@@ -1225,14 +1295,21 @@
       "group": "Thursday",
       "n": 3,
       "median_24h": 159,
-      "vs_platform": 1.03,
+      "vs_platform": 1.02,
+      "enough": false
+     },
+     {
+      "group": "Tuesday",
+      "n": 2,
+      "median_24h": 157.5,
+      "vs_platform": 1.01,
       "enough": false
      },
      {
       "group": "Saturday",
       "n": 1,
       "median_24h": 156,
-      "vs_platform": 1.01,
+      "vs_platform": 1.0,
       "enough": false
      },
      {
@@ -1246,7 +1323,7 @@
       "group": "Sunday",
       "n": 2,
       "median_24h": 150.0,
-      "vs_platform": 0.97,
+      "vs_platform": 0.96,
       "enough": false
      },
      {
@@ -1262,21 +1339,21 @@
       "group": "outside windows",
       "n": 3,
       "median_24h": 159,
-      "vs_platform": 1.03,
+      "vs_platform": 1.02,
       "enough": false
      },
      {
       "group": "lunch",
-      "n": 4,
-      "median_24h": 144.5,
-      "vs_platform": 0.93,
-      "enough": false
+      "n": 5,
+      "median_24h": 156,
+      "vs_platform": 1.0,
+      "enough": true
      },
      {
       "group": "afternoon",
-      "n": 3,
-      "median_24h": 144,
-      "vs_platform": 0.93,
+      "n": 4,
+      "median_24h": 151.5,
+      "vs_platform": 0.97,
       "enough": false
      }
     ]
@@ -1287,12 +1364,17 @@
   {
    "platform": "youtube",
    "level": "test",
-   "text": "format: 'raw' (n=39, median 789) is ahead of 'top3' (n=21, median 117). Give it more slots and keep measuring; this is a correlation."
+   "text": "category: 'RACING & VEHICLES' (n=25, median 288) is ahead of 'VIRAL MOMENTS & CHAOS' (n=38, median 208). Give it more slots and keep measuring; this is a correlation."
   },
   {
    "platform": "youtube",
    "level": "test",
-   "text": "source_type: 'single creator' (n=46, median 657) is ahead of 'compilation of several creators' (n=24, median 129). Give it more slots and keep measuring; this is a correlation."
+   "text": "format: 'raw' (n=43, median 706) is ahead of 'top3' (n=21, median 117). Give it more slots and keep measuring; this is a correlation."
+  },
+  {
+   "platform": "youtube",
+   "level": "test",
+   "text": "source_type: 'single creator' (n=50, median 494) is ahead of 'compilation of several creators' (n=24, median 129). Give it more slots and keep measuring; this is a correlation."
   },
   {
    "platform": "youtube",
@@ -1302,7 +1384,7 @@
   {
    "platform": "youtube",
    "level": "test",
-   "text": "window: 'afternoon' (n=7, median 863) is ahead of 'lunch' (n=6, median 73). Give it more slots and keep measuring; this is a correlation."
+   "text": "window: 'afternoon' (n=8, median 535) is ahead of 'lunch' (n=7, median 68). Give it more slots and keep measuring; this is a correlation."
   },
   {
    "platform": "youtube",
@@ -1322,12 +1404,12 @@
   {
    "platform": "tiktok",
    "level": "test",
-   "text": "window: 'afternoon' (n=6, median 748) is ahead of 'outside windows' (n=6, median 471). Give it more slots and keep measuring; this is a correlation."
+   "text": "window: 'lunch' (n=5, median 738) is ahead of 'outside windows' (n=6, median 471). Give it more slots and keep measuring; this is a correlation."
   },
   {
    "platform": "instagram",
    "level": "wait",
-   "text": "10 videos have a 24 h reading; 20 are needed before recommending changes."
+   "text": "12 videos have a 24 h reading; 20 are needed before recommending changes."
   }
  ],
  "experiments": [
@@ -1339,19 +1421,19 @@
    "started": "2026-11-26",
    "arms": [
     {
-     "group": "afternoon",
-     "n": 6,
-     "median_24h": 747.5
+     "group": "lunch",
+     "n": 5,
+     "median_24h": 738
     },
     {
-     "group": "lunch",
-     "n": 4,
-     "median_24h": 739.0
+     "group": "afternoon",
+     "n": 7,
+     "median_24h": 737
     },
     {
      "group": "evening",
-     "n": 12,
-     "median_24h": 703.5
+     "n": 13,
+     "median_24h": 707
     },
     {
      "group": "outside windows",
@@ -1370,13 +1452,13 @@
    "arms": [
     {
      "group": "afternoon",
-     "n": 7,
-     "median_24h": 863
+     "n": 8,
+     "median_24h": 535.0
     },
     {
      "group": "evening",
-     "n": 41,
-     "median_24h": 339
+     "n": 43,
+     "median_24h": 288
     },
     {
      "group": "outside windows",
@@ -1385,8 +1467,8 @@
     },
     {
      "group": "lunch",
-     "n": 6,
-     "median_24h": 73.0
+     "n": 7,
+     "median_24h": 68
     }
    ],
    "status": "readable"
@@ -1400,8 +1482,8 @@
    "arms": [
     {
      "group": "raw",
-     "n": 39,
-     "median_24h": 789
+     "n": 43,
+     "median_24h": 706
     },
     {
      "group": "top",
@@ -1435,8 +1517,8 @@
    "arms": [
     {
      "group": "under 20 s",
-     "n": 60,
-     "median_24h": 313.5
+     "n": 64,
+     "median_24h": 269.0
     },
     {
      "group": "20-34 s",
@@ -1487,34 +1569,58 @@
  "recent": [
   {
    "platform": "youtube",
+   "title": "GTA 6 Gameplay FR – Un pick-up se retourne près d'une voie ferrée [60FPS]",
+   "published_at": "2026-12-30T16:30:31Z",
+   "views": 20,
+   "views_24h": null,
+   "item": "vci-20261229-103013"
+  },
+  {
+   "platform": "youtube",
+   "title": "GTA 6 Gameplay FR – Une voiture fait un salto dans la campagne [60FPS]",
+   "published_at": "2026-12-30T12:45:13Z",
+   "views": 16,
+   "views_24h": null,
+   "item": "vci-20261227-063749"
+  },
+  {
+   "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Lucia s'écrase dans un tas de ferraille [60FPS]",
    "published_at": "2026-12-29T21:05:18Z",
-   "views": 23,
-   "views_24h": null,
+   "views": 72,
+   "views_24h": 72,
    "item": "vci-20261227-064037"
   },
   {
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Une voiture est percutée par un camion sur la route [60FPS]",
    "published_at": "2026-12-29T19:20:39Z",
-   "views": 51,
-   "views_24h": null,
+   "views": 71,
+   "views_24h": 65,
    "item": "vci-20261228-144314"
   },
   {
    "platform": "tiktok",
    "title": "GTA 6 Gameplay FR – Un pick-up se retourne près d'une voie ferrée [60...",
    "published_at": "2026-12-29T19:20:13+00:00",
-   "views": 716,
-   "views_24h": null,
+   "views": 720,
+   "views_24h": 719,
+   "item": "vci-20261229-103013"
+  },
+  {
+   "platform": "instagram",
+   "title": "GTA 6 Gameplay FR – Un pick-up se retourne près d'une voie ferrée [60FPS] 🎥 hailtotheking_r (Twitch) #GTA6 #GTA6FR #GTA6",
+   "published_at": "2026-12-29T16:31:39.885Z",
+   "views": 159,
+   "views_24h": 159,
    "item": "vci-20261229-103013"
   },
   {
    "platform": "tiktok",
    "title": "GTA 6 Gameplay FR – Une voiture est percutée par un camion sur la rou...",
    "published_at": "2026-12-29T16:31:12+00:00",
-   "views": 732,
-   "views_24h": null,
+   "views": 737,
+   "views_24h": 737,
    "item": "vci-20261228-144314"
   },
   {
@@ -1522,23 +1628,31 @@
    "title": "GTA 6 Gameplay FR – Un jet privé s'écrase et les passagers tombent à la mer [60FPS]",
    "published_at": "2026-12-29T16:30:36Z",
    "views": 13,
-   "views_24h": null,
+   "views_24h": 13,
    "item": "vci-20261227-065317"
+  },
+  {
+   "platform": "instagram",
+   "title": "GTA 6 Gameplay FR – Une voiture est percutée par un camion sur la route [60FPS] 🎥 hellfrank (Twitch) #GTA6 #GTA6FR #GTA6",
+   "published_at": "2026-12-29T12:46:12.153Z",
+   "views": 156,
+   "views_24h": 156,
+   "item": "vci-20261228-144314"
   },
   {
    "platform": "tiktok",
    "title": "GTA 6 Gameplay FR – Un pick-up se retourne sur une autoroute en trava...",
    "published_at": "2026-12-29T12:45:29+00:00",
-   "views": 680,
-   "views_24h": null,
+   "views": 682,
+   "views_24h": 680,
    "item": "vci-20261228-070605"
   },
   {
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Un pick-up se retourne sur une autoroute en travaux [60FPS]",
    "published_at": "2026-12-29T12:45:14Z",
-   "views": 66,
-   "views_24h": null,
+   "views": 74,
+   "views_24h": 68,
    "item": "vci-20261228-070605"
   },
   {
@@ -1561,7 +1675,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Un 4x4 part en tonneaux sur l'autoroute [60FPS]",
    "published_at": "2026-12-28T21:05:24Z",
-   "views": 291,
+   "views": 299,
    "views_24h": 254,
    "item": "vci-20261227-065903"
   },
@@ -1577,7 +1691,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Une voiture se retourne sur un pont d'autoroute [60FPS]",
    "published_at": "2026-12-28T19:20:23Z",
-   "views": 42,
+   "views": 44,
    "views_24h": 41,
    "item": "vci-20261226-064615"
   },
@@ -1585,7 +1699,7 @@
    "platform": "tiktok",
    "title": "GTA 6 Gameplay FR – Lucia s'écrase dans un tas de ferraille [60FPS] 🎥...",
    "published_at": "2026-12-28T19:20:10+00:00",
-   "views": 707,
+   "views": 708,
    "views_24h": 707,
    "item": "vci-20261227-064037"
   },
@@ -1593,7 +1707,7 @@
    "platform": "youtube",
    "title": "GTA 6 : les 10 pires vols (le n°1 finit en explosion)",
    "published_at": "2026-12-28T19:00:39Z",
-   "views": 0,
+   "views": 2,
    "views_24h": 0,
    "item": null
   },
@@ -1609,7 +1723,7 @@
    "platform": "tiktok",
    "title": "GTA 6 Gameplay FR – Un jet privé s'écrase et les passagers tombent à ...",
    "published_at": "2026-12-28T16:30:57+00:00",
-   "views": 710,
+   "views": 711,
    "views_24h": 710,
    "item": "vci-20261227-065317"
   },
@@ -1617,7 +1731,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Un cabriolet rouge se retourne sur l'autoroute [60FPS]",
    "published_at": "2026-12-28T16:30:21Z",
-   "views": 73,
+   "views": 78,
    "views_24h": 61,
    "item": "vci-20261226-064118"
   },
@@ -1633,7 +1747,7 @@
    "platform": "tiktok",
    "title": "GTA 6 Gameplay FR – Un 4x4 part en tonneaux sur l'autoroute [60FPS] 🎥...",
    "published_at": "2026-12-28T12:45:14+00:00",
-   "views": 743,
+   "views": 746,
    "views_24h": 740,
    "item": "vci-20261227-065903"
   },
@@ -1641,7 +1755,7 @@
    "platform": "youtube",
    "title": "GTA 6 : les 10 pires conducteurs (le n°1 est impossible)",
    "published_at": "2026-12-28T11:00:34Z",
-   "views": 1,
+   "views": 0,
    "views_24h": 0,
    "item": null
   },
@@ -1652,38 +1766,6 @@
    "views": 219,
    "views_24h": null,
    "item": "vci-20261227-065903"
-  },
-  {
-   "platform": "tiktok",
-   "title": "GTA 6 Gameplay FR – Un hydravion amerrit dans les arbres [60FPS] 🎥 ci...",
-   "published_at": "2026-12-27T21:05:07+00:00",
-   "views": 772,
-   "views_24h": 769,
-   "item": "vci-20261225-061843"
-  },
-  {
-   "platform": "youtube",
-   "title": "GTA 6 Gameplay FR – Un van se retourne sur l'autoroute [60FPS]",
-   "published_at": "2026-12-27T21:05:04Z",
-   "views": 26,
-   "views_24h": 26,
-   "item": "vci-20261226-064735"
-  },
-  {
-   "platform": "instagram",
-   "title": "GTA 6 Gameplay FR – Une voiture se retourne sur un pont d'autoroute [60FPS] 🎥 lu_k (Twitch) #GTA6 #GTA6FR #GTA6Gameplay ",
-   "published_at": "2026-12-27T19:21:06.211Z",
-   "views": 171,
-   "views_24h": null,
-   "item": "vci-20261226-064615"
-  },
-  {
-   "platform": "tiktok",
-   "title": "GTA 6 Gameplay FR – Une voiture se retourne sur un pont d'autoroute [...",
-   "published_at": "2026-12-27T19:20:09+00:00",
-   "views": 802,
-   "views_24h": 801,
-   "item": "vci-20261226-064615"
   }
  ]
 }

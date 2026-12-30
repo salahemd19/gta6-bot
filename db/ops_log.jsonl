@@ -1757,3 +1757,16 @@
 {"at": "2026-12-30T18:10:10+00:00", "job": "social_stats", "result": "ok", "detail": "TikTok: 36 readings, confirmed public: none new"}
 {"at": "2026-12-30T18:10:11+00:00", "job": "monitor", "result": "ok", "detail": "1 checks; alerts: none; unexpected state changes: 0"}
 {"at": "2026-12-30T18:10:11+00:00", "job": "produce", "result": "ok", "detail": "automatic approval: the daily job makes the videos (ops.yml daily cron)"}
+{"at": "2026-12-30T21:29:08+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-12-30T21:31:50+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
+{"at": "2026-12-30T21:31:50+00:00", "job": "calendar", "result": "ok", "detail": "youtube 2/4 today | tiktok 0/4 today | instagram 0/4 today"}
+{"at": "2026-12-30T21:31:50+00:00", "job": "post_youtube", "result": "ok", "detail": "nothing to upload"}
+{"at": "2026-12-30T21:31:50+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled nothing; confirmed nothing"}
+{"at": "2026-12-30T21:31:50+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
+{"at": "2026-12-30T21:31:52+00:00", "job": "analytics_collect", "result": "ok", "detail": "46 YouTube readings; 68 new retention readings"}
+{"at": "2026-12-30T21:31:58+00:00", "job": "social_stats", "result": "ok", "detail": "TikTok: 35 readings, confirmed public: none new; Buffer: 15 readings (15 Reels), Reels confirmed: ['vci-20261228-144314']"}
+{"at": "2026-12-30T21:31:59+00:00", "job": "analytics_report", "result": "ok", "detail": "youtube: 208 videos, 88 with 24 h; tiktok: 77 videos, 31 with 24 h; instagram: 35 videos, 12 with 24 h"}
+{"at": "2026-12-30T21:32:02+00:00", "job": "monitor", "result": "ok", "detail": "13 checks; alerts: none; unexpected state changes: 0"}
+{"at": "2026-12-30T21:32:02+00:00", "job": "produce", "result": "ok", "detail": "automatic approval: the daily job makes the videos (ops.yml daily cron)"}
+{"at": "2026-12-30T21:32:07+00:00", "job": "recovery", "result": "ok", "detail": "post.yml was stale; started again"}
+{"at": "2026-12-30T21:32:09+00:00", "job": "recovery", "result": "ok", "detail": "telegram.yml was stale; started again"}
