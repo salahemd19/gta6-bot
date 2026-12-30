@@ -21388,5 +21388,125 @@
    "fight_or_crime": false
   },
   "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-061ac7b31a": {
+  "verdict": "reject",
+  "reason": "Chute de moto et flic au sol sur autoroute, scènes décousues sans payoff net, force < 8",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-4613d93bd8": {
+  "verdict": "reject",
+  "reason": "Pas clairement GTA 6 / saut de moto puis écran de mort, décousu, force < 8",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-c3b54164f2": {
+  "verdict": "reject",
+  "reason": "Infiltration dans un bâtiment industriel, cinématique/mission sans événement net",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-2f69a746a9": {
+  "verdict": "reject",
+  "reason": "Voiture bloquée dans un carambolage, le joueur galère, pas de payoff clair, force < 8",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-fd0f7d6a30": {
+  "verdict": "reject",
+  "reason": "Course à pied sur un pont puis mort, événement mineur, force < 8",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-e7bd30d312": {
+  "verdict": "reject",
+  "reason": "Visite d'un appartement, aucun événement",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-bac67a8542": {
+  "verdict": "reject",
+  "reason": "Carte et menu puis conduite sans incident",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-ddf0a2e81a": {
+  "verdict": "reject",
+  "reason": "Femme suspendue au rebord d'un pont, scène confuse et contenu suggestif, force 7, doute",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-45ebfa8c4f": {
+  "verdict": "reject",
+  "reason": "Marche dans un parc, rien ne se passe",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-83027eea96": {
+  "verdict": "reject",
+  "reason": "Fuite à pied devant la police, sans payoff net, force < 8",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-e096680940": {
+  "verdict": "reject",
+  "reason": "Bagarre avec violence sur personne, événement mineur et décousu",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-4244c792ca": {
+  "verdict": "reject",
+  "reason": "Moto en ville, flics au passage, aucun événement marquant",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-015f774554": {
+  "verdict": "reject",
+  "reason": "Moto qui roule en ville sans incident",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-ecbc4ee8fe": {
+  "verdict": "reject",
+  "reason": "Personnage en course quasi nu, rien ne se passe, contenu inapproprié",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-84c82ef6c0": {
+  "verdict": "reject",
+  "reason": "Poursuite et accident sur écran de mort, décousu, force < 8",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-04a232577d": {
+  "verdict": "reject",
+  "reason": "Épreuve chronométrée avec cercles, aucun événement partageable",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-dddbc61eb1": {
+  "verdict": "reject",
+  "reason": "Braquage avec armes et voiture retournée, décousu, armes visibles, force 7",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-c905bd0205": {
+  "verdict": "reject",
+  "reason": "Cinématique de l'histoire",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-2bbd554274": {
+  "verdict": "reject",
+  "reason": "Exploration et conduite sans incident, menu de carte",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-7bb99ad779": {
+  "verdict": "reject",
+  "reason": "Bagarre en boîte de nuit, sombre et confuse, violence sur personnes",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-b5cf459dba": {
+  "verdict": "reject",
+  "reason": "Cinématique avec contenu sexuel suggéré",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-3f24554430": {
+  "verdict": "reject",
+  "reason": "Rencontre à voiture sans payoff clair, force < 8",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-7562a9518f": {
+  "verdict": "reject",
+  "reason": "Moto de nuit, sombre, sans événement",
+  "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-0b5f95fcf1": {
+  "verdict": "reject",
+  "reason": "Générique de fin, pas de gameplay",
+  "by": "Cloud Claude review 2026-12-30"
  }
 }
