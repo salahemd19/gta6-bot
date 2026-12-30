@@ -107006,3 +107006,7 @@
 {"at": "2026-12-30T00:53:37+00:00", "id": "VCI-a0dcaf56fb", "by": "review", "changes": {"status": ["analysed", "rejected_review"], "state": ["active", "rejected"], "manual_state": [null, true]}, "note": "club / danse, contenu suggestif, pas d'événement"}
 {"at": "2026-12-30T00:53:37+00:00", "id": "VCI-2b532115e2", "by": "review", "changes": {"status": ["analysed", "rejected_review"], "state": ["active", "rejected"], "manual_state": [null, true]}, "note": "marche en ville, rien ne se passe"}
 {"at": "2026-12-30T00:53:37+00:00", "id": "VCI-b9245fd9a5", "by": "review", "changes": {"status": ["analysed", "rejected_review"], "state": ["active", "rejected"], "manual_state": [null, true]}, "note": "dialogue / marche, pas d'événement"}
+{"at": "2026-12-30T02:13:37+00:00", "id": "VCI-712c4fa5f7", "by": "pipeline", "changes": {"created": [null, "https://kick.com/milcasmtv/clips/clip_01M8N1PDF61SHVF52S1K9QEDRJ"]}, "note": ""}
+{"at": "2026-12-30T02:13:37+00:00", "id": "VCI-712c4fa5f7", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-30T02:13:37+00:00", "id": "VCI-17f66042d2", "by": "pipeline", "changes": {"created": [null, "https://kick.com/tavonlive/clips/clip_01M8N1HX9J9DH280C7G35FG61K"]}, "note": ""}
+{"at": "2026-12-30T02:13:37+00:00", "id": "VCI-17f66042d2", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
