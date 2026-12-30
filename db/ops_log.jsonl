@@ -1716,3 +1716,5 @@
 {"at": "2026-12-30T10:00:30+00:00", "job": "social_stats", "result": "ok", "detail": "TikTok: 38 readings, confirmed public: none new"}
 {"at": "2026-12-30T10:00:31+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
 {"at": "2026-12-30T10:00:31+00:00", "job": "produce", "result": "ok", "detail": "automatic approval: the daily job makes the videos (ops.yml daily cron)"}
+{"at": "2026-12-30T13:02:40+00:00", "job": "daily", "result": "ok", "detail": "nothing to make: pillars with an unposted video or too far ahead are paused (); approved footage only for paused pillars | youtube 2/4 today | tiktok 0/4 today | instagram 0/4 today"}
+{"at": "2026-12-30T13:02:46+00:00", "job": "recovery", "result": "ok", "detail": "telegram.yml was stale; started again"}
