@@ -1780,3 +1780,12 @@
 {"at": "2026-12-30T22:34:14+00:00", "job": "social_stats", "result": "ok", "detail": "TikTok: 35 readings, confirmed public: none new"}
 {"at": "2026-12-30T22:35:52+00:00", "job": "music_trends", "result": "ok", "detail": "3911 songs tracked"}
 {"at": "2026-12-30T22:35:52+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
+{"at": "2026-12-31T00:06:28+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-12-31T00:09:58+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
+{"at": "2026-12-31T00:09:58+00:00", "job": "calendar", "result": "ok", "detail": "youtube 0/4 today | tiktok 0/4 today | instagram 0/4 today"}
+{"at": "2026-12-31T00:09:58+00:00", "job": "post_youtube", "result": "ok", "detail": "nothing to upload"}
+{"at": "2026-12-31T00:09:58+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled nothing; confirmed nothing"}
+{"at": "2026-12-31T00:09:58+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
+{"at": "2026-12-31T00:10:00+00:00", "job": "analytics_collect", "result": "ok", "detail": "46 YouTube readings; 68 new retention readings"}
+{"at": "2026-12-31T00:10:04+00:00", "job": "social_stats", "result": "ok", "detail": "TikTok: 35 readings, confirmed public: none new"}
+{"at": "2026-12-31T00:10:04+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}

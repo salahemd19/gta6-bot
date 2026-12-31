@@ -1,33 +1,11 @@
 {
- "generated": "2026-12-30T22:34+00:00",
+ "generated": "2026-12-31T00:09+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
   "youtube": {
    "days": [
     {
-     "date": "2026-12-30",
-     "cap": 4,
-     "slots": [
-      {
-       "local": "12:45",
-       "utc": "2026-12-30T12:45+00:00",
-       "window": "fixed",
-       "id": "vci-20261227-063749",
-       "status": "posted",
-       "title": "GTA 6 Gameplay FR – Une voiture fait un salto dans la campagne [60FPS]"
-      },
-      {
-       "local": "16:30",
-       "utc": "2026-12-30T16:30+00:00",
-       "window": "fixed",
-       "id": "vci-20261229-103013",
-       "status": "posted",
-       "title": "GTA 6 Gameplay FR – Un pick-up se retourne près d'une voie ferrée [60FPS]"
-      }
-     ]
-    },
-    {
      "date": "2026-12-31",
      "cap": 4,
      "slots": [
@@ -102,21 +80,54 @@
        "title": null
       }
      ]
+    },
+    {
+     "date": "2027-01-02",
+     "cap": 4,
+     "slots": [
+      {
+       "local": "12:45",
+       "utc": "2027-01-02T12:45+00:00",
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "16:30",
+       "utc": "2027-01-02T16:30+00:00",
+       "window": "afternoon",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "19:20",
+       "utc": "2027-01-02T19:20+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "21:05",
+       "utc": "2027-01-02T21:05+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      }
+     ]
     }
    ],
    "target": 28,
    "cap": 4,
-   "filled_today": 2,
-   "empty_next_days": 8
+   "filled_today": 0,
+   "empty_next_days": 12
   },
   "tiktok": {
    "days": [
     {
-     "date": "2026-12-30",
-     "cap": 4,
-     "slots": []
-    },
-    {
      "date": "2026-12-31",
      "cap": 4,
      "slots": [
@@ -191,21 +202,54 @@
        "title": null
       }
      ]
+    },
+    {
+     "date": "2027-01-02",
+     "cap": 4,
+     "slots": [
+      {
+       "local": "12:45",
+       "utc": "2027-01-02T12:45+00:00",
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "16:30",
+       "utc": "2027-01-02T16:30+00:00",
+       "window": "afternoon",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "19:20",
+       "utc": "2027-01-02T19:20+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "21:05",
+       "utc": "2027-01-02T21:05+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      }
+     ]
     }
    ],
    "target": 28,
    "cap": 4,
    "filled_today": 0,
-   "empty_next_days": 8
+   "empty_next_days": 12
   },
   "instagram": {
    "days": [
     {
-     "date": "2026-12-30",
-     "cap": 4,
-     "slots": []
-    },
-    {
      "date": "2026-12-31",
      "cap": 4,
      "slots": [
@@ -280,12 +324,50 @@
        "title": null
       }
      ]
+    },
+    {
+     "date": "2027-01-02",
+     "cap": 4,
+     "slots": [
+      {
+       "local": "12:45",
+       "utc": "2027-01-02T12:45+00:00",
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "16:30",
+       "utc": "2027-01-02T16:30+00:00",
+       "window": "afternoon",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "19:20",
+       "utc": "2027-01-02T19:20+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "21:05",
+       "utc": "2027-01-02T21:05+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      }
+     ]
     }
    ],
    "target": 28,
    "cap": 4,
    "filled_today": 0,
-   "empty_next_days": 8
+   "empty_next_days": 12
   }
  },
  "blocked": [
