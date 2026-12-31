@@ -41,6 +41,8 @@ python cloud/publisher.py hold <id> "reason"      (release <id> to undo)
 ```
 Publishing is blocked for: no approval, unpublishable rights, unresolved authenticity, `factual_issue`, hold, same footage or title. Failed uploads retry 3 times; missed slots are logged and re-assigned. History: `db/publish_history.jsonl`. Errors: `db/publish_errors.jsonl`.
 
+**Temporary (owner, 31 Dec 2026): YouTube Shorts at 2 a day until reach returns.** `daily_limit.youtube: 2` in `config/publishing.json`; narrated videos get the YouTube slots first. TikTok and Instagram stay at 4. To end it, set `daily_limit` back to `{}`.
+
 ## Analytics
 YouTube readings come from the channel's own API token. TikTok views come from the public profile page (hourly) and Instagram views from Buffer (twice a day), both in `cloud/social_stats.py`; a public video still at 0 to 2 views after 6 h (Instagram 36 h) raises an alert on Telegram. TikTok watch time needs an export: `python cloud/analytics.py import file.csv --platform tiktok`. Checkpoints 1 h, 3 h, 24 h, 7 d. Recommendations need 20 videos with a 24 h reading and 5 per group; medians only; correlations, not causes. Score weights are not changed automatically. Not built: automatic discovery of new creators or topics from results, hook rewriting, pacing changes.
 

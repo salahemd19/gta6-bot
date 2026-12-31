@@ -247,7 +247,8 @@ def plan(days=3, dry=False, now=None):
                        "id": None, "status": "empty", "title": None}
                 pool = [i for i in ready if not clashes(i, placed)]
                 if pool:
-                    best = max(pool, key=lambda i: priority(i, previous, counts))
+                    # owner, 31 Dec: YouTube is capped low, so narrated videos get its slots before silent raw clips
+                    best = max(pool, key=lambda i: (p == "youtube" and i.get("type") == "narrated", priority(i, previous, counts)))
                     ready.remove(best)
                     placed.append(best)
                     previous = best.get("category") or best.get("type")
