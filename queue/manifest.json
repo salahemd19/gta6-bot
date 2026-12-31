@@ -5909,10 +5909,10 @@
   "tiktok": "pending",
   "issue": 82,
   "tg": 283,
-  "slot_youtube": "2026-12-23T12:20+00:00",
   "youtube_buffer_id": "6b2aee7e26d3a0dbe54030d0",
   "feedback_applied": "approved",
-  "youtube_url": "https://www.youtube.com/shorts/72g4gvPhEGw"
+  "youtube_url": "https://www.youtube.com/shorts/72g4gvPhEGw",
+  "hold": "raw clips stopped on all platforms (owner, 31 Dec)"
  },
  {
   "id": "vci-20261223-rampe",
@@ -8640,14 +8640,12 @@
    "hook_pop": true
   },
   "issue": 122,
-  "slot_youtube": "2026-12-31T21:05+00:00",
-  "slot_tiktok": "2026-12-31T21:05+00:00",
-  "slot_instagram": "2026-12-31T21:05+00:00",
   "youtube_api_id": "QdFin4S38KI",
   "youtube_url": "https://www.youtube.com/shorts/QdFin4S38KI",
   "tiktok_buffer_id": "6b367a8be2ea5b48365e81c5",
   "feedback_applied": "approved",
   "instagram_tries": 1,
-  "tiktok_url": "https://www.tiktok.com/@vicecity_intel1/video/7725577723237748001"
+  "tiktok_url": "https://www.tiktok.com/@vicecity_intel1/video/7725577723237748001",
+  "hold": "raw clips stopped on all platforms (owner, 31 Dec)"
  }
 ]

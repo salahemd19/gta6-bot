@@ -43,6 +43,8 @@ Publishing is blocked for: no approval, unpublishable rights, unresolved authent
 
 **Temporary (owner, 31 Dec 2026): YouTube Shorts at 2 a day until reach returns.** `daily_limit.youtube: 2` in `config/publishing.json`; narrated videos get the YouTube slots first. TikTok and Instagram stay at 4. To end it, set `daily_limit` back to `{}`.
 
+**Temporary (owner, 31 Dec 2026): raw clips are stopped, both production and posting, on all platforms.** YouTube gets 2 narrated Shorts a day until reach returns. Undo: `release <id>` for held items, `production.enabled: true`.
+
 **Owner, 31 Dec 2026: narrated only.** 4 narrated Shorts a day; raw clips are off (`production.enabled: false`). Line 1 of every script carries a big on-screen stamp. A day can have fewer than 4 when scripts fail the checks.
 
 ## Analytics
