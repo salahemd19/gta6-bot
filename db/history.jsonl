@@ -109271,3 +109271,5 @@
 {"at": "2026-12-31T21:45:34+00:00", "id": "VCI-a63bd1e82b", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "duplicated"]}, "note": "sync"}
 {"at": "2026-12-31T21:45:34+00:00", "id": "VCI-374769d95b", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 6.88], "suggested_hook": ["", "PERSONNE N'A VU CE SECRET SUR GTA 6"], "suggested_title": ["", "Personne n'a vu ce secret sur gta 6 😱 (@kruzadar)"]}, "note": "sync"}
 {"at": "2026-12-31T21:57:46+00:00", "id": "VCI-d71885f611", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-31T22:12:08+00:00", "id": "VCI-39776493fe", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2026-12-31T22:12:08+00:00", "id": "VCI-b71cefc1d4", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
