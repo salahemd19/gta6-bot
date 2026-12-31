@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T21:56+00:00",
+ "generated": "2026-12-31T23:33+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -22,7 +22,7 @@
        "utc": "2026-12-31T19:20+00:00",
        "window": "fixed",
        "id": "vci-n20261231-123952",
-       "status": "scheduled",
+       "status": "posted",
        "title": "GTA 6 : il fonce à l'hôpital, mais sa voiture n'arrive pas au bout"
       },
       {
@@ -104,7 +104,7 @@
        "utc": "2026-12-31T19:20+00:00",
        "window": "fixed",
        "id": "vci-n20261231-123952",
-       "status": "scheduled",
+       "status": "posted",
        "title": "GTA 6 : il fonce à l'hôpital, mais sa voiture n'arrive pas au bout"
       },
       {
@@ -112,7 +112,7 @@
        "utc": "2026-12-31T21:05+00:00",
        "window": "fixed",
        "id": "vci-20261231-132300",
-       "status": "scheduled",
+       "status": "posted",
        "title": "GTA 6 Gameplay FR – Une berline part en tonneau sur l'autoroute [60FPS]"
       }
      ]
@@ -218,16 +218,8 @@
        "utc": "2026-12-31T19:20+00:00",
        "window": "fixed",
        "id": "vci-n20261231-123952",
-       "status": "scheduled",
+       "status": "posted",
        "title": "GTA 6 : il fonce à l'hôpital, mais sa voiture n'arrive pas au bout"
-      },
-      {
-       "local": "21:05",
-       "utc": "2026-12-31T21:05+00:00",
-       "window": "fixed",
-       "id": "vci-20261231-132300",
-       "status": "scheduled",
-       "title": "GTA 6 Gameplay FR – Une berline part en tonneau sur l'autoroute [60FPS]"
       }
      ]
     },
@@ -310,7 +302,7 @@
    ],
    "target": 28,
    "cap": 4,
-   "filled_today": 3,
+   "filled_today": 2,
    "empty_next_days": 8
   }
  },
@@ -318,7 +310,12 @@
   {
    "id": "vci-20261223-motard",
    "platform": "tiktok",
-   "why": "risque TikTok élevé (titre : violence contre une personne)"
+   "why": "risque TikTok élevé (titre : violence contre une personne); manual hold: raw clips stopped on all platforms (owner, 31 Dec)"
+  },
+  {
+   "id": "vci-20261231-132300",
+   "platform": "instagram",
+   "why": "manual hold: raw clips stopped on all platforms (owner, 31 Dec)"
   }
  ],
  "waiting_approval": [],
