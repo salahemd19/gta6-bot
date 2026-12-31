@@ -12581,7 +12581,16 @@
  "VCI-871a3c3dfb": {
   "verdict": "reject",
   "reason": "conduite sur autoroute, pas de payoff net dans la fenêtre",
-  "by": "Cloud Claude review 2026-12-13"
+  "by": "Cloud Claude review 2026-12-13",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  }
  },
  "VCI-2723688833": {
   "verdict": "reject",
