@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T17:35+00:00",
+ "generated": "2026-12-31T18:41+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -7,14 +7,14 @@
    "days": [
     {
      "date": "2026-12-31",
-     "cap": 4,
+     "cap": 2,
      "slots": [
       {
        "local": "16:30",
        "utc": "2026-12-31T16:30+00:00",
        "window": "fixed",
        "id": "vci-n20261231-125200",
-       "status": "scheduled",
+       "status": "posted",
        "title": "GTA 6 : à moto, il s'envole d'un pont levé et retombe sur ses roues"
       },
       {
@@ -37,7 +37,7 @@
     },
     {
      "date": "2027-01-01",
-     "cap": 4,
+     "cap": 2,
      "slots": [
       {
        "local": "12:45",
@@ -48,24 +48,8 @@
        "title": null
       },
       {
-       "local": "16:30",
-       "utc": "2027-01-01T16:30+00:00",
-       "window": "afternoon",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "19:20",
-       "utc": "2027-01-01T19:20+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "21:05",
-       "utc": "2027-01-01T21:05+00:00",
+       "local": "20:15",
+       "utc": "2027-01-01T20:15+00:00",
        "window": "evening",
        "id": null,
        "status": "empty",
@@ -75,7 +59,7 @@
     },
     {
      "date": "2027-01-02",
-     "cap": 4,
+     "cap": 2,
      "slots": [
       {
        "local": "12:45",
@@ -86,24 +70,8 @@
        "title": null
       },
       {
-       "local": "16:30",
-       "utc": "2027-01-02T16:30+00:00",
-       "window": "afternoon",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "19:20",
-       "utc": "2027-01-02T19:20+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "21:05",
-       "utc": "2027-01-02T21:05+00:00",
+       "local": "20:15",
+       "utc": "2027-01-02T20:15+00:00",
        "window": "evening",
        "id": null,
        "status": "empty",
@@ -113,9 +81,9 @@
     }
    ],
    "target": 28,
-   "cap": 4,
+   "cap": 2,
    "filled_today": 3,
-   "empty_next_days": 8
+   "empty_next_days": 4
   },
   "tiktok": {
    "days": [
@@ -128,7 +96,7 @@
        "utc": "2026-12-31T16:30+00:00",
        "window": "fixed",
        "id": "vci-n20261231-125200",
-       "status": "scheduled",
+       "status": "posted",
        "title": "GTA 6 : à moto, il s'envole d'un pont levé et retombe sur ses roues"
       },
       {
@@ -242,7 +210,7 @@
        "utc": "2026-12-31T16:30+00:00",
        "window": "fixed",
        "id": "vci-n20261231-125200",
-       "status": "scheduled",
+       "status": "posted",
        "title": "GTA 6 : à moto, il s'envole d'un pont levé et retombe sur ses roues"
       },
       {

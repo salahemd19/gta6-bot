@@ -1870,3 +1870,12 @@
 {"at": "2026-12-31T17:35:46+00:00", "job": "analytics_collect", "result": "ok", "detail": "47 YouTube readings; 68 new retention readings"}
 {"at": "2026-12-31T17:35:50+00:00", "job": "social_stats", "result": "ok", "detail": "TikTok: 36 readings, confirmed public: ['vci-n20261231-125200']"}
 {"at": "2026-12-31T17:35:53+00:00", "job": "monitor", "result": "ok", "detail": "12 checks; alerts: ['vidéo 88 tiktok : non publiée à 7d']; unexpected state changes: 0"}
+{"at": "2026-12-31T18:38:54+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2026-12-31T18:41:19+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
+{"at": "2026-12-31T18:41:19+00:00", "job": "calendar", "result": "ok", "detail": "youtube 3/2 today | tiktok 3/4 today | instagram 3/4 today"}
+{"at": "2026-12-31T18:41:19+00:00", "job": "post_youtube", "result": "ok", "detail": "nothing to upload"}
+{"at": "2026-12-31T18:41:19+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled nothing; confirmed nothing"}
+{"at": "2026-12-31T18:41:19+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
+{"at": "2026-12-31T18:41:21+00:00", "job": "analytics_collect", "result": "ok", "detail": "48 YouTube readings; 67 new retention readings"}
+{"at": "2026-12-31T18:41:23+00:00", "job": "social_stats", "result": "ok", "detail": "TikTok: 36 readings, confirmed public: none new"}
+{"at": "2026-12-31T18:41:24+00:00", "job": "monitor", "result": "ok", "detail": "2 checks; alerts: none; unexpected state changes: 0"}
