@@ -23,7 +23,7 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
-sys.path[:0] = [str(HERE), str(ROOT / "music")]
+sys.path[:0] = [str(HERE), str(ROOT / "music"), str(ROOT / "bot")]  # bot: submit() imports approvals
 import contentdb  # noqa: E402
 import intelligence  # noqa: E402
 import lang  # noqa: E402
