@@ -8528,5 +8528,106 @@
   "slot_youtube": "2026-12-31T16:30+00:00",
   "slot_tiktok": "2026-12-31T16:30+00:00",
   "slot_instagram": "2026-12-31T16:30+00:00"
+ },
+ {
+  "id": "vci-20261231-132300",
+  "type": "raw",
+  "created": "2026-12-31T13:23:05+00:00",
+  "title": "GTA 6 Gameplay FR – Une berline part en tonneau sur l'autoroute [60FPS]",
+  "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261231-132300_youtube.mp4",
+  "video_url_tiktok": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261231-132300_tiktok.mp4",
+  "sheet_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-20261231-132300_youtube_sheet.jpg",
+  "youtube_description": "Une berline noire part en tonneau sur l'autoroute avant de retomber sur ses roues.\n\nGameplay : peter sur Twitch – https://www.twitch.tv/peter/clip/AnimatedLightTardigradeBCouch-JaVUk-nhUUs3qSZE\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
+  "tiktok_caption": "GTA 6 Gameplay FR – Une berline part en tonneau sur l'autoroute [60FPS] 🎥 peter (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+  "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   }
+  },
+  "sources": [
+   {
+    "content_id": "VCI-922ba51c81",
+    "creator": "peter",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/peter/clip/AnimatedLightTardigradeBCouch-JaVUk-nhUUs3qSZE",
+    "rights": "credited_third_party",
+    "start": 5.6,
+    "end": 14.0,
+    "at": 0.0,
+    "len": 8.4,
+    "height": 1080,
+    "dhash": "a696ba88dcd8d888",
+    "rank": null
+   }
+  ],
+  "streamer": "peter",
+  "rights": "credited_third_party",
+  "authenticity": "verified_by_review",
+  "category": "VIRAL MOMENTS & CHAOS",
+  "series": "",
+  "template": "raw",
+  "hook": "LA BERLINE NOIRE : QUEL TONNEAU ?",
+  "duration_s": 9.0,
+  "score": 0,
+  "render_seconds": 78,
+  "slot": "2026-12-31T13:23:05+00:00",
+  "youtube": "pending",
+  "tiktok": "pending",
+  "instagram": "pending",
+  "approved_by": "automatic QC 2026-12-31T13:24:20+00:00",
+  "edits": {
+   "zoom_punch": true,
+   "speed_ramp": [
+    3.55,
+    4.15,
+    0.5
+   ],
+   "flash": true,
+   "sfx": [
+    "riser",
+    "impact"
+   ],
+   "hook_pop": true
+  },
+  "issue": 122,
+  "slot_youtube": "2026-12-31T21:05+00:00",
+  "slot_tiktok": "2026-12-31T21:05+00:00",
+  "slot_instagram": "2026-12-31T21:05+00:00"
  }
 ]

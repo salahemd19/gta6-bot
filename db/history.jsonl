@@ -108923,3 +108923,5 @@
 {"at": "2026-12-31T12:51:58+00:00", "id": "VCI-871a3c3dfb", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}
 {"at": "2026-12-31T13:03:35+00:00", "id": "VCI-14bd00bd55", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
 {"at": "2026-12-31T13:03:35+00:00", "id": "VCI-14bd00bd55", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}
+{"at": "2026-12-31T13:24:23+00:00", "id": "VCI-922ba51c81", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2026-12-31T13:24:23+00:00", "id": "VCI-922ba51c81", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}

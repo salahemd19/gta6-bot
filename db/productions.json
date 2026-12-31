@@ -6736,5 +6736,85 @@
     "volume_db": -26.0
    }
   }
+ },
+ {
+  "id": "vci-20261231-132300",
+  "created": "2026-12-31T13:23:05+00:00",
+  "template": "raw",
+  "format": "raw",
+  "category": "VIRAL MOMENTS & CHAOS",
+  "duration_s": 9.0,
+  "hook": "LA BERLINE NOIRE : QUEL TONNEAU ?",
+  "sources": [
+   {
+    "content_id": "VCI-922ba51c81",
+    "creator": "peter",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/peter/clip/AnimatedLightTardigradeBCouch-JaVUk-nhUUs3qSZE",
+    "rights": "credited_third_party",
+    "start": 5.6,
+    "end": 14.0,
+    "at": 0.0,
+    "len": 8.4,
+    "height": 1080,
+    "dhash": "a696ba88dcd8d888",
+    "rank": null
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 78,
+  "qc": {
+   "youtube": "warn",
+   "tiktok": "warn"
+  },
+  "copy": {
+   "youtube": {
+    "title": "GTA 6 Gameplay FR – Une berline part en tonneau sur l'autoroute [60FPS]",
+    "description": "Une berline noire part en tonneau sur l'autoroute avant de retomber sur ses roues.\n\nGameplay : peter sur Twitch – https://www.twitch.tv/peter/clip/AnimatedLightTardigradeBCouch-JaVUk-nhUUs3qSZE\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts"
+   },
+   "tiktok": {
+    "caption": "GTA 6 Gameplay FR – Une berline part en tonneau sur l'autoroute [60FPS] 🎥 peter (Twitch) #GTA6 #GTA6FR #GTA6Gameplay #pourtoi"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   }
+  }
  }
 ]
