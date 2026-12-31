@@ -14,9 +14,11 @@ BY = {"VCI-a": {"content_id": "VCI-a", "duration": 40, "rights": "credited_third
 
 def script():
     line = lambda t, **k: {"text": t, "basis": "frames", "shots": [{"clip": "VCI-a", "start": 2, "focus_x": .5}], **k}
-    return {"series": "SECRET", "title_fr": "GTA 6 : la cabane sous le pont", "topic": "cabane", "claim": "VISIBLE ON SCREEN",
+    v = {"series": "SECRET", "title_fr": "GTA 6 : la cabane sous le pont", "topic": "cabane", "claim": "VISIBLE ON SCREEN",
             "category": "MAP & SECRET DISCOVERIES", "facts": [], "risk": {"VCI-a": dict(FLAGS)},
             "lines": [line("Il y a une cabane cachée sous ce pont dans GTA 6, et presque personne ne la voit.") for _ in range(5)]}
+    v["lines"][0]["stamp"] = {"text": "OÙ EST-ELLE ?", "color": "white"}
+    return v
 
 
 class Script(unittest.TestCase):
@@ -24,6 +26,9 @@ class Script(unittest.TestCase):
         v = script()
         change(v)
         self.assertIn(word, " ".join(N.problems(v, BY, set())))
+
+    def test_line_one_needs_a_stamp(self):
+        self.bad(lambda v: v["lines"][0].pop("stamp", None), "line 1: stamp")
 
     def test_a_good_script_passes(self):
         self.assertEqual(N.problems(script(), BY, set()), [])

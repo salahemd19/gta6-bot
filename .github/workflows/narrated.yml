@@ -32,7 +32,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install -q yt-dlp requests numpy scipy tzdata && sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - run: python cloud/narrated.py publish --n 16
+      - run: python cloud/narrated.py publish --n 24
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

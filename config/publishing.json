@@ -98,7 +98,7 @@
  "poster": "buffer",
  "approval": "auto",
  "production": {
-  "enabled": true,
+  "enabled": false,
   "min_clips": 3,
   "max_videos_per_run": 3,
   "daily_videos": 4,
@@ -106,7 +106,7 @@
   "creative": true,
   "max_pillar_lead": 2,
   "format": "raw",
-  "narrated_daily": 2
+  "narrated_daily": 4
  },
  "posted_outside": {
   "2026-12-25": 3

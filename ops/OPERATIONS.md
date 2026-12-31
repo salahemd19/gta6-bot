@@ -43,6 +43,8 @@ Publishing is blocked for: no approval, unpublishable rights, unresolved authent
 
 **Temporary (owner, 31 Dec 2026): YouTube Shorts at 2 a day until reach returns.** `daily_limit.youtube: 2` in `config/publishing.json`; narrated videos get the YouTube slots first. TikTok and Instagram stay at 4. To end it, set `daily_limit` back to `{}`.
 
+**Owner, 31 Dec 2026: narrated only.** 4 narrated Shorts a day; raw clips are off (`production.enabled: false`). Line 1 of every script carries a big on-screen stamp. A day can have fewer than 4 when scripts fail the checks.
+
 ## Analytics
 YouTube readings come from the channel's own API token. TikTok views come from the public profile page (hourly) and Instagram views from Buffer (twice a day), both in `cloud/social_stats.py`; a public video still at 0 to 2 views after 6 h (Instagram 36 h) raises an alert on Telegram. TikTok watch time needs an export: `python cloud/analytics.py import file.csv --platform tiktok`. Checkpoints 1 h, 3 h, 24 h, 7 d. Recommendations need 20 videos with a 24 h reading and 5 per group; medians only; correlations, not causes. Score weights are not changed automatically. Not built: automatic discovery of new creators or topics from results, hook rewriting, pacing changes.
 
@@ -89,10 +91,9 @@ python cloud/ops.py run --job calendar
 
 | When (UTC) | Where | What |
 |---|---|---|
-| 20:40 | `narrated.yml` job `queue` | `cloud/narrated.py publish`: 16 clips and their frame sheets on the branch `narration-queue` |
+| 20:40 | `narrated.yml` job `queue` | `cloud/narrated.py publish`: 24 clips and their frame sheets on the branch `narration-queue` |
 | 22:30 | Claude cloud task "VCI narration writer" | follows `ops/cloud_narration_prompt.md`, pushes `scripts/latest.json` on `claude/narration-scripts` |
-| 02:10 | `narrated.yml` job `make` | checks every field, VoxCPM2 voice, edit, automatic QC, queue (`production.narrated_daily`, 2) |
-| 05:30 | `ops.yml` daily | raw Shorts for the rest of `production.daily_videos` (4) |
+| 02:10 | `narrated.yml` job `make` | checks every field, VoxCPM2 voice, edit, automatic QC, queue (`production.narrated_daily`, 4) |
 | hourly | `ops.yml` | `cloud/youtube_post.py` uploads to YouTube directly (publish time = slot); Buffer posts TikTok and Instagram |
 
 Try it without publishing: `gh workflow run narrated.yml -f job=make -f dry=true`, then watch the artifact `narrated-dry`.

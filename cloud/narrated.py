@@ -7,7 +7,7 @@
 Who does what: this file finds clips and draws sheets (narrated.yml, evening); a Claude cloud task looks at them, researches
 and writes scripts (ops/cloud_narration_prompt.md) on `claude/narration-scripts`; this file reads that file as DATA, checks
 every field, speaks it (VoxCPM2, a synthetic French voice), edits, runs the automatic QC and queues it (narrated.yml, night).
-Fewer good scripts means fewer narrated videos: the raw daily job then fills the day up to production.daily_videos.
+Fewer good scripts means fewer narrated videos: raw production is off (production.enabled, owner, 31 Dec).
 """
 import argparse
 import datetime as dt
@@ -235,6 +235,8 @@ def problems(v, by, used, titles=()):
         st = x.get("stamp")
         if st is not None and not (isinstance(st, dict) and text(st.get("text"), 24) and st.get("color") in COLORS):
             why.append(f"line {n}: stamp needs a text of 24 characters at most and a colour ({', '.join(COLORS)})")
+    if not (isinstance(lines[0], dict) and lines[0].get("stamp")):  # owner, 31 Dec: the event or question is on screen at once
+        why.append("line 1: stamp is needed (the event or the question, in big letters)")
     if not 45 <= words <= 120:
         why.append(f"{words} words; 45 to 120 are needed (about 20 to 45 s)")
     risk = v.get("risk") if isinstance(v.get("risk"), dict) else {}
@@ -410,7 +412,7 @@ def subtitles(path, v, wavs, starts, lengths, credits, total):
             ev.append(f"Dialogue: 1,{factory.ts(a)},{factory.ts(b)},Cap,,0,0,0,,{{\\pos(540,1370)\\fs{fs}\\fscx88\\fscy88\\t(0,90,\\fscx100\\fscy100)}}{txt}")
         if line.get("stamp"):
             txt, col = ass_safe(line["stamp"]["text"]).upper(), COLORS[line["stamp"]["color"]]
-            ev.append(f"Dialogue: 2,{factory.ts(t + 0.05 * d)},{factory.ts(t + d)},Stamp,,0,0,0,,{{\\an5\\pos(540,520)\\fs{fit_size(txt, 170)}\\c{col}&"
+            ev.append(f"Dialogue: 2,{factory.ts(t + 0.05 * d if i else 0)},{factory.ts(t + d)},Stamp,,0,0,0,,{{\\an5\\pos(540,520)\\fs{fit_size(txt, 170)}\\c{col}&"
                       f"\\fscx140\\fscy140\\alpha&H60&\\t(0,130,\\fscx100\\fscy100\\alpha&H00&)}}{txt}")
     for a, b, who in credits:
         ev.append(f"Dialogue: 1,{factory.ts(a)},{factory.ts(b)},Cred,,0,0,0,,Clip : {ass_safe(who)}")
@@ -681,7 +683,7 @@ def daily(data, dry=False):
     if not dry and data.get("queue_id") in book.get("done", []):
         return f"{data.get('queue_id')} already made"
     made, refused = [], []
-    for k, v in enumerate(data["videos"][:4], 1):
+    for k, v in enumerate(data["videos"][:7], 1):
         if len(made) >= want:
             break
         name = f"vci-n{dt.datetime.now(dt.timezone.utc):%Y%m%d-%H%M%S}"
