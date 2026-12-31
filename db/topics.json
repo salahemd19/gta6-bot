@@ -1,80 +1,62 @@
 {
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 2,
-  "previous_24h": 12,
-  "news_24h": 11,
+  "last_24h": 3,
+  "previous_24h": 9,
+  "news_24h": 8,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
     "url": "https://kick.com/f8taljay/clips/clip_01M8C286HFJG889Z9208RYTVDF"
    },
    {
+    "title": "Secret meeting?",
+    "url": "https://www.twitch.tv/kruzadar/clip/DignifiedSlickCakeBudBlast-kFKnlOTuib64D8Ee"
+   },
+   {
     "title": "☢️DROPS ON☢️| SECRETS & EASTER EGGS | DLSS5 60fps GTA VI 24/7 MARATHON | !FISH !GAMBLE & BOSSFIGHTS | GRAND THEFT AUTO Cx",
     "url": "https://kick.com/razzgo"
    }
   ],
-  "trend": 0.23
+  "trend": 0.4
  },
  "races": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 1,
-  "previous_24h": 0,
-  "news_24h": 1,
-  "examples": [
-   {
-    "title": "Tokyo Drift",
-    "url": "https://www.twitch.tv/lu_k/clip/LongAdventurousBeeDuDudu-bEDd-a9Fphgeoy_b"
-   }
-  ],
-  "trend": 2.0
+  "last_24h": 0,
+  "previous_24h": 1,
+  "news_24h": 0,
+  "examples": [],
+  "trend": 0.5
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 5,
+  "last_24h": 0,
   "previous_24h": 11,
   "news_24h": 3,
-  "examples": [
-   {
-    "title": "créneau en hydravion",
-    "url": "https://www.twitch.tv/lu_k/clip/PhilanthropicIgnorantLarkJonCarnage-ir5Jvjlpb1Pk0OQm"
-   },
-   {
-    "title": "Tuto comment monter dans un avion",
-    "url": "https://www.twitch.tv/clara_doxal/clip/TentativeFuriousDillBIRB-nPvEdm-tvSv1WKNv"
-   },
-   {
-    "title": "Clara peut-elle piloter un avion ?",
-    "url": "https://www.twitch.tv/clara_doxal/clip/FaithfulPhilanthropicFiddleheadsOhMyDog-RQ1KQgIVWfCfYeb6"
-   },
-   {
-    "title": "AVA conduit une moto... ça tourne mal",
-    "url": "https://www.twitch.tv/avamind/clip/CrispyAcceptableCattleTBTacoRight-3Nfvs7N4Hg_8NELJ"
-   },
-   {
-    "title": "elle est a qui la voiture jason?",
-    "url": "https://www.twitch.tv/kandicabri/clip/MoistRamshackleBaguetteStinkyCheese-jQWLzXblPocGFkXI"
-   }
-  ],
-  "trend": 0.5
+  "examples": [],
+  "trend": 0.08
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
-  "last_24h": 1,
+  "last_24h": 2,
   "previous_24h": 6,
-  "news_24h": 1,
+  "news_24h": 3,
   "examples": [
    {
     "title": "FIRST TIME PLAY THROUGH! THE GTA VI EXPERIENCE W The VIBEDEALER  CHAPTER 4! !DONATE !PC !giveaway !KuDown",
     "url": "https://www.twitch.tv/godku/clip/BovineAbstruseCardKappaWealth-0pOiJs0UQ8mAP4UC"
+   },
+   {
+    "title": "FIRST TIME PLAY THROUGH! THE GTA VI EXPERIENCE W The VIBEDEALER  CHAPTER 4! !DONATE !PC !giveaway !KuDown",
+    "url": "https://www.twitch.tv/godku/clip/AntsyTacitAlligatorPRChase-R3P1eGU0-hgWlxti"
    }
   ],
-  "trend": 0.29
+  "trend": 0.43
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 10,
-  "previous_24h": 45,
+  "last_24h": 13,
+  "previous_24h": 43,
   "news_24h": 0,
   "examples": [
    {
@@ -86,24 +68,24 @@
     "url": "https://www.twitch.tv/lu_k/clip/AgileMagnificentGooseKappaPride-ODK-6cHLvLjc_rRK"
    },
    {
-    "title": "WTF Is Going On!?",
-    "url": "https://www.twitch.tv/thechugs/clip/SolidEasyPuffinYee-BlztdZX0DXSYMbvC"
-   },
-   {
     "title": "lol",
     "url": "https://www.twitch.tv/realkatieb/clip/SuaveAmazingTigerCoolCat-Dh9fwhjtPyWpUP1p"
    },
    {
     "title": "epic fail lol",
     "url": "https://www.twitch.tv/marzzzzy/clip/HungryProtectiveWitchDansGame-EH01C6CnoETXtn03"
+   },
+   {
+    "title": "attacked by tiger lol",
+    "url": "https://www.twitch.tv/salomelons/clip/GeniusRoughMooseMoreCowbell-QEbVs369ka4MrIhg"
    }
   ],
-  "trend": 0.24
+  "trend": 0.32
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 5,
-  "previous_24h": 19,
+  "last_24h": 9,
+  "previous_24h": 13,
   "news_24h": 1,
   "examples": [
    {
@@ -111,83 +93,75 @@
     "url": "https://www.twitch.tv/mizitw/clip/BovineCharmingChickpeaKappaClaus-yJHB01fVTtVccV-L"
    },
    {
-    "title": "omg",
-    "url": "https://www.twitch.tv/kwoli/clip/CrispyRudeOxYee-3MqoGNxkVWKX3uXO"
-   },
-   {
     "title": "Zwe reacts to my face reveal",
     "url": "https://www.twitch.tv/zwebackhd/clip/ExcitedNaiveLegArgieB8-Pm0v-e6P2ZCeCQXy"
    },
    {
-    "title": "oh wow gta trolling omg",
-    "url": "https://kick.com/cheetohead"
+    "title": "GTA 6❗️RANKED #1 BEST DRIVER IN GTA HISTORY❗️VEIN!❣️YAPPING&GAMING&REACTS ◕3◕❣️ !socials !PRIME !tip",
+    "url": "https://www.twitch.tv/michelleyroo/clip/CheerfulPlainTeaDerp-m3NCmldRAkkg-5yR"
    },
    {
-    "title": "LOJINHA AMANHÃ!! ▪︎ !react !amazon !social !loja",
-    "url": "https://kick.com/sinxplays"
+    "title": "I AM HOME :3 ☃️❄️ HANGING OUT + REACTS + VARIETY GAMING ☃️❄️ GTA VI ☃️❄️ END OF THE YEAR THE FINAL COUNTDOWN!!!! :O ☃️❄️ @EMIRU247 !paint",
+    "url": "https://www.twitch.tv/emiru/clip/CuteAmazingHippoPJSalt-9uo0vlehKkdoL7p1"
+   },
+   {
+    "title": "oh wow gta trolling omg",
+    "url": "https://kick.com/cheetohead"
    }
   ],
-  "trend": 0.3
+  "trend": 0.71
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 7,
-  "previous_24h": 5,
-  "news_24h": 2,
+  "last_24h": 3,
+  "previous_24h": 8,
+  "news_24h": 1,
   "examples": [
    {
     "title": "los NPC de GTA 6 te tienden trampas. ",
     "url": "https://kick.com/rdjohanx/clips/clip_01M8C2APVZW9E7ABRK4PD819X3"
    },
    {
-    "title": "La chute du PNJ",
-    "url": "https://www.twitch.tv/avamind/clip/AssiduousPoorTurtleKlappa-f2onl2ss_wB2eYEr"
-   },
-   {
-    "title": "doing every weird sidequest i stumble upon",
-    "url": "https://www.twitch.tv/luxiegames/clip/AmorphousPhilanthropicSkirretFunRun-yqv7939HFAgSc6D8"
-   },
-   {
     "title": "🥳GIVING CHAT A PLUHBOTOMY🥳GET YOUR PLUHSSIES READY FOR 2027🥳HAPY NEW YEAR !merch !supps !nyanpc",
     "url": "https://www.twitch.tv/nyanners/clip/TemperedHardBulgogiTebowing-xlWyRAKjZ4dur5EJ"
    },
    {
-    "title": "doing every weird sidequest i stumble upon",
-    "url": "https://www.twitch.tv/luxiegames/clip/AmorphousPhilanthropicSkirretFunRun-yqv7939HFAgSc6D8"
+    "title": "🥳GIVING CHAT A PLUHBOTOMY🥳GET YOUR PLUHSSIES READY FOR 2027🥳HAPY NEW YEAR !merch !supps !nyanpc",
+    "url": "https://www.twitch.tv/nyanners/clip/TemperedHardBulgogiTebowing-xlWyRAKjZ4dur5EJ"
    }
   ],
-  "trend": 1.33
+  "trend": 0.44
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 2,
+  "last_24h": 3,
   "previous_24h": 9,
   "news_24h": 4,
   "examples": [
    {
-    "title": "ex cop plays GTA6 --> partner push month 1 5/6 !discord !tip !socials !IQ",
-    "url": "https://www.twitch.tv/rycloudy/clip/EndearingBoxyDootPJSugar-aaEpwlpFRHS7a0LX"
-   },
-   {
     "title": "GTA 6 MONEY CLIMBBBB [SHORTSTREAM] -> AoT AFTER! | !Patreon !dj",
     "url": "https://www.twitch.tv/joeiaco/clip/TransparentAnimatedHyenaTheThing-U0g4ZaqPLSd4c35Z"
+   },
+   {
+    "title": "GTA 6❗️RANKED #1 BEST DRIVER IN GTA HISTORY❗️VEIN!❣️YAPPING&GAMING&REACTS ◕3◕❣️ !socials !PRIME !tip",
+    "url": "https://www.twitch.tv/michelleyroo/clip/CheerfulPlainTeaDerp-m3NCmldRAkkg-5yR"
+   },
+   {
+    "title": "GTA 6❗️RANKED #1 BEST DRIVER IN GTA HISTORY❗️VEIN!❣️YAPPING&GAMING&REACTS ◕3◕❣️ !socials !PRIME !tip",
+    "url": "https://www.twitch.tv/michelleyroo/clip/CheerfulPlainTeaDerp-m3NCmldRAkkg-5yR"
    }
   ],
-  "trend": 0.3
+  "trend": 0.4
  },
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 9,
-  "previous_24h": 17,
+  "last_24h": 7,
+  "previous_24h": 14,
   "news_24h": 0,
   "examples": [
    {
     "title": "These crash cams are funny",
     "url": "https://kick.com/levelup-ruben/clips/clip_01M8C2Q4CWYQPMQJ4ZW2ZHPP2R"
-   },
-   {
-    "title": "bidy stunt",
-    "url": "https://www.twitch.tv/kandicabri/clip/BlindingAbnegateAxeBleedPurple-scjMar1SoAUTYuuT"
    },
    {
     "title": "think i can make this jump....",
@@ -200,39 +174,42 @@
    {
     "title": "Based Jumping",
     "url": "https://www.twitch.tv/jesscapricorn/clip/GrotesqueReliableMomNerfRedBlaster-BNmE3idJMRU7WJQM"
+   },
+   {
+    "title": "LAST CHANCE 35% OFF GIFT SUBS - GAME KEY GIVEAWAYS AND CHAOS CARDS - YAPPIN' AND BLAPPIN'",
+    "url": "https://www.twitch.tv/skinnedteen/clip/EnergeticBlushingPotDxAbomb-Fqbz7SUYbLdp7rlJ"
    }
   ],
-  "trend": 0.56
+  "trend": 0.53
  },
  "english_vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 1,
-  "previous_24h": 0,
+  "last_24h": 0,
+  "previous_24h": 1,
   "news_24h": 0,
-  "examples": [
-   {
-    "title": "So his flying is worse than his motorcycle driving.",
-    "url": "https://www.twitch.tv/miltontpike1/clip/AmorphousCreativeDootWutFace-PuSdTq6R0g9b2yuk"
-   }
-  ],
-  "trend": 2.0
+  "examples": [],
+  "trend": 0.5
  },
  "english_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 2,
-  "previous_24h": 8,
-  "news_24h": 9,
+  "last_24h": 3,
+  "previous_24h": 9,
+  "news_24h": 5,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
     "url": "https://kick.com/f8taljay/clips/clip_01M8C286HFJG889Z9208RYTVDF"
    },
    {
+    "title": "Secret meeting?",
+    "url": "https://www.twitch.tv/kruzadar/clip/DignifiedSlickCakeBudBlast-kFKnlOTuib64D8Ee"
+   },
+   {
     "title": "☢️DROPS ON☢️| SECRETS & EASTER EGGS | DLSS5 60fps GTA VI 24/7 MARATHON | !FISH !GAMBLE & BOSSFIGHTS | GRAND THEFT AUTO Cx",
     "url": "https://kick.com/razzgo"
    }
   ],
-  "trend": 0.33
+  "trend": 0.4
  },
  "english_life": {
   "pillar": "LEONIDA LIFE & DETAILS",
