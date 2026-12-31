@@ -21744,9 +21744,18 @@
   "by": "Cloud Claude review 2026-12-31"
  },
  "VCI-14bd00bd55": {
-  "verdict": "reject",
+  "verdict": "narrated",
   "reason": "Pas d'événement assez fort (score < 8), ou menu / marche / conduite sans incident / contenu douteux.",
-  "by": "Cloud Claude review 2026-12-31"
+  "by": "cloud narration writer 2026-12-31",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  }
  },
  "VCI-0e7ee5f4c7": {
   "verdict": "reject",

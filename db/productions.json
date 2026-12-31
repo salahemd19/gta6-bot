@@ -6576,5 +6576,165 @@
     "volume_db": -26.0
    }
   }
+ },
+ {
+  "id": "vci-n20261231-123952",
+  "created": "2026-12-31T12:39:52+00:00",
+  "template": "narrated",
+  "format": "narrated",
+  "category": "RACING & VEHICLES",
+  "duration_s": 26.798,
+  "hook": "Jason devait foncer à l'hôpital, mais sa voiture n'ira pas plus loin.",
+  "sources": [
+   {
+    "content_id": "VCI-871a3c3dfb",
+    "creator": "gom4rt",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/gom4rt/clip/RelentlessShinyLyrebirdPanicBasket-SvhUYudhxbgGOKPu",
+    "rights": "credited_third_party",
+    "start": 33.5,
+    "end": 36.78,
+    "at": 0.0,
+    "len": 3.28,
+    "height": 1080,
+    "dhash": "63276661481e1e9e",
+    "rank": null
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 717,
+  "qc": {
+   "youtube": "warn",
+   "tiktok": "warn"
+  },
+  "copy": {
+   "youtube": {
+    "title": "GTA 6 : il fonce à l'hôpital, mais sa voiture n'arrive pas au bout",
+    "description": "Jason devait foncer à l'hôpital, mais sa voiture n'ira pas plus loin. Dans la voiture, Mattia panique : et si elle accouche avant que j'arrive ?\n\nGameplay : gom4rt sur Twitch – https://www.twitch.tv/gom4rt/clip/RelentlessShinyLyrebirdPanicBasket-SvhUYudhxbgGOKPu\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts"
+   },
+   "tiktok": {
+    "caption": "GTA 6 : il fonce à l'hôpital, mais sa voiture n'arrive pas au bout\n🎥 gom4rt\n#GTA6 #GTA6FR #GTA6Gameplay #pourtoi"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   }
+  }
+ },
+ {
+  "id": "vci-n20261231-125200",
+  "created": "2026-12-31T12:52:00+00:00",
+  "template": "narrated",
+  "format": "narrated",
+  "category": "RACING & VEHICLES",
+  "duration_s": 23.617,
+  "hook": "Cette moto vole vers une île, et elle va retomber sur ses roues.",
+  "sources": [
+   {
+    "content_id": "VCI-14bd00bd55",
+    "creator": "acfastlane",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/acfastlane/clip/SparklySuccessfulYakDatSheffy-NgxOLZpjNTGocbpa",
+    "rights": "credited_third_party",
+    "start": 18.9,
+    "end": 22.36,
+    "at": 0.0,
+    "len": 3.46,
+    "height": 1080,
+    "dhash": "e0e0e0e0c6560430",
+    "rank": null
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 675,
+  "qc": {
+   "youtube": "warn",
+   "tiktok": "warn"
+  },
+  "copy": {
+   "youtube": {
+    "title": "GTA 6 : à moto, il s'envole d'un pont levé et retombe sur ses roues",
+    "description": "Cette moto vole vers une île, et elle va retomber sur ses roues. Au début, il fait juste fumer son pneu à un carrefour.\n\nGameplay : acfastlane sur Twitch – https://www.twitch.tv/acfastlane/clip/SparklySuccessfulYakDatSheffy-NgxOLZpjNTGocbpa\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts"
+   },
+   "tiktok": {
+    "caption": "GTA 6 : à moto, il s'envole d'un pont levé et retombe sur ses roues\n🎥 acfastlane\n#GTA6 #GTA6FR #GTA6Gameplay #pourtoi"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   }
+  }
  }
 ]
