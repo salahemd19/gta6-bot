@@ -8406,9 +8406,9 @@
   "score": 0,
   "render_seconds": 717,
   "slot": "2026-12-31T12:39:52+00:00",
-  "youtube": "scheduled 2026-12-31T19:20+00:00",
-  "tiktok": "scheduled 2026-12-31T19:20+00:00",
-  "instagram": "scheduled 2026-12-31T19:20+00:00",
+  "youtube": "posted 2026-12-31T19:20+00:00",
+  "tiktok": "posted 2026-12-31T19:20+00:00",
+  "instagram": "posted 2026-12-31T19:20+00:00",
   "approved_by": "automatic QC 2026-12-31T12:51:55+00:00",
   "edits": {
    "narrated": true,
@@ -8432,7 +8432,9 @@
   "youtube_url": "https://www.youtube.com/shorts/4PB6S5XDDHY",
   "instagram_buffer_id": "6b367a89e2ea5b48365e81be",
   "tiktok_buffer_id": "6b367a89897ea29066248d3c",
-  "feedback_applied": "approved"
+  "feedback_applied": "approved",
+  "instagram_url": "https://www.instagram.com/reel/Dhn9tLDBI-S/",
+  "tiktok_url": "https://www.tiktok.com/@vicecity_intel1/video/7725550235098844455"
  },
  {
   "id": "vci-n20261231-125200",
@@ -8620,8 +8622,8 @@
   "render_seconds": 78,
   "slot": "2026-12-31T13:23:05+00:00",
   "youtube": "scheduled 2026-12-31T21:05+00:00",
-  "tiktok": "scheduled 2026-12-31T21:05+00:00",
-  "instagram": "scheduled 2026-12-31T21:05+00:00",
+  "tiktok": "posted 2026-12-31T21:05+00:00",
+  "instagram": "failed (retry 1/3): Buffer reports a publishing error",
   "approved_by": "automatic QC 2026-12-31T13:24:20+00:00",
   "edits": {
    "zoom_punch": true,
@@ -8643,8 +8645,9 @@
   "slot_instagram": "2026-12-31T21:05+00:00",
   "youtube_api_id": "QdFin4S38KI",
   "youtube_url": "https://www.youtube.com/shorts/QdFin4S38KI",
-  "instagram_buffer_id": "6b367a8a0ddb17bb3e80562a",
   "tiktok_buffer_id": "6b367a8be2ea5b48365e81c5",
-  "feedback_applied": "approved"
+  "feedback_applied": "approved",
+  "instagram_tries": 1,
+  "tiktok_url": "https://www.tiktok.com/@vicecity_intel1/video/7725577723237748001"
  }
 ]
