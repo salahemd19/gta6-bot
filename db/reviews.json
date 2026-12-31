@@ -21517,5 +21517,125 @@
   "verdict": "reject",
   "reason": "Générique de fin, pas de gameplay",
   "by": "Cloud Claude review 2026-12-30"
+ },
+ "VCI-c489dd58ca": {
+  "verdict": "reject",
+  "reason": "Discussion avec un fermier, aucun événement",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-50ff2448d6": {
+  "verdict": "reject",
+  "reason": "Intérieur d'épicerie, geste mineur sans payoff clair",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-71b8973aaa": {
+  "verdict": "reject",
+  "reason": "Chute de moto vers l'eau peu lisible, force < 8",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-7a9fa44f3b": {
+  "verdict": "reject",
+  "reason": "Marche de nuit dans les marais, aucun événement",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-ef81539a3b": {
+  "verdict": "reject",
+  "reason": "Scène sombre, personnage qui marche, aucun événement lisible",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-a96aca0a47": {
+  "verdict": "reject",
+  "reason": "Accrochage mineur en voiture, pas de payoff marqué, force < 8",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-59625da5df": {
+  "verdict": "reject",
+  "reason": "Observation de la nature aux jumelles, aucun événement",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-f61e565b19": {
+  "verdict": "reject",
+  "reason": "Moto en ville avec passants, événement flou, force < 8",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-8fae34fc8f": {
+  "verdict": "reject",
+  "reason": "Conduite dans un champ, aucun événement marquant",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-cd3f468aea": {
+  "verdict": "reject",
+  "reason": "Marche de nuit, trop sombre, aucun événement",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-ab1eacce05": {
+  "verdict": "reject",
+  "reason": "Intérieur de bureau, braquage sans payoff clair, armes",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-7dd57332bf": {
+  "verdict": "reject",
+  "reason": "Chute de moto sur autoroute, événement mineur, force < 8",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-aef25cbcdf": {
+  "verdict": "reject",
+  "reason": "Voiture qui renverse des passants, violence sur personnes, force < 8",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-b0204d7867": {
+  "verdict": "reject",
+  "reason": "Hydravion au sol et décollage, pas d'événement fort",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-3560f866cc": {
+  "verdict": "reject",
+  "reason": "Intérieur de coffre-fort, pas d'événement lisible",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-8c53ebcc2f": {
+  "verdict": "reject",
+  "reason": "Braquage en intérieur, aucun événement lisible",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-1633c11b4d": {
+  "verdict": "reject",
+  "reason": "Contenu violent sur une personne au sol, gore, rejeté",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-97bc93d75f": {
+  "verdict": "reject",
+  "reason": "Parachute et dialogue, aucun événement net",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-793135fcd3": {
+  "verdict": "reject",
+  "reason": "Moto sur un parking, aucun événement clair",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-49620c1c87": {
+  "verdict": "reject",
+  "reason": "Braquage de chambre forte, cinématique, aucun événement",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-7d5ef3da80": {
+  "verdict": "reject",
+  "reason": "Personnage qui court, nudité partielle, aucun événement",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-c3b5b93ad5": {
+  "verdict": "reject",
+  "reason": "Conduite de moto sans incident",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-c7d135db2a": {
+  "verdict": "reject",
+  "reason": "Personnage en tenue légère près d'alligators, aucun payoff lisible",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-d3eeb821a7": {
+  "verdict": "reject",
+  "reason": "Braquage de bijouterie, violence et armes, rejeté",
+  "by": "Cloud Claude review 2026-12-31"
  }
 }

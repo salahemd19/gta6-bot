@@ -1,9 +1,9 @@
-# VICECITY INTEL — Weekly report (2026-12-30)
+# VICECITY INTEL — Weekly report (2026-12-31)
 
 ## Youtube
 - Videos published in the last 7 days with data: 32
-- Median 24 h views: 70 (n=30)
-- Most viewed: GTA 6 : ce chien en jet-ski te rapporte 1 218 $ (993)
+- Median 24 h views: 68 (n=31)
+- Most viewed: GTA 6 : ce chien en jet-ski te rapporte 1 218 $ (994)
 - Not collected: completion, rewatches
 
 ## Tiktok
@@ -19,11 +19,11 @@
 - Not collected: impressions, avg_watch_s, retention, completion, rewatches, followers_gained, followers
 
 ## Recommendations
-- [youtube] category: 'RACING & VEHICLES' (n=25, median 288) is ahead of 'VIRAL MOMENTS & CHAOS' (n=38, median 208). Give it more slots and keep measuring; this is a correlation.
-- [youtube] format: 'raw' (n=43, median 706) is ahead of 'top3' (n=21, median 117). Give it more slots and keep measuring; this is a correlation.
-- [youtube] source_type: 'single creator' (n=50, median 494) is ahead of 'compilation of several creators' (n=24, median 129). Give it more slots and keep measuring; this is a correlation.
-- [youtube] weekday: 'Wednesday' (n=11, median 972) is ahead of 'Sunday' (n=7, median 33). Give it more slots and keep measuring; this is a correlation.
-- [youtube] window: 'afternoon' (n=8, median 535) is ahead of 'lunch' (n=7, median 68). Give it more slots and keep measuring; this is a correlation.
+- [youtube] category: 'RACING & VEHICLES' (n=25, median 288) is ahead of 'VIRAL MOMENTS & CHAOS' (n=39, median 163). Give it more slots and keep measuring; this is a correlation.
+- [youtube] format: 'raw' (n=44, median 610) is ahead of 'top3' (n=21, median 117). Give it more slots and keep measuring; this is a correlation.
+- [youtube] source_type: 'single creator' (n=51, median 474) is ahead of 'compilation of several creators' (n=24, median 129). Give it more slots and keep measuring; this is a correlation.
+- [youtube] weekday: 'Wednesday' (n=12, median 923) is ahead of 'Sunday' (n=7, median 33). Give it more slots and keep measuring; this is a correlation.
+- [youtube] window: 'afternoon' (n=8, median 535) is ahead of 'lunch' (n=8, median 67). Give it more slots and keep measuring; this is a correlation.
 - [youtube] Possible audience fatigue on ALERTE LEONIDA: median of the last 5 is more than 30% below the 5 before.
 - [youtube] Possible audience fatigue on VIRAL MOMENTS & CHAOS: median of the last 5 is more than 30% below the 5 before.
 - [youtube] Possible audience fatigue on RACING & VEHICLES: median of the last 5 is more than 30% below the 5 before.
@@ -32,9 +32,9 @@
 
 ## Experiments
 - tiktok-window: readable (lunch n=5, afternoon n=7, evening n=13, outside windows n=6)
-- youtube-window: readable (afternoon n=8, evening n=43, outside windows n=30, lunch n=7)
-- youtube-format: readable (raw n=43, top n=4, top5 n=1, top3 n=21, top2 n=2)
-- youtube-length: collecting (under 20 s n=64, 20-34 s n=2)
+- youtube-window: readable (afternoon n=8, evening n=43, outside windows n=30, lunch n=8)
+- youtube-format: readable (raw n=44, top n=4, top5 n=1, top3 n=21, top2 n=2)
+- youtube-length: collecting (under 20 s n=65, 20-34 s n=2)
 - hook-style: collecting (no data)
 - english-audio: collecting (no data)
 - ending-cta: collecting (no data)
