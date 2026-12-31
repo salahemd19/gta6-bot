@@ -21637,5 +21637,151 @@
   "verdict": "reject",
   "reason": "Braquage de bijouterie, violence et armes, rejeté",
   "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-db1a991c1a": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou menu / marche / conduite sans incident / contenu douteux.",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-5701124bd0": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou menu / marche / conduite sans incident / contenu douteux.",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-bfa76ef860": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou menu / marche / conduite sans incident / contenu douteux.",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-e14ca80e63": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou menu / marche / conduite sans incident / contenu douteux.",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-3b7013f952": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou menu / marche / conduite sans incident / contenu douteux.",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-6cb71d1d96": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou menu / marche / conduite sans incident / contenu douteux.",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-385efd36e1": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou menu / marche / conduite sans incident / contenu douteux.",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-9666d216af": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou menu / marche / conduite sans incident / contenu douteux.",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-be9a6be635": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou menu / marche / conduite sans incident / contenu douteux.",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-039c5b3979": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou menu / marche / conduite sans incident / contenu douteux.",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-c17cc90573": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou menu / marche / conduite sans incident / contenu douteux.",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-0faaac342d": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou menu / marche / conduite sans incident / contenu douteux.",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-c20d76cc53": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou menu / marche / conduite sans incident / contenu douteux.",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-358f1eec2d": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou menu / marche / conduite sans incident / contenu douteux.",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-7ea9cc1c3e": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou menu / marche / conduite sans incident / contenu douteux.",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-7ede1d8e3f": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou menu / marche / conduite sans incident / contenu douteux.",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-7fe3b955cb": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou menu / marche / conduite sans incident / contenu douteux.",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-7d4e15a479": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou menu / marche / conduite sans incident / contenu douteux.",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-e5664e9763": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou menu / marche / conduite sans incident / contenu douteux.",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-83215f56ff": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou menu / marche / conduite sans incident / contenu douteux.",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-d98b6cf301": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou menu / marche / conduite sans incident / contenu douteux.",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-14bd00bd55": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou menu / marche / conduite sans incident / contenu douteux.",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-0e7ee5f4c7": {
+  "verdict": "reject",
+  "reason": "Pas d'événement assez fort (score < 8), ou menu / marche / conduite sans incident / contenu douteux.",
+  "by": "Cloud Claude review 2026-12-31"
+ },
+ "VCI-922ba51c81": {
+  "verdict": "keep",
+  "action_fr": "Une berline noire part en tonneau sur l'autoroute avant de retomber sur ses roues.",
+  "hooks_fr": [
+   "LA BERLINE NOIRE : QUEL TONNEAU ?",
+   "ELLE ATTERRIT SUR QUOI, CETTE BERLINE ?",
+   "L'AUTOROUTE A FAIT QUOI À LA VOITURE ?"
+  ],
+  "category": "VIRAL MOMENTS & CHAOS",
+  "strength": 8,
+  "window": [
+   5.6,
+   14.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 9.3,
+  "title_fr": "Une berline part en tonneau sur l'autoroute",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2026-12-31"
  }
 }
