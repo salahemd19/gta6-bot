@@ -109904,3 +109904,8 @@
 {"at": "2027-01-01T08:31:50+00:00", "id": "VCI-0668a79f17", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
 {"at": "2027-01-01T08:31:50+00:00", "id": "VCI-24e881abba", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
 {"at": "2027-01-01T08:31:50+00:00", "id": "VCI-683968ebb3", "by": "review", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2027-01-01T08:32:44+00:00", "id": "VCI-ab50fafb75", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2027-01-01T08:32:44+00:00", "id": "VCI-306bb737fb", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2027-01-01T08:32:44+00:00", "id": "VCI-0668a79f17", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2027-01-01T08:32:44+00:00", "id": "VCI-24e881abba", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2027-01-01T08:32:44+00:00", "id": "VCI-683968ebb3", "by": "pipeline", "changes": {"state": ["active", "expired"]}, "note": "sync"}
