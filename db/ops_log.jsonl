@@ -1498,3 +1498,10 @@
 {"at": "2027-01-01T18:52:32+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
 {"at": "2027-01-01T18:52:32+00:00", "job": "produce", "result": "ok", "detail": "automatic approval: the daily job makes the videos (ops.yml daily cron)"}
 {"at": "2027-01-01T18:52:36+00:00", "job": "recovery", "result": "ok", "detail": "post.yml was stale; started again"}
+{"at": "2027-01-01T19:06:14+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2027-01-01T19:09:18+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
+{"at": "2027-01-01T19:09:18+00:00", "job": "calendar", "result": "ok", "detail": "youtube 2/2 today | tiktok 1/4 today | instagram 2/4 today"}
+{"at": "2027-01-01T19:09:26+00:00", "job": "post_youtube", "result": "ok", "detail": "uploaded ['vci-n20270101-034153 2027-01-01T20:15 -2t5llAHr0Y', 'vci-n20270101-185244 2027-01-01T21:00 Ci26oNjNTMo']"}
+{"at": "2027-01-01T19:09:28+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled ['vci-n20270101-185244 instagram', 'vci-n20270101-185244 tiktok']; confirmed nothing"}
+{"at": "2027-01-01T19:09:28+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
+{"at": "2027-01-01T19:09:30+00:00", "job": "monitor", "result": "ok", "detail": "3 checks; alerts: none; unexpected state changes: 0"}

@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T19:03+00:00",
+ "generated": "2027-01-01T19:09+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -41,18 +41,12 @@
          "volume_db": -26.0
         }
        }
-      }
-     ]
-    },
-    {
-     "date": "2027-01-02",
-     "cap": 2,
-     "slots": [
+      },
       {
-       "local": "12:45",
-       "utc": "2027-01-02T12:45+00:00",
-       "window": "lunch",
+       "local": "21:00",
+       "utc": "2027-01-01T21:00+00:00",
        "id": "vci-n20270101-185244",
+       "window": "evening",
        "status": "assigned",
        "title": "GTA 6 : son 4x4 est couché sur le côté, il le redresse à la main",
        "package": {
@@ -80,6 +74,20 @@
          "volume_db": -26.0
         }
        }
+      }
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "cap": 2,
+     "slots": [
+      {
+       "local": "12:45",
+       "utc": "2027-01-02T12:45+00:00",
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
       },
       {
        "local": "20:15",
@@ -116,8 +124,8 @@
    ],
    "target": 28,
    "cap": 2,
-   "filled_today": 1,
-   "empty_next_days": 3
+   "filled_today": 2,
+   "empty_next_days": 4
   },
   "tiktok": {
    "days": [
@@ -128,8 +136,8 @@
       {
        "local": "21:05",
        "utc": "2027-01-01T21:05+00:00",
-       "window": "evening",
        "id": "vci-n20270101-185244",
+       "window": "evening",
        "status": "assigned",
        "title": "GTA 6 : son 4x4 est couché sur le côté, il le redresse à la main",
        "package": {
@@ -257,8 +265,8 @@
       {
        "local": "21:05",
        "utc": "2027-01-01T21:05+00:00",
-       "window": "evening",
        "id": "vci-n20270101-185244",
+       "window": "evening",
        "status": "assigned",
        "title": "GTA 6 : son 4x4 est couché sur le côté, il le redresse à la main",
        "package": {
