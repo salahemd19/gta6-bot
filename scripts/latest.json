@@ -1,0 +1,703 @@
+{
+ "queue_id": "n20270101-221446",
+ "videos": [
+  {
+   "series": "SECRET",
+   "title_fr": "GTA 6 : un OVNI détruit des voitures au laser, mais épargne Lucia",
+   "topic": "l'ovni qui tire sur les voitures venues vers Lucia, puis repart sans la toucher",
+   "claim": "VISIBLE ON SCREEN",
+   "category": "MAP & SECRET DISCOVERIES",
+   "facts": [],
+   "risk": {
+    "VCI-ac67d68608": {
+     "weapons": false,
+     "gunfire": false,
+     "blood": false,
+     "violence_on_person": false,
+     "sexual": false,
+     "explosion": true,
+     "fight_or_crime": true
+    }
+   },
+   "lines": [
+    {
+     "text": "Cet OVNI brûle les voitures au laser, mais il ne touche pas Lucia.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-ac67d68608",
+       "start": 35.3,
+       "focus_x": 0.45
+      },
+      {
+       "clip": "VCI-ac67d68608",
+       "start": 38.9,
+       "focus_x": 0.4
+      }
+     ],
+     "stamp": {
+      "text": "ET ELLE ?",
+      "color": "white"
+     }
+    },
+    {
+     "text": "Au départ, un policier lui dit qu'elle n'a rien à faire là.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-ac67d68608",
+       "start": 25.0,
+       "focus_x": 0.42
+      }
+     ]
+    },
+    {
+     "text": "Elle file dans les buissons. Bonne idée, ou piège ?",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-ac67d68608",
+       "start": 29.1,
+       "focus_x": 0.36
+      }
+     ]
+    },
+    {
+     "text": "Des phares approchent, et là, ça explose.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-ac67d68608",
+       "start": 32.4,
+       "focus_x": 0.38
+      }
+     ],
+     "stamp": {
+      "text": "ÇA EXPLOSE",
+      "color": "red"
+     }
+    },
+    {
+     "text": "Une voiture, puis une autre : cet OVNI ne rate pas grand-chose.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-ac67d68608",
+       "start": 41.3,
+       "focus_x": 0.48
+      }
+     ]
+    },
+    {
+     "text": "À sa place, toi, tu courrais loin. Elle, elle va vers la lumière.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-ac67d68608",
+       "start": 46.2,
+       "focus_x": 0.5
+      }
+     ],
+     "stamp": {
+      "text": "ELLE Y VA !",
+      "color": "yellow"
+     }
+    },
+    {
+     "text": "Le voilà juste au-dessus d'elle. Il tire, ou pas ?",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-ac67d68608",
+       "start": 50.1,
+       "focus_x": 0.38
+      }
+     ],
+     "stamp": {
+      "text": "IL TIRE OU PAS ?",
+      "color": "white"
+     }
+    },
+    {
+     "text": "Non. Il l'éclaire, puis il s'en va dans le noir.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-ac67d68608",
+       "start": 53.3,
+       "focus_x": 0.5
+      }
+     ],
+     "stamp": {
+      "text": "ÉPARGNÉE",
+      "color": "green"
+     }
+    },
+    {
+     "text": "Derrière elle, il ne reste qu'une carcasse en feu.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-ac67d68608",
+       "start": 57.0,
+       "focus_x": 0.46
+      }
+     ]
+    },
+    {
+     "text": "Toi, tu serais allé sous la lumière ?",
+     "basis": "question",
+     "shots": [
+      {
+       "clip": "VCI-ac67d68608",
+       "start": 43.6,
+       "focus_x": 0.55
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "series": "HISTOIRE",
+   "title_fr": "GTA 6 : le coffre-fort qu'il traîne derrière son pick-up retourne un SUV",
+   "topic": "le coffre-fort traîné par un pick-up qui fait décoller un SUV",
+   "claim": "VISIBLE ON SCREEN",
+   "category": "VIRAL MOMENTS & CHAOS",
+   "facts": [],
+   "risk": {
+    "VCI-c2a9a60d5d": {
+     "weapons": false,
+     "gunfire": false,
+     "blood": false,
+     "violence_on_person": false,
+     "sexual": false,
+     "explosion": false,
+     "fight_or_crime": true
+    }
+   },
+   "lines": [
+    {
+     "text": "Le coffre-fort qu'il traîne vient de faire décoller un SUV.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-c2a9a60d5d",
+       "start": 21.2,
+       "focus_x": 0.5
+      }
+     ],
+     "stamp": {
+      "text": "COFFRE CONTRE SUV",
+      "color": "red"
+     }
+    },
+    {
+     "text": "Sa mission : fuir avec ce coffre.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-c2a9a60d5d",
+       "start": 7.3,
+       "focus_x": 0.48
+      }
+     ],
+     "stamp": {
+      "text": "1. FUIR AVEC",
+      "color": "yellow"
+     }
+    },
+    {
+     "text": "Le problème, c'est qu'il se balance sur toute la route.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-c2a9a60d5d",
+       "start": 12.3,
+       "focus_x": 0.52
+      }
+     ]
+    },
+    {
+     "text": "Quelqu'un va forcément le prendre. Tu paries sur qui ?",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-c2a9a60d5d",
+       "start": 16.2,
+       "focus_x": 0.52
+      }
+     ],
+     "stamp": {
+      "text": "QUI VA LE PRENDRE ?",
+      "color": "white"
+     }
+    },
+    {
+     "text": "Perdu pour ce SUV blanc : le coffre lui passe dessous.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-c2a9a60d5d",
+       "start": 19.7,
+       "focus_x": 0.5
+      },
+      {
+       "clip": "VCI-c2a9a60d5d",
+       "start": 23.6,
+       "focus_x": 0.5
+      }
+     ]
+    },
+    {
+     "text": "Le coffre, lui, est toujours là, et toujours accroché.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-c2a9a60d5d",
+       "start": 25.2,
+       "focus_x": 0.56
+      }
+     ],
+     "stamp": {
+      "text": "TOUJOURS ACCROCHÉ",
+      "color": "green"
+     }
+    },
+    {
+     "text": "Et maintenant, il faut encore le livrer.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-c2a9a60d5d",
+       "start": 27.9,
+       "focus_x": 0.55
+      }
+     ]
+    },
+    {
+     "text": "Toi, tu aurais ralenti, ou pas ?",
+     "basis": "question",
+     "shots": [
+      {
+       "clip": "VCI-c2a9a60d5d",
+       "start": 9.8,
+       "focus_x": 0.55
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "series": "HISTOIRE",
+   "title_fr": "GTA 6 : éjecté de sa moto, il se relève et cherche une voiture au téléphone",
+   "topic": "la chute à moto, puis l'appli Scooter Bros pour choisir une voiture",
+   "claim": "VISIBLE ON SCREEN",
+   "category": "VIRAL MOMENTS & CHAOS",
+   "facts": [],
+   "risk": {
+    "VCI-9f20448318": {
+     "weapons": false,
+     "gunfire": false,
+     "blood": false,
+     "violence_on_person": true,
+     "sexual": false,
+     "explosion": false,
+     "fight_or_crime": false
+    }
+   },
+   "lines": [
+    {
+     "text": "Éjecté de sa moto, il se relève et cherche une voiture au téléphone.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-9f20448318",
+       "start": 13.8,
+       "focus_x": 0.45
+      },
+      {
+       "clip": "VCI-9f20448318",
+       "start": 20.9,
+       "focus_x": 0.5
+      }
+     ],
+     "stamp": {
+      "text": "ÉJECTÉ, ET APRÈS ?",
+      "color": "white"
+     }
+    },
+    {
+     "text": "Avant ça, il jouait à se faufiler dans le trafic.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-9f20448318",
+       "start": 2.5,
+       "focus_x": 0.5
+      }
+     ]
+    },
+    {
+     "text": "Une voiture grise, un choc, et le pari est perdu.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-9f20448318",
+       "start": 9.9,
+       "focus_x": 0.4
+      }
+     ],
+     "stamp": {
+      "text": "PERDU",
+      "color": "red"
+     }
+    },
+    {
+     "text": "Il vole plus loin que sa moto. Il se relève ?",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-9f20448318",
+       "start": 12.0,
+       "focus_x": 0.6
+      },
+      {
+       "clip": "VCI-9f20448318",
+       "start": 15.9,
+       "focus_x": 0.5
+      }
+     ],
+     "stamp": {
+      "text": "IL SE RELÈVE ?",
+      "color": "white"
+     }
+    },
+    {
+     "text": "Eh bien oui. Debout, avec un van juste derrière lui.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-9f20448318",
+       "start": 17.5,
+       "focus_x": 0.48
+      }
+     ],
+     "stamp": {
+      "text": "DEBOUT !",
+      "color": "green"
+     }
+    },
+    {
+     "text": "Mais il ouvre Scooter Bros, et sa liste de voitures est là.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-9f20448318",
+       "start": 23.7,
+       "focus_x": 0.46
+      }
+     ],
+     "stamp": {
+      "text": "SCOOTER BROS",
+      "color": "yellow"
+     }
+    },
+    {
+     "text": "Plus de moto, mais encore l'embarras du choix.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-9f20448318",
+       "start": 27.0,
+       "focus_x": 0.46
+      }
+     ]
+    },
+    {
+     "text": "Toi, après ça, tu reprends une moto ou une voiture ?",
+     "basis": "question",
+     "shots": [
+      {
+       "clip": "VCI-9f20448318",
+       "start": 6.2,
+       "focus_x": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "series": "HISTOIRE",
+   "title_fr": "GTA 6 : il sort d'un carambolage, puis son 4x4 se retourne sur un pont",
+   "topic": "le 4x4 vert qui survit au carambolage et finit sur le flanc sur un pont",
+   "claim": "VISIBLE ON SCREEN",
+   "category": "VIRAL MOMENTS & CHAOS",
+   "facts": [],
+   "risk": {
+    "VCI-08b21ddfcd": {
+     "weapons": false,
+     "gunfire": false,
+     "blood": false,
+     "violence_on_person": false,
+     "sexual": false,
+     "explosion": true,
+     "fight_or_crime": false
+    }
+   },
+   "lines": [
+    {
+     "text": "Il sort d'un carambolage, et il se retourne juste après, sur un pont.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-08b21ddfcd",
+       "start": 30.8,
+       "focus_x": 0.48
+      },
+      {
+       "clip": "VCI-08b21ddfcd",
+       "start": 23.3,
+       "focus_x": 0.47
+      }
+     ],
+     "stamp": {
+      "text": "PAS SON JOUR",
+      "color": "red"
+     }
+    },
+    {
+     "text": "Au début, son quatre-quatre est coincé sur la glissière.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-08b21ddfcd",
+       "start": 3.4,
+       "focus_x": 0.5
+      }
+     ],
+     "caption": "Au début, son 4x4 est coincé sur la glissière."
+    },
+    {
+     "text": "Derrière, ça s'empile : un taxi, des voitures, un camion.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-08b21ddfcd",
+       "start": 15.9,
+       "focus_x": 0.52
+      }
+     ],
+     "stamp": {
+      "text": "TOUT LE MONDE Y PASSE",
+      "color": "yellow"
+     }
+    },
+    {
+     "text": "Et là, ça prend feu. Tu restes, ou tu files ?",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-08b21ddfcd",
+       "start": 19.9,
+       "focus_x": 0.52
+      }
+     ],
+     "stamp": {
+      "text": "TU RESTES ?",
+      "color": "white"
+     }
+    },
+    {
+     "text": "Lui, il repart, avec l'avant en miettes. Le pire est passé, non ?",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-08b21ddfcd",
+       "start": 25.6,
+       "focus_x": 0.48
+      }
+     ]
+    },
+    {
+     "text": "Non. Sur le pont, le quatre-quatre bascule sur le côté.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-08b21ddfcd",
+       "start": 33.0,
+       "focus_x": 0.52
+      }
+     ],
+     "caption": "Non. Sur le pont, le 4x4 bascule sur le côté."
+    },
+    {
+     "text": "Et il finit contre la rambarde, juste au-dessus de l'eau.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-08b21ddfcd",
+       "start": 36.0,
+       "focus_x": 0.5
+      }
+     ],
+     "stamp": {
+      "text": "AU BORD DE L'EAU",
+      "color": "red"
+     }
+    },
+    {
+     "text": "Un camion de pompiers est là. Pour la voiture, c'est trop tard.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-08b21ddfcd",
+       "start": 40.0,
+       "focus_x": 0.56
+      }
+     ]
+    },
+    {
+     "text": "Toi, tu serais reparti avec cette épave ?",
+     "basis": "question",
+     "shots": [
+      {
+       "clip": "VCI-08b21ddfcd",
+       "start": 43.4,
+       "focus_x": 0.55
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "series": "HISTOIRE",
+   "title_fr": "GTA 6 : il lit un SMS au volant et finit sur un tas de gravier",
+   "topic": "le SMS lu en conduisant qui envoie la voiture dans un chantier",
+   "claim": "VISIBLE ON SCREEN",
+   "category": "LEONIDA LIFE & DETAILS",
+   "facts": [],
+   "risk": {
+    "VCI-b33ac45ae5": {
+     "weapons": false,
+     "gunfire": false,
+     "blood": false,
+     "violence_on_person": false,
+     "sexual": false,
+     "explosion": false,
+     "fight_or_crime": false
+    }
+   },
+   "lines": [
+    {
+     "text": "Il lit un SMS au volant, et sa voiture finit sur le gravier.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-b33ac45ae5",
+       "start": 3.1,
+       "focus_x": 0.62
+      },
+      {
+       "clip": "VCI-b33ac45ae5",
+       "start": 8.4,
+       "focus_x": 0.5
+      }
+     ],
+     "stamp": {
+      "text": "UN SMS AU VOLANT",
+      "color": "red"
+     }
+    },
+    {
+     "text": "Juste avant, tout va bien : la route est droite.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-b33ac45ae5",
+       "start": 0.1,
+       "focus_x": 0.5
+      }
+     ]
+    },
+    {
+     "text": "Un coup d'œil à l'écran, et c'est déjà trop tard.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-b33ac45ae5",
+       "start": 5.0,
+       "focus_x": 0.5
+      }
+     ],
+     "stamp": {
+      "text": "TROP TARD",
+      "color": "red"
+     }
+    },
+    {
+     "text": "Elle grimpe sur le tas. Tonneau, ou pas ?",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-b33ac45ae5",
+       "start": 10.2,
+       "focus_x": 0.5
+      }
+     ],
+     "stamp": {
+      "text": "TONNEAU OU PAS ?",
+      "color": "white"
+     }
+    },
+    {
+     "text": "Même pas. Elle redescend sur ses roues, près d'un ouvrier.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-b33ac45ae5",
+       "start": 13.3,
+       "focus_x": 0.42
+      }
+     ],
+     "stamp": {
+      "text": "SUR SES ROUES",
+      "color": "green"
+     }
+    },
+    {
+     "text": "Et il repart, comme si le chantier n'existait pas.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-b33ac45ae5",
+       "start": 17.0,
+       "focus_x": 0.48
+      }
+     ]
+    },
+    {
+     "text": "Verdict : le message pouvait attendre, la route non.",
+     "basis": "frames",
+     "shots": [
+      {
+       "clip": "VCI-b33ac45ae5",
+       "start": 19.6,
+       "focus_x": 0.5
+      }
+     ]
+    },
+    {
+     "text": "Toi, tu lis tes messages en roulant ?",
+     "basis": "question",
+     "shots": [
+      {
+       "clip": "VCI-b33ac45ae5",
+       "start": 22.0,
+       "focus_x": 0.5
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
