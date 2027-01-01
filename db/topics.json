@@ -1,29 +1,38 @@
 {
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 1,
-  "previous_24h": 7,
-  "news_24h": 10,
+  "last_24h": 2,
+  "previous_24h": 2,
+  "news_24h": 12,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
     "url": "https://kick.com/f8taljay/clips/clip_01M8C286HFJG889Z9208RYTVDF"
+   },
+   {
+    "title": "secret meeting pt2",
+    "url": "https://www.twitch.tv/kruzadar/clip/ImportantAssiduousCobblerPrimeMe-6AUSVJ3cqsYmzIUW"
    }
   ],
-  "trend": 0.25
+  "trend": 1.0
  },
  "races": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 0,
+  "last_24h": 1,
   "previous_24h": 1,
   "news_24h": 4,
-  "examples": [],
-  "trend": 0.5
+  "examples": [
+   {
+    "title": "🔥GTA 6  |Primer Stream del Año | Robos , Carreras Exploración a tope 🤔 | DIA 16| CAPITULO 3| 💣",
+    "url": "https://kick.com/valcaanz"
+   }
+  ],
+  "trend": 1.0
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
-  "last_24h": 3,
-  "previous_24h": 5,
+  "last_24h": 4,
+  "previous_24h": 6,
   "news_24h": 2,
   "examples": [
    {
@@ -31,21 +40,25 @@
     "url": "https://www.twitch.tv/virtuose_off/clip/EasyAdorableButterWoofer-tTDrFSz3Tt9qUzZZ"
    },
    {
-    "title": "superbes voitures",
-    "url": "https://www.twitch.tv/altair/clip/YummyPiercingBeanFunRun-6VKEGm-fRlu46BTf"
+    "title": "Failboat expresses his wisdom",
+    "url": "https://www.twitch.tv/failboat/clip/PricklySmilingTigerPrimeMe-TvVYfnQmEc7CRAS6"
    },
    {
     "title": "elle est comment la voiture ?",
     "url": "https://www.twitch.tv/virtuose_off/clip/EasyAdorableButterWoofer-tTDrFSz3Tt9qUzZZ"
+   },
+   {
+    "title": "Jynxzi boat trip",
+    "url": "https://www.twitch.tv/jynxzi/clip/HotSaltyCroquetteDBstyle-BPvvKB6KWmqQUTQl"
    }
   ],
-  "trend": 0.67
+  "trend": 0.71
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
   "last_24h": 2,
-  "previous_24h": 5,
-  "news_24h": 2,
+  "previous_24h": 2,
+  "news_24h": 0,
   "examples": [
    {
     "title": "can in the face",
@@ -56,21 +69,17 @@
     "url": "https://www.twitch.tv/vei/clip/IronicWiseCurlewThisIsSparta-GBdDIqW8LBj_Wc7v"
    }
   ],
-  "trend": 0.5
+  "trend": 1.0
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 10,
-  "previous_24h": 22,
+  "last_24h": 14,
+  "previous_24h": 21,
   "news_24h": 0,
   "examples": [
    {
     "title": "These crash cams are funny",
     "url": "https://kick.com/levelup-ruben/clips/clip_01M8C2Q4CWYQPMQJ4ZW2ZHPP2R"
-   },
-   {
-    "title": "Fork ahahaha",
-    "url": "https://www.twitch.tv/lossayyy/clip/PoliteTenuousHerbsM4xHeh-cXzSTay8EToG2LJ6"
    },
    {
     "title": "lol l",
@@ -83,52 +92,52 @@
    {
     "title": "KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK",
     "url": "https://www.twitch.tv/moonkaselive/clip/SwissOpenUdonPraiseIt-9SEjgSipDlmC5OWZ"
+   },
+   {
+    "title": "Ils ont pas apprécié que je fume a côté d'eux je crois 😂 (by nabilhdz007)",
+    "url": "https://www.twitch.tv/nabilhdz007/clip/CharmingSucculentChoughLeeroyJenkins-n2LJhkwFq23XZ68Q"
    }
   ],
-  "trend": 0.48
+  "trend": 0.68
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
   "last_24h": 9,
-  "previous_24h": 11,
+  "previous_24h": 10,
   "news_24h": 2,
   "examples": [
    {
-    "title": "crazy npc drivers",
-    "url": "https://www.twitch.tv/jaybroski/clip/BadRelentlessSharkFreakinStinkin-8Unf5A5LT_y15EcX"
-   },
-   {
     "title": "In the POOL 🥹😱",
     "url": "https://www.twitch.tv/nolzwanted/clip/GeniusFunFiddleheadsAliens-f6yJrFQ6Giv3B_sT"
-   },
-   {
-    "title": "Kiss my... 😱",
-    "url": "https://www.twitch.tv/williamwoodlesquelette1/clip/OutstandingRefinedCoyotePunchTrees-9qFT78teEyuH6w0f"
    },
    {
     "title": "rage bait",
     "url": "https://www.twitch.tv/mel2solid/clip/OilyEnticingZucchini4Head-oM9rb6LBSbDrxHOg"
    },
    {
+    "title": "valid reaction",
+    "url": "https://www.twitch.tv/darkviperau/clip/AnimatedCrackyDuckMingLee-5COCKaSUOrbdhvPY"
+   },
+   {
     "title": "GTA VI, HORROR, FORTNITE WITH EL SATOSHI - REACTING, JUST CHATTING",
     "url": "https://kick.com/allinalliance"
+   },
+   {
+    "title": "😱 تختيم قراند 6 من الصفر 🔥 | أول تجربة للقصة  - Arab boi playing GTA 6 🦊",
+    "url": "https://kick.com/blazewilde"
    }
   ],
-  "trend": 0.83
+  "trend": 0.91
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 5,
-  "previous_24h": 7,
-  "news_24h": 1,
+  "last_24h": 4,
+  "previous_24h": 6,
+  "news_24h": 3,
   "examples": [
    {
     "title": "los NPC de GTA 6 te tienden trampas. ",
     "url": "https://kick.com/rdjohanx/clips/clip_01M8C2APVZW9E7ABRK4PD819X3"
-   },
-   {
-    "title": "crazy npc drivers",
-    "url": "https://www.twitch.tv/jaybroski/clip/BadRelentlessSharkFreakinStinkin-8Unf5A5LT_y15EcX"
    },
    {
     "title": "weird sound",
@@ -143,12 +152,12 @@
     "url": "https://www.twitch.tv/sashagrey/clip/InquisitiveFitAlpacaKappaRoss-h4-P76SSsnQs_HtG"
    }
   ],
-  "trend": 0.75
+  "trend": 0.71
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 5,
-  "previous_24h": 8,
+  "last_24h": 4,
+  "previous_24h": 9,
   "news_24h": 4,
   "examples": [
    {
@@ -156,28 +165,24 @@
     "url": "https://www.twitch.tv/erobb221/clip/RespectfulDiligentThymeDeIlluminati-BsqYMrAhw6nNJLLD"
    },
    {
-    "title": "🔞[FR] 🌴🦩GTA VI🦩🌴 // 🎬 Histoire terminée - 84/100% - 152h // Braquage de Fourgon ou chasse ou braquage de bijouterie? // !cmds",
-    "url": "https://www.twitch.tv/skitstv/clip/PrettiestThoughtfulPartridgeSmoocherZ-nROfb_95xPAihVkk"
+    "title": "RUNAWAY WITH ME INTO THE NEW YEAR!【GTAVI】!discord !tips !merch !links !clip !bark",
+    "url": "https://www.twitch.tv/cerseasoulstorm/clip/TawdryMiniatureLouseBabyRage-qxkur8DAH8lhb5uh"
    },
    {
-    "title": "🔞[FR] 🌴🦩GTA VI🦩🌴 // 🎬 Histoire terminée - 84/100% - 152h // Braquage de Fourgon ou chasse ou braquage de bijouterie? // !cmds",
-    "url": "https://www.twitch.tv/skitstv/clip/CrazyNicePeanutWow-guuwxpCbRlUr4WVY"
-   },
-   {
-    "title": "Melstroy provided money for a Dice test.",
-    "url": "https://kick.com/dimarikpensioner"
+    "title": "New Year's Eve and the Cartel Heist",
+    "url": "https://www.twitch.tv/fliggity/clip/SmilingImpossibleSardineTakeNRG-svzDRT_aGuf4iMgi"
    },
    {
     "title": "emoneyTakingNotes",
     "url": "https://www.twitch.tv/erobb221/clip/RespectfulDiligentThymeDeIlluminati-BsqYMrAhw6nNJLLD"
    }
   ],
-  "trend": 0.67
+  "trend": 0.5
  },
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 2,
-  "previous_24h": 16,
+  "last_24h": 5,
+  "previous_24h": 13,
   "news_24h": 1,
   "examples": [
    {
@@ -187,9 +192,21 @@
    {
     "title": "explosion",
     "url": "https://www.twitch.tv/caseoh_/clip/ArborealAmericanBaconFailFish-5SSP7oB3O0M9NxNe"
+   },
+   {
+    "title": "GTA 6 is unreal 💀",
+    "url": "https://www.twitch.tv/whatifjulia/clip/SeductiveAnimatedGuanacoPicoMause-4j3jfLnAqlH8sDdw"
+   },
+   {
+    "title": "🍋 new years eve celebration + gta chaos",
+    "url": "https://www.twitch.tv/zestybestie/clip/InnocentModernCattleFloof-mbEC4rEeC8Ed4nBp"
+   },
+   {
+    "title": "explosion",
+    "url": "https://www.twitch.tv/caseoh_/clip/ArborealAmericanBaconFailFish-5SSP7oB3O0M9NxNe"
    }
   ],
-  "trend": 0.18
+  "trend": 0.43
  },
  "english_vehicles": {
   "pillar": "RACING & VEHICLES",
@@ -201,16 +218,20 @@
  },
  "english_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
-  "last_24h": 1,
-  "previous_24h": 7,
-  "news_24h": 5,
+  "last_24h": 2,
+  "previous_24h": 2,
+  "news_24h": 7,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
     "url": "https://kick.com/f8taljay/clips/clip_01M8C286HFJG889Z9208RYTVDF"
+   },
+   {
+    "title": "secret meeting pt2",
+    "url": "https://www.twitch.tv/kruzadar/clip/ImportantAssiduousCobblerPrimeMe-6AUSVJ3cqsYmzIUW"
    }
   ],
-  "trend": 0.25
+  "trend": 1.0
  },
  "english_life": {
   "pillar": "LEONIDA LIFE & DETAILS",
