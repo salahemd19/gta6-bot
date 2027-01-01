@@ -1,15 +1,15 @@
-# VICECITY INTEL — Weekly report (2026-12-31)
+# VICECITY INTEL — Weekly report (2027-01-01)
 
 ## Youtube
 - Videos published in the last 7 days with data: 26
-- Median 24 h views: 51 (n=24)
+- Median 24 h views: 61 (n=23)
 - Most viewed: GTA 6 : ce chien en jet-ski te rapporte 1 218 $ (994)
 - Not collected: completion, rewatches
 
 ## Tiktok
 - Videos published in the last 7 days with data: 22
 - Median 24 h views: 738 (n=19)
-- Most viewed: GTA 6 : à moto, il s'envole d'un pont levé et retombe sur ses roues 🎥... (923)
+- Most viewed: GTA 6 Gameplay FR – Une berline part en tonneau sur l'autoroute [60FP... (1100)
 - Not collected: impressions, avg_watch_s, retention, completion, rewatches, followers_gained, followers
 
 ## Instagram
