@@ -307,6 +307,8 @@ def mark(item_id, platform, state, url=None, error=None, at=None, by_owner=False
         raise SystemExit(f"unknown item {item_id}")
     if state in DONE:
         why = gate(i, platform if state == "scheduled" else None)  # a confirmed fact is always recorded
+        if state == "posted":  # a hold stops a publication; it cannot undo one that is already public
+            why = [w for w in why if not w.startswith("manual hold")]
         if kind(i.get(platform)) == "review":
             why.append("not approved yet")
         if why:
