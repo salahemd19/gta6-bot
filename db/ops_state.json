@@ -2,10 +2,10 @@
  "jobs": {
   "approvals": {
    "failures": 0,
-   "last_ok": "2027-01-01T22:12:26+00:00",
+   "last_ok": "2027-01-01T23:47:36+00:00",
    "result": "no new decision",
    "error": null,
-   "last_try": "2027-01-01T22:12:24+00:00"
+   "last_try": "2027-01-01T23:47:34+00:00"
   },
   "produce": {
    "failures": 0,
@@ -16,59 +16,59 @@
   },
   "calendar": {
    "failures": 0,
-   "last_ok": "2027-01-01T22:16:11+00:00",
+   "last_ok": "2027-01-01T23:49:55+00:00",
    "result": "youtube 2/2 today | tiktok 1/4 today | instagram 2/4 today",
    "error": null,
-   "last_try": "2027-01-01T22:16:11+00:00"
+   "last_try": "2027-01-01T23:49:55+00:00"
   },
   "analytics_collect": {
    "failures": 0,
-   "last_ok": "2027-01-01T22:16:15+00:00",
-   "result": "48 YouTube readings; 73 new retention readings",
+   "last_ok": "2027-01-01T23:49:58+00:00",
+   "result": "47 YouTube readings; 74 new retention readings",
    "error": null,
-   "last_try": "2027-01-01T22:16:12+00:00"
+   "last_try": "2027-01-01T23:49:55+00:00"
   },
   "analytics_report": {
    "failures": 0,
-   "last_ok": "2027-01-01T11:01:20+00:00",
-   "result": "youtube: 211 videos, 90 with 24 h; tiktok: 80 videos, 31 with 24 h; instagram: 37 videos, 12 with 24 h",
+   "last_ok": "2027-01-01T23:50:02+00:00",
+   "result": "youtube: 214 videos, 92 with 24 h; tiktok: 81 videos, 34 with 24 h; instagram: 39 videos, 13 with 24 h",
    "error": null,
-   "last_try": "2027-01-01T11:01:19+00:00"
+   "last_try": "2027-01-01T23:50:02+00:00"
   },
   "reviews": {
    "failures": 0,
-   "last_ok": "2027-01-01T22:16:11+00:00",
+   "last_ok": "2027-01-01T23:49:55+00:00",
    "result": "no new verdict",
    "error": null,
-   "last_try": "2027-01-01T22:12:26+00:00"
+   "last_try": "2027-01-01T23:47:36+00:00"
   },
   "post_buffer": {
    "failures": 0,
-   "last_ok": "2027-01-01T22:16:12+00:00",
-   "result": "scheduled nothing; confirmed ['vci-n20270101-185244 tiktok reminder sent to the phone, waiting for the owner to publish', 'vci-n20270101-185244 instagram posted']",
+   "last_ok": "2027-01-01T23:49:55+00:00",
+   "result": "scheduled nothing; confirmed nothing",
    "error": null,
-   "last_try": "2027-01-01T22:16:11+00:00"
+   "last_try": "2027-01-01T23:49:55+00:00"
   },
   "verify_youtube": {
    "failures": 0,
-   "last_ok": "2027-01-01T22:16:12+00:00",
+   "last_ok": "2027-01-01T23:49:55+00:00",
    "result": "nothing to verify",
    "error": null,
-   "last_try": "2027-01-01T22:16:12+00:00"
+   "last_try": "2027-01-01T23:49:55+00:00"
   },
   "monitor": {
    "failures": 0,
-   "last_ok": "2027-01-01T22:16:20+00:00",
-   "result": "6 checks; alerts: none; unexpected state changes: 0",
+   "last_ok": "2027-01-01T23:51:36+00:00",
+   "result": "4 checks; alerts: none; unexpected state changes: 0",
    "error": null,
-   "last_try": "2027-01-01T22:16:18+00:00"
+   "last_try": "2027-01-01T23:51:35+00:00"
   },
   "music_trends": {
    "failures": 0,
-   "last_ok": "2026-12-31T23:35:00+00:00",
-   "result": "3992 songs tracked",
+   "last_ok": "2027-01-01T23:51:35+00:00",
+   "result": "4109 songs tracked",
    "error": null,
-   "last_try": "2026-12-31T23:33:26+00:00"
+   "last_try": "2027-01-01T23:50:02+00:00"
   },
   "daily": {
    "failures": 0,
@@ -79,59 +79,60 @@
   },
   "post_youtube": {
    "failures": 0,
-   "last_ok": "2027-01-01T22:16:11+00:00",
+   "last_ok": "2027-01-01T23:49:55+00:00",
    "result": "nothing to upload",
    "error": null,
-   "last_try": "2027-01-01T22:16:11+00:00"
+   "last_try": "2027-01-01T23:49:55+00:00"
   },
   "social_stats": {
    "failures": 0,
-   "last_ok": "2027-01-01T22:16:18+00:00",
-   "result": "TikTok: 35 readings, confirmed public: ['vci-n20270101-185244']",
+   "last_ok": "2027-01-01T23:50:02+00:00",
+   "result": "TikTok: 35 readings, confirmed public: none new; Buffer: 15 readings (15 Reels), Reels confirmed: ['vci-n20270101-034153']",
    "error": null,
-   "last_try": "2027-01-01T22:16:15+00:00"
+   "last_try": "2027-01-01T23:49:58+00:00"
   }
  },
  "workflows": {
   "radar.yml": {
    "name": "Discovery radar",
    "health": "ok",
-   "age_h": 1.8,
+   "age_h": 3.4,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/53195153792"
   },
   "engine.yml": {
    "name": "Ingest and analysis",
    "health": "ok",
-   "age_h": 1.0,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/53139566273"
+   "age_h": 2.6,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/53200853157"
   },
   "backup.yml": {
    "name": "Database backup",
    "health": "ok",
-   "age_h": 11.3,
+   "age_h": 12.9,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/53128552905"
   },
   "post.yml": {
    "name": "Publisher",
    "health": "ok",
-   "age_h": 1.9,
+   "age_h": 3.4,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/53194768594"
   },
   "telegram.yml": {
    "name": "Telegram approvals",
-   "health": "ok",
-   "age_h": 3.3,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/53184301828"
+   "health": "stale",
+   "age_h": 4.9,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/53184301828",
+   "recovered": "stale:53184301828"
   },
   "narrated.yml": {
    "name": "Narrated videos",
    "health": "ok",
-   "age_h": 0.1,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/53182933614"
+   "age_h": 1.7,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/53207405024"
   }
  },
  "alerts": [
   "Not confirmed public: vci-20261224-110013 on tiktok",
-  "Not confirmed public: vci-n20270101-034153 on instagram"
+  "Workflow Telegram approvals: stale"
  ]
 }
