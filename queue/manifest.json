@@ -8647,5 +8647,108 @@
   "instagram_tries": 1,
   "tiktok_url": "https://www.tiktok.com/@vicecity_intel1/video/7725577723237748001",
   "hold": "raw clips stopped on all platforms (owner, 31 Dec)"
+ },
+ {
+  "id": "vci-n20270101-034153",
+  "type": "narrated",
+  "created": "2027-01-01T03:41:53+00:00",
+  "title": "GTA 6 : sa voiture rose finit sur le toit, elle repart avec celle de la police",
+  "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-n20270101-034153_youtube.mp4",
+  "video_url_tiktok": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-n20270101-034153_tiktok.mp4",
+  "sheet_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-n20270101-034153_youtube_sheet.jpg",
+  "youtube_description": "Elle perd sa voiture rose, alors elle repart avec celle de la police. Au début, rien de grave : elle suit son GPS.\n\nGameplay : xo_trixy sur Twitch – https://www.twitch.tv/xo_trixy/clip/MushySnappyBibimbapKreygasm-GETcSmzyfJX1W8vK\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
+  "tiktok_caption": "GTA 6 : sa voiture rose finit sur le toit, elle repart avec celle de la police\n🎥 xo_trixy\n#GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+  "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   }
+  },
+  "sources": [
+   {
+    "content_id": "VCI-4216372076",
+    "creator": "xo_trixy",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/xo_trixy/clip/MushySnappyBibimbapKreygasm-GETcSmzyfJX1W8vK",
+    "rights": "credited_third_party",
+    "start": 10.2,
+    "end": 11.93,
+    "at": 0.0,
+    "len": 1.73,
+    "height": 1080,
+    "dhash": "aadaeeedd094c686",
+    "rank": null
+   }
+  ],
+  "streamer": "xo_trixy",
+  "rights": "credited_third_party",
+  "authenticity": "verified_by_review",
+  "category": "VIRAL MOMENTS & CHAOS",
+  "series": "HISTOIRE",
+  "template": "narrated",
+  "hook": "Elle perd sa voiture rose, alors elle repart avec celle de la police.",
+  "duration_s": 27.415,
+  "score": 0,
+  "render_seconds": 564,
+  "slot": "2027-01-01T03:41:53+00:00",
+  "youtube": "pending",
+  "tiktok": "skipped: blocked by automatic QC (HIGH_RISK: arme visible, violence contre une personne, bagarre, vol ou police)",
+  "instagram": "pending",
+  "approved_by": "automatic QC 2027-01-01T03:51:21+00:00",
+  "edits": {
+   "narrated": true,
+   "layouts": [
+    "close",
+    "tall",
+    "tall",
+    "tall",
+    "tall",
+    "close",
+    "tall",
+    "tall",
+    "inner",
+    "close",
+    "tall",
+    "tall"
+   ]
+  },
+  "issue": 123,
+  "slot_youtube": "2027-01-01T12:45+00:00",
+  "slot_instagram": "2027-01-01T12:45+00:00"
  }
 ]

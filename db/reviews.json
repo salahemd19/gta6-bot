@@ -10337,7 +10337,7 @@
   "impact_s": 9.0,
   "title_fr": "Une voiture rose se retourne près d'un camion",
   "risk": {
-   "weapons": false,
+   "weapons": true,
    "gunfire": false,
    "blood": false,
    "violence_on_person": true,

@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T03:20+00:00",
+ "generated": "2027-01-01T03:51+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -13,9 +13,34 @@
        "local": "12:45",
        "utc": "2027-01-01T12:45+00:00",
        "window": "lunch",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-n20270101-034153",
+       "status": "assigned",
+       "title": "GTA 6 : sa voiture rose finit sur le toit, elle repart avec celle de la police",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-n20270101-034153_youtube.mp4",
+        "title": "GTA 6 : sa voiture rose finit sur le toit, elle repart avec celle de la police",
+        "description": "Elle perd sa voiture rose, alors elle repart avec celle de la police. Au début, rien de grave : elle suit son GPS.\n\nGameplay : xo_trixy sur Twitch – https://www.twitch.tv/xo_trixy/clip/MushySnappyBibimbapKreygasm-GETcSmzyfJX1W8vK\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
+        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-heist",
+         "title": "VCI Heist",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -26.0
+        }
+       }
       },
       {
        "local": "20:15",
@@ -74,8 +99,8 @@
    ],
    "target": 28,
    "cap": 2,
-   "filled_today": 0,
-   "empty_next_days": 6
+   "filled_today": 1,
+   "empty_next_days": 5
   },
   "tiktok": {
    "days": [
@@ -209,9 +234,32 @@
        "local": "12:45",
        "utc": "2027-01-01T12:45+00:00",
        "window": "lunch",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-n20270101-034153",
+       "status": "assigned",
+       "title": "GTA 6 : sa voiture rose finit sur le toit, elle repart avec celle de la police",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-n20270101-034153_youtube.mp4",
+        "caption": "GTA 6 : sa voiture rose finit sur le toit, elle repart avec celle de la police\n🎥 xo_trixy\n#GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-heist",
+         "title": "VCI Heist",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -26.0
+        }
+       }
       },
       {
        "local": "16:30",
@@ -318,8 +366,8 @@
    ],
    "target": 28,
    "cap": 4,
-   "filled_today": 0,
-   "empty_next_days": 12
+   "filled_today": 1,
+   "empty_next_days": 11
   }
  },
  "blocked": [

@@ -6816,5 +6816,85 @@
     "volume_db": -26.0
    }
   }
+ },
+ {
+  "id": "vci-n20270101-034153",
+  "created": "2027-01-01T03:41:53+00:00",
+  "template": "narrated",
+  "format": "narrated",
+  "category": "VIRAL MOMENTS & CHAOS",
+  "duration_s": 27.415,
+  "hook": "Elle perd sa voiture rose, alors elle repart avec celle de la police.",
+  "sources": [
+   {
+    "content_id": "VCI-4216372076",
+    "creator": "xo_trixy",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/xo_trixy/clip/MushySnappyBibimbapKreygasm-GETcSmzyfJX1W8vK",
+    "rights": "credited_third_party",
+    "start": 10.2,
+    "end": 11.93,
+    "at": 0.0,
+    "len": 1.73,
+    "height": 1080,
+    "dhash": "aadaeeedd094c686",
+    "rank": null
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 564,
+  "qc": {
+   "youtube": "warn",
+   "tiktok": "blocked"
+  },
+  "copy": {
+   "youtube": {
+    "title": "GTA 6 : sa voiture rose finit sur le toit, elle repart avec celle de la police",
+    "description": "Elle perd sa voiture rose, alors elle repart avec celle de la police. Au début, rien de grave : elle suit son GPS.\n\nGameplay : xo_trixy sur Twitch – https://www.twitch.tv/xo_trixy/clip/MushySnappyBibimbapKreygasm-GETcSmzyfJX1W8vK\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts"
+   },
+   "tiktok": {
+    "caption": "GTA 6 : sa voiture rose finit sur le toit, elle repart avec celle de la police\n🎥 xo_trixy\n#GTA6 #GTA6FR #GTA6Gameplay #pourtoi"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   }
+  }
  }
 ]
