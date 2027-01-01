@@ -8728,7 +8728,7 @@
   "slot": "2027-01-01T03:41:53+00:00",
   "youtube": "pending",
   "tiktok": "skipped: blocked by automatic QC (HIGH_RISK: arme visible, violence contre une personne, bagarre, vol ou police)",
-  "instagram": "pending",
+  "instagram": "scheduled 2027-01-01T12:45+00:00",
   "approved_by": "automatic QC 2027-01-01T03:51:21+00:00",
   "edits": {
    "narrated": true,
@@ -8749,6 +8749,7 @@
   },
   "issue": 123,
   "slot_youtube": "2027-01-01T12:45+00:00",
-  "slot_instagram": "2027-01-01T12:45+00:00"
+  "slot_instagram": "2027-01-01T12:45+00:00",
+  "instagram_buffer_id": "6b3764795871fb99d54f4f9c"
  }
 ]

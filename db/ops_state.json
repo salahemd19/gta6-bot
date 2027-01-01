@@ -2,31 +2,31 @@
  "jobs": {
   "approvals": {
    "failures": 0,
-   "last_ok": "2027-01-01T03:18:27+00:00",
+   "last_ok": "2027-01-01T08:29:04+00:00",
    "result": "no new decision",
    "error": null,
-   "last_try": "2027-01-01T03:18:26+00:00"
+   "last_try": "2027-01-01T08:29:02+00:00"
   },
   "produce": {
    "failures": 0,
-   "last_ok": "2027-01-01T00:48:52+00:00",
+   "last_ok": "2027-01-01T08:31:58+00:00",
    "result": "automatic approval: the daily job makes the videos (ops.yml daily cron)",
    "error": null,
-   "last_try": "2027-01-01T00:48:52+00:00"
+   "last_try": "2027-01-01T08:31:58+00:00"
   },
   "calendar": {
    "failures": 0,
-   "last_ok": "2027-01-01T03:20:46+00:00",
-   "result": "youtube 0/2 today | tiktok 0/4 today | instagram 0/4 today",
+   "last_ok": "2027-01-01T08:31:52+00:00",
+   "result": "youtube 1/2 today | tiktok 0/4 today | instagram 1/4 today",
    "error": null,
-   "last_try": "2027-01-01T03:20:46+00:00"
+   "last_try": "2027-01-01T08:31:52+00:00"
   },
   "analytics_collect": {
    "failures": 0,
-   "last_ok": "2027-01-01T03:20:49+00:00",
+   "last_ok": "2027-01-01T08:31:56+00:00",
    "result": "47 YouTube readings; 68 new retention readings",
    "error": null,
-   "last_try": "2027-01-01T03:20:46+00:00"
+   "last_try": "2027-01-01T08:31:53+00:00"
   },
   "analytics_report": {
    "failures": 0,
@@ -37,31 +37,31 @@
   },
   "reviews": {
    "failures": 0,
-   "last_ok": "2027-01-01T03:20:46+00:00",
+   "last_ok": "2027-01-01T08:31:52+00:00",
    "result": "24 verdicts recorded, 0 refused",
    "error": null,
-   "last_try": "2027-01-01T03:18:27+00:00"
+   "last_try": "2027-01-01T08:29:04+00:00"
   },
   "post_buffer": {
    "failures": 0,
-   "last_ok": "2027-01-01T03:20:46+00:00",
-   "result": "scheduled nothing; confirmed nothing",
+   "last_ok": "2027-01-01T08:31:53+00:00",
+   "result": "scheduled ['vci-n20270101-034153 instagram']; confirmed nothing",
    "error": null,
-   "last_try": "2027-01-01T03:20:46+00:00"
+   "last_try": "2027-01-01T08:31:52+00:00"
   },
   "verify_youtube": {
    "failures": 0,
-   "last_ok": "2027-01-01T03:20:46+00:00",
+   "last_ok": "2027-01-01T08:31:53+00:00",
    "result": "0 confirmed public; still not public after 2 h: vci-20261231-132300",
    "error": null,
-   "last_try": "2027-01-01T03:20:46+00:00"
+   "last_try": "2027-01-01T08:31:53+00:00"
   },
   "monitor": {
    "failures": 0,
-   "last_ok": "2027-01-01T03:20:52+00:00",
+   "last_ok": "2027-01-01T08:31:58+00:00",
    "result": "0 checks; alerts: none; unexpected state changes: 0",
    "error": null,
-   "last_try": "2027-01-01T03:20:52+00:00"
+   "last_try": "2027-01-01T08:31:58+00:00"
   },
   "music_trends": {
    "failures": 0,
@@ -78,56 +78,56 @@
    "last_try": "2027-01-01T07:36:05+00:00"
   },
   "post_youtube": {
-   "failures": 4,
+   "failures": 5,
    "last_ok": "2026-12-31T18:56:03+00:00",
    "result": "failed",
    "error": "not public 45 min after the slot: ['vci-20261231-132300']; no further uploads until this is solved",
-   "last_try": "2027-01-01T03:20:46+00:00"
+   "last_try": "2027-01-01T08:31:52+00:00"
   },
   "social_stats": {
    "failures": 0,
-   "last_ok": "2027-01-01T03:20:52+00:00",
+   "last_ok": "2027-01-01T08:31:58+00:00",
    "result": "TikTok: 36 readings, confirmed public: none new",
    "error": null,
-   "last_try": "2027-01-01T03:20:49+00:00"
+   "last_try": "2027-01-01T08:31:56+00:00"
   }
  },
  "workflows": {
   "radar.yml": {
    "name": "Discovery radar",
-   "health": "ok",
-   "age_h": 4.4,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/53080744675"
+   "health": "stale",
+   "age_h": 5.3,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/53080744675",
+   "recovered": "stale:53080744675"
   },
   "engine.yml": {
    "name": "Ingest and analysis",
    "health": "ok",
-   "age_h": 5.0,
+   "age_h": 5.9,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/53077077038"
   },
   "backup.yml": {
    "name": "Database backup",
    "health": "ok",
-   "age_h": 20.9,
+   "age_h": 21.9,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/52949799394"
   },
   "post.yml": {
    "name": "Publisher",
    "health": "ok",
-   "age_h": 3.6,
+   "age_h": 4.6,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/53085336691"
   },
   "telegram.yml": {
    "name": "Telegram approvals",
-   "health": "stale",
-   "age_h": 4.3,
-   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/53081319398",
-   "recovered": "stale:53081319398"
+   "health": "ok",
+   "age_h": 0.9,
+   "url": "https://github.com/salahemd19/gta6-bot/actions/runs/53107783323"
   },
   "narrated.yml": {
    "name": "Narrated videos",
    "health": "ok",
-   "age_h": 4.3,
+   "age_h": 5.2,
    "url": "https://github.com/salahemd19/gta6-bot/actions/runs/53081151251"
   }
  },
@@ -135,6 +135,6 @@
   "Job post_youtube: not public 45 min after the slot: ['vci-20261231-132300']; no further uploads until this is solved",
   "Not confirmed public: vci-20261224-110013 on tiktok",
   "Not confirmed public: vci-20261231-132300 on youtube",
-  "Workflow Telegram approvals: stale"
+  "Workflow Discovery radar: stale"
  ]
 }
