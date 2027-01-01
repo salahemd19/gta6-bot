@@ -8752,5 +8752,109 @@
   "slot_instagram": "2027-01-01T12:45+00:00",
   "instagram_buffer_id": "6b3764795871fb99d54f4f9c",
   "feedback_applied": "approved"
+ },
+ {
+  "id": "vci-n20270101-185244",
+  "type": "narrated",
+  "created": "2027-01-01T18:52:44+00:00",
+  "title": "GTA 6 : son 4x4 est couché sur le côté, il le redresse à la main",
+  "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-n20270101-185244_youtube.mp4",
+  "video_url_tiktok": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-n20270101-185244_tiktok.mp4",
+  "sheet_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-n20270101-185244_youtube_sheet.jpg",
+  "youtube_description": "Un quatre-quatre couché sur le côté, ça se redresse à la main. Au carrefour, cette voiture orange arrive au pire moment.\n\nGameplay : sackzi sur Twitch – https://www.twitch.tv/sackzi/clip/RamshackleFrigidGooseBatChest-5mN_jI0tVw6qO2JW\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
+  "tiktok_caption": "GTA 6 : son 4x4 est couché sur le côté, il le redresse à la main\n🎥 sackzi\n#GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+  "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   }
+  },
+  "sources": [
+   {
+    "content_id": "VCI-c3f08928cb",
+    "creator": "sackzi",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/sackzi/clip/RamshackleFrigidGooseBatChest-5mN_jI0tVw6qO2JW",
+    "rights": "credited_third_party",
+    "start": 16.4,
+    "end": 18.03,
+    "at": 0.0,
+    "len": 1.63,
+    "height": 1080,
+    "dhash": "181c4460cbcb5213",
+    "rank": null
+   }
+  ],
+  "streamer": "sackzi",
+  "rights": "credited_third_party",
+  "authenticity": "verified_by_review",
+  "category": "CHEATS, TIPS & MONEY",
+  "series": "ASTUCE",
+  "template": "narrated",
+  "hook": "Un quatre-quatre couché sur le côté, ça se redresse à la main.",
+  "duration_s": 27.455,
+  "score": 0,
+  "render_seconds": 610,
+  "slot": "2027-01-01T18:52:44+00:00",
+  "youtube": "pending",
+  "tiktok": "pending",
+  "instagram": "pending",
+  "approved_by": "automatic QC 2027-01-01T19:03:00+00:00",
+  "edits": {
+   "narrated": true,
+   "layouts": [
+    "close",
+    "tall",
+    "tall",
+    "close",
+    "close",
+    "tall",
+    "close",
+    "close",
+    "tall",
+    "tall",
+    "tall",
+    "close"
+   ]
+  },
+  "issue": 124,
+  "slot_youtube": "2027-01-02T12:45+00:00",
+  "slot_tiktok": "2027-01-01T21:05+00:00",
+  "slot_instagram": "2027-01-01T21:05+00:00"
  }
 ]

@@ -110471,3 +110471,7 @@
 {"at": "2027-01-01T17:41:35+00:00", "id": "VCI-7d5dc72f54", "by": "pipeline", "changes": {"created": [null, "https://www.twitch.tv/monsieurdarryl/clip/EvilThirstyDogBigBrother-QygGfaInRZtvELWJ"]}, "note": ""}
 {"at": "2027-01-01T17:41:35+00:00", "id": "VCI-11a2e356b5", "by": "pipeline", "changes": {"created": [null, "https://www.twitch.tv/monsieurdarryl/clip/AdorableTacitPuddingPhilosoraptor-tvIC2agJD7GGuSrU"]}, "note": ""}
 {"at": "2027-01-01T17:41:35+00:00", "id": "VCI-f091943e71", "by": "pipeline", "changes": {"created": [null, "https://www.twitch.tv/monsieurdarryl/clip/MoldyAntsySquidJKanStyle-zrGWnPGJYISJsM_e"]}, "note": ""}
+{"at": "2027-01-01T19:03:03+00:00", "id": "VCI-c3f08928cb", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2027-01-01T19:03:03+00:00", "id": "VCI-c3f08928cb", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}
+{"at": "2027-01-01T19:03:03+00:00", "id": "VCI-5d500dc653", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2027-01-01T19:03:03+00:00", "id": "VCI-2164372e3c", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}

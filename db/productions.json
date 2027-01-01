@@ -6896,5 +6896,85 @@
     "volume_db": -26.0
    }
   }
+ },
+ {
+  "id": "vci-n20270101-185244",
+  "created": "2027-01-01T18:52:44+00:00",
+  "template": "narrated",
+  "format": "narrated",
+  "category": "CHEATS, TIPS & MONEY",
+  "duration_s": 27.455,
+  "hook": "Un quatre-quatre couché sur le côté, ça se redresse à la main.",
+  "sources": [
+   {
+    "content_id": "VCI-c3f08928cb",
+    "creator": "sackzi",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/sackzi/clip/RamshackleFrigidGooseBatChest-5mN_jI0tVw6qO2JW",
+    "rights": "credited_third_party",
+    "start": 16.4,
+    "end": 18.03,
+    "at": 0.0,
+    "len": 1.63,
+    "height": 1080,
+    "dhash": "181c4460cbcb5213",
+    "rank": null
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 610,
+  "qc": {
+   "youtube": "warn",
+   "tiktok": "warn"
+  },
+  "copy": {
+   "youtube": {
+    "title": "GTA 6 : son 4x4 est couché sur le côté, il le redresse à la main",
+    "description": "Un quatre-quatre couché sur le côté, ça se redresse à la main. Au carrefour, cette voiture orange arrive au pire moment.\n\nGameplay : sackzi sur Twitch – https://www.twitch.tv/sackzi/clip/RamshackleFrigidGooseBatChest-5mN_jI0tVw6qO2JW\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts"
+   },
+   "tiktok": {
+    "caption": "GTA 6 : son 4x4 est couché sur le côté, il le redresse à la main\n🎥 sackzi\n#GTA6 #GTA6FR #GTA6Gameplay #pourtoi"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   }
+  }
  }
 ]

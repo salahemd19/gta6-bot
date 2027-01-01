@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T18:51+00:00",
+ "generated": "2027-01-01T19:03+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -52,9 +52,34 @@
        "local": "12:45",
        "utc": "2027-01-02T12:45+00:00",
        "window": "lunch",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-n20270101-185244",
+       "status": "assigned",
+       "title": "GTA 6 : son 4x4 est couché sur le côté, il le redresse à la main",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-n20270101-185244_youtube.mp4",
+        "title": "GTA 6 : son 4x4 est couché sur le côté, il le redresse à la main",
+        "description": "Un quatre-quatre couché sur le côté, ça se redresse à la main. Au carrefour, cette voiture orange arrive au pire moment.\n\nGameplay : sackzi sur Twitch – https://www.twitch.tv/sackzi/clip/RamshackleFrigidGooseBatChest-5mN_jI0tVw6qO2JW\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
+        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-drift",
+         "title": "VCI Drift",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -26.0
+        }
+       }
       },
       {
        "local": "20:15",
@@ -92,7 +117,7 @@
    "target": 28,
    "cap": 2,
    "filled_today": 1,
-   "empty_next_days": 4
+   "empty_next_days": 3
   },
   "tiktok": {
    "days": [
@@ -101,134 +126,35 @@
      "cap": 4,
      "slots": [
       {
-       "local": "19:20",
-       "utc": "2027-01-01T19:20+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
        "local": "21:05",
        "utc": "2027-01-01T21:05+00:00",
        "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
-      }
-     ]
-    },
-    {
-     "date": "2027-01-02",
-     "cap": 4,
-     "slots": [
-      {
-       "local": "12:45",
-       "utc": "2027-01-02T12:45+00:00",
-       "window": "lunch",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "16:30",
-       "utc": "2027-01-02T16:30+00:00",
-       "window": "afternoon",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "19:20",
-       "utc": "2027-01-02T19:20+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "21:05",
-       "utc": "2027-01-02T21:05+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
-      }
-     ]
-    },
-    {
-     "date": "2027-01-03",
-     "cap": 4,
-     "slots": [
-      {
-       "local": "12:45",
-       "utc": "2027-01-03T12:45+00:00",
-       "window": "lunch",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "16:30",
-       "utc": "2027-01-03T16:30+00:00",
-       "window": "afternoon",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "19:20",
-       "utc": "2027-01-03T19:20+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "21:05",
-       "utc": "2027-01-03T21:05+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
-      }
-     ]
-    }
-   ],
-   "target": 28,
-   "cap": 4,
-   "filled_today": 0,
-   "empty_next_days": 10
-  },
-  "instagram": {
-   "days": [
-    {
-     "date": "2027-01-01",
-     "cap": 4,
-     "slots": [
-      {
-       "local": "12:45",
-       "utc": "2027-01-01T12:45+00:00",
-       "window": "fixed",
-       "id": "vci-n20270101-034153",
-       "status": "scheduled",
-       "title": "GTA 6 : sa voiture rose finit sur le toit, elle repart avec celle de la police"
-      },
-      {
-       "local": "19:20",
-       "utc": "2027-01-01T19:20+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
-      {
-       "local": "21:05",
-       "utc": "2027-01-01T21:05+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
+       "id": "vci-n20270101-185244",
+       "status": "assigned",
+       "title": "GTA 6 : son 4x4 est couché sur le côté, il le redresse à la main",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-n20270101-185244_tiktok.mp4",
+        "caption": "GTA 6 : son 4x4 est couché sur le côté, il le redresse à la main\n🎥 sackzi\n#GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-drift",
+         "title": "VCI Drift",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -26.0
+        }
+       }
       }
      ]
     },
@@ -312,7 +238,136 @@
    "target": 28,
    "cap": 4,
    "filled_today": 1,
-   "empty_next_days": 10
+   "empty_next_days": 8
+  },
+  "instagram": {
+   "days": [
+    {
+     "date": "2027-01-01",
+     "cap": 4,
+     "slots": [
+      {
+       "local": "12:45",
+       "utc": "2027-01-01T12:45+00:00",
+       "window": "fixed",
+       "id": "vci-n20270101-034153",
+       "status": "scheduled",
+       "title": "GTA 6 : sa voiture rose finit sur le toit, elle repart avec celle de la police"
+      },
+      {
+       "local": "21:05",
+       "utc": "2027-01-01T21:05+00:00",
+       "window": "evening",
+       "id": "vci-n20270101-185244",
+       "status": "assigned",
+       "title": "GTA 6 : son 4x4 est couché sur le côté, il le redresse à la main",
+       "package": {
+        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-n20270101-185244_youtube.mp4",
+        "caption": "GTA 6 : son 4x4 est couché sur le côté, il le redresse à la main\n🎥 sackzi\n#GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
+        "music": {
+         "mode": "mixed into file",
+         "id": "vci-drift",
+         "title": "VCI Drift",
+         "artist": "VICECITY INTEL (original)",
+         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+         "permitted": "APPROVED",
+         "platforms": {
+          "youtube": "APPROVED",
+          "tiktok": "APPROVED",
+          "reels": "APPROVED"
+         },
+         "attribution": "None",
+         "conditions": "None",
+         "monetization": "Allowed",
+         "alternatives": [],
+         "volume_db": -26.0
+        }
+       }
+      }
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "cap": 4,
+     "slots": [
+      {
+       "local": "12:45",
+       "utc": "2027-01-02T12:45+00:00",
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "16:30",
+       "utc": "2027-01-02T16:30+00:00",
+       "window": "afternoon",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "19:20",
+       "utc": "2027-01-02T19:20+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "21:05",
+       "utc": "2027-01-02T21:05+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      }
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "cap": 4,
+     "slots": [
+      {
+       "local": "12:45",
+       "utc": "2027-01-03T12:45+00:00",
+       "window": "lunch",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "16:30",
+       "utc": "2027-01-03T16:30+00:00",
+       "window": "afternoon",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "19:20",
+       "utc": "2027-01-03T19:20+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      },
+      {
+       "local": "21:05",
+       "utc": "2027-01-03T21:05+00:00",
+       "window": "evening",
+       "id": null,
+       "status": "empty",
+       "title": null
+      }
+     ]
+    }
+   ],
+   "target": 28,
+   "cap": 4,
+   "filled_today": 2,
+   "empty_next_days": 8
   }
  },
  "blocked": [
