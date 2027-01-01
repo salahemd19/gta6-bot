@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T11:00+00:00",
+ "generated": "2027-01-01T12:43+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -10,10 +10,10 @@
      "cap": 2,
      "slots": [
       {
-       "local": "12:45",
-       "utc": "2027-01-01T12:45+00:00",
+       "local": "20:15",
+       "utc": "2027-01-01T20:15+00:00",
+       "window": "evening",
        "id": "vci-n20270101-034153",
-       "window": "lunch",
        "status": "assigned",
        "title": "GTA 6 : sa voiture rose finit sur le toit, elle repart avec celle de la police",
        "package": {
@@ -41,14 +41,6 @@
          "volume_db": -26.0
         }
        }
-      },
-      {
-       "local": "20:15",
-       "utc": "2027-01-01T20:15+00:00",
-       "window": "evening",
-       "id": null,
-       "status": "empty",
-       "title": null
       }
      ]
     },
@@ -100,7 +92,7 @@
    "target": 28,
    "cap": 2,
    "filled_today": 1,
-   "empty_next_days": 5
+   "empty_next_days": 4
   },
   "tiktok": {
    "days": [
@@ -108,14 +100,6 @@
      "date": "2027-01-01",
      "cap": 4,
      "slots": [
-      {
-       "local": "12:45",
-       "utc": "2027-01-01T12:45+00:00",
-       "window": "lunch",
-       "id": null,
-       "status": "empty",
-       "title": null
-      },
       {
        "local": "16:30",
        "utc": "2027-01-01T16:30+00:00",
@@ -222,7 +206,7 @@
    "target": 28,
    "cap": 4,
    "filled_today": 0,
-   "empty_next_days": 12
+   "empty_next_days": 11
   },
   "instagram": {
    "days": [
