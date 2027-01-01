@@ -106,8 +106,8 @@
  },
  "kick:razzgo": {
   "language": "en",
-  "last_live": "2027-01-01T08:32:20+00:00",
-  "live_viewers": 12447,
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 6198,
   "peak_viewers": 22952,
   "platform": "kick",
   "name": "razzgo",
@@ -1327,7 +1327,11 @@
   "used": 0,
   "rejected": 2,
   "first_seen": "2026-11-26T20:15:57+00:00",
-  "origin": "original"
+  "origin": "original",
+  "language": "en",
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 51,
+  "peak_viewers": 51
  },
  "kick:inframe15": {
   "platform": "kick",
@@ -2350,8 +2354,8 @@
   "first_seen": "2026-11-26T21:25:50+00:00",
   "origin": "original",
   "language": "es",
-  "last_live": "2027-01-01T08:32:20+00:00",
-  "live_viewers": 527,
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 435,
   "peak_viewers": 659
  },
  "kick:domm4": {
@@ -2918,8 +2922,8 @@
  },
  "kick:rewardstation": {
   "language": "en",
-  "last_live": "2027-01-01T08:32:20+00:00",
-  "live_viewers": 4696,
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 2594,
   "peak_viewers": 11123,
   "platform": "kick",
   "name": "rewardstation",
@@ -4548,8 +4552,8 @@
   "first_seen": "2026-11-27T03:39:04+00:00",
   "origin": "original",
   "language": "es",
-  "last_live": "2027-01-01T08:32:20+00:00",
-  "live_viewers": 481,
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 365,
   "peak_viewers": 8530
  },
  "kick:lilgnartv": {
@@ -5533,8 +5537,8 @@
  },
  "kick:drophouse": {
   "language": "en",
-  "last_live": "2027-01-01T08:32:20+00:00",
-  "live_viewers": 2427,
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 325,
   "peak_viewers": 9183,
   "platform": "kick",
   "name": "drophouse",
@@ -6219,7 +6223,7 @@
   "best_score": 0.0,
   "used": 0,
   "rejected": 0,
-  "first_seen": "2026-12-23T12:20:11+00:00",
+  "first_seen": "2026-12-25T09:29:20+00:00",
   "origin": "original"
  },
  "kick:urbanmilitarygaming": {
@@ -6281,8 +6285,8 @@
   "first_seen": "2026-11-27T11:17:08+00:00",
   "origin": "original",
   "language": "en-IN",
-  "last_live": "2026-12-21T13:42:16+00:00",
-  "live_viewers": 101,
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 41,
   "peak_viewers": 420
  },
  "kick:edsonjm": {
@@ -6643,9 +6647,9 @@
   "first_seen": "2026-11-27T12:40:19+00:00",
   "origin": "original",
   "language": "pl",
-  "last_live": "2026-12-28T12:25:18+00:00",
-  "live_viewers": 137,
-  "peak_viewers": 137
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 151,
+  "peak_viewers": 151
  },
  "kick:sobased": {
   "platform": "kick",
@@ -9358,7 +9362,7 @@
   "platform": "kick",
   "name": "theprgoddess",
   "clips": 22,
-  "clip_views": 20344,
+  "clip_views": 20358,
   "best_score": 8.09,
   "used": 0,
   "rejected": 7,
@@ -10562,7 +10566,7 @@
   "platform": "kick",
   "name": "rainelissss",
   "clips": 27,
-  "clip_views": 401,
+  "clip_views": 403,
   "best_score": 7.89,
   "used": 0,
   "rejected": 6,
@@ -10693,8 +10697,8 @@
  },
  "kick:xgeera": {
   "language": "es",
-  "last_live": "2027-01-01T08:32:20+00:00",
-  "live_viewers": 401,
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 207,
   "peak_viewers": 8793,
   "platform": "kick",
   "name": "xgeera",
@@ -11257,8 +11261,8 @@
  },
  "kick:baddges": {
   "language": "en",
-  "last_live": "2027-01-01T08:32:20+00:00",
-  "live_viewers": 86,
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 99,
   "peak_viewers": 9374,
   "platform": "kick",
   "name": "baddges",
@@ -16074,7 +16078,7 @@
   "platform": "kick",
   "name": "mekabear",
   "clips": 4,
-  "clip_views": 1608,
+  "clip_views": 1609,
   "best_score": 6.94,
   "used": 0,
   "rejected": 0,
@@ -16083,8 +16087,8 @@
  },
  "kick:oxfive": {
   "language": "en",
-  "last_live": "2027-01-01T08:32:20+00:00",
-  "live_viewers": 615,
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 515,
   "peak_viewers": 9528,
   "platform": "kick",
   "name": "oxfive",
@@ -18650,7 +18654,7 @@
   "first_seen": "2026-11-30T02:03:51+00:00",
   "origin": "original",
   "language": "en",
-  "last_live": "2027-01-01T08:32:20+00:00",
+  "last_live": "2027-01-01T11:49:27+00:00",
   "live_viewers": 19,
   "peak_viewers": 19
  },
@@ -19841,8 +19845,8 @@
  },
  "kick:lukisygg": {
   "language": "pt",
-  "last_live": "2027-01-01T08:32:20+00:00",
-  "live_viewers": 268,
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 175,
   "peak_viewers": 9815,
   "platform": "kick",
   "name": "lukisygg",
@@ -21620,8 +21624,8 @@
   "first_seen": "2026-12-01T04:00:32+00:00",
   "origin": "original",
   "language": "tr",
-  "last_live": "2027-01-01T08:32:20+00:00",
-  "live_viewers": 243,
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 212,
   "peak_viewers": 3635
  },
  "kick:iampedro28": {
@@ -22334,8 +22338,8 @@
  },
  "kick:eltito": {
   "language": "es",
-  "last_live": "2027-01-01T08:32:20+00:00",
-  "live_viewers": 405,
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 244,
   "peak_viewers": 6457,
   "platform": "kick",
   "name": "eltito",
@@ -23988,9 +23992,9 @@
   "first_seen": "2026-12-02T06:48:09+00:00",
   "origin": "original",
   "language": "en",
-  "last_live": "2027-01-01T08:32:20+00:00",
-  "live_viewers": 19,
-  "peak_viewers": 19
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 36,
+  "peak_viewers": 36
  },
  "kick:mas2live": {
   "platform": "kick",
@@ -24073,7 +24077,7 @@
   "platform": "kick",
   "name": "diecastleaue",
   "clips": 20,
-  "clip_views": 1771,
+  "clip_views": 1772,
   "best_score": 7.92,
   "used": 0,
   "rejected": 4,
@@ -27360,8 +27364,8 @@
  },
  "kick:tazo247": {
   "language": "en",
-  "last_live": "2027-01-01T08:32:20+00:00",
-  "live_viewers": 196,
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 132,
   "peak_viewers": 817,
   "platform": "kick",
   "name": "tazo247",
@@ -27819,7 +27823,7 @@
   "best_score": 0.0,
   "used": 0,
   "rejected": 0,
-  "first_seen": "2026-12-25T09:11:14+00:00",
+  "first_seen": "2026-12-26T07:59:28+00:00",
   "origin": "original"
  },
  "kick:mictia00": {
@@ -29712,7 +29716,7 @@
   "clip_views": 71065,
   "best_score": 8.5,
   "used": 0,
-  "rejected": 11,
+  "rejected": 12,
   "first_seen": "2026-12-04T13:24:07+00:00",
   "origin": "original"
  },
@@ -33208,8 +33212,8 @@
   "first_seen": "2026-12-04T18:40:33+00:00",
   "origin": "original",
   "language": "fr",
-  "last_live": "2026-12-31T15:43:47+00:00",
-  "live_viewers": 219,
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 168,
   "peak_viewers": 312
  },
  "kick:una1lucha": {
@@ -33418,7 +33422,7 @@
   "best_score": 0.0,
   "used": 0,
   "rejected": 0,
-  "first_seen": "2026-12-24T20:18:44+00:00",
+  "first_seen": "2026-12-25T09:11:14+00:00",
   "origin": "original"
  },
  "twitch:Dumpert": {
@@ -34055,7 +34059,7 @@
   "best_score": 0.0,
   "used": 0,
   "rejected": 0,
-  "first_seen": "2026-12-24T22:16:21+00:00",
+  "first_seen": "2026-12-29T19:20:28+00:00",
   "origin": "original"
  },
  "twitch:Crayator": {
@@ -34448,7 +34452,7 @@
   "best_score": 0.0,
   "used": 0,
   "rejected": 0,
-  "first_seen": "2026-12-25T09:11:14+00:00",
+  "first_seen": "2026-12-26T07:59:28+00:00",
   "origin": "original"
  },
  "twitch:Just_Japahef": {
@@ -35736,7 +35740,7 @@
   "best_score": 0.0,
   "used": 0,
   "rejected": 0,
-  "first_seen": "2026-12-24T22:16:21+00:00",
+  "first_seen": "2026-12-29T04:56:21+00:00",
   "origin": "original"
  },
  "twitch:紋紋__": {
@@ -36356,7 +36360,7 @@
   "clip_views": 37066,
   "best_score": 8.41,
   "used": 0,
-  "rejected": 163,
+  "rejected": 164,
   "first_seen": "2026-12-05T05:58:04+00:00",
   "origin": "original"
  },
@@ -36587,7 +36591,7 @@
   "clip_views": 7660,
   "best_score": 7.65,
   "used": 0,
-  "rejected": 21,
+  "rejected": 22,
   "first_seen": "2026-12-05T05:58:05+00:00",
   "origin": "original"
  },
@@ -36631,7 +36635,7 @@
   "clip_views": 2539,
   "best_score": 7.56,
   "used": 0,
-  "rejected": 7,
+  "rejected": 8,
   "first_seen": "2026-12-05T05:58:05+00:00",
   "origin": "original"
  },
@@ -37742,7 +37746,7 @@
   "clip_views": 5548,
   "best_score": 7.52,
   "used": 0,
-  "rejected": 4,
+  "rejected": 5,
   "first_seen": "2026-12-05T05:58:05+00:00",
   "origin": "original"
  },
@@ -37973,7 +37977,7 @@
   "clip_views": 8290,
   "best_score": 8.52,
   "used": 0,
-  "rejected": 144,
+  "rejected": 145,
   "first_seen": "2026-12-05T05:58:06+00:00",
   "origin": "original"
  },
@@ -38237,7 +38241,7 @@
   "clip_views": 15099,
   "best_score": 8.56,
   "used": 0,
-  "rejected": 78,
+  "rejected": 79,
   "first_seen": "2026-12-05T05:58:06+00:00",
   "origin": "original"
  },
@@ -39139,7 +39143,7 @@
   "clip_views": 8284,
   "best_score": 8.07,
   "used": 0,
-  "rejected": 72,
+  "rejected": 73,
   "first_seen": "2026-12-05T05:58:07+00:00",
   "origin": "original"
  },
@@ -41967,8 +41971,8 @@
   "first_seen": "2026-12-05T12:34:10+00:00",
   "origin": "original",
   "language": "pl",
-  "last_live": "2026-12-27T06:32:19+00:00",
-  "live_viewers": 264,
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 27,
   "peak_viewers": 264
  },
  "kick:sahilcarkee": {
@@ -43834,7 +43838,7 @@
   "clip_views": 20767,
   "best_score": 8.08,
   "used": 0,
-  "rejected": 228,
+  "rejected": 229,
   "first_seen": "2026-12-05T18:54:49+00:00",
   "origin": "original"
  },
@@ -46922,7 +46926,7 @@
   "best_score": 0.0,
   "used": 0,
   "rejected": 0,
-  "first_seen": "2026-12-25T09:11:14+00:00",
+  "first_seen": "2026-12-26T07:59:28+00:00",
   "origin": "original"
  },
  "twitch:primroze": {
@@ -52264,7 +52268,11 @@
   "used": 0,
   "rejected": 0,
   "first_seen": "2026-12-07T08:20:56+00:00",
-  "origin": "original"
+  "origin": "original",
+  "language": "en",
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 25,
+  "peak_viewers": 25
  },
  "kick:williangameplay": {
   "language": "pt",
@@ -52373,9 +52381,9 @@
   "first_seen": "2026-12-07T09:55:09+00:00",
   "origin": "original",
   "language": "en",
-  "last_live": "2026-12-22T12:20:26+00:00",
-  "live_viewers": 100,
-  "peak_viewers": 100
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 163,
+  "peak_viewers": 163
  },
  "kick:rkennethk": {
   "platform": "kick",
@@ -53496,7 +53504,7 @@
   "clip_views": 537,
   "best_score": 7.73,
   "used": 0,
-  "rejected": 2,
+  "rejected": 3,
   "first_seen": "2026-12-07T17:06:07+00:00",
   "origin": "original"
  },
@@ -53879,7 +53887,7 @@
   "clip_views": 16553,
   "best_score": 8.38,
   "used": 0,
-  "rejected": 172,
+  "rejected": 173,
   "first_seen": "2026-12-07T20:04:25+00:00",
   "origin": "original"
  },
@@ -56281,8 +56289,8 @@
  },
  "kick:mersufy": {
   "language": "en",
-  "last_live": "2026-12-31T15:43:47+00:00",
-  "live_viewers": 215,
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 15,
   "peak_viewers": 559,
   "platform": "kick",
   "name": "mersufy",
@@ -56291,7 +56299,7 @@
   "best_score": 0.0,
   "used": 0,
   "rejected": 0,
-  "first_seen": "2026-12-24T07:47:50+00:00",
+  "first_seen": "2026-12-26T02:37:56+00:00",
   "origin": "original"
  },
  "kick:cheesesaucefrieszz": {
@@ -56603,8 +56611,8 @@
   "first_seen": "2026-12-08T09:49:22+00:00",
   "origin": "original",
   "language": "pt",
-  "last_live": "2026-12-31T12:53:47+00:00",
-  "live_viewers": 54,
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 9,
   "peak_viewers": 148
  },
  "kick:aloney9": {
@@ -58379,7 +58387,7 @@
   "clip_views": 336,
   "best_score": 8.47,
   "used": 0,
-  "rejected": 29,
+  "rejected": 30,
   "first_seen": "2026-12-08T22:32:12+00:00",
   "origin": "original"
  },
@@ -59707,8 +59715,8 @@
  },
  "kick:itzskott": {
   "language": "en",
-  "last_live": "2027-01-01T08:32:20+00:00",
-  "live_viewers": 47,
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 38,
   "peak_viewers": 153,
   "platform": "kick",
   "name": "itzskott",
@@ -62185,7 +62193,7 @@
   "clip_views": 571,
   "best_score": 8.52,
   "used": 0,
-  "rejected": 35,
+  "rejected": 36,
   "first_seen": "2026-12-10T01:41:20+00:00",
   "origin": "original"
  },
@@ -62494,7 +62502,7 @@
   "best_score": 0.0,
   "used": 0,
   "rejected": 0,
-  "first_seen": "2026-12-25T09:11:14+00:00",
+  "first_seen": "2026-12-30T02:13:14+00:00",
   "origin": "original"
  },
  "twitch:Gilticus": {
@@ -63411,8 +63419,8 @@
  },
  "kick:makkedon95": {
   "language": "ru",
-  "last_live": "2027-01-01T08:32:20+00:00",
-  "live_viewers": 27,
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 23,
   "peak_viewers": 168,
   "platform": "kick",
   "name": "makkedon95",
@@ -64050,7 +64058,7 @@
   "best_score": 0.0,
   "used": 0,
   "rejected": 0,
-  "first_seen": "2026-12-24T23:20:01+00:00",
+  "first_seen": "2026-12-30T08:12:41+00:00",
   "origin": "original"
  },
  "kick:opsmily": {
@@ -64896,7 +64904,11 @@
   "used": 0,
   "rejected": 0,
   "first_seen": "2026-12-10T21:56:58+00:00",
-  "origin": "original"
+  "origin": "original",
+  "language": "sk",
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 92,
+  "peak_viewers": 92
  },
  "twitch:BlackUFA": {
   "platform": "twitch",
@@ -67508,8 +67520,8 @@
   "first_seen": "2026-12-11T16:09:16+00:00",
   "origin": "original",
   "language": "pl",
-  "last_live": "2026-12-22T13:41:35+00:00",
-  "live_viewers": 100,
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 21,
   "peak_viewers": 100
  },
  "kick:djhalo": {
@@ -68002,7 +68014,11 @@
   "used": 0,
   "rejected": 2,
   "first_seen": "2026-12-11T18:04:37+00:00",
-  "origin": "original"
+  "origin": "original",
+  "language": "tr",
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 11,
+  "peak_viewers": 11
  },
  "kick:dchizz66": {
   "platform": "kick",
@@ -70507,7 +70523,7 @@
   "best_score": 0.0,
   "used": 0,
   "rejected": 0,
-  "first_seen": "2026-12-24T18:14:41+00:00",
+  "first_seen": "2026-12-26T20:26:38+00:00",
   "origin": "original"
  },
  "kick:alfonsine": {
@@ -73100,8 +73116,8 @@
  },
  "kick:jiro-maru": {
   "language": "ja",
-  "last_live": "2026-12-21T12:24:32+00:00",
-  "live_viewers": 175,
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 10,
   "peak_viewers": 216,
   "platform": "kick",
   "name": "jiro-maru",
@@ -73110,7 +73126,7 @@
   "best_score": 0.0,
   "used": 0,
   "rejected": 0,
-  "first_seen": "2026-12-21T11:26:18+00:00",
+  "first_seen": "2027-01-01T11:49:27+00:00",
   "origin": "original"
  },
  "kick:lordminu": {
@@ -75100,7 +75116,7 @@
   "best_score": 0.0,
   "used": 0,
   "rejected": 0,
-  "first_seen": "2026-12-25T09:11:14+00:00",
+  "first_seen": "2026-12-27T06:32:19+00:00",
   "origin": "original"
  },
  "kick:swan-wbg": {
@@ -76242,7 +76258,7 @@
   "clip_views": 234,
   "best_score": 7.35,
   "used": 0,
-  "rejected": 0,
+  "rejected": 1,
   "first_seen": "2026-12-20T18:28:49+00:00",
   "origin": "original"
  },
@@ -78216,7 +78232,7 @@
   "best_score": 0.0,
   "used": 0,
   "rejected": 0,
-  "first_seen": "2026-12-25T09:11:14+00:00",
+  "first_seen": "2026-12-27T23:15:02+00:00",
   "origin": "original"
  },
  "twitch:Criken": {
@@ -78539,8 +78555,8 @@
  },
  "kick:noobzera27": {
   "language": "pt",
-  "last_live": "2027-01-01T08:32:20+00:00",
-  "live_viewers": 769,
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 676,
   "peak_viewers": 1067,
   "platform": "kick",
   "name": "noobzera27",
@@ -78599,8 +78615,8 @@
  },
  "kick:turtleverified": {
   "language": "en",
-  "last_live": "2027-01-01T08:32:20+00:00",
-  "live_viewers": 379,
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 259,
   "peak_viewers": 383,
   "platform": "kick",
   "name": "turtleverified",
@@ -79134,7 +79150,7 @@
   "clip_views": 908,
   "best_score": 8.57,
   "used": 0,
-  "rejected": 18,
+  "rejected": 19,
   "first_seen": "2026-12-21T01:27:59+00:00",
   "origin": "original"
  },
@@ -79452,7 +79468,7 @@
   "best_score": 0.0,
   "used": 0,
   "rejected": 0,
-  "first_seen": "2026-12-25T09:11:14+00:00",
+  "first_seen": "2026-12-26T07:59:28+00:00",
   "origin": "original"
  },
  "kick:ciqnature": {
@@ -79467,7 +79483,7 @@
   "best_score": 0.0,
   "used": 0,
   "rejected": 0,
-  "first_seen": "2026-12-25T09:11:14+00:00",
+  "first_seen": "2026-12-28T08:57:09+00:00",
   "origin": "original"
  },
  "twitch:swany707": {
@@ -79659,7 +79675,7 @@
   "best_score": 0.0,
   "used": 0,
   "rejected": 0,
-  "first_seen": "2026-12-25T09:11:14+00:00",
+  "first_seen": "2026-12-26T09:05:19+00:00",
   "origin": "original"
  },
  "twitch:overezeggs": {
@@ -80042,8 +80058,8 @@
  },
  "kick:panko3fx": {
   "language": "ja",
-  "last_live": "2027-01-01T08:32:20+00:00",
-  "live_viewers": 61,
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 129,
   "peak_viewers": 132,
   "platform": "kick",
   "name": "panko3fx",
@@ -80596,7 +80612,7 @@
   "best_score": 0.0,
   "used": 0,
   "rejected": 0,
-  "first_seen": "2026-12-24T21:15:30+00:00",
+  "first_seen": "2026-12-25T21:59:15+00:00",
   "origin": "original"
  },
  "twitch:Calxonie": {
@@ -81567,8 +81583,8 @@
  },
  "kick:moamen99": {
   "language": "en",
-  "last_live": "2027-01-01T08:32:20+00:00",
-  "live_viewers": 173,
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 80,
   "peak_viewers": 639,
   "platform": "kick",
   "name": "moamen99",
@@ -81631,7 +81647,7 @@
   "clip_views": 3695,
   "best_score": 7.94,
   "used": 0,
-  "rejected": 21,
+  "rejected": 22,
   "first_seen": "2026-12-22T07:01:14+00:00",
   "origin": "original"
  },
@@ -81702,7 +81718,7 @@
   "best_score": 0.0,
   "used": 0,
   "rejected": 0,
-  "first_seen": "2026-12-25T09:29:20+00:00",
+  "first_seen": "2026-12-27T11:59:04+00:00",
   "origin": "original"
  },
  "twitch:samedtalent": {
@@ -82118,8 +82134,8 @@
  },
  "kick:gh0stzeratv": {
   "language": "pt",
-  "last_live": "2026-12-31T12:53:47+00:00",
-  "live_viewers": 39,
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 20,
   "peak_viewers": 155,
   "platform": "kick",
   "name": "gh0stzeratv",
@@ -82908,7 +82924,7 @@
   "clip_views": 331,
   "best_score": 6.52,
   "used": 0,
-  "rejected": 2,
+  "rejected": 3,
   "first_seen": "2026-12-22T22:42:20+00:00",
   "origin": "original"
  },
@@ -83782,8 +83798,8 @@
  },
  "kick:mitalliza247": {
   "language": "en",
-  "last_live": "2027-01-01T08:32:20+00:00",
-  "live_viewers": 37,
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 36,
   "peak_viewers": 121,
   "platform": "kick",
   "name": "mitalliza247",
@@ -86536,7 +86552,7 @@
   "best_score": 0.0,
   "used": 0,
   "rejected": 0,
-  "first_seen": "2026-12-25T09:11:14+00:00",
+  "first_seen": "2026-12-29T04:56:21+00:00",
   "origin": "original"
  },
  "twitch:MG4R": {
@@ -86562,7 +86578,7 @@
   "best_score": 0.0,
   "used": 0,
   "rejected": 0,
-  "first_seen": "2026-12-25T09:11:14+00:00",
+  "first_seen": "2026-12-29T04:56:21+00:00",
   "origin": "original"
  },
  "kick:therealuzitv": {
@@ -86650,7 +86666,7 @@
   "clip_views": 350,
   "best_score": 6.97,
   "used": 0,
-  "rejected": 3,
+  "rejected": 4,
   "first_seen": "2026-12-25T01:43:23+00:00",
   "origin": "original"
  },
@@ -86849,7 +86865,7 @@
   "best_score": 0.0,
   "used": 0,
   "rejected": 0,
-  "first_seen": "2026-12-25T09:11:14+00:00",
+  "first_seen": "2026-12-31T07:19:25+00:00",
   "origin": "original"
  },
  "twitch:AssistMeDoom": {
@@ -91522,7 +91538,7 @@
   "clip_views": 870,
   "best_score": 8.29,
   "used": 0,
-  "rejected": 40,
+  "rejected": 41,
   "first_seen": "2026-12-27T19:58:54+00:00",
   "origin": "original"
  },
@@ -92528,8 +92544,8 @@
  },
  "kick:icyjake420": {
   "language": "en",
-  "last_live": "2027-01-01T08:32:20+00:00",
-  "live_viewers": 328,
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 308,
   "peak_viewers": 445,
   "platform": "kick",
   "name": "icyjake420",
@@ -93477,7 +93493,7 @@
   "clip_views": 608,
   "best_score": 8.64,
   "used": 0,
-  "rejected": 35,
+  "rejected": 36,
   "first_seen": "2026-12-29T01:46:52+00:00",
   "origin": "original"
  },
@@ -94557,7 +94573,7 @@
   "clip_views": 327,
   "best_score": 7.97,
   "used": 0,
-  "rejected": 16,
+  "rejected": 17,
   "first_seen": "2026-12-29T23:28:07+00:00",
   "origin": "original"
  },
@@ -95345,8 +95361,8 @@
  },
  "kick:al_mdmr_55_live": {
   "language": "ar",
-  "last_live": "2027-01-01T08:32:20+00:00",
-  "live_viewers": 26,
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 86,
   "peak_viewers": 90,
   "platform": "kick",
   "name": "al_mdmr_55_live",
@@ -96562,7 +96578,7 @@
   "clip_views": 84,
   "best_score": 8.26,
   "used": 0,
-  "rejected": 5,
+  "rejected": 6,
   "first_seen": "2026-12-31T10:42:58+00:00",
   "origin": "original"
  },
@@ -96722,8 +96738,8 @@
  },
  "kick:badgemadge": {
   "language": "en",
-  "last_live": "2027-01-01T08:32:20+00:00",
-  "live_viewers": 204,
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 157,
   "peak_viewers": 204,
   "platform": "kick",
   "name": "badgemadge",
@@ -96860,9 +96876,9 @@
  },
  "kick:shadowiix": {
   "language": "cs",
-  "last_live": "2026-12-31T21:57:23+00:00",
-  "live_viewers": 68,
-  "peak_viewers": 68,
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 126,
+  "peak_viewers": 126,
   "platform": "kick",
   "name": "shadowiix",
   "clips": 0,
@@ -97722,8 +97738,8 @@
  },
  "kick:basedinexile": {
   "language": "en",
-  "last_live": "2027-01-01T08:32:20+00:00",
-  "live_viewers": 36,
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 30,
   "peak_viewers": 36,
   "platform": "kick",
   "name": "basedinexile",
@@ -97767,9 +97783,9 @@
  },
  "kick:karelesskitty": {
   "language": "en",
-  "last_live": "2027-01-01T08:32:20+00:00",
-  "live_viewers": 23,
-  "peak_viewers": 23,
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 44,
+  "peak_viewers": 44,
   "platform": "kick",
   "name": "karelesskitty",
   "clips": 0,
@@ -97812,8 +97828,8 @@
  },
  "kick:azzugamer": {
   "language": "",
-  "last_live": "2027-01-01T08:32:20+00:00",
-  "live_viewers": 17,
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 14,
   "peak_viewers": 17,
   "platform": "kick",
   "name": "azzugamer",
@@ -97994,7 +98010,7 @@
   "clip_views": 22,
   "best_score": 7.42,
   "used": 0,
-  "rejected": 0,
+  "rejected": 1,
   "first_seen": "2027-01-01T02:39:27+00:00",
   "origin": "original"
  },
@@ -98392,6 +98408,148 @@
   "used": 0,
   "rejected": 0,
   "first_seen": "2027-01-01T08:32:20+00:00",
+  "origin": "original"
+ },
+ "kick:g0rillag": {
+  "language": "en-IN",
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 149,
+  "peak_viewers": 149,
+  "platform": "kick",
+  "name": "g0rillag",
+  "clips": 0,
+  "clip_views": 0,
+  "best_score": 0.0,
+  "used": 0,
+  "rejected": 0,
+  "first_seen": "2027-01-01T11:49:27+00:00",
+  "origin": "original"
+ },
+ "kick:helaayt": {
+  "language": "en-IN",
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 89,
+  "peak_viewers": 89,
+  "platform": "kick",
+  "name": "helaayt",
+  "clips": 0,
+  "clip_views": 0,
+  "best_score": 0.0,
+  "used": 0,
+  "rejected": 0,
+  "first_seen": "2027-01-01T11:49:27+00:00",
+  "origin": "original"
+ },
+ "kick:unlockvault": {
+  "language": "en",
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 17,
+  "peak_viewers": 17,
+  "platform": "kick",
+  "name": "unlockvault",
+  "clips": 0,
+  "clip_views": 0,
+  "best_score": 0.0,
+  "used": 0,
+  "rejected": 0,
+  "first_seen": "2027-01-01T11:49:27+00:00",
+  "origin": "original"
+ },
+ "kick:cococan17": {
+  "language": "de",
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 14,
+  "peak_viewers": 14,
+  "platform": "kick",
+  "name": "cococan17",
+  "clips": 0,
+  "clip_views": 0,
+  "best_score": 0.0,
+  "used": 0,
+  "rejected": 0,
+  "first_seen": "2027-01-01T11:49:27+00:00",
+  "origin": "original"
+ },
+ "kick:moggss": {
+  "language": "en",
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 12,
+  "peak_viewers": 12,
+  "platform": "kick",
+  "name": "moggss",
+  "clips": 0,
+  "clip_views": 0,
+  "best_score": 0.0,
+  "used": 0,
+  "rejected": 0,
+  "first_seen": "2027-01-01T11:49:27+00:00",
+  "origin": "original"
+ },
+ "kick:benlan": {
+  "language": "tr",
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 9,
+  "peak_viewers": 9,
+  "platform": "kick",
+  "name": "benlan",
+  "clips": 0,
+  "clip_views": 0,
+  "best_score": 0.0,
+  "used": 0,
+  "rejected": 0,
+  "first_seen": "2027-01-01T11:49:27+00:00",
+  "origin": "original"
+ },
+ "kick:donmarkocastelano": {
+  "language": "sk",
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 8,
+  "peak_viewers": 8,
+  "platform": "kick",
+  "name": "donmarkocastelano",
+  "clips": 0,
+  "clip_views": 0,
+  "best_score": 0.0,
+  "used": 0,
+  "rejected": 0,
+  "first_seen": "2027-01-01T11:49:27+00:00",
+  "origin": "original"
+ },
+ "kick:califa": {
+  "language": "en",
+  "last_live": "2027-01-01T11:49:27+00:00",
+  "live_viewers": 8,
+  "peak_viewers": 8,
+  "platform": "kick",
+  "name": "califa",
+  "clips": 0,
+  "clip_views": 0,
+  "best_score": 0.0,
+  "used": 0,
+  "rejected": 0,
+  "first_seen": "2027-01-01T11:49:27+00:00",
+  "origin": "original"
+ },
+ "twitch:Mel2Solid": {
+  "platform": "twitch",
+  "name": "Mel2Solid",
+  "clips": 0,
+  "clip_views": 0,
+  "best_score": 0.0,
+  "used": 0,
+  "rejected": 0,
+  "first_seen": "2027-01-01T11:49:27+00:00",
+  "origin": "original"
+ },
+ "twitch:Repullze": {
+  "platform": "twitch",
+  "name": "Repullze",
+  "clips": 0,
+  "clip_views": 0,
+  "best_score": 0.0,
+  "used": 0,
+  "rejected": 0,
+  "first_seen": "2027-01-01T11:49:27+00:00",
   "origin": "original"
  }
 }

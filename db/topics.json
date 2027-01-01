@@ -2,7 +2,7 @@
  "map_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 1,
-  "previous_24h": 9,
+  "previous_24h": 7,
   "news_24h": 10,
   "examples": [
    {
@@ -10,20 +10,20 @@
     "url": "https://kick.com/f8taljay/clips/clip_01M8C286HFJG889Z9208RYTVDF"
    }
   ],
-  "trend": 0.2
+  "trend": 0.25
  },
  "races": {
   "pillar": "RACING & VEHICLES",
   "last_24h": 0,
   "previous_24h": 1,
-  "news_24h": 2,
+  "news_24h": 4,
   "examples": [],
   "trend": 0.5
  },
  "vehicles": {
   "pillar": "RACING & VEHICLES",
   "last_24h": 3,
-  "previous_24h": 6,
+  "previous_24h": 5,
   "news_24h": 2,
   "examples": [
    {
@@ -39,13 +39,13 @@
     "url": "https://www.twitch.tv/virtuose_off/clip/EasyAdorableButterWoofer-tTDrFSz3Tt9qUzZZ"
    }
   ],
-  "trend": 0.57
+  "trend": 0.67
  },
  "challenges": {
   "pillar": "CHALLENGES & EXPERIMENTS",
   "last_24h": 2,
   "previous_24h": 5,
-  "news_24h": 4,
+  "news_24h": 2,
   "examples": [
    {
     "title": "can in the face",
@@ -60,8 +60,8 @@
  },
  "funny": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 11,
-  "previous_24h": 26,
+  "last_24h": 10,
+  "previous_24h": 22,
   "news_24h": 0,
   "examples": [
    {
@@ -85,18 +85,14 @@
     "url": "https://www.twitch.tv/moonkaselive/clip/SwissOpenUdonPraiseIt-9SEjgSipDlmC5OWZ"
    }
   ],
-  "trend": 0.44
+  "trend": 0.48
  },
  "reactions": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 10,
-  "previous_24h": 9,
-  "news_24h": 1,
+  "last_24h": 9,
+  "previous_24h": 11,
+  "news_24h": 2,
   "examples": [
-   {
-    "title": "GTA 6❗️RANKED #1 BEST DRIVER IN GTA HISTORY❗️VEIN!❣️YAPPING&GAMING&REACTS ◕3◕❣️ !socials !PRIME !tip",
-    "url": "https://www.twitch.tv/michelleyroo/clip/CheerfulPlainTeaDerp-m3NCmldRAkkg-5yR"
-   },
    {
     "title": "crazy npc drivers",
     "url": "https://www.twitch.tv/jaybroski/clip/BadRelentlessSharkFreakinStinkin-8Unf5A5LT_y15EcX"
@@ -112,14 +108,18 @@
    {
     "title": "rage bait",
     "url": "https://www.twitch.tv/mel2solid/clip/OilyEnticingZucchini4Head-oM9rb6LBSbDrxHOg"
+   },
+   {
+    "title": "GTA VI, HORROR, FORTNITE WITH EL SATOSHI - REACTING, JUST CHATTING",
+    "url": "https://kick.com/allinalliance"
    }
   ],
-  "trend": 1.1
+  "trend": 0.83
  },
  "unusual": {
   "pillar": "LEONIDA LIFE & DETAILS",
-  "last_24h": 6,
-  "previous_24h": 6,
+  "last_24h": 5,
+  "previous_24h": 7,
   "news_24h": 1,
   "examples": [
    {
@@ -139,22 +139,18 @@
     "url": "https://www.twitch.tv/therealkhilo/clip/NiceObservantCheesecakeKlappa-exAo-ubtf-1nsVPg"
    },
    {
-    "title": "gta 6 NPCs",
-    "url": "https://www.twitch.tv/igglycute/clip/CalmExpensiveVelociraptorGingerPower-9kCKRsc27nD0wLeW"
+    "title": "weird sound",
+    "url": "https://www.twitch.tv/sashagrey/clip/InquisitiveFitAlpacaKappaRoss-h4-P76SSsnQs_HtG"
    }
   ],
-  "trend": 1.0
+  "trend": 0.75
  },
  "money_tips": {
   "pillar": "CHEATS, TIPS & MONEY",
-  "last_24h": 6,
+  "last_24h": 5,
   "previous_24h": 8,
-  "news_24h": 3,
+  "news_24h": 4,
   "examples": [
-   {
-    "title": "GTA 6❗️RANKED #1 BEST DRIVER IN GTA HISTORY❗️VEIN!❣️YAPPING&GAMING&REACTS ◕3◕❣️ !socials !PRIME !tip",
-    "url": "https://www.twitch.tv/michelleyroo/clip/CheerfulPlainTeaDerp-m3NCmldRAkkg-5yR"
-   },
    {
     "title": "emoneyTakingNotes",
     "url": "https://www.twitch.tv/erobb221/clip/RespectfulDiligentThymeDeIlluminati-BsqYMrAhw6nNJLLD"
@@ -170,13 +166,17 @@
    {
     "title": "Melstroy provided money for a Dice test.",
     "url": "https://kick.com/dimarikpensioner"
+   },
+   {
+    "title": "emoneyTakingNotes",
+    "url": "https://www.twitch.tv/erobb221/clip/RespectfulDiligentThymeDeIlluminati-BsqYMrAhw6nNJLLD"
    }
   ],
-  "trend": 0.78
+  "trend": 0.67
  },
  "english_hype": {
   "pillar": "VIRAL MOMENTS & CHAOS",
-  "last_24h": 3,
+  "last_24h": 2,
   "previous_24h": 16,
   "news_24h": 1,
   "examples": [
@@ -187,13 +187,9 @@
    {
     "title": "explosion",
     "url": "https://www.twitch.tv/caseoh_/clip/ArborealAmericanBaconFailFish-5SSP7oB3O0M9NxNe"
-   },
-   {
-    "title": "epic jump",
-    "url": "https://www.twitch.tv/luvgrayson2/clip/CleverGiftedShingleTTours-_RaMIUe0O_pH6AUL"
    }
   ],
-  "trend": 0.24
+  "trend": 0.18
  },
  "english_vehicles": {
   "pillar": "RACING & VEHICLES",
@@ -206,15 +202,15 @@
  "english_secrets": {
   "pillar": "MAP & SECRET DISCOVERIES",
   "last_24h": 1,
-  "previous_24h": 9,
-  "news_24h": 6,
+  "previous_24h": 7,
+  "news_24h": 5,
   "examples": [
    {
     "title": "GTA 6 Easter Egg hunting Come say | Clip",
     "url": "https://kick.com/f8taljay/clips/clip_01M8C286HFJG889Z9208RYTVDF"
    }
   ],
-  "trend": 0.2
+  "trend": 0.25
  },
  "english_life": {
   "pillar": "LEONIDA LIFE & DETAILS",
