@@ -22376,5 +22376,18 @@
   "verdict": "reject",
   "reason": "braquage, armes, pas assez fort",
   "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-ac67d68608": {
+  "verdict": "narrated",
+  "by": "cloud narration writer 2027-01-02",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": true,
+   "fight_or_crime": true
+  }
  }
 }

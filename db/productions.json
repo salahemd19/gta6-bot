@@ -6976,5 +6976,325 @@
     "volume_db": -26.0
    }
   }
+ },
+ {
+  "id": "vci-n20270102-030143",
+  "created": "2027-01-02T03:01:43+00:00",
+  "template": "narrated",
+  "format": "narrated",
+  "category": "MAP & SECRET DISCOVERIES",
+  "duration_s": 27.146,
+  "hook": "Cet OVNI brûle les voitures au laser, mais il ne touche pas Lucia.",
+  "sources": [
+   {
+    "content_id": "VCI-ac67d68608",
+    "creator": "mahmoojen",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/mahmoojen/clip/ArborealFaintSparrowKreygasm-UNq616WHPU2UqlqY",
+    "rights": "credited_third_party",
+    "start": 35.3,
+    "end": 37.0,
+    "at": 0.0,
+    "len": 1.7,
+    "height": 1080,
+    "dhash": "2827079b9c9e9dd8",
+    "rank": null
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 2736,
+  "qc": {
+   "youtube": "warn",
+   "tiktok": "warn"
+  },
+  "copy": {
+   "youtube": {
+    "title": "GTA 6 : un OVNI détruit des voitures au laser, mais épargne Lucia",
+    "description": "Cet OVNI brûle les voitures au laser, mais il ne touche pas Lucia. Au départ, un policier lui dit qu'elle n'a rien à faire là.\n\nGameplay : mahmoojen sur Twitch – https://www.twitch.tv/mahmoojen/clip/ArborealFaintSparrowKreygasm-UNq616WHPU2UqlqY\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts"
+   },
+   "tiktok": {
+    "caption": "GTA 6 : un OVNI détruit des voitures au laser, mais épargne Lucia\n🎥 mahmoojen\n#GTA6 #GTA6FR #GTA6Gameplay #pourtoi"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-night-drive",
+    "title": "VCI Night Drive",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-night-drive.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-night-drive",
+    "title": "VCI Night Drive",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-night-drive.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   }
+  }
+ },
+ {
+  "id": "vci-n20270102-034743",
+  "created": "2027-01-02T03:47:43+00:00",
+  "template": "narrated",
+  "format": "narrated",
+  "category": "VIRAL MOMENTS & CHAOS",
+  "duration_s": 20.973,
+  "hook": "Le coffre-fort qu'il traîne vient de faire décoller un SUV.",
+  "sources": [
+   {
+    "content_id": "VCI-c2a9a60d5d",
+    "creator": "fliggity",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/fliggity/clip/SmilingImpossibleSardineTakeNRG-svzDRT_aGuf4iMgi",
+    "rights": "credited_third_party",
+    "start": 21.2,
+    "end": 24.52,
+    "at": 0.0,
+    "len": 3.32,
+    "height": 1080,
+    "dhash": "7aece8ca1d9a84a0",
+    "rank": null
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 1933,
+  "qc": {
+   "youtube": "warn",
+   "tiktok": "warn"
+  },
+  "copy": {
+   "youtube": {
+    "title": "GTA 6 : le coffre-fort qu'il traîne derrière son pick-up retourne un SUV",
+    "description": "Le coffre-fort qu'il traîne vient de faire décoller un SUV. Sa mission : fuir avec ce coffre.\n\nGameplay : fliggity sur Twitch – https://www.twitch.tv/fliggity/clip/SmilingImpossibleSardineTakeNRG-svzDRT_aGuf4iMgi\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts"
+   },
+   "tiktok": {
+    "caption": "GTA 6 : le coffre-fort qu'il traîne derrière son pick-up retourne un SUV\n🎥 fliggity\n#GTA6 #GTA6FR #GTA6Gameplay #pourtoi"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   }
+  }
+ },
+ {
+  "id": "vci-n20270102-042006",
+  "created": "2027-01-02T04:20:06+00:00",
+  "template": "narrated",
+  "format": "narrated",
+  "category": "VIRAL MOMENTS & CHAOS",
+  "duration_s": 25.02,
+  "hook": "Éjecté de sa moto, il se relève et cherche une voiture au téléphone.",
+  "sources": [
+   {
+    "content_id": "VCI-9f20448318",
+    "creator": "hctuan",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/hctuan/clip/EagerWiseEndiveCmonBruh-_MHN4n9QfaIk_nFX",
+    "rights": "credited_third_party",
+    "start": 13.8,
+    "end": 15.34,
+    "at": 0.0,
+    "len": 1.54,
+    "height": 1080,
+    "dhash": "cce2b23aeec9b9e9",
+    "rank": null
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 2357,
+  "qc": {
+   "youtube": "warn",
+   "tiktok": "blocked"
+  },
+  "copy": {
+   "youtube": {
+    "title": "GTA 6 : éjecté de sa moto, il se relève et cherche une voiture au téléphone",
+    "description": "Éjecté de sa moto, il se relève et cherche une voiture au téléphone. Avant ça, il jouait à se faufiler dans le trafic.\n\nGameplay : hctuan sur Twitch – https://www.twitch.tv/hctuan/clip/EagerWiseEndiveCmonBruh-_MHN4n9QfaIk_nFX\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts"
+   },
+   "tiktok": {
+    "caption": "GTA 6 : éjecté de sa moto, il se relève et cherche une voiture au téléphone\n🎥 hctuan\n#GTA6 #GTA6FR #GTA6Gameplay #pourtoi"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-drift",
+    "title": "VCI Drift",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   }
+  }
+ },
+ {
+  "id": "vci-n20270102-045943",
+  "created": "2027-01-02T04:59:43+00:00",
+  "template": "narrated",
+  "format": "narrated",
+  "category": "VIRAL MOMENTS & CHAOS",
+  "duration_s": 27.741,
+  "hook": "Il sort d'un carambolage, et il se retourne juste après, sur un pont.",
+  "sources": [
+   {
+    "content_id": "VCI-08b21ddfcd",
+    "creator": "sackzi",
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/sackzi/clip/BlazingWildPandaPhilosoraptor-RH5nIY2lTLaBlcYz",
+    "rights": "credited_third_party",
+    "start": 30.8,
+    "end": 32.67,
+    "at": 0.0,
+    "len": 1.87,
+    "height": 1080,
+    "dhash": "9050e0e0e0e868f8",
+    "rank": null
+   }
+  ],
+  "status": "ready_for_approval",
+  "render_seconds": 2208,
+  "qc": {
+   "youtube": "warn",
+   "tiktok": "warn"
+  },
+  "copy": {
+   "youtube": {
+    "title": "GTA 6 : il sort d'un carambolage, puis son 4x4 se retourne sur un pont",
+    "description": "Il sort d'un carambolage, et il se retourne juste après, sur un pont. Au début, son quatre-quatre est coincé sur la glissière.\n\nGameplay : sackzi sur Twitch – https://www.twitch.tv/sackzi/clip/BlazingWildPandaPhilosoraptor-RH5nIY2lTLaBlcYz\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts"
+   },
+   "tiktok": {
+    "caption": "GTA 6 : il sort d'un carambolage, puis son 4x4 se retourne sur un pont\n🎥 sackzi\n#GTA6 #GTA6FR #GTA6Gameplay #pourtoi"
+   }
+  },
+  "music": {
+   "youtube": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   },
+   "tiktok": {
+    "mode": "mixed into file",
+    "id": "vci-heist",
+    "title": "VCI Heist",
+    "artist": "VICECITY INTEL (original)",
+    "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
+    "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
+    "permitted": "APPROVED",
+    "platforms": {
+     "youtube": "APPROVED",
+     "tiktok": "APPROVED",
+     "reels": "APPROVED"
+    },
+    "attribution": "None",
+    "conditions": "None",
+    "monetization": "Allowed",
+    "alternatives": [],
+    "volume_db": -26.0
+   }
+  }
  }
 ]

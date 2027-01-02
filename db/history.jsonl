@@ -111054,3 +111054,18 @@
 {"at": "2027-01-02T03:06:36+00:00", "id": "VCI-a7060cb4cf", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "ANALYSED"], "state": ["active", "rejected"]}, "note": "sync"}
 {"at": "2027-01-02T03:06:36+00:00", "id": "VCI-42d0c524cb", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 6.72], "suggested_hook": ["", "REGARDE BIEN CETTE TECHNIQUE"], "suggested_title": ["", "Regarde bien cette technique 😱 (@kingjayclouted)"]}, "note": "sync"}
 {"at": "2027-01-02T03:06:36+00:00", "id": "VCI-dad28117cb", "by": "pipeline", "changes": {"stage": ["DISCOVERED", "RIGHTS_RECORDED"], "viral_potential": [null, 7.41], "suggested_hook": ["", "CE DÉTAIL DE LEONIDA EST FOU"], "suggested_title": ["", "Ce détail de leonida est fou 😱 (@dorozea)"]}, "note": "sync"}
+{"at": "2027-01-02T03:47:41+00:00", "id": "VCI-ac67d68608", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2027-01-02T03:47:41+00:00", "id": "VCI-ac67d68608", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}
+{"at": "2027-01-02T03:47:41+00:00", "id": "VCI-87ec311c2e", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2027-01-02T03:47:41+00:00", "id": "VCI-c356f607e9", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2027-01-02T04:20:04+00:00", "id": "VCI-c2a9a60d5d", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2027-01-02T04:20:04+00:00", "id": "VCI-c2a9a60d5d", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}
+{"at": "2027-01-02T04:59:41+00:00", "id": "VCI-9f20448318", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2027-01-02T04:59:41+00:00", "id": "VCI-9f20448318", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}
+{"at": "2027-01-02T04:59:41+00:00", "id": "VCI-e80f526148", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2027-01-02T04:59:41+00:00", "id": "VCI-3487393916", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2027-01-02T05:36:52+00:00", "id": "VCI-08b21ddfcd", "by": "factory", "changes": {"status": ["analysed", "produced"]}, "note": "produced"}
+{"at": "2027-01-02T05:36:52+00:00", "id": "VCI-08b21ddfcd", "by": "factory", "changes": {"stage": ["RIGHTS_RECORDED", "PRODUCED"], "production_status": ["none", "produced"]}, "note": "sync"}
+{"at": "2027-01-02T05:36:52+00:00", "id": "VCI-6946f49b1a", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2027-01-02T05:36:52+00:00", "id": "VCI-10278d0560", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
+{"at": "2027-01-02T05:36:52+00:00", "id": "VCI-9d889c5688", "by": "factory", "changes": {"state": ["active", "expired"]}, "note": "sync"}
