@@ -1,0 +1,98 @@
+{
+ "VCI-eb4e7dae8a": {
+  "verdict": "reject",
+  "reason": "Hélico dans l'eau puis mort, setup/payoff pas clair, reste conduite sans événement"
+ },
+ "VCI-1486f1fa1c": {
+  "verdict": "reject",
+  "reason": "Téléphone puis conduite de pick-up sans événement"
+ },
+ "VCI-6562e0f8d8": {
+  "verdict": "reject",
+  "reason": "Mission infiltration/cinématique dans un entrepôt sombre, pas d'événement net"
+ },
+ "VCI-af23e24c2e": {
+  "verdict": "reject",
+  "reason": "Conduite et course à pied sans payoff clair, pas de moment net"
+ },
+ "VCI-9f6a9c56f1": {
+  "verdict": "reject",
+  "reason": "Carte, téléphone et marche, aucun événement"
+ },
+ "VCI-8e70d6fd74": {
+  "verdict": "reject",
+  "reason": "Escalade et exploration, aucun événement"
+ },
+ "VCI-a01c8697a0": {
+  "verdict": "reject",
+  "reason": "Nage, bateau, carte et marche, aucun événement"
+ },
+ "VCI-3c04a4763d": {
+  "verdict": "reject",
+  "reason": "Survol en avion sur le paysage, aucun événement"
+ },
+ "VCI-7f4fd99c92": {
+  "verdict": "reject",
+  "reason": "Moto puis chute violente sur personne, moment confus"
+ },
+ "VCI-3c1fcb594c": {
+  "verdict": "reject",
+  "reason": "Scène de nuit avec police et armes, pas d'événement net"
+ },
+ "VCI-67082c114e": {
+  "verdict": "reject",
+  "reason": "Jet-ski en mer sans incident puis écran de mort"
+ },
+ "VCI-d80f9afb01": {
+  "verdict": "reject",
+  "reason": "Fusillade/violence sur personnes, sombre et confus"
+ },
+ "VCI-d7fb5a3e08": {
+  "verdict": "reject",
+  "reason": "Poursuite/flics avec violence sur personne, moment décousu avec coupures"
+ },
+ "VCI-7d5dc72f54": {
+  "verdict": "reject",
+  "reason": "Moto de nuit sans incident, trop sombre"
+ },
+ "VCI-70fb440715": {
+  "verdict": "reject",
+  "reason": "Exercice de salle de sport, bug mineur, pas d'événement partageable"
+ },
+ "VCI-d3df2793dc": {
+  "verdict": "reject",
+  "reason": "Fusillade avec armes, sombre, pas d'événement net"
+ },
+ "VCI-6468043741": {
+  "verdict": "reject",
+  "reason": "Cinématique d'histoire puis marche"
+ },
+ "VCI-eae81fa98c": {
+  "verdict": "reject",
+  "reason": "Camion-citerne vu d'en haut, événement pas assez clair"
+ },
+ "VCI-15c82af4e8": {
+  "verdict": "reject",
+  "reason": "Menu, moto, nage, aucun événement net"
+ },
+ "VCI-82b72b0398": {
+  "verdict": "reject",
+  "reason": "Exploration d'un bâtiment, combat au sol, pas d'événement net"
+ },
+ "VCI-3670464843": {
+  "verdict": "reject",
+  "reason": "Marche sur une plage, rien ne se passe"
+ },
+ "VCI-e33396f129": {
+  "verdict": "reject",
+  "reason": "Cambriolage de coffre avec armes et cinématique"
+ },
+ "VCI-9ef0b2b43f": {
+  "verdict": "reject",
+  "reason": "Braquage de magasin avec armes, format non exploitable"
+ },
+ "VCI-694ac5d79e": {
+  "verdict": "reject",
+  "reason": "Braquage de supérette avec armes, pas de moment net"
+ }
+}
