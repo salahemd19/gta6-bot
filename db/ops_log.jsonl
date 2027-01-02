@@ -1577,3 +1577,13 @@
 {"at": "2027-01-02T08:30:11+00:00", "job": "analytics_collect", "result": "ok", "detail": "45 YouTube readings; 71 new retention readings"}
 {"at": "2027-01-02T08:30:14+00:00", "job": "social_stats", "result": "ok", "detail": "TikTok: 35 readings, confirmed public: none new"}
 {"at": "2027-01-02T08:30:14+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
+{"at": "2027-01-02T10:12:58+00:00", "job": "approvals", "result": "ok", "detail": "no new decision"}
+{"at": "2027-01-02T10:17:08+00:00", "job": "reviews", "result": "ok", "detail": "no new verdict"}
+{"at": "2027-01-02T10:17:08+00:00", "job": "calendar", "result": "ok", "detail": "youtube 2/2 today | tiktok 2/4 today | instagram 4/4 today"}
+{"at": "2027-01-02T10:17:08+00:00", "job": "post_youtube", "result": "ok", "detail": "nothing to upload"}
+{"at": "2027-01-02T10:17:08+00:00", "job": "post_buffer", "result": "ok", "detail": "scheduled nothing; confirmed nothing"}
+{"at": "2027-01-02T10:17:08+00:00", "job": "verify_youtube", "result": "ok", "detail": "nothing to verify"}
+{"at": "2027-01-02T10:17:11+00:00", "job": "analytics_collect", "result": "ok", "detail": "46 YouTube readings; 70 new retention readings"}
+{"at": "2027-01-02T10:17:13+00:00", "job": "social_stats", "result": "ok", "detail": "TikTok: 35 readings, confirmed public: none new"}
+{"at": "2027-01-02T10:17:13+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
+{"at": "2027-01-02T10:17:13+00:00", "job": "produce", "result": "ok", "detail": "automatic approval: the daily job makes the videos (ops.yml daily cron)"}
