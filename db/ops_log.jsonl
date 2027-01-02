@@ -1598,3 +1598,4 @@
 {"at": "2027-01-02T12:05:40+00:00", "job": "analytics_report", "result": "ok", "detail": "youtube: 214 videos, 94 with 24 h; tiktok: 81 videos, 34 with 24 h; instagram: 39 videos, 13 with 24 h"}
 {"at": "2027-01-02T12:05:41+00:00", "job": "monitor", "result": "ok", "detail": "0 checks; alerts: none; unexpected state changes: 0"}
 {"at": "2027-01-02T12:05:45+00:00", "job": "recovery", "result": "ok", "detail": "telegram.yml was stale; started again"}
+{"at": "2027-01-02T12:32:08+00:00", "job": "daily", "result": "ok", "detail": "already 4 made today | youtube 2/2 today | tiktok 2/4 today | instagram 4/4 today"}
