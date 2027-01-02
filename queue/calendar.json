@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T06:39+00:00",
+ "generated": "2027-01-02T07:12+00:00",
  "level": 0,
  "timezone": "Europe/London",
  "platforms": {
@@ -12,68 +12,18 @@
       {
        "local": "12:45",
        "utc": "2027-01-02T12:45+00:00",
+       "window": "fixed",
        "id": "vci-n20270102-045943",
-       "window": "lunch",
-       "status": "assigned",
-       "title": "GTA 6 : il sort d'un carambolage, puis son 4x4 se retourne sur un pont",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-n20270102-045943_youtube.mp4",
-        "title": "GTA 6 : il sort d'un carambolage, puis son 4x4 se retourne sur un pont",
-        "description": "Il sort d'un carambolage, et il se retourne juste après, sur un pont. Au début, son quatre-quatre est coincé sur la glissière.\n\nGameplay : sackzi sur Twitch – https://www.twitch.tv/sackzi/clip/BlazingWildPandaPhilosoraptor-RH5nIY2lTLaBlcYz\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
-        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-heist",
-         "title": "VCI Heist",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [],
-         "volume_db": -26.0
-        }
-       }
+       "status": "scheduled",
+       "title": "GTA 6 : il sort d'un carambolage, puis son 4x4 se retourne sur un pont"
       },
       {
        "local": "20:15",
        "utc": "2027-01-02T20:15+00:00",
+       "window": "fixed",
        "id": "vci-n20270102-030143",
-       "window": "evening",
-       "status": "assigned",
-       "title": "GTA 6 : un OVNI détruit des voitures au laser, mais épargne Lucia",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-n20270102-030143_youtube.mp4",
-        "title": "GTA 6 : un OVNI détruit des voitures au laser, mais épargne Lucia",
-        "description": "Cet OVNI brûle les voitures au laser, mais il ne touche pas Lucia. Au départ, un policier lui dit qu'elle n'a rien à faire là.\n\nGameplay : mahmoojen sur Twitch – https://www.twitch.tv/mahmoojen/clip/ArborealFaintSparrowKreygasm-UNq616WHPU2UqlqY\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
-        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-night-drive",
-         "title": "VCI Night Drive",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-night-drive.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [],
-         "volume_db": -26.0
-        }
-       }
+       "status": "scheduled",
+       "title": "GTA 6 : un OVNI détruit des voitures au laser, mais épargne Lucia"
       }
      ]
     },
@@ -84,68 +34,18 @@
       {
        "local": "12:45",
        "utc": "2027-01-03T12:45+00:00",
+       "window": "fixed",
        "id": "vci-n20270102-042006",
-       "window": "lunch",
-       "status": "assigned",
-       "title": "GTA 6 : éjecté de sa moto, il se relève et cherche une voiture au téléphone",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-n20270102-042006_youtube.mp4",
-        "title": "GTA 6 : éjecté de sa moto, il se relève et cherche une voiture au téléphone",
-        "description": "Éjecté de sa moto, il se relève et cherche une voiture au téléphone. Avant ça, il jouait à se faufiler dans le trafic.\n\nGameplay : hctuan sur Twitch – https://www.twitch.tv/hctuan/clip/EagerWiseEndiveCmonBruh-_MHN4n9QfaIk_nFX\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
-        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-drift",
-         "title": "VCI Drift",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [],
-         "volume_db": -26.0
-        }
-       }
+       "status": "scheduled",
+       "title": "GTA 6 : éjecté de sa moto, il se relève et cherche une voiture au téléphone"
       },
       {
        "local": "20:15",
        "utc": "2027-01-03T20:15+00:00",
+       "window": "fixed",
        "id": "vci-n20270102-034743",
-       "window": "evening",
-       "status": "assigned",
-       "title": "GTA 6 : le coffre-fort qu'il traîne derrière son pick-up retourne un SUV",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-n20270102-034743_youtube.mp4",
-        "title": "GTA 6 : le coffre-fort qu'il traîne derrière son pick-up retourne un SUV",
-        "description": "Le coffre-fort qu'il traîne vient de faire décoller un SUV. Sa mission : fuir avec ce coffre.\n\nGameplay : fliggity sur Twitch – https://www.twitch.tv/fliggity/clip/SmilingImpossibleSardineTakeNRG-svzDRT_aGuf4iMgi\n\n#GTA6 #GTA6FR #GrandTheftAuto6 #Shorts",
-        "tags": "GTA 6, GTA VI, GTA 6 FR, Vice City",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-heist",
-         "title": "VCI Heist",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [],
-         "volume_db": -26.0
-        }
-       }
+       "status": "scheduled",
+       "title": "GTA 6 : le coffre-fort qu'il traîne derrière son pick-up retourne un SUV"
       }
      ]
     },
@@ -186,64 +86,18 @@
       {
        "local": "12:45",
        "utc": "2027-01-02T12:45+00:00",
+       "window": "fixed",
        "id": "vci-n20270102-045943",
-       "window": "lunch",
-       "status": "assigned",
-       "title": "GTA 6 : il sort d'un carambolage, puis son 4x4 se retourne sur un pont",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-n20270102-045943_tiktok.mp4",
-        "caption": "GTA 6 : il sort d'un carambolage, puis son 4x4 se retourne sur un pont\n🎥 sackzi\n#GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-heist",
-         "title": "VCI Heist",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [],
-         "volume_db": -26.0
-        }
-       }
+       "status": "scheduled",
+       "title": "GTA 6 : il sort d'un carambolage, puis son 4x4 se retourne sur un pont"
       },
       {
        "local": "16:30",
        "utc": "2027-01-02T16:30+00:00",
+       "window": "fixed",
        "id": "vci-n20270102-030143",
-       "window": "afternoon",
-       "status": "assigned",
-       "title": "GTA 6 : un OVNI détruit des voitures au laser, mais épargne Lucia",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-n20270102-030143_tiktok.mp4",
-        "caption": "GTA 6 : un OVNI détruit des voitures au laser, mais épargne Lucia\n🎥 mahmoojen\n#GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-night-drive",
-         "title": "VCI Night Drive",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-night-drive.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [],
-         "volume_db": -26.0
-        }
-       }
+       "status": "scheduled",
+       "title": "GTA 6 : un OVNI détruit des voitures au laser, mais épargne Lucia"
       },
       {
        "local": "19:20",
@@ -354,126 +208,34 @@
       {
        "local": "12:45",
        "utc": "2027-01-02T12:45+00:00",
+       "window": "fixed",
        "id": "vci-n20270102-045943",
-       "window": "lunch",
-       "status": "assigned",
-       "title": "GTA 6 : il sort d'un carambolage, puis son 4x4 se retourne sur un pont",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-n20270102-045943_youtube.mp4",
-        "caption": "GTA 6 : il sort d'un carambolage, puis son 4x4 se retourne sur un pont\n🎥 sackzi\n#GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-heist",
-         "title": "VCI Heist",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [],
-         "volume_db": -26.0
-        }
-       }
+       "status": "scheduled",
+       "title": "GTA 6 : il sort d'un carambolage, puis son 4x4 se retourne sur un pont"
       },
       {
        "local": "16:30",
        "utc": "2027-01-02T16:30+00:00",
+       "window": "fixed",
        "id": "vci-n20270102-030143",
-       "window": "afternoon",
-       "status": "assigned",
-       "title": "GTA 6 : un OVNI détruit des voitures au laser, mais épargne Lucia",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-n20270102-030143_youtube.mp4",
-        "caption": "GTA 6 : un OVNI détruit des voitures au laser, mais épargne Lucia\n🎥 mahmoojen\n#GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-night-drive",
-         "title": "VCI Night Drive",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-night-drive.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [],
-         "volume_db": -26.0
-        }
-       }
+       "status": "scheduled",
+       "title": "GTA 6 : un OVNI détruit des voitures au laser, mais épargne Lucia"
       },
       {
        "local": "19:20",
        "utc": "2027-01-02T19:20+00:00",
+       "window": "fixed",
        "id": "vci-n20270102-042006",
-       "window": "evening",
-       "status": "assigned",
-       "title": "GTA 6 : éjecté de sa moto, il se relève et cherche une voiture au téléphone",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-n20270102-042006_youtube.mp4",
-        "caption": "GTA 6 : éjecté de sa moto, il se relève et cherche une voiture au téléphone\n🎥 hctuan\n#GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-drift",
-         "title": "VCI Drift",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-drift.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [],
-         "volume_db": -26.0
-        }
-       }
+       "status": "scheduled",
+       "title": "GTA 6 : éjecté de sa moto, il se relève et cherche une voiture au téléphone"
       },
       {
        "local": "21:05",
        "utc": "2027-01-02T21:05+00:00",
+       "window": "fixed",
        "id": "vci-n20270102-034743",
-       "window": "evening",
-       "status": "assigned",
-       "title": "GTA 6 : le coffre-fort qu'il traîne derrière son pick-up retourne un SUV",
-       "package": {
-        "video_url": "https://github.com/salahemd19/gta6-bot/releases/download/clips/vci-n20270102-034743_youtube.mp4",
-        "caption": "GTA 6 : le coffre-fort qu'il traîne derrière son pick-up retourne un SUV\n🎥 fliggity\n#GTA6 #GTA6FR #GTA6Gameplay #pourtoi",
-        "music": {
-         "mode": "mixed into file",
-         "id": "vci-heist",
-         "title": "VCI Heist",
-         "artist": "VICECITY INTEL (original)",
-         "source": "music/original/vci-heist.mp3 (synthesised by music/make_beats.py)",
-         "licence": "Original composition synthesised for VICECITY INTEL, no samples; we own it",
-         "permitted": "APPROVED",
-         "platforms": {
-          "youtube": "APPROVED",
-          "tiktok": "APPROVED",
-          "reels": "APPROVED"
-         },
-         "attribution": "None",
-         "conditions": "None",
-         "monetization": "Allowed",
-         "alternatives": [],
-         "volume_db": -26.0
-        }
-       }
+       "status": "scheduled",
+       "title": "GTA 6 : le coffre-fort qu'il traîne derrière son pick-up retourne un SUV"
       }
      ]
     },
