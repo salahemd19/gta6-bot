@@ -22389,5 +22389,151 @@
    "explosion": true,
    "fight_or_crime": true
   }
+ },
+ "VCI-5a6336cd84": {
+  "verdict": "reject",
+  "reason": "Chariot élévateur qui roule, carte et conduite sans événement",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-54cac4351c": {
+  "verdict": "reject",
+  "reason": "Un seul choc dans 60 s, pas de setup/payoff clair dans une fenêtre de 8 s",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-a3efaf4a64": {
+  "verdict": "reject",
+  "reason": "Fusillade/explosions sur balcon avec armes, pas d'événement net à partager",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-f4f7fc51a3": {
+  "verdict": "reject",
+  "reason": "Bagarre de plage avec coups et arrestation, violence sur personnes, pas un moment net",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-8798733b44": {
+  "verdict": "reject",
+  "reason": "Pas GTA 6: compte à rebours du Nouvel An",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-db6df2243a": {
+  "verdict": "reject",
+  "reason": "Pas GTA 6 (Elden Ring)",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-89c607cb4b": {
+  "verdict": "reject",
+  "reason": "Course circuit avec menus/écran de résultat, pas d'événement net",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-f09a6ba39d": {
+  "verdict": "reject",
+  "reason": "Accrochage avec la police: choc pas clairement visible dans les images, score 7 max",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-e579a3c2e7": {
+  "verdict": "reject",
+  "reason": "Conduite sans incident puis carte",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-44f8001590": {
+  "verdict": "reject",
+  "reason": "Personnage qui court, rien ne se passe",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-28ea99b727": {
+  "verdict": "reject",
+  "reason": "Cinématique de l'histoire (chute de moto scénarisée)",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-572544bedb": {
+  "verdict": "reject",
+  "reason": "Dispute/bagarre entre PNJ, violence sur personne, pas d'événement net",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-2d5509ba27": {
+  "verdict": "reject",
+  "reason": "Marche de nuit, trop sombre, rien ne se passe",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-dce202432f": {
+  "verdict": "reject",
+  "reason": "Scène de combat/mort avec violence, écran de mort, pas de moment net",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-07bbd1201b": {
+  "verdict": "reject",
+  "reason": "Course à pied, menu, rien ne se passe",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-a7caefa160": {
+  "verdict": "reject",
+  "reason": "Chute mineure d'un PNJ d'un quad, événement faible (6 max)",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-1708679f08": {
+  "verdict": "reject",
+  "reason": "Marche en forêt, rien ne se passe",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-a6c7a4e84e": {
+  "verdict": "reject",
+  "reason": "Exploration à pied, rien ne se passe",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-85e9a64145": {
+  "verdict": "reject",
+  "reason": "Scène de nuit sombre avec armes, pas d'événement net",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-ab8860380e": {
+  "verdict": "reject",
+  "reason": "Chute de moto mineure, événement faible (6 max)",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-954e8e8002": {
+  "verdict": "reject",
+  "reason": "Ascenseur/cinématique et téléphone, pas d'événement",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-42d0c524cb": {
+  "verdict": "reject",
+  "reason": "Course à pied dans un quartier, rien ne se passe",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-6298b61364": {
+  "verdict": "reject",
+  "reason": "Menu de trophées puis discussion, pas d'événement",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-1cb0888a10": {
+  "verdict": "keep",
+  "action_fr": "Une voiture à stickers roule en ville puis se retourne en plein carrefour avant de retomber sur ses roues.",
+  "hooks_fr": [
+   "CE CARREFOUR VA FAIRE QUOI À LA VOITURE ?",
+   "LA VOITURE À STICKERS : ELLE PASSE OU PAS ?",
+   "CETTE BAGNOLE, ELLE FINIT OÙ ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   19.0,
+   29.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.4,
+  "impact_s": 22.6,
+  "title_fr": "Une voiture se retourne à un carrefour",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2027-01-02"
  }
 }
