@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T23:50+00:00",
+ "generated": "2027-01-02T12:05+00:00",
  "platforms": {
   "youtube": {
    "retention_by": {
@@ -11,32 +11,16 @@
      },
      {
       "group": "RACING & VEHICLES",
-      "n": 5,
-      "median_retention_pct": 75.4
+      "n": 4,
+      "median_retention_pct": 90.0
      },
      {
       "group": "VIRAL MOMENTS & CHAOS",
-      "n": 6,
-      "median_retention_pct": 75.1
+      "n": 5,
+      "median_retention_pct": 79.5
      }
     ],
-    "series": [
-     {
-      "group": "THE TEST DRIVE",
-      "n": 1,
-      "median_retention_pct": 75.4
-     },
-     {
-      "group": "LE BANC D'ESSAI",
-      "n": 1,
-      "median_retention_pct": 71.9
-     },
-     {
-      "group": "ALERTE LEONIDA",
-      "n": 1,
-      "median_retention_pct": 62.9
-     }
-    ],
+    "series": [],
     "hook": [
      {
       "group": "Blue Sports Car Crashes Into a Candybox Truck",
@@ -54,6 +38,11 @@
       "median_retention_pct": 100.7
      },
      {
+      "group": "LA PORSCHE ROUGE PASSE AVANT LE TRAIN ?",
+      "n": 1,
+      "median_retention_pct": 98.7
+     },
+     {
       "group": "Lucia Falls Off a Highway Overpass",
       "n": 1,
       "median_retention_pct": 97.7
@@ -69,16 +58,6 @@
       "median_retention_pct": 79.5
      },
      {
-      "group": "THIS RACE CRASH IS WILD",
-      "n": 1,
-      "median_retention_pct": 75.4
-     },
-     {
-      "group": "ELLE SE CRASHE SUR L'AUTOROUTE !",
-      "n": 1,
-      "median_retention_pct": 71.9
-     },
-     {
       "group": "SAUT EN PARACHUTE DEPUIS UNE TOUR",
       "n": 1,
       "median_retention_pct": 70.6
@@ -89,11 +68,6 @@
       "median_retention_pct": 70.4
      },
      {
-      "group": "LA MOTO SLALOME ENTRE LES VOITURES",
-      "n": 1,
-      "median_retention_pct": 62.9
-     },
-     {
       "group": "POSER L'AVION",
       "n": 1,
       "median_retention_pct": 59.5
@@ -102,45 +76,30 @@
     "format": [
      {
       "group": "raw",
-      "n": 9,
-      "median_retention_pct": 81.2
-     },
-     {
-      "group": "top2",
-      "n": 1,
-      "median_retention_pct": 75.4
-     },
-     {
-      "group": "top3",
-      "n": 2,
-      "median_retention_pct": 67.4
+      "n": 10,
+      "median_retention_pct": 89.5
      }
     ],
     "length": [
      {
       "group": "under 20 s",
-      "n": 12,
-      "median_retention_pct": 77.5
+      "n": 10,
+      "median_retention_pct": 89.5
      }
     ],
     "source_type": [
      {
       "group": "single creator",
-      "n": 9,
-      "median_retention_pct": 81.2
-     },
-     {
-      "group": "compilation of several creators",
-      "n": 3,
-      "median_retention_pct": 71.9
+      "n": 10,
+      "median_retention_pct": 89.5
      }
     ]
    },
    "videos": 214,
-   "measured_24h": 92,
+   "measured_24h": 94,
    "median_24h": 117.5,
-   "median_latest_views": 78.0,
-   "median_like_rate_pct": 1.12,
+   "median_latest_views": 73.0,
+   "median_like_rate_pct": 1.22,
    "views_per_follower_median": 3.66,
    "top_share_of_views": 0.07,
    "not_collected": [
@@ -157,17 +116,17 @@
       "enough": false
      },
      {
+      "group": "VIRAL MOMENTS & CHAOS",
+      "n": 40,
+      "median_24h": 188.5,
+      "vs_platform": 1.6,
+      "enough": true
+     },
+     {
       "group": "RACING & VEHICLES",
       "n": 28,
       "median_24h": 183.5,
       "vs_platform": 1.56,
-      "enough": true
-     },
-     {
-      "group": "VIRAL MOMENTS & CHAOS",
-      "n": 39,
-      "median_24h": 163,
-      "vs_platform": 1.39,
       "enough": true
      },
      {
@@ -448,6 +407,13 @@
       "enough": false
      },
      {
+      "group": "LA BERLINE NOIRE : QUEL TONNEAU ?",
+      "n": 1,
+      "median_24h": 214,
+      "vs_platform": 1.82,
+      "enough": false
+     },
+     {
       "group": "ELLE SE CRASHE SUR L'AUTOROUTE !",
       "n": 1,
       "median_24h": 198,
@@ -710,9 +676,9 @@
     "format": [
      {
       "group": "raw",
-      "n": 45,
-      "median_24h": 513,
-      "vs_platform": 4.37,
+      "n": 46,
+      "median_24h": 493.5,
+      "vs_platform": 4.2,
       "enough": true
      },
      {
@@ -754,9 +720,9 @@
     "length": [
      {
       "group": "under 20 s",
-      "n": 66,
-      "median_24h": 226.0,
-      "vs_platform": 1.92,
+      "n": 67,
+      "median_24h": 214,
+      "vs_platform": 1.82,
       "enough": true
      },
      {
@@ -770,9 +736,9 @@
     "source_type": [
      {
       "group": "single creator",
-      "n": 54,
-      "median_24h": 296.5,
-      "vs_platform": 2.52,
+      "n": 55,
+      "median_24h": 254,
+      "vs_platform": 2.16,
       "enough": true
      },
      {
@@ -792,17 +758,17 @@
       "enough": true
      },
      {
-      "group": "Friday",
-      "n": 12,
-      "median_24h": 370.0,
-      "vs_platform": 3.15,
-      "enough": true
-     },
-     {
       "group": "Tuesday",
       "n": 14,
       "median_24h": 316.0,
       "vs_platform": 2.69,
+      "enough": true
+     },
+     {
+      "group": "Friday",
+      "n": 14,
+      "median_24h": 249.0,
+      "vs_platform": 2.12,
       "enough": true
      },
      {
@@ -851,7 +817,7 @@
      },
      {
       "group": "outside windows",
-      "n": 30,
+      "n": 32,
       "median_24h": 83.5,
       "vs_platform": 0.71,
       "enough": true
@@ -1505,12 +1471,12 @@
   {
    "platform": "youtube",
    "level": "test",
-   "text": "format: 'raw' (n=45, median 513) is ahead of 'top3' (n=21, median 117). Give it more slots and keep measuring; this is a correlation."
+   "text": "format: 'raw' (n=46, median 494) is ahead of 'top3' (n=21, median 117). Give it more slots and keep measuring; this is a correlation."
   },
   {
    "platform": "youtube",
    "level": "test",
-   "text": "source_type: 'single creator' (n=54, median 296) is ahead of 'compilation of several creators' (n=24, median 129). Give it more slots and keep measuring; this is a correlation."
+   "text": "source_type: 'single creator' (n=55, median 254) is ahead of 'compilation of several creators' (n=24, median 129). Give it more slots and keep measuring; this is a correlation."
   },
   {
    "platform": "youtube",
@@ -1598,7 +1564,7 @@
     },
     {
      "group": "outside windows",
-     "n": 30,
+     "n": 32,
      "median_24h": 83.5
     },
     {
@@ -1618,8 +1584,8 @@
    "arms": [
     {
      "group": "raw",
-     "n": 45,
-     "median_24h": 513
+     "n": 46,
+     "median_24h": 493.5
     },
     {
      "group": "top",
@@ -1658,8 +1624,8 @@
    "arms": [
     {
      "group": "under 20 s",
-     "n": 66,
-     "median_24h": 226.0
+     "n": 67,
+     "median_24h": 214
     },
     {
      "group": "20-34 s",
@@ -1712,7 +1678,7 @@
    "platform": "instagram",
    "title": "GTA 6 : son 4x4 est couché sur le côté, il le redresse à la main",
    "published_at": "2027-01-01T21:11:10.923Z",
-   "views": 136,
+   "views": 137,
    "views_24h": null,
    "item": "vci-n20270101-185244"
   },
@@ -1720,7 +1686,7 @@
    "platform": "tiktok",
    "title": "GTA 6 : son 4x4 est couché sur le côté, il le redresse à la main 🎥 sa...",
    "published_at": "2027-01-01T21:05:55+00:00",
-   "views": 595,
+   "views": 665,
    "views_24h": null,
    "item": "vci-n20270101-185244"
   },
@@ -1728,7 +1694,7 @@
    "platform": "youtube",
    "title": "GTA 6 : son 4x4 est couché sur le côté, il le redresse à la main",
    "published_at": "2027-01-01T21:00:17Z",
-   "views": 21,
+   "views": 455,
    "views_24h": null,
    "item": "vci-n20270101-185244"
   },
@@ -1736,7 +1702,7 @@
    "platform": "youtube",
    "title": "GTA 6 : sa voiture rose finit sur le toit, elle repart avec celle de la police",
    "published_at": "2027-01-01T20:15:03Z",
-   "views": 37,
+   "views": 676,
    "views_24h": null,
    "item": "vci-n20270101-034153"
   },
@@ -1745,7 +1711,7 @@
    "title": "Tribunal GTA 6 : qui conduit le plus mal à Leonida ?",
    "published_at": "2027-01-01T13:31:21Z",
    "views": 4,
-   "views_24h": null,
+   "views_24h": 4,
    "item": null
   },
   {
@@ -1760,8 +1726,8 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Une berline part en tonneau sur l'autoroute [60FPS]",
    "published_at": "2027-01-01T09:00:27Z",
-   "views": 189,
-   "views_24h": null,
+   "views": 307,
+   "views_24h": 214,
    "item": "vci-20261231-132300"
   },
   {
@@ -1792,7 +1758,7 @@
    "platform": "youtube",
    "title": "GTA 6 : il fonce à l'hôpital, mais sa voiture n'arrive pas au bout",
    "published_at": "2026-12-31T19:20:13Z",
-   "views": 55,
+   "views": 376,
    "views_24h": 47,
    "item": "vci-n20261231-123952"
   },
@@ -1816,7 +1782,7 @@
    "platform": "youtube",
    "title": "GTA 6 : à moto, il s'envole d'un pont levé et retombe sur ses roues",
    "published_at": "2026-12-31T16:30:09Z",
-   "views": 79,
+   "views": 353,
    "views_24h": 56,
    "item": "vci-n20261231-125200"
   },
@@ -1824,7 +1790,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Un pick-up se retourne près d'une voie ferrée [60FPS]",
    "published_at": "2026-12-30T16:30:31Z",
-   "views": 49,
+   "views": 50,
    "views_24h": 40,
    "item": "vci-20261229-103013"
   },
@@ -1840,7 +1806,7 @@
    "platform": "youtube",
    "title": "GTA 6 Gameplay FR – Lucia s'écrase dans un tas de ferraille [60FPS]",
    "published_at": "2026-12-29T21:05:18Z",
-   "views": 95,
+   "views": 96,
    "views_24h": 72,
    "item": "vci-20261227-064037"
   },
