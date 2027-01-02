@@ -22230,5 +22230,151 @@
   "verdict": "reject",
   "reason": "pas d'événement fort (score < 8), cutscene/mission, coupure ou scène sans payoff clair",
   "by": "Cloud Claude review 2027-01-01"
+ },
+ "VCI-b4ad9f71e9": {
+  "verdict": "reject",
+  "reason": "épicerie, aucun événement",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-e852eabb15": {
+  "verdict": "keep",
+  "action_fr": "Un motard percute un obstacle sur une avenue et est éjecté de sa moto.",
+  "hooks_fr": [
+   "LA MOTO S'EN SORT COMMENT ?",
+   "CETTE MOTO PASSE OU CASSE ?",
+   "LE MOTARD VA OÙ APRÈS ÇA ?"
+  ],
+  "category": "RACING & VEHICLES",
+  "strength": 8,
+  "window": [
+   44.5,
+   58.0
+  ],
+  "clean": false,
+  "captions": false,
+  "voice": "streamer",
+  "focus_x": 0.5,
+  "impact_s": 48.8,
+  "title_fr": "Un motard s'écrase sur une avenue",
+  "risk": {
+   "weapons": false,
+   "gunfire": false,
+   "blood": false,
+   "violence_on_person": false,
+   "sexual": false,
+   "explosion": false,
+   "fight_or_crime": false
+  },
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-a136af32d1": {
+  "verdict": "reject",
+  "reason": "balade dans un jardin, rien ne se passe",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-e496098382": {
+  "verdict": "reject",
+  "reason": "fusillade, armes, pas d'événement clair",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-8a0486ace5": {
+  "verdict": "reject",
+  "reason": "bagarre sur personnes, violence",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-f091943e71": {
+  "verdict": "reject",
+  "reason": "cinématique d'histoire",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-87d5bfac92": {
+  "verdict": "reject",
+  "reason": "boutique de vêtements",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-7df2cbe72d": {
+  "verdict": "reject",
+  "reason": "conduite de moto sans incident",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-1c4352bd2c": {
+  "verdict": "reject",
+  "reason": "écran de mort/menu, pas d'événement",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-f69c235ed9": {
+  "verdict": "reject",
+  "reason": "conduite sans incident, facecam seule",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-8fc29fe468": {
+  "verdict": "reject",
+  "reason": "conduite sans incident",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-0609050489": {
+  "verdict": "reject",
+  "reason": "conduite sans incident",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-f5693848d2": {
+  "verdict": "reject",
+  "reason": "exploration sur toit, rien de clair",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-f43754e953": {
+  "verdict": "reject",
+  "reason": "dérapage mineur, trop faible",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-3dd0a6363d": {
+  "verdict": "reject",
+  "reason": "montage de streamer, pas d'événement",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-2c1b2a3f41": {
+  "verdict": "reject",
+  "reason": "contenu sexuel",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-23ff4ed9ac": {
+  "verdict": "reject",
+  "reason": "nudité",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-6e4f7f45aa": {
+  "verdict": "reject",
+  "reason": "club, rien d'identifiable",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-8ea60e23a5": {
+  "verdict": "reject",
+  "reason": "écran d'attente du live, pas du gameplay",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-c382e1815f": {
+  "verdict": "reject",
+  "reason": "événement correct mais violence sur personne, force <8",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-bc876e67cc": {
+  "verdict": "reject",
+  "reason": "séquence de mission scriptée, pas assez clair",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-6a23249621": {
+  "verdict": "reject",
+  "reason": "moto de nuit, événement faible",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-840e3372b6": {
+  "verdict": "reject",
+  "reason": "armurerie, armes, pas d'événement",
+  "by": "Cloud Claude review 2027-01-02"
+ },
+ "VCI-1bc3aaa51b": {
+  "verdict": "reject",
+  "reason": "braquage, armes, pas assez fort",
+  "by": "Cloud Claude review 2027-01-02"
  }
 }
